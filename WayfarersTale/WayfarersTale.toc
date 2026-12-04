@@ -20,5 +20,6 @@ History.lua
 Focus.lua
 Adapters.lua
 Adapters\RestedXP.lua
+Adapters\Questie.lua
 SelfTest.lua
 Core.lua

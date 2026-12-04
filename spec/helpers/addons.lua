@@ -50,4 +50,20 @@ function M.restedxp(world, steps, options)
     return rxp
 end
 
+-- Questie: Questie.API as documented in its Public/ folder.
+function M.questie(world, options)
+    options = options or {}
+    world.loaded.Questie = true
+    local callbacks = {}
+    local api = { isReady = options.ready ~= false,
+        Enums = { QuestUpdateTriggerReason = { QUEST_ACCEPTED = 1, QUEST_UPDATED = 2, QUEST_TURNED_IN = 3 } } }
+    function api.RegisterForQuestUpdates(fn) table.insert(callbacks, fn) end
+    if not options.noAPI then world.env.Questie = { API = api } end
+    function world.questieUpdate(questID, reason)
+        for _, fn in ipairs(callbacks) do fn(questID, 1, reason or 2) end
+        world.flush()
+    end
+    return api
+end
+
 return M

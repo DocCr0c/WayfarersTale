@@ -37,4 +37,5 @@ SOFTWARE.
 ## Not included
 
 RestedXP (CC BY-NC-SA 4.0) is only addressed at runtime; no code or guide data is copied.
+Questie is only called at runtime through its public API; no code is copied.
 QuestieDB is never accessed at runtime; its data is imported once by `tools/import_questiedb.lua`.
