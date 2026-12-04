@@ -27,6 +27,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:3708"] = "Helculars Rute",
         ["item:3714"] = "Abgenutzte Steinmarke",
         ["item:3715"] = "Armschienen der Erdbindung",
+        ["item:3829"] = "Frostöl",
         ["item:3876"] = "Fangzahn von Bhag'thera",
         ["item:3877"] = "Kralle von Tethis",
         ["item:3879"] = "Tatze von Sin'Dall",
@@ -38,11 +39,14 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:3926"] = "Chuckys gewaltiger Ring",
         ["item:3932"] = "Smotts' Truhe",
         ["item:4103"] = "Fesselschlüssel",
+        ["item:4389"] = "Gyrochronatom",
         ["item:4392"] = "Hochentwickelte Zielattrappe",
         ["item:4440"] = "Siegelzeichen von Strom",
         ["item:4458"] = "Siegelzeichen von Arathor",
         ["item:4466"] = "Siegelzeichen von Trollbane",
         ["item:4469"] = "Rute der Ordnung",
+        ["item:4628"] = "Armschienen der Steinbindung",
+        ["item:4640"] = "Zeichen der Erde",
         ["item:5860"] = "Vermächtnis der Aspekte",
         ["item:5862"] = "Zephyriumnachbrenner",
         ["item:6067"] = "Zentaurenohr",
@@ -51,6 +55,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:6190"] = "Draenethystsplitter",
         ["item:6441"] = "Schattenpirscherskalp",
         ["item:6442"] = "Orakelkristall",
+        ["item:8463"] = "Kriegshäuptlingsbefehle",
+        ["item:929"] = "Heiltrank",
         ["npc:10079"] = "Kriegerheld Moonhorn",
         ["npc:10176"] = "Kaltunk",
         ["npc:10182"] = "Rexxar",
@@ -63,6 +69,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10638"] = "Kanati Greycloud",
         ["npc:10645"] = "Thalia Amberhide",
         ["npc:10646"] = "Lakota Windsong",
+        ["npc:1068"] = "Gorn",
         ["npc:10941"] = "Wizlo Bearingshiner",
         ["npc:11259"] = "Nataka Longhorn",
         ["npc:11317"] = "Jinar'Zillen",
@@ -107,9 +114,12 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:12863"] = "Warsongläufer",
         ["npc:12864"] = "Warsongvorhut",
         ["npc:12867"] = "Kuray'bin",
+        ["npc:1442"] = "Helgrum der Hurtige",
+        ["npc:1443"] = "Fel'zerul",
         ["npc:1449"] = "Hexendoktor Unbagwa",
         ["npc:14508"] = "Short John Mithril",
         ["npc:16399"] = "Verräter der Blutsegelbukaniere",
+        ["npc:1776"] = "Magtoor",
         ["npc:2055"] = "Apothekermeister Faranell",
         ["npc:2214"] = "Todespirscherin Lesh",
         ["npc:2215"] = "Hochexekutorin Darthalia",
@@ -177,6 +187,10 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2785"] = "Theldurin der Verirrte",
         ["npc:2787"] = "Zaruk",
         ["npc:2792"] = "Gor'mul",
+        ["npc:2817"] = "Rigglefuzz",
+        ["npc:2920"] = "Lucien Tosselwrench",
+        ["npc:2921"] = "Lotwil Veriatus",
+        ["npc:2934"] = "Bewahrer Bel'dugur",
         ["npc:2986"] = "Dorn Plainstalker",
         ["npc:2995"] = "Tal",
         ["npc:3139"] = "Gar'Thok",
@@ -266,16 +280,23 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4943"] = "Mosarn",
         ["npc:4983"] = "Ogron",
         ["npc:5087"] = "Do'gol",
+        ["npc:5353"] = "Itharius",
+        ["npc:5391"] = "Galen Goodward",
+        ["npc:5394"] = "Neeka Bloodscar",
         ["npc:5395"] = "Felgur Twocuts",
         ["npc:5397"] = "Uthek die Weise",
         ["npc:5398"] = "Warug",
         ["npc:5412"] = "Gurda Wildmane",
+        ["npc:5591"] = "Dar",
+        ["npc:5592"] = "Tok'Kar",
+        ["npc:5593"] = "Katar",
         ["npc:5641"] = "Takata Steelblade",
         ["npc:5760"] = "Lord Azrethoc",
         ["npc:5769"] = "Erzdruide Hamuul Runetotem",
         ["npc:5771"] = "Jugkar Grim'rod",
         ["npc:6019"] = "Hornizz Brimbuzzle",
         ["npc:6786"] = "Ukor",
+        ["npc:6868"] = "Jarkal Mossmeld",
         ["npc:6928"] = "Gastwirt Grosk",
         ["npc:6929"] = "Gastwirtin Gryshka",
         ["npc:715"] = "Hemet Nesingwary",
@@ -284,12 +305,18 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:718"] = "Sire S. J. Erlgadin",
         ["npc:737"] = "Kebok",
         ["npc:7572"] = "Gefallener Held der Horde",
+        ["npc:7623"] = "Zentralen-Kommandant Ruag",
+        ["npc:7643"] = "Bengor",
         ["npc:773"] = "Krazek",
         ["npc:7802"] = "Galvan der Alte",
         ["npc:8359"] = "Ahanu",
         ["npc:8385"] = "Mura Runetotem",
         ["npc:8418"] = "Falla Sagewind",
         ["npc:8582"] = "Kadrak",
+        ["npc:8588"] = "Umbranse der Geistsprecher",
+        ["npc:9079"] = "Hierophantin Theodora Mulvadania",
+        ["npc:9082"] = "Thal'trak Proudtusk",
+        ["npc:9136"] = "Sha'ni Proudtusk",
         ["npc:9316"] = "Wenikee Boltbucket",
         ["npc:9317"] = "Rilli Greasygob",
         ["npc:9796"] = "Galgar",
@@ -306,6 +333,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:1638"] = "Thunder Bluff",
         ["zone:17"] = "Brachland",
         ["zone:267"] = "Vorgebirge von Hillsbrad",
+        ["zone:3"] = "Ödland",
         ["zone:33"] = "Schlingendorntal",
         ["zone:331"] = "Ashenvale",
         ["zone:35"] = "Booty Bay",
@@ -576,6 +604,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin mit einem anderen Namen.",
             ["zone"] = "Tausend Nadeln",
+        },
+        [1116] = {
+            ["chain"] = {
+                ["next"] = 1117,
+                ["prev"] = 1115,
+            },
+            ["narrative"] = "Die Auskunft über Nazz ist ein großer Gefallen, findet Krazek, auch wenn du dafür den weiten Weg aus Tausend Nadeln gekommen bist. Während er seine Quellen befragt, sollst du ihm Traumstaub besorgen, von den Drachenwelpen in den Sümpfen des Elends. Den will er für seinen Schnupftabakbeutel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Auskunft hat ihren Preis.",
+            ["zone"] = "Sümpfe des Elends",
         },
         [1117] = {
             ["chain"] = {
@@ -1320,6 +1359,27 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Magram wenden sich gegen die Maraudine.",
             ["zone"] = "Desolace",
         },
+        [1389] = {
+            ["narrative"] = "Die Verirrten im Osten gehörten einst zum Volk von Magtoor, doch die Strapazen der Reise nach Azeroth haben sie in den Wahnsinn getrieben. Seither greifen sie jeden an, der ihnen nahekommt, und sie haben die heiligen Draenethystkristalle gestohlen. Dem sicheren Hafen fehlt die Kraft, sie zurückzuholen, und ohne die Kristalle fürchten seine Bewohner, selbst den Weg zu verlieren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Heilige Kristalle in den Händen der Verirrten.",
+            ["zone"] = "Sümpfe des Elends",
+        },
+        [1392] = {
+            ["narrative"] = "Seit Monaten quält Noboru der Knüppler die Bewohner des sicheren Hafens. Sein Knüppel steht für all die Gewalt, die sie von den Verirrten erlitten haben. Bring ihn zu Magtoor, dem Anführer des Hafens.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Knüppel, der für viel Leid steht.",
+            ["zone"] = "Sümpfe des Elends",
+        },
+        [1393] = {
+            ["narrative"] = "Galen Goodward sitzt bei den Verirrten fest und ist überzeugt, dass sie ihn fressen wollen. Hilf ihm hinaus, dann verrät er dir, wie sich die Geldkassette in seinem Lager nördlich von Stonard öffnen lässt. Darin liegt ein Schatz, und nur er kennt den Trick.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gefangener, der einen Schatz verspricht.",
+            ["zone"] = "Sümpfe des Elends",
+        },
         [1394] = {
             ["chain"] = {
                 ["prev"] = 6628,
@@ -1329,6 +1389,103 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Zurück an den Anfang deiner Prüfungen.",
             ["zone"] = "Tausend Nadeln",
+        },
+        [1418] = {
+            ["chain"] = {
+                ["next"] = 1420,
+            },
+            ["narrative"] = "Das Ödland ist rau und grenzt an Land der Allianz, darum reißt die Verbindung zwischen Stonard und Kargath immer wieder ab. Helgrum der Hurtige will wissen, wie es dort steht. Reise ins Ödland, sprich mit Neeka Bloodscar, der obersten Späherin von Kargath, und beweise, dass du als Bote taugst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Aus Kargath kommt keine Nachricht mehr.",
+            ["zone"] = "Sümpfe des Elends",
+        },
+        [1419] = {
+            ["narrative"] = "Die Kojoten im Ödland sind so dreist geworden, dass sie sich bis nach Kargath schleichen und Vorräte stehlen. Neeka Bloodscar will die Diebe loswerden. Zugleich ist die Jagd für sie eine Probe, wie gut du dich in diesem rauen Land auskennst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Diebe auf vier Pfoten in Kargath.",
+            ["zone"] = "Ödland",
+        },
+        [1420] = {
+            ["chain"] = {
+                ["prev"] = 1418,
+            },
+            ["narrative"] = "Neeka Bloodscar hat einen frischen Bericht für Stonard aufgesetzt, und du sollst ihn überbringen. Der Weg ist weit und führt an Gebieten der Allianz vorbei, also halte dich von Feinden fern. Helgrum der Hurtige wartet dort auf Nachricht aus Kargath.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bericht, der sicher nach Stonard muss.",
+            ["zone"] = "Ödland",
+        },
+        [1422] = {
+            ["chain"] = {
+                ["next"] = 1426,
+                ["prev"] = 699,
+            },
+            ["narrative"] = "Während Tok'Kar an deiner Waffe arbeitet, sollst du nicht beim Trinken herumsitzen. Katar braucht Hilfe bei den Patrouillen am Strand, und an dieser Küste gibt es genug zu tun.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Statt Bier: Strandpatrouille.",
+            ["zone"] = "Sümpfe des Elends",
+        },
+        [1424] = {
+            ["chain"] = {
+                ["next"] = 1429,
+            },
+            ["narrative"] = "Der Kriegshäuptling hat einen Trupp zum Tempel von Atal'Hakkar geschickt, und der fand den Tempel versunken vor, bewacht von grünen Drachen. Fel'zerul will verstehen, was die Atal'ai dort mit ihrer verbotenen Magie vorhatten und was schiefging. Am Tränenteich findest du ihre Artefakte, und vielleicht nützen ihre Zauber sogar der Horde.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein versunkener Tempel und viele offene Fragen.",
+            ["zone"] = "Sümpfe des Elends",
+        },
+        [1426] = {
+            ["chain"] = {
+                ["next"] = 1427,
+                ["prev"] = 1422,
+            },
+            ["narrative"] = "Katar hasst die Murlocs von ganzem Herzen und sieht sie gern unter den Waffen der Horde fallen. Er fordert dich heraus, dich gegen ihre stärkeren Gruppen zu beweisen: Marschenmurlocs, Marschentintenspucker und Marschenfleischfresser, zehn von jeder Sorte.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Orc mit tiefem Groll gegen Murlocs.",
+            ["zone"] = "Sümpfe des Elends",
+        },
+        [1427] = {
+            ["chain"] = {
+                ["prev"] = 1426,
+            },
+            ["narrative"] = "Katar glaubt, dass Tok'Kar inzwischen einige Waffen fertig hat. Geh zurück und hol dir eine als Dank ab, und dann probier sie gleich an den Murlocs aus, sagt er.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine neue Waffe wartet.",
+            ["zone"] = "Sümpfe des Elends",
+        },
+        [1428] = {
+            ["chain"] = {
+                ["prev"] = 1427,
+            },
+            ["narrative"] = "Katar freut sich, jemanden gefunden zu haben, der seinen Hass auf die Murlocs teilt. Der Kampf am Strand ist noch nicht vorbei, und er belohnt jeden, der dranbleibt. Diesmal geht es gegen Marschentintenspucker, Marschenfleischfresser und Marschenorakel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Murlocs geben keine Ruhe.",
+            ["zone"] = "Sümpfe des Elends",
+        },
+        [1429] = {
+            ["chain"] = {
+                ["next"] = 1444,
+                ["prev"] = 1424,
+            },
+            ["narrative"] = "Unter den Fundstücken war ein Schriftstück: Ein Priester der Atal'ai wurde einst ins Hinterland verbannt. Fel'zerul will wissen, wozu die Artefakte wirklich dienten, und hofft, dass dieser Verbannte es ihm sagen kann. Bring dem Verbannten das Artefaktbündel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Verbannter, der mehr wissen könnte.",
+            ["zone"] = "Sümpfe des Elends",
+        },
+        [1430] = {
+            ["narrative"] = "Wer in Orgrimmar gut isst, zahlt viel für das Fleisch der riesigen Kriecher an der Küste. Wenn du ohnehin zum Strand gehst, nimmt Dar dir zehn monströse Kriecherbeine ab und verschifft sie in die Hauptstadt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Kriecherbeine, eine Delikatesse in Orgrimmar.",
+            ["zone"] = "Sümpfe des Elends",
         },
         [1480] = {
             ["chain"] = {
@@ -1599,6 +1756,26 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein ängstlicher Peon und eine schwere Last.",
             ["zone"] = "Durotar",
         },
+        [2203] = {
+            ["chain"] = {
+                ["prev"] = 2202,
+            },
+            ["narrative"] = "Jarkal Mossmeld braucht Großdrachenblut, und das gibt es nur frisch von den versengten Wächtergroßdrachen im Ödland. Er gibt dir leere thaumaturgische Gefäße mit, die du an den Drachen füllen sollst. Die werden sich das nicht gefallen lassen, also mach dich auf einen harten Kampf gefasst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Frisches Drachenblut, direkt von der Quelle.",
+            ["zone"] = "Ödland",
+        },
+        [2258] = {
+            ["chain"] = {
+                ["next"] = 2202,
+            },
+            ["narrative"] = "Jarkal Mossmeld muss seine alchemistischen Vorräte auffüllen, und die Zutaten laufen im Ödland herum: Bussardmägen, Fangzähne von Klippenkojoten und Splitter von Felselementaren. Er zahlt für die Reagenzien und rät dir, Gefährten mitzunehmen, falls die Jagd allein zu schwer wird.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Alchemist mit langer Einkaufsliste.",
+            ["zone"] = "Ödland",
+        },
         [23] = {
             ["chain"] = {
                 ["prev"] = 6383,
@@ -1632,6 +1809,27 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein blockierter Weg am Mystralsee.",
             ["zone"] = "Ashenvale",
+        },
+        [2622] = {
+            ["chain"] = {
+                ["next"] = 2623,
+                ["prev"] = 2621,
+            },
+            ["narrative"] = "Zentralen-Kommandant Ruag behauptet, Murlocs hätten die Kuriere mit den Befehlen überfallen. Nur einer überlebte, Bengor, und der ist schwer verletzt. Wenn du wissen willst, was aus den Befehlen wurde, musst du ihn fragen, auch wenn der Kommandant dich warnt, deine Nase nicht zu tief in diese Sache zu stecken.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Überlebender, der mehr wissen könnte.",
+            ["zone"] = "Sümpfe des Elends",
+        },
+        [2623] = {
+            ["chain"] = {
+                ["prev"] = 2622,
+            },
+            ["narrative"] = "Bengor erinnert sich: Beim Überfall nahm ein Murloc namens Sumpfredner die Befehle an sich. Seine Spur führt zu einer Höhle im Osten. Hol die Kriegshäuptlingsbefehle zurück, denn der gefallene Held der Horde wartet schon lange darauf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Murloc mit gestohlenen Befehlen.",
+            ["zone"] = "Sümpfe des Elends",
         },
         [3261] = {
             ["chain"] = {
@@ -1673,6 +1871,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Splitter voller verstörender Bilder.",
             ["zone"] = "Brachland",
+        },
+        [3374] = {
+            ["chain"] = {
+                ["prev"] = 3373,
+            },
+            ["narrative"] = "Durch den Schwurstein spricht Itharius zu dir. Er bittet dich, Yseras Drachenschwarm zu helfen, die verderbte Seele des Eranikus zu erlösen. Das erste Opfer: Gib ihm den Edelstein mit der angeketteten Essenz, dem letzten freien Teil von Eranikus' Geist. Ob du dich darauf einlässt, entscheidest du bei ihm in den Sümpfen des Elends.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Schwur, der Opfer verlangt.",
+            ["zone"] = "Sümpfe des Elends",
         },
         [338] = {
             ["chain"] = {
@@ -1726,6 +1934,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Hexendoktor will Gorillazähne für sein Ritual.",
             ["zone"] = "Schlingendorntal",
         },
+        [3512] = {
+            ["chain"] = {
+                ["prev"] = 3374,
+            },
+            ["narrative"] = "Eranikus ist nicht tot, doch er hängt zwischen Schlaf und Tod in seinen Albträumen fest. Itharius will über den Edelstein mit ihm sprechen. Helfen könnte Umbranse der Geistsprecher, ein Medium in Winterspring.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Drache, gefangen in Albträumen.",
+            ["zone"] = "Sümpfe des Elends",
+        },
         [3513] = {
             ["chain"] = {
                 ["next"] = 3514,
@@ -1767,6 +1985,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Zurück zum gefallenen Helden.",
             ["zone"] = "Schlingendorntal",
+        },
+        [3821] = {
+            ["chain"] = {
+                ["next"] = 3822,
+            },
+            ["narrative"] = "Sha'ni Proudtusk ist mit ihrem Trupp in die brennende Steppe aufgebrochen, um die Rituale der Oger am Schreckensfels zu untersuchen, und seitdem fehlt von ihr jede Spur. Thal'trak Proudtusk kann seinen Posten in Kargath nicht verlassen, doch er will seine Frau nicht ohne Antwort aufgeben. Finde heraus, was aus ihr geworden ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Kriegerin, die nicht zurückkam.",
+            ["zone"] = "Ödland",
         },
         [3921] = {
             ["chain"] = {
@@ -1819,6 +2047,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Die Zentauren schlagen zurück.",
             ["zone"] = "Brachland",
+        },
+        [4062] = {
+            ["chain"] = {
+                ["next"] = 4063,
+                ["prev"] = 4061,
+            },
+            ["narrative"] = "Die Splitter aus den Maschinen, die du in der brennenden Steppe zerstört hast, tragen Initialen und ein Rangzeichen. Hierophantin Theodora Mulvadania hofft, dass jemand diese Zeichen deuten kann. Lotwil Veriatus, ein angesehener Kenner der Elementarwissenschaften, lagert östlich von Kargath. Bring ihm eine Probe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Wer hat diese Maschinen gebaut?",
+            ["zone"] = "Ödland",
         },
         [4402] = {
             ["chain"] = {
@@ -3811,12 +4050,43 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Myzrael braucht Zeit, und Zaruk kennt den Weg.",
             ["zone"] = "Arathihochland",
         },
+        [692] = {
+            ["chain"] = {
+                ["prev"] = 687,
+            },
+            ["narrative"] = "Theldurin der Verirrte fürchtet, dass Myzrael längst frei ist und im Verborgenen Kraft sammelt. Vielleicht muss man sie herbeirufen, um sie aufzuhalten, doch die Schriftrolle dafür gibt es nicht mehr: Wütende Elementare haben sie zerrissen und streiten sich nun um die Fetzen. Bring ihm das zerrissene, das zerknüllte und das angesengte Rollenfragment, damit er die Rolle wiederherstellen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Schriftrolle, mit der man Myzrael ruft, liegt in Fetzen.",
+            ["zone"] = "Ödland",
+        },
         [6922] = {
             ["narrative"] = "Der besiegte Baron Aquanis hinterlässt eine Kugel, die ihm offenbar seine Kraft gegeben hat. Ihr Wasser wirkt faulig, und ihre Hülle widersteht jeder Gewalt. Je'neu Sancrea kann dir vielleicht erklären, was du da gefunden hast.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine seltsame Kugel aus der Tiefe.",
             ["zone"] = "Ashenvale",
+        },
+        [698] = {
+            ["chain"] = {
+                ["next"] = 699,
+            },
+            ["narrative"] = "Die Soldaten im Lager am Strand haben keine Zeit zum Jagen, denn Wache und Küche lassen ihnen keine Ruhe. Seit Langem hat ihnen niemand mehr Sägezahnfleisch gebracht. Dar schickt dich los: Hol unverarbeitete Sägezahnflanken von ausgewachsenen Tieren und bring sie zu Tok'Kar an den Strand.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Hungrige Soldaten am Strand.",
+            ["zone"] = "Sümpfe des Elends",
+        },
+        [699] = {
+            ["chain"] = {
+                ["next"] = 1422,
+                ["prev"] = 698,
+            },
+            ["narrative"] = "Die Murlocs im Auge zu behalten raubt den Verteidigern am Strand jede Ruhe. Tok'Kar kann aus den Klauen der Sägezahnschnapper gute Waffen fertigen und will sich mit einer davon für deine Hilfe bedanken. Bring ihm sechs Klauen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Krokiliskenklauen für gute Klingen.",
+            ["zone"] = "Sümpfe des Elends",
         },
         [701] = {
             ["chain"] = {
@@ -3839,6 +4109,122 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Kugel voller Raptorgeist für Gor'mul.",
             ["zone"] = "Arathihochland",
         },
+        [703] = {
+            ["narrative"] = "Rigglefuzz ist stolz auf seine gegrillten Bussardflügel und preist sie jedem hungrigen Reisenden im Ödland an. Alles für die nächste Ladung hat er beisammen, nur die Flügel selbst fehlen. Bring ihm welche, dann verrät er dir vielleicht sogar sein Rezept.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Goblin mit Grill, aber ohne Flügel.",
+            ["zone"] = "Ödland",
+        },
+        [705] = {
+            ["narrative"] = "Mit Blitzbomben verscheucht Rigglefuzz die Raubtiere, die sich an sein Lager im Ödland heranwagen. Doch ihm geht das Perlenpulver dafür aus. Blaue Perlen gibt es in den Muscheln am finsteren Riff im Schlingendorntal, weit weg von hier, und er braucht neun davon.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ohne Perlenpulver keine Blitzbomben.",
+            ["zone"] = "Ödland",
+        },
+        [710] = {
+            ["chain"] = {
+                ["next"] = 711,
+            },
+            ["narrative"] = "Lotwil Veriatus arbeitet an Fesseln, mit denen sich selbst mächtige Elementare bändigen lassen sollen. Bevor er weitermacht, will er seine Zauber und Mechanismen an echtem Gestein erproben. Dafür braucht er zehn kleine Steinsplitter von den Felselementaren im Ödland.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Forscher, der Elementare in Fesseln legen will.",
+            ["zone"] = "Ödland",
+        },
+        [711] = {
+            ["chain"] = {
+                ["next"] = 712,
+                ["prev"] = 710,
+            },
+            ["narrative"] = "Die kleinen Splitter untersucht Lotwil Veriatus noch, doch für den nächsten Versuch braucht er größere Stücke. Solche Brocken tragen nur die stärkeren Felselementare in sich. Bring ihm drei große Steinplatten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Größere Steine für größere Versuche.",
+            ["zone"] = "Ödland",
+        },
+        [712] = {
+            ["chain"] = {
+                ["prev"] = 711,
+            },
+            ["narrative"] = "Die großen Felselementare tragen Armschienen der Steinbindung. Lotwil Veriatus will seine eigenen Fesseln mit ihnen vergleichen, um abzuschätzen, wie stark seine Erfindung wirklich ist. Er bittet um fünf Paar, denn sein Assistent verlegt gern mal etwas.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Was taugen die Fesseln eines verrückten Forschers?",
+            ["zone"] = "Ödland",
+        },
+        [713] = {
+            ["chain"] = {
+                ["next"] = 714,
+            },
+            ["narrative"] = "Lotwil Veriatus will bald einen Elementar beschwören, und dafür müssen seine Fesseln mehr Magie aufnehmen können. Frostöl kühlt nicht nur Maschinen, es steigert auch die Kraft der Bindungen. Ohne das Öl wäre der Versuch für alle in seiner Nähe zu gefährlich.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Kühles Öl für ein heißes Experiment.",
+            ["zone"] = "Ödland",
+        },
+        [714] = {
+            ["chain"] = {
+                ["prev"] = 713,
+            },
+            ["narrative"] = "Der Apparat von Lotwil Veriatus ist fast fertig, nur ein kleines mechanisches Teil fehlt noch: ein Gyrochronatom. Ohne dieses Teil kommt er mit seiner Arbeit nicht weiter, also sollst du ihm eins besorgen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein kleines Teil, ohne das nichts läuft.",
+            ["zone"] = "Ödland",
+        },
+        [715] = {
+            ["chain"] = {
+                ["prev"] = 714,
+            },
+            ["narrative"] = "Lucien Tosselwrench, der Assistent von Lotwil Veriatus, sieht dem nächsten Experiment mit Sorge entgegen. Falls etwas schiefgeht, will er einen Heiltrank und einen geringen Unsichtbarkeitstrank zur Hand haben. Er bittet dich, ihm beides zu besorgen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Assistent, der lieber vorsorgt.",
+            ["zone"] = "Ödland",
+        },
+        [716] = {
+            ["chain"] = {
+                ["prev"] = 712,
+            },
+            ["narrative"] = "Als Dank für deine Hilfe will Lucien Tosselwrench dir Armschienen fertigen und die übrig gebliebenen Steine darin verarbeiten. Dafür braucht er eine Grundlage aus Bronze: gemusterte bronzene Armschienen, wie sie ein Schmied herstellen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Übrig gebliebene Steine, gut verarbeitet.",
+            ["zone"] = "Ödland",
+        },
+        [728] = {
+            ["chain"] = {
+                ["next"] = 736,
+                ["prev"] = 709,
+            },
+            ["narrative"] = "Theldurin der Verirrte hat aus der Tafel viel erfahren, aber nicht genug. Mehr steht in 'Yagyins Zusammenstellung', und die hütet Bewahrer Bel'dugur in Undercity. Zeigst du ihm das Siegelzeichen des Hammers, hält er dich für einen der Seinen und gibt dir das Buch, ohne nach deinen Absichten zu fragen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Buch in Undercity und ein Siegelzeichen als Schlüssel.",
+            ["zone"] = "Ödland",
+        },
+        [734] = {
+            ["chain"] = {
+                ["next"] = 777,
+            },
+            ["narrative"] = "Lotwil Veriatus feilt weiter an seinen Fesseln und braucht dafür ein ganz bestimmtes Teil, ein Zahnrad Nr. 5. Das hat sein Assistent Lucien Tosselwrench. Geh zu ihm und hol es.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Zahnrad Nr. 5, mehr nicht.",
+            ["zone"] = "Ödland",
+        },
+        [737] = {
+            ["chain"] = {
+                ["prev"] = 735,
+            },
+            ["narrative"] = "Bewahrer Bel'dugur hat 'Yagyins Zusammenstellung' für dich bereit. Das Buch birgt viele Wahrheiten und darf nicht in feindliche Hände fallen. Theldurin der Verirrte wartet im Ödland schon auf das Buch. Pass gut darauf auf, mahnt der Bewahrer, denn die Wahrheit kann brennen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Buch voller Wahrheiten, die brennen können.",
+            ["zone"] = "Ödland",
+        },
         [7541] = {
             ["chain"] = {
                 ["prev"] = 1262,
@@ -3849,12 +4235,43 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Horde vergisst ihre Helfer nicht.",
             ["zone"] = "Marschen von Dustwallow",
         },
+        [777] = {
+            ["chain"] = {
+                ["next"] = 778,
+                ["prev"] = 734,
+            },
+            ["narrative"] = "Lucien Tosselwrench gibt dir das Zahnrad Nr. 5 für Lotwil Veriatus. Was als Nächstes kommt, behagt ihm gar nicht, und er will sich in Deckung bringen, während du das Teil ablieferst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Zahnrad und ein Assistent, der in Deckung geht.",
+            ["zone"] = "Ödland",
+        },
+        [778] = {
+            ["chain"] = {
+                ["prev"] = 777,
+            },
+            ["narrative"] = "Die Fesseln sind fertig, und Lotwil Veriatus will zeigen, was Alchemie, Ingenieurskunst und Magie gemeinsam leisten. Er ruft einen Elementar herbei, den Fam'retor-Wächter, und du sollst bereitstehen, ihn zu besiegen. Danach will er seine Fesseln zurückhaben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die große Vorführung steht an.",
+            ["zone"] = "Ödland",
+        },
         [7810] = {
             ["narrative"] = "Die Schatztruhe der Arena hat dir das Schmuckstück Meister der Arena eingebracht, doch dahinter scheint mehr zu stecken. Short John Mithril, der Pirat, der die Kämpfe der Gurubashi veranstaltet, kann dir mehr verraten. Sprich mit ihm in der Arena des Schlingendorntals.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schmuckstück aus der Arena wirft Fragen auf.",
             ["zone"] = "Schlingendorntal",
+        },
+        [782] = {
+            ["chain"] = {
+                ["next"] = 793,
+            },
+            ["narrative"] = "Im Zweiten Krieg kämpfte die Horde an der Seite des Großdrachen Deathwing. Zwei seiner Statthalter, Schattenbringer und Hematus, sitzen seither in einer Schlucht weit im Osten gefangen, und Gorn will sie zum Schweigen bringen, um die Ehre der Horde wiederherzustellen. Den Schlüssel zu ihrem Gefängnis, das Zeichen der Erde, sollten angeheuerte Oger beschaffen, doch Boss Tho'grun hat es behalten. Hol es zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Schlüssel in den Händen treuloser Oger.",
+            ["zone"] = "Ödland",
         },
         [7838] = {
             ["chain"] = {
@@ -3939,6 +4356,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Etwas Dunkles regt sich in einer Höhle des Tals.",
             ["zone"] = "Tal der Prüfungen",
+        },
+        [793] = {
+            ["chain"] = {
+                ["prev"] = 782,
+            },
+            ["narrative"] = "Mit dem Zeichen der Erde lassen sich die Runensteine aus drei Säulen holen, aus Diamant, Opal und Amethyst. Liegen sie auf dem Siegel der Erde, öffnet sich das Gefängnis von Schattenbringer und Hematus. Gorn warnt dich: Beide Drachen sind gefährliche Gegner, also sei gut vorbereitet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gefängnis, das sich nur mit drei Runensteinen öffnet.",
+            ["zone"] = "Ödland",
         },
         [794] = {
             ["chain"] = {
