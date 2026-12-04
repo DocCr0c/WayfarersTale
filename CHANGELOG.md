@@ -2,6 +2,8 @@
 
 ## 0.1.0 – unreleased
 
+- Stories: 59 Thousand Needles and 35 Arathi Highlands quests (Horde and both factions) in German and English.
+
 - Stories: 39 Hillsbrad Foothills quests (Horde) in German and English.
 
 - Stories: 29 Stonetalon Mountains and 24 Ashenvale quests (Horde and neutral) in German and English.

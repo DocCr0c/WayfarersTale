@@ -19,7 +19,24 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:3708"] = "Helculars Rute",
         ["item:3714"] = "Abgenutzte Steinmarke",
         ["item:3715"] = "Armschienen der Erdbindung",
+        ["item:4440"] = "Siegelzeichen von Strom",
+        ["item:4458"] = "Siegelzeichen von Arathor",
+        ["item:4466"] = "Siegelzeichen von Trollbane",
+        ["item:4469"] = "Rute der Ordnung",
+        ["item:5860"] = "Vermächtnis der Aspekte",
+        ["item:5862"] = "Zephyriumnachbrenner",
+        ["npc:10079"] = "Kriegerheld Moonhorn",
         ["npc:10176"] = "Kaltunk",
+        ["npc:10377"] = "Elu",
+        ["npc:10427"] = "Pao'ka Swiftmountain",
+        ["npc:10428"] = "Motega Firemane",
+        ["npc:10537"] = "Klippenbehüter Longhorn",
+        ["npc:10539"] = "Hagar Lightninghoof",
+        ["npc:10638"] = "Kanati Greycloud",
+        ["npc:10645"] = "Thalia Amberhide",
+        ["npc:10646"] = "Lakota Windsong",
+        ["npc:10941"] = "Wizlo Bearingshiner",
+        ["npc:11259"] = "Nataka Longhorn",
         ["npc:11378"] = "Großknecht Thazz'ril",
         ["npc:11820"] = "Locke Okarr",
         ["npc:11821"] = "Darn Talongrip",
@@ -79,8 +96,24 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2449"] = "Bürger Wilkes",
         ["npc:2450"] = "Minenarbeiter Hackett",
         ["npc:2451"] = "Bäuerin Kalaba",
+        ["npc:2487"] = "Flottenmeister Seehorn",
+        ["npc:2496"] = "Baron Revilgaz",
+        ["npc:2498"] = "Crank Fizzlebub",
+        ["npc:2610"] = "Shakes O'Breen",
+        ["npc:2703"] = "Zengu",
+        ["npc:2706"] = "Tor'gan",
+        ["npc:2766"] = "Lolo der Ausguck",
+        ["npc:2767"] = "Erster Maat Nilzlix",
+        ["npc:2768"] = "Professor Phizzlethorpe",
+        ["npc:2769"] = "Kapitän Steelgut",
         ["npc:2770"] = "Tallow",
         ["npc:2771"] = "Drum Fel",
+        ["npc:2772"] = "Korin Fel",
+        ["npc:2774"] = "Doktor Draxlegauge",
+        ["npc:2785"] = "Theldurin der Verirrte",
+        ["npc:2787"] = "Zaruk",
+        ["npc:2792"] = "Gor'mul",
+        ["npc:2986"] = "Dorn Plainstalker",
         ["npc:2995"] = "Tal",
         ["npc:3139"] = "Gar'Thok",
         ["npc:3140"] = "Lar Prowltusk",
@@ -141,11 +174,28 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4198"] = "Braelyn Firehand",
         ["npc:4201"] = "Ziz Fizziks",
         ["npc:4276"] = "Piznik",
+        ["npc:4452"] = "Kravel Koalbeard",
+        ["npc:4453"] = "Wizzle Brassbolts",
+        ["npc:4454"] = "Fizzle Brassbolts",
+        ["npc:4483"] = "Moktar Krin",
         ["npc:4485"] = "Belgrom Rockmaul",
+        ["npc:4488"] = "Parqual Fintallas",
+        ["npc:4489"] = "Braug Dimspirit",
+        ["npc:4495"] = "Gnomen-Boxenboss",
+        ["npc:4496"] = "Goblin-Boxenboss",
+        ["npc:4618"] = "Martek der Verbannte",
+        ["npc:4629"] = "Rennstreckenleiter Zherin",
+        ["npc:4630"] = "Pozzik",
+        ["npc:4631"] = "Werftmeister Lozgil",
+        ["npc:4706"] = "Razzeric",
+        ["npc:4708"] = "Shreev",
+        ["npc:4709"] = "Zamek",
         ["npc:5769"] = "Erzdruide Hamuul Runetotem",
         ["npc:6786"] = "Ukor",
         ["npc:6928"] = "Gastwirt Grosk",
         ["npc:6929"] = "Gastwirtin Gryshka",
+        ["npc:715"] = "Hemet Nesingwary",
+        ["npc:773"] = "Krazek",
         ["npc:8359"] = "Ahanu",
         ["npc:8385"] = "Mura Runetotem",
         ["npc:8418"] = "Falla Sagewind",
@@ -153,12 +203,14 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:9316"] = "Wenikee Boltbucket",
         ["npc:9317"] = "Rilli Greasygob",
         ["npc:9796"] = "Galgar",
+        ["object:138492"] = "Splitter von Myzrael",
         ["object:1761"] = "Proklamation von Hillsbrad",
         ["object:1768"] = "Flamme von Azel",
         ["object:1769"] = "Flamme von Veraz",
         ["object:1770"] = "Flamme von Uzel",
         ["zone:14"] = "Durotar",
         ["zone:1497"] = "Undercity",
+        ["zone:15"] = "Marschen von Dustwallow",
         ["zone:1637"] = "Orgrimmar",
         ["zone:1638"] = "Thunder Bluff",
         ["zone:17"] = "Brachland",
@@ -172,6 +224,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:378"] = "Camp Taurajo",
         ["zone:380"] = "Crossroads",
         ["zone:392"] = "Ratchet",
+        ["zone:400"] = "Tausend Nadeln",
+        ["zone:405"] = "Desolace",
         ["zone:406"] = "Steinkrallengebirge",
         ["zone:45"] = "Arathihochland",
     },
@@ -328,6 +382,165 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Gnom mit eisernem Arm.",
             ["zone"] = "Steinkrallengebirge",
         },
+        [1104] = {
+            ["narrative"] = "Fizzle Brassbolts tüftelt in der schimmernden Ebene an einem Treibstoff, der seinen Raketenwagen schneller machen soll. Für die Mischung fehlt ihm noch eine Zutat: das salzige Gift der Skorpide, die über die Salzebene kriechen. Bring ihm genug davon, damit er weiter experimentieren kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gnom braucht Skorpidgift für seinen Raketentreibstoff.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1105] = {
+            ["narrative"] = "Wizzle Brassbolts fürchtet, dass der neue Treibstoff seines Bruders die Tanks des Raketenwagens zerfrisst. Aus den gehärteten Panzern der Schildkröten in der schimmernden Ebene will er stabilere Behälter bauen, die die Mischung sicher halten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Schildkrötenpanzer für bessere Tanks.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1106] = {
+            ["chain"] = {
+                ["next"] = 1108,
+            },
+            ["narrative"] = "Fizzle Brassbolts hat ein Problem: Die Kolben seines neuen Motors geben unter Belastung immer wieder nach. Martek der Verbannte, der im Ödland lebt, kennt sich mit Metallen aus wie kaum ein anderer. Fizzle gibt dir einen Brief mit, in dem er ihn um Rat bittet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Brief ins ferne Ödland.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1107] = {
+            ["chain"] = {
+                ["prev"] = 1105,
+            },
+            ["narrative"] = "Bei voller Geschwindigkeit droht die Reibung den Raketenwagen zu zerreißen, und das Salz der Ebene greift die Teile zusätzlich an. Wizzle Brassbolts will die beweglichen Teile mit einer zähen Schicht schützen. Dafür braucht er die verkrusteten Schwanzflossen der Murlocs.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Murlocflossen gegen Reibung und Salz.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1108] = {
+            ["chain"] = {
+                ["prev"] = 1106,
+            },
+            ["narrative"] = "Martek der Verbannte hat von Indurium gehört, einem Metall aus dem Ödland, das Hitze und Belastung angeblich mühelos aushält. Bevor er es für Fizzles Wagen empfiehlt, will er das selbst prüfen. Die Troggs der Gegend tragen Späne davon bei sich, und die braucht er als Proben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Proben eines seltenen Metalls.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1110] = {
+            ["narrative"] = "Bei den vielen Rennen in der schimmernden Ebene geht ständig etwas zu Bruch, und die Trümmer früherer Unfälle liegen überall herum. Kravel Koalbeard weiß, dass Gnome und Goblins für solche Teile gutes Geld zahlen. Sammle einen ordentlichen Haufen davon, es soll dein Schaden nicht sein.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Aus Schrott wird Geld.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1111] = {
+            ["chain"] = {
+                ["next"] = 1112,
+            },
+            ["narrative"] = "In Ratchet wartet seit einer Woche eine Teilelieferung für die Gnome, und Kravel Koalbeard kommt nicht dazu, sie abzuholen. Er gibt dir seine Bestellung mit und schickt dich zu Werftmeister Dizzywig an den Docks.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine liegen gebliebene Bestellung in Ratchet.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1112] = {
+            ["chain"] = {
+                ["prev"] = 1111,
+            },
+            ["narrative"] = "Werftmeister Dizzywig hat das Paket für Kravel Koalbeard fertig. Zusammen mit den Teilen gibt er dir eine Botschaft mit: Kravel soll erst seine offene Rechnung begleichen, bevor er wieder etwas Besonderes bestellt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Paket und eine Mahnung.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1114] = {
+            ["chain"] = {
+                ["prev"] = 1112,
+            },
+            ["narrative"] = "Fizzle Brassbolts wartet schon lange auf seine Autoteile, und Kravel Koalbeard schickt dich endlich damit los. Ein Teil hat Kravel allerdings für sich behalten, und er legt Wert darauf, dass du das den Gnomen gegenüber nicht erwähnst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Empfindliche Teile, nicht ganz vollständig.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1115] = {
+            ["chain"] = {
+                ["next"] = 1116,
+                ["prev"] = 1114,
+            },
+            ["narrative"] = "Kravel Koalbeard ist neugierig geworden: Der Goblin Nazz hat offenbar irgendwann seinen Namen geändert, und dahinter könnte ein wertvolles Geheimnis stecken. Krazek in Booty Bay hört jedes Gerücht, und vielleicht lässt sich aus seinem Wissen ein Geschäft machen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Goblin mit einem anderen Namen.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1117] = {
+            ["chain"] = {
+                ["prev"] = 1116,
+            },
+            ["narrative"] = "Krazek hat einiges über Nazz herausgefunden, mit Gefälligkeiten, Wein und etwas Nachdenken. Selbst will er mit dem Wissen nichts anfangen, dafür ist es ihm zu heikel. Er gibt dir einen Brief für Kravel Koalbeard mit und besteht darauf, dass niemand erfährt, woher die Informationen stammen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Heikle Neuigkeiten für Kravel.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1118] = {
+            ["chain"] = {
+                ["prev"] = 1117,
+            },
+            ["narrative"] = "Kravel Koalbeard hat gesehen, wie zuverlässig und verschwiegen du bist, und weiht dich in einen neuen Plan ein, der sich lohnen könnte. Der erste Schritt: Bring seinen Brief zu Crank Fizzlebub in Booty Bay und hilf ihm bei allem, was das Vorhaben verlangt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Kravel hat einen neuen Plan.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1119] = {
+            ["narrative"] = "Crank Fizzlebub hat Zanzils Mixtur in ein Starkbier gerührt und damit ein besonders kräftiges Gebräu geschaffen. Er findet, es ist genau das, was Kravel Koalbeard braucht. Bring es ihm bald, denn die Mixtur wirkt auf die Hefe, und lange bleibt das Bier nicht frisch.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bier mit besonderer Wirkung.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1120] = {
+            ["chain"] = {
+                ["prev"] = 1119,
+            },
+            ["narrative"] = "Kravel Koalbeard will wissen, was das Starkbier anrichtet, und die gnomische Boxencrew soll es ausprobieren. Bring es zum Gnomen-Boxenboss, bevor das Gebräu verdirbt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Freibier für die Gnome.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1121] = {
+            ["chain"] = {
+                ["prev"] = 1119,
+            },
+            ["narrative"] = "Auch die Goblin-Boxencrew soll das Starkbier von Kravel Koalbeard kosten, denn er will wissen, wie es wirkt. Bring es zum Goblin-Boxenboss, solange es noch frisch ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Freibier für die Goblins.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1122] = {
+            ["chain"] = {
+                ["prev"] = 1120,
+            },
+            ["narrative"] = "Kravel Koalbeard ist mit dem Test zufrieden und hat bereits eine Wette platziert, in der Hoffnung, dass die betrunkene Crew ihrem Wagen geschadet hat. Nun muss Crank Fizzlebub in Booty Bay erfahren, wie es gelaufen ist, damit die beiden über Nachschub für künftige Rennen nachdenken können.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bericht für Booty Bay.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1137] = {
+            ["chain"] = {
+                ["prev"] = 1108,
+            },
+            ["narrative"] = "Martek der Verbannte hat seine Tests abgeschlossen: Indurium hält der Hitze tatsächlich stand. Für richtige Kolben braucht Fizzle Brassbolts aber Erz und keine Späne, und das liegt tief in Uldaman. Bring ihm die Ergebnisse und erzähl ihm, woher das Metall stammt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Neuigkeiten für den Gnom in der schimmernden Ebene.",
+            ["zone"] = "Tausend Nadeln",
+        },
         [1145] = {
             ["chain"] = {
                 ["next"] = 1146,
@@ -338,6 +551,69 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Warnung für Orgrimmar.",
             ["zone"] = "Brachland",
         },
+        [1147] = {
+            ["chain"] = {
+                ["prev"] = 1146,
+            },
+            ["narrative"] = "Der Kriegstrupp von Moktar Krin ist nach einem Kampf mit Zwergen der Forscherliga schwer angeschlagen und kann es nicht allein mit den Silithiden aufnehmen. Dabei will Belgrom Rockmaul in Orgrimmar, dass die Insekten zurück in ihre Tiefen getrieben werden. Moktar bittet dich, an der Grabungsstätte im Süden für ihn zu kämpfen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein geschwächter Trupp braucht Verstärkung.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1148] = {
+            ["chain"] = {
+                ["next"] = 1184,
+            },
+            ["narrative"] = "Der gesprungene Panzer, den du gefunden hast, ist erstaunlich fest gebaut. Diese Silithiden scheinen hoch entwickelte Wesen zu sein. Mit weiteren Proben könnte Korran in Crossroads herausfinden, was sie sind und woher sie kommen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Panzer, der Fragen aufwirft.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1149] = {
+            ["chain"] = {
+                ["next"] = 1150,
+            },
+            ["narrative"] = "Dorn Plainstalker prüft Geist, Körper und Verstand derer, die mehr über sich erfahren wollen. Die erste Prüfung gilt dem Glauben: Wenn du wirklich vertraust, springst du von den Planken, die hoch über Tausend Nadeln hinausragen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Sprung ins Ungewisse.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1150] = {
+            ["chain"] = {
+                ["next"] = 1151,
+                ["prev"] = 1149,
+            },
+            ["narrative"] = "Nach dem Glauben prüft Dorn Plainstalker deine Ausdauer. In einer Höhle der Harpyien sollst du so lange standhalten, bis ihre Anführerin Grenka erscheint, und ihm dann ihre Klaue als Beweis bringen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Durchhalten in der Harpyienhöhle.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1151] = {
+            ["chain"] = {
+                ["next"] = 1152,
+                ["prev"] = 1150,
+            },
+            ["narrative"] = "Nun geht es um deine Kraft. Rok'Alim gehört zu den wenigen Elementaren, die stark genug sind, ohne fremde Hilfe in dieser Welt zu bleiben. Dorn Plainstalker hält ihn für einen würdigen Gegner und erwartet seine Fragmente als Beweis.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Elementar als Prüfstein.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1152] = {
+            ["chain"] = {
+                ["next"] = 1154,
+                ["prev"] = 1151,
+            },
+            ["narrative"] = "Körper und Geist hast du bewiesen, doch für die Prüfung der Lehre ist Dorn Plainstalker nicht der richtige Lehrer. Braug Dimspirit besitzt das nötige Wissen. Du findest ihn in der Nähe des Eingangs zum Steinkrallenpfad im Steinkrallengebirge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein neuer Lehrer wartet.",
+            ["zone"] = "Tausend Nadeln",
+        },
         [1153] = {
             ["chain"] = {
                 ["prev"] = 893,
@@ -347,6 +623,194 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Erz, das neugierig macht.",
             ["zone"] = "Brachland",
+        },
+        [1154] = {
+            ["chain"] = {
+                ["next"] = 6627,
+                ["prev"] = 1152,
+            },
+            ["narrative"] = "Braug Dimspirit findet, dass sich der Körper leicht prüfen lässt, der Verstand aber nicht. Er will, dass du das Buch Vermächtnis der Aspekte holst, das ganz unten in einer Grabstätte im Süden von Ashenvale liegt, bewacht von toten Druiden und ihren Mördern. Lies es gründlich, denn er wird dir eine Frage dazu stellen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Buch aus einer bewachten Grabstätte.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1159] = {
+            ["chain"] = {
+                ["next"] = 1160,
+                ["prev"] = 6627,
+            },
+            ["narrative"] = "Den ersten Teil der Prüfung hast du bestanden, doch die nächste Frage stellt ein anderer Lehrer. Parqual Fintallas war einst Historiker und ist auch nach der Seuche noch auf der Suche nach Wissen. Du findest ihn in Undercity.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Weg führt nach Undercity.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1175] = {
+            ["narrative"] = "Ein Rennfahrer ist mit einem Basilisken zusammengestoßen, und jetzt gibt es an der Strecke noch mehr zu reparieren. Rennstreckenleiter Zherin will verhindern, dass weitere dieser riesigen Tiere auf die Bahn laufen. Dünne die Salzsteinbasilisken in der Umgebung aus.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Basilisken auf der Rennstrecke.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1176] = {
+            ["chain"] = {
+                ["next"] = 1178,
+            },
+            ["narrative"] = "Beim Rennen zählt jedes Gramm. Pozzik verstärkt die Goblinwagen mit Geierknochen, die zugleich leicht und stabil sind, aber das Material geht ihm aus. Bring ihm hohle Knochen von den Geiern der Gegend.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Leichte Knochen für schnelle Wagen.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1178] = {
+            ["chain"] = {
+                ["next"] = 1180,
+                ["prev"] = 1176,
+            },
+            ["narrative"] = "Pozzik wartet seit Wochen auf einen Treibstoffregler, den Gazlowe versprochen hat. Die Gnome holen auf, und ohne das Teil verliert sein Team den Anschluss. Reise nach Ratchet und finde heraus, was aus dem Prototyp geworden ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein versprochenes Teil ist nie angekommen.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1180] = {
+            ["chain"] = {
+                ["next"] = 1181,
+                ["prev"] = 1178,
+            },
+            ["narrative"] = "Auch Gazlowe hat den Regler nie erhalten. Den Versand sollte Baron Revilgaz übernehmen, also könnten die Frachtbücher in Booty Bay zeigen, ob die Lieferung überhaupt abgeschickt wurde. Werftmeister Lozgil an den Docks kann nachsehen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Spur nach Booty Bay.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1181] = {
+            ["chain"] = {
+                ["next"] = 1182,
+                ["prev"] = 1180,
+            },
+            ["narrative"] = "Werftmeister Lozgil kommt bei der Suche nach dem Regler nicht weiter. Über seine eigenen Geschäfte weiß Baron Revilgaz ohnehin am besten Bescheid, also such ihn in der Taverne auf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Baron weiß mehr.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1182] = {
+            ["chain"] = {
+                ["next"] = 1183,
+                ["prev"] = 1181,
+            },
+            ["narrative"] = "Die Schredder der Venture Company nutzen einen neuen Treibstoffregler, der Pozzik weiterhelfen könnte. Die Blaupausen liegen gut verschlossen im Haus von Cozzle, dem Vorarbeiter der Schredder an einem See im nördlichen Schlingendorntal. Baron Revilgaz will, dass du sie beschaffst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Blaupausen aus dem Haus eines Vorarbeiters.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1183] = {
+            ["chain"] = {
+                ["next"] = 1186,
+                ["prev"] = 1182,
+            },
+            ["narrative"] = "Die Blaupausen für den Treibstoffregler sind bereit für Pozzik. Baron Revilgaz will das Team weiter unterstützen und hofft, dass es mit dieser Hilfe den Streckenrekord brechen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zurück zu Pozzik mit den Plänen.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1184] = {
+            ["chain"] = {
+                ["prev"] = 1148,
+            },
+            ["narrative"] = "Korran macht sich an die Untersuchung der Silithidenteile. Belgrom Rockmaul in Orgrimmar wartet unterdessen auf Neuigkeiten, sowohl über den Einsatz von Moktar Krin als auch über die Forschung. Kehr zu ihm zurück und berichte, dass seine Befehle ausgeführt werden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zurück nach Orgrimmar mit Neuigkeiten.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1186] = {
+            ["chain"] = {
+                ["next"] = 1187,
+                ["prev"] = 1183,
+            },
+            ["narrative"] = "Während das Team den neuen Regler einbaut, könnte Razzeric Hilfe gebrauchen. Er ist ihr Pilot, genauer gesagt der achtzehnte, und baut gern seine eigenen kleinen Änderungen in die Wagen ein. Pozzik schickt dich zu ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Pilot mit eigenen Ideen.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1187] = {
+            ["chain"] = {
+                ["next"] = 1188,
+                ["prev"] = 1186,
+            },
+            ["narrative"] = "Razzeric will mehr Leistung für seinen Wagen und hat dafür den Zephyriumnachbrenner bestellt. Doch der Zeppelin, der ihn liefern sollte, ist in den Marschen von Dustwallow abgestürzt. Hol ihm das Teil, damit er es an seinen Wagen schnallen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ersatzteil in einem abgestürzten Zeppelin.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1188] = {
+            ["chain"] = {
+                ["next"] = 1189,
+                ["prev"] = 1187,
+            },
+            ["narrative"] = "Die Sicherung am Zephyriumnachbrenner begrenzt die Leistung, und das passt Razzeric gar nicht. Shreev in Gadgetzan soll sie ausbauen und das Gerät nach seinen Wünschen umrüsten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Weg mit der Sicherung.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1189] = {
+            ["chain"] = {
+                ["prev"] = 1188,
+            },
+            ["narrative"] = "Shreev hat den Nachbrenner so umgebaut, wie Razzeric es wollte. Er gibt dir aber eine Warnung mit: Bei so viel Leistung kann schon ein kleiner Fehler auf der Strecke tödlich sein.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Mehr Leistung, weniger Spielraum.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1190] = {
+            ["chain"] = {
+                ["next"] = 1194,
+                ["prev"] = 1137,
+            },
+            ["narrative"] = "Pozzik ist überzeugt, dass die Brassbolts-Brüder ein neues Material entdeckt haben, das ihre Wagen verbessert, ohne die Bauweise zu ändern. Er will die Pläne von Rizzle sehen. Zamek kann für ein Ablenkungsmanöver sorgen, während du dir die Pläne schnappst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Blick in die Pläne der Konkurrenz.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1192] = {
+            ["chain"] = {
+                ["prev"] = 1194,
+            },
+            ["narrative"] = "Pozzik will Indurium in verschiedene Teile seiner Wagen einbauen und braucht dafür eine Menge Roherz. Die Gnome haben längst ihre eigene Quelle, also muss sein Team nachziehen. Das Erz findest du in der Ausgrabungsstätte Uldaman im Ödland.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Erz aus Uldaman.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1194] = {
+            ["chain"] = {
+                ["prev"] = 1190,
+            },
+            ["narrative"] = "Die Pläne beschreiben, wie man Indurium veredelt, und betonen, wie gut es Hitze widersteht. Sie verraten auch, dass das Erz aus Uldaman stammt. Bring Pozzik die Induriumerzprobe, damit er davon erfährt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das Geheimnis der Gnome.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1394] = {
+            ["chain"] = {
+                ["prev"] = 6628,
+            },
+            ["narrative"] = "Glaube, Ausdauer, Kraft und Wissen: Du hast gezeigt, dass Geist, Körper und Verstand bei dir im Gleichgewicht sind. Parqual Fintallas schickt dich zurück zu Dorn Plainstalker in Tausend Nadeln, der deine Fortschritte würdigen will.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zurück an den Anfang deiner Prüfungen.",
+            ["zone"] = "Tausend Nadeln",
         },
         [1483] = {
             ["chain"] = {
@@ -556,6 +1020,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Koch, der sich nach etwas Frischem sehnt.",
             ["zone"] = "Tal der Prüfungen",
         },
+        [4542] = {
+            ["chain"] = {
+                ["next"] = 4841,
+            },
+            ["narrative"] = "Die Angriffe der Zentauren werden heftiger, und am Freiwindposten muss man davon erfahren. Kriegerheld Moonhorn gibt dir eine dringende Nachricht für Klippenbehüter Longhorn mit. Halte dich unterwegs von den Grimmtotem fern, deren Verhalten ebenfalls Misstrauen weckt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine dringende Warnung für den Freiwindposten.",
+            ["zone"] = "Tausend Nadeln",
+        },
         [4641] = {
             ["chain"] = {
                 ["next"] = 788,
@@ -565,6 +1039,66 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein erster Schritt in den Dienst der Horde.",
             ["zone"] = "Tal der Prüfungen",
+        },
+        [4767] = {
+            ["narrative"] = "Die Windreitermeister brauchen mehr Flügeldrachen, als sich abrichten lassen. Elu will deshalb Eier aus dem Steilhang holen lassen. Sei vorsichtig: Die ausgewachsenen Flügeldrachen verteidigen ihre Nester erbittert.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eier für die Windreiter.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [4770] = {
+            ["narrative"] = "Pao'ka Swiftmountain wollte im Steilhang die Flügeldrachen erforschen, kam einem Nest zu nahe und musste fliehen. Seit Tagen versteckt sich der junge Forscher nun und findet nicht mehr hinaus. Bring ihn sicher zu Motega Firemane am Weißgipfelposten, der von dem Ausflug nichts weiß.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verirrter Forscher im Steilhang.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [4821] = {
+            ["narrative"] = "Gerüchten zufolge liegt in einer Schlangenhöhle in Tausend Nadeln ein seltsames Ei, das die Schlangen bewachen, als wäre es ihr eigenes. Bisher ist niemand nah genug herangekommen, um es genauer anzusehen. Hagar Lightninghoof am Freiwindposten will es untersuchen, und du sollst es finden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein rätselhaftes Ei in einer Schlangenhöhle.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [4841] = {
+            ["chain"] = {
+                ["next"] = 5064,
+                ["prev"] = 4542,
+            },
+            ["narrative"] = "Klippenbehüter Longhorn sinnt auf Rache an den Zentauren der Galak. Ihr Lager liegt nördlich vom Freiwindposten, und dort sollen sie den Zorn der Tauren zu spüren bekommen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Vergeltung an den Galak.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [4865] = {
+            ["chain"] = {
+                ["next"] = 5062,
+                ["prev"] = 4821,
+            },
+            ["narrative"] = "Hagar Lightninghoof hätte es nie geglaubt, hätte er es nicht mit eigenen Augen gesehen: Die Rache ist nach Tausend Nadeln gekommen. Es muss schnell gehandelt werden. Motega Firemane am Weißgipfelposten, nordwestlich die Straße entlang, wird wissen, was zu tun ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine beunruhigende Beobachtung.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [4881] = {
+            ["chain"] = {
+                ["next"] = 4966,
+            },
+            ["narrative"] = "Eine Nachricht, die dir in die Hände gefallen ist, enthüllt einen Mordplan: Kanati Greycloud soll getötet und sein Jagdlager samt allen, die ihm folgen, ausgelöscht werden. Der Taure hat sein Lager kühn in Tausend Nadeln aufgeschlagen. Warne ihn, bevor es zu spät ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Mordkomplott gegen einen Jäger.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [4904] = {
+            ["narrative"] = "Arnak Grimmtotem wollte Lakota Windsong heiraten. Als sie ablehnte, entführte er sie und tötete ihren Bruder, der ihn aufhalten wollte. Nun sitzt sie auf dem Düsterwolkengipfel fest und will zurück zu Thalia Amberhide am Freiwindposten, die sich bestimmt große Sorgen macht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Gefangene will nach Hause.",
+            ["zone"] = "Tausend Nadeln",
         },
         [4921] = {
             ["narrative"] = "In einer Schlacht wurde Mankrik von seiner Frau getrennt, bevor er verwundet wurde. Ein Druide hat ihn gerettet, doch von ihr fehlt jede Spur. Er bittet dich, nach einem Zeichen von ihr zu suchen.",
@@ -589,6 +1123,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Zutaten für ein Gift gegen die Menschen.",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [4966] = {
+            ["chain"] = {
+                ["prev"] = 4881,
+            },
+            ["narrative"] = "Kanati Greycloud weiß nun von dem Mordplan und fürchtet, dass mehr Zentauren daran beteiligt sind, als er zuerst dachte. Er will sich ihnen stellen und bittet dich, an seiner Seite zu kämpfen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Jäger braucht Rückendeckung.",
+            ["zone"] = "Tausend Nadeln",
         },
         [498] = {
             ["chain"] = {
@@ -722,6 +1266,26 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Was Gol'dir in Gefangenschaft erfahren hat.",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
+        [5062] = {
+            ["chain"] = {
+                ["prev"] = 4865,
+            },
+            ["narrative"] = "Motega Firemane bringt ernste Kunde über Arikara: Wer das heilige Feuer des Lebens entzündet, ruft sie herbei. Dafür braucht es ein Pulver aus der seltenen Brandpulveragave, die nur in Tausend Nadeln wächst, im Nordosten an einem kochenden Tümpel. Sammle die Pflanzen und bring sie Magatha Grimmtotem auf der Anhöhe der Ältesten in Thunder Bluff, die daraus das Pulver zaubern kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein heiliges Feuer muss entzündet werden.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [5064] = {
+            ["chain"] = {
+                ["prev"] = 4841,
+            },
+            ["narrative"] = "Drei geheimnisvolle Fremde haben sich mit den Grimmtotem getroffen, und Klippenbehüter Longhorn will wissen, was dahintersteckt. Ihre Nachrichten liegen in drei Truhen auf dem Düsterwolkengipfel. Hol sie, damit Licht in diese geheimen Treffen kommt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Geheime Treffen der Grimmtotem.",
+            ["zone"] = "Tausend Nadeln",
+        },
         [507] = {
             ["chain"] = {
                 ["next"] = 508,
@@ -742,6 +1306,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Anhänger für den Kriegshäuptling.",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [5088] = {
+            ["chain"] = {
+                ["prev"] = 5062,
+            },
+            ["narrative"] = "Magatha Grimmtotem hat aus der Agave das Brandpulver gewirkt und fürchtet, dass Arikara Cairne Bloodhoof nachstellt, erzürnt darüber, wie sehr sich die Überlieferungen der Tauren verändert haben. Wirf das Pulver auf das heilige Feuer des Lebens auf der einsamen Felsnadel am Düsterwolkengipfel, wo die Toten ruhen, und stell dich der Schlange.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Schlange, die Rache sucht.",
+            ["zone"] = "Tausend Nadeln",
         },
         [509] = {
             ["chain"] = {
@@ -764,6 +1338,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Gemisch für den Meister in Undercity.",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
+        [5147] = {
+            ["narrative"] = "Am Freiwindposten hängt ein Steckbrief: Arnak Grimmtotem wird wegen Mordes und Entführung gesucht. Er treibt sich beim Düsterwolkengipfel herum. Wer ihn zur Rechenschaft zieht, soll Klippenbehüter Longhorn einen Beweis bringen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Mörder auf dem Steckbrief.",
+            ["zone"] = "Tausend Nadeln",
+        },
         [515] = {
             ["chain"] = {
                 ["next"] = 517,
@@ -774,6 +1355,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Was die Mixtur noch braucht.",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [5151] = {
+            ["narrative"] = "Zentauren haben die Karawane von Wizlo Bearingshiner überfallen, und er ist der einzige Überlebende. Sein bestes Gerät hängt nun am Hals eines seltenen, mächtigen Panthers, der beim Wrack gleich nördlich von ihm im Käfig sitzt. Wizlo gibt dir den Schlüssel zum Käfig und will sein Dingsda zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Panther mit wertvollem Halsschmuck.",
+            ["zone"] = "Tausend Nadeln",
         },
         [517] = {
             ["chain"] = {
@@ -892,6 +1480,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Spuren eines verschleppten Gefangenen.",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [5361] = {
+            ["narrative"] = "Seit etwa einem Jahr hat Klippenbehüter Longhorn seinem Bruder Nataka Longhorn nicht mehr geschrieben, und inzwischen verhalten sich die Zentauren auffällig. Nataka ist am Geistwandlerposten in Desolace stationiert und soll davon erfahren. Bring ihm den Bericht seines Bruders.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Brief unter Brüdern.",
+            ["zone"] = "Tausend Nadeln",
         },
         [539] = {
             ["chain"] = {
@@ -1029,6 +1624,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Vier Gesuchte, die sich verstecken.",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [5762] = {
+            ["narrative"] = "Eine Kiste für Hemet Nesingwary hat Wochen gebraucht, um anzukommen, und inzwischen ist der Jäger ins Schlingendorntal weitergezogen. Kravel Koalbeard will es sich mit diesem reichen Kunden nicht verderben und bittet dich, die Lieferung in sein neues Jagdlager zu bringen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine verspätete Lieferung für einen Großwildjäger.",
+            ["zone"] = "Tausend Nadeln",
         },
         [5843] = {
             ["narrative"] = "Ein Geschenkgutschein erlaubt dir, einen kleinen Begleiter für deine Reisen abzuholen. Gib ihn bei Magga ab, um das Geschenk der Sammleredition zu erhalten.",
@@ -1189,6 +1791,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Gruß aus Orgrimmar.",
             ["zone"] = "Brachland",
         },
+        [639] = {
+            ["chain"] = {
+                ["next"] = 640,
+                ["prev"] = 638,
+            },
+            ["narrative"] = "Zengu erzählt von Trollbane, dem alten Feind der Trolle, der mit dem Schwert Trol'kalar in die Schlacht ritt. Heute sind seine Erben geschwächt, und Stromgarde liegt in Trümmern. Das Schwert ist durch Siegelzeichen geschützt, die unter den Überlebenden aufgeteilt wurden. Das Siegelzeichen von Strom hat das Syndikat an sich gebracht, und einer seiner Männer in Stromgarde soll es bei sich tragen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Schwert, das einst Trolle erschlug.",
+            ["zone"] = "Arathihochland",
+        },
         [6393] = {
             ["narrative"] = "Im Auftrag der Herren des Wassers führt Tsunaman Krieg gegen die Feuerelementare im verbrannten Tal. Bring ihm die Pyrophore, die sie zurücklassen. Das bringt ihm die Gunst seiner Herren und dir eine Belohnung.",
             ["review"] = "checked",
@@ -1206,6 +1819,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein vergessenes Werkzeug in einer dunklen Höhle.",
             ["zone"] = "Tal der Prüfungen",
         },
+        [640] = {
+            ["chain"] = {
+                ["prev"] = 639,
+            },
+            ["narrative"] = "Ein weiteres Siegelzeichen hat Galen, der Sohn von Thoras Trollbane, in elf Stücke geteilt und unter den Verteidigern von Stromgarde verstreut. Zengu schickt dich, die Bruchstücke einzusammeln und zu Tor'gan zu bringen. Der Trollschamane kann sie wieder zu einem Ganzen zusammenfügen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Elf Bruchstücke, verteilt auf die Verteidiger von Stromgarde.",
+            ["zone"] = "Arathihochland",
+        },
         [6401] = {
             ["chain"] = {
                 ["prev"] = 6523,
@@ -1216,12 +1839,55 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Nachricht, auf die jemand wartet.",
             ["zone"] = "Steinkrallengebirge",
         },
+        [641] = {
+            ["chain"] = {
+                ["next"] = 643,
+                ["prev"] = 640,
+            },
+            ["narrative"] = "Tor'gan hat die Bruchstücke wieder zum Siegelzeichen des Thoradin zusammengefügt. Nun soll es zu Zengu, der die Suche nach Trol'kalar leitet und weiß, was als Nächstes zu tun ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Siegelzeichen, wieder ganz.",
+            ["zone"] = "Arathihochland",
+        },
+        [642] = {
+            ["chain"] = {
+                ["next"] = 651,
+            },
+            ["narrative"] = "Eine Stimme spricht durch die Splitter von Myzrael. Sie nennt sich Myzrael, eine Prinzessin der Erde, und sagt, Riesen hielten sie tief unter dem Arathihochland gefangen. Die Kristalle sind ihr einziger Weg zur Oberfläche. In der Schlucht der Trockenstoppel im Osten haben die Kobolde, Verbündete der Riesen, ähnliche Splitter. Myzrael bittet dich, den Kobolden Körner abzunehmen und damit die Splitter dort zu stärken.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Stimme spricht aus dem Kristall.",
+            ["zone"] = "Arathihochland",
+        },
         [6421] = {
             ["narrative"] = "Kobolde bauen in einer Höhle der Steinschlagklamm eilig einen seltsamen Kristall ab. Mor'rogal ist beunruhigt und will wissen, was sie dort finden. Erkunde die Tiefen der Höhle und bring ihm Proben.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Was graben die Kobolde aus?",
             ["zone"] = "Steinkrallengebirge",
+        },
+        [643] = {
+            ["chain"] = {
+                ["next"] = 644,
+                ["prev"] = 641,
+            },
+            ["narrative"] = "Der Prinz von Stromgarde hat ein weiteres Siegelzeichen dem Anführer seiner Reiterei anvertraut, der mit seinen Leuten durch das Hochland streift. Zengu will das Siegelzeichen von Arathor haben und schickt dich los, den Anführer der Reiter aufzuspüren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Anführer der Reiterei trägt ein Siegelzeichen bei sich.",
+            ["zone"] = "Arathihochland",
+        },
+        [644] = {
+            ["chain"] = {
+                ["next"] = 645,
+                ["prev"] = 643,
+            },
+            ["narrative"] = "Das letzte Siegelzeichen, das Siegelzeichen von Trollbane, trägt Prinz Galen Trollbane selbst. Zengu schickt dich in den bewachten Teil von Stromgarde. Der Prinz ist von seinen Getreuen umgeben und selbst ein erfahrener Krieger.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das letzte Siegelzeichen trägt der Prinz.",
+            ["zone"] = "Arathihochland",
         },
         [6441] = {
             ["narrative"] = "In Ratchet sind Satyrhörner gefragt, und Pixel wittert ein Geschäft. Mit den Satyrn selbst kann sie es nicht aufnehmen, also zahlt sie dir etwas, wenn du die Hörner aus ihren Lagern in Ashenvale holst.",
@@ -1236,6 +1902,27 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Naga am Zoramstrand.",
             ["zone"] = "Ashenvale",
+        },
+        [645] = {
+            ["chain"] = {
+                ["next"] = 646,
+                ["prev"] = 644,
+            },
+            ["narrative"] = "Die vier Siegelzeichen haben sich zu einem einzigen verbunden. Zengu ist sicher, dass es die Schutzzauber auf Trollbanes Grabmal brechen kann. Seine Überreste ruhen im Sanktum hinter der Kapelle von Stromgarde, und von dort sollst du Trol'kalar holen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Siegelzeichen sind vereint.",
+            ["zone"] = "Arathihochland",
+        },
+        [646] = {
+            ["chain"] = {
+                ["prev"] = 645,
+            },
+            ["narrative"] = "Trol'kalar, der Trollschlächter, liegt in deinen Händen. Zengu hat lange auf diese Klinge hingearbeitet. Bring sie zu ihm nach Hammerfall.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das Schwert muss nach Hammerfall.",
+            ["zone"] = "Arathihochland",
         },
         [6461] = {
             ["narrative"] = "Nachts überfallen Spinnen die Lager von Malaka'jin und stehlen die Beute der Jäger. Xen'Zilla will die Kluftmoosspinnen zurückdrängen, damit die Trolle, die von diesem Land leben, ihre Nahrung behalten.",
@@ -1281,6 +1968,27 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Eine Anleitung im Wind.",
             ["zone"] = "Ashenvale",
+        },
+        [651] = {
+            ["chain"] = {
+                ["next"] = 652,
+                ["prev"] = 642,
+            },
+            ["narrative"] = "Myzrael erzählt von Steinen der Bindung, die sie unter der Erde festhalten. Der stärkste lässt sich nur mit Schlüsseln öffnen, die an den anderen liegen: am Stein der westlichen Bindung, am Stein der östlichen Bindung und am Stein der äußeren Bindung. Dort wachen Hüter, doch mit List oder Glück kommst du an ihnen vorbei.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Drei Schlüssel von drei Steinen.",
+            ["zone"] = "Arathihochland",
+        },
+        [652] = {
+            ["chain"] = {
+                ["prev"] = 651,
+            },
+            ["narrative"] = "Ein Schloss hält Myzrael noch fest: der Hauptstein inmitten eines Steinkreises. Den Schlüssel dazu, die Rute der Ordnung, trägt Fozruk, einer ihrer Wächter. Myzrael bittet dich, ihm die Rute abzunehmen und sie am Hauptstein einzusetzen, und verspricht dir großen Dank.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein letztes Schloss und ein Wächter mit dem Schlüssel.",
+            ["zone"] = "Arathihochland",
         },
         [6523] = {
             ["chain"] = {
@@ -1357,6 +2065,26 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Rache für ein zerstörtes Dorf.",
             ["zone"] = "Steinkrallengebirge",
         },
+        [655] = {
+            ["chain"] = {
+                ["next"] = 672,
+            },
+            ["narrative"] = "Gor'mul hängt in seinen Erinnerungen fest: an die Jahre der Hoffnungslosigkeit in Gefangenschaft und an den Tag, an dem Kriegshäuptling Doomhammer von hinten niedergestreckt wurde. Seitdem hat er allen Mut verloren. Vielleicht weiß Tor'gan in Hammerfall, wie man dem alten Krieger helfen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein alter Krieger ohne Hoffnung.",
+            ["zone"] = "Arathihochland",
+        },
+        [656] = {
+            ["chain"] = {
+                ["prev"] = 692,
+            },
+            ["narrative"] = "Theldurin der Verirrte warnt dich: Myzrael darf nicht zu Kräften kommen, sonst wendet sie sich gegen jene, die sie gefangen hielten. Ruf sie bei den Splittern herbei, an denen du zuerst mit ihr gesprochen hast, und besiege sie. Leg danach ihre Fesseln an die Splitter, damit ihr Gefängnis wieder hält.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Myzrael darf nicht stärker werden.",
+            ["zone"] = "Arathihochland",
+        },
         [6571] = {
             ["narrative"] = "Dem Holzfällerlager fehlen Sägeblätter und Äxte, die Furbolgs haben die Seile gestohlen, und die Satyrn haben das Öl für ihre Rituale abgefangen. Locke Okarr braucht all diesen Nachschub, damit die Arbeit weitergehen kann.",
             ["review"] = "checked",
@@ -1371,6 +2099,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Tausch: Waffe gegen Sägeblätter.",
             ["zone"] = "Ashenvale",
         },
+        [662] = {
+            ["chain"] = {
+                ["prev"] = 663,
+            },
+            ["narrative"] = "Zwei Schiffe sind am Riff gesunken, als die Flut ohne Vorwarnung wich. Bevor die Crew weiterzieht, will Erster Maat Nilzlix die Seekarten und Logbücher aus den Wracks zurückhaben, damit sie niemandem in die Hände fallen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Seekarten und Logbücher am Meeresgrund.",
+            ["zone"] = "Arathihochland",
+        },
         [6621] = {
             ["chain"] = {
                 ["prev"] = 216,
@@ -1380,6 +2118,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Banner als Herausforderung.",
             ["zone"] = "Ashenvale",
+        },
+        [6627] = {
+            ["chain"] = {
+                ["next"] = 1159,
+                ["prev"] = 1154,
+            },
+            ["narrative"] = "Du hast Braug Dimspirit das Buch gebracht, und nun stellt er dir seine Frage. Er lässt dir Zeit: Es kommt nicht auf Schnelligkeit an, sondern darauf, dass du verstanden hast, was du gelesen hast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Frage ohne Zeitdruck.",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [6628] = {
+            ["chain"] = {
+                ["next"] = 1394,
+                ["prev"] = 1160,
+            },
+            ["narrative"] = "Deine Beharrlichkeit hat Parqual Fintallas überzeugt, und du darfst dich weiter als Schüler der Lehre beweisen. Nun stellt er dir seine Frage und lässt dir alle Zeit, die du zum Nachdenken brauchst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Noch eine Frage, viel Bedenkzeit.",
+            ["zone"] = "Tausend Nadeln",
         },
         [6629] = {
             ["chain"] = {
@@ -1391,12 +2151,139 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Anführer des Überfalls.",
             ["zone"] = "Steinkrallengebirge",
         },
+        [663] = {
+            ["narrative"] = "Eigentlich sollte die Crew nur ein paar Stunden in der Faldirbucht bleiben. Doch zwei Schiffe der Flotte sind gesunken, und Lolo der Ausguck rät dir, mit Shakes O'Breen zu sprechen, wenn du länger bleiben willst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zwei Schiffe fehlen in der Bucht.",
+            ["zone"] = "Arathihochland",
+        },
+        [664] = {
+            ["narrative"] = "Kapitän Steelgut trauert um sein Schiff, das trotz aller Mühe der Crew gesunken ist. Er selbst kam gerettet an Land zu sich, doch die Naga töteten die übrigen Überlebenden. Nun will er Rache an den Säbelflossen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Kapitän ohne Schiff will Rache.",
+            ["zone"] = "Arathihochland",
+        },
         [6641] = {
             ["narrative"] = "Vorsha die Peitscherin hat den Zoram'gar-Außenposten immer wieder ohne Anlass angegriffen. Muglash glaubt, dass sie sich zeigt, wenn die Kohlenpfanne erlischt, die die Naga ihr zu Ehren brennen lassen. Gegen die Hydra wirst du starke Verbündete brauchen.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Feuer, das eine Hydra lockt.",
             ["zone"] = "Ashenvale",
+        },
+        [665] = {
+            ["chain"] = {
+                ["next"] = 666,
+            },
+            ["narrative"] = "Im dunklen Wasser der Bucht liegt ein elfischer Schatz, doch die Edelsteine sind ohne Hilfe kaum zu finden. Eine Spezialbrille könnte helfen, muss aber erst mit der Energie eines verzauberten Steins in einer Höhle oben am Hang aufgeladen werden. Professor Phizzlethorpe bittet dich, ihn dorthin und zurück zu begleiten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Brille, die erst geladen werden muss.",
+            ["zone"] = "Arathihochland",
+        },
+        [666] = {
+            ["chain"] = {
+                ["next"] = 668,
+                ["prev"] = 665,
+            },
+            ["narrative"] = "Der Schatz lag so lange unter Wasser, dass die Edelsteine in Stein eingeschlossen sind. Mit der aufgeladenen Brille kannst du sie aufspüren. Doktor Draxlegauge will, dass du die Elfen-Edelsteine sammelst und die Brille danach zurückbringst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Mit der Brille auf Schatzsuche.",
+            ["zone"] = "Arathihochland",
+        },
+        [667] = {
+            ["chain"] = {
+                ["prev"] = 670,
+            },
+            ["narrative"] = "Die Naga der Säbelflossen sammeln sich zum Angriff, und Shakes O'Breen weiß, dass sie nicht ruhen, bis er tot ist. Ohne sein Wissen über die See findet seine Crew nicht nach Booty Bay zurück. Er bittet dich, an seiner Seite zu bleiben und die Kanone gegen die Angreifer aus dem Wasser zu bedienen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Naga kommen aus dem Wasser.",
+            ["zone"] = "Arathihochland",
+        },
+        [668] = {
+            ["chain"] = {
+                ["next"] = 669,
+                ["prev"] = 666,
+            },
+            ["narrative"] = "Die Edelsteine gehören zu dem Schatz, den Shakes O'Breen sucht. Doktor Draxlegauge will sie so schnell wie möglich los sein, denn wer Piratenbeute zu lange behält, lebt gefährlich. Bring sie dem Kapitän.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Piratenbeute behält man besser nicht.",
+            ["zone"] = "Arathihochland",
+        },
+        [669] = {
+            ["chain"] = {
+                ["next"] = 670,
+                ["prev"] = 668,
+            },
+            ["narrative"] = "Die Ebbe und die Wesen, die die Crew aufgeschreckt hat, halten die Schiffe in der Bucht fest. Shakes O'Breen will, dass Flottenmeister Seehorn in Booty Bay sofort vom Fund erfährt, und gibt dir einen Edelstein als Beweis mit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Beweisstück für Booty Bay.",
+            ["zone"] = "Arathihochland",
+        },
+        [670] = {
+            ["chain"] = {
+                ["prev"] = 669,
+            },
+            ["narrative"] = "Die Flotte von Flottenmeister Seehorn sitzt in Booty Bay fest, bis sie neu ausgerüstet ist, doch Ärger braut sich zusammen. Der Flottenmeister braucht jemanden, der einen streng geheimen Brief zu Shakes O'Breen an die Küste im Arathihochland bringt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein geheimer Brief für Shakes O'Breen.",
+            ["zone"] = "Arathihochland",
+        },
+        [671] = {
+            ["narrative"] = "Tor'gan hat Spuren dämonischer Beschwörungen gespürt, die ihn bis zum Northfold-Anwesen im Westen führten. Dort fand er ein verbrauchtes Blutsteinamulett, wie es Beschwörern hilft. Er will weitere untersuchen, wagt sich aber nicht dorthin zurück. Deshalb bittet er dich, ihm Amulette zu bringen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Blutstein und dämonische Spuren.",
+            ["zone"] = "Arathihochland",
+        },
+        [672] = {
+            ["chain"] = {
+                ["next"] = 674,
+                ["prev"] = 655,
+            },
+            ["narrative"] = "Geschichten aus Orgrimmar haben Gor'mul nicht aufgerichtet. Tor'gan hofft, dass eine Probe der Schamanenmagie, wie sie auch Kriegshäuptling Thrall beherrscht, ihm neuen Mut gibt. Für ein kleines Amulett, das dem Veteranen die Stärke der Raptoren leihen soll, braucht er Augen von Hochlandschreitern und Hochlandhauern.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Raptorenaugen für ein Amulett mit Kraft.",
+            ["zone"] = "Arathihochland",
+        },
+        [673] = {
+            ["chain"] = {
+                ["prev"] = 671,
+            },
+            ["narrative"] = "Tor'gan ist sicher, dass ein mächtiger Hexenmeister in den Mauern von Stromgarde lebt und mit einem magischen Relikt Dämonen in Scharen herbeiruft. Dieser Quelle der Macht will er ein Ende setzen. Bring ihm den Gegenstand, den der Hexenmeister Marez Cowl bei sich trägt, damit er ihn zerstören kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Hexenmeister in Stromgarde ruft Dämonen.",
+            ["zone"] = "Arathihochland",
+        },
+        [674] = {
+            ["chain"] = {
+                ["next"] = 675,
+                ["prev"] = 672,
+            },
+            ["narrative"] = "Das Amulett ist fertig, erfüllt von der Kraft der Raptoren. Tor'gan bittet dich, es Gor'mul zu bringen, und hofft, dass es den Krieger in ihm wieder weckt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Amulett für Gor'mul.",
+            ["zone"] = "Arathihochland",
+        },
+        [675] = {
+            ["chain"] = {
+                ["next"] = 701,
+                ["prev"] = 674,
+            },
+            ["narrative"] = "Gor'mul erzählt dir, warum ihn nichts trösten kann: Er durfte nicht an Doomhammers Seite sterben. Tor'gan sollte hören, was den Veteranen bedrückt, damit er versteht, warum sein Versuch nicht gefruchtet hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Veteran schüttet dir sein Herz aus.",
+            ["zone"] = "Arathihochland",
         },
         [676] = {
             ["chain"] = {
@@ -1408,12 +2295,97 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Erst die Oger, dann Hammerfall.",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
+        [677] = {
+            ["chain"] = {
+                ["next"] = 678,
+                ["prev"] = 676,
+            },
+            ["narrative"] = "Drum Fel glaubt, dass sich die Trolle der Witherbark und die Oger der Felsfäuste gegen Hammerfall verbündet haben. Er will beide bekämpfen und beginnt mit den Lagern der Trolle südlich des Außenpostens. Du sollst sie hart treffen, bevor du zurückkehrst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Angriff auf die Trolllager beginnt.",
+            ["zone"] = "Arathihochland",
+        },
+        [678] = {
+            ["chain"] = {
+                ["next"] = 679,
+                ["prev"] = 677,
+            },
+            ["narrative"] = "Nun wendet sich Drum Fel den Ogern der Felsfäuste zu. Ihre Schläger und Magier sind härtere Gegner als die Trolle, und er will sehen, ob du ihnen gewachsen bist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Härtere Gegner warten bei den Ogern.",
+            ["zone"] = "Arathihochland",
+        },
+        [679] = {
+            ["chain"] = {
+                ["prev"] = 678,
+            },
+            ["narrative"] = "Drum Fel sieht die Felsfäuste fast gebrochen. Ihre Anführer haben sich in den Ruinen von Stromgarde festgesetzt und wollen die Orcs von Hammerfall aus dem Hochland vertreiben. Er will, dass du die Lords der Oger und die Schamanen in ihren Diensten aufspürst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Anführer der Oger sitzen in Stromgarde.",
+            ["zone"] = "Arathihochland",
+        },
+        [680] = {
+            ["chain"] = {
+                ["prev"] = 678,
+            },
+            ["narrative"] = "Korin Fel glaubt, dass hinter den Angriffen auf Hammerfall Or'Kalar steckt, ein Oger, der ihrem Mann eine alte Niederlage nicht verzeiht. Ihre Visionen zeigen ihr eine Falle für Drum Fel, deshalb verschweigt sie ihm die Spuren des Ogers. Sie bittet dich, Or'Kalar zu töten, bevor ihr Mann unbedacht losstürmt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Frau verschweigt ihrem Mann eine Gefahr.",
+            ["zone"] = "Arathihochland",
+        },
+        [687] = {
+            ["chain"] = {
+                ["next"] = 692,
+                ["prev"] = 653,
+            },
+            ["narrative"] = "Zaruk erzählt dir von einem früheren Ordensbruder: Theldurin der Verirrte verlor den Verstand und floh mit der Schriftrolle, mit der man Myzrael beschwören kann. Gerüchten zufolge versteckt er sich im Ödland und redet wirres Zeug. Um die Herrin zurückzuholen, sollst du ihn finden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verwirrter Flüchtling mit einer gestohlenen Schriftrolle.",
+            ["zone"] = "Arathihochland",
+        },
+        [688] = {
+            ["chain"] = {
+                ["next"] = 687,
+                ["prev"] = 652,
+            },
+            ["narrative"] = "Myzrael genießt ihre neue Freiheit, doch sie braucht Zeit, um im Verborgenen Kraft zu sammeln, bevor sie sich den Riesen stellen kann. Wenn sie bereit ist, sollst du sie an die Oberfläche rufen. Wie das geht, weiß Zaruk in Hammerfall.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Myzrael braucht Zeit, und Zaruk kennt den Weg.",
+            ["zone"] = "Arathihochland",
+        },
         [6922] = {
             ["narrative"] = "Der besiegte Baron Aquanis hinterlässt eine Kugel, die ihm offenbar seine Kraft gegeben hat. Ihr Wasser wirkt faulig, und ihre Hülle widersteht jeder Gewalt. Je'neu Sancrea kann dir vielleicht erklären, was du da gefunden hast.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine seltsame Kugel aus der Tiefe.",
             ["zone"] = "Ashenvale",
+        },
+        [701] = {
+            ["chain"] = {
+                ["next"] = 702,
+                ["prev"] = 675,
+            },
+            ["narrative"] = "Tor'gan gibt nicht auf. Er will einen Gegenstand fertigen, der Gor'mul die Arglist des Raptors verleiht, damit der Veteran seine neue Kraft spürt und den Krieger in sich wiederfindet. Dafür braucht er Herzen von Hochlandfleischpirschern.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Raptorherzen für einen neuen Versuch.",
+            ["zone"] = "Arathihochland",
+        },
+        [702] = {
+            ["chain"] = {
+                ["prev"] = 701,
+            },
+            ["narrative"] = "Tor'gan hat die Kraft der Raptorherzen in eine Kugel gebannt. Sie soll Gor'mul Stärke und Verstand des Raptors schenken. Bring sie ihm, und vielleicht ist er danach bereit zu hören, wie sich die Horde verändert hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Kugel voller Raptorgeist für Gor'mul.",
+            ["zone"] = "Arathihochland",
         },
         [784] = {
             ["chain"] = {
@@ -1803,6 +2775,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Die Waffen der Zwerge gegen sie selbst.",
             ["zone"] = "Brachland",
+        },
+        [847] = {
+            ["chain"] = {
+                ["prev"] = 702,
+            },
+            ["narrative"] = "Die Macht des Schamanen hat Gor'mul beeindruckt, und er ist bereit, Tor'gan vorerst anzuhören. Überbringe dem Schamanen diese Antwort.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Veteran ist bereit zuzuhören.",
+            ["zone"] = "Arathihochland",
         },
         [848] = {
             ["narrative"] = "Das Wasser der Oasen verändert alles, was es nährt. Apotheker Helbrim sucht die Sporen der Pilze, die dort wachsen, denn die Apotheker erforschen, was das Land hergibt.",
