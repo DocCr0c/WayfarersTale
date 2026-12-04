@@ -17,5 +17,16 @@ return {
         { key = "swamp-of-sorrows", zone = 8 },   -- Swamp of Sorrows, around Stonard
         { key = "tanaris", zone = 440 },          -- Tanaris, around Gadgetzan
         { key = "feralas", zone = 357 },          -- Feralas, around Camp Mojache
+        { key = "the-hinterlands", zone = 47 }, -- The Hinterlands, around Revantusk Village
+        { key = "searing-gorge", zone = 51 }, -- Searing Gorge, around Thorium Point
+        { key = "azshara", zone = 16 }, -- Azshara, around Valormok
+        { key = "felwood", zone = 361 }, -- Felwood, around Bloodvenom Post
+        { key = "ungoro-crater", zone = 490 }, -- Un'Goro Crater, around Marshal's Refuge
+        { key = "blasted-lands", zone = 4 }, -- Blasted Lands, around Nethergarde Keep
+        { key = "burning-steppes", zone = 46 }, -- Burning Steppes, around Flame Crest
+        { key = "western-plaguelands", zone = 28 }, -- Western Plaguelands, around the Bulwark
+        { key = "eastern-plaguelands", zone = 139 }, -- Eastern Plaguelands, around Light's Hope Chapel
+        { key = "winterspring", zone = 618 }, -- Winterspring, around Everlook
+        { key = "silithus", zone = 1377 }, -- Silithus, around Cenarion Hold
     },
 }
