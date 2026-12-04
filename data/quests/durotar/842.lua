@@ -5,7 +5,7 @@ return {
     source = "enUS: own text after QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text",
     text = {
         deDE = {
-            narrative = "Dein Schreiben ist unterzeichnet und muss nun weiter zum {zone:380}. Dort nimmt {npc:3338} die Neuankömmlinge in Empfang und entscheidet, wo sie gebraucht werden.",
+            narrative = "Dein Schreiben ist unterzeichnet und muss nun weiter nach {zone:380}. Dort nimmt {npc:3338} die Neuankömmlinge in Empfang und entscheidet, wo sie gebraucht werden.",
             teaser = "Nächster Halt: {zone:380}.",
             review = "checked",
             by = "DocCr0c",

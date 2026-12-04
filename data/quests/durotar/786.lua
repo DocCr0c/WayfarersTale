@@ -5,7 +5,7 @@ return {
     source = "enUS: own text after QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text",
     text = {
         deDE = {
-            narrative = "Die Kolkar-Zentauren planen Angriffe auf das {zone:363}, das {zone:367} und sogar auf {zone:1637}. {npc:3140} weiß, dass ihre Angriffspläne in ihrem Lager liegen. Vernichtest du die Pläne, bevor die Zentauren losschlagen, verlieren sie ihren Vorteil.",
+            narrative = "Die Kolkar-Zentauren planen Angriffe auf das {zone:363}, auf {zone:367} und sogar auf {zone:1637}. {npc:3140} weiß, dass ihre Angriffspläne in ihrem Lager liegen. Vernichtest du die Pläne, bevor die Zentauren losschlagen, verlieren sie ihren Vorteil.",
             teaser = "Pläne, die nie ausgeführt werden dürfen.",
             review = "checked",
             by = "DocCr0c",
