@@ -6,23 +6,27 @@
 --
 -- Source file (one per quest, data/quests/<area>/<questID>.lua):
 --   return {
---     id = 788, zone = "Valley of Trials", spoiler = 0,
+--     id = 788, zone = 363, spoiler = 0,              -- zone: AreaTable ID, name from {zone:363}
 --     chain = { prev = 4641, next = 789 },            -- optional
 --     source = "where the story comes from",
 --     text = {
---       deDE = { narrative = "{npc:3143} ...", teaser = "...", review = "checked" },
---       enUS = { narrative = "...", review = "draft" },
+--       deDE = { narrative = "{npc:3143} ...", teaser = "...", review = "checked", by = "Author" },
+--       enUS = { narrative = "...", review = "draft", by = "Author" },
 --     },
 --   }
 -- Names in texts are placeholders like {npc:3143}, {quest:788}, {item:4905},
--- {object:12}, {zone:363}; data/names/<locale>.lua maps them to names.
+-- {object:12}, {zone:363}; data/names/<locale>.lua maps them to names, on top of
+-- the official names imported from QuestieDB (data/generated/questiedb.lua).
+-- Without a chain in the source, the build takes previous/next from the import.
+-- "by" names the author or translator of a text. It never goes into the packs
+-- (nothing about authors is shown in the game); the build lists them in CREDITS.md.
 local Build = { log = io.stderr, out = io.stdout }
 
 Build.LOCALES = { "deDE", "enUS", "esES" }
 Build.MAX_WORDS = 100
 Build.MAX_TEASER_WORDS = 30
 local TOP_KEYS = { id = true, zone = true, spoiler = true, chain = true, source = true, text = true }
-local TEXT_KEYS = { narrative = true, teaser = true, review = true }
+local TEXT_KEYS = { narrative = true, teaser = true, review = true, by = true }
 local PLACEHOLDER = "{(%a+):([%w_]+)}"
 local KINDS = { npc = true, quest = true, item = true, object = true, zone = true }
 
@@ -69,6 +73,20 @@ local function listFiles(dir)
     return files
 end
 
+-- German stories address the player with "du". Returns formal words found in
+-- a text (placeholders are skipped, so official names like "Euer Platz" pass).
+local FORMAL = { Euch = true, Euer = true, Eure = true, Euren = true, Eurem = true, Eurer = true, Eures = true,
+    Ihnen = true, Ihr = true, Ihre = true, Ihren = true, Ihrem = true, Ihrer = true, Ihres = true, Sie = true }
+function Build.FormalWords(text)
+    local found = {}
+    text = text:gsub(PLACEHOLDER, "x")
+    for before, word in text:gmatch("(%S*)%s+(%a+)") do
+        -- Capitalized at a sentence start is ordinary German ("Sie" = they).
+        if FORMAL[word] and not before:find("[%.!%?:]$") then found[#found + 1] = word end
+    end
+    return found
+end
+
 -- Replaces placeholders; returns the text and a list of missing keys.
 function Build.Resolve(text, names, used)
     local missing = {}
@@ -112,6 +130,10 @@ function Build.Check(record, path, names, validate)
             local reason = validate(quest)
             if reason then add("%s: %s", locale, reason) end
             if entry.review == nil then add("%s: review missing", locale) end
+            if type(entry.by) ~= "string" or entry.by == "" then add("%s: by (author) missing", locale) end
+            if type(record.zone) == "number" and not (names[locale] or {})["zone:" .. record.zone] then
+                add("%s: zone has no name zone:%d", locale, record.zone)
+            end
             for _, field in ipairs({ "narrative", "teaser" }) do
                 if type(entry[field]) == "string" then
                     local limit = field == "narrative" and Build.MAX_WORDS or Build.MAX_TEASER_WORDS
@@ -121,6 +143,11 @@ function Build.Check(record, path, names, validate)
                     end
                     for _, key in ipairs(missing) do add("%s: %s has unresolved name %s", locale, field, key) end
                     if text:find("[{}]") then add("%s: %s has a stray brace", locale, field) end
+                    if locale == "deDE" then
+                        for _, word in ipairs(Build.FormalWords(entry[field])) do
+                            add("deDE: %s uses formal %q, write \"du\"", field, word)
+                        end
+                    end
                 end
             end
         end
@@ -148,19 +175,27 @@ function Build.Run(root, dataDir)
     dataDir = dataDir or root .. "data/"
     local validate = loadValidator(root)
     local problems, names, packs = {}, {}, {}
+    -- Imported facts (tools/import_questiedb.lua); hand-written names win over imported ones.
+    local imported = loadTable(dataDir .. "generated/questiedb.lua") or { quests = {}, names = {} }
     for _, locale in ipairs(Build.LOCALES) do
         local path = dataDir .. "names/" .. locale .. ".lua"
         local list, err = loadTable(path)
         if not list and io.open(path) then problems[#problems + 1] = path .. ": " .. err end
-        names[locale] = list or {}
+        names[locale] = {}
+        for key, name in pairs(imported.names[locale] or {}) do names[locale][key] = name end
+        for key, name in pairs(list or {}) do names[locale][key] = name end
     end
-    local seen = {}
+    local seen, credits = {}, {}
     for _, path in ipairs(listFiles(dataDir .. "quests")) do
         local short = path:sub(#dataDir + 1)
         local record, err = loadTable(path)
         if not record then
             problems[#problems + 1] = short .. ": " .. err
         else
+            local facts = imported.quests[record.id]
+            if record.chain == nil and facts and (facts.prev or facts.next) then
+                record.chain = { prev = facts.prev, next = facts.next }
+            end
             local found = Build.Check(record, short, names, validate)
             for _, problem in ipairs(found) do problems[#problems + 1] = problem end
             if seen[record.id] then problems[#problems + 1] = short .. ": duplicate id, also in " .. seen[record.id] end
@@ -172,9 +207,13 @@ function Build.Run(root, dataDir)
                     pack.quests[record.id] = {
                         narrative = (Build.Resolve(entry.narrative, names[locale], pack.entities)),
                         teaser = entry.teaser and (Build.Resolve(entry.teaser, names[locale], pack.entities)),
-                        review = entry.review, spoiler = record.spoiler, chain = record.chain, zone = record.zone,
-                        source = record.source,
+                        review = entry.review, spoiler = record.spoiler, chain = record.chain,
+                        zone = type(record.zone) == "number"
+                            and (Build.Resolve("{zone:" .. record.zone .. "}", names[locale], pack.entities))
+                            or record.zone,
                     }
+                    credits[locale] = credits[locale] or {}
+                    credits[locale][entry.by] = (credits[locale][entry.by] or 0) + 1
                 end
             end
         end
@@ -197,6 +236,21 @@ function Build.Run(root, dataDir)
         files[folder .. "Data.lua"] = "-- Generated by tools/build.lua from data/. Do not edit.\n"
             .. "WayfarersTale.RegisterDataPack(\"" .. locale .. "\", " .. render(pack, "") .. ")\n"
     end
+    local lines = { "# Credits", "",
+        "Authors and translators of the quest stories, generated by tools/build.lua from the",
+        "`by` field of the sources in data/quests/. Not shown in the game.", "" }
+    for _, locale in ipairs(Build.LOCALES) do
+        if credits[locale] then
+            lines[#lines + 1] = "## " .. TITLES[locale]
+            lines[#lines + 1] = ""
+            for _, name in ipairs(sorted(credits[locale])) do
+                lines[#lines + 1] = ("- %s (%d %s)"):format(name, credits[locale][name],
+                    credits[locale][name] == 1 and "story" or "stories")
+            end
+            lines[#lines + 1] = ""
+        end
+    end
+    files["CREDITS.md"] = table.concat(lines, "\n")
     return files, problems
 end
 
@@ -230,7 +284,8 @@ function Build.Main(args, root, dataDir)
             if check then
                 stale[#stale + 1] = path
             else
-                os.execute('mkdir -p "' .. root .. path:match("^(.*)/") .. '"')
+                local folder = path:match("^(.*)/")
+                if folder then os.execute('mkdir -p "' .. root .. folder .. '"') end
                 local handle = assert(io.open(root .. path, "wb"))
                 handle:write(files[path])
                 handle:close()

@@ -29,6 +29,7 @@ WayfarersTale/SelfTest.lua       /wt selftest
 WayfarersTale/Core.lua           start-up, game events, /wt
 WayfarersTale/Libs/              embedded third-party libraries, do not edit
 data/quests/, data/names/        story sources and name lists (see data/README.md)
+data/generated/questiedb.lua     imported from QuestieDB by tools/import_questiedb.lua (do not edit)
 tools/build.lua                  builds WayfarersTale_Data_<locale>/ (generated, do not edit)
 spec/                            busted specs
 ```

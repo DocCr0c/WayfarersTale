@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: "📜 Read the rules first / Erst die Regeln lesen"
+  - name: "📜 Read the rules first"
     url: https://github.com/DocCr0c/WayfarersTale/blob/main/CONTRIBUTING.md
     about: "How to report bugs, suggest ideas and send pull requests. Please read it before you open an issue."
-  - name: "🔎 Search existing issues / Vorhandene Issues durchsuchen"
+  - name: "🔎 Search existing issues"
     url: https://github.com/DocCr0c/WayfarersTale/issues?q=is%3Aissue
     about: "Maybe someone already reported it, also check closed issues."

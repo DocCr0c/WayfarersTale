@@ -40,7 +40,8 @@ For bugs, paste the output of `/wt selftest` and list the other addons you use (
 - Your own words. Do not copy quest texts from the game, Wowhead or other addons.
 - At most about 100 words per language, no spoilers of later quest steps.
 - German texts address the player with "du".
-- Name the quest ID, the Forever quest title and your source in the pull request.
+- Name the quest ID, the Forever quest title and your source in the pull request, and put your name in `by`
+  (it ends up in CREDITS.md, not in the game).
 
 ## Licences of other addons
 

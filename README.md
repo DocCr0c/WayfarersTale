@@ -1,61 +1,58 @@
 # Wayfarer's Tale
 
 [![CI](https://github.com/DocCr0c/WayfarersTale/actions/workflows/ci.yml/badge.svg)](https://github.com/DocCr0c/WayfarersTale/actions/workflows/ci.yml)
-[![Lizenz: GPL-3.0-or-later](https://img.shields.io/badge/Lizenz-GPL--3.0--or--later-blue.svg)](LICENSE)
+[![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
 ![WoW: Forever](https://img.shields.io/badge/WoW-Forever%20(Interface%2016001)-8a6d3b.svg)
 
-**Warum macht meine Figur diese Quest eigentlich?** Wayfarer's Tale erzählt es dir: kurze, spoilerfreie
-Geschichten zu deinen Quests in **WoW: Forever**, auf Deutsch zuerst.
+**Why is my character doing this quest anyway?** Wayfarer's Tale tells you: short, spoiler-free stories
+for your quests in **WoW: Forever**, in German, English and Spanish.
 
-Das Addon läuft vollständig allein. Nutzt du **RestedXP** oder **Questie**, erkennt es das und folgt deinem Guide
-bzw. deiner Questauswahl.
+The addon works entirely on its own. If you use **RestedXP** or **Questie**, it notices and follows your guide
+or your quest selection.
 
-> *English: Lore addon for WoW: Forever. Short, spoiler-free stories that tell you why your character does a quest.
-> Works on its own; RestedXP and Questie are optional. Issues and pull requests in English are welcome.*
+## Status
 
-## Stand
+🚧 **Version 0.1.0, early days.** The core is done, the story window follows in the next stages.
+The first stories cover the orc starting area (Valley of Trials, Durotar).
 
-🚧 **Version 0.1.0, früher Stand.** Der Kern steht, Geschichten und das Fenster folgen in den nächsten Etappen.
-Die ersten Geschichten kommen für das Orc-Startgebiet (Tal der Prüfungen, Durotar).
+- **Focus:** finds the quest you are on right now. Order: selection in the open quest log,
+  RestedXP step, Questie, Polestar, quest tracker, last accepted.
+- **History per character:** accepted, turned in, later also "missed" for quests your guide skipped.
+- **Language packs:** loaded only when needed.
+- **In-game self-test:** `/wt selftest` checks the addon and its integrations.
 
-- **Fokus-Auswahl:** erkennt die Quest, die gerade „dran“ ist. Rangfolge: Auswahl im offenen Questlog,
-  RestedXP-Schritt, Questie, Polestar, Questverfolgung, zuletzt angenommen.
-- **Verlauf je Charakter:** angenommen, abgegeben, später auch „verpasst“ für vom Guide übersprungene Quests.
-- **Sprachpakete:** werden erst bei Bedarf geladen (Deutsch zuerst).
-- **Selbsttest im Spiel:** `/wt selftest` prüft das Addon und die Anbindungen.
+## Commands
 
-## Befehle
-
-| Befehl | Wirkung |
+| Command | What it does |
 |---|---|
-| `/wt` | zeigt die Quest im Fokus, ob es eine Geschichte gibt, und den Stand der Anbindungen |
-| `/wt verlauf` | die letzten fünf Quests im Verlauf |
-| `/wt selftest` | Selbsttest im Spiel mit kurzem Bericht (Ergebnis wird auch gespeichert) |
+| `/wt` | shows the quest in focus, whether it has a story, and the state of the integrations |
+| `/wt verlauf` | the last five quests in your history |
+| `/wt selftest` | in-game self-test with a short report (the result is saved too) |
 
 ## Installation
 
-1. Die ZIP-Datei des neuesten [Release](https://github.com/DocCr0c/WayfarersTale/releases) herunterladen.
-2. Den Ordner `WayfarersTale` nach `World of Warcraft/_forever_/Interface/AddOns/` entpacken
-   (Ordnername des Forever-Clients: zu prüfen).
+1. Download the ZIP of the latest [release](https://github.com/DocCr0c/WayfarersTale/releases).
+2. Extract the folders `WayfarersTale` and `WayfarersTale_Data_*` (language packs, loaded only when needed)
+   to `World of Warcraft/_forever_/Interface/AddOns/` (folder name of the Forever client: to be checked).
 
-## Mitmachen
+## Contributing
 
-Hilfe ist willkommen, besonders bei **Geschichten** und beim **Testen im Spiel**.
+Help is welcome, especially with **stories** and **testing in the game**.
 
-1. Lies zuerst die [Regeln für Beiträge (CONTRIBUTING.md)](CONTRIBUTING.md).
-2. Fehler gefunden oder eine Idee? [Issue anlegen](https://github.com/DocCr0c/WayfarersTale/issues/new/choose),
-   bei Fehlern bitte mit der Ausgabe von `/wt selftest`.
-3. Code oder Texte beisteuern: kleine Pull Requests mit Präfix im Titel, z. B. `[story] Add story for a Durotar quest`.
+1. Read the [contribution rules (CONTRIBUTING.md)](CONTRIBUTING.md) first.
+2. Found a bug or have an idea? [Open an issue](https://github.com/DocCr0c/WayfarersTale/issues/new/choose);
+   for bugs, please include the output of `/wt selftest`.
+3. Send code or texts: small pull requests with a prefix in the title, e.g. `[story] Add story for a Durotar quest`.
 
-Labels vergibt ein Bot automatisch nach Titel-Präfix und geänderten Dateien. Für die Entwicklung:
-[AGENTS.md](AGENTS.md) und [docs/ARCHITEKTUR.md](docs/ARCHITEKTUR.md).
+A bot adds labels automatically from the title prefix and the changed files. For development:
+[AGENTS.md](AGENTS.md) and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
-## Mitwirkende
+## Contributors
 
-Danke an alle, die mithelfen! Gewürdigt wird jede Art von Beitrag, auch Geschichten (🖋 content),
-Übersetzungen (🌍 translation), Fehlermeldungen (🐛 bug) und Tests im Spiel (⚠️ test).
-Neue Einträge ergänzt der Bot [All Contributors](https://allcontributors.org/) nach einem Kommentar wie
-`@all-contributors please add @name for content, translation` in einem Issue oder Pull Request.
+Thanks to everyone who helps! Every kind of contribution counts, including stories (🖋 content),
+translations (🌍 translation), bug reports (🐛 bug) and in-game tests (⚠️ test).
+The [All Contributors](https://allcontributors.org/) bot adds new entries after a comment like
+`@all-contributors please add @name for content, translation` on an issue or pull request.
 
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
 <!-- prettier-ignore-start -->
@@ -73,8 +70,9 @@ Neue Einträge ergänzt der Bot [All Contributors](https://allcontributors.org/)
 
 <!-- ALL-CONTRIBUTORS-LIST:END -->
 
-Jedes Release nennt außerdem automatisch die Autorinnen und Autoren der enthaltenen Pull Requests und alle, die zum ersten Mal beigetragen haben.
+Every release also lists the authors of its pull requests and everyone who contributed for the first time.
 
-## Lizenz
+## License
 
-GPL-3.0-or-later, siehe [LICENSE](LICENSE). Fremde Bestandteile: [NOTICE.md](NOTICE.md).
+GPL-3.0-or-later, see [LICENSE](LICENSE). Third-party parts: [NOTICE.md](NOTICE.md).
+Story authors: [CREDITS.md](CREDITS.md).
