@@ -7,6 +7,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:15803"] = "Book of the Ancients",
         ["item:15849"] = "Ghost-o-plasm",
         ["item:15924"] = "Soft-shelled Clam Meat",
+        ["item:18706"] = "Arena Master",
         ["item:3388"] = "Strong Troll's Blood Potion",
         ["item:3477"] = "Creeper Ichor",
         ["item:3496"] = "Mountain Lion Blood",
@@ -19,6 +20,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:3554"] = "Crown of Will",
         ["item:3564"] = "Shipment of Iron",
         ["item:3601"] = "Syndicate Missive",
+        ["item:3616"] = "Mind's Eye",
         ["item:3626"] = "Head of Baron Vardus",
         ["item:3657"] = "Hillsbrad Town Registry",
         ["item:3692"] = "Hillsbrad Human Skull",
@@ -26,6 +28,21 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:3708"] = "Helcular's Rod",
         ["item:3714"] = "Worn Stone Token",
         ["item:3715"] = "Bracers of Earth Binding",
+        ["item:3839"] = "Pristine Tigress Fang",
+        ["item:3876"] = "Fang of Bhag'thera",
+        ["item:3877"] = "Talon of Tethis",
+        ["item:3879"] = "Paw of Sin'Dall",
+        ["item:3880"] = "Head of Bangalash",
+        ["item:3897"] = "Dizzy's Eye",
+        ["item:3913"] = "Filled Soul Gem",
+        ["item:3920"] = "Bloodsail Charts",
+        ["item:3921"] = "Bloodsail Orders",
+        ["item:3924"] = "Maury's Clubbed Foot",
+        ["item:3925"] = "Jon-Jon's Golden Spyglass",
+        ["item:3926"] = "Chucky's Huge Ring",
+        ["item:3932"] = "Smotts' Chest",
+        ["item:3935"] = "Smotts' Cutlass",
+        ["item:4103"] = "Shackle Key",
         ["item:4392"] = "Advanced Target Dummy",
         ["item:4440"] = "Sigil of Strom",
         ["item:4458"] = "Sigil of Arathor",
@@ -93,6 +110,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:12863"] = "Warsong Runner",
         ["npc:12864"] = "Warsong Outrider",
         ["npc:12867"] = "Kuray'bin",
+        ["npc:1449"] = "Witch Doctor Unbagwa",
+        ["npc:14508"] = "Short John Mithril",
+        ["npc:16399"] = "Bloodsail Traitor",
         ["npc:2055"] = "Master Apothecary Faranell",
         ["npc:2214"] = "Deathstalker Lesh",
         ["npc:2215"] = "High Executor Darthalia",
@@ -122,11 +142,31 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2449"] = "Citizen Wilkes",
         ["npc:2450"] = "Miner Hackett",
         ["npc:2451"] = "Farmer Kalaba",
+        ["npc:2464"] = "Commander Aggro'gosh",
+        ["npc:2465"] = "Far Seer Mok'thardin",
+        ["npc:2486"] = "Fin Fizracket",
         ["npc:2487"] = "Fleet Master Seahorn",
+        ["npc:2488"] = "Deeg",
+        ["npc:2490"] = "First Mate Crazz",
+        ["npc:2491"] = "Whiskey Slim",
+        ["npc:2493"] = "Dizzy One-Eye",
+        ["npc:2494"] = "Privateer Bloads",
+        ["npc:2495"] = "Drizzlik",
         ["npc:2496"] = "Baron Revilgaz",
+        ["npc:2497"] = "Nimboya",
         ["npc:2498"] = "Crank Fizzlebub",
+        ["npc:2500"] = "Captain Hecklebury Smotts",
+        ["npc:2501"] = "\"Sea Wolf\" MacKinley",
+        ["npc:2502"] = "\"Shaky\" Phillipe",
         ["npc:2519"] = "Kin'weelay",
+        ["npc:2530"] = "Yenniku",
+        ["npc:2545"] = "\"Pretty Boy\" Duncan",
+        ["npc:2546"] = "Fleet Master Firallon",
+        ["npc:2548"] = "Captain Keelhaul",
+        ["npc:2550"] = "Captain Stillwater",
+        ["npc:2594"] = "Sprogger",
         ["npc:2610"] = "Shakes O'Breen",
+        ["npc:2634"] = "Princess Poobah",
         ["npc:2703"] = "Zengu",
         ["npc:2706"] = "Tor'gan",
         ["npc:2766"] = "Lolo the Lookout",
@@ -238,7 +278,13 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:6928"] = "Innkeeper Grosk",
         ["npc:6929"] = "Innkeeper Gryshka",
         ["npc:715"] = "Hemet Nesingwary",
+        ["npc:716"] = "Barnil Stonepot",
+        ["npc:717"] = "Ajeck Rouack",
+        ["npc:718"] = "Sir S. J. Erlgadin",
+        ["npc:737"] = "Kebok",
+        ["npc:7572"] = "Fallen Hero of the Horde",
         ["npc:773"] = "Krazek",
+        ["npc:7802"] = "Galvan the Ancient",
         ["npc:8359"] = "Ahanu",
         ["npc:8385"] = "Mura Runetotem",
         ["npc:8418"] = "Falla Sagewind",
@@ -258,6 +304,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:1638"] = "Thunder Bluff",
         ["zone:17"] = "the Barrens",
         ["zone:267"] = "Hillsbrad Foothills",
+        ["zone:33"] = "Stranglethorn Vale",
         ["zone:331"] = "Ashenvale",
         ["zone:35"] = "Booty Bay",
         ["zone:362"] = "Razor Hill",
@@ -271,8 +318,18 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:405"] = "Desolace",
         ["zone:406"] = "the Stonetalon Mountains",
         ["zone:45"] = "the Arathi Highlands",
+        ["zone:8"] = "the Swamp of Sorrows",
     },
     ["quests"] = {
+        [1036] = {
+            ["chain"] = {
+                ["next"] = 4621,
+            },
+            ["narrative"] = "\"Pretty Boy\" Duncan has heard of you: you are no friend of Booty Bay, just like the Bloodsail Buccaneers. Fleet Master Firallon is looking for hale and hearty folk for a special mission. He is waiting below decks on the Crimson Veil, anchored off the coast of Stranglethorn Vale.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
         [1058] = {
             ["narrative"] = "Witch Doctor Jin'Zil in Malaka'jin wants to brew forest magic, and he has the elves locked in his cages in mind. For his experiment he needs sap, whiskers, eyes and a rare scale from the creatures of the forest.",
             ["review"] = "checked",
@@ -541,6 +598,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Thousand Needles",
+        },
+        [1127] = {
+            ["chain"] = {
+                ["prev"] = 1122,
+            },
+            ["narrative"] = "Crank Fizzlebub still has the recipe: stout laced with Zanzil's mixture. If you are heading back to the races and want more of it, bring him another load of the mixture and he will brew a fresh batch.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
         },
         [1137] = {
             ["chain"] = {
@@ -1220,6 +1286,71 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Barrens",
         },
+        [185] = {
+            ["chain"] = {
+                ["next"] = 186,
+                ["prev"] = 583,
+            },
+            ["narrative"] = "Ajeck Rouack learned to hunt tigers from her father when she was a young girl. Now she passes that knowledge on and starts you off easy: the young tigers around Nesingwary's Expedition are simpler to track and bring down. Show her you can read a trail.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [186] = {
+            ["chain"] = {
+                ["next"] = 187,
+                ["prev"] = 185,
+            },
+            ["narrative"] = "The young tigers were only the beginning. Ajeck Rouack now sends you after full-grown Stranglethorn tigers, which are stronger and warier. Only if you hold your own against them will she believe there is more than luck behind your success.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [187] = {
+            ["chain"] = {
+                ["next"] = 188,
+                ["prev"] = 186,
+            },
+            ["narrative"] = "Elder tigers are hard to find and even fiercer than their younger kin. Ajeck Rouack thinks you are ready to track them down. This hunt will show her whether you are up to the last and hardest trial.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [188] = {
+            ["chain"] = {
+                ["prev"] = 187,
+            },
+            ["narrative"] = "For weeks the tigress Sin'Dall has slipped away from the expedition's hunters. To Ajeck Rouack she is the final trial: track her down, slay her and bring back the Paw of Sin'Dall as proof that you have truly mastered the tiger hunt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [189] = {
+            ["narrative"] = "Bloodscalp trolls keep killing Kebok's agents in the jungle, and the attacks are costing him lives and money. He fears he will have to answer to Baron Revilgaz for it. So he is paying for some payback: bring him Bloodscalp ears.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [190] = {
+            ["chain"] = {
+                ["next"] = 191,
+                ["prev"] = 583,
+            },
+            ["narrative"] = "Anyone who wants to hunt with the big-game hunters has to prove themselves first. Sir S. J. Erlgadin starts with panthers and sends you after the young animals in the jungle. What counts is not just the fight but whether you can find your prey at all.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [191] = {
+            ["chain"] = {
+                ["next"] = 192,
+                ["prev"] = 190,
+            },
+            ["narrative"] = "Sir S. J. Erlgadin is pleased with your start. Now he wants full-grown panthers, which are far more dangerous than the young ones. They will show him whether you are ready to go out with his fellow hunters.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
         [1918] = {
             ["chain"] = {
                 ["next"] = 824,
@@ -1229,6 +1360,64 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Ashenvale",
         },
+        [192] = {
+            ["chain"] = {
+                ["next"] = 193,
+                ["prev"] = 191,
+            },
+            ["narrative"] = "Shadowmaw panthers are the deadliest cats in the jungle, hard to track and lethal in a fight. Sir S. J. Erlgadin expects anyone who calls themselves a hunter to be able to handle them. That is your next trial.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [193] = {
+            ["chain"] = {
+                ["prev"] = 192,
+            },
+            ["narrative"] = "Bhag'thera has evaded every hunter in the camp so far. Sir S. J. Erlgadin sets you the final trial: track the beast down and bring him the Fang of Bhag'thera as a trophy.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [194] = {
+            ["chain"] = {
+                ["next"] = 195,
+                ["prev"] = 583,
+            },
+            ["narrative"] = "Hemet Nesingwary tests everyone who wants to join his expedition, and with him it starts with raptors. He won't tell you where to find them: tracking is part of the trial, and your own hunter's instincts have to lead the way.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [195] = {
+            ["chain"] = {
+                ["next"] = 196,
+                ["prev"] = 194,
+            },
+            ["narrative"] = "Hemet Nesingwary raises the stakes and sends you after the Lashtail raptors of the jungle. They will show whether your skill holds up against tougher prey.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [196] = {
+            ["chain"] = {
+                ["next"] = 197,
+                ["prev"] = 195,
+            },
+            ["narrative"] = "Jungle stalkers are especially elusive raptors. Hemet Nesingwary wants to see how you fare against them before he tells you about an even more demanding quarry.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [197] = {
+            ["chain"] = {
+                ["prev"] = 196,
+            },
+            ["narrative"] = "Hemet Nesingwary tells you about Tethis, a raptor so cunning that even he has never managed to kill it. Now that you have proven yourself in the jungle, he trusts you with this hunt. Bring him the Talon of Tethis and you will have mastered raptor hunting.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
         [2] = {
             ["chain"] = {
                 ["prev"] = 6383,
@@ -1237,6 +1426,33 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Ashenvale",
+        },
+        [201] = {
+            ["narrative"] = "Word has reached Krazek in Booty Bay that hunters have set up camp upriver of the Venture Company's camp, and Hemet Nesingwary is said to be among them. He wants to know exactly where that camp is and what the hunters are up to. Find it and report back.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [208] = {
+            ["narrative"] = "After all your hunts, Hemet Nesingwary considers you an exceptional hunter. Now he names the most coveted quarry of all: King Bangalash, the great white tiger. Bring him the Head of Bangalash, and your hunting prowess will be beyond doubt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [209] = {
+            ["chain"] = {
+                ["prev"] = 189,
+            },
+            ["narrative"] = "Shipping tiger fangs to the islands of the South Seas is expensive and hard work. Kebok has a cheaper solution: fakes. The tusks of Skullsplitter trolls come closest to real tiger fangs, and he needs a good many of them for the next shipment.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [213] = {
+            ["narrative"] = "The Venture Company is cutting into Baron Revilgaz's business, and Kebok is supposed to do something about it. He prefers theft to open battle: the company's geologists show a suspicious interest in tumbled crystals, and those are exactly what he wants samples of.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
         },
         [216] = {
             ["narrative"] = "Thistlefur Village blocks the Horde's route between its outposts. Karang Amakkar wants the furbolgs thinned out so that the Horde can bypass Astranaar and the Alliance gains no advantage.",
@@ -1317,6 +1533,51 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Barrens",
         },
+        [338] = {
+            ["chain"] = {
+                ["prev"] = 583,
+            },
+            ["narrative"] = "A gust of wind scattered the manuscript of Nesingwary's book, The Green Hills of Stranglethorn, and its pages now lie strewn across the jungle. Barnil Stonepot is supposed to proofread it and needs every page back. Collect them, put the four chapters together and bring them to him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [339] = {
+            ["narrative"] = "The first chapter tells how Nesingwary's story begins and who joins him on his hunts. Barnil Stonepot is still missing pages 1, 4, 6 and 8. Bring them to him so the beginning of the book is whole again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [340] = {
+            ["narrative"] = "The second chapter is about hunting tigers and panthers, but it still has gaps. Barnil Stonepot is missing pages 10, 11, 14 and 16. Bring them to him so this part of the manuscript can be saved too.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [341] = {
+            ["narrative"] = "The third chapter tells of Nesingwary's first experiences with a rifle and ends on a cliffhanger. Barnil Stonepot still remembers what it says, but he needs pages 18, 20, 21 and 24 to put the chapter back together.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [342] = {
+            ["narrative"] = "Three pages of the final chapter are still missing: 25, 26 and 27. This is the very part of the book Barnil Stonepot is most excited about. Find the pages so the manuscript's ending is not lost.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [348] = {
+            ["narrative"] = "Fin Fizracket is gravely ill and convinced only one thing can cure him: the heart of Mokk the Savage, an elusive white gorilla. Only Witch Doctor Unbagwa can call the beast forth. Seek out the witch doctor as quickly as you can.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [349] = {
+            ["narrative"] = "Witch Doctor Unbagwa is willing to speak with the spirits and call Mokk forth, but not for free: he wants gorilla fangs. While he calls on the spirits, you must protect him from other beasts.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
         [3513] = {
             ["chain"] = {
                 ["next"] = 3514,
@@ -1334,6 +1595,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "the Barrens",
+        },
+        [3625] = {
+            ["chain"] = {
+                ["next"] = 3626,
+                ["prev"] = 3621,
+            },
+            ["narrative"] = "Galvan the Ancient is ready to forge the azsharite weapon meant to help you against Razelikh and his servants. Its weakening power can only be unleashed every few minutes and its effect varies in length, so you must choose your moment well. But first, he needs time to do his work.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [3626] = {
+            ["chain"] = {
+                ["next"] = 3627,
+                ["prev"] = 3625,
+            },
+            ["narrative"] = "The weapon is ready, and the hour of redemption draws near. Return to the Fallen Hero of the Horde, who waits on the border between the Blasted Lands and the swamp. There you will learn your next goal in the fight against Razelikh.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
         },
         [3921] = {
             ["chain"] = {
@@ -1399,6 +1680,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Thousand Needles",
+        },
+        [4621] = {
+            ["chain"] = {
+                ["prev"] = 1036,
+            },
+            ["narrative"] = "Fleet Master Firallon sees the masters of Booty Bay as an obstacle standing between the Bloodsail Buccaneers and their plunder. If you kill Fleet Master Seahorn and Baron Revilgaz, he will make you an honorary admiral. For a pirate, there is no greater proof of loyalty.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
         },
         [4641] = {
             ["chain"] = {
@@ -1969,6 +2259,62 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Hillsbrad Foothills",
         },
+        [568] = {
+            ["chain"] = {
+                ["next"] = 569,
+            },
+            ["narrative"] = "Grom'gol Base Camp keeps Stonard supplied, but raptors make the trails around the camp dangerous. Commander Aggro'gosh wants you to thin out the Lashtail raptors nearby to protect the Horde and its supply line.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [569] = {
+            ["chain"] = {
+                ["prev"] = 568,
+            },
+            ["narrative"] = "Despite every warning, ogres keep attacking the caravans. Commander Aggro'gosh has to keep Stonard supplied and wants to give the ogres an answer they understand: go to the ruins where the Mosh'Ogg are camped and thin out their brutes and witch doctors.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [570] = {
+            ["chain"] = {
+                ["next"] = 572,
+            },
+            ["narrative"] = "Far Seer Mok'thardin wants to bind the jungle's magic into an enchanted item. His rituals call for well-preserved parts of great cats: claws from Shadowmaw panthers and a Pristine Tigress Fang.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [571] = {
+            ["chain"] = {
+                ["next"] = 573,
+                ["prev"] = 572,
+            },
+            ["narrative"] = "To bind the gathered materials together, Far Seer Mok'thardin needs a magical tether. Only a flawless sinew from an aged gorilla will do, and such beasts can be found east of Booty Bay.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [572] = {
+            ["chain"] = {
+                ["next"] = 571,
+                ["prev"] = 570,
+            },
+            ["narrative"] = "The first ingredients were only the beginning. For the enchanted item Far Seer Mok'thardin means to craft in service of the Horde, he now needs feathers from jungle stalkers, which he will combine with the other materials in his shamanic rite.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [573] = {
+            ["chain"] = {
+                ["prev"] = 571,
+            },
+            ["narrative"] = "Far Seer Mok'thardin needs only one final reagent for the enchantment: water from a spring held sacred by more than one people. But a naga expedition has reached the Holy Spring. Fetch the water and drive off the naga explorers while you are there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
         [5741] = {
             ["chain"] = {
                 ["next"] = 6027,
@@ -1977,6 +2323,21 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Desolace",
+        },
+        [575] = {
+            ["narrative"] = "Drizzlik has landed a big order for boots, and his workshop is short of fresh hides. The river crocolisks along the river in northern Stranglethorn provide just the leather he needs to get started.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [576] = {
+            ["chain"] = {
+                ["prev"] = 595,
+            },
+            ["narrative"] = "Thanks to an enchanted glass eye, Dizzy One-Eye could see again, until the Bloodsail Buccaneers stole it from him. Without Dizzy's Eye he is helpless once more. Get it back from the pirates.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
         },
         [5762] = {
             ["narrative"] = "A crate for Hemet Nesingwary took weeks to arrive, and by now the hunter has moved on to Stranglethorn. Kravel Koalbeard doesn't want to lose such a wealthy customer and asks you to deliver it to his new hunting camp.",
@@ -1990,11 +2351,60 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Desolace",
         },
+        [577] = {
+            ["chain"] = {
+                ["next"] = 628,
+                ["prev"] = 575,
+            },
+            ["narrative"] = "The basic shape of the boots is done, but the inner layers are still missing. Drizzlik wants thicker, cheaper hides for them, since no one will ever see that part. Snapjaw crocolisks have just what he needs.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [580] = {
+            ["narrative"] = "During a storm, Whiskey Slim had helped himself to a captured crate of port when a wave swept the bottles overboard. Now his captain is threatening him with the lash. The bottles are said to have washed up along the coast of the Hinterlands, and he asks you to bring them back.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [581] = {
+            ["chain"] = {
+                ["next"] = 582,
+            },
+            ["narrative"] = "When the Darkspear left with Thrall, Yenniku, the son of their chief, was left behind. Nimboya believes another tribe is holding him and suspects the Bloodscalp. Strike at the Bloodscalp and bring him their tusks while he keeps searching for Yenniku.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [582] = {
+            ["chain"] = {
+                ["prev"] = 581,
+            },
+            ["narrative"] = "Nimboya fears that Yenniku may be dead. The Bloodscalp headhunters collect shrunken heads as trophies, and the answer could be among them. Bring him the heads so he can examine them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
         [5821] = {
             ["narrative"] = "Cork Gizelton and Rigger Gizelton usually lead their kodo caravan past the Kolkar village. But whenever the centaur war drums sound, they stop, and that is bad for business. Cork offers a reward if you protect the caravan over this short stretch. You can collect it from their partner Smeed Scrabblescrew at Scrabblescrew's Camp.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Desolace",
+        },
+        [583] = {
+            ["narrative"] = "Barnil Stonepot sends you on into the camp to meet Hemet Nesingwary, a seasoned and famous hunter. He respects anyone who knows how to fight, and he may want to talk with you about hunting the jungle's big game.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [584] = {
+            ["chain"] = {
+                ["prev"] = 582,
+            },
+            ["narrative"] = "Yenniku was not among the shrunken heads. The Bloodscalp leaders will never talk willingly, so Nimboya wants their heads: Gan'zulah and Nezzliok are to give up what they know through magic. Bring the heads to the bubbling cauldron at Grom'gol Base Camp.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
         },
         [5843] = {
             ["narrative"] = "A gift voucher lets you claim a small companion for your travels. Handing it to Magga in the Valley of Trials is the step needed to receive the collector’s edition gift.",
@@ -2002,17 +2412,149 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Valley of Trials",
         },
+        [585] = {
+            ["chain"] = {
+                ["prev"] = 584,
+            },
+            ["narrative"] = "Nezzliok's spirit claims to know what happened to Yenniku, but he won't talk for free. He demands three trophy skulls from his enemies, the Skullsplitter, one each from the ruins of Balia'mah, Ziata'jai and Zul'Mamwe, so their spirits will serve him. Place them in the bubbling cauldron.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [586] = {
+            ["chain"] = {
+                ["prev"] = 584,
+            },
+            ["narrative"] = "Gan'zulah's head wants blood and revenge before he will help you. He challenges you to attack his enemies, the Skullsplitter, and to take the armor of the dreaded Ana'thek. Whether he truly expects you to win is very much in doubt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [587] = {
+            ["chain"] = {
+                ["prev"] = 595,
+            },
+            ["narrative"] = "Deeg doesn't want to ship out without his snuff, but the Bloodsail Buccaneers hijacked the town herbalist's shipment. Get enough of it back for him to indulge in his favorite habit again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [588] = {
+            ["chain"] = {
+                ["next"] = 589,
+            },
+            ["narrative"] = "Nezzliok has spoken: Zanzil holds both body and soul of Yenniku in his power. Freeing him will take extraordinary magic. Speak with Kin'weelay at Grom'gol Base Camp; he may know a way.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
         [5881] = {
             ["narrative"] = "Grish Longrunner has long been waiting for leave to visit his family. A letter from Maggran Earthbinder announces that a reserve warrior will take over his watch at the Great Lift. Bring him the news.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "the Stonetalon Mountains",
         },
+        [589] = {
+            ["chain"] = {
+                ["next"] = 591,
+                ["prev"] = 588,
+            },
+            ["narrative"] = "Kin'weelay believes a legendary jewel could help bring Yenniku back. While he asks the spirits where to find it, he needs magical shards from basilisks. With them he hopes to bring the artifact's power under control.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [591] = {
+            ["chain"] = {
+                ["prev"] = 589,
+            },
+            ["narrative"] = "The spirits have told Kin'weelay where the Mind's Eye is: in the hands of Mai'Zoth, an ogre mage who is dangerous even without it. To Kin'weelay, it is the only hope of saving Yenniku.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [592] = {
+            ["chain"] = {
+                ["prev"] = 591,
+            },
+            ["narrative"] = "Kin'weelay has reshaped the Mind's Eye into a gem that can stun Yenniku and capture his soul. Find him where he lives in Zanzil's thrall, use the gem and bring the Filled Soul Gem to Nimboya.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [593] = {
+            ["narrative"] = "Yenniku stands stunned before you, his mind far away. This is the moment to use the soul gem from Kin'weelay and capture his soul, so that Nimboya can receive it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [594] = {
+            ["chain"] = {
+                ["next"] = 630,
+            },
+            ["narrative"] = "A bottle washed up by the sea holds a plea for help. Someone is being held captive on an island and writes of the coast and of ships in the distance. Those are the only clues for finding the writer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
         [5943] = {
             ["narrative"] = "Mannoroc Coven lies ahead of the caravan. The demons usually ignore the Gizeltons, but this time something has the kodos spooked. Rigger Gizelton offers you money to see the caravan safely through. Their business partner Smeed Scrabblescrew at Scrabblescrew's Camp pays the reward.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Desolace",
+        },
+        [595] = {
+            ["chain"] = {
+                ["next"] = 597,
+            },
+            ["narrative"] = "The Bloodsail Buccaneers have been spotted all over the southern jungle, and the Blackwater Raiders want to know what their rivals are up to. With the crew busy celebrating in port, First Mate Crazz asks you to scout the cove north of Booty Bay.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [596] = {
+            ["narrative"] = "Kin'weelay is helping with the search for Yenniku, but he also pursues his tribe's own interests. He collects the bloody bone necklaces of the Bloodscalp, because such trophies, he says, grant power over those who wore them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [597] = {
+            ["chain"] = {
+                ["next"] = 599,
+                ["prev"] = 595,
+            },
+            ["narrative"] = "In the cove you found a map. It marks a secret camp near Booty Bay, and the orders on it say to wait for a signal and kill any intruders. First Mate Crazz needs to hear about this.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [598] = {
+            ["chain"] = {
+                ["prev"] = 596,
+            },
+            ["narrative"] = "The Darkspear have left Stranglethorn Vale, but their war with the Skullsplitter goes on. Kin'weelay offers you his friendship if you fight the rival tribe and bring him their split bone necklaces as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [599] = {
+            ["chain"] = {
+                ["next"] = 604,
+                ["prev"] = 597,
+            },
+            ["narrative"] = "Everything points to a Bloodsail attack on Booty Bay. First Mate Crazz realizes the danger is greater than he thought and sends you straight to Fleet Master Seahorn, so the fleet's leadership learns of the enemy's plans.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [600] = {
+            ["chain"] = {
+                ["prev"] = 605,
+            },
+            ["narrative"] = "Crank Fizzlebub thinks the Venture Company is keeping other goblins in Stranglethorn Vale from making money. He wants you to take the singing blue crystals from the Venture Company workers digging in the hills around a basilisk-infested mine.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
         },
         [6027] = {
             ["chain"] = {
@@ -2022,6 +2564,72 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Desolace",
+        },
+        [604] = {
+            ["chain"] = {
+                ["next"] = 608,
+                ["prev"] = 599,
+            },
+            ["narrative"] = "Fleet Master Seahorn needs to know exactly what the Bloodsail Buccaneers are planning. He sends you to their post on the coast: bring him the Bloodsail Charts and the Bloodsail Orders, and thin out their swashbucklers along the way.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [605] = {
+            ["chain"] = {
+                ["next"] = 600,
+            },
+            ["narrative"] = "Basilisks eat valuable crystals that harden their skin. Crank Fizzlebub would love to sell those crystals, but the Venture Company keeps getting in his way. So he is paying you to take the shards from the beasts.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [606] = {
+            ["chain"] = {
+                ["next"] = 607,
+            },
+            ["narrative"] = "\"Sea Wolf\" MacKinley wants to collect gambling debts from \"Shaky\" Phillipe, and he plans to do it through intimidation. For that he needs gorilla innards that could pass for something far more sinister. Bring them to \"Shaky\" Phillipe so he imagines the worst and decides to pay.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [607] = {
+            ["chain"] = {
+                ["next"] = 609,
+                ["prev"] = 606,
+            },
+            ["narrative"] = "\"Shaky\" Phillipe presses a pouch of money for \"Sea Wolf\" MacKinley into your hands and begs that there be no more violence. Take the money back along with his excuses: the drink and a lot of confusion held him up, but he always meant to pay.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [608] = {
+            ["chain"] = {
+                ["prev"] = 604,
+            },
+            ["narrative"] = "The Bloodsail plans are out in the open. Fleet Master Seahorn wants to strike first without sending in his whole fleet. Gather capable companions and take out the pirates' leaders: Captain Stillwater, Captain Keelhaul and Fleet Master Firallon.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [609] = {
+            ["chain"] = {
+                ["next"] = 613,
+                ["prev"] = 607,
+            },
+            ["narrative"] = "\"Sea Wolf\" MacKinley still has debts to collect from men said to wander the ruins under a curse. He has no sympathy for them. He wants the debtors found and his payment brought back: Maury's Clubbed Foot, Jon-Jon's Golden Spyglass and Chucky's Huge Ring.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [613] = {
+            ["chain"] = {
+                ["prev"] = 609,
+            },
+            ["narrative"] = "Maury's loot is locked inside his clubbed foot, and \"Sea Wolf\" MacKinley can't get it open. He suspects the ogres Maury gambled with kept the key after they chased him off. Take a look around their settlement.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
         },
         [6132] = {
             ["narrative"] = "Melizza Brimbuzzle came to do business with the Maraudine, but the centaurs don't want to talk. The goblin trader fears she is meant for the cookpot, having just heard centaurs talk about fetching wood for it. Get her out of here, and her brother Hornizz Brimbuzzle will reward you at their camp by the kodo graveyard.",
@@ -2053,6 +2661,61 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Desolace",
         },
+        [617] = {
+            ["narrative"] = "Privateer Bloads knows of a profitable trade in akiris reeds, which the naga claim as their own. He has no idea what they are used for, only that his contact pays well for them. Gather him a decent supply.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [619] = {
+            ["narrative"] = "Captain Smotts' ruined lifeboat lies on the shore. This is where the bait goes: barbecued buzzard wings and junglevine wine, the food and drink Negolash craves. Lay them out in the boat and be ready.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [621] = {
+            ["narrative"] = "Zanzil uses a plant mixture that robs his followers of their will while making their bodies stronger. To Crank Fizzlebub, that is a power anyone who wants to control others would prize. He wants samples of the mixture to find a use for it himself.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [624] = {
+            ["chain"] = {
+                ["next"] = 625,
+            },
+            ["narrative"] = "A puzzling text headed Cortello's Riddle promises another clue. Its verses point you to the Swamp of Sorrows, to a bridge beneath which the next part of the riddle is said to lie.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [625] = {
+            ["chain"] = {
+                ["next"] = 626,
+                ["prev"] = 624,
+            },
+            ["narrative"] = "Beneath the bridge a new verse awaits. It takes you across the sea to Kalimdor, into dangerous Dustwallow Marsh, to a cave in the southwest. Anyone who wants to know what lies behind it all must go there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [626] = {
+            ["chain"] = {
+                ["prev"] = 625,
+            },
+            ["narrative"] = "The final verse speaks of a treasure underwater at the foot of great falls on the coast of the Hinterlands. To find it, you have to read the clue correctly and cross a troubled land.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [628] = {
+            ["chain"] = {
+                ["prev"] = 577,
+            },
+            ["narrative"] = "All the boots need now is their outer layer, and it has to take a beating and still look good with decoration. Drizzlik knows only the hide of an elder crocolisk will do. Getting to that beast, though, means tangling with the others around it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
         [6282] = {
             ["chain"] = {
                 ["next"] = 6283,
@@ -2076,6 +2739,21 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "the Stonetalon Mountains",
+        },
+        [629] = {
+            ["narrative"] = "A sunken stone tablet preserves a legend sacred to the Darkspear. Kin'weelay wants a fragment of it enshrined in Orgrimmar. The tablet itself cannot be moved, and hostile murlocs lurk in the underwater ruins around it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [630] = {
+            ["chain"] = {
+                ["prev"] = 594,
+            },
+            ["narrative"] = "Princess Poobah is held captive on her island: King Mukla rules the beasts there and keeps her chained. Slay Mukla and bring the Shackle Key so she can go free. You would do well not to face him alone.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
         },
         [6301] = {
             ["narrative"] = "Greed and war have scarred the Stonetalon Mountains. Tammra Windfield sees a chance for healing in the Gaea seeds: she wants to fill them with shamanic power so that life returns faster.",
@@ -2129,6 +2807,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "the Barrens",
+        },
+        [638] = {
+            ["chain"] = {
+                ["next"] = 639,
+            },
+            ["narrative"] = "Thoras Trollbane is dead and Stromgarde lies in ruins. Vol'jin wants the legendary sword Trol'kalar taken from human hands to use against the trolls of Zul'Gurub. Nimboya sends you to Hammerfall in the Arathi Highlands to see Zengu, who is overseeing the effort.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
         },
         [6381] = {
             ["chain"] = {
@@ -2789,6 +3476,21 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Dustwallow Marsh",
         },
+        [7810] = {
+            ["narrative"] = "The arena's treasure chest has earned you the Arena Master trinket, but there seems to be more to it. Short John Mithril, the pirate who runs the Gurubashi contests, can tell you more. Speak with him at the Gurubashi Arena.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [7838] = {
+            ["chain"] = {
+                ["prev"] = 7810,
+            },
+            ["narrative"] = "Short John Mithril grants the rank of Grandmaster of the Arena only to those who have spilled plenty of blood on its floor. A single Arena Master trinket is not enough for him: he wants to see a whole collection of them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
         [784] = {
             ["chain"] = {
                 ["next"] = 825,
@@ -3200,6 +3902,37 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Barrens",
         },
+        [8551] = {
+            ["narrative"] = "Sea giants destroyed Captain Hecklebury Smotts's ship and killed his crew. One of them, Gorlash, made off with the captain's chest and uses it as a snuffbox. Smotts has lost his ship and his livelihood, but he wants Smotts' Chest back.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [8552] = {
+            ["narrative"] = "You have found a finely made sash with the letters HS embroidered along its hem. That monogram is the only clue to whom it belongs.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [8553] = {
+            ["chain"] = {
+                ["next"] = 8554,
+                ["prev"] = 8552,
+            },
+            ["narrative"] = "The giants destroyed Captain Hecklebury Smotts's second ship as well, and Negolash stole his cutlass in the attack. The cook Sprogger survived and can help you find the giant.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [8554] = {
+            ["chain"] = {
+                ["prev"] = 8553,
+            },
+            ["narrative"] = "Sprogger remembers Negolash going after wine and buzzard wings when the ship was attacked. He suggests putting exactly that in the old lifeboat as bait. That way you can lure the giant out and recover Smotts' Cutlass.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
         [857] = {
             ["narrative"] = "Feegly the Exiled wants a relic back that has become his obsession: the Tear of the Moons. He claims a dwarven general took it out of jealousy and locked it away in his keep as cursed.",
             ["review"] = "checked",
@@ -3591,11 +4324,23 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Durotar",
         },
+        [9259] = {
+            ["narrative"] = "Baron Revilgaz pardons former Bloodsail Buccaneers like you who turn on their captain and bring the bandannas of fallen crewmates as proof. But the Bloodsail Traitor won't ask anyone to murder their own crew. Bring silk cloth and red dye instead for replica bandannas. The pirates still won't take it kindly.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
+        },
         [926] = {
             ["narrative"] = "A power stone from Ak'Zeloth can break the Demon Seed's link to the Legion, but its energy fades fast. Take it straight to the altar while it still works.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Durotar",
+        },
+        [9272] = {
+            ["narrative"] = "If you want to sail with old sea dogs like Fleet Master Firallon, you had better not dress like a landlubber. Firallon has proper clothes for you that once belonged to another member of his crew. Wear them with pride.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Stranglethorn Vale",
         },
     },
 })

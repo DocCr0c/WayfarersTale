@@ -2,6 +2,8 @@
 
 ## 0.1.0 – unreleased
 
+- Stories: 83 Stranglethorn Vale quests (Horde and both factions) in German and English.
+
 - Stories: 35 Desolace quests (Horde and both factions) in German and English.
 
 - Stories: 35 Dustwallow Marsh quests (Horde and both factions) in German and English.
