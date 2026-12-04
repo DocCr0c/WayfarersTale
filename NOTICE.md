@@ -39,3 +39,5 @@ SOFTWARE.
 RestedXP (CC BY-NC-SA 4.0) is only addressed at runtime; no code or guide data is copied.
 Questie and Polestar (GPL-3.0) are only called at runtime through their public APIs; no code is copied.
 QuestieDB is never accessed at runtime; its data is imported once by `tools/import_questiedb.lua`.
+The window's textures (`WayfarersTale/Media/`) are drawn by `tools/make_media.py` from noise and simple shapes and
+are part of this project (GPL-3.0-or-later); no texture of the game or of another addon is copied.

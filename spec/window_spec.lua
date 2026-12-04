@@ -135,10 +135,35 @@ describe("reading window", function()
         assert.equals("CENTER", Window.frame:GetPoint())
     end)
 
-    it("works without backdrop support", function()
-        local world, Window = window({ noBackdrop = true })
+    it("draws on its own parchment and falls back to a plain fill without it", function()
+        local world, Window = window()
+        world.slash("")
+        assert.is_true(Window.parchment)
+        world, Window = window({ noMedia = true })
         world.slash("")
         assert.is_true(Window.frame:IsShown())
+        assert.is_false(Window.parchment)
+    end)
+
+    it("uses the client's book fonts where it has them", function()
+        local world, Window = window()
+        world.env.QuestFont, world.env.QuestTitleFont = {}, {}
+        world.slash("")
+        assert.equals("QuestFont", Window.body.template)
+        assert.equals("QuestTitleFont", Window.heading.template)
+        world, Window = window()
+        world.slash("")
+        assert.equals("GameFontHighlight", Window.body.template)
+    end)
+
+    it("marks the open tab", function()
+        local world, Window = window()
+        world.slash("verlauf")
+        assert.is_true(Window.tabs.history.underline:IsShown())
+        assert.is_false(Window.tabs.story.underline:IsShown())
+        Window.tabs.story:Click()
+        assert.is_true(Window.tabs.story.underline:IsShown())
+        assert.is_false(Window.tabs.history.underline:IsShown())
     end)
 
     it("fails alone when the client lacks a template, and the self-test names it", function()
@@ -147,7 +172,9 @@ describe("reading window", function()
         assert.matches("Fenster konnte nicht geöffnet werden", output)
         assert.is_nil(Window.frame)
         for _, frame in ipairs(world.frames) do
-            if frame.template == "BackdropTemplate" then assert.is_false(frame:IsShown()) end
+            if frame.parent == world.env.UIParent and frame.kind == "Frame" and frame ~= world.env.WorldMapFrame then
+                assert.is_false(frame:IsShown())
+            end
         end
         assert.matches("8 von 9", world.slash("selftest"))
         assert.matches("reading window %(.*UIPanelScrollFrameTemplate", world.slash("selftest"))

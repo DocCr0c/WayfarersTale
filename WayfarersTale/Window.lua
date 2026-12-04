@@ -5,9 +5,10 @@ local _, ns = ...
 local Window = { tab = "story" }
 ns.Window = Window
 
-local WIDTH, HEIGHT, PAD = 330, 440, 14
+local WIDTH, HEIGHT, PAD = 340, 450, 24
 local SIZES = { 12, 14, 16 }                    -- story text size: small, normal, large
-local PARCHMENT = { 0.92, 0.85, 0.69, 0.97 }
+local MEDIA = "Interface\\AddOns\\WayfarersTale\\Media\\"   -- own textures, drawn by tools/make_media.py
+local PARCHMENT = { 0.92, 0.85, 0.69, 0.97 }    -- plain fill if the parchment texture cannot be loaded
 local EDGE = { 0.45, 0.31, 0.15 }
 local INK = { 0.25, 0.16, 0.07 }
 local FADED = { 0.47, 0.36, 0.22 }
@@ -17,6 +18,11 @@ local TABS = { "story", "history", "settings" }
 
 local L = ns.L
 
+-- The client's book fonts where it has them, else its standard fonts.
+local function fontObject(preferred, fallback)
+    return _G[preferred] and preferred or fallback
+end
+
 local function label(parent, font, color)
     local text = parent:CreateFontString(nil, "OVERLAY", font)
     text:SetTextColor(color[1], color[2], color[3])
@@ -24,12 +30,33 @@ local function label(parent, font, color)
     return text
 end
 
-local function button(parent, text, width, onClick)
-    local widget = CreateFrame("Button", nil, parent, "UIPanelButtonTemplate")
+-- A button written in ink on the parchment: faint wash on hover, underline when marked.
+local function inkButton(parent, text, width, onClick)
+    local widget = CreateFrame("Button", nil, parent)
     widget:SetSize(width, 22)
+    widget.label = label(widget, fontObject("QuestFontNormalSmall", "GameFontNormal"), INK)
+    widget.label:SetJustifyH("CENTER")
+    widget.label:SetAllPoints()
+    widget:SetFontString(widget.label)
     widget:SetText(text)
+    local wash = widget:CreateTexture(nil, "HIGHLIGHT")
+    wash:SetAllPoints()
+    wash:SetColorTexture(EDGE[1], EDGE[2], EDGE[3], 0.12)
+    widget.underline = widget:CreateTexture(nil, "ARTWORK")
+    widget.underline:SetColorTexture(EDGE[1], EDGE[2], EDGE[3], 0.9)
+    widget.underline:SetHeight(2)
+    widget.underline:SetPoint("BOTTOMLEFT", widget, "BOTTOMLEFT", 10, 0)
+    widget.underline:SetPoint("BOTTOMRIGHT", widget, "BOTTOMRIGHT", -10, 0)
+    widget.underline:Hide()
     widget:SetScript("OnClick", onClick)
     return widget
+end
+
+local function markButton(widget, marked)
+    widget.underline:SetShown(marked)
+    local color = marked and INK or FADED
+    widget.label:SetTextColor(color[1], color[2], color[3])
+    if marked then widget:Disable() else widget:Enable() end
 end
 
 -- A vertical scroll area filling the page (below a region, if given); returns the scroll child.
@@ -75,13 +102,13 @@ function Window:Init(settings)
 end
 
 function Window:BuildStory(page)
-    self.heading = label(page, "GameFontNormalLarge", INK)
+    self.heading = label(page, fontObject("QuestTitleFont", "GameFontNormalLarge"), INK)
     self.heading:SetPoint("TOPLEFT", page, "TOPLEFT", 0, 0)
     self.heading:SetWidth(WIDTH - 2 * PAD)
-    self.zone = label(page, "GameFontNormalSmall", FADED)
+    self.zone = label(page, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED)
     self.zone:SetPoint("TOPLEFT", self.heading, "BOTTOMLEFT", 0, -4)
     self.storyChild = scrollArea(page, self.zone)
-    self.body = label(self.storyChild, "GameFontHighlight", INK)
+    self.body = label(self.storyChild, fontObject("QuestFont", "GameFontHighlight"), INK)
     self.body:SetJustifyV("TOP")
     self.body:SetPoint("TOPLEFT", self.storyChild, "TOPLEFT", 0, 0)
     self.body:SetWidth(WIDTH - 2 * PAD - 26)
@@ -108,7 +135,7 @@ function Window:BuildSettings(page)
     attachText:SetPoint("LEFT", self.attachCheck, "RIGHT", 2, 0)
     attachText:SetText(L("OPT_ATTACH"))
 
-    self.sizeButton = button(page, "", 180, function()
+    self.sizeButton = inkButton(page, "", 180, function()
         settings.size = settings.size % #SIZES + 1
         Window:Update()
     end)
@@ -121,7 +148,7 @@ function Window:BuildSettings(page)
 end
 
 function Window:Build()
-    local frame = CreateFrame("Frame", nil, UIParent, "BackdropTemplate")
+    local frame = CreateFrame("Frame", nil, UIParent)
     frame:Hide()
     frame:SetSize(WIDTH, HEIGHT)
     frame:SetFrameStrata("HIGH")
@@ -139,26 +166,31 @@ function Window:Build()
 
     local background = frame:CreateTexture(nil, "BACKGROUND")
     background:SetAllPoints()
-    background:SetColorTexture(unpack(PARCHMENT))
-    if frame.SetBackdrop then
-        frame:SetBackdrop({ edgeFile = "Interface\\Tooltips\\UI-Tooltip-Border", edgeSize = 16 })
-        frame:SetBackdropBorderColor(unpack(EDGE))
-    end
+    self.parchment = background:SetTexture(MEDIA .. "Parchment") and true or false
+    if not self.parchment then background:SetColorTexture(unpack(PARCHMENT)) end
 
-    local title = label(frame, "GameFontNormalLarge", INK)
-    title:SetPoint("TOP", frame, "TOP", 0, -12)
+    local title = label(frame, fontObject("QuestTitleFont", "GameFontNormalLarge"), INK)
+    title:SetPoint("TOP", frame, "TOP", 0, -18)
     title:SetText("Wayfarer's Tale")
+    local divider = frame:CreateTexture(nil, "ARTWORK")
+    divider:SetSize(220, 16)
+    divider:SetPoint("TOP", title, "BOTTOM", 0, -2)
+    if divider:SetTexture(MEDIA .. "Divider") then
+        divider:SetVertexColor(EDGE[1], EDGE[2], EDGE[3], 0.9)
+    else
+        divider:Hide()
+    end
     local close = CreateFrame("Button", nil, frame, "UIPanelCloseButton")
-    close:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -2, -2)
+    close:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -6, -6)
     close:SetScript("OnClick", function() Window:Hide() end)
 
     self.frame, self.tabs, self.pages = frame, {}, {}
     local tabWidth = (WIDTH - 2 * PAD) / #TABS
     for position, name in ipairs(TABS) do
-        local tab = button(frame, L("TAB_" .. name), tabWidth, function() Window:Open(name, true) end)
-        tab:SetPoint("TOPLEFT", frame, "TOPLEFT", PAD + (position - 1) * tabWidth, -36)
+        local tab = inkButton(frame, L("TAB_" .. name), tabWidth, function() Window:Open(name, true) end)
+        tab:SetPoint("TOPLEFT", frame, "TOPLEFT", PAD + (position - 1) * tabWidth, -56)
         local page = CreateFrame("Frame", nil, frame)
-        page:SetPoint("TOPLEFT", frame, "TOPLEFT", PAD, -70)
+        page:SetPoint("TOPLEFT", frame, "TOPLEFT", PAD, -90)
         page:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -PAD, PAD)
         self.tabs[name], self.pages[name] = tab, page
     end
@@ -199,8 +231,11 @@ function Window:UpdateHistory()
             row = CreateFrame("Button", nil, self.historyChild)
             row:SetSize(WIDTH - 2 * PAD - 26, ROW_HEIGHT)
             row:SetPoint("TOPLEFT", self.historyChild, "TOPLEFT", 0, -(position - 1) * ROW_HEIGHT)
-            row.text = label(row, "GameFontHighlight", INK)
+            row.text = label(row, fontObject("QuestFont", "GameFontHighlight"), INK)
             row.text:SetAllPoints()
+            local wash = row:CreateTexture(nil, "HIGHLIGHT")
+            wash:SetAllPoints()
+            wash:SetColorTexture(EDGE[1], EDGE[2], EDGE[3], 0.12)
             row:SetScript("OnClick", function() Window:ShowQuest(row.questID) end)
             self.rows[position] = row
         end
@@ -216,7 +251,7 @@ function Window:Update()
     if not self.frame or not self.frame:IsShown() then return end
     for _, name in ipairs(TABS) do
         self.pages[name]:SetShown(name == self.tab)
-        if name == self.tab then self.tabs[name]:Disable() else self.tabs[name]:Enable() end
+        markButton(self.tabs[name], name == self.tab)
     end
     self.attachCheck:SetChecked(self.settings.attach)
     self.sizeButton:SetText(L("OPT_SIZE"):format(L("SIZE_" .. self.settings.size)))

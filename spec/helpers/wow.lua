@@ -22,7 +22,7 @@ local function noop() end
 for _, method in ipairs({ "SetSize", "SetWidth", "SetFrameStrata", "SetToplevel", "SetClampedToScreen",
     "SetMovable", "EnableMouse", "RegisterForDrag", "StartMoving", "StopMovingOrSizing", "SetAllPoints",
     "SetColorTexture", "SetBackdrop", "SetBackdropBorderColor", "SetTextColor", "SetJustifyH", "SetJustifyV",
-    "SetScrollChild", "SetFontObject" }) do
+    "SetScrollChild", "SetFontObject", "SetFontString", "SetVertexColor" }) do
     widget[method] = noop
 end
 function widget:RegisterEvent(event)
@@ -76,33 +76,37 @@ function widget:Click()
     if self.kind == "CheckButton" then self.checked = not self.checked end
     self:RunScript("OnClick", "LeftButton")
 end
-function widget:CreateFontString()
+function widget:CreateFontString(_, _, template)
     return setmetatable({ world = self.world, parent = self, shown = true, points = {}, scripts = {}, hooks = {},
-        font = "Fonts\\FRIZQT__.TTF", fontSize = 12, kind = "FontString" }, widget)
+        font = "Fonts\\FRIZQT__.TTF", fontSize = 12, kind = "FontString", template = template }, widget)
 end
 function widget:CreateTexture()
     return setmetatable({ world = self.world, parent = self, shown = true, points = {}, scripts = {}, hooks = {},
         kind = "Texture" }, widget)
+end
+-- Like the client: true when the file loaded. noMedia makes every addon texture fail.
+function widget:SetTexture(path)
+    self.texture = path
+    return not self.world.noMedia
 end
 
 local function newFrame(world, kind, name, parent, template)
     local frame = setmetatable({ world = world, kind = kind, name = name, parent = parent, template = template,
         shown = true, enabled = true, points = {}, scripts = {}, hooks = {} }, widget)
     if world.badTemplates[template or ""] then error("unknown template " .. template) end
-    if template == "BackdropTemplate" and world.noBackdrop then frame.SetBackdrop = nil end
     world.frames[#world.frames + 1] = frame
     return frame
 end
 
 -- options: quests = { {id=, title=}, ... }, loaded = { AddonName = true },
 -- packs = { AddonName = function(WayfarersTale) end }, locale, saved, apiMissing = { "Name" },
--- badTemplates = { TemplateName = true } (CreateFrame fails with it), noBackdrop (frames lack SetBackdrop)
+-- badTemplates = { TemplateName = true } (CreateFrame fails with it), noMedia (textures fail to load)
 function M.new(options)
     options = options or {}
     local world = { events = {}, timers = {}, printed = {}, errors = {}, now = 1000,
         quests = options.quests or {}, watched = {}, loaded = options.loaded or {}, packs = options.packs or {},
         loadCalls = {}, frames = {}, badTemplates = options.badTemplates or {},
-        noBackdrop = options.noBackdrop }
+        noMedia = options.noMedia }
     local env = setmetatable({}, { __index = _G })
     env._G = env
     world.env = env
