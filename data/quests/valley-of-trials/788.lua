@@ -2,6 +2,7 @@ return {
     id = 788,
     zone = 363,
     spoiler = 0,
+    chain = { prev = 4641 }, -- 787 (optional lore quest) leads here too; 4641 is the main path
     source = "enUS/esES: QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text after the English story",
     text = {
         deDE = {
