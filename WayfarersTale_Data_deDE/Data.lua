@@ -29,9 +29,11 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:11829"] = "Un'Goro-Asche",
         ["item:11835"] = "Gehirn der Gorishischwarmkönigin",
         ["item:11837"] = "Gorishiduftdrüse",
+        ["item:12334"] = "Frosthagelsplitter",
         ["item:12360"] = "Arkanitbarren",
         ["item:12738"] = "Dalsons Plumpskloschlüssel",
         ["item:12739"] = "Dalsons Schrankschlüssel",
+        ["item:12822"] = "Toxinschrecken-Tröpfchen",
         ["item:12900"] = "Annalen von Darrowshire",
         ["item:13542"] = "Dämonenkasten",
         ["item:13546"] = "Blutbauchfisch",
@@ -114,35 +116,48 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10182"] = "Rexxar",
         ["npc:10267"] = "Tinkee Steamboil",
         ["npc:10302"] = "Krakle",
+        ["npc:10303"] = "Storm Shadowhoof",
+        ["npc:10305"] = "Umi Rumplesnicker",
         ["npc:10306"] = "Trull Failbane",
+        ["npc:10307"] = "Hexendoktorin Mau'ari",
         ["npc:10321"] = "Aschenschwinge",
         ["npc:10377"] = "Elu",
         ["npc:10427"] = "Pao'ka Swiftmountain",
         ["npc:10428"] = "Motega Firemane",
+        ["npc:10431"] = "Gregor Greystone",
         ["npc:10460"] = "Ausgrabungsleiter Ironboot",
         ["npc:10468"] = "Felnok Steelspring",
         ["npc:10537"] = "Klippenbehüter Longhorn",
         ["npc:10539"] = "Hagar Lightninghoof",
+        ["npc:10637"] = "Malyfous Darkhammer",
         ["npc:10638"] = "Kanati Greycloud",
         ["npc:10645"] = "Thalia Amberhide",
         ["npc:10646"] = "Lakota Windsong",
         ["npc:10667"] = "Chromie",
         ["npc:1068"] = "Gorn",
+        ["npc:10737"] = "Shy-Rotam",
         ["npc:10739"] = "Mulgris Deepriver",
         ["npc:10781"] = "Königlicher Vorarbeiter Bauhaus",
+        ["npc:10806"] = "Ursius",
+        ["npc:10807"] = "Brumeran",
         ["npc:10837"] = "Hochexekutor Derrington",
         ["npc:10839"] = "Argentumoffizier Garush",
         ["npc:10879"] = "Künder Balthazad",
         ["npc:10880"] = "Kriegsrufer Gorlach",
         ["npc:10881"] = "Kliffläufer Windstrider",
+        ["npc:10918"] = "Lorax",
+        ["npc:10920"] = "Kelek Skykeeper",
         ["npc:10921"] = "Taronn Redfeather",
         ["npc:10922"] = "Greta Mosshoof",
         ["npc:10929"] = "Haleh",
         ["npc:10941"] = "Wizlo Bearingshiner",
         ["npc:10976"] = "Jeziba",
+        ["npc:10977"] = "Quixxil",
+        ["npc:10978"] = "Legacki",
         ["npc:11019"] = "Jessir Moonbow",
         ["npc:11022"] = "Alexi Barov",
         ["npc:11036"] = "Leonid Barthalomew der Geachtete",
+        ["npc:11039"] = "Fürst Nicholas Zverenhoff",
         ["npc:11055"] = "Schattenpriesterin Vandis",
         ["npc:11057"] = "Apotheker Dithers",
         ["npc:11259"] = "Nataka Longhorn",
@@ -161,6 +176,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11624"] = "Taiga Wisemane",
         ["npc:11625"] = "Cork Gizelton",
         ["npc:11626"] = "Rigger Gizelton",
+        ["npc:11754"] = "Meggi Peppinrocker",
+        ["npc:11755"] = "Harlo Wigglesworth",
         ["npc:11758"] = "Andi Lynn",
         ["npc:11811"] = "Narain Soothfancy",
         ["npc:11820"] = "Locke Okarr",
@@ -403,6 +420,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:5641"] = "Takata Steelblade",
         ["npc:5760"] = "Lord Azrethoc",
         ["npc:5769"] = "Erzdruide Hamuul Runetotem",
+        ["npc:5770"] = "Nara Wildmane",
         ["npc:5771"] = "Jugkar Grim'rod",
         ["npc:5901"] = "Islen Waterseer",
         ["npc:5955"] = "Tooga",
@@ -506,6 +524,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:9999"] = "Ringo",
         ["object:138492"] = "Splitter von Myzrael",
         ["object:149025"] = "Wachposten-Kohlenpfanne",
+        ["object:176091"] = "Kessel der Totenwaldfelle",
         ["object:1761"] = "Proklamation von Hillsbrad",
         ["object:176192"] = "Verzeichnis der Abtrünnigen",
         ["object:1768"] = "Flamme von Azel",
@@ -3296,6 +3315,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Kampf gegen den Entweiher.",
             ["zone"] = "Verwüstete Lande",
         },
+        [3783] = {
+            ["chain"] = {
+                ["next"] = 977,
+            },
+            ["narrative"] = "Umi Rumplesnicker arbeitet heimlich an einer Erfindung: einem mechanischen Yeti, mit dem sie ihre Freunde überraschen will. Sie will beweisen, dass auch sie etwas Außergewöhnliches erfinden kann. Damit ihr Yeti echt aussieht, braucht sie zehn dicke Yetifelle von den Yetis in Winterspring.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Umi hat ein Geheimprojekt.",
+            ["zone"] = "Winterspring",
+        },
         [379] = {
             ["chain"] = {
                 ["prev"] = 243,
@@ -4042,6 +4071,27 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Brief nach Winterspring.",
             ["zone"] = "Brennende Steppe",
         },
+        [4809] = {
+            ["chain"] = {
+                ["next"] = 4810,
+                ["prev"] = 4808,
+            },
+            ["narrative"] = "Felnok Steelspring hat fast alles beisammen, was Tinkee Steamboil für ihren Versuch mit gefrorenen Dracheneiern braucht. Es fehlen nur noch Hörner der Eiswindschimären, in denen sich die Kälte dieser Tiere sammelt. Bring ihm acht unbeschädigte Hörner, denn gesprungene taugen nichts.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Kälte, gesammelt in einem Horn.",
+            ["zone"] = "Winterspring",
+        },
+        [4810] = {
+            ["chain"] = {
+                ["prev"] = 4809,
+            },
+            ["narrative"] = "Felnok Steelspring hat die Bauteile fertig und gut verpackt. Bring Felnoks Paket zu Tinkee Steamboil in die brennende Steppe, damit sie mit ihren Versuchen an den Dracheneiern weitermachen kann. Und vergiss nicht, ihr auszurichten, dass sie ihm etwas schuldet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Paket für Tinkee.",
+            ["zone"] = "Winterspring",
+        },
         [4821] = {
             ["narrative"] = "Gerüchten zufolge liegt in einer Schlangenhöhle in Tausend Nadeln ein seltsames Ei, das die Schlangen bewachen, als wäre es ihr eigenes. Bisher ist niemand nah genug herangekommen, um es genauer anzusehen. Hagar Lightninghoof am Freiwindposten will es untersuchen, und du sollst es finden.",
             ["review"] = "checked",
@@ -4059,6 +4109,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Vergeltung an den Galak.",
             ["zone"] = "Tausend Nadeln",
+        },
+        [4842] = {
+            ["chain"] = {
+                ["prev"] = 980,
+            },
+            ["narrative"] = "Donova Snowden glaubt nicht, dass ein Vulkan die Quellen wärmt, sondern etwas viel Bedrohlicheres. Sie schickt dich weit in den Süden von Winterspring, in eine Schlucht, in der die Luft schwül und drückend wird und sich der Himmel verdunkelt. Sieh dir den Ort mit eigenen Augen an und berichte ihr dann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Was wärmt die Quellen wirklich?",
+            ["zone"] = "Winterspring",
         },
         [485] = {
             ["chain"] = {
@@ -4090,6 +4150,26 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Mordkomplott gegen einen Jäger.",
             ["zone"] = "Tausend Nadeln",
+        },
+        [4882] = {
+            ["chain"] = {
+                ["next"] = 4883,
+            },
+            ["narrative"] = "Als der Wildekin fiel, rutschte ihm eine Halskette mit blauen Federn vom Hals. Sie leuchtet hell auf und verblasst langsam wieder, immer im Wechsel, und du weißt nicht, was das bedeutet. Trull Failbane am Blutgiftposten im Teufelswald kennt sich mit den Wildekin gut aus. Frag ihn, was es damit auf sich hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine leuchtende Halskette gibt dir Rätsel auf.",
+            ["zone"] = "Winterspring",
+        },
+        [4883] = {
+            ["chain"] = {
+                ["prev"] = 4882,
+            },
+            ["narrative"] = "Trull Failbane kennt die Wildekin in Winterspring gut, doch von ihrer Magie versteht er nach eigenen Worten nichts. Er schickt dich mit der Halskette zu Nara Wildmane in Thunder Bluff. Sie ist eine Expertin auf diesem Gebiet und kann das Schmuckstück sicher untersuchen und bestimmen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Für Magie braucht es eine Expertin.",
+            ["zone"] = "Winterspring",
         },
         [4904] = {
             ["narrative"] = "Arnak Grimmtotem wollte Lakota Windsong heiraten. Als sie ablehnte, entführte er sie und tötete ihren Bruder, der ihn aufhalten wollte. Nun sitzt sie auf dem Düsterwolkengipfel fest und will zurück zu Thalia Amberhide am Freiwindposten, die sich bestimmt große Sorgen macht.",
@@ -4346,6 +4426,47 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Splitter mit der Kraft eines Halbgottes.",
             ["zone"] = "Brachland",
         },
+        [5054] = {
+            ["chain"] = {
+                ["next"] = 5055,
+            },
+            ["narrative"] = "Storm Shadowhoof in Everlook schickt dich auf eine gefährliche Jagd. Sein erstes Ziel ist Ursius, ein Splitterzahnbär, so gerissen und flink, dass schon viele Jäger, die ihn verfolgten, selbst zur Beute wurden. Er streift durch die Hügel nordwestlich von Everlook. Spür ihn auf, bevor er merkt, dass du hinter ihm her bist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bär, der Jäger jagt.",
+            ["zone"] = "Winterspring",
+        },
+        [5055] = {
+            ["chain"] = {
+                ["next"] = 5056,
+                ["prev"] = 5054,
+            },
+            ["narrative"] = "Als Nächstes schickt dich Storm Shadowhoof gegen Brumeran, eine Eiswindschimäre. Hinter ihrer Anmut verbirgt sich tödliche Gefahr, und schon so mancher, der ihr in die Quere kam, hat das mit dem Leben bezahlt. Such sie in den verschneiten Weiten von Winterspring und miss dich mit ihrer Schnelligkeit und List.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Anmutig, schnell und tödlich.",
+            ["zone"] = "Winterspring",
+        },
+        [5056] = {
+            ["chain"] = {
+                ["prev"] = 5055,
+            },
+            ["narrative"] = "Wer Shy-Rotam bezwingt, die Matriarchin der Frostsäbler, verdient sich unter Jägern großen Respekt, meint Storm Shadowhoof. Um sie herauszulocken, brauchst du hochheiliges Frostsäblerfleisch von ihren eigenen Artgenossen im Norden von Winterspring. Leg es an ihrem Stein ab, und ihr Zorn wird sie zu dir führen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Herrin der Frostsäbler wartet.",
+            ["zone"] = "Winterspring",
+        },
+        [5057] = {
+            ["chain"] = {
+                ["prev"] = 5056,
+            },
+            ["narrative"] = "Deine Siege beweisen Storm Shadowhoof, dass dein Ruf dir zu Recht vorauseilt: Du bist entschlossen und außergewöhnlich fähig. Er gibt dir seinen Gutschein mit und schickt dich zu seinem Freund Melor Stonehoof in Thunder Bluff. Der erinnert sich an deine früheren Taten und will sicher hören, was du seitdem erreicht hast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein alter Freund will von deinen Taten hören.",
+            ["zone"] = "Winterspring",
+        },
         [5058] = {
             ["narrative"] = "Auf Dalsons Tränenfeld liegt das Tagebuch von Mrs. Dalson. Ihre letzten Einträge erzählen von ihrem Mann Harold, der sich verwandelt hat, von einem Ort, an dem sie ihn einschloss, und von einem Schrank mit ihren Habseligkeiten. Auch Schlüssel erwähnt sie.",
             ["review"] = "checked",
@@ -4388,6 +4509,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein heiliges Feuer muss entzündet werden.",
             ["zone"] = "Tausend Nadeln",
         },
+        [5063] = {
+            ["chain"] = {
+                ["prev"] = 5047,
+            },
+            ["narrative"] = "Malyfous Darkhammer in Everlook bietet dir an, die Kappe des scharlachroten Wissenden anfertigen zu lassen, ein feines Stück für jeden Zauberkundigen. Dafür braucht er einen makellosen Balg der Bestie, ausgefranste Monstrositätenstickereien, Arkankristalle und verzauberte scharlachrote Fäden. Außerdem verlangt er 50 Gold für die Arbeit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Kappe für Zauberkundige, wenn die Zutaten stimmen.",
+            ["zone"] = "Winterspring",
+        },
         [5064] = {
             ["chain"] = {
                 ["prev"] = 4841,
@@ -4397,6 +4528,26 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Geheime Treffen der Grimmtotem.",
             ["zone"] = "Tausend Nadeln",
+        },
+        [5067] = {
+            ["chain"] = {
+                ["prev"] = 5047,
+            },
+            ["narrative"] = "Noch nie ist es jemandem gelungen, die Gamaschen von Arcana herzustellen. Malyfous Darkhammer glaubt trotzdem, dass es unter den richtigen Umständen möglich ist. Bring ihm einen makellosen Balg der Bestie, ausgefranste Monstrositätenstickereien, Arkanitbarren und Frostraunens Balsamierungsflüssigkeit, dazu 50 Gold, dann wagt er den Versuch.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Etwas, das noch nie gelungen ist.",
+            ["zone"] = "Winterspring",
+        },
+        [5068] = {
+            ["chain"] = {
+                ["prev"] = 5047,
+            },
+            ["narrative"] = "Nur eine einzige Brustplatte des Blutdurstes wurde je gefertigt, und zwar für Garona. Die Handwerker von Malyfous Darkhammer trauen sich zu, sie nachzubauen, wenn du ihnen das Nötige lieferst: einen makellosen Balg der Bestie, ausgefranste Monstrositätenstickereien, Arkanitbarren und Häute des Schattens. Für die Arbeit verlangt er außerdem 50 Gold.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Panzer, wie ihn einst Garona trug.",
+            ["zone"] = "Winterspring",
         },
         [507] = {
             ["chain"] = {
@@ -4418,6 +4569,70 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Anhänger für den Kriegshäuptling.",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [5082] = {
+            ["chain"] = {
+                ["prev"] = 6603,
+            },
+            ["narrative"] = "Die Furbolgs der Winterfelle bewachen die Thermalquellen immer aggressiver, und Donova Snowden kommt mit ihrer Forschung kaum noch weiter. Dabei will sie herausfinden, woher das Wasser seine seltsamen Eigenschaften hat. Dünn die Reihen der Pfadfinder, Höhlenbehüter und Totemiker der Winterfelle aus, damit sie in Ruhe arbeiten kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Furbolgs lassen Donova nicht in Ruhe.",
+            ["zone"] = "Winterspring",
+        },
+        [5083] = {
+            ["chain"] = {
+                ["next"] = 5084,
+            },
+            ["narrative"] = "Ein Furbolg der Winterfelle hatte ein leeres Fläschchen bei sich. Am Boden klebt noch ein Rest grüner Flüssigkeit, die beinahe zu leuchten scheint. Was es damit auf sich hat, weißt du nicht, aber Donova Snowden kennt die Quellen und die Furbolgs dort. Bring ihr das leere Feuerwasserfläschchen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein leeres Fläschchen mit seltsamem Rest.",
+            ["zone"] = "Winterspring",
+        },
+        [5084] = {
+            ["chain"] = {
+                ["next"] = 5085,
+                ["prev"] = 5083,
+            },
+            ["narrative"] = "Die grünliche Flüssigkeit erinnert Donova Snowden an den Schlamm im Teufelswald. Außerdem hat sie Läufer der Winterfelle durch die Holzschlundfeste ziehen sehen. Sie vermutet, dass die Winterfelle Geschäfte mit den Totenwaldfellen machen, einem verderbten Stamm hinter der Holzschlundfeste. Durchsuche das Furbolglager der Totenwaldfelle im nördlichen Teufelswald nach Beweisen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Führt die Spur in den Teufelswald?",
+            ["zone"] = "Winterspring",
+        },
+        [5085] = {
+            ["chain"] = {
+                ["next"] = 5086,
+                ["prev"] = 5084,
+            },
+            ["narrative"] = "Im Kessel der Totenwaldfelle brodelt eine grünliche Masse, die dem Inhalt des Fläschchens verdächtig ähnelt. Womöglich ist sie so verderbt wie die Furbolgs, die sie gebraut haben. Wenn die Winterfelle dasselbe zu sich nehmen, droht ihnen vielleicht das gleiche Schicksal. Nimm eine Probe mit und berichte Donova Snowden, was du entdeckt hast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Glibber kommt dir bekannt vor.",
+            ["zone"] = "Winterspring",
+        },
+        [5086] = {
+            ["chain"] = {
+                ["next"] = 5087,
+                ["prev"] = 5085,
+            },
+            ["narrative"] = "Donova Snowden vermutet in der Mischung giftige Bestandteile verderbter Kreaturen, doch um das zu prüfen, braucht sie Vergleichsproben. Die Toxinschrecken im Teufelswald kommen als Quelle in Frage. Bring ihr drei Toxinschrecken-Tröpfchen, damit sie ihrer Vermutung nachgehen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gift zum Vergleich.",
+            ["zone"] = "Winterspring",
+        },
+        [5087] = {
+            ["chain"] = {
+                ["next"] = 5121,
+                ["prev"] = 5086,
+            },
+            ["narrative"] = "Donova Snowden hat entdeckt, dass das Wasser der Quellen die Substanz entgiftet, ihre vorübergehende Wirkung aber erhält. Deshalb bewachen die Winterfelle die Quellen so verbissen. Ihre Läufer tragen den Nachschub zu Fuß ins Lager der Winterfelle. Fang sie ab und nimm ihnen ihre Lieferung ab, damit der Nachschub ausbleibt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Schneide den Winterfellen den Nachschub ab.",
+            ["zone"] = "Winterspring",
         },
         [5088] = {
             ["chain"] = {
@@ -4488,6 +4703,53 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Vier Türme, eine Fackel.",
             ["zone"] = "Westliche Pestländer",
+        },
+        [5121] = {
+            ["chain"] = {
+                ["prev"] = 5087,
+            },
+            ["narrative"] = "Seit die Winterfelle die seltsame Substanz zu sich nehmen, sind sie ungewöhnlich aggressiv, und Donova Snowden glaubt, dass ihr Anführer das anordnet. Zieh nach Osten ins Lager der Winterfelle und halte den Oberhäuptling auf, bevor alles noch schlimmer wird. Was dem Stamm schon angetan wurde, lässt sich vielleicht nicht mehr gutmachen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Häuptling muss gestoppt werden.",
+            ["zone"] = "Winterspring",
+        },
+        [5123] = {
+            ["chain"] = {
+                ["prev"] = 5087,
+            },
+            ["narrative"] = "Das Logbuch, das du bei den Winterfellen gefunden hast, steckt voller Aufzeichnungen, doch die grobe Schrift kannst du nicht lesen. Vielleicht kann Donova Snowden sie entziffern und herausfinden, was die Furbolgs treiben. Bring ihr das kunstlos geschriebene Logbuch.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Buch voller Kritzeleien.",
+            ["zone"] = "Winterspring",
+        },
+        [5124] = {
+            ["chain"] = {
+                ["prev"] = 5103,
+            },
+            ["narrative"] = "Malyfous Darkhammer will die ungebrannten Plattenstulpen haben, die du gefunden hast, um hinter ihr Rezept zu kommen. Im Gegenzug soll auch für dich etwas dabei herausspringen. Besorg ihm dafür verzauberte Thoriumbarren, Essenzen des Feuers und Sternrubine, das gewöhnliche Thorium steuert er selbst bei. Zeit ist Geld, und von beidem hat er wenig.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Malyfous will hinter das Geheimnis der Stulpen kommen.",
+            ["zone"] = "Winterspring",
+        },
+        [5126] = {
+            ["narrative"] = "Ein Satyr namens Lorax läuft unruhig auf und ab und führt Selbstgespräche. Er scheint bereit, dir Rede und Antwort zu stehen. Hör dir an, was er zu sagen hat, bevor du entscheidest, was du von ihm hältst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Satyr, der mit sich selbst redet.",
+            ["zone"] = "Winterspring",
+        },
+        [5128] = {
+            ["chain"] = {
+                ["prev"] = 5123,
+            },
+            ["narrative"] = "Die unmittelbare Gefahr durch die Winterfelle ist gebannt, doch das Logbuch könnte noch verraten, warum sie die Substanz herstellen und trinken. Donova Snowden schickt dich damit zu Kelek Skykeeper im südlichen Teufelswald, der sich mit Furbolgs auskennt und die Schrift vielleicht deuten kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das Logbuch braucht einen Kenner der Furbolgs.",
+            ["zone"] = "Winterspring",
         },
         [513] = {
             ["chain"] = {
@@ -4584,6 +4846,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Geläutertes Wasser auf dem Weg zurück in den Teufelswald.",
             ["zone"] = "Teufelswald",
         },
+        [5161] = {
+            ["chain"] = {
+                ["next"] = 5162,
+                ["prev"] = 5160,
+            },
+            ["narrative"] = "Der blaue Drachenschwarm weiß, was Deathwings Brut unter Nefarian plant. Doch Blackrock ist gut geschützt, und die Blauen können dort kaum selbst eingreifen. Haleh bietet dir an, dich mit ihrer Macht zu stärken, damit du an ihrer Stelle handelst. Der Weg ist gefährlich: Überleg dir gut, ob du die Hilfe annimmst, und sprich dann wieder mit ihr.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Haleh bietet dir die Macht ihres Schwarms an.",
+            ["zone"] = "Winterspring",
+        },
         [5162] = {
             ["chain"] = {
                 ["next"] = 5164,
@@ -4594,6 +4867,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Haleh schickt dich zu einem weisen Helfer.",
             ["zone"] = "Westliche Pestländer",
+        },
+        [5163] = {
+            ["chain"] = {
+                ["prev"] = 977,
+            },
+            ["narrative"] = "Umi Rumplesnicker hat ihren Yeti fertig, und jetzt soll er ihre Freunde erschrecken. Nimm den mechanischen Yeti mit und erschreck damit Legacki in Everlook, Sprinkle in Gadgetzan in Tanaris und Quixxil in Marshals Zuflucht im Un'Goro Krater. Danach bring ihn zurück und erzähl ihr, wie die drei reagiert haben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zeit für einen Streich unter Freunden.",
+            ["zone"] = "Winterspring",
         },
         [5164] = {
             ["chain"] = {
@@ -5705,6 +5988,20 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Buch voller Geheimnisse der Naga.",
             ["zone"] = "Desolace",
         },
+        [6029] = {
+            ["narrative"] = "Gregor Greystone vertritt die Argentumdämmerung in Everlook, und sein Bericht über die Fortschritte hier muss ins Bollwerk. Dafür braucht er jemanden, der zuverlässig ist. Bring den Everlook-Bericht zu Argentumoffizier Garush im Bollwerk in den Westlichen Pestländern. So lernst du den Offizier kennen, und vielleicht hat er weitere Aufgaben für dich.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bericht für das Bollwerk.",
+            ["zone"] = "Winterspring",
+        },
+        [6030] = {
+            ["narrative"] = "Umbranse der Geistsprecher, ein zurückgezogen lebendes Medium im Osten von Winterspring, hat der Argentumdämmerung ein Buch überlassen: Studien zur Geistersuche. Für Gregor Greystone ist es ein einziges Durcheinander unverständlicher Schrift. Fürst Nicholas Zverenhoff, einer der angesehensten Anführer der Dämmerung und ein brillanter Sprachkenner, kann es vielleicht entziffern. Bring es ihm in die Kapelle des Hoffnungsvollen Lichts.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Buch, das niemand lesen kann.",
+            ["zone"] = "Winterspring",
+        },
         [6031] = {
             ["narrative"] = "Die Furbolgs der Holzschlundfeste misstrauen Fremden. Das schützt sie, schadet aber dem Handel, und Runenstoff ist bei ihnen knapp. Seit ein seltener Besucher, ein Nachtelf, in einem Umhang aus Runenstoff kam, wünschen sie sich solche Kleidung. Meilosh bittet dich, Runenstoff zu bringen, und verspricht dir eine Belohnung dafür.",
             ["review"] = "checked",
@@ -6471,6 +6768,36 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Die Tarnung stößt an ihre Grenzen.",
             ["zone"] = "Marschen von Dustwallow",
+        },
+        [6603] = {
+            ["chain"] = {
+                ["next"] = 5082,
+            },
+            ["narrative"] = "Meggi Peppinrocker hat von Ärger in Winterspring gehört, aber was genau los ist, kann sie dir nicht sagen. Dafür kennt sie jemanden, der Bescheid weiß: Donova Snowden, die sich bei den Thermalquellen aufhält. Such sie dort auf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ärger in Winterspring, aber welcher?",
+            ["zone"] = "Winterspring",
+        },
+        [6605] = {
+            ["chain"] = {
+                ["next"] = 4505,
+            },
+            ["narrative"] = "Harlo Wigglesworth ist gerade aus dem Teufelswald zurück und hat am Blutgiftposten eine sehr seltsame Person getroffen: Winna Hazzard. Sie hatte nur ein einziges Ziel im Kopf, und das erklärt sie dir lieber selbst. Vielleicht braucht sie deine Hilfe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Harlo hat eine seltsame Bekanntschaft gemacht.",
+            ["zone"] = "Winterspring",
+        },
+        [6606] = {
+            ["chain"] = {
+                ["next"] = 969,
+            },
+            ["narrative"] = "Harlo Wigglesworth hat gelernt, dass schon ein kleiner Vorteil viel ausmachen kann. Eine eigenwillige Hexendoktorin hat ihm gegen Bezahlung einen Glücksbringer gemacht, und der war sein Geld mehr als wert. Wenn du auch einen haben willst, sprich mit Hexendoktorin Mau'ari in Everlook.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein bisschen Glück kann nicht schaden.",
+            ["zone"] = "Winterspring",
         },
         [662] = {
             ["chain"] = {
@@ -7826,6 +8153,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Totem voller Verzweiflung.",
             ["zone"] = "Teufelswald",
         },
+        [8471] = {
+            ["narrative"] = "Du hast ein Ritualtotem der Winterfelle gefunden. Es ist schlicht gebaut, doch von ihm geht ein fast greifbares Gefühl von Furcht und Verzweiflung aus. Wenn viele Winterfelle so etwas tragen, würde das ihren Zustand erklären. Vielleicht kann einer der Furbolgs in der Holzschlundfeste etwas damit anfangen, sofern sie dir genug vertrauen, um mit dir zu reden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Totem voller Furcht und Verzweiflung.",
+            ["zone"] = "Winterspring",
+        },
         [848] = {
             ["narrative"] = "Das Wasser der Oasen verändert alles, was es nährt. Apotheker Helbrim sucht die Sporen der Pilze, die dort wachsen, denn die Apotheker erforschen, was das Land hergibt.",
             ["review"] = "checked",
@@ -8264,6 +8598,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Verrat in den eigenen Reihen.",
             ["zone"] = "Brachland",
         },
+        [8798] = {
+            ["chain"] = {
+                ["prev"] = 5163,
+            },
+            ["narrative"] = "Weil du ihr geholfen hast, ihren Freunden eine Lektion zu erteilen, will Umi Rumplesnicker dir zeigen, wie man selbst einen mechanischen Yeti baut. Dein Wissen über Ingenieurskunst reicht aus, um ihre Anleitung zu nutzen. Die Bauteile musst du allerdings selbst besorgen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Umi teilt ihr Geheimnis mit dir.",
+            ["zone"] = "Winterspring",
+        },
         [880] = {
             ["chain"] = {
                 ["prev"] = 877,
@@ -8620,6 +8964,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Knochen aus Andorhal für einen Schlüssel.",
             ["zone"] = "Westliche Pestländer",
         },
+        [969] = {
+            ["chain"] = {
+                ["next"] = 975,
+                ["prev"] = 6606,
+            },
+            ["narrative"] = "Hexendoktorin Mau'ari kann dir einen Glücksbringer machen, doch dafür braucht sie Frosthagelsplitter. Die Splitter haben starke spiegelnde Eigenschaften. Du findest sie in der Schlucht im Süden von Winterspring, und auch die Frosthagelriesen dort tragen sie bei sich. Bring ihr zehn davon, dann macht sie sich an die Arbeit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Glücksbringer will verdient sein.",
+            ["zone"] = "Winterspring",
+        },
         [974] = {
             ["chain"] = {
                 ["next"] = 980,
@@ -8629,6 +8984,27 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin rätselt über heiße Quellen.",
             ["zone"] = "Un'Goro Krater",
+        },
+        [975] = {
+            ["chain"] = {
+                ["prev"] = 969,
+            },
+            ["narrative"] = "Hexendoktorin Mau'ari hat die Splitter und bereitet deinen Glücksbringer vor. Dabei erklärt sie dir, wozu er gut ist: Solange du ihn bei dir trägst, findest du bei bestimmten Kreaturen E'ko, ganz besondere Gegenstände. Bring sie ihr, dann hilft sie dir im Gegenzug. Warte einen Moment, bis sie fertig ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Glücksbringer ist fast fertig.",
+            ["zone"] = "Winterspring",
+        },
+        [977] = {
+            ["chain"] = {
+                ["next"] = 5163,
+                ["prev"] = 3783,
+            },
+            ["narrative"] = "Mit dem Fell kann Umi Rumplesnicker die beweglichen Teile ihres Yetis verkleiden, doch es fehlen noch die Hörner. Bring ihr zwei makellose Yetihörner von den Yetis in Winterspring. Gebrochene oder stark beschädigte nimmt sie nicht, es müssen große, einwandfreie Stücke sein.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Yeti ohne Hörner? Undenkbar.",
+            ["zone"] = "Winterspring",
         },
         [980] = {
             ["chain"] = {
