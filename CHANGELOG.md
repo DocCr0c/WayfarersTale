@@ -2,6 +2,10 @@
 
 ## 0.1.0 – unreleased
 
+- Stories: 96 Barrens quests (Horde and neutral) in German and English. German place names follow the
+  German client, which keeps many English names (Crossroads, Sen'jin, Camp Taurajo, Ratchet).
+- Data: QuestieDB import extended to the Barrens.
+
 - Languages: German and English only; the Spanish language pack and all Spanish texts are removed.
 
 - Stories: 29 Durotar quests in German and English; QuestieDB import extended to Durotar.
