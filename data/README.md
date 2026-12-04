@@ -15,19 +15,23 @@ The build needs Lua 5.1 and a POSIX shell (macOS, Linux; on Windows Git Bash or 
 ```lua
 return {
     id = 788,                       -- must match the file name
-    zone = "Valley of Trials",      -- grouping in the history
+    zone = 363,                     -- AreaTable ID; name from {zone:363} in each language
     spoiler = 0,                    -- 0 none, 1 light, 2 heavy
     chain = { prev = 4641, next = 789 }, -- optional
     source = "where the story comes from",
     text = {
-        deDE = { narrative = "{npc:3143} …", teaser = "One sentence before accepting.", review = "checked" },
-        enUS = { narrative = "…", review = "draft" },
+        deDE = { narrative = "{npc:3143} …", teaser = "One sentence before accepting.", review = "checked",
+                 by = "Author or translator" },
+        enUS = { narrative = "…", review = "draft", by = "Author" },
     },
 }
 ```
 
 Rules checked by the build: known fields and languages (`deDE`, `enUS`, `esES`), `review` is `draft` or
-`checked`, narrative at most 100 words, teaser at most 30 words, every name placeholder resolvable.
+`checked`, `by` set, narrative at most 100 words, teaser at most 30 words, every name placeholder resolvable.
+
+`by` and `source` never go into the packs: nothing about authors is shown in the game. The build lists the
+authors per language in `CREDITS.md` (for release notes and a later "What's new" window).
 
 ## Names: `names/<locale>.lua`
 

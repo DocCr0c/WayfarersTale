@@ -15,19 +15,20 @@ local function write(path, content)
 end
 
 local GOOD = [[return {
-    id = 788, zone = "Valley of Trials", spoiler = 0, source = "test",
+    id = 788, zone = 363, spoiler = 0, source = "test",
     chain = { prev = 4641, next = 789 },
     text = {
-        deDE = { narrative = "{npc:3143} will dich prüfen.", teaser = "Eine erste Prüfung.", review = "checked" },
-        enUS = { narrative = "{npc:3143} wants to test you.", review = "draft" },
+        deDE = { narrative = "{npc:3143} will dich prüfen.", teaser = "Eine erste Prüfung.", review = "checked",
+            by = "Ana" },
+        enUS = { narrative = "{npc:3143} wants to test you.", review = "draft", by = "Ben" },
     },
 }]]
 
 local function setup(quest, names)
     local dir = tempDir()
     write(dir .. "quests/area/788.lua", quest or GOOD)
-    write(dir .. "names/deDE.lua", names or 'return { ["npc:3143"] = "Gornek" }')
-    write(dir .. "names/enUS.lua", 'return { ["npc:3143"] = "Gornek" }')
+    write(dir .. "names/deDE.lua", names or 'return { ["npc:3143"] = "Gornek", ["zone:363"] = "Tal der Prüfungen" }')
+    write(dir .. "names/enUS.lua", 'return { ["npc:3143"] = "Gornek", ["zone:363"] = "Valley of Trials" }')
     return dir
 end
 
@@ -42,6 +43,15 @@ describe("build script", function()
         assert.matches("Gornek will dich prüfen", data)
         assert.is_nil(data:find("{npc", 1, true))
         assert.is_nil(files["WayfarersTale_Data_esES/Data.lua"])
+        assert.matches('"Tal der Prüfungen"', data)
+        assert.is_nil(data:find("Ana", 1, true)) -- authors stay out of the game
+        assert.is_nil(data:find('"test"', 1, true)) -- so does the source
+    end)
+
+    it("lists authors per language in CREDITS.md", function()
+        local credits = Build.Run("./", setup())["CREDITS.md"]
+        assert.matches("## Deutsch\n\n%- Ana %(1 story%)", credits)
+        assert.matches("## English\n\n%- Ben %(1 story%)", credits)
     end)
 
     it("produces packs the addon can load", function()
@@ -72,7 +82,9 @@ describe("build script", function()
     end
 
     it("reports unresolved names", function()
-        assert.matches("deDE: narrative has unresolved name npc:3143", problemsFor(nil, "return {}"))
+        local found = problemsFor(nil, "return {}")
+        assert.matches("deDE: narrative has unresolved name npc:3143", found)
+        assert.matches("deDE: zone has no name zone:363", found)
     end)
 
     it("reports texts over the word limit", function()
@@ -88,6 +100,7 @@ describe("build script", function()
             { GOOD:gsub("spoiler = 0", "spoiler = 4"), "spoiler not 0%-2" },
             { GOOD:gsub('review = "draft"', 'review = "ok"'), "review invalid" },
             { GOOD:gsub(', review = "draft"', ""), "enUS: review missing" },
+            { GOOD:gsub(', by = "Ben"', ""), "enUS: by %(author%) missing" },
             { GOOD:gsub("enUS =", "frFR ="), "unknown locale frFR" },
             { GOOD:gsub("zone =", "zonee ="), 'unknown field "zonee"' },
             { GOOD:gsub("teaser =", "tease ="), 'deDE: unknown field "tease"' },

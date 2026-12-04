@@ -35,7 +35,7 @@ Die ersten Geschichten kommen für das Orc-Startgebiet (Tal der Prüfungen, Duro
 ## Installation
 
 1. Die ZIP-Datei des neuesten [Release](https://github.com/DocCr0c/WayfarersTale/releases) herunterladen.
-2. Den Ordner `WayfarersTale` nach `World of Warcraft/_forever_/Interface/AddOns/` entpacken
+2. Die Ordner `WayfarersTale` und `WayfarersTale_Data_*` (Sprachpakete, werden erst bei Bedarf geladen) nach `World of Warcraft/_forever_/Interface/AddOns/` entpacken
    (Ordnername des Forever-Clients: zu prüfen).
 
 ## Mitmachen
@@ -78,3 +78,4 @@ Jedes Release nennt außerdem automatisch die Autorinnen und Autoren der enthalt
 ## Lizenz
 
 GPL-3.0-or-later, siehe [LICENSE](LICENSE). Fremde Bestandteile: [NOTICE.md](NOTICE.md).
+Autorinnen und Autoren der Geschichten: [CREDITS.md](CREDITS.md).

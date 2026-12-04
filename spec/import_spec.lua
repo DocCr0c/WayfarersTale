@@ -27,7 +27,7 @@ local function fakeQuestieDB()
     write(q .. "foreverQuestDB.lua", db("questData", table.concat({
         '[4641] = {"Your Place In The World",{{10176}},{{3143}},1,1,130,nil,{"x"},nil,nil,nil,nil,nil,nil,nil,nil,'
             .. '363,nil,nil,nil,nil,788},',
-        '[788] = {"Cutting Teeth",{{3143}},{{3143}},1,2,0,nil,{"x"},nil,{{{3098}}},nil,nil,{4641},nil,nil,nil,363},',
+        '[788] = {"Cutting Teeth",{{3143}},{{3143}},1,2,0,nil,{"x"},nil,{{{3098}}},nil,nil,nil,nil,nil,nil,363},',
         '[11] = {"Elsewhere",{{1}},{{1}},1,1,0,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,12},',
     }, "\n")))
     write(q .. "foreverNpcDB.lua", db("npcData",
@@ -59,7 +59,7 @@ describe("QuestieDB import", function()
     it("takes givers, enders, chain and objectives", function()
         assert.same({ area = "valley-of-trials", givers = { 10176 }, enders = { 3143 }, next = 788,
             npcs = {}, items = {}, objects = {} }, data.quests[4641])
-        assert.equals(4641, data.quests[788].prev)
+        assert.equals(4641, data.quests[788].prev) -- completed from 4641's next
         assert.same({ 3098 }, data.quests[788].npcs)
     end)
 
@@ -79,7 +79,7 @@ describe("QuestieDB import", function()
         write(dir .. "generated/questiedb.lua", "return " .. Import.Render(data, ""))
         write(dir .. "names/deDE.lua", 'return { ["npc:3098"] = "Eber" }')
         write(dir .. "quests/area/788.lua", [[return { id = 788, source = "test", text = {
-            deDE = { narrative = "{npc:3143} schickt dich zu den {npc:3098}n.", review = "draft" } } }]])
+            deDE = { narrative = "{npc:3143} schickt dich zu den {npc:3098}n.", review = "draft", by = "x" } } }]])
         local files, problems = Build.Run("./", dir)
         assert.same({}, problems)
         local pack = files["WayfarersTale_Data_deDE/Data.lua"]
