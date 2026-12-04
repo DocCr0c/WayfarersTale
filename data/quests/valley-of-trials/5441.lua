@@ -7,7 +7,7 @@ return {
         deDE = {
             narrative = "Schlafende Peons halten die Holzarbeit im Tal auf. {npc:11378} drückt dir einen Knüppel in die Hand: Damit weckst du die Schläfer und schickst sie zurück an die Arbeit. Danach bekommt er sein Werkzeug wieder.",
             teaser = "Jemand muss die Arbeiter wieder wach bekommen.",
-            review = "draft",
+            review = "checked",
             by = "DocCr0c",
         },
         enUS = {

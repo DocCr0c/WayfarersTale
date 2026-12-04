@@ -5,9 +5,9 @@ return {
     source = "enUS/esES: QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text after the English story",
     text = {
         deDE = {
-            narrative = "Neuer Mut allein bringt {npc:3287} nicht in Sicherheit. {npc:3143} muss von seinen Wunden und davon erfahren, wo er liegt, damit aus dem Höhlenbau Hilfe kommen kann.",
+            narrative = "Neuer Mut allein bringt {npc:3287} nicht in Sicherheit. {npc:3143} muss erfahren, wie schwer er verletzt ist und wo er liegt, damit aus dem Höhlenbau Hilfe kommen kann.",
             teaser = "Eine Nachricht, die nicht warten kann.",
-            review = "draft",
+            review = "checked",
             by = "DocCr0c",
         },
         enUS = {

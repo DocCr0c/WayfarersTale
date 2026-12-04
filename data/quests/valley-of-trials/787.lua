@@ -7,7 +7,7 @@ return {
         deDE = {
             narrative = "{npc:3144} kehrte zur Horde zurück, als er von Thralls Vision hörte: ein Volk, frei vom Einfluss der Dämonen und von Schamanen geleitet. Wie deine Ausbildung weitergeht, erfährst du von {npc:3143}.",
             teaser = "Ein alter Krieger erzählt, warum er zurückkam.",
-            review = "draft",
+            review = "checked",
             by = "DocCr0c",
         },
         enUS = {

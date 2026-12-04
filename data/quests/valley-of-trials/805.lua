@@ -7,7 +7,7 @@ return {
         deDE = {
             narrative = "Was du über den Kult herausgefunden hast, darf nicht im Tal bleiben. {npc:3188} im Dorf Sen'jin muss davon erfahren und klären, ob dieselbe Verderbnis auch sein Dorf bedroht.",
             teaser = "Neuigkeiten für das Dorf Sen'jin.",
-            review = "draft",
+            review = "checked",
             by = "DocCr0c",
         },
         enUS = {

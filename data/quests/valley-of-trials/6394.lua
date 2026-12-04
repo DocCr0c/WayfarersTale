@@ -7,7 +7,7 @@ return {
         deDE = {
             narrative = "{npc:11378} hat seine Lieblingshacke in einer Höhle liegen lassen, als er sie erkundete. Inzwischen versperren gefährliche Kreaturen den Weg. Ein Zauber lässt die Hacke im Dunkeln leuchten, doch die Wesen um sie herum bleiben ein Hindernis.",
             teaser = "Ein vergessenes Werkzeug in einer dunklen Höhle.",
-            review = "draft",
+            review = "checked",
             by = "DocCr0c",
         },
         enUS = {

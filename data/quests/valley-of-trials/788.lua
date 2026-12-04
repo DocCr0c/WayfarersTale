@@ -7,7 +7,7 @@ return {
         deDE = {
             narrative = "{npc:3143} will seine Rekruten stärken, ohne sie einer unmöglichen Prüfung auszusetzen. Die Eber in der Umgebung sind dafür die passende erste Herausforderung, lange bevor du dich an die großen Bestien ferner Länder wagst.",
             teaser = "Eine erste Kampfprobe ganz in der Nähe.",
-            review = "draft",
+            review = "checked",
             by = "DocCr0c",
         },
         enUS = {
