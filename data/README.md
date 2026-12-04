@@ -39,3 +39,15 @@ return { ["npc:3143"] = "Gornek" }
 ```
 
 The packs carry the names they use as entities (`GetEntity("npc:3143")`).
+
+## Imported facts: `generated/questiedb.lua`
+
+Official names (enUS, deDE, esES), quest givers and enders, previous/next quest and objectives for the areas
+listed in `import.lua`, taken from QuestieDB's Forever data. Hand-written names in `names/<locale>.lua` win;
+a source without `chain` gets previous/next from here. Refresh it only when the area list changes:
+
+```bash
+git clone --depth 1 https://github.com/Questie/QuestieDB.git /tmp/qdb
+lua5.1 tools/import_questiedb.lua /tmp/qdb
+lua5.1 tools/build.lua
+```

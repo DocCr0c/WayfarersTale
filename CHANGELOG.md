@@ -4,6 +4,8 @@
 
 - Data: one source file per quest with name placeholders, name lists per language, build script
   `tools/build.lua` with data checks (CI fails on invalid or stale packs).
+- Data: build-time import of official names, quest givers and chains from QuestieDB (Forever) for the
+  Valley of Trials (`tools/import_questiedb.lua`).
 
 - Core: event bus, focus resolver with source priorities, story data interface with on-demand language packs,
   per-character history, adapter registry, `/wt`, `/wt verlauf`, `/wt selftest`.

@@ -15,7 +15,9 @@
 --     },
 --   }
 -- Names in texts are placeholders like {npc:3143}, {quest:788}, {item:4905},
--- {object:12}, {zone:363}; data/names/<locale>.lua maps them to names.
+-- {object:12}, {zone:363}; data/names/<locale>.lua maps them to names, on top of
+-- the official names imported from QuestieDB (data/generated/questiedb.lua).
+-- Without a chain in the source, the build takes previous/next from the import.
 local Build = { log = io.stderr, out = io.stdout }
 
 Build.LOCALES = { "deDE", "enUS", "esES" }
@@ -148,11 +150,15 @@ function Build.Run(root, dataDir)
     dataDir = dataDir or root .. "data/"
     local validate = loadValidator(root)
     local problems, names, packs = {}, {}, {}
+    -- Imported facts (tools/import_questiedb.lua); hand-written names win over imported ones.
+    local imported = loadTable(dataDir .. "generated/questiedb.lua") or { quests = {}, names = {} }
     for _, locale in ipairs(Build.LOCALES) do
         local path = dataDir .. "names/" .. locale .. ".lua"
         local list, err = loadTable(path)
         if not list and io.open(path) then problems[#problems + 1] = path .. ": " .. err end
-        names[locale] = list or {}
+        names[locale] = {}
+        for key, name in pairs(imported.names[locale] or {}) do names[locale][key] = name end
+        for key, name in pairs(list or {}) do names[locale][key] = name end
     end
     local seen = {}
     for _, path in ipairs(listFiles(dataDir .. "quests")) do
@@ -161,6 +167,10 @@ function Build.Run(root, dataDir)
         if not record then
             problems[#problems + 1] = short .. ": " .. err
         else
+            local facts = imported.quests[record.id]
+            if record.chain == nil and facts and (facts.prev or facts.next) then
+                record.chain = { prev = facts.prev, next = facts.next }
+            end
             local found = Build.Check(record, short, names, validate)
             for _, problem in ipairs(found) do problems[#problems + 1] = problem end
             if seen[record.id] then problems[#problems + 1] = short .. ": duplicate id, also in " .. seen[record.id] end
