@@ -2,7 +2,9 @@
 
 ## 0.1.0 – unreleased
 
-- Stories: 29 Durotar quests in German, English and Spanish; QuestieDB import extended to Durotar.
+- Languages: German and English only; the Spanish language pack and all Spanish texts are removed.
+
+- Stories: 29 Durotar quests in German and English; QuestieDB import extended to Durotar.
 
 - Reading window: the story of the quest in focus beside the quest log, the history (click a quest to read its
   story) and settings (open beside the quest log, text size). `/wt` opens it, `/wt verlauf` and `/wt optionen`
@@ -16,7 +18,7 @@
   `tools/build.lua` with data checks (CI fails on invalid or stale packs).
 - Data: build-time import of official names, quest givers and chains from QuestieDB (Forever) for the
   Valley of Trials (`tools/import_questiedb.lua`).
-- Stories: all 13 Valley of Trials quests in German (own texts, "du", teaser), English and Spanish
+- Stories: all 13 Valley of Trials quests in German (own texts, "du", teaser) and English
   (from QuestLore, MIT). Authors are listed in CREDITS.md, never in the game.
 
 - Core: event bus, focus resolver with source priorities, story data interface with on-demand language packs,

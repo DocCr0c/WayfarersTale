@@ -15,7 +15,7 @@ Core (always loaded, small)
 └─ /wt, /wt verlauf, /wt optionen, /wt status, /wt selftest
 
 Adapters (WayfarersTale/Adapters/): RestedXP, Questie, Polestar
-Language packs: WayfarersTale_Data_deDE, _enUS, _esES (load on demand)
+Language packs: WayfarersTale_Data_deDE, _enUS (load on demand)
 ```
 
 ## Focus resolver
@@ -73,7 +73,7 @@ Packs are built by `tools/build.lua` from one source file per quest (`data/quest
 (`data/names/`, on top of names imported from QuestieDB); texts use placeholders like `{npc:3143}`.
 Authors (`by`) and sources stay out of the packs and only feed `CREDITS.md`. Details: `data/README.md`.
 
-Language order: client language, then German, then English (`enGB` → `enUS`, `esMX` → `esES`).
+Language order: client language, then German, then English (`enGB` → `enUS`). Only German and English are supported.
 
 ## Reading window
 

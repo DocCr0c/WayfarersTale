@@ -30,8 +30,8 @@ describe("story data", function()
     end)
 
     it("maps regional locales to the shared pack", function()
-        local world = wow.new({ locale = "esMX", packs = { WayfarersTale_Data_esES = pack("esES") } })
-        assert.equals("esES", (world.ns.Data:GetNarrative(2)))
+        local world = wow.new({ locale = "enGB", packs = { WayfarersTale_Data_enUS = pack("enUS") } })
+        assert.equals("enUS", (world.ns.Data:GetNarrative(2)))
     end)
 
     it("serves teaser, chain and entity names", function()

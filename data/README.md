@@ -27,7 +27,7 @@ return {
 }
 ```
 
-Rules checked by the build: known fields and languages (`deDE`, `enUS`, `esES`), `review` is `draft` or
+Rules checked by the build: known fields and languages (`deDE`, `enUS`), `review` is `draft` or
 `checked`, `by` set, narrative at most 100 words, teaser at most 30 words, every name placeholder resolvable,
 German texts use "du" (no formal "Sie/Ihr/Euch" outside name placeholders).
 
@@ -50,7 +50,7 @@ The packs carry the names they use as entities (`GetEntity("npc:3143")`).
 
 ## Imported facts: `generated/questiedb.lua`
 
-Official names (enUS, deDE, esES), quest givers and enders, previous/next quest and objectives for the areas
+Official names (enUS, deDE), quest givers and enders, previous/next quest and objectives for the areas
 listed in `import.lua`, taken from QuestieDB's Forever data. Hand-written names in `names/<locale>.lua` win;
 a source without `chain` gets previous/next from here. Refresh it only when the area list changes:
 

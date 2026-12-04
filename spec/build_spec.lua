@@ -42,7 +42,6 @@ describe("build script", function()
         local data = files["WayfarersTale_Data_deDE/Data.lua"]
         assert.matches("Gornek will dich prüfen", data)
         assert.is_nil(data:find("{npc", 1, true))
-        assert.is_nil(files["WayfarersTale_Data_esES/Data.lua"])
         assert.matches('"Tal der Prüfungen"', data)
         assert.is_nil(data:find("Ana", 1, true)) -- authors stay out of the game
         assert.is_nil(data:find('"test"', 1, true)) -- so does the source

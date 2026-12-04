@@ -5,7 +5,7 @@
 ![WoW: Forever](https://img.shields.io/badge/WoW-Forever%20(Interface%2016001)-8a6d3b.svg)
 
 **Why is my character doing this quest anyway?** Wayfarer's Tale tells you: short, spoiler-free stories
-for your quests in **WoW: Forever**, in German, English and Spanish.
+for your quests in **WoW: Forever**, in German and English.
 
 The addon works entirely on its own. If you use **RestedXP**, **Questie** or **Polestar**, it notices and follows
 your guide or the quest you are working on.

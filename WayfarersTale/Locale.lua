@@ -60,7 +60,7 @@ local texts = {
 }
 
 -- Client locales that share a data or text language.
-local aliases = { enGB = "enUS", esMX = "esES" }
+local aliases = { enGB = "enUS" }
 
 function ns.NormalizeLocale(locale)
     return aliases[locale] or locale
