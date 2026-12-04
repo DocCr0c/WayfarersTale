@@ -1,8 +1,8 @@
 local wow = require("spec.helpers.wow")
 local addons = require("spec.helpers.addons")
 
--- Quest 10 is RestedXP's current step, 20 progressed in Questie, 30 is tracked.
-local quests = { { id = 10, title = "Guide" }, { id = 20, title = "Questie" }, { id = 25, title = "Other" },
+-- Quest 10 is RestedXP's current step, 20 progressed in Questie, 25 is Polestar's target, 30 is tracked.
+local quests = { { id = 10, title = "Guide" }, { id = 20, title = "Questie" }, { id = 25, title = "Polestar" },
     { id = 30, title = "Tracked" } }
 local GUIDE = { { { "accept", 10 } }, { { "complete", 10 } }, { { "turnin", 10 }, { "accept", 11 } } }
 
@@ -24,22 +24,26 @@ local function states(world)
 end
 
 describe("adapter combinations", function()
-    -- Every combination of RestedXP and Questie: the highest source wins, nothing breaks.
-    for mask = 0, 3 do
-        local rxp, questie = mask % 2 == 1, mask >= 2
+    -- Every combination of RestedXP, Questie and Polestar: the highest source wins, nothing breaks.
+    for mask = 0, 7 do
+        local rxp, questie, polestar = mask % 2 == 1, math.floor(mask / 2) % 2 == 1, mask >= 4
         local names = {}
         if rxp then names[#names + 1] = "RestedXP" end
         if questie then names[#names + 1] = "Questie" end
+        if polestar then names[#names + 1] = "Polestar" end
         it("works with " .. (#names > 0 and table.concat(names, " + ") or "no other addon"), function()
             local world = newWorld(function(w)
                 if rxp then addons.restedxp(w, GUIDE).step = 2 end
                 if questie then addons.questie(w) end
+                if polestar then addons.polestar(w) end
             end)
             if questie then world.questieUpdate(20) end
-            local expected = rxp and 10 or questie and 20 or 30
+            if polestar then world.polestarStep(25) end
+            local expected = rxp and 10 or questie and 20 or polestar and 25 or 30
             assert.equals(expected, world.ns.Focus.questID)
             local active = states(world)
-            assert.same({ rxp, questie }, { active.restedxp == "active", active.questie == "active" })
+            assert.same({ rxp, questie, polestar },
+                { active.restedxp == "active", active.questie == "active", active.polestar == "active" })
             assert.matches("8 von 8", world.slash("selftest"))
             assert.same({}, world.errors)
         end)
@@ -49,12 +53,14 @@ describe("adapter combinations", function()
         local world = newWorld(function(w)
             addons.restedxp(w, GUIDE, { noAce = true })
             addons.questie(w, { noAPI = true })
+            addons.polestar(w, { version = 2 })
         end)
-        assert.same({ restedxp = "error", questie = "error" }, states(world))
+        assert.same({ restedxp = "error", questie = "error", polestar = "error" }, states(world))
         assert.equals(30, world.ns.Focus.questID)
         local output = world.slash("selftest")
         assert.matches("7 von 8", output)
         assert.matches("questie: .*Questie.API missing", output)
+        assert.matches("polestar: .*version 1 missing", output)
         assert.same({}, world.errors)
     end)
 end)
@@ -128,5 +134,25 @@ describe("Questie adapter", function()
         assert.equals(20, world.ns.Focus.questID)
         world.turnIn(20)
         assert.equals(30, world.ns.Focus.questID)
+    end)
+end)
+
+describe("Polestar adapter", function()
+    it("follows the quest of the arrow's target", function()
+        local world = newWorld(function(w) addons.polestar(w) end)
+        assert.equals(30, world.ns.Focus.questID)
+        world.polestarStep(25)
+        assert.same({ 25, "polestar" }, { world.ns.Focus.questID, world.ns.Focus.source })
+        world.polestarStep(nil)
+        assert.equals(30, world.ns.Focus.questID)
+    end)
+
+    it("drops out quietly when Polestar's navigation API changes later", function()
+        local world = newWorld(function(w) addons.polestar(w) end)
+        world.env.Polestar.Nav.API = nil
+        world.polestarStep(25)
+        assert.equals(30, world.ns.Focus.questID)
+        assert.matches("polestar: Polestar.Nav.API version 1.1 missing", world.slash("selftest"))
+        assert.same({}, world.errors)
     end)
 end)

@@ -66,4 +66,24 @@ function M.questie(world, options)
     return api
 end
 
+-- Polestar: Polestar.API (version 1) messages and Polestar.Nav.API (1.1) Target().
+function M.polestar(world, options)
+    options = options or {}
+    world.loaded.Polestar = true
+    local handlers = {}
+    local polestar = { API = { version = options.version or 1 }, Nav = { API = { version = 1, minor = 1 } } }
+    function polestar.On(message, fn)
+        handlers[message] = handlers[message] or {}
+        table.insert(handlers[message], fn)
+    end
+    function polestar.Nav.API.Target() return world.polestarQuest and { quest = world.polestarQuest, map = 1 } end
+    world.env.Polestar = polestar
+    function world.polestarStep(questID)
+        world.polestarQuest = questID
+        for _, fn in ipairs(handlers.STEP_CHANGED or {}) do fn(1) end
+        world.flush()
+    end
+    return polestar
+end
+
 return M
