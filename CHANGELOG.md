@@ -2,6 +2,8 @@
 
 ## 0.1.0 – unreleased
 
+- Data: QuestieDB import extended to the Horde zones from level 45 (Hinterlands to Silithus).
+
 - Stories: 60 Tanaris quests (Horde and both factions) in German and English.
 
 - Stories: 39 Feralas quests (Horde and both factions) in German and English.
