@@ -2,6 +2,8 @@
 
 ## 0.1.0 – unreleased
 
+- Stories: 29 Durotar quests in German, English and Spanish; QuestieDB import extended to Durotar.
+
 - Reading window: the story of the quest in focus beside the quest log, the history (click a quest to read its
   story) and settings (open beside the quest log, text size). `/wt` opens it, `/wt verlauf` and `/wt optionen`
   open its tabs, `/wt status` prints the former chat status. Simple parchment look; a polished design comes later.

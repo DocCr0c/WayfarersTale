@@ -10,13 +10,18 @@ local function packLoader(locale)
 end
 
 local VALLEY = { 787, 788, 789, 790, 792, 794, 804, 805, 4402, 4641, 5441, 5843, 6394 }
+local DUROTAR = { 784, 786, 791, 806, 808, 809, 812, 813, 815, 816, 817, 818, 823, 825, 826, 827, 828, 829, 830,
+    831, 832, 834, 835, 837, 840, 842, 924, 926, 2161 }
 
 describe("committed language packs", function()
     for _, locale in ipairs({ "deDE", "enUS", "esES" }) do
-        it("serve every Valley of Trials quest in " .. locale, function()
+        it("serve every Valley of Trials and Durotar story quest in " .. locale, function()
             local world = wow.new({ locale = locale, packs = {
                 ["WayfarersTale_Data_" .. locale] = packLoader(locale) } })
-            for _, questID in ipairs(VALLEY) do
+            local quests = {}
+            for _, questID in ipairs(VALLEY) do quests[#quests + 1] = questID end
+            for _, questID in ipairs(DUROTAR) do quests[#quests + 1] = questID end
+            for _, questID in ipairs(quests) do
                 local text, served = world.ns.Data:GetNarrative(questID)
                 assert.equals(locale, served)
                 assert.is_nil(text:find("[{}]"))
