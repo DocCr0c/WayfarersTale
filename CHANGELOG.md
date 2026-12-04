@@ -2,6 +2,10 @@
 
 ## 0.1.0 – unreleased
 
+- Reading window: the story of the quest in focus beside the quest log, the history (click a quest to read its
+  story) and settings (open beside the quest log, text size). `/wt` opens it, `/wt verlauf` and `/wt optionen`
+  open its tabs, `/wt status` prints the former chat status. Simple parchment look; a polished design comes later.
+
 - Integrations: RestedXP adapter (focus on the quest of the current guide step, step event, guide chapter in
   the history); `/wt selftest` lists the integrations and checks that their interfaces still fit.
 - Integrations: Questie (quest whose objectives progressed last) and Polestar (quest of the arrow's target).

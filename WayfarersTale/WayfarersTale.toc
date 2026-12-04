@@ -22,5 +22,6 @@ Adapters.lua
 Adapters\RestedXP.lua
 Adapters\Questie.lua
 Adapters\Polestar.lua
+Window.lua
 SelfTest.lua
 Core.lua

@@ -11,7 +11,16 @@ local texts = {
         ADAPTERS_NONE = "keine",
         HISTORY_EMPTY = "Der Verlauf ist noch leer.",
         HISTORY_ENTRY = "%s – %s",
-        HELP = "Befehle: /wt (Status), /wt verlauf (letzte Quests), /wt selftest (Selbsttest)",
+        HELP = "Befehle: /wt (Fenster), /wt verlauf, /wt optionen, /wt status, /wt selftest",
+        TAB_story = "Geschichte", TAB_history = "Verlauf", TAB_settings = "Einstellungen",
+        OPT_ATTACH = "Neben dem Questlog öffnen",
+        OPT_SIZE = "Schriftgröße: %s",
+        SIZE_1 = "klein", SIZE_2 = "normal", SIZE_3 = "groß",
+        SETTINGS_HINT = "/wt öffnet und schließt dieses Fenster, /wt verlauf zeigt den Verlauf. "
+            .. "Ein Klick auf eine Quest im Verlauf zeigt ihre Geschichte; der Reiter Geschichte führt zurück "
+            .. "zur Quest im Fokus. Das Fenster lässt sich mit der Maus verschieben, "
+            .. "solange es nicht am Questlog hängt.",
+        WINDOW_BROKEN = "Das Fenster konnte nicht geöffnet werden (%s). Mehr dazu: /wt selftest",
         SELFTEST_RESULT = "Selbsttest: %d von %d Prüfungen bestanden.",
         SELFTEST_FAIL = "Nicht bestanden: %s (%s)",
         SELFTEST_OK = "Alles in Ordnung.",
@@ -30,7 +39,15 @@ local texts = {
         ADAPTERS_NONE = "none",
         HISTORY_EMPTY = "Your history is still empty.",
         HISTORY_ENTRY = "%s – %s",
-        HELP = "Commands: /wt (status), /wt history (recent quests), /wt selftest (self-test)",
+        HELP = "Commands: /wt (window), /wt history, /wt options, /wt status, /wt selftest",
+        TAB_story = "Story", TAB_history = "History", TAB_settings = "Settings",
+        OPT_ATTACH = "Open beside the quest log",
+        OPT_SIZE = "Text size: %s",
+        SIZE_1 = "small", SIZE_2 = "normal", SIZE_3 = "large",
+        SETTINGS_HINT = "/wt opens and closes this window, /wt history shows your history. "
+            .. "Click a quest in the history to read its story; the Story tab takes you back to the quest in focus. "
+            .. "Drag the window to move it while it is not attached to the quest log.",
+        WINDOW_BROKEN = "The window could not be opened (%s). More: /wt selftest",
         SELFTEST_RESULT = "Self-test: %d of %d checks passed.",
         SELFTEST_FAIL = "Failed: %s (%s)",
         SELFTEST_OK = "Everything is fine.",

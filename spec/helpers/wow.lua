@@ -14,37 +14,95 @@ local function tocFiles()
     return files
 end
 
-local function newFrame(world, name)
-    local scripts, hooks, shown = {}, {}, false
-    local frame = { name = name }
-    function frame:RegisterEvent(event)
-        world.events[event] = world.events[event] or {}
-        table.insert(world.events[event], self)
-    end
-    function frame:SetScript(kind, fn) scripts[kind] = fn end
-    function frame:GetScript(kind) return scripts[kind] end
-    function frame:HookScript(kind, fn)
-        hooks[kind] = hooks[kind] or {}
-        table.insert(hooks[kind], fn)
-    end
-    function frame:RunScript(kind, ...)
-        if scripts[kind] then scripts[kind](self, ...) end
-        for _, fn in ipairs(hooks[kind] or {}) do fn(self, ...) end
-    end
-    function frame:Show() shown = true; self:RunScript("OnShow") end
-    function frame:Hide() shown = false; self:RunScript("OnHide") end
-    function frame:IsShown() return shown end
-    function frame:IsVisible() return shown end
+-- Widgets: frames, buttons, font strings and textures share one method table. Layout calls are
+-- recorded only where specs look at them; an unknown method fails loudly.
+local widget = {}
+widget.__index = widget
+local function noop() end
+for _, method in ipairs({ "SetSize", "SetWidth", "SetFrameStrata", "SetToplevel", "SetClampedToScreen",
+    "SetMovable", "EnableMouse", "RegisterForDrag", "StartMoving", "StopMovingOrSizing", "SetAllPoints",
+    "SetColorTexture", "SetBackdrop", "SetBackdropBorderColor", "SetTextColor", "SetJustifyH", "SetJustifyV",
+    "SetScrollChild", "SetFontObject" }) do
+    widget[method] = noop
+end
+function widget:RegisterEvent(event)
+    self.world.events[event] = self.world.events[event] or {}
+    table.insert(self.world.events[event], self)
+end
+function widget:SetScript(kind, fn) self.scripts[kind] = fn end
+function widget:GetScript(kind) return self.scripts[kind] end
+function widget:HookScript(kind, fn)
+    self.hooks[kind] = self.hooks[kind] or {}
+    table.insert(self.hooks[kind], fn)
+end
+function widget:RunScript(kind, ...)
+    if self.scripts[kind] then self.scripts[kind](self, ...) end
+    for _, fn in ipairs(self.hooks[kind] or {}) do fn(self, ...) end
+end
+function widget:Show()
+    if self.shown then return end
+    self.shown = true
+    self:RunScript("OnShow")
+end
+function widget:Hide()
+    if not self.shown then return end
+    self.shown = false
+    self:RunScript("OnHide")
+end
+function widget:SetShown(shown) if shown then self:Show() else self:Hide() end end
+function widget:IsShown() return self.shown end
+function widget:IsVisible() return self.shown and (not self.parent or self.parent:IsVisible()) end
+function widget:GetParent() return self.parent end
+function widget:SetPoint(point, relative, relativePoint, x, y)
+    self.points[#self.points + 1] = { point, relative, relativePoint, x, y }
+end
+function widget:ClearAllPoints() self.points = {} end
+function widget:GetPoint()
+    local first = self.points[1]
+    if first then return first[1], first[2], first[3], first[4], first[5] end
+end
+function widget:SetHeight(height) self.height = height end
+function widget:SetText(text) self.text = text end
+function widget:GetText() return self.text end
+function widget:SetFont(font, size) self.font, self.fontSize = font, size end
+function widget:GetFont() return self.font, self.fontSize, "" end
+function widget:GetStringHeight() return 14 end
+function widget:Enable() self.enabled = true end
+function widget:Disable() self.enabled = false end
+function widget:IsEnabled() return self.enabled end
+function widget:SetChecked(checked) self.checked = checked and true or false end
+function widget:GetChecked() return self.checked end
+function widget:Click()
+    if self.kind == "CheckButton" then self.checked = not self.checked end
+    self:RunScript("OnClick", "LeftButton")
+end
+function widget:CreateFontString()
+    return setmetatable({ world = self.world, parent = self, shown = true, points = {}, scripts = {}, hooks = {},
+        font = "Fonts\\FRIZQT__.TTF", fontSize = 12, kind = "FontString" }, widget)
+end
+function widget:CreateTexture()
+    return setmetatable({ world = self.world, parent = self, shown = true, points = {}, scripts = {}, hooks = {},
+        kind = "Texture" }, widget)
+end
+
+local function newFrame(world, kind, name, parent, template)
+    local frame = setmetatable({ world = world, kind = kind, name = name, parent = parent, template = template,
+        shown = true, enabled = true, points = {}, scripts = {}, hooks = {} }, widget)
+    if world.badTemplates[template or ""] then error("unknown template " .. template) end
+    if template == "BackdropTemplate" and world.noBackdrop then frame.SetBackdrop = nil end
+    world.frames[#world.frames + 1] = frame
     return frame
 end
 
 -- options: quests = { {id=, title=}, ... }, loaded = { AddonName = true },
--- packs = { AddonName = function(WayfarersTale) end }, locale, saved, apiMissing = { "Name" }
+-- packs = { AddonName = function(WayfarersTale) end }, locale, saved, apiMissing = { "Name" },
+-- badTemplates = { TemplateName = true } (CreateFrame fails with it), noBackdrop (frames lack SetBackdrop)
 function M.new(options)
     options = options or {}
     local world = { events = {}, timers = {}, printed = {}, errors = {}, now = 1000,
         quests = options.quests or {}, watched = {}, loaded = options.loaded or {}, packs = options.packs or {},
-        loadCalls = {} }
+        loadCalls = {}, frames = {}, badTemplates = options.badTemplates or {},
+        noBackdrop = options.noBackdrop }
     local env = setmetatable({}, { __index = _G })
     env._G = env
     world.env = env
@@ -84,8 +142,11 @@ function M.new(options)
         end,
         GetAddOnMetadata = function() return "0.1.0-test" end,
     }
-    env.CreateFrame = function(_, name) return newFrame(world, name) end
-    env.QuestMapFrame = newFrame(world, "QuestMapFrame")
+    env.CreateFrame = function(kind, name, parent, template) return newFrame(world, kind, name, parent, template) end
+    env.UIParent = newFrame(world, "Frame", "UIParent")
+    env.WorldMapFrame = newFrame(world, "Frame", "WorldMapFrame", env.UIParent)
+    env.QuestMapFrame = newFrame(world, "Frame", "QuestMapFrame", env.WorldMapFrame)
+    env.QuestMapFrame.shown = false
     env.QuestMapFrame.DetailsFrame = env.QuestMapFrame
     env.hooksecurefunc = function(target, name, hook)
         if type(target) == "string" then target, name, hook = env, target, name end

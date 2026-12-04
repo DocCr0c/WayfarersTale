@@ -1,6 +1,6 @@
 # Architecture – Wayfarer's Tale
 
-As of 2026-12-04, during stage 3 (integrations). Based on the concept of 2026-12-04 in the project Drive.
+As of 2026-12-04, during stage 4 (reading window, Durotar). Based on the concept of 2026-12-04 in the project Drive.
 
 ## Overview
 
@@ -11,7 +11,8 @@ Core (always loaded, small)
 ├─ Data interface: GetNarrative, GetTeaser, GetChain, GetEntity
 ├─ Per-character history
 ├─ Adapter registry (optional integrations, drop out silently)
-└─ /wt, /wt verlauf, /wt selftest
+├─ Reading window: story of the focus quest beside the quest log, history, settings
+└─ /wt, /wt verlauf, /wt optionen, /wt status, /wt selftest
 
 Adapters (WayfarersTale/Adapters/): RestedXP, Questie, Polestar
 Language packs: WayfarersTale_Data_deDE, _enUS, _esES (load on demand)
@@ -74,6 +75,22 @@ Authors (`by`) and sources stay out of the packs and only feed `CREDITS.md`. Det
 
 Language order: client language, then German, then English (`enGB` → `enUS`, `esMX` → `esES`).
 
+## Reading window
+
+`WayfarersTale/Window.lua`, built on first use (`Window:Ensure`). Three tabs: story (focus quest, or a quest
+picked in the history until the focus changes), history (newest 100 entries) and settings. It opens beside the quest
+log while that is shown (anchored to its outermost frame, the world map on retail-style clients) and closes with it;
+opened with `/wt` it stands on its own, can be dragged, and keeps its position.
+
+Look: plain parchment colour with a thin brown edge, drawn only with the client's own tooltip border and a colour
+fill (no images of our own or of other addons). A polished design comes later.
+
+Settings per character in `WayfarersTaleCharDB.settings`: `attach` (open beside the quest log, default on),
+`size` (story text 12/14/16 pt, default 14), `point` (position when standing alone). Broken values are reset.
+
+If the client lacks a template or method the window needs, building fails once, the window stays off, `/wt` says so
+and the self-test names the reason; focus, history and adapters keep working.
+
 ## History
 
 `WayfarersTaleCharDB.history`: one entry per quest (`id`, `state` = `active`/`done`/`missed`, `at`, `title`, `zone`,
@@ -89,6 +106,6 @@ does not block it, but retail quest data differs (reworked zones), so retail com
 - `busted`: WoW stand-in in `spec/helpers/wow.lua` loads the files in TOC order. Covered: focus priority, events,
   history, packs and fallback, all eight combinations of RestedXP, Questie and Polestar (imitated APIs in
   `spec/helpers/addons.lua`), addons present without their APIs, APIs changing at runtime,
-  self-test and commands, build script, QuestieDB import, committed packs.
+  self-test and commands, reading window (tabs, focus, history, quest log, settings, missing templates), build script, QuestieDB import, committed packs.
 - `luacheck` for style and accidental globals; `lua5.1 tools/build.lua --check` for story data.
-- In game: `/wt selftest` (8 checks; lists the integrations and runs each adapter's interface check). The real Forever client has not been tested yet.
+- In game: `/wt selftest` (9 checks, including whether the reading window can be built; lists the integrations and runs each adapter's interface check). The real Forever client has not been tested yet.
