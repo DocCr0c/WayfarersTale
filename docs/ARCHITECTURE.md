@@ -13,7 +13,7 @@ Core (always loaded, small)
 ├─ Adapter registry (optional integrations, drop out silently)
 └─ /wt, /wt verlauf, /wt selftest
 
-Adapters (WayfarersTale/Adapters/): RestedXP, Questie; Polestar follows
+Adapters (WayfarersTale/Adapters/): RestedXP, Questie, Polestar
 Language packs: WayfarersTale_Data_deDE, _enUS, _esES (load on demand)
 ```
 
@@ -24,7 +24,7 @@ Language packs: WayfarersTale_Data_deDE, _enUS, _esES (load on demand)
 | 100 | `selection` | selected quest, only while the quest log is open | core |
 | 80 | `restedxp` | quest of the current guide step that is in the log (turn-in before complete) | adapter |
 | 60 | `questie` | quest whose objectives progressed last (`Questie.API.RegisterForQuestUpdates`) | adapter |
-| 50 | `polestar` | Polestar waypoint | adapter, later |
+| 50 | `polestar` | quest of the target Polestar's arrow shows (`Polestar.Nav.API.Target`) | adapter |
 | 40 | `watch` | super-tracked or first tracked quest | core |
 | 20 | `recent` | last accepted quest still in the log | core |
 
@@ -56,6 +56,9 @@ whether the foreign API still looks as expected. Adapters only read and never pa
   self-test checks them. Fires `GUIDE_STEP_CHANGED` and stores the guide name as `section` in the history.
 - **Questie** (`Questie`, runtime only): only `Questie.API`, which Questie documents as stable. It names no current
   quest, so the focus is the quest whose objectives progressed last, once `Questie.API.isReady`.
+- **Polestar** (`Polestar`, GPL-3.0): its versioned APIs only: `Polestar.API` version 1 (`On("STEP_CHANGED")`,
+  `On("GUIDE_CHANGED")`) and `Polestar.Nav.API` version 1, minor 1 (`Target().quest`). `Follow` is not used, since it
+  makes Polestar sample positions for us.
 
 ## Language packs
 
@@ -84,7 +87,7 @@ does not block it, but retail quest data differs (reworked zones), so retail com
 ## Tests
 
 - `busted`: WoW stand-in in `spec/helpers/wow.lua` loads the files in TOC order. Covered: focus priority, events,
-  history, packs and fallback, all combinations of RestedXP and Questie (imitated APIs in
+  history, packs and fallback, all eight combinations of RestedXP, Questie and Polestar (imitated APIs in
   `spec/helpers/addons.lua`), addons present without their APIs, APIs changing at runtime,
   self-test and commands, build script, QuestieDB import, committed packs.
 - `luacheck` for style and accidental globals; `lua5.1 tools/build.lua --check` for story data.
