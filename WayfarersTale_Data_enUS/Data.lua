@@ -28,6 +28,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:5860"] = "Legacy of the Aspects",
         ["item:5862"] = "Seaforium Booster",
         ["npc:10079"] = "Brave Moonhorn",
+        ["npc:10182"] = "Rexxar",
+        ["npc:10321"] = "Emberstrife",
         ["npc:10377"] = "Elu",
         ["npc:10427"] = "Pao'ka Swiftmountain",
         ["npc:10428"] = "Motega Firemane",
@@ -47,6 +49,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11861"] = "Mor'rogal",
         ["npc:11862"] = "Tsunaman",
         ["npc:11864"] = "Tammra Windfield",
+        ["npc:11872"] = "Myranda the Hag",
         ["npc:11920"] = "Goggeroc",
         ["npc:12576"] = "Grish Longrunner",
         ["npc:12696"] = "Senani Thunderheart",
@@ -98,6 +101,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2487"] = "Fleet Master Seahorn",
         ["npc:2496"] = "Baron Revilgaz",
         ["npc:2498"] = "Crank Fizzlebub",
+        ["npc:2519"] = "Kin'weelay",
         ["npc:2610"] = "Shakes O'Breen",
         ["npc:2703"] = "Zengu",
         ["npc:2706"] = "Tor'gan",
@@ -178,6 +182,10 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4489"] = "Braug Dimspirit",
         ["npc:4495"] = "Gnome Pit Boss",
         ["npc:4496"] = "Goblin Pit Boss",
+        ["npc:4500"] = "Overlord Mok'Morokk",
+        ["npc:4501"] = "Draz'Zilb",
+        ["npc:4502"] = "Tharg",
+        ["npc:4503"] = "Mudcrush Durtfeet",
         ["npc:4618"] = "Martek the Exiled",
         ["npc:4629"] = "Trackmaster Zherin",
         ["npc:4630"] = "Pozzik",
@@ -185,6 +193,13 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4706"] = "Razzeric",
         ["npc:4708"] = "Shreev",
         ["npc:4709"] = "Zamek",
+        ["npc:4791"] = "Nazeer Bloodpike",
+        ["npc:4792"] = "\"Swamp Eye\" Jarl",
+        ["npc:4880"] = "\"Stinky\" Ignatz",
+        ["npc:4926"] = "Krog",
+        ["npc:4943"] = "Mosarn",
+        ["npc:4983"] = "Ogron",
+        ["npc:5087"] = "Do'gol",
         ["npc:5769"] = "Arch Druid Hamuul Runetotem",
         ["npc:6786"] = "Ukor",
         ["npc:6928"] = "Innkeeper Grosk",
@@ -597,6 +612,65 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Thousand Needles",
         },
+        [1166] = {
+            ["narrative"] = "Overlord Mok'Morokk likes to boast about how well he protects his clan. Yet when dragons burned the ogres' old home in the south, he fled in such a hurry that he left his belongings behind. Now he wants his grog, snuff and strongbox back. They lie somewhere in the ruins of the old home and in a fiery dragon den.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1168] = {
+            ["narrative"] = "Tharg lost his wife to the dragons that drove the ogres from their village. Unlike Overlord Mok'Morokk, he has no wish to hide in Brackenwall: he wants revenge and a return home. The Firemane are to bleed, part of the black dragon army that chased the clan away.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1169] = {
+            ["chain"] = {
+                ["next"] = 1170,
+            },
+            ["narrative"] = "While Overlord Mok'Morokk wallows in power and Tharg thirsts for revenge, Draz'Zilb seems to be the only one asking who attacked the ogres' old home. The surprisingly well-spoken ogre wants to trace the source of the attack, and for that he needs the searing tongues and hearts of young dragons.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1170] = {
+            ["chain"] = {
+                ["next"] = 1171,
+                ["prev"] = 1169,
+            },
+            ["narrative"] = "The tongues and hearts have told Draz'Zilb who raided the old home: the brood of Onyxia. He suspects there is more behind it than a fight over one village. As leader, Overlord Mok'Morokk must hear of it, and you are to deliver the news.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1171] = {
+            ["chain"] = {
+                ["next"] = 1172,
+                ["prev"] = 1170,
+            },
+            ["narrative"] = "Overlord Mok'Morokk wants nothing to do with dragons. Brackenwall is safe enough for him, and he has no intention of returning to the old home. You are to carry this decision to Draz'Zilb, whether the clever ogre likes it or not.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1172] = {
+            ["chain"] = {
+                ["prev"] = 1171,
+            },
+            ["narrative"] = "Onyxia's brood is spreading through Dustwallow Marsh, and as long as the south remains a breeding ground, the clan can never reclaim its home. Draz'Zilb sends you to the Wyrmbog, where Onyxia likely has her lair, to destroy her eggs before more whelps hatch.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1173] = {
+            ["chain"] = {
+                ["prev"] = 1172,
+            },
+            ["narrative"] = "Draz'Zilb has had enough of a leader who would rather sit in Brackenwall. He wants Overlord Mok'Morokk driven out so that Tharg can lead the clan back to its old home. The overlord just laughs at your challenge and looks forward to crushing you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
         [1175] = {
             ["narrative"] = "A racer collided with a basilisk, and now there is even more repair work on the track. Trackmaster Zherin wants to keep any more of these huge beasts from wandering onto the course. Thin out the saltstone basilisks nearby.",
             ["review"] = "checked",
@@ -611,6 +685,12 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Thousand Needles",
+        },
+        [1177] = {
+            ["narrative"] = "Mudcrush Durtfeet is hungry, enormously so. The nearby murlocs would make a fine meal, so he wants you to bring him their heads. Leave him with an empty stomach, and he might decide that you look rather tasty yourself.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
         },
         [1178] = {
             ["chain"] = {
@@ -737,6 +817,176 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Thousand Needles",
+        },
+        [1201] = {
+            ["chain"] = {
+                ["next"] = 1202,
+            },
+            ["narrative"] = "Horde and Alliance may be at truce, but the spying goes on. Infiltrators from Theramore watch Brackenwall and report every movement to their masters. Nazeer Bloodpike wants them dealt with, and their superiors sent a clear warning.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1202] = {
+            ["chain"] = {
+                ["prev"] = 1201,
+            },
+            ["narrative"] = "Nazeer Bloodpike sent two spies to steal documents from a ship at the Theramore docks. They got the papers, but were discovered and threw them into the sea. The footlocker still lies somewhere in the water beneath the docks, and you are to recover it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1203] = {
+            ["chain"] = {
+                ["prev"] = 1206,
+            },
+            ["narrative"] = "\"Swamp Eye\" Jarl has some cutting to do, but won't say what. For that he needs a particular blade, a moonsteel broadsword. Perhaps you can find one in town or have a blacksmith make one. Don't dawdle, though: whatever he means to cut won't keep forever.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1205] = {
+            ["narrative"] = "Melor Stonehoof speaks of Deadmire, an ancient crocolisk in Dustwallow Marsh. It still has the strength and speed of its youth, but its aging bones torment it without end. Melor believes the great spirit in that body will only find rest when someone ends its suffering, and asks you for its tooth as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1206] = {
+            ["chain"] = {
+                ["next"] = 1203,
+                ["prev"] = 1218,
+            },
+            ["narrative"] = "\"Swamp Eye\" Jarl has a taste for the salty juice of spider eyes. The Darkmist spiders have eyes aplenty, and he wants them intact so that not a drop is lost. Bring him enough unpopped eyes to satisfy his craving.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1218] = {
+            ["chain"] = {
+                ["next"] = 1206,
+            },
+            ["narrative"] = "\"Swamp Eye\" Jarl lives at Swamplight Manor and cooks whatever the swamp provides. All he lacks for a proper stew are the right spices. Bring him some soothing spices, and he promises to share his cooking with you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1238] = {
+            ["narrative"] = "In loose dirt, you come across the severed hand of an orc. It clutches a tube carved from bone, holding a dirt-stained report on Theramore, the fruit of weeks of watching. The spymaster in Brackenwall, Nazeer Bloodpike, should have it as soon as possible.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1239] = {
+            ["chain"] = {
+                ["next"] = 1240,
+                ["prev"] = 1238,
+            },
+            ["narrative"] = "Digging uncovers the head of an orc, roughly severed at the neck. His lips are frozen in a snarl, and his dark eyes still stare defiantly. Nazeer Bloodpike in Brackenwall needs to know about this find.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1240] = {
+            ["chain"] = {
+                ["prev"] = 1239,
+            },
+            ["narrative"] = "Nazeer Bloodpike must learn how Marg died, and only the witch magic of trolls can tell him. Kin'weelay, the most powerful witchdoctor of the Darkspear trolls, may be able to speak with Marg's spirit. So you are to bring the head to him at Grom'gol Base Camp in Stranglethorn Vale.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1251] = {
+            ["chain"] = {
+                ["next"] = 1321,
+            },
+            ["narrative"] = "Only charred remains are left of the Shady Rest Inn. An iron shield, blackened by the fire, still hangs on the crumbling chimney. You can pry it loose from the brickwork and take it to Krog in Brackenwall.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1261] = {
+            ["chain"] = {
+                ["next"] = 1262,
+                ["prev"] = 1240,
+            },
+            ["narrative"] = "Marg's spirit remembers: near Theramore, Alliance soldiers were camped on the beach, and one wore a jeweled pendant far too lavish for a common soldier. Marg stole it, but a muckshell crab-man killed him on his way back. Find that muckshell and bring the pendant to Nazeer Bloodpike.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1262] = {
+            ["chain"] = {
+                ["prev"] = 1261,
+            },
+            ["narrative"] = "A pendant like this would suit a noble far better than a common soldier. Nazeer Bloodpike wants to know how it ended up in such hands. Zor Lonetree in Orgrimmar understands Alliance politics and may be able to tell who it belongs to.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1268] = {
+            ["narrative"] = "Rows of hoofprints lead away from the smoldering Shady Rest Inn. Some are clearly visible, others barely show in the soft mud. Krog in Brackenwall should hear about this trail.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1269] = {
+            ["narrative"] = "Beneath the debris of the Shady Rest Inn lies an ash-covered Theramore badge. It bears the name Paval Reethe. For Krog in Brackenwall, this could be an important lead.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1270] = {
+            ["narrative"] = "\"Stinky\" Ignatz is glad to meet someone who isn't trying to eat him. Mebok Mizzyrix of Ratchet paid him well to gather bogbean leaves for a potion, but the creatures of the swamp surrounded him before he found any. Now he needs someone to watch his back while he searches.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1273] = {
+            ["chain"] = {
+                ["prev"] = 1269,
+            },
+            ["narrative"] = "After a long search, Ogron has finally tracked down Reethe, who hid remarkably well for a human. Still, he worries that so long in the swamp may have cost Reethe his sanity. Go with him and get the answers you need.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1276] = {
+            ["chain"] = {
+                ["prev"] = 1323,
+            },
+            ["narrative"] = "Krog knows the name on the shield: Mosarn is a respected blacksmith in Thunder Bluff, and Krog once received a set of his armor from the Earthen Ring. Perhaps the smith knows more about the shield. It isn't much, but right now it is the best lead there is.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1321] = {
+            ["chain"] = {
+                ["next"] = 1322,
+                ["prev"] = 1251,
+            },
+            ["narrative"] = "At first glance, the blackened shield reveals nothing. Krog thinks the blacksmith Do'gol should take a closer look at it and see what he can learn. He doesn't hold out much hope, though.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1322] = {
+            ["chain"] = {
+                ["next"] = 1323,
+                ["prev"] = 1321,
+            },
+            ["narrative"] = "Do'gol has found writing on the rim of the shield, but burned residue makes it unreadable. To clean it, he needs acid, and the venom sacs of the Darkfang spiders in the marsh will do nicely.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1323] = {
+            ["chain"] = {
+                ["prev"] = 1322,
+            },
+            ["narrative"] = "The acid has uncovered the inscription, but it is hard to read. It seems to say Mosarn. Do'gol doesn't know the name, but Krog knows a lot of people and may be able to help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
         },
         [1394] = {
             ["chain"] = {
@@ -1884,6 +2134,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Arathi Highlands",
         },
+        [6570] = {
+            ["chain"] = {
+                ["prev"] = 6569,
+            },
+            ["narrative"] = "Myranda the Hag has attuned an amulet to create an illusion inside the lair of Emberstrife. The ancient drake is one of Nefarian's gatekeepers and tests the dragonkin who hope to join Onyxia's elite guard. In the Wyrmbog you are to enter his lair, wear the amulet and speak with him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
         [6571] = {
             ["narrative"] = "The lumber camp is short of saw blades and axes, furbolgs have stolen its rope, and satyrs have seized its oil for their rituals. Locke Okarr needs all these supplies so that the work can go on.",
             ["review"] = "checked",
@@ -1895,6 +2154,52 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Ashenvale",
+        },
+        [6582] = {
+            ["chain"] = {
+                ["prev"] = 6570,
+            },
+            ["narrative"] = "Emberstrife demands proof that the black dragonflight stands above its rivals. The target of this trial is Scryer, champion of the blue dragons in Winterspring. His skull is to show that you deserve to rise.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [6583] = {
+            ["chain"] = {
+                ["prev"] = 6570,
+            },
+            ["narrative"] = "For the next trial, Emberstrife wants a blow struck against the green dragonflight to prove your loyalty to Deathwing's children. The green champion Somnus is the target, and only his skull will convince the old drake of your victory.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [6584] = {
+            ["chain"] = {
+                ["prev"] = 6570,
+            },
+            ["narrative"] = "Emberstrife wants you to strike at Nozdormu's children, who guard the Caverns of Time in Tanaris. The target of this trial is Chronalis, a champion of the bronze dragonflight. His skull is to prove that you are strong enough to rise.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [6585] = {
+            ["chain"] = {
+                ["next"] = 6601,
+            },
+            ["narrative"] = "The red dragonflight guards Grim Batol, and Emberstrife wants one of its champions punished in Deathwing's name. The target is Axtroz. Bring back his skull to keep your disguise intact and continue your rise.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [6601] = {
+            ["chain"] = {
+                ["next"] = 6602,
+                ["prev"] = 6585,
+            },
+            ["narrative"] = "A medallion has been shaped from the skulls of your enemies. Emberstrife sends you to General Drakkisath in Blackrock Spire, who is to give it its final enchantment. But the amulet from Myranda the Hag does not work there, and your disguise would be lost. Perhaps Rexxar knows a way around it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
         },
         [662] = {
             ["chain"] = {
@@ -2154,6 +2459,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "the Arathi Highlands",
+        },
+        [7541] = {
+            ["chain"] = {
+                ["prev"] = 1262,
+            },
+            ["narrative"] = "The Horde's scholars need time to study the pendant. Zor Lonetree does not want to wait that long to show his gratitude, though. For your service to the Horde, he has a small gift for you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Dustwallow Marsh",
         },
         [784] = {
             ["chain"] = {
