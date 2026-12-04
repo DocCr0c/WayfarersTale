@@ -7,8 +7,8 @@
 **Why is my character doing this quest anyway?** Wayfarer's Tale tells you: short, spoiler-free stories
 for your quests in **WoW: Forever**, in German, English and Spanish.
 
-The addon works entirely on its own. If you use **RestedXP** or **Questie**, it notices and follows your guide
-or your quest selection.
+The addon works entirely on its own. If you use **RestedXP**, **Questie** or **Polestar**, it notices and follows
+your guide or the quest you are working on.
 
 ## Status
 

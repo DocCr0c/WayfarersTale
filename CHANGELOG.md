@@ -4,6 +4,7 @@
 
 - Integrations: RestedXP adapter (focus on the quest of the current guide step, step event, guide chapter in
   the history); `/wt selftest` lists the integrations and checks that their interfaces still fit.
+- Integrations: Questie (quest whose objectives progressed last) and Polestar (quest of the arrow's target).
 
 - Data: one source file per quest with name placeholders, name lists per language, build script
   `tools/build.lua` with data checks (CI fails on invalid or stale packs).
