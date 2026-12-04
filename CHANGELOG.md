@@ -2,6 +2,8 @@
 
 ## 0.1.0 – unreleased
 
+- Stories: 33 Hinterlands and 20 Searing Gorge quests (Horde and both factions) in German and English.
+
 - Stories: 32 Felwood quests (Horde and both factions) in German and English.
 
 - Stories: 54 Western Plaguelands quests (Horde and both factions) in German and English.

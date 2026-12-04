@@ -38,6 +38,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:18562"] = "Elementiumerz",
         ["item:18706"] = "Meister der Arena",
         ["item:18962"] = "Zornstachels Drüsen",
+        ["item:19023"] = "Katooms bester Köder",
+        ["item:19034"] = "Lards Brotzeit",
         ["item:21027"] = "Lakmaerans Kadaver",
         ["item:21938"] = "Magmakern",
         ["item:3388"] = "Starker Trollbluttrank",
@@ -92,9 +94,11 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:8523"] = "Feldtestset",
         ["item:8564"] = "Hippogryphen-Ei",
         ["item:8593"] = "Scrimshanks Feldmesser-Ausstattung",
+        ["item:8684"] = "Hinterland-Honigwelle",
         ["item:9061"] = "Goblin-Raketentreibstoff",
         ["item:9244"] = "Stoleys Lieferung",
         ["item:929"] = "Heiltrank",
+        ["item:9324"] = "Shadras Gift",
         ["item:9371"] = "Gordunnikugel",
         ["npc:10079"] = "Kriegerheld Moonhorn",
         ["npc:10176"] = "Kaltunk",
@@ -186,7 +190,19 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:1443"] = "Fel'zerul",
         ["npc:1449"] = "Hexendoktor Unbagwa",
         ["npc:14508"] = "Short John Mithril",
+        ["npc:14624"] = "Meisterschmied Burninate",
+        ["npc:14626"] = "Zuchtmeister Scrange",
+        ["npc:14627"] = "Hansel Heavyhands",
+        ["npc:14628"] = "Evonice Sootsmoker",
+        ["npc:14634"] = "Ausguck Captain Lolo Longstriker",
         ["npc:14637"] = "Zorbin Fandazzle",
+        ["npc:14731"] = "Lard",
+        ["npc:14736"] = "Primal Torntusk",
+        ["npc:14737"] = "Schmied Slagtree",
+        ["npc:14738"] = "Otho Moji'ko",
+        ["npc:14739"] = "Mystikerin Yayo'jin",
+        ["npc:14740"] = "Katoom der Angler",
+        ["npc:14741"] = "Jäger Markhor",
         ["npc:14875"] = "Molthor",
         ["npc:15192"] = "Anachronos",
         ["npc:15395"] = "Nafien",
@@ -406,8 +422,12 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:7775"] = "Gregan Brewspewer",
         ["npc:7776"] = "Talo Thornhoof",
         ["npc:7777"] = "Rok Orhan",
+        ["npc:7780"] = "Rin'ji",
         ["npc:7784"] = "Leitroboter OOX-17/TN",
+        ["npc:7801"] = "Gilveradin Sunchaser",
         ["npc:7802"] = "Galvan der Alte",
+        ["npc:7806"] = "Leitroboter OOX-09/HL",
+        ["npc:7825"] = "Oran Snakewrithe",
         ["npc:7854"] = "Jangdor Swiftstrider",
         ["npc:7875"] = "Hadoken Swiftstrider",
         ["npc:7876"] = "Tran'rek",
@@ -420,7 +440,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:8385"] = "Mura Runetotem",
         ["npc:8403"] = "Jeremiah Payson",
         ["npc:8418"] = "Falla Sagewind",
+        ["npc:8479"] = "Velarok Windblade",
         ["npc:8496"] = "Liv Rizzlefix",
+        ["npc:8509"] = "Knappe Maltrake",
         ["npc:8579"] = "Yeh'kinya",
         ["npc:8582"] = "Kadrak",
         ["npc:8588"] = "Umbranse der Geistsprecher",
@@ -454,6 +476,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:9998"] = "Shizzle",
         ["npc:9999"] = "Ringo",
         ["object:138492"] = "Splitter von Myzrael",
+        ["object:149025"] = "Wachposten-Kohlenpfanne",
         ["object:1761"] = "Proklamation von Hillsbrad",
         ["object:176192"] = "Verzeichnis der Abtrünnigen",
         ["object:1768"] = "Flamme von Azel",
@@ -487,7 +510,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:406"] = "Steinkrallengebirge",
         ["zone:440"] = "Tanaris",
         ["zone:45"] = "Arathihochland",
+        ["zone:47"] = "Hinterland",
         ["zone:490"] = "Un'Goro Krater",
+        ["zone:51"] = "Sengende Schlucht",
         ["zone:618"] = "Winterspring",
         ["zone:8"] = "Sümpfe des Elends",
     },
@@ -1670,6 +1695,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Kriecherbeine, eine Delikatesse in Orgrimmar.",
             ["zone"] = "Sümpfe des Elends",
         },
+        [1444] = {
+            ["chain"] = {
+                ["next"] = 1445,
+                ["prev"] = 1429,
+            },
+            ["narrative"] = "Der Verbannte der Atal'ai wurde von Jammal'an dem Propheten aus dem Tempel von Atal'Hakkar verstoßen, weil er an dessen Prophezeiung zweifelte. Die Artefakte, die du ihm gebracht hast, hält er für harmlos. Hat Jammal'an aber die richtige Verzauberung für sein Beschwörungsritual gefunden, schwebt die Welt in großer Gefahr. Das muss Fel'zerul in Stonard erfahren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Verstoßener warnt vor einer Prophezeiung.",
+            ["zone"] = "Hinterland",
+        },
         [1480] = {
             ["chain"] = {
                 ["next"] = 1481,
@@ -2118,6 +2154,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Maschine für Hippogryphen-Eier.",
             ["zone"] = "Tanaris",
         },
+        [2742] = {
+            ["chain"] = {
+                ["next"] = 2782,
+            },
+            ["narrative"] = "Rin'ji, ein Troll der Witherbark, hat seine Axt verloren und sitzt in der Jagdhütte Quel'Danil gefangen. Er weiß, dass dein Volk ihm wenig Gutes will, und bittet dich trotzdem, ihn hinauszubringen. Als Lohn verspricht er dir ein Geheimnis, das er bei den Aussichtsklippen im Osten versteckt hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gefangener Troll bittet um Hilfe.",
+            ["zone"] = "Hinterland",
+        },
         [2766] = {
             ["chain"] = {
                 ["next"] = 2767,
@@ -2144,6 +2190,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Der Anführer der Wüstenläufer wird gesucht.",
             ["zone"] = "Tanaris",
+        },
+        [2782] = {
+            ["chain"] = {
+                ["prev"] = 2742,
+            },
+            ["narrative"] = "In Rin'jis Versteck liegt eine Schrifttafel mit Zeichen, deren Wert du nicht einschätzen kannst. Oran Snakewrithe, eine Gelehrte, die sich mit den Witherbarktrollen bestens auskennt, könnte sie entziffern. Du findest sie im Magierviertel von Undercity.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Tafel voller rätselhafter Zeichen.",
+            ["zone"] = "Hinterland",
         },
         [2822] = {
             ["narrative"] = "Jangdor Swiftstrider gibt sich nur mit den besten Materialien zufrieden. Besonders die dicken Bälge der Yetis in Feralas haben es ihm angetan. Wer ihm zehn davon bringt, darf sich etwas aus seinen Lederarbeiten aussuchen.",
@@ -2238,6 +2294,72 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Pläne, die jemand deuten muss.",
             ["zone"] = "Feralas",
+        },
+        [2932] = {
+            ["narrative"] = "Für Nimboya im Basislager von Grom'gol sind die Witherbark Verräter: Einst waren sie Verbündete der Horde, dann haben sie Thrall verraten. Sammle ihre Schädel im Hinterland, häng sie an seine Pike und ramm sie in einem ihrer kleineren Dörfer in den Boden. Die Trolle sollen sehen, dass Verrat Folgen hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Pike voller Schädel als Warnung.",
+            ["zone"] = "Hinterland",
+        },
+        [2933] = {
+            ["chain"] = {
+                ["next"] = 2934,
+            },
+            ["narrative"] = "Bei den Witherbark im Hinterland stehen auffällig viele Flaschen mit grünem Gift. Was die Trolle damit vorhaben, ist unklar, doch ein Apotheker in Tarrens Mühle könnte es herausfinden. Bring ihm eine der Flaschen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Grünes Gift in Trollhänden.",
+            ["zone"] = "Hinterland",
+        },
+        [2934] = {
+            ["chain"] = {
+                ["next"] = 2935,
+                ["prev"] = 2933,
+            },
+            ["narrative"] = "Apotheker Lydon will das Gift der Witherbark genauer untersuchen und braucht dafür frisches Material. Er vermutet, dass es von den Spinnen im Hinterland stammt. Bring ihm einen unbeschädigten Giftbeutel, und zwar schnell, bevor er seine Frische verliert.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Frisches Gift für die Forschung.",
+            ["zone"] = "Hinterland",
+        },
+        [2935] = {
+            ["chain"] = {
+                ["next"] = 2936,
+                ["prev"] = 2934,
+            },
+            ["narrative"] = "Das Gift der Spinnen ist schwächer als die Probe aus den Flaschen der Witherbark. Apotheker Lydon vermutet, dass die Trolle es von einem anderen Wesen gewinnen. Meister Gadrin in Sen'jin kennt sich mit den Witherbark aus und weiß vielleicht, um welches Geschöpf es sich handelt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Rat aus Sen'jin.",
+            ["zone"] = "Hinterland",
+        },
+        [2936] = {
+            ["narrative"] = "Laut Meister Gadrin gewinnen die Witherbark ihr stärkstes Gift von ihrem Spinnengott. Wer dieses Gift will, muss den Gott herbeirufen, und dafür braucht es seinen wahren Namen. Er steht auf der Schrifttafel des Theka, die in einem Grabmal in Zul'Farrak liegt, der Trollstadt in Tanaris. Lies sie und kehr dann zu Gadrin nach Sen'jin zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Name, verborgen in Zul'Farrak.",
+            ["zone"] = "Hinterland",
+        },
+        [2937] = {
+            ["chain"] = {
+                ["prev"] = 2936,
+            },
+            ["narrative"] = "Mit dem Pergament von Meister Gadrin lässt sich Shadra, der Spinnengott der Witherbark, am Altar von Shadra'Alor tief im Reich der Witherbark herbeirufen. Lies es dort vor, stell dich dem Spinnengott und bring Shadras Gift zu Apotheker Lydon nach Tarrens Mühle.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gift von einem Spinnengott.",
+            ["zone"] = "Hinterland",
+        },
+        [2938] = {
+            ["chain"] = {
+                ["prev"] = 2937,
+            },
+            ["narrative"] = "Apotheker Lydon hat das Gift geprüft und ist von seiner Stärke beeindruckt. Apothekermeister Faranell in Undercity soll die Probe selbst untersuchen. Bring ihm Faranells Paket.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine gefährliche Probe für Undercity.",
+            ["zone"] = "Hinterland",
         },
         [2954] = {
             ["chain"] = {
@@ -2567,6 +2689,35 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die letzten Seiten des Manuskripts fehlen noch.",
             ["zone"] = "Schlingendorntal",
         },
+        [3441] = {
+            ["narrative"] = "Velarok Windblade, ein Fremder in der sengenden Schlucht, bittet dich, ihm zuzuhören. Er hat mit den Dunkeleisenzwergen eine Rechnung offen und will dir seine Geschichte selbst erzählen, bevor er dich um etwas bittet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Fremder mit einer Geschichte.",
+            ["zone"] = "Sengende Schlucht",
+        },
+        [3442] = {
+            ["chain"] = {
+                ["next"] = 3443,
+                ["prev"] = 3441,
+            },
+            ["narrative"] = "Velarok Windblade will die Dunkeleisenzwerge dort treffen, wo es am meisten schmerzt: an ihren vier Wachpostentürmen. Stehen sie in Flammen, kann ein Angriff beginnen, bevor die Verteidiger reagieren. Für die Fackel, die das Feuer entzünden soll, braucht er Herzen der Flamme und Golemöl von den Elementaren und Golems der Schlucht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zutaten für eine besondere Fackel.",
+            ["zone"] = "Sengende Schlucht",
+        },
+        [3443] = {
+            ["chain"] = {
+                ["next"] = 3452,
+                ["prev"] = 3442,
+            },
+            ["narrative"] = "Die Fackel braucht einen Schaft, der ihre besondere Flamme aushält. Velarok Windblade will dafür die verzauberten, mit Thorium beschichteten Dolche der Sklavenhändler der Dunkeleisenzwerge umschmieden, denn ihr Metall ist stark genug.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Dolche für einen Fackelschaft.",
+            ["zone"] = "Sengende Schlucht",
+        },
         [3444] = {
             ["chain"] = {
                 ["prev"] = 3380,
@@ -2577,12 +2728,75 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Stein mit einem rätselhaften Zeichen.",
             ["zone"] = "Tanaris",
         },
+        [3452] = {
+            ["chain"] = {
+                ["next"] = 3453,
+                ["prev"] = 3443,
+            },
+            ["narrative"] = "Damit die Flamme gebändigt bleibt, braucht die Fackel eine magische Hülle. Velarok Windblade glaubt, dass die heiligen Zeichen der Kultisten des Twilight-Hammers in der Schlucht die passende Verzauberung tragen. Er will sie einem Symbol von Ragnaros entziehen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Symbol für die Hülle der Flamme.",
+            ["zone"] = "Sengende Schlucht",
+        },
+        [3453] = {
+            ["chain"] = {
+                ["next"] = 3454,
+                ["prev"] = 3452,
+            },
+            ["narrative"] = "Velarok Windblade hat alle Teile beisammen. Nun muss er sie mit Verzauberungen zur Fackel der Vergeltung verbinden, und das braucht seine Zeit. Warte, bis er fertig ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Fackel nimmt Gestalt an.",
+            ["zone"] = "Sengende Schlucht",
+        },
+        [3454] = {
+            ["chain"] = {
+                ["prev"] = 3453,
+            },
+            ["narrative"] = "Die Fackel der Vergeltung ist fertig, doch sie muss noch an ihren Träger gebunden werden. Velarok Windblade bittet dich, sie an dich zu nehmen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Fackel wartet auf ihren Träger.",
+            ["zone"] = "Sengende Schlucht",
+        },
+        [3462] = {
+            ["chain"] = {
+                ["next"] = 3463,
+                ["prev"] = 3454,
+            },
+            ["narrative"] = "Velarok Windblade schickt dich zu seinem Gesandten, dem Knappen Maltrake. Er wird dir erklären, wie du die Fackel der Vergeltung beim Angriff auf die Türme einsetzt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Weitere Anweisungen für die Fackel.",
+            ["zone"] = "Sengende Schlucht",
+        },
+        [3463] = {
+            ["chain"] = {
+                ["prev"] = 3462,
+            },
+            ["narrative"] = "Die Wachpostentürme lassen sich nicht zerstören, aber ein Feuer, das nicht erlischt, macht sie unbewohnbar. Knappe Maltrake will so die erste Verteidigungslinie der Dunkeleisenzwerge ausschalten. Betritt die Türme im Norden, Süden, Osten und Westen und entzünde in jedem die Wachposten-Kohlenpfanne mit der Fackel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Vier Türme sollen brennen.",
+            ["zone"] = "Sengende Schlucht",
+        },
         [348] = {
             ["narrative"] = "Fin Fizracket ist schwer krank und überzeugt, dass ihn nur eines heilen kann: das Herz von Mokk dem Wilden, einem scheuen weißen Gorilla. Herbeirufen kann das Tier nur Hexendoktor Unbagwa. Such den Hexendoktor auf, so schnell du kannst.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein kranker Goblin braucht ein ganz besonderes Heilmittel.",
             ["zone"] = "Schlingendorntal",
+        },
+        [3481] = {
+            ["chain"] = {
+                ["prev"] = 3463,
+            },
+            ["narrative"] = "Nach getaner Arbeit wartet eine verschlossene Truhe auf dich. Öffne sie und sieh nach, was darin liegt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Truhe als kleiner Lohn.",
+            ["zone"] = "Sengende Schlucht",
         },
         [349] = {
             ["narrative"] = "Hexendoktor Unbagwa ist bereit, die Geister zu befragen und Mokk herbeizurufen, doch nicht umsonst: Er verlangt Gorillafangzähne. Während er die Geister ruft, musst du ihn vor anderen Tieren schützen.",
@@ -3113,6 +3327,33 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Koch, der sich nach etwas Frischem sehnt.",
             ["zone"] = "Tal der Prüfungen",
         },
+        [4449] = {
+            ["chain"] = {
+                ["next"] = 4450,
+            },
+            ["narrative"] = "Aus einem Plumpsklo in der sengenden Schlucht ruft dich jemand. Er hat sich auf der Flucht vor den Dunkeleisenzwergen darin versteckt, und ihre Geologen haben ihn eingesperrt. Nun will er, dass du ihnen eine Lektion erteilst, und bittet außerdem um Seidenstoff. Wofür, verrät er lieber nicht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Jemand sitzt im Plumpsklo fest.",
+            ["zone"] = "Sengende Schlucht",
+        },
+        [4450] = {
+            ["chain"] = {
+                ["prev"] = 4449,
+            },
+            ["narrative"] = "Der Gefangene im Plumpsklo hat in Tanaris einen Auftrag für Krinkle Goodsteel in Gadgetzan angenommen und reicht ihn nun an dich weiter. Er schiebt dir das Geschäftsbuch unter der Tür durch. Darin steht, was Krinkle braucht: Dinge aus der sengenden Schlucht und aus anderen Gegenden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein liegen gebliebener Auftrag aus Gadgetzan.",
+            ["zone"] = "Sengende Schlucht",
+        },
+        [4451] = {
+            ["narrative"] = "Du hast einen Schlüssel gefunden, der zum Grimesilt-Nebengebäude gehört. Wofür er genau gut ist, verrät er nicht. Such in der sengenden Schlucht nach dem Schloss, in das er passt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Schlüssel sucht sein Schloss.",
+            ["zone"] = "Sengende Schlucht",
+        },
         [4491] = {
             ["chain"] = {
                 ["prev"] = 4492,
@@ -3281,6 +3522,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein verirrter Forscher im Steilhang.",
             ["zone"] = "Tausend Nadeln",
         },
+        [4787] = {
+            ["chain"] = {
+                ["next"] = 3528,
+                ["prev"] = 3527,
+            },
+            ["narrative"] = "Die Prophezeiung von Mosh'aru spricht von einem uralten Ei aus der Zeit, als die Trolle große Reiche beherrschten. Es soll die Essenz Hakkars aufnehmen können, und Yeh'kinya in Tanaris hält es für den vielleicht einzigen Weg, die Welt vor ihm zu schützen. Das Ei liegt in einer Höhle hinter dem Amphitheater, ganz oben in Jintha'Alor.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ei, das einen Gott halten kann.",
+            ["zone"] = "Hinterland",
+        },
         [4821] = {
             ["narrative"] = "Gerüchten zufolge liegt in einer Schlangenhöhle in Tausend Nadeln ein seltsames Ei, das die Schlangen bewachen, als wäre es ihr eigenes. Bisher ist niemand nah genug herangekommen, um es genauer anzusehen. Hagar Lightninghoof am Freiwindposten will es untersuchen, und du sollst es finden.",
             ["review"] = "checked",
@@ -3298,6 +3550,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Vergeltung an den Galak.",
             ["zone"] = "Tausend Nadeln",
+        },
+        [485] = {
+            ["chain"] = {
+                ["next"] = 836,
+            },
+            ["narrative"] = "Aus einem seltsamen Gerät meldet sich die Stimme von Oglethorpe Obnoticus. Einer seiner Leitroboter ist abgestürzt, und nach seinen Berechnungen liegt er an der Quelle des Flusses im Hinterland, nahe Skulk Rock. Bring das Notsignal dorthin, damit der Gnom seinen Roboter wiederbekommt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Notsignal ruft um Hilfe.",
+            ["zone"] = "Hinterland",
         },
         [4865] = {
             ["chain"] = {
@@ -6118,12 +6380,78 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Horde vergisst ihre Helfer nicht.",
             ["zone"] = "Marschen von Dustwallow",
         },
+        [77] = {
+            ["chain"] = {
+                ["prev"] = 650,
+            },
+            ["narrative"] = "Gilveradin Sunchaser hat in seinem Lager im Hinterland die Originalverpackung für die Honigwelle, hinter der Dran Droffers her ist. Bevor er die Flaschen verpackt, will er seinen Lohn: zwei Flaschen extra. Die Hinterland-Honigwelle liegt in Kisten rund um den verlassenen Stützpunkt der Horde bei Skulk Rock, und dort haben sich inzwischen Schleime und Brühschlammer breitgemacht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Kostbarer Schnaps zwischen Schleim und Schlamm.",
+            ["zone"] = "Hinterland",
+        },
+        [7701] = {
+            ["narrative"] = "Aufseher Maltorius hat die Thoriumbruderschaft verraten und befehligt nun die Dunkeleisenzwerge in der Schlackengrube des Kessels. Aufseher Oilfist will den Abtrünnigen tot sehen und verlangt seinen Kopf als Beweis. Die Belohnung zahlt Ausguck Captain Lolo Longstriker.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Kopfgeld auf einen Verräter.",
+            ["zone"] = "Sengende Schlucht",
+        },
+        [7704] = {
+            ["narrative"] = "Das Zimmermädchen Kissenquetscher besaß ein riesiges, prunkvolles Kissen, und jetzt gehört es dir. Evonice Sootsmoker wird sicher ganz wild darauf sein. Bring es ihr und sieh, ob sie dir etwas dafür gibt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Kissen von beachtlicher Größe.",
+            ["zone"] = "Sengende Schlucht",
+        },
         [7721] = {
             ["narrative"] = "Die Meereselementare an der Vergessenen Küste stören Zorbin Fandazzle bei seinen Geschäften, doch ihre Kerne taugen als Treibstoff für seinen Schrumpfer. Bring ihm zehn Wasserelementarkerne, dann kann er seine Maschine verbessern und wird zugleich einige der lästigen Wesen los.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Treibstoff aus dem Meer.",
             ["zone"] = "Feralas",
+        },
+        [7722] = {
+            ["narrative"] = "Als Maltorius den Clan verließ, nahm er etwas Wertvolleres mit als jeden Arkankristall: das Rezept für feurigen Fluxus. Meisterschmied Burninate wettet, dass es Teil des Handels um Maltorius' neuen Posten bei den Dunkeleisenzwergen war. Hol die geheimen Pläne zurück, die irgendwo in der Nähe von Maltorius tief in der Schlackengrube liegen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gestohlenes Schmiedegeheimnis.",
+            ["zone"] = "Sengende Schlucht",
+        },
+        [7723] = {
+            ["narrative"] = "Die Hitze und die dünne Luft lassen die Finger von Hansel Heavyhands anschwellen, bis sie dick wie Blutwürste sind. Zuschlagen kann er so nicht mehr, also sollst du seine Aufträge übernehmen. Als Erstes sind die Schweren Kriegsgolems rund um den Kessel an der Reihe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Dicke Finger, harte Golems.",
+            ["zone"] = "Sengende Schlucht",
+        },
+        [7724] = {
+            ["narrative"] = "Kaum will sich Hansel Heavyhands ausruhen, kommt schon der nächste Auftrag. Diesmal machen die sengenden Lavaspinnen Ärger: Laut Aufseher Oilfist schießen sie Feuer aus dem Hinterteil, und das verschreckt die Kinder. Hansel schickt lieber dich los.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Spinnen, die Feuer spucken, nur nicht vorn.",
+            ["zone"] = "Sengende Schlucht",
+        },
+        [7727] = {
+            ["narrative"] = "Die Füße von Hansel Heavyhands schmerzen zu sehr zum Kämpfen, also schickt er dich. Zuchtmeister Scrange und Meisterschmied Burninate wollen Erkundungstrupps zu den Lavabecken der Schlackengrube hinabschicken, doch dort machen Incendosaurier Ärger. Sorge dafür, dass nicht mehr viele von ihnen übrig sind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Echsen in den Lavabecken.",
+            ["zone"] = "Sengende Schlucht",
+        },
+        [7728] = {
+            ["narrative"] = "Der Thoriumbruderschaft wurden eine Schmiedewindform und ein Ausguck-Handfernrohr gestohlen, und die Bruderschaft ist sicher, dass Dunkeleisenzwerge dahinterstecken. Für die Rückgabe der beiden Werkzeuge zahlt Zuchtmeister Scrange eine Belohnung. Die Windform dürfte also bei einem Schmied stecken, das Fernrohr bei einem Späher.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gestohlenes Werkzeug gesucht.",
+            ["zone"] = "Sengende Schlucht",
+        },
+        [7729] = {
+            ["narrative"] = "Zuchtmeister Scrange sucht Leute, die in der sengenden Schlucht die Konkurrenz ausdünnen: die Zuchtmeister und Sklavenhändler der Dunkeleisenzwerge. Es wird eine blutige Arbeit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Blutige Arbeit für die Bruderschaft.",
+            ["zone"] = "Sengende Schlucht",
         },
         [7730] = {
             ["chain"] = {
@@ -6197,6 +6525,23 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Schmuckstück aus der Arena wirft Fragen auf.",
             ["zone"] = "Schlingendorntal",
         },
+        [7815] = {
+            ["narrative"] = "Katoom der Angler hat Ärger mit den Salzwasserschnappkiefern: Sie fressen seinen Köder und reißen ihm die Schnüre. So kommt kaum noch Fisch nach Revantusk. Lichte ihre Reihen an der Küste, damit der Angler wieder in Ruhe fischen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Schildkröten, die einem Angler das Leben schwer machen.",
+            ["zone"] = "Hinterland",
+        },
+        [7816] = {
+            ["chain"] = {
+                ["prev"] = 7815,
+            },
+            ["narrative"] = "Katooms bester Köder steckt im Bauch von Gammerita, einer Schildkröte, die sich an der Küste bei ihren Artgenossen herumtreibt. Seit sie ihn verschluckt hat, fängt Katoom der Angler kaum noch etwas. Hol ihm den Köder zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verschluckter Köder.",
+            ["zone"] = "Hinterland",
+        },
         [782] = {
             ["chain"] = {
                 ["next"] = 793,
@@ -6206,6 +6551,27 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schlüssel in den Händen treuloser Oger.",
             ["zone"] = "Ödland",
+        },
+        [7828] = {
+            ["narrative"] = "Silbermähnenpirscher und Silbermähnenheuler lauern den Jägern von Revantusk im Verborgenen auf und haben schon viele von ihnen getötet. Jäger Markhor will den Spieß umdrehen: Diesmal sollst du die Wölfe in der Wildnis jagen, bevor sie wieder zuschlagen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Jäger werden zu Gejagten.",
+            ["zone"] = "Hinterland",
+        },
+        [7829] = {
+            ["narrative"] = "Wilde Eulenbestien haben mit Klauen und Schnäbeln schon mehrere Krieger aus Revantusk getötet. Jäger Markhor will diese Gefahr in der Wildnis des Hinterlands eindämmen und schickt dich auf die Jagd.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Klauen und Schnäbel in der Wildnis.",
+            ["zone"] = "Hinterland",
+        },
+        [7830] = {
+            ["narrative"] = "Jäger Markhor wirft den Wildhammer vor, ihre Greifen darauf abzurichten, Trolle zu töten. Nun sollen die ältesten dieser Tiere dafür büßen, die seltenen Klingenschnabelhimmelsfürsten. Töte einen von ihnen und bring Markhor als Beweis seinen Federbusch.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Rache an den Greifen der Wildhammer.",
+            ["zone"] = "Hinterland",
         },
         [7838] = {
             ["chain"] = {
@@ -6217,6 +6583,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Wer wird Großmeister der Arena?",
             ["zone"] = "Schlingendorntal",
         },
+        [7839] = {
+            ["narrative"] = "Die Vilebranch sind in Revantusk eingefallen und haben die Werkzeuge von Schmied Slagtree gestohlen. Ersatz ließe sich beschaffen, doch die Werkzeuge sind das Geschenk eines Gnoms, der ihm einst das Leben gerettet hat. Gesehen wurden sie bei den Tempeln der Vilebranch im Nordosten des Hinterlands, vielleicht auch in Skulk Rock.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Werkzeuge mit Erinnerungswert.",
+            ["zone"] = "Hinterland",
+        },
         [784] = {
             ["chain"] = {
                 ["next"] = 825,
@@ -6227,12 +6600,116 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Alte Feinde haben sich an der Küste festgesetzt.",
             ["zone"] = "Durotar",
         },
+        [7840] = {
+            ["narrative"] = "Lard war unterwegs, als die Vilebranch ihn angriffen, und ließ in der Eile sein Essen zurück. Jetzt knurrt ihm der Magen, doch zurückzugehen traut er sich nicht. Hol Lards Brotzeit von der Insel im Norden und gib auf die Trolle acht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein hungriger Wirt und eine verlorene Mahlzeit.",
+            ["zone"] = "Hinterland",
+        },
+        [7841] = {
+            ["chain"] = {
+                ["next"] = 7842,
+            },
+            ["narrative"] = "Die Wildhammer schließen neue Bündnisse mit den Feinden der Trolle, diesmal mit den Hochelfen. Otho Moji'ko will ihnen eine Botschaft schicken, geschrieben mit dem Blut dieser Verbündeten: Töte die Hochtalelfen bei der Jagdhütte Quel'Danil und lass ihre Leichen als Warnung zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Warnung in Blut.",
+            ["zone"] = "Hinterland",
+        },
+        [7842] = {
+            ["chain"] = {
+                ["next"] = 7843,
+                ["prev"] = 7841,
+            },
+            ["narrative"] = "Die Wildhammer hängen an ihren Greifen. Für seine nächste Botschaft braucht Otho Moji'ko deshalb lange, elegante Federn dieser Tiere, die überall im Hinterland zu finden sind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Federn für eine weitere Botschaft.",
+            ["zone"] = "Hinterland",
+        },
+        [7843] = {
+            ["chain"] = {
+                ["prev"] = 7842,
+            },
+            ["narrative"] = "Die letzte Botschaft von Otho Moji'ko ist fertig: ein langer, blutgetränkter Speer, umwickelt mit Greifenfedern. Du sollst ihn mitten in Aerie Peak beim Brunnen in den Boden rammen, damit die Wildhammer begreifen, dass die Trolle es ernst meinen. Hüte dich dort vor zornigen Zwergen und der Allianz.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Speer mitten in Aerie Peak.",
+            ["zone"] = "Hinterland",
+        },
+        [7844] = {
+            ["narrative"] = "Drei Trollstämme leben im Hinterland, und die Vilebranch sind der verdorbenste von ihnen: Sie fressen andere Trolle und Humanoide. Wäre Zul'jin hier, hätte er sie längst vernichtet, doch er ist noch nicht zurückgekehrt. Also bittet Mystikerin Yayo'jin dich, die Skalpierer und Sterndeuter der Vilebranch bei den Tempeln von Shaol'watha und Agol'watha zu bekämpfen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Trolle, die Trolle fressen.",
+            ["zone"] = "Hinterland",
+        },
+        [7845] = {
+            ["chain"] = {
+                ["next"] = 7846,
+            },
+            ["narrative"] = "Bei einem nächtlichen Überfall haben die Vilebranch den Gefährten von Primal Torntusk verschleppt. Der Ältere Torntusk wird hoch oben in Jintha'Alor gefangen gehalten, und sie fürchtet, dass die üble Priesterin Hexx ihn Hakkar opfern wird. Befreie ihn, bevor es zu spät ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ältester in den Händen der Vilebranch.",
+            ["zone"] = "Hinterland",
+        },
+        [7846] = {
+            ["chain"] = {
+                ["next"] = 7847,
+                ["prev"] = 7845,
+            },
+            ["narrative"] = "Der Ältere Torntusk liegt in Jintha'Alor in Ketten. Den Schlüssel zu seinen Fesseln trägt Hitah'ya die Bewahrerin, die in einer nahen Höhle gut bewacht wird. Nimm ihn ihr ab, damit der Ältere nach Hause zurückkehren kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Schlüssel für die Freiheit.",
+            ["zone"] = "Hinterland",
+        },
+        [7847] = {
+            ["chain"] = {
+                ["prev"] = 7846,
+            },
+            ["narrative"] = "Der Ältere Torntusk ist frei und kann nach Hause zurückkehren. Seine Gefährtin Primal Torntusk soll die gute Nachricht schon vor seiner Ankunft erfahren. Überbring sie ihr in Revantusk.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gute Nachricht für Revantusk.",
+            ["zone"] = "Hinterland",
+        },
+        [7849] = {
+            ["narrative"] = "Die Vilebranch haben den Zwillingsbruder von Jäger Markhor, den Jäger Malkhor, hingerichtet und seine Überreste an ihre Brühschlammer und Wölfe verfüttert. Retten kann Markhor ihn nicht mehr, aber vielleicht seiner Seele helfen. Hol Schädel und Knochen aus der Grube der Brühschlammer und dem Wolfsbau nahe der Tempelspitze von Jintha'Alor.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Jäger trauert um seinen Bruder.",
+            ["zone"] = "Hinterland",
+        },
+        [7850] = {
+            ["narrative"] = "Das besudelte Blut in den Gefäßen der Vilebranch stärkt den Stamm mit Hakkars Magie und treibt ihn in den Wahnsinn. Primal Torntusk will versuchen, es zu reinigen, und so den Griff des Blutgottes um die Vilebranch lockern. Beschaffe ihr Gefäße mit besudeltem Blut aus Jintha'Alor.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Blut, das einen Stamm in den Wahnsinn treibt.",
+            ["zone"] = "Hinterland",
+        },
         [786] = {
             ["narrative"] = "Die Kolkar-Zentauren planen Angriffe auf das Tal der Prüfungen, auf Sen'jin und sogar auf Orgrimmar. Lar Prowltusk weiß, dass ihre Angriffspläne in ihrem Lager liegen. Vernichtest du die Pläne, bevor die Zentauren losschlagen, verlieren sie ihren Vorteil.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Pläne, die nie ausgeführt werden dürfen.",
             ["zone"] = "Durotar",
+        },
+        [7861] = {
+            ["narrative"] = "Ein Steckbrief ruft zur Jagd auf die üble Priesterin Hexx und ihre Aman'zasiwachen auf, die hoch oben in Jintha'Alor die Macht der Vilebranch stützen. Den Befehl hat Primal Torntusk gegeben, und sie erwartet dich, sobald die Arbeit getan ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gesucht: die Herrin von Jintha'Alor.",
+            ["zone"] = "Hinterland",
+        },
+        [7862] = {
+            ["narrative"] = "Seit dem Verlust von Malkhor ist der Posten des Wachbefehlshabers von Revantusk wieder frei. Wer ihn haben will, muss sich gegen die Vilebranch beweisen: gegen ihre Berserker, Schattenjäger, Bluttrinker und Seelenfresser. Die Bewerbung nimmt Primal Torntusk entgegen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Revantusk sucht einen neuen Wachbefehlshaber.",
+            ["zone"] = "Hinterland",
         },
         [787] = {
             ["chain"] = {
@@ -6497,6 +6974,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Seltsamer Schmuck aus der Höhle der Kultisten.",
             ["zone"] = "Durotar",
         },
+        [8273] = {
+            ["chain"] = {
+                ["prev"] = 2782,
+            },
+            ["narrative"] = "Oran Snakewrithe hat die Schrifttafel aus Rin'jis Versteck mit großem Interesse entgegengenommen. Für die Mühe, die du für diesen Fund auf dich genommen hast, will sie sich erkenntlich zeigen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Gelehrte zeigt sich dankbar.",
+            ["zone"] = "Hinterland",
+        },
         [828] = {
             ["chain"] = {
                 ["next"] = 827,
@@ -6565,6 +7052,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Die Wege durch die Schluchten sollen sicher werden.",
             ["zone"] = "Durotar",
+        },
+        [836] = {
+            ["chain"] = {
+                ["prev"] = 485,
+            },
+            ["narrative"] = "Leitroboter OOX-09/HL ist beschädigt und braucht freies Gelände, um abheben zu können. Während Oglethorpe Obnoticus aus der Ferne an der Tarnvorrichtung arbeitet, sollst du den Roboter an die Küste jenseits der Aussichtsklippen begleiten und unterwegs auf ihn aufpassen. Danach erwartet dich der Gnom in Booty Bay.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein angeschlagener Roboter will nach Hause.",
+            ["zone"] = "Hinterland",
         },
         [8365] = {
             ["narrative"] = "Die eingebildete Modeschöpferin kleidet die Mächtigen in ganz Azeroth ein und braucht Nachschub für ihr Geschäft: Piratenhüte. Die Südmeerfreibeuter in der Piratenbucht an der Ostküste von Tanaris tragen genau das Richtige. Bring ihr zwanzig davon.",

@@ -37,4 +37,5 @@ return {
     ["zone:139"] = "the Eastern Plaguelands",
     ["zone:618"] = "Winterspring",
     ["zone:1377"] = "Silithus",
+    ["npc:8479"] = "Velarok Windblade",
 }
