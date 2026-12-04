@@ -2,8 +2,23 @@
 WayfarersTale.RegisterDataPack("enUS", {
     ["entities"] = {
         ["item:10556"] = "Stone Circle",
+        ["item:10561"] = "Mithril Casing",
         ["item:11018"] = "Un'Goro Soil",
+        ["item:11112"] = "Research Equipment",
+        ["item:11113"] = "Crate of Foodstuffs",
+        ["item:11131"] = "Hive Wall Sample",
+        ["item:11172"] = "Silvery Claws",
+        ["item:11173"] = "Irontree Heart",
+        ["item:11179"] = "Golden Flame",
         ["item:11242"] = "Evoroot",
+        ["item:11243"] = "Videre Elixir",
+        ["item:11315"] = "Bloodpetal Sprout",
+        ["item:11318"] = "Atal'ai Haze",
+        ["item:11476"] = "U'cha's Pelt",
+        ["item:11504"] = "Piece of Threshadon Carcass",
+        ["item:11510"] = "Lar'korwi's Head",
+        ["item:11522"] = "Silver Totem of Aquementas",
+        ["item:11829"] = "Un'Goro Ash",
         ["item:11835"] = "Gorishi Queen Brain",
         ["item:11837"] = "Gorishi Scent Gland",
         ["item:12360"] = "Arcanite Bar",
@@ -90,6 +105,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:9371"] = "Gordunni Orb",
         ["npc:10079"] = "Brave Moonhorn",
         ["npc:10182"] = "Rexxar",
+        ["npc:10302"] = "Krakle",
         ["npc:10321"] = "Emberstrife",
         ["npc:10377"] = "Elu",
         ["npc:10427"] = "Pao'ka Swiftmountain",
@@ -378,14 +394,32 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:8359"] = "Ahanu",
         ["npc:8385"] = "Mura Runetotem",
         ["npc:8418"] = "Falla Sagewind",
+        ["npc:8496"] = "Liv Rizzlefix",
         ["npc:8579"] = "Yeh'kinya",
         ["npc:8582"] = "Kadrak",
         ["npc:8588"] = "Umbranse the Spiritspeaker",
+        ["npc:8737"] = "Linken",
         ["npc:9079"] = "Hierophant Theodora Mulvadania",
         ["npc:9082"] = "Thal'trak Proudtusk",
+        ["npc:9116"] = "Eridan Bluewind",
+        ["npc:9117"] = "J.D. Collie",
+        ["npc:9118"] = "Larion",
+        ["npc:9119"] = "Muigin",
         ["npc:9136"] = "Sha'ni Proudtusk",
+        ["npc:9270"] = "Williden Marshal",
+        ["npc:9271"] = "Hol'anyee Marshal",
+        ["npc:9272"] = "Spark Nilminer",
+        ["npc:9298"] = "Donova Snowden",
+        ["npc:9299"] = "Gaeriyan",
         ["npc:9316"] = "Wenikee Boltbucket",
         ["npc:9317"] = "Rilli Greasygob",
+        ["npc:9376"] = "Blazerunner",
+        ["npc:9618"] = "Karna Remtravel",
+        ["npc:9619"] = "Torwa Pathfinder",
+        ["npc:9623"] = "A-Me 01",
+        ["npc:9997"] = "Spraggle Frock",
+        ["npc:9998"] = "Shizzle",
+        ["npc:9999"] = "Ringo",
         ["object:138492"] = "Shards of Myzrael",
         ["object:1761"] = "Hillsbrad Proclamation",
         ["object:1768"] = "Flame of Azel",
@@ -404,6 +438,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:331"] = "Ashenvale",
         ["zone:35"] = "Booty Bay",
         ["zone:357"] = "Feralas",
+        ["zone:361"] = "Felwood",
         ["zone:362"] = "Razor Hill",
         ["zone:363"] = "Valley of Trials",
         ["zone:367"] = "Sen'jin Village",
@@ -416,6 +451,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:406"] = "the Stonetalon Mountains",
         ["zone:440"] = "Tanaris",
         ["zone:45"] = "the Arathi Highlands",
+        ["zone:490"] = "Un'Goro Crater",
+        ["zone:618"] = "Winterspring",
         ["zone:8"] = "the Swamp of Sorrows",
     },
     ["quests"] = {
@@ -2378,6 +2415,99 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Badlands",
         },
+        [3844] = {
+            ["chain"] = {
+                ["next"] = 3845,
+            },
+            ["narrative"] = "A wrecked raft lies at the edge of a small pond, and it is a mystery how anyone could wreck a raft in so little water. Somewhere in the pond there may be a clue to who owned it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [3845] = {
+            ["chain"] = {
+                ["next"] = 3908,
+                ["prev"] = 3844,
+            },
+            ["narrative"] = "You found a small pack in the pond, holding a compass, a curled map parchment and a lion-headed key. Look the things over and return them to their owner; perhaps someone at Marshal's Refuge is missing them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [3881] = {
+            ["narrative"] = "Williden Marshal's expedition badly underestimated the dangers of Un'Goro Crater. When beasts overran their base camps in the southwest and northeast, everyone fled and left vital supplies behind. He asks you to recover a Crate of Foodstuffs and the Research Equipment from the abandoned camps.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [3882] = {
+            ["narrative"] = "Spark Nilminer needs dinosaur bones for the expedition's research. Rather than digging for dead animals, he suggests simply taking them from the live stegodons and diemetradons, of which the crater has more than enough.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [3883] = {
+            ["narrative"] = "The Gorishi insects seem alien to the rest of the crater, and Hol'anyee Marshal wants to know why. With her scraping vial, you are to take a Hive Wall Sample from one of the Gorishi hatcheries, where the larvae hang from the ceiling.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [3884] = {
+            ["narrative"] = "You found a mangled journal belonging to Williden Marshal. It tells how he and his companions fled the crater's beasts to higher ground in the north after their camps were overrun. If that is true, you can find him there and return it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [3908] = {
+            ["chain"] = {
+                ["next"] = 3909,
+                ["prev"] = 3845,
+            },
+            ["narrative"] = "Linken cannot remember how he came to the crater. The things from the pack did remind him of his sword, which needs strengthening, though he no longer knows why. Donova Snowden can temper it at the hot springs of Winterspring, so he asks you to take it to her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [3909] = {
+            ["chain"] = {
+                ["next"] = 3912,
+                ["prev"] = 3908,
+            },
+            ["narrative"] = "Donova Snowden learns that Linken has lost his memory, and his sword is not yet complete. She knows who can finish it, but speaking with him is difficult. For that you need a Videre Elixir, and only Gregan Brewspewer can tell you how to get one. He was last seen in northern Feralas.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [3912] = {
+            ["chain"] = {
+                ["next"] = 3913,
+                ["prev"] = 3909,
+            },
+            ["narrative"] = "The Videre Elixir lets you speak with someone you would normally not even see. Donova Snowden sends you with Linken's sword to the graveyard outside Gadgetzan. Drink the elixir there and do not be alarmed by its effect; then you will find Gaeriyan in a rocky crevice in the mountains to the north.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [3913] = {
+            ["chain"] = {
+                ["next"] = 3914,
+                ["prev"] = 3912,
+            },
+            ["narrative"] = "Gaeriyan told you about a special gravestone in the graveyard, one that stands apart from the others and holds a secret. Once you are among the living again, find it and take a closer look.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [3914] = {
+            ["chain"] = {
+                ["next"] = 3941,
+                ["prev"] = 3913,
+            },
+            ["narrative"] = "At the gravestone, Linken's sword has been transformed and is ready to return to its owner. Bring the superior sword to Linken at Marshal's Refuge in Un'Goro Crater.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
         [3921] = {
             ["chain"] = {
                 ["next"] = 3922,
@@ -2416,6 +2546,55 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Barrens",
         },
+        [3941] = {
+            ["chain"] = {
+                ["next"] = 3942,
+                ["prev"] = 3914,
+            },
+            ["narrative"] = "Linken still does not know why he came to Un'Goro Crater. J.D. Collie helped him when he arrived, and he may have told her something back then. Ask her in her cave at Marshal's Refuge whether she remembers a clue.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [3942] = {
+            ["chain"] = {
+                ["next"] = 4084,
+                ["prev"] = 3941,
+            },
+            ["narrative"] = "J.D. Collie remembers Linken talking about a totem he meant to make, and about Eridan Bluewind in Felwood. Since he can explain so little now, Eridan may help make sense of his plan. Look for her in the south of the forest.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [3961] = {
+            ["chain"] = {
+                ["next"] = 3962,
+                ["prev"] = 4005,
+            },
+            ["narrative"] = "J.D. Collie has realized that Linken came to the crater to face Blazerunner. She hopes the Silver Totem of Aquementas will bring back his memories. Take it to him at Marshal's Refuge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [3962] = {
+            ["chain"] = {
+                ["prev"] = 3961,
+            },
+            ["narrative"] = "Linken remembers again: he came to Fire Plume Ridge to defeat Blazerunner, guardian of the Golden Flame, a power that would be dangerous in evil hands. Now you are to finish his task. The totem will strip the guardian's protective aura, but it is dangerous to go alone: find allies, then take the flame from the cave.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4005] = {
+            ["chain"] = {
+                ["next"] = 3961,
+                ["prev"] = 4084,
+            },
+            ["narrative"] = "Only Aquementas can turn the gathered items into a totem against Blazerunner. Take Eridan's bag to the pirates' cove on the eastern coast of Tanaris; on its easternmost peninsula stands a circle of stones, where you summon Aquementas with the Book of Aquor. Stay inside the circle while he works, for he will not be pleased to be awakened. The finished totem goes to J.D. Collie.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
         [4021] = {
             ["chain"] = {
                 ["prev"] = 852,
@@ -2441,11 +2620,164 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Badlands",
         },
+        [4084] = {
+            ["chain"] = {
+                ["next"] = 4005,
+                ["prev"] = 3942,
+            },
+            ["narrative"] = "Eridan Bluewind knows of Blazerunner, evil in its purest form, shielded by an aura that only those with enough power can dispel. She can teach you how to gain that power, but first she needs eleven Silvery Claws and an Irontree Heart from the creatures of Felwood.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
         [4120] = {
             ["narrative"] = "Talo Thornhoof believes the corruption in Felwood has not only driven the bears and wolves there mad but made them stronger. He wants you to test their strength yourself and learn from the enemy. Hunt Angerclaw grizzlies and Felpaw ravagers.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Feralas",
+        },
+        [4145] = {
+            ["chain"] = {
+                ["next"] = 4147,
+            },
+            ["narrative"] = "Larion blames Muigin for getting them lost, since Muigin insisted he knew a shortcut. Now Larion refuses to speak to him, and Muigin keeps sending his plant pests after him. Thin out the Bloodpetals to cut off the supply.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4146] = {
+            ["narrative"] = "Marvon Rivetseeker has been gone a long time, but Liv Rizzlefix has been running experiments of her own, among them a short-range bug zapper. With a few adjustments it should handle the Bloodpetals. She gives you a prototype, but you must collect its fuel yourself: Atal'ai Haze from the Temple of Atal'Hakkar. Larion is waiting for both.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4147] = {
+            ["chain"] = {
+                ["next"] = 4146,
+                ["prev"] = 4145,
+            },
+            ["narrative"] = "Larion spied on Muigin and found out that he is growing the pests himself. Talking to him is out of the question for Larion; he wants to fight back. His friend Marvon Rivetseeker has a workshop in Ratchet and can surely build a gadget for the job.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4148] = {
+            ["chain"] = {
+                ["prev"] = 4146,
+            },
+            ["narrative"] = "For the zapper to work, Larion needs a sample of the creatures he wants to tune it against. Bring him a Bloodpetal Sprout from the crater. Larion means to show Muigin that his pranks do not bother him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4243] = {
+            ["chain"] = {
+                ["next"] = 4244,
+            },
+            ["narrative"] = "Karna Remtravel built A-Me 01, a mechanical ape meant to blend in with the crater's apes, and through her eyes Karna could see everything. But when A-Me reached the apes' lair and a male approached her, the link went dead. Search Un'Goro Crater for her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4244] = {
+            ["chain"] = {
+                ["prev"] = 4243,
+            },
+            ["narrative"] = "A panel on A-Me 01 holds simple instructions: replace one part and restart the power. Get a Mithril Casing and you can attempt the repair. Whether that is enough remains to be seen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4245] = {
+            ["chain"] = {
+                ["prev"] = 4244,
+            },
+            ["narrative"] = "The restart is ready, but to bring A-Me 01 back to Karna Remtravel you must lead her out of gorilla territory. Make sure you are ready to protect her before you switch the power back on.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4284] = {
+            ["narrative"] = "J.D. Collie suspects that the crystals scattered across the crater hold power, though her experiments have not proved it yet. To keep testing she needs more samples: red, blue, yellow and green power crystals.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4285] = {
+            ["chain"] = {
+                ["prev"] = 4284,
+            },
+            ["narrative"] = "Rumors of a crystal pylon in the north of the crater keep J.D. Collie busy, since she has never seen one herself. Find out whether it really exists and where it stands.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4287] = {
+            ["chain"] = {
+                ["prev"] = 4284,
+            },
+            ["narrative"] = "J.D. Collie suspects the pylons are linked to the crystals found across the crater, and one is said to stand in the east. Find it so her research can move beyond the experiments in her cave.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4288] = {
+            ["chain"] = {
+                ["prev"] = 4284,
+            },
+            ["narrative"] = "J.D. Collie's experiments have come to nothing so far. She hopes one of the pylons holds the answer and wants to try combining crystal colors there. First, though, someone has to find the pylon in the west of the crater.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4289] = {
+            ["narrative"] = "To Torwa Pathfinder, the wildlife of Un'Goro Crater is an expression of the Earth Mother, and hunting honors her. The apes in the north of the crater are a true test of strength. Bring him two pelts each from gorillas, stompers and thunderers to prove yourself.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4290] = {
+            ["chain"] = {
+                ["next"] = 4291,
+            },
+            ["narrative"] = "Long ago, a brother of Torwa Pathfinder took meat from one of Lar'korwi's kills. The predator hunted him for days and finally killed him not far from here. If you want to provoke Lar'korwi, find his freshest kill, take a Piece of Threshadon Carcass and bring it back.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4291] = {
+            ["chain"] = {
+                ["next"] = 4292,
+                ["prev"] = 4290,
+            },
+            ["narrative"] = "Lar'korwi has not shown himself, but Torwa Pathfinder has one last plan. As the dominant male, Lar'korwi has many mates. Provoke them at the ravasaur eggs to the west, for their heads hold a gland whose scent signals they are ready to breed. Bring Torwa two of these glands.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4292] = {
+            ["chain"] = {
+                ["prev"] = 4291,
+            },
+            ["narrative"] = "Torwa's pouch now holds the meat and a pheromone mixture he made from the glands. Set them out on a small trail into the mountains to the north, where Torwa Pathfinder last saw Lar'korwi, among the bones of huge creatures. It is the best chance yet to face the predator. Afterward, bring Torwa Lar'korwi's Head.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4301] = {
+            ["chain"] = {
+                ["prev"] = 4289,
+            },
+            ["narrative"] = "Torwa Pathfinder has seen an extraordinary ape in a northern cave: U'cha, a great son of the Earth Mother. Whoever defeats him and brings back U'cha's Pelt earns Torwa's respect as a hunter.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4321] = {
+            ["narrative"] = "What you learned about the pylons finally shows J.D. Collie a way to understand the crystals. She needs just a moment for her calculations, then she will share her conclusions with you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
         },
         [4402] = {
             ["chain"] = {
@@ -2456,11 +2788,44 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Valley of Trials",
         },
+        [4491] = {
+            ["chain"] = {
+                ["prev"] = 4492,
+            },
+            ["narrative"] = "Ringo is suffering from the heat at the volcano and needs to get back to Spraggle Frock. He can follow you but fears he will faint on the way. Keep Spraggle's canteen ready so you can revive him with water.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4492] = {
+            ["narrative"] = "Spraggle Frock is worried: her friend Ringo set out to explore the volcano south of Marshal's Refuge and has been gone far too long. She gives you her canteen, since he will surely need it if you find him. Search for him on Fire Plume Ridge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
         [4496] = {
             ["narrative"] = "Alchemist Pestlezugg has a plan against the silithid of Un'Goro Crater: just as with bees, killing the queen should throw the whole hive into chaos. To make a lure he needs a Gorishi Scent Gland and some Un'Goro Soil. Bring him both so you don't go into the hive unprepared.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Tanaris",
+        },
+        [4501] = {
+            ["narrative"] = "A notice at Marshal's Refuge warns that the pterrordax are growing in number and threaten everyone traveling through the crater. It seeks someone to thin them out, with a reward from Spraggle Frock.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4502] = {
+            ["narrative"] = "With Marvon Rivetseeker gone for so long, Liv Rizzlefix wants to run experiments of her own. She has read about the volcanic activity in Un'Goro Crater and believes ash from the fire elementals at the volcano could teach her a lot. If you are heading there anyway, bring her some Un'Goro Ash.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [4503] = {
+            ["narrative"] = "Shizzle is stranded at Marshal's Refuge and wants to get back to Gadgetzan, but he is too scared of gryphons and wind riders. So he is building a flying machine, and the webbed scales of pterrordax and diemetradons would be perfect for its wings. He just will not fight those beasts himself.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
         },
         [4504] = {
             ["narrative"] = "Tran'rek smells a business opportunity: tar that is stickier than the ordinary kind. The plant-like tar creatures around the tar pits of northern Un'Goro Crater have chlorophyll in their skin, and mixed with tar it turns super sticky. Bring him samples of this super sticky tar, and he'll give you a share of the profits.",
@@ -5618,6 +5983,25 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Stranglethorn Vale",
+        },
+        [974] = {
+            ["chain"] = {
+                ["next"] = 980,
+            },
+            ["narrative"] = "Krakle wants to know what warms the hot springs of Un'Goro Crater, and he suspects the nearby volcano. He lends you his thermometer so you can find the hottest spot on Fire Plume Ridge and bring him proof for his theory.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
+        },
+        [980] = {
+            ["chain"] = {
+                ["next"] = 4842,
+                ["prev"] = 974,
+            },
+            ["narrative"] = "Winterspring has hot springs too, yet no volcano stands anywhere near them, and that puzzles Krakle. He sends you to Donova Snowden, who is staying by those springs and can show you how to get to the bottom of their warmth.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Un'Goro Crater",
         },
         [992] = {
             ["chain"] = {
