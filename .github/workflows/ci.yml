@@ -20,6 +20,8 @@ jobs:
         run: luacheck .
       - name: Tests (WoW API stand-ins, adapter combinations)
         run: busted
+      - name: Data check (story sources valid, packs up to date)
+        run: lua tools/build.lua --check
   pr-title:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest

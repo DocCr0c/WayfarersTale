@@ -1,0 +1,122 @@
+local Build = require("tools.build")
+local wow = require("spec.helpers.wow")
+
+local function tempDir()
+    local path = os.tmpname()
+    os.remove(path)
+    os.execute('mkdir -p "' .. path .. '/quests/area" "' .. path .. '/names"')
+    return path .. "/"
+end
+
+local function write(path, content)
+    local handle = assert(io.open(path, "wb"))
+    handle:write(content)
+    handle:close()
+end
+
+local GOOD = [[return {
+    id = 788, zone = "Valley of Trials", spoiler = 0, source = "test",
+    chain = { prev = 4641, next = 789 },
+    text = {
+        deDE = { narrative = "{npc:3143} will dich prüfen.", teaser = "Eine erste Prüfung.", review = "checked" },
+        enUS = { narrative = "{npc:3143} wants to test you.", review = "draft" },
+    },
+}]]
+
+local function setup(quest, names)
+    local dir = tempDir()
+    write(dir .. "quests/area/788.lua", quest or GOOD)
+    write(dir .. "names/deDE.lua", names or 'return { ["npc:3143"] = "Gornek" }')
+    write(dir .. "names/enUS.lua", 'return { ["npc:3143"] = "Gornek" }')
+    return dir
+end
+
+describe("build script", function()
+    it("builds load-on-demand packs with resolved names", function()
+        local files, problems = Build.Run("./", setup())
+        assert.same({}, problems)
+        local toc = files["WayfarersTale_Data_deDE/WayfarersTale_Data_deDE.toc"]
+        assert.matches("## LoadOnDemand: 1", toc)
+        assert.matches("## Dependencies: WayfarersTale", toc)
+        local data = files["WayfarersTale_Data_deDE/Data.lua"]
+        assert.matches("Gornek will dich prüfen", data)
+        assert.is_nil(data:find("{npc", 1, true))
+        assert.is_nil(files["WayfarersTale_Data_esES/Data.lua"])
+    end)
+
+    it("produces packs the addon can load", function()
+        local files = Build.Run("./", setup())
+        local world = wow.new({ packs = { WayfarersTale_Data_deDE = function(api)
+            local chunk = assert(loadstring(files["WayfarersTale_Data_deDE/Data.lua"]))
+            setfenv(chunk, { WayfarersTale = api })
+            chunk()
+        end } })
+        local Data = world.ns.Data
+        assert.equals("Gornek will dich prüfen.", (Data:GetNarrative(788)))
+        assert.equals("Eine erste Prüfung.", (Data:GetTeaser(788)))
+        assert.same({ prev = 4641, next = 789 }, (Data:GetChain(788)))
+        assert.equals("Gornek", (Data:GetEntity("npc:3143")))
+        assert.equals("checked", Data:Quest(788).review)
+    end)
+
+    it("is deterministic", function()
+        local dir = setup()
+        local first = Build.Run("./", dir)
+        local second = Build.Run("./", dir)
+        assert.same(first, second)
+    end)
+
+    local function problemsFor(quest, names)
+        local _, problems = Build.Run("./", setup(quest, names))
+        return table.concat(problems, "\n")
+    end
+
+    it("reports unresolved names", function()
+        assert.matches("deDE: narrative has unresolved name npc:3143", problemsFor(nil, "return {}"))
+    end)
+
+    it("reports texts over the word limit", function()
+        local long = string.rep("Wort ", 101)
+        local quest = GOOD:gsub("{npc:3143} will dich prüfen%.", long)
+        assert.matches("narrative has 101 words", problemsFor(quest))
+    end)
+
+    it("reports format errors", function()
+        local cases = {
+            { GOOD:gsub("id = 788", "id = 789"), "id 789 does not match file name" },
+            { GOOD:gsub('source = "test",', ""), "source missing" },
+            { GOOD:gsub("spoiler = 0", "spoiler = 4"), "spoiler not 0%-2" },
+            { GOOD:gsub('review = "draft"', 'review = "ok"'), "review invalid" },
+            { GOOD:gsub(', review = "draft"', ""), "enUS: review missing" },
+            { GOOD:gsub("enUS =", "frFR ="), "unknown locale frFR" },
+            { GOOD:gsub("zone =", "zonee ="), 'unknown field "zonee"' },
+            { GOOD:gsub("teaser =", "tease ="), 'deDE: unknown field "tease"' },
+            { GOOD:gsub("{npc:3143}", "{spell:1}"), "spell:1 %(unknown kind%)" },
+            { GOOD:gsub("{npc:3143} will", "{npc:3143 will"), "stray brace" },
+            { "return 5", "does not return a table" },
+            { "return {", "expected" },
+        }
+        for _, case in ipairs(cases) do
+            assert.matches(case[2], problemsFor(case[1]))
+        end
+    end)
+
+    it("writes packs, then reports them as up to date or stale", function()
+        local root = os.tmpname()
+        os.remove(root)
+        root = root .. "/"
+        os.execute('mkdir -p "' .. root .. 'WayfarersTale" && cp WayfarersTale/Data.lua "' .. root .. 'WayfarersTale/"')
+        local dir = setup()
+        local silent = { write = function() end }
+        Build.log, Build.out = silent, silent
+        local results = { Build.Main({ "--check" }, root, dir), Build.Main({}, root, dir),
+            Build.Main({ "--check" }, root, dir) }
+        os.remove(dir .. "quests/area/788.lua")
+        results[4] = Build.Main({ "--check" }, root, dir)
+        results[5] = Build.Main({}, root, dir)
+        results[6] = Build.Main({ "--check" }, root, dir)
+        Build.log, Build.out = io.stderr, io.stdout
+        assert.same({ 1, 0, 0, 1, 0, 0 }, results)
+        assert.is_nil(io.open(root .. "WayfarersTale_Data_deDE/Data.lua"))
+    end)
+end)

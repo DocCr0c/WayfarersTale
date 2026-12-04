@@ -26,12 +26,15 @@ For bugs, paste the output of `/wt selftest` and list the other addons you use (
   - `[data]` build data (quest chains, names, quest givers)
   - `[locale]` interface translations
   - `[chore]` tests, CI, docs, tooling
-- All checks must be green: `luacheck .` and `busted` (CI runs both, plus the title check).
+- All checks must be green: `luacheck .`, `busted` and `lua5.1 tools/build.lua --check`
+  (CI runs them, plus the title check).
 - Fill in the template. Leave a checkbox empty and write "not tested in game" if you could not test it.
 - By opening a pull request you agree to license your contribution under GPL-3.0-or-later.
 
 ## Story texts
 
+- Stories live in `data/quests/<area>/<questID>.lua`, names in `data/names/<locale>.lua` (see data/README.md).
+  Run `lua5.1 tools/build.lua` and commit the regenerated `WayfarersTale_Data_*` folders.
 - Your own words. Do not copy quest texts from the game, Wowhead or other addons.
 - At most about 100 words per language, no spoilers of later quest steps.
 - German texts address the player with "du".

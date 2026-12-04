@@ -13,4 +13,6 @@ files["WayfarersTale/**"] = {
     },
 }
 
+files["tools/**"] = { globals = { "arg" } }
+
 files["spec/**"] = { std = "+busted", unused_args = false }

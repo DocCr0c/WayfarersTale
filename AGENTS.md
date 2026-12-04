@@ -8,9 +8,10 @@ Read CONTRIBUTING.md first; its rules apply to agents too.
 ```bash
 luacheck .   # lint (config: .luacheckrc)
 busted       # tests in spec/, WoW stand-ins in spec/helpers/wow.lua
+lua5.1 tools/build.lua --check  # story sources valid, generated packs up to date
 ```
 
-Both must pass before a pull request. Commit and PR titles use the prefixes from CONTRIBUTING.md,
+All three must pass before a pull request. Commit and PR titles use the prefixes from CONTRIBUTING.md,
 at most 60 characters.
 
 ## Structure
@@ -27,6 +28,8 @@ WayfarersTale/Adapters.lua       optional integrations (RestedXP, Questie, ...)
 WayfarersTale/SelfTest.lua       /wt selftest
 WayfarersTale/Core.lua           start-up, game events, /wt
 WayfarersTale/Libs/              embedded third-party libraries, do not edit
+data/quests/, data/names/        story sources and name lists (see data/README.md)
+tools/build.lua                  builds WayfarersTale_Data_<locale>/ (generated, do not edit)
 spec/                            busted specs
 ```
 
