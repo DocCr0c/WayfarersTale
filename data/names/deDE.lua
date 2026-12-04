@@ -20,4 +20,10 @@ return {
     ["zone:405"] = "Desolace",
     ["zone:15"] = "Marschen von Dustwallow",
     ["zone:1497"] = "Undercity",
+    ["zone:33"] = "Schlingendorntal",
+    ["zone:3"] = "Ödland",
+    ["zone:8"] = "Sümpfe des Elends",
+    ["zone:440"] = "Tanaris",
+    ["zone:357"] = "Feralas",
+    ["zone:1519"] = "Stormwind",
 }
