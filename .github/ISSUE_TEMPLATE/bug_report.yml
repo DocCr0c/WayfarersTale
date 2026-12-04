@@ -2,6 +2,12 @@ name: Bug report
 description: Something in the addon does not work as expected.
 labels: ["bug"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! Please read [CONTRIBUTING.md](https://github.com/DocCr0c/WayfarersTale/blob/main/CONTRIBUTING.md) first
+        and search [existing issues](https://github.com/DocCr0c/WayfarersTale/issues?q=is%3Aissue) (also closed ones).
+        German or English are both fine. / Deutsch oder Englisch, beides ist in Ordnung.
   - type: textarea
     id: what
     attributes:
@@ -36,3 +42,10 @@ body:
     attributes:
       label: Lua errors (if any)
       render: text
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send
+      options:
+        - label: I have read CONTRIBUTING.md and searched existing issues.
+          required: true

@@ -1,0 +1,32 @@
+name: Labels
+# Free label bots (GitHub Actions only). No code from pull requests is checked out or run here,
+# so pull_request_target is safe and also labels pull requests from forks.
+on:
+  pull_request_target:
+    types: [opened, edited, synchronize, reopened]
+  issues:
+    types: [opened, edited]
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+jobs:
+  paths:
+    if: github.event_name == 'pull_request_target'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/labeler@v7
+  title-prefix:
+    if: github.event.action != 'synchronize'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v9
+        with:
+          script: |
+            // Title prefix from CONTRIBUTING.md -> label.
+            const labels = { feature: 'enhancement', fix: 'bug', story: 'story', data: 'data', locale: 'locale', chore: 'chore' };
+            const item = context.payload.pull_request || context.payload.issue;
+            const match = /^\[(\w+)\]/i.exec(item.title || '');
+            const label = match && labels[match[1].toLowerCase()];
+            if (!label) return;
+            await github.rest.issues.addLabels({ ...context.repo, issue_number: item.number, labels: [label] });

@@ -1,0 +1,19 @@
+# Categories for automatic release notes. The labels come from the title prefix (workflows/labels.yml).
+changelog:
+  exclude:
+    labels: [duplicate, invalid, wontfix]
+  categories:
+    - title: New features
+      labels: [enhancement]
+    - title: Bug fixes
+      labels: [bug]
+    - title: Stories
+      labels: [story]
+    - title: Quest data
+      labels: [data]
+    - title: Translations
+      labels: [locale]
+    - title: Maintenance
+      labels: [chore, ci, tests, documentation]
+    - title: Other changes
+      labels: ["*"]

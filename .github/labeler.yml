@@ -1,0 +1,22 @@
+# Labels for pull requests by changed paths (actions/labeler, see workflows/labels.yml).
+core:
+  - changed-files:
+      - all-globs-to-any-file: ['WayfarersTale/*.lua', '!WayfarersTale/Adapters.lua', '!WayfarersTale/Locale.lua']
+adapters:
+  - changed-files:
+      - any-glob-to-any-file: 'WayfarersTale/Adapters.lua'
+locale:
+  - changed-files:
+      - any-glob-to-any-file: 'WayfarersTale/Locale.lua'
+data:
+  - changed-files:
+      - any-glob-to-any-file: ['data/**', 'tools/**']
+tests:
+  - changed-files:
+      - any-glob-to-any-file: ['spec/**', '.busted']
+ci:
+  - changed-files:
+      - any-glob-to-any-file: ['.github/**', '.luacheckrc']
+documentation:
+  - changed-files:
+      - any-glob-to-any-file: ['**/*.md', 'docs/**']
