@@ -2,6 +2,9 @@
 
 ## 0.1.0 – unreleased
 
+- Reading window: parchment design with own textures (ragged parchment sheet, ink divider), ink tabs and the
+  client's book fonts; plain colour if a texture is missing.
+
 - Stories: 96 Barrens quests (Horde and neutral) in German and English. German place names follow the
   German client, which keeps many English names (Crossroads, Sen'jin, Camp Taurajo, Ratchet).
 - Data: QuestieDB import extended to the Barrens.

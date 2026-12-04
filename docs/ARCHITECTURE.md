@@ -82,8 +82,11 @@ picked in the history until the focus changes), history (newest 100 entries) and
 log while that is shown (anchored to its outermost frame, the world map on retail-style clients) and closes with it;
 opened with `/wt` it stands on its own, can be dragged, and keeps its position.
 
-Look: plain parchment colour with a thin brown edge, drawn only with the client's own tooltip border and a colour
-fill (no images of our own or of other addons). A polished design comes later.
+Look: a sheet of aged parchment with a ragged, singed edge, an ink divider under the title, tabs written in ink
+(the open one underlined) and the client's book fonts (`QuestTitleFont`, `QuestFont`) where it has them. The two
+textures in `WayfarersTale/Media/` are our own: `tools/make_media.py` draws them from noise and simple shapes
+(GPL like the rest; nothing from the game or other addons). If a texture does not load, the window falls back to a
+plain parchment colour and hides the divider.
 
 Settings per character in `WayfarersTaleCharDB.settings`: `attach` (open beside the quest log, default on),
 `size` (story text 12/14/16 pt, default 14), `point` (position when standing alone). Broken values are reset.
