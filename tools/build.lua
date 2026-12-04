@@ -73,6 +73,20 @@ local function listFiles(dir)
     return files
 end
 
+-- German stories address the player with "du". Returns formal words found in
+-- a text (placeholders are skipped, so official names like "Euer Platz" pass).
+local FORMAL = { Euch = true, Euer = true, Eure = true, Euren = true, Eurem = true, Eurer = true, Eures = true,
+    Ihnen = true, Ihr = true, Ihre = true, Ihren = true, Ihrem = true, Ihrer = true, Ihres = true, Sie = true }
+function Build.FormalWords(text)
+    local found = {}
+    text = text:gsub(PLACEHOLDER, "x")
+    for before, word in text:gmatch("(%S*)%s+(%a+)") do
+        -- Capitalized at a sentence start is ordinary German ("Sie" = they).
+        if FORMAL[word] and not before:find("[%.!%?:]$") then found[#found + 1] = word end
+    end
+    return found
+end
+
 -- Replaces placeholders; returns the text and a list of missing keys.
 function Build.Resolve(text, names, used)
     local missing = {}
@@ -129,6 +143,11 @@ function Build.Check(record, path, names, validate)
                     end
                     for _, key in ipairs(missing) do add("%s: %s has unresolved name %s", locale, field, key) end
                     if text:find("[{}]") then add("%s: %s has a stray brace", locale, field) end
+                    if locale == "deDE" then
+                        for _, word in ipairs(Build.FormalWords(entry[field])) do
+                            add("deDE: %s uses formal %q, write \"du\"", field, word)
+                        end
+                    end
                 end
             end
         end

@@ -5,9 +5,9 @@ return {
     source = "enUS/esES: QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text after the English story",
     text = {
         deDE = {
-            narrative = "{npc:3145} spürt eine wachsende Verderbnis im Tal. Aus einer Höhle kommen dämonische Diener eines Kults und richten Unheil an. Sie sind die erste Bedrohung, der du dich stellen sollst.",
+            narrative = "{npc:3145} spürt eine wachsende Verderbnis im Tal. Aus einer Höhle kommen dämonische Familiare eines Kults und richten Unheil an. Sie sind die erste Bedrohung, der du dich stellen sollst.",
             teaser = "Etwas Dunkles regt sich in einer Höhle des Tals.",
-            review = "draft",
+            review = "checked",
             by = "DocCr0c",
         },
         enUS = {

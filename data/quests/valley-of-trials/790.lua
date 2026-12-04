@@ -5,9 +5,9 @@ return {
     source = "enUS/esES: QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text after the English story",
     text = {
         deDE = {
-            narrative = "{npc:3287} wurde im Kampf gegen den Skorpid Sarkoth schwer verwundet. Allein kann er den Kampf nicht zu Ende bringen. Er bittet dich, es für ihn zu tun, denn für ihn steht seine Ehre auf dem Spiel.",
+            narrative = "{npc:3287} wurde im Kampf gegen den Skorpid Sarkoth schwer verwundet. Allein kann er den Kampf nicht zu Ende bringen. Er bittet dich, den Skorpid für ihn zu erledigen, denn für ihn steht seine Ehre auf dem Spiel.",
             teaser = "Ein verwundeter Krieger bittet um Hilfe.",
-            review = "draft",
+            review = "checked",
             by = "DocCr0c",
         },
         enUS = {

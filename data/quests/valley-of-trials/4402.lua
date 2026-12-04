@@ -7,7 +7,7 @@ return {
         deDE = {
             narrative = "Die Hitze im Tal lässt {npc:9796} von seiner erfrischenden Kaktusapfel-Nachspeise träumen. Bringst du ihm die Früchte, kann er sie wieder zubereiten. Zum Dank gibt er dir Portionen für unterwegs und ein Handbuch, das dir auf deinem Weg hilft.",
             teaser = "Ein Koch, der sich nach etwas Frischem sehnt.",
-            review = "draft",
+            review = "checked",
             by = "DocCr0c",
         },
         enUS = {

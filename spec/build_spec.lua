@@ -93,6 +93,15 @@ describe("build script", function()
         assert.matches("narrative has 101 words", problemsFor(quest))
     end)
 
+    it("insists on \"du\" in German stories", function()
+        local formal = GOOD:gsub("will dich prüfen%.", "will Euch prüfen. Gebt Ihr auf?")
+        local found = problemsFor(formal)
+        assert.matches('narrative uses formal "Euch"', found)
+        assert.matches('narrative uses formal "Ihr"', found)
+        assert.same({}, Build.FormalWords("Die Orcs kämpfen. Sie geben nicht auf. {quest:4641} ruft."))
+        assert.same({ "Sie" }, Build.FormalWords("Gornek wartet, Sie kommen spät."))
+    end)
+
     it("reports format errors", function()
         local cases = {
             { GOOD:gsub("id = 788", "id = 789"), "id 789 does not match file name" },

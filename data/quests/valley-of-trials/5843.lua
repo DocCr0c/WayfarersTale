@@ -7,7 +7,7 @@ return {
         deDE = {
             narrative = "Ein Geschenkgutschein erlaubt dir, einen kleinen Begleiter für deine Reisen abzuholen. Gib ihn bei {npc:11943} ab, um das Geschenk der Sammleredition zu erhalten.",
             teaser = "Ein kleines Geschenk zum Start.",
-            review = "draft",
+            review = "checked",
             by = "DocCr0c",
         },
         enUS = {

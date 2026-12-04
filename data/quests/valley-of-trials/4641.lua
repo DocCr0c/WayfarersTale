@@ -5,9 +5,9 @@ return {
     source = "enUS/esES: QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text after the English story",
     text = {
         deDE = {
-            narrative = "Du bist alt genug, um der Horde zu dienen, doch jeder Weg beginnt klein. {npc:10176} schickt dich zu {npc:3143} in den Höhlenbau im Westen. Er weiß, welche Aufgaben zu deiner Erfahrung passen, bevor du dich an gefährlichere Taten wagst.",
+            narrative = "Du bist alt genug, um der Horde zu dienen, doch jeder Weg beginnt klein. {npc:10176} schickt dich zu {npc:3143} in den Höhlenbau im Westen. Dort bekommst du Aufgaben, die zu deiner Erfahrung passen, bevor du dich an gefährlichere Taten wagst.",
             teaser = "Ein erster Schritt in den Dienst der Horde.",
-            review = "draft",
+            review = "checked",
             by = "DocCr0c",
         },
         enUS = {

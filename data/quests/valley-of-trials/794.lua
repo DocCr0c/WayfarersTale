@@ -5,9 +5,9 @@ return {
     source = "enUS/esES: QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text after the English story",
     text = {
         deDE = {
-            narrative = "Die Weissagungen von {npc:3145} deuten auf ein mächtiges Medaillon im Versteck des Kults. Wer es holen will, muss an dessen Wachen vorbei, vielleicht sogar an jemandem, der stärker ist als die Diener, denen du bisher begegnet bist.",
+            narrative = "Die Weissagungen von {npc:3145} deuten auf ein mächtiges Medaillon im Versteck des Kults. Wer es holen will, muss an den Wachen vorbei, vielleicht sogar an jemandem, der stärker ist als die Familiare, denen du bisher begegnet bist.",
             teaser = "Eine Weissagung führt tiefer in die Höhle.",
-            review = "draft",
+            review = "checked",
             by = "DocCr0c",
         },
         enUS = {

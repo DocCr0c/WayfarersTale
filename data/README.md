@@ -28,7 +28,11 @@ return {
 ```
 
 Rules checked by the build: known fields and languages (`deDE`, `enUS`, `esES`), `review` is `draft` or
-`checked`, `by` set, narrative at most 100 words, teaser at most 30 words, every name placeholder resolvable.
+`checked`, `by` set, narrative at most 100 words, teaser at most 30 words, every name placeholder resolvable,
+German texts use "du" (no formal "Sie/Ihr/Euch" outside name placeholders).
+
+`review = "checked"` means a second pass against the English story, the official name list, the "du" form,
+spoilers and grammar was done; `draft` means it was not.
 
 `by` and `source` never go into the packs: nothing about authors is shown in the game. The build lists the
 authors per language in `CREDITS.md` (for release notes and a later "What's new" window).

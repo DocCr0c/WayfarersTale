@@ -7,7 +7,7 @@ return {
         deDE = {
             narrative = "Skorpide fordern selbst erfahrene Kämpfer heraus. Ihre Schwänze beweisen dein Geschick und liefern zugleich das Gift, aus dem im Tal ein Gegengift für verletzte Rekruten hergestellt wird.",
             teaser = "Gefährliche Beute, die dem ganzen Tal nützt.",
-            review = "draft",
+            review = "checked",
             by = "DocCr0c",
         },
         enUS = {
