@@ -14,4 +14,10 @@ return {
     ["zone:331"] = "Ashenvale",
     ["zone:406"] = "the Stonetalon Mountains",
     ["zone:35"] = "Booty Bay",
+    ["zone:400"] = "Thousand Needles",
+    ["zone:267"] = "Hillsbrad Foothills",
+    ["zone:45"] = "the Arathi Highlands",
+    ["zone:405"] = "Desolace",
+    ["zone:15"] = "Dustwallow Marsh",
+    ["zone:1497"] = "Undercity",
 }
