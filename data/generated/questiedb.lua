@@ -161,6 +161,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 3098 },
             ["objects"] = {},
+            ["prev"] = 4641,
         },
         [789] = {
             ["area"] = "valley-of-trials",

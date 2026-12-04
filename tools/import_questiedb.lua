@@ -114,6 +114,12 @@ function Import.Collect(root, areas)
         end
     end
 
+    -- QuestieDB often records a link on one side only; complete previous from next.
+    for questID, entry in pairs(result.quests) do
+        local follower = entry.next and result.quests[entry.next]
+        if follower and not follower.prev then follower.prev = questID end
+    end
+
     local english = { quest = quests, npc = npcs, item = items, object = objects }
     for kind in pairs(wanted) do
         for id in pairs(wanted[kind]) do

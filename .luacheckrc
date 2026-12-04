@@ -1,7 +1,7 @@
 std = "lua51"
 max_line_length = 120
 self = false -- methods may ignore self
-exclude_files = { "WayfarersTale/Libs/**", ".luarocks/**" }
+exclude_files = { "WayfarersTale/Libs/**", ".luarocks/**", "WayfarersTale_Data_*/**", "data/**" } -- data: checked by tools/build.lua
 
 files["WayfarersTale/**"] = {
     globals = { "WayfarersTale", "WayfarersTaleCharDB", "SLASH_WAYFARERSTALE1", "SLASH_WAYFARERSTALE2", "SlashCmdList" },

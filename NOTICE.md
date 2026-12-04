@@ -8,6 +8,7 @@ Wayfarer's Tale is licensed under GPL-3.0-or-later (see LICENSE). It contains or
 | `WayfarersTale/Libs/CallbackHandler-1.0` | Ace3 Development Team, github.com/WoWUIDev/Ace3 (commit 0111af4) | Ace3 licence, see `WayfarersTale/Libs/LICENSE-Ace3.txt` (embedded, not redistributed stand-alone) |
 | `data/generated/questiedb.lua` (quest givers, enders, chains, objectives and official names in enUS/deDE/esES for the areas in `data/import.lua`) | QuestieDB, github.com/Questie/QuestieDB, Forever data; commit noted in the file header. Raw data originally from Questie; names partly from client traces and, per Questie's tooling, partly from Wowhead | GPLv3 as granted by the QuestieDB/Questie team (see their LICENSE.md and PROVENANCE.md). The Questie name and logo are not used |
 | Quest log access approach (`QuestAPI.lua`) | QuestLore by Alejandro Sena, github.com/mexiar/QuestLore | MIT, see below |
+| English and Spanish stories in `data/quests/` (marked in each file's `source`) | QuestLore by Alejandro Sena, `QuestLore/Narratives.lua` at commit 25e3f69 | MIT, see below |
 
 ## QuestLore (MIT)
 
