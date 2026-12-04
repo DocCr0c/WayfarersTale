@@ -2,6 +2,8 @@
 
 ## 0.1.0 – unreleased
 
+- Stories: 35 Desolace quests (Horde and both factions) in German and English.
+
 - Stories: 35 Dustwallow Marsh quests (Horde and both factions) in German and English.
 
 - Stories: 59 Thousand Needles and 35 Arathi Highlands quests (Horde and both factions) in German and English.
