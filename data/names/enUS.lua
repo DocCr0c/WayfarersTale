@@ -20,4 +20,10 @@ return {
     ["zone:405"] = "Desolace",
     ["zone:15"] = "Dustwallow Marsh",
     ["zone:1497"] = "Undercity",
+    ["zone:33"] = "Stranglethorn Vale",
+    ["zone:3"] = "the Badlands",
+    ["zone:8"] = "the Swamp of Sorrows",
+    ["zone:440"] = "Tanaris",
+    ["zone:357"] = "Feralas",
+    ["zone:1519"] = "Stormwind",
 }
