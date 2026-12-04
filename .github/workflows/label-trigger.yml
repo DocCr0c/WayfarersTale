@@ -1,0 +1,12 @@
+name: Label trigger
+# Runs with the pull request's read-only token (also for forks) and does nothing itself.
+# Its completion starts workflows/labels.yml, which has write access but never runs pull request code.
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+permissions: {}
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Pull request ${{ github.event.number }} changed"

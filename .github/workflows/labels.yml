@@ -1,37 +1,43 @@
 name: Labels
-# Free label bots (GitHub Actions only). GitHub blocks pull_request_target on public repositories
-# by default, so this uses pull_request. Pull requests from forks and Dependabot get a read-only token
-# and are skipped (Dependabot sets its own labels).
+# Free label bots (GitHub Actions only), also for pull requests from forks.
+# GitHub blocks pull_request_target on public repositories by default, so pull requests are labelled
+# from workflow_run after "Label trigger" finished. Nothing from the pull request is checked out or run:
+# only its number, title and list of changed files are read through the API.
 on:
-  pull_request:
-    types: [opened, edited, synchronize, reopened]
   issues:
     types: [opened, edited]
+  workflow_run:
+    workflows: ["Label trigger"]
+    types: [completed]
 permissions:
   contents: read
   issues: write
   pull-requests: write
 jobs:
-  paths:
-    if: >-
-      github.event_name == 'pull_request' && github.event.pull_request.user.login != 'dependabot[bot]' &&
-      github.event.pull_request.head.repo.full_name == github.repository
+  label:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/labeler@v7
-  title-prefix:
-    if: >-
-      github.event.action != 'synchronize' && github.event.pull_request.user.login != 'dependabot[bot]' &&
-      (github.event_name == 'issues' || github.event.pull_request.head.repo.full_name == github.repository)
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/github-script@v9
+      - id: item
+        uses: actions/github-script@v9
         with:
           script: |
+            let item = context.payload.issue;
+            if (!item) {
+              // Find the open pull request whose head commit started "Label trigger".
+              const run = context.payload.workflow_run;
+              const pulls = await github.paginate(github.rest.pulls.list, { ...context.repo, state: 'open', per_page: 100 });
+              item = pulls.find((pr) => pr.head.sha === run.head_sha);
+              if (!item) return;
+              core.setOutput('pr', String(item.number));
+            }
             // Title prefix from CONTRIBUTING.md -> label.
             const labels = { feature: 'enhancement', fix: 'bug', story: 'story', data: 'data', locale: 'locale', chore: 'chore' };
-            const item = context.payload.pull_request || context.payload.issue;
             const match = /^\[(\w+)\]/i.exec(item.title || '');
             const label = match && labels[match[1].toLowerCase()];
-            if (!label) return;
-            await github.rest.issues.addLabels({ ...context.repo, issue_number: item.number, labels: [label] });
+            if (label) {
+              await github.rest.issues.addLabels({ ...context.repo, issue_number: item.number, labels: [label] });
+            }
+      - if: steps.item.outputs.pr
+        uses: actions/labeler@v7
+        with:
+          pr-number: ${{ steps.item.outputs.pr }}
