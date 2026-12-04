@@ -1,0 +1,77 @@
+# Architecture – Wayfarer's Tale
+
+As of 2026-12-04, after stage 2 (core, data). Based on the concept of 2026-12-04 in the project Drive.
+
+## Overview
+
+```
+Core (always loaded, small)
+├─ Event bus (CallbackHandler-1.0)
+├─ Focus resolver: asks sources in fixed priority, the first quest in the quest log wins
+├─ Data interface: GetNarrative, GetTeaser, GetChain, GetEntity
+├─ Per-character history
+├─ Adapter registry (optional integrations, drop out silently)
+└─ /wt, /wt verlauf, /wt selftest
+
+Adapters (later stage): RestedXP, Questie, Polestar
+Language packs: WayfarersTale_Data_deDE, _enUS, _esES (load on demand)
+```
+
+## Focus resolver
+
+| Priority | Source | From | Status |
+|---|---|---|---|
+| 100 | `selection` | selected quest, only while the quest log is open | core |
+| 80 | `restedxp` | current guide step | adapter, later |
+| 60 | `questie` | Questie public API | adapter, later |
+| 50 | `polestar` | Polestar waypoint | adapter, later |
+| 40 | `watch` | super-tracked or first tracked quest | core |
+| 20 | `recent` | last accepted quest still in the log | core |
+
+A source that throws is skipped. A quest only counts while it is in the quest log.
+Game events are coalesced (one recalculation per 0.05 s).
+
+## Event bus
+
+| Event | Payload | Fired by |
+|---|---|---|
+| `QUEST_FOCUS_CHANGED` | questID or nil, source | core |
+| `QUEST_ACCEPTED` | questID | core |
+| `QUEST_TURNED_IN` | questID | core |
+| `TAXI_STARTED`, `TAXI_ENDED` | – | core |
+| `DATA_LOADED` | locale | core |
+| `GUIDE_STEP_CHANGED` | defined later | RestedXP adapter |
+
+Subscribe: `ns.RegisterCallback(owner, ns.Events.FOCUS_CHANGED, fn)`.
+
+## Language packs
+
+A pack is its own addon `WayfarersTale_Data_<locale>` (load on demand) and registers with
+`WayfarersTale.RegisterDataPack(locale, { quests = {...}, entities = {...} })`.
+Fields per quest: `narrative` (required), `teaser`, `chain` (`prev`, `next`, `part`, `total`), `zone`,
+`spoiler` (0–2), `review` (`draft`/`checked`). Checked by `Data.ValidateQuest`, both in the self-test and in the
+build script, so both agree on the format.
+
+Packs are built by `tools/build.lua` from one source file per quest (`data/quests/`) and name lists per language
+(`data/names/`, on top of names imported from QuestieDB); texts use placeholders like `{npc:3143}`.
+Authors (`by`) and sources stay out of the packs and only feed `CREDITS.md`. Details: `data/README.md`.
+
+Language order: client language, then German, then English (`enGB` → `enUS`, `esMX` → `esES`).
+
+## History
+
+`WayfarersTaleCharDB.history`: one entry per quest (`id`, `state` = `active`/`done`/`missed`, `at`, `title`, `zone`,
+later `section` for the guide chapter). At most 1000 entries; the oldest drop out.
+
+## Platform
+
+Target is WoW: Forever (client 1.60.1, Interface 16001, retail-style API). The core uses the same API as retail and
+does not block it, but retail quest data differs (reworked zones), so retail comes after Forever.
+
+## Tests
+
+- `busted`: WoW stand-in in `spec/helpers/wow.lua` loads the files in TOC order. Covered: focus priority, events,
+  history, packs and fallback, adapter combinations (none, only RestedXP, only Questie, both, failing adapter),
+  self-test and commands, build script, QuestieDB import, committed packs.
+- `luacheck` for style and accidental globals; `lua5.1 tools/build.lua --check` for story data.
+- In game: `/wt selftest` (8 checks). The real Forever client has not been tested yet.
