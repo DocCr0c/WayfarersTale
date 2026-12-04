@@ -29,6 +29,8 @@ For bugs, paste the output of `/wt selftest` and list the other addons you use (
 - All checks must be green: `luacheck .`, `busted` and `lua5.1 tools/build.lua --check`
   (CI runs them, plus the title check).
 - Fill in the template. Leave a checkbox empty and write "not tested in game" if you could not test it.
+- Credits: release notes name every pull request author automatically, and the README lists all contributors
+  (stories, translations, bug reports and tests count too) via the All Contributors bot.
 - By opening a pull request you agree to license your contribution under GPL-3.0-or-later.
 
 ## Story texts

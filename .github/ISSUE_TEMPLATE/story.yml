@@ -1,6 +1,13 @@
 name: Story text
 description: A story is missing, wrong, spoils later steps or reads badly.
+labels: ["story"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! Please read [CONTRIBUTING.md](https://github.com/DocCr0c/WayfarersTale/blob/main/CONTRIBUTING.md) first
+        and search [existing issues](https://github.com/DocCr0c/WayfarersTale/issues?q=is%3Aissue) (also closed ones).
+        German or English are both fine. / Deutsch oder Englisch, beides ist in Ordnung.
   - type: input
     id: quest
     attributes:
@@ -25,3 +32,10 @@ body:
     id: source
     attributes:
       label: Source (if you suggest a change)
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send
+      options:
+        - label: I have read CONTRIBUTING.md and searched existing issues.
+          required: true

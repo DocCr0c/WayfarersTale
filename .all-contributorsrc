@@ -1,0 +1,21 @@
+{
+  "projectName": "WayfarersTale",
+  "projectOwner": "DocCr0c",
+  "repoType": "github",
+  "repoHost": "https://github.com",
+  "files": ["README.md"],
+  "imageSize": 80,
+  "commit": false,
+  "commitConvention": "none",
+  "contributorsPerLine": 7,
+  "linkToUsage": false,
+  "contributors": [
+    {
+      "login": "DocCr0c",
+      "name": "DocCr0c",
+      "avatar_url": "https://avatars.githubusercontent.com/u/338448843?v=4",
+      "profile": "https://github.com/DocCr0c",
+      "contributions": ["code", "content", "ideas", "maintenance"]
+    }
+  ]
+}

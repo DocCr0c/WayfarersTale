@@ -2,6 +2,12 @@ name: Feature request
 description: An idea for the addon.
 labels: ["enhancement"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! Please read [CONTRIBUTING.md](https://github.com/DocCr0c/WayfarersTale/blob/main/CONTRIBUTING.md) first
+        and search [existing issues](https://github.com/DocCr0c/WayfarersTale/issues?q=is%3Aissue) (also closed ones).
+        German or English are both fine. / Deutsch oder Englisch, beides ist in Ordnung.
   - type: textarea
     id: idea
     attributes:
@@ -13,3 +19,10 @@ body:
     attributes:
       label: Does it depend on RestedXP or Questie?
       description: The addon must keep working without them.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send
+      options:
+        - label: I have read CONTRIBUTING.md and searched existing issues.
+          required: true
