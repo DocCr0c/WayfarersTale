@@ -1,0 +1,254 @@
+-- Builds the language packs WayfarersTale_Data_<locale> from the quest source
+-- files in data/quests/ and the name lists in data/names/.
+--
+--   lua5.1 tools/build.lua          build and write the packs
+--   lua5.1 tools/build.lua --check  validate and fail if the packs are out of date
+--
+-- Source file (one per quest, data/quests/<area>/<questID>.lua):
+--   return {
+--     id = 788, zone = "Valley of Trials", spoiler = 0,
+--     chain = { prev = 4641, next = 789 },            -- optional
+--     source = "where the story comes from",
+--     text = {
+--       deDE = { narrative = "{npc:3143} ...", teaser = "...", review = "checked" },
+--       enUS = { narrative = "...", review = "draft" },
+--     },
+--   }
+-- Names in texts are placeholders like {npc:3143}, {quest:788}, {item:4905},
+-- {object:12}, {zone:363}; data/names/<locale>.lua maps them to names.
+local Build = { log = io.stderr, out = io.stdout }
+
+Build.LOCALES = { "deDE", "enUS", "esES" }
+Build.MAX_WORDS = 100
+Build.MAX_TEASER_WORDS = 30
+local TOP_KEYS = { id = true, zone = true, spoiler = true, chain = true, source = true, text = true }
+local TEXT_KEYS = { narrative = true, teaser = true, review = true }
+local PLACEHOLDER = "{(%a+):([%w_]+)}"
+local KINDS = { npc = true, quest = true, item = true, object = true, zone = true }
+
+local function sorted(map)
+    local keys = {}
+    for key in pairs(map) do keys[#keys + 1] = key end
+    table.sort(keys, function(a, b) return tostring(a) < tostring(b) end)
+    return keys
+end
+
+-- Reuse the addon's own record check, so build and game agree on the format.
+local function loadValidator(root)
+    local ns = { ValidID = function(value)
+        value = tonumber(value)
+        if value and value > 0 and value <= 2147483647 and value == math.floor(value) then return value end
+    end, NormalizeLocale = function(locale) return locale end }
+    local chunk = assert(loadfile(root .. "WayfarersTale/Data.lua"))
+    setfenv(chunk, { ipairs = ipairs, type = type, tonumber = tonumber, math = math })
+    chunk("WayfarersTale", ns)
+    return ns.Data.ValidateQuest
+end
+
+local function words(text)
+    local count = 0
+    for _ in text:gmatch("%S+") do count = count + 1 end
+    return count
+end
+
+local function loadTable(path)
+    local chunk, err = loadfile(path)
+    if not chunk then return nil, err end
+    setfenv(chunk, {})
+    local ok, result = pcall(chunk)
+    if not ok then return nil, result end
+    if type(result) ~= "table" then return nil, "does not return a table" end
+    return result
+end
+
+local function listFiles(dir)
+    local files = {}
+    local pipe = io.popen('find "' .. dir .. '" -name "*.lua" -type f 2>/dev/null | sort')
+    for line in pipe:lines() do files[#files + 1] = line end
+    pipe:close()
+    return files
+end
+
+-- Replaces placeholders; returns the text and a list of missing keys.
+function Build.Resolve(text, names, used)
+    local missing = {}
+    local result = text:gsub(PLACEHOLDER, function(kind, id)
+        local key = kind .. ":" .. id
+        if not KINDS[kind] then missing[#missing + 1] = key .. " (unknown kind)"; return nil end
+        local name = names[key]
+        if not name then missing[#missing + 1] = key; return nil end
+        if used then used[key] = name end
+        return name
+    end)
+    return result, missing
+end
+
+-- Checks one source record; returns a list of problems.
+function Build.Check(record, path, names, validate)
+    local problems = {}
+    local function add(text, ...) problems[#problems + 1] = path .. ": " .. text:format(...) end
+    for key in pairs(record) do
+        if not TOP_KEYS[key] then add("unknown field %q", tostring(key)) end
+    end
+    local fileID = tonumber(path:match("(%d+)%.lua$"))
+    if record.id ~= fileID then add("id %s does not match file name", tostring(record.id)) end
+    if type(record.source) ~= "string" or record.source == "" then add("source missing") end
+    if type(record.text) ~= "table" or next(record.text) == nil then
+        add("text missing")
+        return problems
+    end
+    for locale, entry in pairs(record.text) do
+        local known = false
+        for _, wanted in ipairs(Build.LOCALES) do known = known or wanted == locale end
+        if not known then add("unknown locale %s", tostring(locale)) end
+        if type(entry) ~= "table" then
+            add("%s: not a table", tostring(locale))
+        else
+            for key in pairs(entry) do
+                if not TEXT_KEYS[key] then add("%s: unknown field %q", locale, tostring(key)) end
+            end
+            local quest = { narrative = entry.narrative, teaser = entry.teaser, review = entry.review,
+                spoiler = record.spoiler, chain = record.chain, zone = record.zone }
+            local reason = validate(quest)
+            if reason then add("%s: %s", locale, reason) end
+            if entry.review == nil then add("%s: review missing", locale) end
+            for _, field in ipairs({ "narrative", "teaser" }) do
+                if type(entry[field]) == "string" then
+                    local limit = field == "narrative" and Build.MAX_WORDS or Build.MAX_TEASER_WORDS
+                    local text, missing = Build.Resolve(entry[field], names[locale] or {})
+                    if words(text) > limit then
+                        add("%s: %s has %d words (max. %d)", locale, field, words(text), limit)
+                    end
+                    for _, key in ipairs(missing) do add("%s: %s has unresolved name %s", locale, field, key) end
+                    if text:find("[{}]") then add("%s: %s has a stray brace", locale, field) end
+                end
+            end
+        end
+    end
+    return problems
+end
+
+-- Renders a Lua value deterministically.
+local function render(value, indent)
+    if type(value) == "string" then return string.format("%q", value) end
+    if type(value) ~= "table" then return tostring(value) end
+    local pad, lines = indent .. "    ", {}
+    for _, key in ipairs(sorted(value)) do
+        local label = type(key) == "number" and "[" .. key .. "]" or string.format("[%q]", key)
+        lines[#lines + 1] = pad .. label .. " = " .. render(value[key], pad) .. ","
+    end
+    return "{\n" .. table.concat(lines, "\n") .. "\n" .. indent .. "}"
+end
+
+local TITLES = { deDE = "Deutsch", enUS = "English", esES = "Español" }
+
+-- Builds { [locale] = { [relativePath] = content } } and the problem list.
+-- root: repository root; dataDir: defaults to root .. "data/".
+function Build.Run(root, dataDir)
+    dataDir = dataDir or root .. "data/"
+    local validate = loadValidator(root)
+    local problems, names, packs = {}, {}, {}
+    for _, locale in ipairs(Build.LOCALES) do
+        local path = dataDir .. "names/" .. locale .. ".lua"
+        local list, err = loadTable(path)
+        if not list and io.open(path) then problems[#problems + 1] = path .. ": " .. err end
+        names[locale] = list or {}
+    end
+    local seen = {}
+    for _, path in ipairs(listFiles(dataDir .. "quests")) do
+        local short = path:sub(#dataDir + 1)
+        local record, err = loadTable(path)
+        if not record then
+            problems[#problems + 1] = short .. ": " .. err
+        else
+            local found = Build.Check(record, short, names, validate)
+            for _, problem in ipairs(found) do problems[#problems + 1] = problem end
+            if seen[record.id] then problems[#problems + 1] = short .. ": duplicate id, also in " .. seen[record.id] end
+            seen[record.id] = short
+            if #found == 0 then
+                for locale, entry in pairs(record.text) do
+                    local pack = packs[locale] or { quests = {}, entities = {} }
+                    packs[locale] = pack
+                    pack.quests[record.id] = {
+                        narrative = (Build.Resolve(entry.narrative, names[locale], pack.entities)),
+                        teaser = entry.teaser and (Build.Resolve(entry.teaser, names[locale], pack.entities)),
+                        review = entry.review, spoiler = record.spoiler, chain = record.chain, zone = record.zone,
+                        source = record.source,
+                    }
+                end
+            end
+        end
+    end
+    local files = {}
+    for locale, pack in pairs(packs) do
+        local folder = "WayfarersTale_Data_" .. locale .. "/"
+        files[folder .. "WayfarersTale_Data_" .. locale .. ".toc"] = table.concat({
+            "## Interface: 16001",
+            "## Title: Wayfarer's Tale – " .. TITLES[locale],
+            "## Notes: Story data, loaded on demand by Wayfarer's Tale. Generated by tools/build.lua.",
+            "## Author: DocCr0c",
+            "## X-License: GPL-3.0-or-later",
+            "## LoadOnDemand: 1",
+            "## Dependencies: WayfarersTale",
+            "",
+            "Data.lua",
+            "",
+        }, "\n")
+        files[folder .. "Data.lua"] = "-- Generated by tools/build.lua from data/. Do not edit.\n"
+            .. "WayfarersTale.RegisterDataPack(\"" .. locale .. "\", " .. render(pack, "") .. ")\n"
+    end
+    return files, problems
+end
+
+local function read(path)
+    local handle = io.open(path, "rb")
+    if not handle then return nil end
+    local content = handle:read("*a")
+    handle:close()
+    return content
+end
+
+function Build.Main(args, root, dataDir)
+    root = root or "./"
+    local check = args[1] == "--check"
+    local files, problems = Build.Run(root, dataDir)
+    for _, problem in ipairs(problems) do Build.log:write(problem, "\n") end
+    if #problems > 0 then return 1 end
+    local stale = {}
+    -- Packs on disk that the build no longer produces are stale too.
+    for _, locale in ipairs(Build.LOCALES) do
+        local folder = "WayfarersTale_Data_" .. locale .. "/"
+        for _, name in ipairs({ "WayfarersTale_Data_" .. locale .. ".toc", "Data.lua" }) do
+            if files[folder .. name] == nil and read(root .. folder .. name) then
+                stale[#stale + 1] = folder .. name
+                if not check then os.remove(root .. folder .. name) end
+            end
+        end
+    end
+    for _, path in ipairs(sorted(files)) do
+        if read(root .. path) ~= files[path] then
+            if check then
+                stale[#stale + 1] = path
+            else
+                os.execute('mkdir -p "' .. root .. path:match("^(.*)/") .. '"')
+                local handle = assert(io.open(root .. path, "wb"))
+                handle:write(files[path])
+                handle:close()
+            end
+        end
+    end
+    if check and #stale > 0 then
+        Build.log:write("Out of date, run lua5.1 tools/build.lua: ", table.concat(stale, ", "), "\n")
+        return 1
+    end
+    local count = 0
+    for _ in pairs(files) do count = count + 1 end
+    Build.out:write(("%d pack files %s, no problems.\n"):format(count, check and "up to date" or "written"))
+    return 0
+end
+
+if arg and arg[0] and arg[0]:match("build%.lua$") then
+    os.exit(Build.Main(arg))
+end
+
+return Build

@@ -1,0 +1,41 @@
+# Story data
+
+Sources for the language packs. `tools/build.lua` turns them into the load-on-demand addons
+`WayfarersTale_Data_<locale>/` (generated, committed, never edited by hand).
+
+```bash
+lua5.1 tools/build.lua          # build packs
+lua5.1 tools/build.lua --check  # CI: sources valid and packs up to date
+```
+
+The build needs Lua 5.1 and a POSIX shell (macOS, Linux; on Windows Git Bash or WSL).
+
+## One file per quest: `quests/<area>/<questID>.lua`
+
+```lua
+return {
+    id = 788,                       -- must match the file name
+    zone = "Valley of Trials",      -- grouping in the history
+    spoiler = 0,                    -- 0 none, 1 light, 2 heavy
+    chain = { prev = 4641, next = 789 }, -- optional
+    source = "where the story comes from",
+    text = {
+        deDE = { narrative = "{npc:3143} …", teaser = "One sentence before accepting.", review = "checked" },
+        enUS = { narrative = "…", review = "draft" },
+    },
+}
+```
+
+Rules checked by the build: known fields and languages (`deDE`, `enUS`, `esES`), `review` is `draft` or
+`checked`, narrative at most 100 words, teaser at most 30 words, every name placeholder resolvable.
+
+## Names: `names/<locale>.lua`
+
+Texts write names as placeholders, `{npc:3143}`, `{quest:788}`, `{item:4905}`, `{object:12}`, `{zone:363}`,
+so every language uses the official name from one list:
+
+```lua
+return { ["npc:3143"] = "Gornek" }
+```
+
+The packs carry the names they use as entities (`GetEntity("npc:3143")`).

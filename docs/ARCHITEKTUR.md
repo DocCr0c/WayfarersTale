@@ -50,7 +50,11 @@ Ein Paket ist ein eigenes Addon `WayfarersTale_Data_<Sprache>` (Load on Demand) 
 `WayfarersTale.RegisterDataPack(locale, { quests = {...}, entities = {...} })`.
 Felder je Quest: `narrative` (Pflicht), `teaser`, `chain` (`prev`, `next`, `part`, `total`), `zone`,
 `spoiler` (0–2), `review` (`draft`/`checked`), `source`. Geprüft von `Data.ValidateQuest`
-(im Selbsttest und später im Bauskript).
+(im Selbsttest und im Bauskript, damit beide dasselbe prüfen).
+
+Gebaut werden die Pakete mit `tools/build.lua` aus einer Quelldatei je Quest (`data/quests/`) und
+Namenslisten je Sprache (`data/names/`); Namen stehen in den Texten als Platzhalter wie `{npc:3143}`.
+Einzelheiten: `data/README.md`.
 
 Sprachfolge: Sprache des Clients, dann Deutsch, dann Englisch (`enGB` → `enUS`, `esMX` → `esES`).
 
