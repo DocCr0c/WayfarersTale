@@ -14,4 +14,10 @@ return {
     ["zone:331"] = "Ashenvale",
     ["zone:406"] = "Steinkrallengebirge",
     ["zone:35"] = "Booty Bay",
+    ["zone:400"] = "Tausend Nadeln",
+    ["zone:267"] = "Vorgebirge von Hillsbrad",
+    ["zone:45"] = "Arathihochland",
+    ["zone:405"] = "Desolace",
+    ["zone:15"] = "Marschen von Dustwallow",
+    ["zone:1497"] = "Undercity",
 }
