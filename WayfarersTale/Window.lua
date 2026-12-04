@@ -1,0 +1,296 @@
+-- Reading window: the story of the focus quest (beside the quest log), the history and the settings.
+-- Built on first use. If the client lacks something it needs, only the window is off and
+-- /wt selftest names the reason; the core keeps working. Not tested in game.
+local _, ns = ...
+local Window = { tab = "story" }
+ns.Window = Window
+
+local WIDTH, HEIGHT, PAD = 330, 440, 14
+local SIZES = { 12, 14, 16 }                    -- story text size: small, normal, large
+local PARCHMENT = { 0.92, 0.85, 0.69, 0.97 }
+local EDGE = { 0.45, 0.31, 0.15 }
+local INK = { 0.25, 0.16, 0.07 }
+local FADED = { 0.47, 0.36, 0.22 }
+local HISTORY_LIMIT = 100                        -- rows in the history list
+local ROW_HEIGHT = 18
+local TABS = { "story", "history", "settings" }
+
+local L = ns.L
+
+local function label(parent, font, color)
+    local text = parent:CreateFontString(nil, "OVERLAY", font)
+    text:SetTextColor(color[1], color[2], color[3])
+    text:SetJustifyH("LEFT")
+    return text
+end
+
+local function button(parent, text, width, onClick)
+    local widget = CreateFrame("Button", nil, parent, "UIPanelButtonTemplate")
+    widget:SetSize(width, 22)
+    widget:SetText(text)
+    widget:SetScript("OnClick", onClick)
+    return widget
+end
+
+-- A vertical scroll area filling the page (below a region, if given); returns the scroll child.
+local function scrollArea(page, below)
+    local scroll = CreateFrame("ScrollFrame", nil, page, "UIPanelScrollFrameTemplate")
+    if below then
+        scroll:SetPoint("TOPLEFT", below, "BOTTOMLEFT", 0, -10)
+    else
+        scroll:SetPoint("TOPLEFT", page, "TOPLEFT", 0, 0)
+    end
+    scroll:SetPoint("BOTTOMRIGHT", page, "BOTTOMRIGHT", -24, 0)
+    local child = CreateFrame("Frame", nil, scroll)
+    child:SetSize(WIDTH - 2 * PAD - 26, 1)
+    scroll:SetScrollChild(child)
+    return child
+end
+
+-- The frame the quest log lives in (the world map on retail-style clients).
+local function outerFrame(frame)
+    for _ = 1, 10 do
+        local parent = ns.Call(frame.GetParent, frame)
+        if not parent or parent == UIParent then break end
+        frame = parent
+    end
+    return frame
+end
+
+local function questTitle(questID)
+    local title = ns.Quest.Title(questID)
+    local entry = ns.History:Get(questID)
+    if title == "#" .. questID and entry and entry.title then return entry.title end
+    return title
+end
+
+function Window:Init(settings)
+    self.settings = settings
+    if type(settings.attach) ~= "boolean" then settings.attach = true end
+    if not SIZES[settings.size] then settings.size = 2 end
+    ns.RegisterCallback(self, ns.Events.FOCUS_CHANGED, "OnFocusChanged")
+    ns.RegisterCallback(self, ns.Events.DATA_LOADED, "Update")
+    ns.RegisterCallback(self, ns.Events.QUEST_ACCEPTED, "Update")
+    ns.RegisterCallback(self, ns.Events.QUEST_TURNED_IN, "Update")
+end
+
+function Window:BuildStory(page)
+    self.heading = label(page, "GameFontNormalLarge", INK)
+    self.heading:SetPoint("TOPLEFT", page, "TOPLEFT", 0, 0)
+    self.heading:SetWidth(WIDTH - 2 * PAD)
+    self.zone = label(page, "GameFontNormalSmall", FADED)
+    self.zone:SetPoint("TOPLEFT", self.heading, "BOTTOMLEFT", 0, -4)
+    self.storyChild = scrollArea(page, self.zone)
+    self.body = label(self.storyChild, "GameFontHighlight", INK)
+    self.body:SetJustifyV("TOP")
+    self.body:SetPoint("TOPLEFT", self.storyChild, "TOPLEFT", 0, 0)
+    self.body:SetWidth(WIDTH - 2 * PAD - 26)
+end
+
+function Window:BuildHistory(page)
+    self.historyChild = scrollArea(page)
+    self.historyEmpty = label(page, "GameFontHighlight", FADED)
+    self.historyEmpty:SetPoint("TOPLEFT", page, "TOPLEFT", 0, 0)
+    self.historyEmpty:SetText(L("HISTORY_EMPTY"))
+    self.rows = {}
+end
+
+function Window:BuildSettings(page)
+    local settings = self.settings
+    self.attachCheck = CreateFrame("CheckButton", nil, page, "UICheckButtonTemplate")
+    self.attachCheck:SetSize(26, 26)
+    self.attachCheck:SetPoint("TOPLEFT", page, "TOPLEFT", -4, 0)
+    self.attachCheck:SetScript("OnClick", function(check)
+        settings.attach = check:GetChecked() and true or false
+        Window:Place()
+    end)
+    local attachText = label(page, "GameFontHighlight", INK)
+    attachText:SetPoint("LEFT", self.attachCheck, "RIGHT", 2, 0)
+    attachText:SetText(L("OPT_ATTACH"))
+
+    self.sizeButton = button(page, "", 180, function()
+        settings.size = settings.size % #SIZES + 1
+        Window:Update()
+    end)
+    self.sizeButton:SetPoint("TOPLEFT", self.attachCheck, "BOTTOMLEFT", 4, -12)
+
+    local hint = label(page, "GameFontHighlightSmall", FADED)
+    hint:SetPoint("TOPLEFT", self.sizeButton, "BOTTOMLEFT", 0, -16)
+    hint:SetWidth(WIDTH - 2 * PAD)
+    hint:SetText(L("SETTINGS_HINT"))
+end
+
+function Window:Build()
+    local frame = CreateFrame("Frame", nil, UIParent, "BackdropTemplate")
+    frame:Hide()
+    frame:SetSize(WIDTH, HEIGHT)
+    frame:SetFrameStrata("HIGH")
+    frame:SetToplevel(true)
+    frame:SetClampedToScreen(true)
+    frame:SetMovable(true)
+    frame:EnableMouse(true)
+    frame:RegisterForDrag("LeftButton")
+    frame:SetScript("OnDragStart", function() if not Window.attached then frame:StartMoving() end end)
+    frame:SetScript("OnDragStop", function()
+        frame:StopMovingOrSizing()
+        local point, _, relative, x, y = frame:GetPoint()
+        Window.settings.point = { point, relative, x, y }
+    end)
+
+    local background = frame:CreateTexture(nil, "BACKGROUND")
+    background:SetAllPoints()
+    background:SetColorTexture(unpack(PARCHMENT))
+    if frame.SetBackdrop then
+        frame:SetBackdrop({ edgeFile = "Interface\\Tooltips\\UI-Tooltip-Border", edgeSize = 16 })
+        frame:SetBackdropBorderColor(unpack(EDGE))
+    end
+
+    local title = label(frame, "GameFontNormalLarge", INK)
+    title:SetPoint("TOP", frame, "TOP", 0, -12)
+    title:SetText("Wayfarer's Tale")
+    local close = CreateFrame("Button", nil, frame, "UIPanelCloseButton")
+    close:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -2, -2)
+    close:SetScript("OnClick", function() Window:Hide() end)
+
+    self.frame, self.tabs, self.pages = frame, {}, {}
+    local tabWidth = (WIDTH - 2 * PAD) / #TABS
+    for position, name in ipairs(TABS) do
+        local tab = button(frame, L("TAB_" .. name), tabWidth, function() Window:Open(name, true) end)
+        tab:SetPoint("TOPLEFT", frame, "TOPLEFT", PAD + (position - 1) * tabWidth, -36)
+        local page = CreateFrame("Frame", nil, frame)
+        page:SetPoint("TOPLEFT", frame, "TOPLEFT", PAD, -70)
+        page:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -PAD, PAD)
+        self.tabs[name], self.pages[name] = tab, page
+    end
+    self:BuildStory(self.pages.story)
+    self:BuildHistory(self.pages.history)
+    self:BuildSettings(self.pages.settings)
+end
+
+-- Builds the window once. Returns false and the reason if the client lacks something.
+function Window:Ensure()
+    if self.frame then return true end
+    if self.failure then return false, self.failure end
+    local ok, err = pcall(self.Build, self)
+    if not ok then
+        self.frame, self.failure = nil, tostring(err)
+        return false, self.failure
+    end
+    return true
+end
+
+function Window:UpdateStory()
+    local questID = self.pinned or ns.Focus.questID
+    local record = questID and ns.Data:Quest(questID)
+    self.heading:SetText(questID and questTitle(questID) or "")
+    self.zone:SetText(record and record.zone or "")
+    self.body:SetText(not questID and L("FOCUS_NONE") or record and record.narrative or L("STORY_MISSING"))
+    local font, _, flags = self.body:GetFont()
+    if font then self.body:SetFont(font, SIZES[self.settings.size], flags) end
+    self.storyChild:SetHeight(self.body:GetStringHeight() + 4)
+end
+
+function Window:UpdateHistory()
+    local entries = ns.History:Recent(nil, HISTORY_LIMIT)
+    self.historyEmpty:SetShown(#entries == 0)
+    for position, entry in ipairs(entries) do
+        local row = self.rows[position]
+        if not row then
+            row = CreateFrame("Button", nil, self.historyChild)
+            row:SetSize(WIDTH - 2 * PAD - 26, ROW_HEIGHT)
+            row:SetPoint("TOPLEFT", self.historyChild, "TOPLEFT", 0, -(position - 1) * ROW_HEIGHT)
+            row.text = label(row, "GameFontHighlight", INK)
+            row.text:SetAllPoints()
+            row:SetScript("OnClick", function() Window:ShowQuest(row.questID) end)
+            self.rows[position] = row
+        end
+        row.questID = entry.id
+        row.text:SetText(L("HISTORY_ENTRY"):format(entry.title or questTitle(entry.id), L("STATE_" .. entry.state)))
+        row:Show()
+    end
+    for position = #entries + 1, #self.rows do self.rows[position]:Hide() end
+    self.historyChild:SetHeight(math.max(1, #entries * ROW_HEIGHT))
+end
+
+function Window:Update()
+    if not self.frame or not self.frame:IsShown() then return end
+    for _, name in ipairs(TABS) do
+        self.pages[name]:SetShown(name == self.tab)
+        if name == self.tab then self.tabs[name]:Disable() else self.tabs[name]:Enable() end
+    end
+    self.attachCheck:SetChecked(self.settings.attach)
+    self.sizeButton:SetText(L("OPT_SIZE"):format(L("SIZE_" .. self.settings.size)))
+    if self.tab == "story" then self:UpdateStory() elseif self.tab == "history" then self:UpdateHistory() end
+end
+
+-- Beside the quest log while it is open and the setting allows it; else where the player left it.
+function Window:Place()
+    local frame = self.frame
+    if not frame then return end
+    frame:ClearAllPoints()
+    self.attached = self.settings.attach and self.questLog ~= nil and ns.Quest.IsLogVisible()
+    local point = self.settings.point
+    if self.attached then
+        frame:SetPoint("TOPLEFT", outerFrame(self.questLog), "TOPRIGHT", 4, 0)
+    elseif type(point) == "table" and type(point[1]) == "string" then
+        frame:SetPoint(point[1], UIParent, point[2] or point[1], tonumber(point[3]) or 0, tonumber(point[4]) or 0)
+    else
+        frame:SetPoint("CENTER", UIParent, "CENTER", 260, 40)
+    end
+end
+
+-- tab: "story", "history" or "settings". Choosing the story tab returns to the focus quest.
+function Window:Open(tab, fromTab)
+    local ok, reason = self:Ensure()
+    if not ok then
+        ns.Print(L("WINDOW_BROKEN"), reason)
+        return false
+    end
+    self.tab = tab or self.tab
+    if fromTab and tab == "story" then self.pinned = nil end
+    if not self.frame:IsShown() then
+        self:Place()
+        self.frame:Show()
+    end
+    self:Update()
+    return true
+end
+
+function Window:Hide()
+    if self.frame then self.frame:Hide() end
+end
+
+function Window:Toggle()
+    if self.frame and self.frame:IsShown() then return self:Hide() end
+    self.pinned = nil
+    return self:Open("story")
+end
+
+-- A quest picked in the history; the next focus change returns to the focus quest.
+function Window:ShowQuest(questID)
+    self.pinned = questID
+    self:Open("story")
+end
+
+function Window:OnFocusChanged()
+    self.pinned = nil
+    self:Update()
+end
+
+-- Called by the core's quest log hooks.
+function Window:QuestLogShown(questLog)
+    self.questLog = questLog
+    if not (self.settings and self.settings.attach) then return end
+    self.pinned = nil
+    if self:Ensure() then
+        self.frame:Hide() -- re-place even when it was already open on its own
+        self:Open("story")
+    end
+end
+
+function Window:QuestLogHidden()
+    if self.attached then
+        self.attached = false
+        self:Hide()
+    end
+end

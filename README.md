@@ -12,9 +12,11 @@ your guide or the quest you are working on.
 
 ## Status
 
-🚧 **Version 0.1.0, early days.** The core is done, the story window follows in the next stages.
+🚧 **Version 0.1.0, early days.** The core and a simple reading window are done; a more polished look comes later.
 The first stories cover the orc starting area (Valley of Trials, Durotar).
 
+- **Reading window:** the story of the quest in focus, right beside the quest log; your history and the
+  settings in the same window.
 - **Focus:** finds the quest you are on right now. Order: selection in the open quest log,
   RestedXP step, Questie, Polestar, quest tracker, last accepted.
 - **History per character:** accepted, turned in, later also "missed" for quests your guide skipped.
@@ -25,8 +27,10 @@ The first stories cover the orc starting area (Valley of Trials, Durotar).
 
 | Command | What it does |
 |---|---|
-| `/wt` | shows the quest in focus, whether it has a story, and the state of the integrations |
-| `/wt verlauf` | the last five quests in your history |
+| `/wt` | opens or closes the reading window with the story of the quest in focus |
+| `/wt verlauf` (`/wt history`) | the window with your history; click a quest to read its story |
+| `/wt optionen` (`/wt options`) | the window's settings: open beside the quest log, text size |
+| `/wt status` | the quest in focus, whether it has a story, and the state of the integrations, in the chat |
 | `/wt selftest` | in-game self-test with a short report (the result is saved too) |
 
 ## Installation

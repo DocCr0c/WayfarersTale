@@ -59,6 +59,9 @@ local checks = {
         end
         return true
     end },
+    { "reading window", function()
+        return ns.Window:Ensure()
+    end },
     { "integrations", function()
         local broken = ns.Adapters:Check()
         return #broken == 0, table.concat(broken, "; ")

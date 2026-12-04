@@ -28,7 +28,7 @@ describe("committed language packs", function()
     it("pass the in-game self-test", function()
         local world = wow.new({ packs = { WayfarersTale_Data_deDE = packLoader("deDE") } })
         world.ns.Data:GetNarrative(788)
-        assert.matches("8 von 8", world.slash("selftest"))
+        assert.matches("9 von 9", world.slash("selftest"))
     end)
 
     it("link the starting chain", function()

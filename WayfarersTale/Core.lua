@@ -20,8 +20,14 @@ local function installHooks()
     for _, name in ipairs({ "QuestMapFrame", "QuestLogFrame" }) do
         local target = _G[name]
         if not hooked[name] and type(target) == "table" and type(target.HookScript) == "function" then
-            target:HookScript("OnShow", refresh)
-            target:HookScript("OnHide", refresh)
+            target:HookScript("OnShow", function(shown)
+                refresh()
+                ns.Call(ns.Window.QuestLogShown, ns.Window, shown)
+            end)
+            target:HookScript("OnHide", function()
+                refresh()
+                ns.Call(ns.Window.QuestLogHidden, ns.Window)
+            end)
             hooked[name] = true
         end
     end
@@ -31,7 +37,9 @@ local function initialise()
     WayfarersTaleCharDB = type(WayfarersTaleCharDB) == "table" and WayfarersTaleCharDB or {}
     local db = WayfarersTaleCharDB
     db.history = type(db.history) == "table" and db.history or {}
+    db.settings = type(db.settings) == "table" and db.settings or {}
     ns.History:Attach(db.history)
+    ns.Window:Init(db.settings)
     ns.ready = true
     ns.Focus:RegisterBuiltInSources()
     installHooks()
@@ -104,18 +112,15 @@ local function status()
     ns.Print(ns.Adapters:Summary())
 end
 
-local function history()
-    local recent = ns.History:Recent(nil, 5)
-    if #recent == 0 then return ns.Print(ns.L("HISTORY_EMPTY")) end
-    for _, entry in ipairs(recent) do
-        ns.Print(ns.L("HISTORY_ENTRY"), entry.title or ns.Quest.Title(entry.id), ns.L("STATE_" .. entry.state))
-    end
-end
+local function open(tab) return function() ns.Window:Open(tab, true) end end
 
 local commands = {
-    [""] = status, status = status,
+    [""] = function() ns.Window:Toggle() end,
+    status = status,
     selftest = function() ns.SelfTest:Print() end,
-    verlauf = history, history = history,
+    verlauf = open("history"), history = open("history"),
+    optionen = open("settings"), einstellungen = open("settings"),
+    options = open("settings"), settings = open("settings"),
 }
 
 SLASH_WAYFARERSTALE1 = "/wt"
