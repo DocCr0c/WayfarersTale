@@ -2,6 +2,8 @@
 
 ## 0.1.0 – unreleased
 
+- Stories: 39 Feralas quests (Horde and both factions) in German and English.
+
 - Stories: 23 Badlands and 18 Swamp of Sorrows quests (Horde and both factions) in German and English.
 
 - Stories: 83 Stranglethorn Vale quests (Horde and both factions) in German and English.
