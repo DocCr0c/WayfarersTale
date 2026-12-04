@@ -19,5 +19,6 @@ Data.lua
 History.lua
 Focus.lua
 Adapters.lua
+Adapters\RestedXP.lua
 SelfTest.lua
 Core.lua

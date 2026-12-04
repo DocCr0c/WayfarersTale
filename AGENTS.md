@@ -24,14 +24,15 @@ WayfarersTale/QuestAPI.lua       guarded read access to the quest log
 WayfarersTale/Data.lua           story data packs per language, loaded on demand
 WayfarersTale/History.lua        per-character history
 WayfarersTale/Focus.lua          focus resolver and source priorities
-WayfarersTale/Adapters.lua       optional integrations (RestedXP, Questie, ...)
+WayfarersTale/Adapters.lua       adapter registry for optional integrations
+WayfarersTale/Adapters/          one file per integration (RestedXP, ...)
 WayfarersTale/SelfTest.lua       /wt selftest
 WayfarersTale/Core.lua           start-up, game events, /wt
 WayfarersTale/Libs/              embedded third-party libraries, do not edit
 data/quests/, data/names/        story sources and name lists (see data/README.md)
 data/generated/questiedb.lua     imported from QuestieDB by tools/import_questiedb.lua (do not edit)
 tools/build.lua                  builds WayfarersTale_Data_<locale>/ (generated, do not edit)
-spec/                            busted specs
+spec/                            busted specs; spec/helpers/addons.lua imitates other addons' APIs
 ```
 
 ## Rules

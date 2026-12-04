@@ -60,10 +60,7 @@ local checks = {
         return true
     end },
     { "integrations", function()
-        local broken = {}
-        for _, adapter in ipairs(ns.Adapters:Status()) do
-            if adapter.state == "error" then broken[#broken + 1] = adapter.name .. ": " .. adapter.err end
-        end
+        local broken = ns.Adapters:Check()
         return #broken == 0, table.concat(broken, "; ")
     end },
 }
@@ -90,5 +87,6 @@ function SelfTest:Print()
         ns.Print(ns.L("SELFTEST_FAIL"), failure.name, failure.detail)
     end
     if #report.failures == 0 then ns.Print(ns.L("SELFTEST_OK")) end
+    ns.Print(ns.Adapters:Summary())
     return report
 end
