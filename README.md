@@ -8,7 +8,7 @@
 for your quests in **WoW: Forever**, in German, English and Spanish.
 
 The addon works entirely on its own. If you use **RestedXP** or **Questie**, it notices and follows your guide
-or your quest selection.
+or the quest you are working on.
 
 ## Status
 
