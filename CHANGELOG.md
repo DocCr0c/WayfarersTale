@@ -2,6 +2,8 @@
 
 ## 0.1.0 – unreleased
 
+- Stories: 34 Azshara, 18 Blasted Lands and 12 Burning Steppes quests (Horde and both factions) in German and English.
+
 - Stories: 33 Hinterlands and 20 Searing Gorge quests (Horde and both factions) in German and English.
 
 - Stories: 32 Felwood quests (Horde and both factions) in German and English.
