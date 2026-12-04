@@ -2,6 +2,9 @@
 
 ## 0.1.0 – unreleased
 
+- Stories: 29 Stonetalon Mountains and 24 Ashenvale quests (Horde and neutral) in German and English.
+- Data: QuestieDB import extended to the Stonetalon Mountains and Ashenvale.
+
 - Reading window: parchment design with own textures (ragged parchment sheet, ink divider), ink tabs and the
   client's book fonts; plain colour if a texture is missing.
 
