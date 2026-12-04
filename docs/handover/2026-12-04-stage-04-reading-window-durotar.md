@@ -35,5 +35,5 @@ Date: 2026-12-04
 
 ## Next stage (proposal)
 
-Interface texts in Spanish (they fall back to German today), then the next zone of the orc and troll path
-(The Barrens) or the RestedXP extras (accept preview, "what next").
+Later on 2026-12-04 Sean dropped Spanish: the addon is German and English only (Spanish pack and texts removed).
+Next: the Barrens (Horde) in German and English.

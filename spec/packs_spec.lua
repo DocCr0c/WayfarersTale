@@ -14,7 +14,7 @@ local DUROTAR = { 784, 786, 791, 806, 808, 809, 812, 813, 815, 816, 817, 818, 82
     831, 832, 834, 835, 837, 840, 842, 924, 926, 2161 }
 
 describe("committed language packs", function()
-    for _, locale in ipairs({ "deDE", "enUS", "esES" }) do
+    for _, locale in ipairs({ "deDE", "enUS" }) do
         it("serve every Valley of Trials and Durotar story quest in " .. locale, function()
             local world = wow.new({ locale = locale, packs = {
                 ["WayfarersTale_Data_" .. locale] = packLoader(locale) } })

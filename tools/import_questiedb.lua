@@ -6,12 +6,12 @@
 --   lua5.1 tools/import_questiedb.lua /tmp/qdb
 --
 -- Taken per quest: givers and enders, previous/next quest, objectives (NPCs,
--- items, objects) and the names of all of them in enUS, deDE and esES.
+-- items, objects) and the names of all of them in enUS and deDE.
 -- QuestieDB is GPLv3 (see its LICENSE.md); its raw Forever tables come from
 -- Questie and partly from client traces. The Questie name and logo are not used.
 local Import = {}
 
-local LOCALES = { deDE = "deDE", esES = "esES" }
+local LOCALES = { deDE = "deDE" }
 local Q = { name = 1, startedBy = 2, finishedBy = 3, objectives = 10, preQuestSingle = 13, zoneOrSort = 17,
     nextQuestInChain = 22 }
 
@@ -83,7 +83,7 @@ function Import.Collect(root, areas)
     local zones = {}
     for _, area in ipairs(areas) do zones[area.zone] = area.key end
 
-    local result = { quests = {}, names = { enUS = {}, deDE = {}, esES = {} } }
+    local result = { quests = {}, names = { enUS = {}, deDE = {} } }
     local wanted = { npc = {}, item = {}, object = {}, quest = {} }
     for questID, row in pairs(quests) do
         local area = zones[row[Q.zoneOrSort]]

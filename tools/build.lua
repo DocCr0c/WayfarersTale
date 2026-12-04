@@ -22,7 +22,7 @@
 -- (nothing about authors is shown in the game); the build lists them in CREDITS.md.
 local Build = { log = io.stderr, out = io.stdout }
 
-Build.LOCALES = { "deDE", "enUS", "esES" }
+Build.LOCALES = { "deDE", "enUS" }
 Build.MAX_WORDS = 100
 Build.MAX_TEASER_WORDS = 30
 local TOP_KEYS = { id = true, zone = true, spoiler = true, chain = true, source = true, text = true }
@@ -167,7 +167,7 @@ local function render(value, indent)
     return "{\n" .. table.concat(lines, "\n") .. "\n" .. indent .. "}"
 end
 
-local TITLES = { deDE = "Deutsch", enUS = "English", esES = "Español" }
+local TITLES = { deDE = "Deutsch", enUS = "English" }
 
 -- Builds { [locale] = { [relativePath] = content } } and the problem list.
 -- root: repository root; dataDir: defaults to root .. "data/".

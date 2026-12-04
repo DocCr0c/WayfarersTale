@@ -43,7 +43,6 @@ local function fakeQuestieDB()
     write(l .. "traces/lookupQuests/deDE.lua", l10n("deDE", "questLookup", '[788] = {"Scharfe Zähne", {"x"}},'))
     write(l .. "lookupNpcs/deDE.lua", l10n("deDE", "npcNameLookup",
         '[3143] = {"Gornek",nil},\n[3098] = {"Scheckiger Eber",nil},'))
-    write(l .. "lookupNpcs/esES.lua", l10n("esES", "npcNameLookup", '[3098] = {"Jabalí moteado",nil},'))
     return root
 end
 
@@ -75,7 +74,6 @@ describe("QuestieDB import", function()
     it("takes names per language, client traces winning", function()
         assert.equals("Mottled Boar", data.names.enUS["npc:3098"])
         assert.equals("Scheckiger Eber", data.names.deDE["npc:3098"])
-        assert.equals("Jabalí moteado", data.names.esES["npc:3098"])
         assert.equals("Scharfe Zähne", data.names.deDE["quest:788"])
         assert.is_nil(data.names.deDE["npc:10176"]) -- missing translations stay missing
         assert.is_nil(data.names.enUS["npc:1"])
