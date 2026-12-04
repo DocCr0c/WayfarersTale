@@ -19,12 +19,18 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:11835"] = "Gehirn der Gorishischwarmkönigin",
         ["item:11837"] = "Gorishiduftdrüse",
         ["item:12360"] = "Arkanitbarren",
+        ["item:12738"] = "Dalsons Plumpskloschlüssel",
+        ["item:12739"] = "Dalsons Schrankschlüssel",
+        ["item:12900"] = "Annalen von Darrowshire",
         ["item:13542"] = "Dämonenkasten",
         ["item:13546"] = "Blutbauchfisch",
+        ["item:14610"] = "Arajs Skarabäus",
+        ["item:14619"] = "Skelettfragmente",
         ["item:15750"] = "Szepter des Lichts",
         ["item:15803"] = "Buch der Uralten",
         ["item:15849"] = "Geisterplasma",
         ["item:15924"] = "Weichschaliges Muschelfleisch",
+        ["item:17114"] = "Arajs Phylakterium-Splitter",
         ["item:18562"] = "Elementiumerz",
         ["item:18706"] = "Meister der Arena",
         ["item:18962"] = "Zornstachels Drüsen",
@@ -100,14 +106,32 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10638"] = "Kanati Greycloud",
         ["npc:10645"] = "Thalia Amberhide",
         ["npc:10646"] = "Lakota Windsong",
+        ["npc:10667"] = "Chromie",
         ["npc:1068"] = "Gorn",
+        ["npc:10739"] = "Mulgris Deepriver",
+        ["npc:10781"] = "Königlicher Vorarbeiter Bauhaus",
+        ["npc:10837"] = "Hochexekutor Derrington",
+        ["npc:10839"] = "Argentumoffizier Garush",
+        ["npc:10879"] = "Künder Balthazad",
+        ["npc:10880"] = "Kriegsrufer Gorlach",
+        ["npc:10881"] = "Kliffläufer Windstrider",
+        ["npc:10929"] = "Haleh",
         ["npc:10941"] = "Wizlo Bearingshiner",
+        ["npc:10976"] = "Jeziba",
+        ["npc:11022"] = "Alexi Barov",
+        ["npc:11036"] = "Leonid Barthalomew der Geachtete",
+        ["npc:11055"] = "Schattenpriesterin Vandis",
         ["npc:11057"] = "Apotheker Dithers",
         ["npc:11259"] = "Nataka Longhorn",
+        ["npc:11286"] = "Magistrat Marduke",
         ["npc:11317"] = "Jinar'Zillen",
         ["npc:11378"] = "Großknecht Thazz'ril",
         ["npc:11438"] = "Bibbly F'utzbuckle",
         ["npc:11596"] = "Smeed Scrabblescrew",
+        ["npc:11610"] = "Kirsta Deepshadow",
+        ["npc:11611"] = "Chevalier Durgen",
+        ["npc:11613"] = "Jägerin Radley",
+        ["npc:11615"] = "Mickey Levine",
         ["npc:11624"] = "Taiga Wisemane",
         ["npc:11625"] = "Cork Gizelton",
         ["npc:11626"] = "Rigger Gizelton",
@@ -160,6 +184,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:16014"] = "Mux Manascrambler",
         ["npc:16399"] = "Verräter der Blutsegelbukaniere",
         ["npc:1776"] = "Magtoor",
+        ["npc:1842"] = "Hochlord Taelan Fordring",
+        ["npc:1855"] = "Tirion Fordring",
         ["npc:2055"] = "Apothekermeister Faranell",
         ["npc:2214"] = "Todespirscherin Lesh",
         ["npc:2215"] = "Hochexekutorin Darthalia",
@@ -380,6 +406,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:8125"] = "Dirge Quikcleave",
         ["npc:8359"] = "Ahanu",
         ["npc:8385"] = "Mura Runetotem",
+        ["npc:8403"] = "Jeremiah Payson",
         ["npc:8418"] = "Falla Sagewind",
         ["npc:8496"] = "Liv Rizzlefix",
         ["npc:8579"] = "Yeh'kinya",
@@ -410,9 +437,11 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:9999"] = "Ringo",
         ["object:138492"] = "Splitter von Myzrael",
         ["object:1761"] = "Proklamation von Hillsbrad",
+        ["object:176192"] = "Verzeichnis der Abtrünnigen",
         ["object:1768"] = "Flamme von Azel",
         ["object:1769"] = "Flamme von Veraz",
         ["object:1770"] = "Flamme von Uzel",
+        ["object:177491"] = "Termitenfass",
         ["object:177787"] = "Rackmores Logbuch",
         ["zone:14"] = "Durotar",
         ["zone:1497"] = "Undercity",
@@ -421,6 +450,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:1638"] = "Thunder Bluff",
         ["zone:17"] = "Brachland",
         ["zone:267"] = "Vorgebirge von Hillsbrad",
+        ["zone:28"] = "Westliche Pestländer",
         ["zone:3"] = "Ödland",
         ["zone:33"] = "Schlingendorntal",
         ["zone:331"] = "Ashenvale",
@@ -464,6 +494,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Die Blutsegelbukaniere werben um dich.",
             ["zone"] = "Schlingendorntal",
+        },
+        [105] = {
+            ["chain"] = {
+                ["prev"] = 5098,
+            },
+            ["narrative"] = "Araj der Beschwörer herrscht über die Ruinen von Andorhal, geschützt von unzähligen Dienern der Geißel. Hochexekutor Derrington findet, dass die Zeit gekommen ist, den Lich zu vertreiben, und rät dir, dir Verbündete zu suchen. Als Beweis will er Arajs Phylakterium-Splitter sehen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Lich von Andorhal soll fallen.",
+            ["zone"] = "Westliche Pestländer",
         },
         [1058] = {
             ["narrative"] = "Hexendoktor Jin'Zil in Malaka'jin will Waldmagie brauen, und er hat dabei die Elfen im Sinn, die er in seinen Käfigen gefangen hält. Für seinen Versuch braucht er Saft, Schnurrhaare, Augen und eine seltene Schuppe von den Wesen des Waldes.",
@@ -3245,6 +3285,23 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Jäger braucht Rückendeckung.",
             ["zone"] = "Tausend Nadeln",
         },
+        [4971] = {
+            ["narrative"] = "Chromie will eine Störung im Zeitgefüge von Andorhal beheben, doch temporale Parasiten nähren sich von dem Schaden und stören ihre Vorhersagen. Mit ihrem Temporalversetzer machst du die Wesen bei den Silos der Stadt sichtbar. Dann sollst du sie ausmerzen, damit sie ungestört arbeiten kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Etwas frisst an der Zeit von Andorhal.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [4972] = {
+            ["chain"] = {
+                ["prev"] = 4971,
+            },
+            ["narrative"] = "Chromie kommt aus einer anderen Zeit und will Andorhal heilen, ohne seine Geschichte noch weiter zu verunreinigen. Dafür braucht sie Uhren aus den Tagen, als die Seuche ausbrach. Andorhal-Uhren liegen in Schließkassetten im Schutt der Stadt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Uhren aus dem Schutt von Andorhal.",
+            ["zone"] = "Westliche Pestländer",
+        },
         [498] = {
             ["chain"] = {
                 ["next"] = 533,
@@ -3254,6 +3311,36 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Zwei gefangene Krieger in Burg Durnholde.",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [4984] = {
+            ["chain"] = {
+                ["next"] = 4985,
+            },
+            ["narrative"] = "Mulgris Deepriver kam in die Westlichen Pestländer, um die Natur zu heilen, doch allein richtete der Druide wenig gegen die Geißel aus. Die Seuche quält auch die Tiere, und die kranken Wölfe sind nicht mehr zu retten. Er bittet dich, ihr Leiden zu beenden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gnade für die kranken Wölfe.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [4985] = {
+            ["chain"] = {
+                ["prev"] = 4984,
+            },
+            ["narrative"] = "Auch die Bären leiden an der Seuche: Ihre Muskeln versteifen sich, ihr Fleisch fault, während sie umherstreifen. Mulgris Deepriver glaubt, dass ihnen nur ein schneller Tod Erlösung bringt, und bittet dich, den kranken Grizzlys diese Gnade zu erweisen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Erlösung für die kranken Grizzlys.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [4987] = {
+            ["chain"] = {
+                ["prev"] = 4985,
+            },
+            ["narrative"] = "In der Hand von Mulgris Deepriver liegt ein Eichenast voller druidischer Glyphen, der sich seltsam warm anfühlt. Als du ihn berührst, siehst du die Anhöhe der Ältesten in Thunder Bluff vor dir und hörst die Worte „Zirkel des Cenarius“. Der Ast soll wohl zu den Druiden dort gebracht werden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein warmer Ast mit einer Botschaft.",
+            ["zone"] = "Westliche Pestländer",
         },
         [499] = {
             ["chain"] = {
@@ -3284,6 +3371,24 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Leckerbissen für einen Hofhund.",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [5021] = {
+            ["narrative"] = "In einem verfallenen Haus auf dem Teufelssteinfeld kauert der verwirrte Geist von Janice Felstone. Sie glaubt, ein Paket müsse noch ausgeliefert werden, bevor sie hier festsitzt, und meint, es stehe bei ihrem Pferd. Mehr weiß sie nicht zu sagen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Geist wartet auf ein Paket.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5023] = {
+            ["chain"] = {
+                ["next"] = 5049,
+                ["prev"] = 5021,
+            },
+            ["narrative"] = "Das Paket liegt seit Jahren unzugestellt herum, und ob sein Empfänger Jeremiah Felstone noch lebt, ist ungewiss. Die Volkszählung von Undercity könnte wissen, wo er steckt. Frag den Königlichen Vorarbeiter Bauhaus; die Volkszähler findest du meist nahe der Gilden- und Wappenrock-Registrierung.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Paket sucht seinen Empfänger.",
+            ["zone"] = "Westliche Pestländer",
         },
         [503] = {
             ["chain"] = {
@@ -3356,6 +3461,34 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Segen des Schutzes.",
             ["zone"] = "Brachland",
         },
+        [5049] = {
+            ["narrative"] = "Königlicher Vorarbeiter Bauhaus glaubt, dass das Paket von Janice Felstone für Jeremiah Payson bestimmt ist, den Kakerlakenverkäufer von Undercity. Er hält sich in der Nähe der Bank unter einem der Stege auf. Finde heraus, ob er tatsächlich Jeremiah Felstone ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ist der Kakerlakenverkäufer der richtige Empfänger?",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5050] = {
+            ["chain"] = {
+                ["next"] = 5051,
+                ["prev"] = 5048,
+            },
+            ["narrative"] = "Das Paket hat seinen Empfänger erreicht, doch Janice scheint noch immer an ihren Hof gebunden zu sein. Jeremiah Payson schickt ihr die Hälfte eines Glücksbringers zurück; die andere Hälfte gehörte ihrem Mann. Vielleicht findet ihr Geist Ruhe, wenn sie weiß, dass ihre Sachen in Sicherheit sind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein halber Glücksbringer für einen Geist.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5051] = {
+            ["chain"] = {
+                ["prev"] = 5050,
+            },
+            ["narrative"] = "Der Geist von Janice Felstone ruft nach John und will seine Hälfte des Glücksbringers, damit die beiden wieder zusammen sind, bevor die Seuche sie verändert. Irgendwo auf dem Teufelssteinfeld muss die andere Hälfte sein. Mach den Glücksbringer wieder ganz und bring ihn ihr.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die zweite Hälfte liegt irgendwo auf dem Hof.",
+            ["zone"] = "Westliche Pestländer",
+        },
         [5052] = {
             ["chain"] = {
                 ["prev"] = 878,
@@ -3365,6 +3498,20 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Splitter mit der Kraft eines Halbgottes.",
             ["zone"] = "Brachland",
+        },
+        [5058] = {
+            ["narrative"] = "Auf Dalsons Tränenfeld liegt das Tagebuch von Mrs. Dalson. Ihre letzten Einträge erzählen von ihrem Mann Harold, der sich verwandelt hat, von einem Ort, an dem sie ihn einschloss, und von einem Schrank mit ihren Habseligkeiten. Auch Schlüssel erwähnt sie.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Tagebuch erzählt vom Ende eines Hofes.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5059] = {
+            ["narrative"] = "Die Tür des Plumpsklos auf Dalsons Tränenfeld ist von außen verschlossen und splittert schon von wiederholten Versuchen, sie aufzubrechen. Von drinnen dringt ein kehliges Stöhnen. Ohne Dalsons Plumpskloschlüssel bleibt die Tür zu, und wer immer dahinter steckt, klingt nicht freundlich.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Etwas stöhnt hinter einer verschlossenen Tür.",
+            ["zone"] = "Westliche Pestländer",
         },
         [506] = {
             ["chain"] = {
@@ -3376,6 +3523,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Was Gol'dir in Gefangenschaft erfahren hat.",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [5060] = {
+            ["narrative"] = "Der Schrank auf Dalsons Tränenfeld ist fest verschlossen, und Kratzspuren zeugen von vergeblichen Versuchen, ihn aufzubrechen. Ohne Dalsons Schrankschlüssel kommst du nicht an seinen Inhalt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verschlossener Schrank.",
+            ["zone"] = "Westliche Pestländer",
         },
         [5062] = {
             ["chain"] = {
@@ -3438,6 +3592,56 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Zutat von einem Feld im Süden.",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
+        [5093] = {
+            ["chain"] = {
+                ["next"] = 5096,
+            },
+            ["narrative"] = "In Orgrimmar ruft Kriegsrufer Gorlach Kämpfer zusammen: Östlich von Undercity droht neue Gefahr durch die Geißel. Am Bollwerk wartet Hochexekutor Derrington, der von dort den Widerstand der Horde in den Westlichen Pestländern lenkt, auf jede helfende Hand.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Pestländer brauchen Kämpfer.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5094] = {
+            ["chain"] = {
+                ["next"] = 5096,
+            },
+            ["narrative"] = "In Undercity ruft Künder Balthazad Kämpfer zusammen: Östlich der Stadt droht neue Gefahr durch die Geißel. Am Bollwerk wartet Hochexekutor Derrington, der von dort den Widerstand der Horde in den Westlichen Pestländern lenkt, auf jede helfende Hand.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Pestländer brauchen Kämpfer.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5095] = {
+            ["chain"] = {
+                ["next"] = 5096,
+            },
+            ["narrative"] = "In Thunder Bluff ruft Kliffläufer Windstrider Kämpfer zusammen: Östlich von Undercity droht neue Gefahr durch die Geißel. Am Bollwerk wartet Hochexekutor Derrington, der von dort den Widerstand der Horde in den Westlichen Pestländern lenkt, auf jede helfende Hand.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Pestländer brauchen Kämpfer.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5096] = {
+            ["chain"] = {
+                ["prev"] = 5093,
+            },
+            ["narrative"] = "Hochexekutor Derrington fürchtet, gegen die Geißel und den Scharlachroten Kreuzzug zugleich kämpfen zu müssen. Darum sollst du das Kommandozelt im Basislager des Kreuzzugs zwischen dem Teufelssteinfeld und Dalsons Tränenfeld niederbrennen und dort ein Banner der Geißel aufstellen. Der Kreuzzug soll die Untoten dafür verantwortlich machen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein falsches Banner für den Kreuzzug.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5098] = {
+            ["chain"] = {
+                ["prev"] = 5096,
+            },
+            ["narrative"] = "Hochexekutor Derrington vermutet, dass die Geißel ihre Truppen von den vier Türmen in Andorhal aus lenkt. Für künftige Einsätze sollst du jeden Turm mit der Signalfackel markieren. Dazu musst du dich bis in die Eingänge kämpfen, und die Fackel hat nur wenige Ladungen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Vier Türme, eine Fackel.",
+            ["zone"] = "Westliche Pestländer",
+        },
         [513] = {
             ["chain"] = {
                 ["next"] = 515,
@@ -3473,6 +3677,57 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Panther mit wertvollem Halsschmuck.",
             ["zone"] = "Tausend Nadeln",
+        },
+        [5154] = {
+            ["chain"] = {
+                ["prev"] = 5153,
+            },
+            ["narrative"] = "Wenn Chromie Joseph Redpath retten will, muss sie zuerst seine Vergangenheit kennen. Sie steht in den Annalen von Darrowshire, die in Andorhal aufbewahrt werden. Bring ihr das Buch, damit sie herausfinden kann, was mit ihm geschehen ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Buch über Darrowshire.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5162] = {
+            ["chain"] = {
+                ["next"] = 5164,
+                ["prev"] = 5161,
+            },
+            ["narrative"] = "Haleh will mit ihrem Drachenschwarm gegen die Pläne von Deathwings Brut vorgehen. Mit ihrer arkanen Macht schickt sie dich nach Andorhal in den Westlichen Pestländern zu Jeziba, den sie für außergewöhnlich weise und geduldig hält.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Haleh schickt dich zu einem weisen Helfer.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5164] = {
+            ["chain"] = {
+                ["prev"] = 5162,
+            },
+            ["narrative"] = "Jeziba nennt sich den „Bildhauer“, doch was er formt, sind Helden. Er bittet dich, im Verzeichnis der Abtrünnigen nachzulesen, was er von jemandem verlangt, der Haleh helfen will. Die Aufgaben darin sind gefährlich, aber sie werden belohnt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Verzeichnis voller gefährlicher Aufgaben.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5166] = {
+            ["chain"] = {
+                ["prev"] = 5164,
+            },
+            ["narrative"] = "Gegen den chromatischen Drachenschwarm schützt am besten eine Rüstung aus den Kreaturen, die du bekämpfst. Laut dem Verzeichnis schmiedet Jeziba dir eine Brustplatte, wenn du ihm einen chromatischen Knochenpanzer, glänzende chromatische Schuppen, Blut von Helden und ausgefranste Monstrositätenstickerei bringst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Brustplatte aus chromatischen Schuppen.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5167] = {
+            ["chain"] = {
+                ["prev"] = 5164,
+            },
+            ["narrative"] = "Auch Beinplatten gegen den chromatischen Drachenschwarm stehen im Verzeichnis. Dafür braucht Jeziba einen chromatischen Knochenpanzer, glänzende chromatische Schuppen, Blut von Helden und Schattenhaut.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Beinplatten für den Kampf gegen Drachen.",
+            ["zone"] = "Westliche Pestländer",
         },
         [517] = {
             ["chain"] = {
@@ -3527,6 +3782,114 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Die Krone für Undercity.",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [5228] = {
+            ["chain"] = {
+                ["next"] = 5229,
+                ["prev"] = 5096,
+            },
+            ["narrative"] = "Die Kessel der Geißel verpesten das einstige Lordaeron mit Gift. Kel'Thuzads Macht verhindert, dass man sie einfach abschaltet, doch Schattenpriesterin Vandis hat einen Plan, ihren Inhalt gegen die Seuche selbst zu wenden. Hochexekutor Derrington schickt dich zu ihr.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Plan gegen die Seuchenkessel.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5229] = {
+            ["chain"] = {
+                ["next"] = 5230,
+                ["prev"] = 5228,
+            },
+            ["narrative"] = "Schattenpriesterin Vandis hält den Kessel auf dem Teufelssteinfeld für den leichtesten Einstieg. Besiege den Kessellord dort, nimm ihm den Kesselschlüssel ab und fülle eine leere Flasche mit einer Probe des Gifts. Daran will sie erforschen, wie sich ein Gegenmittel herstellen lässt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der erste Kessel, die erste Probe.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5230] = {
+            ["chain"] = {
+                ["next"] = 5231,
+                ["prev"] = 5229,
+            },
+            ["narrative"] = "Die Flasche ist mit Gift aus dem Kessel auf dem Teufelssteinfeld gefüllt. Schattenpriesterin Vandis wartet am Bollwerk darauf, die Mischung zu untersuchen und ihre Arbeit gegen die Gifte der Geißel fortzusetzen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Probe muss zum Bollwerk.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5231] = {
+            ["chain"] = {
+                ["next"] = 5232,
+                ["prev"] = 5230,
+            },
+            ["narrative"] = "Jeder Kessel braut eine andere Giftmischung, darum braucht Schattenpriesterin Vandis auch eine Probe von Dalsons Tränenfeld. Besiege den Kessellord dort, öffne den Kessel mit seinem Schlüssel und fülle eine leere Flasche.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der zweite Kessel wartet.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5232] = {
+            ["chain"] = {
+                ["next"] = 5233,
+                ["prev"] = 5231,
+            },
+            ["narrative"] = "In der Flasche ist nun Gift aus dem Kessel von Dalsons Tränenfeld. Schattenpriesterin Vandis will auch diese Mischung untersuchen, um ein Mittel gegen die Gifte der Geißel zu finden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die zweite Probe für Vandis.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5233] = {
+            ["chain"] = {
+                ["next"] = 5234,
+                ["prev"] = 5232,
+            },
+            ["narrative"] = "Je mehr Kessel offen sind, desto mehr Gelegenheiten gibt es, das Gegenmittel einzubringen. Als Nächstes nimmt sich Schattenpriesterin Vandis den Kessel auf dem trostlosen Feld nahe Andorhal vor. Besiege den Kessellord, hol seinen Schlüssel und nimm eine Probe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der dritte Kessel, nahe Andorhal.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5234] = {
+            ["chain"] = {
+                ["next"] = 5235,
+                ["prev"] = 5233,
+            },
+            ["narrative"] = "Die Probe aus dem Kessel auf dem trostlosen Feld ist abgefüllt. Schattenpriesterin Vandis braucht sie für ihre weiteren Untersuchungen der Mischungen der Geißel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die dritte Probe für Vandis.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5235] = {
+            ["chain"] = {
+                ["next"] = 5236,
+                ["prev"] = 5234,
+            },
+            ["narrative"] = "Der letzte Kessel auf Gahrrons Trauerfeld wird von gefährlicheren Feinden bewacht, darunter Gespenster und Geister. Trotzdem will Schattenpriesterin Vandis auch diesen Kessel öffnen lassen und eine Probe seiner Mischung haben. Besiege den Kessellord und hol seinen Schlüssel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der letzte und gefährlichste Kessel.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5236] = {
+            ["chain"] = {
+                ["prev"] = 5235,
+            },
+            ["narrative"] = "Auch die Probe vom letzten Kessel ist gesichert. Mit ihr hat Schattenpriesterin Vandis die Gifte aller vier Höfe beisammen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die letzte Probe zum Bollwerk.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5237] = {
+            ["chain"] = {
+                ["prev"] = 5236,
+            },
+            ["narrative"] = "Alle vier Kessel sind geöffnet, und Hochexekutor Derrington will deinen Einsatz gegen die Seuche würdigen. Für deine Mühe hat er eine Belohnung für dich bereit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Lohn für die Arbeit an den Kesseln.",
+            ["zone"] = "Westliche Pestländer",
         },
         [524] = {
             ["chain"] = {
@@ -3592,6 +3955,23 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Spuren eines verschleppten Gefangenen.",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
+        [5341] = {
+            ["narrative"] = "Alexi Barov sagt, das Vermögen seiner Familie liege in der Scholomance verborgen. Außer ihm lebt nur noch sein Bruder Weldon, den er einen Feigling nennt, und der ist bereits hinter den Besitzurkunden her. Hol die Urkunden für Caer Darrow, Brill, Tarrens Mühle und Southshore vor ihm, dann winkt eine großzügige Belohnung.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Vier Urkunden, zwei Erben.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5342] = {
+            ["chain"] = {
+                ["prev"] = 5341,
+            },
+            ["narrative"] = "Solange sein Bruder Weldon lebt, könnte es Streit um das Familienvermögen geben, und das will Alexi Barov nicht hinnehmen. Er verlangt, dass du Weldon im Chillwind-Lager tötest, mitten im Gebiet der Allianz, und ihm Weldons Kopf bringst. Weldon dürfte gut bewacht sein.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bruder zu viel.",
+            ["zone"] = "Westliche Pestländer",
+        },
         [5361] = {
             ["narrative"] = "Seit etwa einem Jahr hat Klippenbehüter Longhorn seinem Bruder Nataka Longhorn nicht mehr geschrieben, und inzwischen verhalten sich die Zentauren auffällig. Nataka ist am Geistwandlerposten in Desolace stationiert und soll davon erfahren. Bring ihm den Bericht seines Bruders.",
             ["review"] = "checked",
@@ -3626,6 +4006,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Die Mine soll kein Eisen mehr liefern.",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [5405] = {
+            ["narrative"] = "Wer für die Argentumdämmerung kämpft, trägt ihre Anstecknadel. Argentumoffizier Garush erklärt dir, dass du damit Geißelsteine von erschlagenen Untoten sammeln kannst, die die Dämmerung gegen Ehrenmarken eintauscht. Mit ihnen kommst du an die Belohnungen ihrer Rüstmeister.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Anstecknadel für den Kampf gegen die Geißel.",
+            ["zone"] = "Westliche Pestländer",
         },
         [541] = {
             ["chain"] = {
@@ -3678,6 +4065,39 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Sammler, der auf Wache festsitzt.",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
+        [5461] = {
+            ["chain"] = {
+                ["next"] = 5462,
+                ["prev"] = 5384,
+            },
+            ["narrative"] = "Um den Lich Ras Frostraunen wieder sterblich zu machen, braucht Magistrat Marduke einen Gegenstand aus seinem früheren Leben. Viele Untote vernichten solche Erinnerungen, doch vielleicht hat in seinem alten Zuhause in den Ruinen von Stromgarde im Arathihochland etwas überdauert.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Andenken aus Stromgarde.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5462] = {
+            ["chain"] = {
+                ["next"] = 5463,
+                ["prev"] = 5461,
+            },
+            ["narrative"] = "Das Andenken muss an dem Ort eingestimmt werden, an dem Ras sein Leben dem Lichkönig übergab. Das soll in Stratholme geschehen sein. Magistrat Marduke schickt dich zur Hoffnung des Lichts in den Östlichen Pestländern, wo Leonid Barthalomew der Geachtete den genauen Ort kennen könnte.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Wo gab Ras Frostraunen sein Leben hin?",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5465] = {
+            ["chain"] = {
+                ["next"] = 5466,
+                ["prev"] = 5464,
+            },
+            ["narrative"] = "Das Andenken ist nun seelengebunden. Leonid Barthalomew der Geachtete schickt dich damit zurück nach Caer Darrow, wo Magistrat Marduke dir erklären will, wie du es gegen den Lich einsetzt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zurück nach Caer Darrow.",
+            ["zone"] = "Westliche Pestländer",
+        },
         [547] = {
             ["narrative"] = "Todeswache Humbert sollte Dun Garok im Auftrag von Hochexekutorin Darthalia aus der Ferne beobachten. Während er Feuerholz sammelte, stahlen Späher der Zwerge seine Ausrüstung, darunter Humberts Schwert. Unter den vielen Zwergen ist der Dieb schwer zu finden, und Todeswache Humbert fürchtet, was die Hochexekutorin tun wird, wenn sie davon erfährt.",
             ["review"] = "checked",
@@ -3708,6 +4128,27 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin wittert ein Geschäft mit Knochen.",
             ["zone"] = "Desolace",
+        },
+        [5511] = {
+            ["chain"] = {
+                ["prev"] = 5804,
+            },
+            ["narrative"] = "Der Schlüssel zur Scholomance ist fertig, und Hochexekutor Derrington überreicht ihn dir. Er vertraut darauf, dass er das Tor öffnet, doch ausprobieren musst du es selbst. Dahinter warten die Feinde, die sich dort verschanzt haben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der fertige Schlüssel zur Scholomance.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5514] = {
+            ["chain"] = {
+                ["next"] = 5802,
+                ["prev"] = 964,
+            },
+            ["narrative"] = "Für die Gussform des Schlüssels braucht Apotheker Dithers das Können von Krinkle Goodsteel in Gadgetzan, und der Goblin arbeitet nicht umsonst. Bring ihm die aufbereiteten Skelettfragmente und genug Gold, um seinen Preis zu bezahlen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein teurer Schmied in Gadgetzan.",
+            ["zone"] = "Westliche Pestländer",
         },
         [552] = {
             ["chain"] = {
@@ -3909,6 +4350,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Schlüssel, geschmiedet in Lava.",
             ["zone"] = "Tanaris",
         },
+        [5804] = {
+            ["chain"] = {
+                ["prev"] = 5802,
+            },
+            ["narrative"] = "Für den Schlüssel fehlt nur noch das Siegel der Macht. Apotheker Dithers weiß, wo es zu finden ist: Araj der Beschwörer, der Lich in den Ruinen von Andorhal, trägt Arajs Skarabäus bei sich.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das letzte Teil des Schlüssels trägt ein Lich.",
+            ["zone"] = "Westliche Pestländer",
+        },
         [581] = {
             ["chain"] = {
                 ["next"] = 582,
@@ -3980,6 +4431,27 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Gan'zulah verlangt Rache an den Skullsplitter.",
             ["zone"] = "Schlingendorntal",
         },
+        [5861] = {
+            ["chain"] = {
+                ["next"] = 5862,
+                ["prev"] = 5848,
+            },
+            ["narrative"] = "Tirion Fordring möchte, dass sein Geschenk seinen Sohn Taelan erreicht, doch dessen Kreuzritter würden jeden Fremden angreifen. Myranda die Vettel bei Uthers Grabmal in den Westlichen Pestländern kann dir mit einer Verkleidung helfen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Verkleidung für Hearthglen.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5862] = {
+            ["chain"] = {
+                ["prev"] = 5861,
+            },
+            ["narrative"] = "Myranda die Vettel kann dich mit einer scharlachroten Illusion tarnen, damit du nach Hearthglen gelangst und Tirions Geschenk übergeben kannst. Ihr Zauber hält nur kurz und erlischt, wenn du die Gegend verlässt. Hochlord Taelan Fordring hält sich vermutlich in der Burg Mardenholde auf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Verkleidet nach Hearthglen.",
+            ["zone"] = "Westliche Pestländer",
+        },
         [5863] = {
             ["narrative"] = "Andi Lynn sieht mit Sorge, wie sich die Oger der Dünenbrecher in Tanaris breitmachen; ihre Trupps ziehen schon durch die Ruinen. Sie will verhindern, dass dort eine größere Streitmacht zusammenkommt. Schlag im Truppenlager der Dünenbrecher zu und erledige auch Gor'marok den Verheerer.",
             ["review"] = "checked",
@@ -4025,6 +4497,20 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Kristallsplitter, um ein Artefakt zu bändigen.",
             ["zone"] = "Schlingendorntal",
         },
+        [5901] = {
+            ["narrative"] = "Mickey Levine will den Scharlachroten Kreuzzug dort treffen, wo es wehtut: an seinem Sägewerk, ohne dessen Holz der Kreuzzug seine Stadt kaum verteidigen oder wieder aufbauen kann. Dafür braucht er Termiten. Füll einen leeren Termitenkrug an den Termitenhügeln im Pestwald in den Östlichen Pestländern.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Termiten aus dem Pestwald.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [5902] = {
+            ["narrative"] = "Jetzt hat Mickey Levine Termiten genug. Bring das verstärkte Fass zum Sägewerk von Northridge südlich von Hearthglen und stell es in der Mitte des Sägewerks an eine erhöhte Stelle, etwa auf eine Kiste. Sobald das Fass offen ist, erledigen die Termiten den Rest.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Fass voller Termiten für das Sägewerk.",
+            ["zone"] = "Westliche Pestländer",
+        },
         [591] = {
             ["chain"] = {
                 ["prev"] = 589,
@@ -4068,6 +4554,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Unruhige Kodos vor Mannorocs Koven.",
             ["zone"] = "Desolace",
+        },
+        [5944] = {
+            ["chain"] = {
+                ["prev"] = 5862,
+            },
+            ["narrative"] = "Hochlord Taelan Fordring dient einem Kreuzzug, an den er nicht mehr glaubt, und jahrzehntelang gaben ihm nur die Erinnerungen an seinen Vater Halt. Nun will er nicht länger nur träumen: Er bittet dich, ihn aus Hearthglen hinaus zu seinem Vater zu geleiten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Taelan will zu seinem Vater.",
+            ["zone"] = "Westliche Pestländer",
         },
         [595] = {
             ["chain"] = {
@@ -4127,6 +4623,37 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Kristalle, die der Venture Company nicht gehören sollen.",
             ["zone"] = "Schlingendorntal",
+        },
+        [6004] = {
+            ["chain"] = {
+                ["next"] = 6023,
+            },
+            ["narrative"] = "Kirsta Deepshadow soll als Späherin die Verteidigung von Hearthglen auskundschaften und ihr Schaden zufügen, doch sie ist verwundet und muss sich ausruhen. Schwäche den Scharlachroten Kreuzzug in seinem Lager südlich von ihr, dann traut sie dir vielleicht auch ihre eigentliche Aufgabe zu.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine verwundete Späherin braucht Hilfe.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [6023] = {
+            ["chain"] = {
+                ["next"] = 6025,
+                ["prev"] = 6004,
+            },
+            ["narrative"] = "Kirsta Deepshadow will die äußeren Stellungen des Kreuzzugs schwächen, bevor sie sich Hearthglen vornimmt. Jägerin Radley und Chevalier Durgen halten diese Verteidigung zusammen. Weil sie sich selbst noch erholen muss, sollst du die beiden besiegen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zwei Anführer vor Hearthglen.",
+            ["zone"] = "Westliche Pestländer",
+        },
+        [6025] = {
+            ["chain"] = {
+                ["prev"] = 6023,
+            },
+            ["narrative"] = "Eines fehlt Kirsta Deepshadow noch: Sie muss wissen, wie viele Truppen der Scharlachrote Kreuzzug in Hearthglen hat. Geh in die Stadt, such dir einen hohen Aussichtspunkt und schätze die Stärke des Kreuzzugs. Helfen kann sie dir dort nicht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Blick auf Hearthglen von oben.",
+            ["zone"] = "Westliche Pestländer",
         },
         [6027] = {
             ["chain"] = {
@@ -4490,6 +5017,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schwert, das einst Trolle erschlug.",
             ["zone"] = "Arathihochland",
+        },
+        [6390] = {
+            ["chain"] = {
+                ["prev"] = 5902,
+            },
+            ["narrative"] = "Das Termitenfass steht im Sägewerk von Northridge. Mickey Levine ist dort aufgewachsen, doch heute beherrscht es der Scharlachrote Kreuzzug. Such im Sägewerk eine Brechstange, öffne das Fass und lass die Termiten frei, aber verschwinde rechtzeitig. Danach bringst du das Fass zurück ans Bollwerk.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Termiten für den Kreuzzug.",
+            ["zone"] = "Westliche Pestländer",
         },
         [6393] = {
             ["narrative"] = "Im Auftrag der Herren des Wassers führt Tsunaman Krieg gegen die Feuerelementare im verbrannten Tal. Bring ihm die Pyrophore, die sie zurücklassen. Das bringt ihm die Gunst seiner Herren und dir eine Belohnung.",
@@ -5802,6 +6339,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Stacheleber geben ihre Lager nicht auf.",
             ["zone"] = "Durotar",
         },
+        [838] = {
+            ["chain"] = {
+                ["next"] = 964,
+                ["prev"] = 5098,
+            },
+            ["narrative"] = "Die Geißel betreibt in der Scholomance ihre Forschung und mehrt dort ihre Macht, doch das Tor öffnet sich nur mit dem richtigen Schlüssel. Hochexekutor Derrington schickt dich zu Apotheker Dithers, der den Ort kennt und eine Idee hat, wie man an einen Schlüssel kommt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Schlüssel für die Scholomance.",
+            ["zone"] = "Westliche Pestländer",
+        },
         [840] = {
             ["chain"] = {
                 ["next"] = 842,
@@ -6626,6 +7174,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Kleider machen Seebären.",
             ["zone"] = "Schlingendorntal",
+        },
+        [964] = {
+            ["chain"] = {
+                ["next"] = 5514,
+                ["prev"] = 838,
+            },
+            ["narrative"] = "Ein Schlüssel zur Scholomance braucht Knochen, starkes Metall und ein Siegel der Macht. Apotheker Dithers fängt mit den Knochen an: Die Skelette in Andorhal sollen ihm Skelettfragmente liefern.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Knochen aus Andorhal für einen Schlüssel.",
+            ["zone"] = "Westliche Pestländer",
         },
         [974] = {
             ["chain"] = {
