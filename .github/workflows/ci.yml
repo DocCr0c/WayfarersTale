@@ -31,6 +31,6 @@ jobs:
         env:
           TITLE: ${{ github.event.pull_request.title }}
         run: |
-          echo "$TITLE" | grep -Eiq '^\[(feature|fix|story|data|locale|chore)\] ' \
+          echo "$TITLE" | grep -Eiq '^\[(feature|fix|story|data|locale|chore)\]:? ' \
             || { echo "PR title must start with [feature], [fix], [story], [data], [locale] or [chore]"; exit 1; }
           [ ${#TITLE} -le 60 ] || { echo "PR title is longer than 60 characters"; exit 1; }
