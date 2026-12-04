@@ -114,10 +114,18 @@ function Import.Collect(root, areas)
         end
     end
 
-    -- QuestieDB often records a link on one side only; complete previous from next.
+    -- QuestieDB often records a link on one side only; complete previous from next. When several quests lead to
+    -- the same one (race-specific starts), the previous quest is ambiguous and stays empty.
+    local leading = {}
     for questID, entry in pairs(result.quests) do
-        local follower = entry.next and result.quests[entry.next]
-        if follower and not follower.prev then follower.prev = questID end
+        if entry.next then
+            leading[entry.next] = leading[entry.next] or {}
+            table.insert(leading[entry.next], questID)
+        end
+    end
+    for nextID, from in pairs(leading) do
+        local follower = result.quests[nextID]
+        if follower and not follower.prev and #from == 1 then follower.prev = from[1] end
     end
 
     local english = { quest = quests, npc = npcs, item = items, object = objects }

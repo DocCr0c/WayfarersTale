@@ -29,6 +29,9 @@ local function fakeQuestieDB()
             .. '363,nil,nil,nil,nil,788},',
         '[788] = {"Cutting Teeth",{{3143}},{{3143}},1,2,0,nil,{"x"},nil,{{{3098}}},nil,nil,nil,nil,nil,nil,363},',
         '[11] = {"Elsewhere",{{1}},{{1}},1,1,0,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,12},',
+        '[20] = {"Orc start",nil,nil,1,1,0,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,363,nil,nil,nil,nil,22},',
+        '[21] = {"Troll start",nil,nil,1,1,0,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,363,nil,nil,nil,nil,22},',
+        '[22] = {"Shared follow-up",nil,nil,1,1,0,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,363},',
     }, "\n")))
     write(q .. "foreverNpcDB.lua", db("npcData",
         "[10176] = {'Kaltunk'},\n[3143] = {'Gornek'},\n[3098] = {'Mottled Boar'},\n[1] = {'Other'},"))
@@ -61,6 +64,12 @@ describe("QuestieDB import", function()
             npcs = {}, items = {}, objects = {} }, data.quests[4641])
         assert.equals(4641, data.quests[788].prev) -- completed from 4641's next
         assert.same({ 3098 }, data.quests[788].npcs)
+    end)
+
+    it("leaves the previous quest empty when several quests lead to the same one", function()
+        assert.equals(22, data.quests[20].next)
+        assert.equals(22, data.quests[21].next)
+        assert.is_nil(data.quests[22].prev)
     end)
 
     it("takes names per language, client traces winning", function()
