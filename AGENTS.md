@@ -1,0 +1,41 @@
+# AGENTS.md – Wayfarer's Tale
+
+Lua 5.1 addon for WoW: Forever (Interface 16001, retail-style API: `C_QuestLog`, `QuestMapFrame`).
+Read CONTRIBUTING.md first; its rules apply to agents too.
+
+## Commands
+
+```bash
+luacheck .   # lint (config: .luacheckrc)
+busted       # tests in spec/, WoW stand-ins in spec/helpers/wow.lua
+```
+
+Both must pass before a pull request. Commit and PR titles use the prefixes from CONTRIBUTING.md,
+at most 60 characters.
+
+## Structure
+
+```
+WayfarersTale/WayfarersTale.toc  load order (tests load files from here too)
+WayfarersTale/Init.lua           namespace, event bus (CallbackHandler), helpers, public WayfarersTale global
+WayfarersTale/Locale.lua         interface texts, German first, silent fallback to German
+WayfarersTale/QuestAPI.lua       guarded read access to the quest log
+WayfarersTale/Data.lua           story data packs per language, loaded on demand
+WayfarersTale/History.lua        per-character history
+WayfarersTale/Focus.lua          focus resolver and source priorities
+WayfarersTale/Adapters.lua       optional integrations (RestedXP, Questie, ...)
+WayfarersTale/SelfTest.lua       /wt selftest
+WayfarersTale/Core.lua           start-up, game events, /wt
+WayfarersTale/Libs/              embedded third-party libraries, do not edit
+spec/                            busted specs
+```
+
+## Rules
+
+- The addon must work fully without RestedXP and without Questie.
+- Everything foreign goes through an adapter; adapters register a focus source and may fire bus events.
+  A failing adapter must never break the core (wrap foreign calls in `ns.Call`).
+- Only `WayfarersTale` and the saved variable `WayfarersTaleCharDB` are globals.
+- Never copy RestedXP code or data (CC BY-NC-SA). Questie data only at build time, origin noted.
+- Every new behaviour gets a spec. Mark anything not tested in the real client as "not tested in game".
+- Keep code small: no layer or option without a second real user.

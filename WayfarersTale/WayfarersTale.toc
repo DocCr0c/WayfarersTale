@@ -1,0 +1,23 @@
+## Interface: 16001
+## Title: Wayfarer's Tale
+## Notes: Short, spoiler-free stories for your quests. Works on its own; RestedXP and Questie are optional.
+## Notes-deDE: Kurze, spoilerfreie Geschichten zu deinen Quests. Läuft allein; RestedXP und Questie sind optional.
+## Author: DocCr0c
+## Version: 0.1.0
+## X-License: GPL-3.0-or-later
+## OptionalDeps: RXPGuides, Questie, Polestar, ForeverCore
+## SavedVariablesPerCharacter: WayfarersTaleCharDB
+## Category: Quests
+## Category-deDE: Quests
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Init.lua
+Locale.lua
+QuestAPI.lua
+Data.lua
+History.lua
+Focus.lua
+Adapters.lua
+SelfTest.lua
+Core.lua
