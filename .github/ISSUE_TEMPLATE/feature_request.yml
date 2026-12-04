@@ -1,0 +1,15 @@
+name: Feature request
+description: An idea for the addon.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should the addon do, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: integration
+    attributes:
+      label: Does it depend on RestedXP or Questie?
+      description: The addon must keep working without them.

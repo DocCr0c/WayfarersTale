@@ -1,0 +1,131 @@
+-- Start-up, game events and the /wt command.
+local _, ns = ...
+local E = ns.Events
+local frame = CreateFrame("Frame")
+local hooked = {}
+local onTaxi = false
+
+local function refresh() ns.Focus:QueueRefresh() end
+
+-- Hooks are idempotent: quest log frames may appear after a load-on-demand addon.
+local function installHooks()
+    if not hooked.selected and C_QuestLog and type(C_QuestLog.SetSelectedQuest) == "function" then
+        hooksecurefunc(C_QuestLog, "SetSelectedQuest", refresh)
+        hooked.selected = true
+    end
+    if not hooked.legacy and type(SelectQuestLogEntry) == "function" then
+        hooksecurefunc("SelectQuestLogEntry", refresh)
+        hooked.legacy = true
+    end
+    for _, name in ipairs({ "QuestMapFrame", "QuestLogFrame" }) do
+        local target = _G[name]
+        if not hooked[name] and type(target) == "table" and type(target.HookScript) == "function" then
+            target:HookScript("OnShow", refresh)
+            target:HookScript("OnHide", refresh)
+            hooked[name] = true
+        end
+    end
+end
+
+local function initialise()
+    WayfarersTaleCharDB = type(WayfarersTaleCharDB) == "table" and WayfarersTaleCharDB or {}
+    local db = WayfarersTaleCharDB
+    db.history = type(db.history) == "table" and db.history or {}
+    ns.History:Attach(db.history)
+    ns.ready = true
+    ns.Focus:RegisterBuiltInSources()
+    installHooks()
+    ns.Adapters:TryEnable()
+    ns.Focus:Refresh()
+end
+
+-- QUEST_ACCEPTED passes (questID) on the modern Forever client; older clients passed (index, questID).
+local function acceptedID(a, b)
+    return ns.ValidID(b) or ns.ValidID(a)
+end
+
+local handlers = {
+    PLAYER_LOGIN = initialise,
+    ADDON_LOADED = function()
+        installHooks()
+        ns.Adapters:TryEnable()
+    end,
+    QUEST_ACCEPTED = function(a, b)
+        local questID = acceptedID(a, b)
+        if not questID then return end
+        ns.History:Record(questID, "active", { title = ns.Quest.Title(questID), zone = ns.Quest.Zone() })
+        ns.Fire(E.QUEST_ACCEPTED, questID)
+        refresh()
+    end,
+    QUEST_TURNED_IN = function(questID)
+        questID = ns.ValidID(questID)
+        if not questID then return end
+        local entry = ns.History:Record(questID, "done")
+        entry.title = entry.title or ns.Quest.Title(questID)
+        ns.Fire(E.QUEST_TURNED_IN, questID)
+        refresh()
+    end,
+    PLAYER_CONTROL_LOST = function()
+        -- The taxi flag is set shortly after control is lost.
+        C_Timer.After(0.5, function()
+            if not onTaxi and ns.Call(UnitOnTaxi, "player") then
+                onTaxi = true
+                ns.Fire(E.TAXI_STARTED)
+            end
+        end)
+    end,
+    PLAYER_CONTROL_GAINED = function()
+        if onTaxi then
+            onTaxi = false
+            ns.Fire(E.TAXI_ENDED)
+        end
+    end,
+}
+for _, event in ipairs({ "PLAYER_ENTERING_WORLD", "QUEST_LOG_UPDATE", "QUEST_REMOVED",
+    "QUEST_WATCH_LIST_CHANGED", "SUPER_TRACKING_CHANGED" }) do
+    handlers[event] = refresh
+end
+
+frame:SetScript("OnEvent", function(_, event, ...)
+    if event ~= "PLAYER_LOGIN" and not ns.ready then return end
+    handlers[event](...)
+end)
+for event in pairs(handlers) do frame:RegisterEvent(event) end
+
+local function status()
+    local focus = ns.Focus
+    if focus.questID then
+        ns.Print(ns.L("FOCUS"), ns.Quest.Title(focus.questID), ns.L("SOURCE_" .. focus.source))
+        local _, locale = ns.Data:GetNarrative(focus.questID)
+        ns.Print(locale and ns.L("STORY_FOUND"):format(locale) or ns.L("STORY_MISSING"))
+    else
+        ns.Print(ns.L("FOCUS_NONE"))
+    end
+    local parts = {}
+    for _, adapter in ipairs(ns.Adapters:Status()) do
+        parts[#parts + 1] = adapter.name .. " " .. ns.L("ADAPTER_" .. adapter.state)
+    end
+    ns.Print(ns.L("ADAPTERS"), #parts > 0 and table.concat(parts, ", ") or ns.L("ADAPTERS_NONE"))
+end
+
+local function history()
+    local recent = ns.History:Recent(nil, 5)
+    if #recent == 0 then return ns.Print(ns.L("HISTORY_EMPTY")) end
+    for _, entry in ipairs(recent) do
+        ns.Print(ns.L("HISTORY_ENTRY"), entry.title or ns.Quest.Title(entry.id), ns.L("STATE_" .. entry.state))
+    end
+end
+
+local commands = {
+    [""] = status, status = status,
+    selftest = function() ns.SelfTest:Print() end,
+    verlauf = history, history = history,
+}
+
+SLASH_WAYFARERSTALE1 = "/wt"
+SLASH_WAYFARERSTALE2 = "/wayfarer"
+SlashCmdList.WAYFARERSTALE = function(input)
+    if not ns.ready then return end
+    local command = commands[strtrim(input or ""):lower()]
+    if command then command() else ns.Print(ns.L("HELP")) end
+end

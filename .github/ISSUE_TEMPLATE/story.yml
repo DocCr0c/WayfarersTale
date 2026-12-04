@@ -1,0 +1,27 @@
+name: Story text
+description: A story is missing, wrong, spoils later steps or reads badly.
+body:
+  - type: input
+    id: quest
+    attributes:
+      label: Quest ID and Forever quest title
+      placeholder: "1234 – Quest title"
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options: [German, English, Spanish, other]
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, and what would be better?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (if you suggest a change)
