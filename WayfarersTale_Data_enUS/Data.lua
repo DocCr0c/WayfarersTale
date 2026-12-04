@@ -43,12 +43,17 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:11835"] = "Gorishi Queen Brain",
         ["item:11837"] = "Gorishi Scent Gland",
         ["item:12283"] = "Broodling Essence",
+        ["item:12334"] = "Frostmaul Shards",
         ["item:12360"] = "Arcanite Bar",
         ["item:12361"] = "Blue Sapphire",
+        ["item:12366"] = "Thick Yeti Fur",
         ["item:12402"] = "Ancient Egg",
+        ["item:12731"] = "Pristine Hide of the Beast",
         ["item:12738"] = "Dalson Outhouse Key",
         ["item:12739"] = "Dalson Cabinet Key",
         ["item:12800"] = "Azerothian Diamond",
+        ["item:12812"] = "Unfired Plate Gauntlets",
+        ["item:12829"] = "Winterfall Crate",
         ["item:12900"] = "Annals of Darrowshire",
         ["item:13194"] = "Felstone Field Cauldron Key",
         ["item:13542"] = "Demon Box",
@@ -148,36 +153,50 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10182"] = "Rexxar",
         ["npc:10267"] = "Tinkee Steamboil",
         ["npc:10302"] = "Krakle",
+        ["npc:10303"] = "Storm Shadowhoof",
+        ["npc:10305"] = "Umi Rumplesnicker",
         ["npc:10306"] = "Trull Failbane",
+        ["npc:10307"] = "Witch Doctor Mau'ari",
         ["npc:10321"] = "Emberstrife",
         ["npc:10377"] = "Elu",
         ["npc:10427"] = "Pao'ka Swiftmountain",
         ["npc:10428"] = "Motega Firemane",
+        ["npc:10431"] = "Gregor Greystone",
         ["npc:10460"] = "Prospector Ironboot",
         ["npc:10468"] = "Felnok Steelspring",
         ["npc:10537"] = "Cliffwatcher Longhorn",
         ["npc:10539"] = "Hagar Lightninghoof",
+        ["npc:10637"] = "Malyfous Darkhammer",
         ["npc:10638"] = "Kanati Greycloud",
         ["npc:10645"] = "Thalia Amberhide",
         ["npc:10646"] = "Lakota Windsong",
         ["npc:10667"] = "Chromie",
         ["npc:1068"] = "Gorn",
+        ["npc:10737"] = "Shy-Rotam",
+        ["npc:10738"] = "High Chief Winterfall",
         ["npc:10739"] = "Mulgris Deepriver",
         ["npc:10778"] = "Janice Felstone",
         ["npc:10781"] = "Royal Overseer Bauhaus",
+        ["npc:10806"] = "Ursius",
+        ["npc:10807"] = "Brumeran",
         ["npc:10837"] = "High Executor Derrington",
         ["npc:10839"] = "Argent Officer Garush",
         ["npc:10879"] = "Harbinger Balthazad",
         ["npc:10880"] = "Warcaller Gorlach",
         ["npc:10881"] = "Bluff Runner Windstrider",
+        ["npc:10918"] = "Lorax",
+        ["npc:10920"] = "Kelek Skykeeper",
         ["npc:10921"] = "Taronn Redfeather",
         ["npc:10922"] = "Greta Mosshoof",
         ["npc:10929"] = "Haleh",
         ["npc:10941"] = "Wizlo Bearingshiner",
         ["npc:10976"] = "Jeziba",
+        ["npc:10977"] = "Quixxil",
+        ["npc:10978"] = "Legacki",
         ["npc:11019"] = "Jessir Moonbow",
         ["npc:11022"] = "Alexi Barov",
         ["npc:11036"] = "Leonid Barthalomew the Revered",
+        ["npc:11039"] = "Duke Nicholas Zverenhoff",
         ["npc:11055"] = "Shadow Priestess Vandis",
         ["npc:11057"] = "Apothecary Dithers",
         ["npc:11259"] = "Nataka Longhorn",
@@ -195,6 +214,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11624"] = "Taiga Wisemane",
         ["npc:11625"] = "Cork Gizelton",
         ["npc:11626"] = "Rigger Gizelton",
+        ["npc:11754"] = "Meggi Peppinrocker",
+        ["npc:11755"] = "Harlo Wigglesworth",
         ["npc:11758"] = "Andi Lynn",
         ["npc:11811"] = "Narain Soothfancy",
         ["npc:11820"] = "Locke Okarr",
@@ -436,6 +457,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:5641"] = "Takata Steelblade",
         ["npc:5760"] = "Lord Azrethoc",
         ["npc:5769"] = "Arch Druid Hamuul Runetotem",
+        ["npc:5770"] = "Nara Wildmane",
         ["npc:5771"] = "Jugkar Grim'rod",
         ["npc:5901"] = "Islen Waterseer",
         ["npc:5955"] = "Tooga",
@@ -539,6 +561,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:9999"] = "Ringo",
         ["object:138492"] = "Shards of Myzrael",
         ["object:149025"] = "Sentry Brazier",
+        ["object:176091"] = "Deadwood Cauldron",
         ["object:1761"] = "Hillsbrad Proclamation",
         ["object:176192"] = "Catalogue of the Wayward",
         ["object:1768"] = "Flame of Azel",
@@ -3043,6 +3066,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Blasted Lands",
         },
+        [3783] = {
+            ["chain"] = {
+                ["next"] = 977,
+            },
+            ["narrative"] = "Umi Rumplesnicker is secretly working on an invention: a mechanical yeti to surprise her friends. She wants to prove that she, too, can invent something extraordinary. To make her yeti look real, she needs ten pieces of Thick Yeti Fur from the yetis of Winterspring.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
         [379] = {
             ["chain"] = {
                 ["prev"] = 243,
@@ -3709,6 +3741,25 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Burning Steppes",
         },
+        [4809] = {
+            ["chain"] = {
+                ["next"] = 4810,
+                ["prev"] = 4808,
+            },
+            ["narrative"] = "Felnok Steelspring has almost everything that Tinkee Steamboil needs for her frozen dragon egg experiment. All that is missing are horns from the chillwind chimaeras, which gather the creatures' cold within them. Bring him eight uncracked horns, because cracked ones are useless.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [4810] = {
+            ["chain"] = {
+                ["prev"] = 4809,
+            },
+            ["narrative"] = "Felnok Steelspring has finished the components and packed them up. Take Felnok's Package to Tinkee Steamboil in the Burning Steppes so she can go on with her dragon egg experiments. And do not forget to tell her that she owes him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
         [4821] = {
             ["narrative"] = "Rumor has it that a strange egg lies in a serpent den in Thousand Needles, guarded by the serpents as if it were one of their own. So far no one has gotten close enough to examine it. Hagar Lightninghoof at Freewind Post wants to study it, and you are to find it.",
             ["review"] = "checked",
@@ -3724,6 +3775,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Thousand Needles",
+        },
+        [4842] = {
+            ["chain"] = {
+                ["prev"] = 980,
+            },
+            ["narrative"] = "Donova Snowden does not believe a volcano warms the springs, but something far more threatening. She sends you to the far south of Winterspring, to a gorge where the air turns thick and muggy and the sky grows dark. See the place with your own eyes, then report back to her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
         },
         [485] = {
             ["chain"] = {
@@ -3752,6 +3812,24 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Thousand Needles",
+        },
+        [4882] = {
+            ["chain"] = {
+                ["next"] = 4883,
+            },
+            ["narrative"] = "As the wildkin fell, a necklace of blue feathers slipped from its neck. It glows brightly and slowly fades, over and over, and you cannot tell what that means. Trull Failbane at Bloodvenom Post in Felwood knows a great deal about the wildkin. Ask him about it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [4883] = {
+            ["chain"] = {
+                ["prev"] = 4882,
+            },
+            ["narrative"] = "Trull Failbane knows the wildkin of Winterspring well, but by his own account he knows nothing of their magic. He sends you with the necklace to Nara Wildmane in Thunder Bluff. She is an expert in that field and should be able to examine the piece and identify it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
         },
         [4904] = {
             ["narrative"] = "Arnak Grimtotem wanted to marry Lakota Windsong. When she refused, he kidnapped her and killed her brother, who tried to stop him. Now she is trapped at Darkcloud Pinnacle and wants to get back to Thalia Amberhide at Freewind Post, who must be worried sick.",
@@ -3981,6 +4059,43 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Barrens",
         },
+        [5054] = {
+            ["chain"] = {
+                ["next"] = 5055,
+            },
+            ["narrative"] = "Storm Shadowhoof in Everlook sends you on a dangerous hunt. His first quarry is Ursius, a shardtooth bear so clever and agile that many hunters who pursued him became his prey instead. He roams the hills northwest of Everlook. Track him down before he realizes you are after him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [5055] = {
+            ["chain"] = {
+                ["next"] = 5056,
+                ["prev"] = 5054,
+            },
+            ["narrative"] = "Next, Storm Shadowhoof sets you against Brumeran, a chillwind chimaera. Her grace hides a deadly danger, and more than one who crossed her paid with their life. Find her in the snowy reaches of Winterspring and test yourself against her speed and cunning.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [5056] = {
+            ["chain"] = {
+                ["prev"] = 5055,
+            },
+            ["narrative"] = "Whoever defeats Shy-Rotam, matriarch of the frostsabers, earns great respect among hunters, says Storm Shadowhoof. To draw her out, you need Sacred Frostsaber Meat from her own kin in northern Winterspring. Place it at her stone, and her fury will bring her to you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [5057] = {
+            ["chain"] = {
+                ["prev"] = 5056,
+            },
+            ["narrative"] = "Your victories prove to Storm Shadowhoof that your reputation for determination and exceptional skill is well earned. He gives you his marker and sends you to his friend Melor Stonehoof in Thunder Bluff, who remembers your past deeds and will surely want to hear what you have achieved since.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
         [5058] = {
             ["narrative"] = "At Dalson's Tears lies Mrs. Dalson's diary. Her last entries tell of her husband Harold, who has turned, of a place where she locked him away, and of a cabinet holding their belongings. She mentions keys as well.",
             ["review"] = "checked",
@@ -4018,6 +4133,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Thousand Needles",
         },
+        [5063] = {
+            ["chain"] = {
+                ["prev"] = 5047,
+            },
+            ["narrative"] = "Malyfous Darkhammer in Everlook offers to have the Cap of the Scarlet Savant made for you, a fine piece for any spellcaster. For it he needs the Pristine Hide of the Beast, Frayed Abomination Stitching, Arcane Crystals and Enchanted Scarlet Thread. He also charges 50 gold for the work.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
         [5064] = {
             ["chain"] = {
                 ["prev"] = 4841,
@@ -4026,6 +4150,24 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Thousand Needles",
+        },
+        [5067] = {
+            ["chain"] = {
+                ["prev"] = 5047,
+            },
+            ["narrative"] = "No one has ever managed to craft the Leggings of Arcana. Even so, Malyfous Darkhammer believes it can be done under the right circumstances. Bring him the Pristine Hide of the Beast, Frayed Abomination Stitching, Arcanite Bars and Frostwhisper's Embalming Fluid, plus 50 gold, and he will make the attempt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [5068] = {
+            ["chain"] = {
+                ["prev"] = 5047,
+            },
+            ["narrative"] = "Only one Breastplate of Bloodthirst was ever made, for Garona. The craftsmen of Malyfous Darkhammer are confident they can make another if you supply what they need: the Pristine Hide of the Beast, Frayed Abomination Stitching, Arcanite Bars and Skins of Shadow. He also charges 50 gold for the work.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
         },
         [507] = {
             ["chain"] = {
@@ -4045,6 +4187,64 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Hillsbrad Foothills",
+        },
+        [5082] = {
+            ["chain"] = {
+                ["prev"] = 6603,
+            },
+            ["narrative"] = "The Winterfall furbolgs guard the hot springs more and more aggressively, and Donova Snowden can hardly continue her studies. She wants to find out where the water gets its strange properties. Thin out the Winterfall pathfinders, den watchers and totemics so that she can work in peace.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [5083] = {
+            ["chain"] = {
+                ["next"] = 5084,
+            },
+            ["narrative"] = "A Winterfall furbolg was carrying an empty flask. A trace of green liquid still clings to the bottom, and it almost seems to glow. You do not know what it means, but Donova Snowden knows the springs and the furbolgs there. Take her the Empty Firewater Flask.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [5084] = {
+            ["chain"] = {
+                ["next"] = 5085,
+                ["prev"] = 5083,
+            },
+            ["narrative"] = "The greenish liquid reminds Donova Snowden of the sludge in Felwood. She has also seen Winterfall runners passing through Timbermaw Hold. She suspects the Winterfall are dealing with the Deadwood, a corrupted tribe beyond Timbermaw Hold. Search the Deadwood camp in northern Felwood for evidence.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [5085] = {
+            ["chain"] = {
+                ["next"] = 5086,
+                ["prev"] = 5084,
+            },
+            ["narrative"] = "In the Deadwood Cauldron bubbles a greenish mass that looks suspiciously like the contents of the flask. It may be as corrupted as the furbolgs who brewed it. If the Winterfall consume the same thing, they could share the same fate. Take a sample and tell Donova Snowden what you have found.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [5086] = {
+            ["chain"] = {
+                ["next"] = 5087,
+                ["prev"] = 5085,
+            },
+            ["narrative"] = "Donova Snowden suspects the mixture contains toxins from corrupted creatures, but to test that she needs samples to compare. The toxic horrors of Felwood may be the source. Bring her three Toxic Horror Droplets so she can follow up on her hunch.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [5087] = {
+            ["chain"] = {
+                ["next"] = 5121,
+                ["prev"] = 5086,
+            },
+            ["narrative"] = "Donova Snowden has discovered that the spring water removes the substance's poison but keeps its temporary effect. That is why the Winterfall guard the springs so fiercely. Their runners carry the supplies on foot to Winterfall Village. Intercept them and take their shipment, the Winterfall Crate, to cut off the supply.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
         },
         [5088] = {
             ["chain"] = {
@@ -4108,6 +4308,48 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "the Western Plaguelands",
+        },
+        [5121] = {
+            ["chain"] = {
+                ["prev"] = 5087,
+            },
+            ["narrative"] = "Ever since the Winterfall began consuming the strange substance, they have been unusually aggressive, and Donova Snowden believes their leader is ordering it. Head east to Winterfall Village and stop High Chief Winterfall before things get worse. The harm already done to the tribe may be beyond repair.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [5123] = {
+            ["chain"] = {
+                ["prev"] = 5087,
+            },
+            ["narrative"] = "The log you found among the Winterfall is full of entries, but you cannot read the crude writing. Perhaps Donova Snowden can make sense of it and learn what the furbolgs are up to. Take her the Crudely Written Log.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [5124] = {
+            ["chain"] = {
+                ["prev"] = 5103,
+            },
+            ["narrative"] = "Malyfous Darkhammer wants the Unfired Plate Gauntlets you found so he can work out how they were made. In return, there will be something in it for you. Get him Enchanted Thorium Bars, Essences of Fire and Star Rubies; he will supply the plain thorium himself. Time is money, and he is short on both.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [5126] = {
+            ["narrative"] = "A satyr named Lorax paces back and forth, talking to himself. He seems willing to answer your questions. Hear what he has to say before you decide what to make of him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [5128] = {
+            ["chain"] = {
+                ["prev"] = 5123,
+            },
+            ["narrative"] = "The immediate Winterfall threat is over, but the log might still reveal why they make and drink the substance. Donova Snowden sends you with it to Kelek Skykeeper in southern Felwood, who knows the furbolgs and may be able to interpret the writing.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
         },
         [513] = {
             ["chain"] = {
@@ -4194,6 +4436,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Felwood",
         },
+        [5161] = {
+            ["chain"] = {
+                ["next"] = 5162,
+                ["prev"] = 5160,
+            },
+            ["narrative"] = "The blue dragonflight knows what Deathwing's brood is plotting under Nefarian. But Blackrock is well protected, and the blues can hardly intervene there themselves. Haleh offers to empower you so that you can act in their stead. The path is dangerous: think carefully about accepting her help, then speak with her again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
         [5162] = {
             ["chain"] = {
                 ["next"] = 5164,
@@ -4203,6 +4455,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "the Western Plaguelands",
+        },
+        [5163] = {
+            ["chain"] = {
+                ["prev"] = 977,
+            },
+            ["narrative"] = "Umi Rumplesnicker has finished her yeti, and now it is meant to give her friends a fright. Take the mechanical yeti and scare Legacki in Everlook, Sprinkle in Gadgetzan in Tanaris and Quixxil at Marshal's Refuge in Un'Goro Crater. Then bring it back and tell her how the three of them reacted.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
         },
         [5164] = {
             ["chain"] = {
@@ -5198,6 +5459,18 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Desolace",
         },
+        [6029] = {
+            ["narrative"] = "Gregor Greystone represents the Argent Dawn in Everlook, and his progress report has to reach the Bulwark. He needs someone dependable to carry it. Take the Everlook Report to Argent Officer Garush at the Bulwark in the Western Plaguelands. That way you get to know the officer, and he may have more work for you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [6030] = {
+            ["narrative"] = "Umbranse the Spiritspeaker, a reclusive medium in eastern Winterspring, gave the Argent Dawn a book: Studies in Spirit Speaking. To Gregor Greystone it is a heap of unreadable writing. Duke Nicholas Zverenhoff, one of the Dawn's most respected leaders and a brilliant linguist, may be able to decipher it. Take it to him at Light's Hope Chapel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
         [6031] = {
             ["narrative"] = "The Timbermaw distrust outsiders. That keeps them safe but hurts trade, and runecloth is scarce among them. Ever since a rare night elf visitor arrived wearing a runecloth cloak, they have wanted clothing like it. Meilosh asks you to bring Runecloth and promises a reward in return.",
             ["review"] = "checked",
@@ -5880,6 +6153,33 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Dustwallow Marsh",
+        },
+        [6603] = {
+            ["chain"] = {
+                ["next"] = 5082,
+            },
+            ["narrative"] = "Meggi Peppinrocker has heard of trouble in Winterspring, but she cannot tell you exactly what is going on. She does know someone who can: Donova Snowden, who stays by the hot springs. Go and find her there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [6605] = {
+            ["chain"] = {
+                ["next"] = 4505,
+            },
+            ["narrative"] = "Harlo Wigglesworth has just returned from Felwood, where he met a very odd character at Bloodvenom Post: Winna Hazzard. She had only one goal in mind, and she would rather explain it to you herself. She may need your help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [6606] = {
+            ["chain"] = {
+                ["next"] = 969,
+            },
+            ["narrative"] = "Harlo Wigglesworth has learned that even a small edge can tip things your way. An eccentric witch doctor made him a lucky charm for a price, and it was well worth the money. If you want one of your own, speak with Witch Doctor Mau'ari in Everlook.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
         },
         [662] = {
             ["chain"] = {
@@ -7087,6 +7387,12 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Felwood",
         },
+        [8471] = {
+            ["narrative"] = "You have found a Winterfall ritual totem. It is plainly made, yet it gives off an almost tangible sense of dread and despair. If many of the Winterfall carry these, it would explain their condition. One of the furbolgs in Timbermaw Hold may have a use for it, if they trust you enough to speak with you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
         [848] = {
             ["narrative"] = "The water of the oases changes everything it nourishes. Apothecary Helbrim wants spores from the mushrooms that grow there, as the apothecaries are studying the region's resources.",
             ["review"] = "checked",
@@ -7478,6 +7784,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Barrens",
         },
+        [8798] = {
+            ["chain"] = {
+                ["prev"] = 5163,
+            },
+            ["narrative"] = "Because you helped her teach her friends a lesson, Umi Rumplesnicker wants to show you how to build a mechanical yeti of your own. As an engineer, you can put her knowledge to use. You will have to gather the components yourself, though.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
         [880] = {
             ["chain"] = {
                 ["prev"] = 877,
@@ -7796,6 +8111,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Western Plaguelands",
         },
+        [969] = {
+            ["chain"] = {
+                ["next"] = 975,
+                ["prev"] = 6606,
+            },
+            ["narrative"] = "Witch Doctor Mau'ari can make you a lucky charm, but she needs Frostmaul Shards for it. The shards have powerful reflective properties. You will find them in the canyon in the south of Winterspring, and the Frostmaul giants there carry them as well. Bring her ten, and she will get to work.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
         [974] = {
             ["chain"] = {
                 ["next"] = 980,
@@ -7804,6 +8129,25 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Un'Goro Crater",
+        },
+        [975] = {
+            ["chain"] = {
+                ["prev"] = 969,
+            },
+            ["narrative"] = "Witch Doctor Mau'ari has the shards and is preparing your charm. While she works, she explains what it is good for: as long as you carry it, certain creatures will yield e'ko, very special objects. Bring them to her, and she will help you in return. Wait a moment until she is done.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
+        },
+        [977] = {
+            ["chain"] = {
+                ["next"] = 5163,
+                ["prev"] = 3783,
+            },
+            ["narrative"] = "With the fur, Umi Rumplesnicker can cover the moving parts of her yeti, but it still has no horns. Bring her two pristine yeti horns from the yetis of Winterspring. She will not take broken or badly damaged ones; they must be large, flawless specimens.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Winterspring",
         },
         [980] = {
             ["chain"] = {
