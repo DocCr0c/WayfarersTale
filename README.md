@@ -50,6 +50,31 @@ Hilfe ist willkommen, besonders bei **Geschichten** und beim **Testen im Spiel**
 Labels vergibt ein Bot automatisch nach Titel-Präfix und geänderten Dateien. Für die Entwicklung:
 [AGENTS.md](AGENTS.md) und [docs/ARCHITEKTUR.md](docs/ARCHITEKTUR.md).
 
+## Mitwirkende
+
+Danke an alle, die mithelfen! Gewürdigt wird jede Art von Beitrag, auch Geschichten (🖋 content),
+Übersetzungen (🌍 translation), Fehlermeldungen (🐛 bug) und Tests im Spiel (⚠️ test).
+Neue Einträge ergänzt der Bot [All Contributors](https://allcontributors.org/) nach einem Kommentar wie
+`@all-contributors please add @name for content, translation` in einem Issue oder Pull Request.
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/DocCr0c"><img src="https://avatars.githubusercontent.com/u/338448843?v=4?s=80" width="80px;" alt="DocCr0c"/><br /><sub><b>DocCr0c</b></sub></a><br /><a href="https://github.com/DocCr0c/WayfarersTale/commits?author=DocCr0c" title="Code">💻</a> <a href="#content-DocCr0c" title="Content">🖋</a> <a href="#ideas-DocCr0c" title="Ideas, Planning, & Feedback">🤔</a> <a href="#maintenance-DocCr0c" title="Maintenance">🚧</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+Jedes Release nennt außerdem automatisch die Autorinnen und Autoren der enthaltenen Pull Requests und alle, die zum ersten Mal beigetragen haben.
+
 ## Lizenz
 
 GPL-3.0-or-later, siehe [LICENSE](LICENSE). Fremde Bestandteile: [NOTICE.md](NOTICE.md).
