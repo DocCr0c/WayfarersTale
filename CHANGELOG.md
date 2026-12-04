@@ -2,6 +2,8 @@
 
 ## 0.1.0 – unreleased
 
+- Stories: 32 Felwood quests (Horde and both factions) in German and English.
+
 - Stories: 54 Western Plaguelands quests (Horde and both factions) in German and English.
 
 - Stories: 41 Un'Goro Crater quests (Horde and both factions) in German and English.

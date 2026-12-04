@@ -9,14 +9,21 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:11131"] = "Hive Wall Sample",
         ["item:11172"] = "Silvery Claws",
         ["item:11173"] = "Irontree Heart",
+        ["item:11174"] = "Lesser Nether Essence",
         ["item:11179"] = "Golden Flame",
         ["item:11242"] = "Evoroot",
         ["item:11243"] = "Videre Elixir",
         ["item:11315"] = "Bloodpetal Sprout",
         ["item:11318"] = "Atal'ai Haze",
         ["item:11476"] = "U'cha's Pelt",
+        ["item:11503"] = "Blood Amber",
         ["item:11504"] = "Piece of Threshadon Carcass",
         ["item:11510"] = "Lar'korwi's Head",
+        ["item:11512"] = "Patch of Tainted Skin",
+        ["item:11513"] = "Tainted Vitriol",
+        ["item:11514"] = "Fel Creep",
+        ["item:11515"] = "Corrupted Soul Shard",
+        ["item:11516"] = "Cenarion Plant Salve",
         ["item:11522"] = "Silver Totem of Aquementas",
         ["item:11829"] = "Un'Goro Ash",
         ["item:11835"] = "Gorishi Queen Brain",
@@ -30,6 +37,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:13194"] = "Felstone Field Cauldron Key",
         ["item:13542"] = "Demon Box",
         ["item:13546"] = "Bloodbelly Fish",
+        ["item:14047"] = "Runecloth",
         ["item:14610"] = "Araj's Scarab",
         ["item:14619"] = "Skeletal Fragments",
         ["item:14645"] = "Unfinished Skeleton Key",
@@ -113,6 +121,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10079"] = "Brave Moonhorn",
         ["npc:10182"] = "Rexxar",
         ["npc:10302"] = "Krakle",
+        ["npc:10306"] = "Trull Failbane",
         ["npc:10321"] = "Emberstrife",
         ["npc:10377"] = "Elu",
         ["npc:10427"] = "Pao'ka Swiftmountain",
@@ -133,9 +142,12 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10879"] = "Harbinger Balthazad",
         ["npc:10880"] = "Warcaller Gorlach",
         ["npc:10881"] = "Bluff Runner Windstrider",
+        ["npc:10921"] = "Taronn Redfeather",
+        ["npc:10922"] = "Greta Mosshoof",
         ["npc:10929"] = "Haleh",
         ["npc:10941"] = "Wizlo Bearingshiner",
         ["npc:10976"] = "Jeziba",
+        ["npc:11019"] = "Jessir Moonbow",
         ["npc:11022"] = "Alexi Barov",
         ["npc:11036"] = "Leonid Barthalomew the Revered",
         ["npc:11055"] = "Shadow Priestess Vandis",
@@ -144,6 +156,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11286"] = "Magistrate Marduke",
         ["npc:11317"] = "Jinar'Zillen",
         ["npc:11438"] = "Bibbly F'utzbuckle",
+        ["npc:11554"] = "Grazle",
+        ["npc:11556"] = "Salfa",
         ["npc:11596"] = "Smeed Scrabblescrew",
         ["npc:11610"] = "Kirsta Deepshadow",
         ["npc:11611"] = "Cavalier Durgen",
@@ -197,6 +211,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:14875"] = "Molthor",
         ["npc:15165"] = "Haughty Modiste",
         ["npc:15192"] = "Anachronos",
+        ["npc:15395"] = "Nafien",
         ["npc:15526"] = "Meridith the Mermaiden",
         ["npc:16012"] = "Mokvar",
         ["npc:16014"] = "Mux Manascrambler",
@@ -378,6 +393,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:5760"] = "Lord Azrethoc",
         ["npc:5769"] = "Arch Druid Hamuul Runetotem",
         ["npc:5771"] = "Jugkar Grim'rod",
+        ["npc:5901"] = "Islen Waterseer",
         ["npc:5955"] = "Tooga",
         ["npc:6015"] = "Torta",
         ["npc:6019"] = "Hornizz Brimbuzzle",
@@ -443,9 +459,15 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:9316"] = "Wenikee Boltbucket",
         ["npc:9317"] = "Rilli Greasygob",
         ["npc:9376"] = "Blazerunner",
+        ["npc:9518"] = "Rakaiah",
+        ["npc:9529"] = "Maybess Riverbreeze",
         ["npc:9618"] = "Karna Remtravel",
         ["npc:9619"] = "Torwa Pathfinder",
+        ["npc:9620"] = "Dreka'Sur",
         ["npc:9623"] = "A-Me 01",
+        ["npc:9860"] = "Salia",
+        ["npc:9861"] = "Moora",
+        ["npc:9996"] = "Winna Hazzard",
         ["npc:9997"] = "Spraggle Frock",
         ["npc:9998"] = "Shizzle",
         ["npc:9999"] = "Ringo",
@@ -2672,6 +2694,12 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Un'Goro Crater",
         },
+        [4102] = {
+            ["narrative"] = "Maybess Riverbreeze of the Emerald Circle knows how to heal the corrupted plants of Felwood, but she shares that knowledge only with people she trusts. Prove that you truly mean to help the Cenarion Circle: bring her Blood Amber, the sap of the Warpwood elementals in the caverns to the north. She wants to study the corruption in it and make salves against it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
         [4120] = {
             ["narrative"] = "Talo Thornhoof believes the corruption in Felwood has not only driven the bears and wolves there mad but made them stronger. He wants you to test their strength yourself and learn from the enemy. Hunt Angerclaw grizzlies and Felpaw ravagers.",
             ["review"] = "checked",
@@ -2875,6 +2903,24 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Tanaris",
         },
+        [4505] = {
+            ["chain"] = {
+                ["prev"] = 6605,
+            },
+            ["narrative"] = "Some call Winna Hazzard cruel, but she says she only wants the Horde to gain every advantage over the Alliance, by whatever means. She has her eye on the moonwell of the Jadefire satyrs at the Ruins of Constellas, south of Bloodvenom Post, once a night elf symbol of renewal and now corrupted. She needs a sample of its water, and it is meant for her kitten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
+        [4506] = {
+            ["chain"] = {
+                ["prev"] = 4505,
+            },
+            ["narrative"] = "Winna Hazzard tested the corrupted moonwell water on her kitten: just a little made it noticeably bigger and stronger, though she isn't sure why. Now she wants the animal taken to the well itself. Carry it there in its carrier, set it free and bring it back to her. Corrupted cats, she believes, could prove useful.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
         [4507] = {
             ["chain"] = {
                 ["prev"] = 4496,
@@ -2893,6 +2939,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Tanaris",
+        },
+        [4521] = {
+            ["chain"] = {
+                ["next"] = 4741,
+            },
+            ["narrative"] = "Trull Failbane has heard that the wildkin of Winterspring may guard night elf secrets. Getting there means driving back the owlbeasts first: the ragged ones south of the road and the raging ones in the heart of Winterspring. Thin their ranks and report back to him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
         },
         [4542] = {
             ["chain"] = {
@@ -2920,6 +2975,25 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Valley of Trials",
+        },
+        [4721] = {
+            ["chain"] = {
+                ["prev"] = 4741,
+            },
+            ["narrative"] = "Runners back from Winterspring report a string of small caves in the south, with more wildkin gathered around them. Trull Failbane suspects something valuable lies hidden there and wants the area cleared so it can be investigated. He warns you that these berserk owlbeasts are tougher than the last ones and seem driven mad by the very thing they guard.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
+        [4741] = {
+            ["chain"] = {
+                ["next"] = 4721,
+                ["prev"] = 4521,
+            },
+            ["narrative"] = "In northern Winterspring the wildkin are even more ferocious, and Trull Failbane wants to keep up the pressure on them. Hunt the moontouched owlbeasts there and take a closer look at their land while you're at it. The ground is dangerous, but he trusts you to handle it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
         },
         [4767] = {
             ["narrative"] = "The wind rider masters need more wyverns than can be trained. So Elu wants eggs brought in from Highperch. Be careful: the grown wyverns fiercely defend their nests.",
@@ -3365,6 +3439,50 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Western Plaguelands",
         },
+        [5155] = {
+            ["chain"] = {
+                ["next"] = 5157,
+            },
+            ["narrative"] = "Greta Mosshoof of the Emerald Circle will trust you only once you show that you stand against the Shadow Council. In Jaedenar, reached by a path to the west, the Council plots with the Legion. Go there and fight its cultists, adepts, guardians and hounds, and she will be ready to let you in on her investigation.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
+        [5156] = {
+            ["narrative"] = "During the last great war, infernals were summoned in Shatter Scar Vale, and their craters still mark the land. Taronn Redfeather hopes to find at least one pure water source in Felwood. He wants to know whether entropic elementals still roam the vale and whether the craters still hold corrupted water. Go and see, then report back to him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
+        [5157] = {
+            ["chain"] = {
+                ["next"] = 5158,
+                ["prev"] = 5155,
+            },
+            ["narrative"] = "Greta Mosshoof wants to scry into Shadow Hold, deep in Jaedenar, to learn who leads the Shadow Council. But protective braziers around the lair block her sight. To put them out she needs water from the moonwell at the heart of Jaedenar, so take the empty canteen she gives you and fill it there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
+        [5158] = {
+            ["chain"] = {
+                ["prev"] = 5157,
+            },
+            ["narrative"] = "The water from Jaedenar is corrupted and must be cleansed first. Greta Mosshoof is counting on an old friend: Islen Waterseer, a powerful shaman with a strong bond to the spirits of water. She lives at a small camp on the coast of the Barrens, south of Ratchet. Take her the water and ask for her help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
+        [5159] = {
+            ["chain"] = {
+                ["next"] = 5165,
+                ["prev"] = 5158,
+            },
+            ["narrative"] = "It was the water spirits, not Islen Waterseer herself, who cleansed the moonwell water, she says. Take it back to Greta Mosshoof in Felwood with her regards. She sends a warning along with it: no one should underestimate the Shadow Council.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
         [5162] = {
             ["chain"] = {
                 ["next"] = 5164,
@@ -3383,6 +3501,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "the Western Plaguelands",
+        },
+        [5165] = {
+            ["chain"] = {
+                ["prev"] = 5159,
+            },
+            ["narrative"] = "With the purified water you can douse the four braziers in Shadow Hold. Once their flames die, the Shadow Council's protections fall for a short time, and Greta Mosshoof can search the fortress for its leader. Only then will she consider attacking them directly.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
         },
         [5166] = {
             ["chain"] = {
@@ -3441,6 +3568,32 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Hillsbrad Foothills",
+        },
+        [5202] = {
+            ["narrative"] = "You found a blood-red key on a member of the Shadow Council, heavy yet fragile and made of something like bone. Somewhere in Jaedenar there must be a lock it fits. Search the area and find out what it opens.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
+        [5203] = {
+            ["chain"] = {
+                ["next"] = 5204,
+                ["prev"] = 5202,
+            },
+            ["narrative"] = "The Shadow Council has held Arko'narin captive in Shadow Hold. Before she escapes to tell her superiors what is happening here, she wants to recover her equipment and Lightforge, the sword of her friend Trey. Protect her on the way out. Afterward, Jessir Moonbow at the Emerald Sanctuary near the Ashenvale border needs to hear what became of her friends.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
+        [5204] = {
+            ["chain"] = {
+                ["next"] = 5385,
+                ["prev"] = 5203,
+            },
+            ["narrative"] = "Jessir Moonbow fears that Trey Lightforge's torture and death will haunt Arko'narin for a long time, however well she hides it. Return to Shadow Hold, slay the succubus Rakaiah, Trey's torturer, and recover his remains, so that Arko'narin can grieve in peace.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
         },
         [521] = {
             ["chain"] = {
@@ -3558,6 +3711,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Hillsbrad Foothills",
         },
+        [5242] = {
+            ["chain"] = {
+                ["prev"] = 5165,
+            },
+            ["narrative"] = "Greta Mosshoof now knows the head of the serpent: Shadow Lord Fel'dan, who makes pacts with the Legion at the bottom of Shadow Hold. There is no other way in, so the only option is a frontal assault. Kill him and his two succubi, Moora and Salia, and bring her his head.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
         [527] = {
             ["chain"] = {
                 ["next"] = 528,
@@ -3636,6 +3798,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Desolace",
+        },
+        [5385] = {
+            ["chain"] = {
+                ["prev"] = 5204,
+            },
+            ["narrative"] = "You carry the remains of Trey Lightforge, a Knight of the Silver Hand, in a sack. Take them to Jessir Moonbow on the Ashenvale border, so that his friends can give him the honor he deserves.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
         },
         [5386] = {
             ["narrative"] = "The smell of cooked fish has long been missing at Ghost Walker Post. Nataka Longhorn would love his favorite, the Bloodbelly Fish, but the centaurs leave him no time to travel to the trolls. The fisherman Jinar'Zillen in Shadowprey Village can get you some.",
@@ -4080,6 +4251,51 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Stonetalon Mountains",
         },
+        [5882] = {
+            ["chain"] = {
+                ["prev"] = 4102,
+            },
+            ["narrative"] = "With the Cenarion Beacon you can spot a Corrupted Soul Shard on the tainted beasts you slay. Maybess Riverbreeze turns the shards into an ingredient for Cenarion Plant Salve and trades you the finished salve for them. With it you can heal the sick plants of Felwood.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
+        [5883] = {
+            ["chain"] = {
+                ["prev"] = 4102,
+            },
+            ["narrative"] = "When you mine ore in Felwood, the Cenarion Beacon reveals Tainted Vitriol in the rock. Maybess Riverbreeze can purify it into an ingredient for Cenarion Plant Salve. A product of the corruption becomes a cure for the sick plants, and you get the salve in exchange.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
+        [5884] = {
+            ["chain"] = {
+                ["prev"] = 4102,
+            },
+            ["narrative"] = "While you gather herbs in Felwood, the Cenarion Beacon reveals traces of fel corruption: Fel Creep. Maybess Riverbreeze purifies it into an ingredient for Cenarion Plant Salve and gives you finished salve in return, to heal the sick plants.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
+        [5885] = {
+            ["chain"] = {
+                ["prev"] = 4102,
+            },
+            ["narrative"] = "When you skin animals in Felwood, the Cenarion Beacon reveals the odd Patch of Tainted Skin. Maybess Riverbreeze works it into an ingredient for Cenarion Plant Salve and gives you finished salve for it, to heal the sick plants.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
+        [5886] = {
+            ["chain"] = {
+                ["prev"] = 4102,
+            },
+            ["narrative"] = "This way needs no beacon: magical essence from disenchanted items is a very potent ingredient for Cenarion Plant Salve. Bring Maybess Riverbreeze a Lesser Nether Essence, and she gives you finished salve for it. A little of it goes a long way.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
         [589] = {
             ["chain"] = {
                 ["next"] = 591,
@@ -4240,6 +4456,12 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Desolace",
         },
+        [6031] = {
+            ["narrative"] = "The Timbermaw distrust outsiders. That keeps them safe but hurts trade, and runecloth is scarce among them. Ever since a rare night elf visitor arrived wearing a runecloth cloak, they have wanted clothing like it. Meilosh asks you to bring Runecloth and promises a reward in return.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
         [604] = {
             ["chain"] = {
                 ["next"] = 608,
@@ -4335,6 +4557,12 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Desolace",
+        },
+        [6162] = {
+            ["narrative"] = "Dreka'Sur's husband roamed Felwood for the honor of their clan, fighting the Shadow Council. Then he wrote that a druid had asked for his help against a befouled furbolg, Overlord Ror, and the two were never heard from again. She wants Ror's claw so that he pays for leaving her a widow. The creature is said to lurk in the south, near the Ashenvale border.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
         },
         [617] = {
             ["narrative"] = "Privateer Bloads knows of a profitable trade in akiris reeds, which the naga claim as their own. He has no idea what they are used for, only that his contact pays well for them. Gather him a decent supply.",
@@ -5801,6 +6029,42 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Barrens",
         },
+        [8460] = {
+            ["narrative"] = "The Timbermaw are the only furbolg tribe the corruption has spared. Because other races often attack furbolgs without asking whether they are friend or foe, they trust few outsiders. Grazle offers you a way to earn that trust: drive back the corrupted Deadwood to the west, their warriors, pathfinders and gardeners.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
+        [8461] = {
+            ["narrative"] = "Southwest of the entrance to Timbermaw Hold lies a Deadwood camp where the corruption is spreading. Nafien wants it stopped before it grows into a greater threat. The Deadwood are not hostile by nature; fel corruption has twisted their minds, and fighting his own kin pains him. He would rather not hear the details.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
+        [8462] = {
+            ["chain"] = {
+                ["prev"] = 8460,
+            },
+            ["narrative"] = "Grazle thinks you are ready to face a greater threat to his tribe. Follow the main road north to the entrance of Timbermaw Hold, where Nafien stands guard. He looks feral and unsavory but is not dangerous; he only seeks help against the forces threatening his home.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
+        [8464] = {
+            ["narrative"] = "The Winterfall of Winterspring have grown ever more hostile toward the Timbermaw, consumed by fear and hatred of anything they do not understand. Yet the Timbermaw would rather keep to themselves. Salfa asks you to curb the threat at their village far to the east by fighting their shamans, den watchers and ursa.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
+        [8465] = {
+            ["chain"] = {
+                ["prev"] = 8461,
+            },
+            ["narrative"] = "The corruption threatens Timbermaw Hold from two sides: the Deadwood to the south and the Winterfall of Winterspring to the east. Salfa stands guard at the far exit of the Hold and seeks help against the Winterfall. Cross Timbermaw Hold, but move quickly and avoid any fight: killing one of its furbolgs, even in self-defense, will cost you even more trust.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
         [847] = {
             ["chain"] = {
                 ["prev"] = 702,
@@ -5810,11 +6074,29 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Arathi Highlands",
         },
+        [8470] = {
+            ["narrative"] = "The Deadwood ritual totem radiates an almost palpable despair, a reflection of the corruption of those who carried it. Perhaps a furbolg in Timbermaw Hold can make use of it. But they will only talk to you once you have earned enough of their trust.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
         [848] = {
             ["narrative"] = "The water of the oases changes everything it nourishes. Apothecary Helbrim wants spores from the mushrooms that grow there, as the apothecaries are studying the region's resources.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "the Barrens",
+        },
+        [8481] = {
+            ["narrative"] = "The Timbermaw have found a way to draw out the demon that dominates the Winterfall. Gorn One Eye gives you a demon summoning torch: plant it at the mouth of High Chief Winterfall's cave in their village in Winterspring, defeat the demon and bring Gorn the Essence of Xandivious. It is meant to be the first step toward healing the Winterfall.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
+        },
+        [8485] = {
+            ["narrative"] = "Your deeds have convinced the Timbermaw: they want to make peace with the Horde. Thrall had tried to reach out to them before. Gorn One Eye gives you the Timbermaw Offering of Peace to deliver to the warchief in Orgrimmar, since to them you are the key to this peace.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Felwood",
         },
         [849] = {
             ["chain"] = {

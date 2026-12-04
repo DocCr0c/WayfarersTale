@@ -12,8 +12,11 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:11315"] = "Blutblütensprössling",
         ["item:11318"] = "Dunst der Atal'ai",
         ["item:11476"] = "U'chas Pelz",
+        ["item:11503"] = "Blutharz",
         ["item:11504"] = "Teil eines Dreschadongerippes",
         ["item:11510"] = "Lar'korwis Kopf",
+        ["item:11514"] = "Teufelsunhold",
+        ["item:11516"] = "Cenarische Pflanzensalbe",
         ["item:11522"] = "Silbertotem von Aquementas",
         ["item:11829"] = "Un'Goro-Asche",
         ["item:11835"] = "Gehirn der Gorishischwarmkönigin",
@@ -24,6 +27,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:12900"] = "Annalen von Darrowshire",
         ["item:13542"] = "Dämonenkasten",
         ["item:13546"] = "Blutbauchfisch",
+        ["item:14047"] = "Runenstoff",
         ["item:14610"] = "Arajs Skarabäus",
         ["item:14619"] = "Skelettfragmente",
         ["item:15750"] = "Szepter des Lichts",
@@ -96,6 +100,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10176"] = "Kaltunk",
         ["npc:10182"] = "Rexxar",
         ["npc:10302"] = "Krakle",
+        ["npc:10306"] = "Trull Failbane",
         ["npc:10321"] = "Aschenschwinge",
         ["npc:10377"] = "Elu",
         ["npc:10427"] = "Pao'ka Swiftmountain",
@@ -115,9 +120,12 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10879"] = "Künder Balthazad",
         ["npc:10880"] = "Kriegsrufer Gorlach",
         ["npc:10881"] = "Kliffläufer Windstrider",
+        ["npc:10921"] = "Taronn Redfeather",
+        ["npc:10922"] = "Greta Mosshoof",
         ["npc:10929"] = "Haleh",
         ["npc:10941"] = "Wizlo Bearingshiner",
         ["npc:10976"] = "Jeziba",
+        ["npc:11019"] = "Jessir Moonbow",
         ["npc:11022"] = "Alexi Barov",
         ["npc:11036"] = "Leonid Barthalomew der Geachtete",
         ["npc:11055"] = "Schattenpriesterin Vandis",
@@ -127,6 +135,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11317"] = "Jinar'Zillen",
         ["npc:11378"] = "Großknecht Thazz'ril",
         ["npc:11438"] = "Bibbly F'utzbuckle",
+        ["npc:11554"] = "Grazle",
+        ["npc:11556"] = "Salfa",
         ["npc:11596"] = "Smeed Scrabblescrew",
         ["npc:11610"] = "Kirsta Deepshadow",
         ["npc:11611"] = "Chevalier Durgen",
@@ -179,6 +189,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:14637"] = "Zorbin Fandazzle",
         ["npc:14875"] = "Molthor",
         ["npc:15192"] = "Anachronos",
+        ["npc:15395"] = "Nafien",
         ["npc:15526"] = "Meridith die Meerjungfrau",
         ["npc:16012"] = "Mokvar",
         ["npc:16014"] = "Mux Manascrambler",
@@ -364,6 +375,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:5760"] = "Lord Azrethoc",
         ["npc:5769"] = "Erzdruide Hamuul Runetotem",
         ["npc:5771"] = "Jugkar Grim'rod",
+        ["npc:5901"] = "Islen Waterseer",
         ["npc:5955"] = "Tooga",
         ["npc:6015"] = "Torta",
         ["npc:6019"] = "Hornizz Brimbuzzle",
@@ -428,10 +440,16 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:9316"] = "Wenikee Boltbucket",
         ["npc:9317"] = "Rilli Greasygob",
         ["npc:9376"] = "Sturmflamme",
+        ["npc:9518"] = "Rakaiah",
+        ["npc:9529"] = "Maybess Riverbreeze",
         ["npc:9618"] = "Karna Remtravel",
         ["npc:9619"] = "Torwa Pathfinder",
+        ["npc:9620"] = "Dreka'Sur",
         ["npc:9623"] = "A-Me 01",
         ["npc:9796"] = "Galgar",
+        ["npc:9860"] = "Salia",
+        ["npc:9861"] = "Moora",
+        ["npc:9996"] = "Winna Hazzard",
         ["npc:9997"] = "Spraggle Frock",
         ["npc:9998"] = "Shizzle",
         ["npc:9999"] = "Ringo",
@@ -2911,6 +2929,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Wie bricht man eine böse Aura?",
             ["zone"] = "Un'Goro Krater",
         },
+        [4102] = {
+            ["narrative"] = "Maybess Riverbreeze vom Smaragdkreis weiß, wie man die verderbten Pflanzen im Teufelswald heilen kann, aber dieses Wissen teilt sie nur mit Leuten, denen sie vertraut. Beweise ihr, dass du dem Zirkel des Cenarius wirklich helfen willst: Bring ihr Blutharz, den Saft der Wucherborkenwesen aus den Höhlen im Norden. Daran will sie die Verderbnis studieren und Salben dagegen herstellen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ihr Wissen über die kranken Pflanzen teilt sie nicht mit jedem.",
+            ["zone"] = "Teufelswald",
+        },
         [4120] = {
             ["narrative"] = "Talo Thornhoof glaubt, dass die Verderbnis die Bären und Wölfe im Teufelswald nicht nur in den Wahnsinn treibt, sondern auch stärker macht. Er will, dass du ihre Kraft selbst erprobst und so vom Feind lernst. Jage Wutklauengrizzlys und Teufelspfotenverheerer.",
             ["review"] = "checked",
@@ -3140,6 +3165,26 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Klebriger Teer für ein gutes Geschäft.",
             ["zone"] = "Tanaris",
         },
+        [4505] = {
+            ["chain"] = {
+                ["prev"] = 6605,
+            },
+            ["narrative"] = "Manche halten Winna Hazzard für grausam, doch sie sagt, sie wolle nur, dass die Horde sich jeden Vorteil gegen die Allianz verschafft, mit welchen Mitteln auch immer. Ihr Blick fällt auf den Mondbrunnen der Jadefeuersatyrn südlich des Blutgiftpostens, einst ein Zeichen der Erneuerung für die Nachtelfen, heute verderbt. Sie braucht eine Probe seines Wassers, und zwar für ihr Kätzchen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Verlassene hat Pläne mit verderbtem Wasser und einer Katze.",
+            ["zone"] = "Teufelswald",
+        },
+        [4506] = {
+            ["chain"] = {
+                ["prev"] = 4505,
+            },
+            ["narrative"] = "Winna Hazzard hat das Wasser aus dem verderbten Mondbrunnen an ihrem Kätzchen getestet: Schon ein wenig davon ließ es deutlich wachsen und kräftiger werden, auch wenn sie selbst nicht genau weiß, warum. Nun soll das Tier an den Brunnen selbst. Bring es in seinem Korb dorthin, lass es frei und bring es ihr danach zurück. Verderbte Katzen, glaubt sie, könnten noch nützlich werden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Kätzchen, ein Korb und ein verderbter Mondbrunnen.",
+            ["zone"] = "Teufelswald",
+        },
         [4507] = {
             ["chain"] = {
                 ["prev"] = 4496,
@@ -3160,6 +3205,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Gadgetzan braucht die Hilfe der Horde.",
             ["zone"] = "Tanaris",
+        },
+        [4521] = {
+            ["chain"] = {
+                ["next"] = 4741,
+            },
+            ["narrative"] = "Trull Failbane hat gehört, dass die Wildekin in Winterspring Geheimnisse der Nachtelfen bewachen könnten. Wer dorthin will, muss erst die Eulenbestien zurückdrängen: die struppigen südlich der Straße und die tobenden mitten in Winterspring. Dünne ihre Reihen aus und erstatte ihm danach Bericht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Was bewachen die Eulenbestien von Winterspring?",
+            ["zone"] = "Teufelswald",
         },
         [4542] = {
             ["chain"] = {
@@ -3190,6 +3245,27 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein erster Schritt in den Dienst der Horde.",
             ["zone"] = "Tal der Prüfungen",
+        },
+        [4721] = {
+            ["chain"] = {
+                ["prev"] = 4741,
+            },
+            ["narrative"] = "Läufer, die aus Winterspring zurückkehren, berichten von einer Reihe kleiner Höhlen im Süden von Winterspring, um die sich weitere Wildekin scharen. Trull Failbane vermutet, dass dort etwas Wertvolles verborgen liegt, und will die Gegend für eine Untersuchung freiräumen. Er warnt dich: Diese Berserkereulenbestien sind härter als die bisherigen, und genau das, was sie bewachen, scheint sie in den Wahnsinn getrieben zu haben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Höhlen in Winterspring und Eulenbestien, die den Verstand verloren haben.",
+            ["zone"] = "Teufelswald",
+        },
+        [4741] = {
+            ["chain"] = {
+                ["next"] = 4721,
+                ["prev"] = 4521,
+            },
+            ["narrative"] = "Im Norden von Winterspring sind die Wildekin noch wilder, und Trull Failbane will den Druck auf sie aufrechterhalten. Jage dort die mondbestrahlten Eulenbestien und sieh dir dabei ihr Gebiet genauer an. Das Gelände ist gefährlich, doch er traut es dir zu.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Weiter nach Norden, zu noch wilderen Eulenbestien.",
+            ["zone"] = "Teufelswald",
         },
         [4767] = {
             ["narrative"] = "Die Windreitermeister brauchen mehr Flügeldrachen, als sich abrichten lassen. Elu will deshalb Eier aus dem Steilhang holen lassen. Sei vorsichtig: Die ausgewachsenen Flügeldrachen verteidigen ihre Nester erbittert.",
@@ -3688,6 +3764,55 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Buch über Darrowshire.",
             ["zone"] = "Westliche Pestländer",
         },
+        [5155] = {
+            ["chain"] = {
+                ["next"] = 5157,
+            },
+            ["narrative"] = "Greta Mosshoof vom Smaragdkreis vertraut dir erst, wenn du zeigst, dass du gegen den Schattenrat stehst. In Jaedenar, über einen Pfad im Westen zu erreichen, schmiedet er Pläne mit der Legion. Geh dorthin und kämpfe gegen seine Kultisten, Adepten, Gardisten und Hunde, dann ist sie bereit, dich in ihre Nachforschungen einzuweihen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Erst Taten gegen den Schattenrat, dann Vertrauen.",
+            ["zone"] = "Teufelswald",
+        },
+        [5156] = {
+            ["narrative"] = "Im letzten großen Krieg wurden im Shatter Scar-Tal Höllenbestien beschworen, und ihre Krater zeichnen das Land bis heute. Taronn Redfeather hofft, im Teufelswald wenigstens eine reine Wasserquelle zu finden. Er will wissen, ob im Tal noch entropische Elementare umgehen und ob sich in den Kratern weiterhin verderbtes Wasser sammelt. Sieh nach und berichte ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Steht in den alten Kratern noch immer verderbtes Wasser?",
+            ["zone"] = "Teufelswald",
+        },
+        [5157] = {
+            ["chain"] = {
+                ["next"] = 5158,
+                ["prev"] = 5155,
+            },
+            ["narrative"] = "Greta Mosshoof will in die Schattenfeste tief in Jaedenar blicken, um herauszufinden, wer den Schattenrat anführt. Doch schützende Kohlenpfannen rund um das Versteck versperren ihr die Sicht. Um sie zu löschen, braucht sie Wasser aus dem Mondbrunnen im Zentrum von Jaedenar. Füll dort die leere Feldflasche, die sie dir gibt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Wasser aus einem verderbten Mondbrunnen gegen magische Flammen.",
+            ["zone"] = "Teufelswald",
+        },
+        [5158] = {
+            ["chain"] = {
+                ["prev"] = 5157,
+            },
+            ["narrative"] = "Das Wasser aus Jaedenar ist verderbt und muss erst gereinigt werden. Greta Mosshoof setzt auf eine alte Freundin: Islen Waterseer, eine mächtige Schamanin mit einer starken Bindung an die Geister des Wassers. Sie lebt in einem kleinen Lager an der Küste im Brachland, südlich von Ratchet. Bring ihr das Wasser und bitte sie um Hilfe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine weite Reise zu einer Schamanin am Meer.",
+            ["zone"] = "Teufelswald",
+        },
+        [5159] = {
+            ["chain"] = {
+                ["next"] = 5165,
+                ["prev"] = 5158,
+            },
+            ["narrative"] = "Nicht Islen Waterseer selbst, sondern die Geister des Wassers haben das Mondbrunnenwasser gereinigt, sagt sie. Bring es zurück zu Greta Mosshoof in den Teufelswald und richte ihr Grüße aus. Eine Warnung gibt sie dir noch mit: Den Schattenrat darf niemand unterschätzen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Geläutertes Wasser auf dem Weg zurück in den Teufelswald.",
+            ["zone"] = "Teufelswald",
+        },
         [5162] = {
             ["chain"] = {
                 ["next"] = 5164,
@@ -3708,6 +3833,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Verzeichnis voller gefährlicher Aufgaben.",
             ["zone"] = "Westliche Pestländer",
+        },
+        [5165] = {
+            ["chain"] = {
+                ["prev"] = 5159,
+            },
+            ["narrative"] = "Mit dem geläuterten Wasser kannst du die vier Kohlenpfannen in der Schattenfeste löschen. Erlöschen ihre Flammen, sind die Schutzzauber des Schattenrats für kurze Zeit gebrochen, und Greta Mosshoof kann die Festung nach seinem Anführer absuchen. Erst dann will sie über einen direkten Angriff nachdenken.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Vier Kohlenpfannen, die erlöschen müssen.",
+            ["zone"] = "Teufelswald",
         },
         [5166] = {
             ["chain"] = {
@@ -3772,6 +3907,35 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Jetzt geht es gegen Mug'Thol selbst.",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [5202] = {
+            ["narrative"] = "Bei einem Mitglied des Schattenrats hast du einen blutroten Schlüssel gefunden, schwer und doch zerbrechlich, aus etwas wie Knochen gemacht. Irgendwo in Jaedenar muss es ein Schloss geben, in das er passt. Durchsuche die Gegend und finde heraus, was er öffnet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Schlüssel aus Knochen sucht sein Schloss.",
+            ["zone"] = "Teufelswald",
+        },
+        [5203] = {
+            ["chain"] = {
+                ["next"] = 5204,
+                ["prev"] = 5202,
+            },
+            ["narrative"] = "Der Schattenrat hat Arko'narin in der Schattenfeste gefangen gehalten. Bevor sie flieht, um ihren Vorgesetzten zu berichten, was hier vor sich geht, will sie ihre Ausrüstung holen und Lightforge, das Schwert ihres Freundes Trey. Schütze sie auf dem Weg nach draußen. Danach soll Jessir Moonbow beim Smaragdrefugium nahe der Grenze zu Ashenvale hören, was ihren Freunden zugestoßen ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Gefangene will nicht ohne das Schwert ihres Freundes gehen.",
+            ["zone"] = "Teufelswald",
+        },
+        [5204] = {
+            ["chain"] = {
+                ["next"] = 5385,
+                ["prev"] = 5203,
+            },
+            ["narrative"] = "Jessir Moonbow fürchtet, dass Trey Lightforges Folter und Tod Arko'narin noch lange verfolgen werden, auch wenn sie sich nichts anmerken lässt. Kehre in die Schattenfeste zurück, töte den Sukkubus Rakaiah, Treys Peinigerin, und birg seine Überreste, damit Arko'narin in Ruhe trauern kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Peiniger soll büßen, und ein Paladin soll heimkehren.",
+            ["zone"] = "Teufelswald",
         },
         [521] = {
             ["chain"] = {
@@ -3901,6 +4065,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Fest für die gefangenen Bauern.",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
+        [5242] = {
+            ["chain"] = {
+                ["prev"] = 5165,
+            },
+            ["narrative"] = "Greta Mosshoof weiß jetzt, wer der Kopf der Schlange ist: Schattenlord Fel'dan, der am Grund der Schattenfeste Pakte mit der Legion schließt. Einen anderen Eingang gibt es nicht, also bleibt nur der Angriff von vorn. Töte ihn und seine beiden Sukkuben, Moora und Salia, und bring ihr seinen Kopf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Anführer des Schattenrats hat jetzt einen Namen.",
+            ["zone"] = "Teufelswald",
+        },
         [527] = {
             ["chain"] = {
                 ["next"] = 528,
@@ -3988,6 +4162,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Kasten, der Dämonenportale öffnet.",
             ["zone"] = "Desolace",
+        },
+        [5385] = {
+            ["chain"] = {
+                ["prev"] = 5204,
+            },
+            ["narrative"] = "In einem Sack trägst du die Überreste von Trey Lightforge, einem Ritter der Silbernen Hand. Bring sie zu Jessir Moonbow an der Grenze zu Ashenvale, damit seine Freunde ihm die Ehre erweisen können, die er verdient.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein letzter Weg für einen Paladin.",
+            ["zone"] = "Teufelswald",
         },
         [5386] = {
             ["narrative"] = "Am Geistwandlerposten riecht es schon lange nicht mehr nach gebratenem Fisch. Nataka Longhorn hätte gern seinen Lieblingsfisch, den Blutbauchfisch, doch wegen der Zentauren fehlt ihm die Zeit für den Weg zu den Trollen. Der Fischer Jinar'Zillen in Shadowprey kann dir welchen besorgen.",
@@ -4486,6 +4670,56 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Gute Nachrichten für einen müden Wächter.",
             ["zone"] = "Steinkrallengebirge",
         },
+        [5882] = {
+            ["chain"] = {
+                ["prev"] = 4102,
+            },
+            ["narrative"] = "Mit dem Cenarischen Leuchtfeuer entdeckst du an besudelten Tieren, die du erlegst, verderbte Seelensplitter. Maybess Riverbreeze verarbeitet sie zu einer Zutat für Cenarische Pflanzensalbe und gibt dir im Tausch fertige Salbe. Damit kannst du die kranken Pflanzen im Teufelswald heilen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Seelensplitter gegen heilende Salbe.",
+            ["zone"] = "Teufelswald",
+        },
+        [5883] = {
+            ["chain"] = {
+                ["prev"] = 4102,
+            },
+            ["narrative"] = "Wenn du im Teufelswald Erz abbaust, zeigt dir das Cenarische Leuchtfeuer besudeltes Vitriol im Gestein. Maybess Riverbreeze kann es reinigen und daraus eine Zutat für Cenarische Pflanzensalbe gewinnen. So wird ein Erzeugnis der Verderbnis zur Hilfe für die kranken Pflanzen, und du bekommst die Salbe im Tausch.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Aus verderbtem Gestein wird Heilung.",
+            ["zone"] = "Teufelswald",
+        },
+        [5884] = {
+            ["chain"] = {
+                ["prev"] = 4102,
+            },
+            ["narrative"] = "Beim Kräutersammeln im Teufelswald macht das Cenarische Leuchtfeuer Teufelsunhold sichtbar, einen Rückstand der Verderbnis. Maybess Riverbreeze reinigt ihn zu einer Zutat für Cenarische Pflanzensalbe und gibt dir dafür fertige Salbe, mit der du kranke Pflanzen heilen kannst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Auch in Kräutern steckt die Verderbnis.",
+            ["zone"] = "Teufelswald",
+        },
+        [5885] = {
+            ["chain"] = {
+                ["prev"] = 4102,
+            },
+            ["narrative"] = "Wenn du im Teufelswald Tiere häutest, zeigt dir das Cenarische Leuchtfeuer besudelte Hautfetzen. Maybess Riverbreeze verarbeitet sie zu einer Zutat für Cenarische Pflanzensalbe und gibt dir dafür fertige Salbe, mit der du kranke Pflanzen heilen kannst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Besudelte Häute für die Heilung der Pflanzen.",
+            ["zone"] = "Teufelswald",
+        },
+        [5886] = {
+            ["chain"] = {
+                ["prev"] = 4102,
+            },
+            ["narrative"] = "Für diesen Weg brauchst du kein Leuchtfeuer: Magische Essenz aus entzauberten Gegenständen ist eine sehr wirksame Zutat für Cenarische Pflanzensalbe. Bring Maybess Riverbreeze eine geringe Netheressenz, und sie gibt dir fertige Salbe dafür. Schon ein wenig davon reicht weit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Magische Essenz statt Leuchtfeuer.",
+            ["zone"] = "Teufelswald",
+        },
         [589] = {
             ["chain"] = {
                 ["next"] = 591,
@@ -4665,6 +4899,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Buch voller Geheimnisse der Naga.",
             ["zone"] = "Desolace",
         },
+        [6031] = {
+            ["narrative"] = "Die Furbolgs der Holzschlundfeste misstrauen Fremden. Das schützt sie, schadet aber dem Handel, und Runenstoff ist bei ihnen knapp. Seit ein seltener Besucher, ein Nachtelf, in einem Umhang aus Runenstoff kam, wünschen sie sich solche Kleidung. Meilosh bittet dich, Runenstoff zu bringen, und verspricht dir eine Belohnung dafür.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Umhang hat die Furbolgs auf den Geschmack gebracht.",
+            ["zone"] = "Teufelswald",
+        },
         [604] = {
             ["chain"] = {
                 ["next"] = 608,
@@ -4772,6 +5013,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein versteckter Schatz und zwei verlorene Schlüssel.",
             ["zone"] = "Desolace",
+        },
+        [6162] = {
+            ["narrative"] = "Der Mann von Dreka'Sur zog für die Ehre ihres Clans durch den Teufelswald und kämpfte gegen den Schattenrat. Dann schrieb er ihr, ein Druide habe ihn um Hilfe gegen einen verderbten Furbolg gebeten, Oberanführer Ror. Seitdem hat niemand mehr von den beiden gehört. Sie will Rors Klaue, damit er dafür bezahlt, dass sie Witwe ist. Er soll im Süden nahe der Grenze zu Ashenvale hausen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Witwe will Rache für ihren Mann.",
+            ["zone"] = "Teufelswald",
         },
         [617] = {
             ["narrative"] = "Freibeuter Bloads kennt ein einträgliches Geschäft mit Akirisschilfrohr, das die Naga für sich beanspruchen. Wozu es gut ist, weiß er selbst nicht, nur dass sein Kontakt gut dafür bezahlt. Sammle ihm einen ordentlichen Vorrat.",
@@ -6413,6 +6661,47 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Waffen der Zwerge gegen sie selbst.",
             ["zone"] = "Brachland",
         },
+        [8460] = {
+            ["narrative"] = "Die Furbolgs der Holzschlundfeste sind der einzige Stamm, den die Verderbnis verschont hat. Weil andere Völker Furbolgs oft angreifen, ohne nach Freund oder Feind zu fragen, trauen sie kaum einem Fremden. Grazle zeigt dir einen Weg, ihr Vertrauen zu gewinnen: Dränge die verderbten Totenwaldfelle im Westen zurück, ihre Krieger, Pfadfinder und Gärtner.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Furbolg gibt dir eine Chance.",
+            ["zone"] = "Teufelswald",
+        },
+        [8461] = {
+            ["narrative"] = "Südwestlich des Eingangs zur Holzschlundfeste liegt ein Lager der Totenwaldfelle, in dem sich die Verderbnis ausbreitet. Nafien will es aufhalten, bevor eine größere Gefahr daraus wird. Die Totenwaldfelle sind nicht von Natur aus feindselig, sondern erst die Verderbnis hat ihren Verstand verdreht, und es schmerzt ihn, gegen seine Verwandten zu kämpfen. Von den Einzelheiten will er lieber nichts hören.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Furbolg, der ungern gegen seine Verwandten kämpft.",
+            ["zone"] = "Teufelswald",
+        },
+        [8462] = {
+            ["chain"] = {
+                ["prev"] = 8460,
+            },
+            ["narrative"] = "Grazle hält dich für bereit, einer größeren Gefahr für seinen Stamm entgegenzutreten. Folge der Hauptstraße nach Norden bis zum Eingang der Holzschlundfeste, wo Nafien Wache hält. Er sieht wild und wenig vertrauenswürdig aus, ist aber nicht gefährlich und sucht nur Hilfe gegen das, was seine Heimat bedroht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Wächter im Norden braucht Hilfe.",
+            ["zone"] = "Teufelswald",
+        },
+        [8464] = {
+            ["narrative"] = "Die Winterfelle in Winterspring sind der Holzschlundfeste gegenüber immer feindseliger geworden, gefangen in Angst und Hass auf alles, was sie nicht verstehen. Dabei bleiben die Furbolgs der Holzschlundfeste lieber unter sich. Salfa bittet dich, die Bedrohung in ihrem Dorf weit im Osten einzudämmen und dort gegen die Schamanen, Höhlenbehüter und Ursa der Winterfelle zu kämpfen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Winterfelle werden immer feindseliger.",
+            ["zone"] = "Teufelswald",
+        },
+        [8465] = {
+            ["chain"] = {
+                ["prev"] = 8461,
+            },
+            ["narrative"] = "Die Verderbnis bedroht die Holzschlundfeste von zwei Seiten: im Süden durch die Totenwaldfelle, im Osten durch die Winterfelle in Winterspring. Salfa hält am anderen Ausgang der Feste Wache und sucht Hilfe gegen die Winterfelle. Durchquere die Holzschlundfeste, aber beeil dich und meide jeden Kampf: Wer einen ihrer Furbolgs tötet, und sei es zur Verteidigung, verspielt noch mehr Vertrauen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Quer durch die Holzschlundfeste nach Winterspring.",
+            ["zone"] = "Teufelswald",
+        },
         [847] = {
             ["chain"] = {
                 ["prev"] = 702,
@@ -6423,12 +6712,33 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Veteran ist bereit zuzuhören.",
             ["zone"] = "Arathihochland",
         },
+        [8470] = {
+            ["narrative"] = "Das Ritualtotem der Totenwaldfelle strahlt eine fast greifbare Verzweiflung aus, ein Abbild der Verderbnis seiner Träger. Vielleicht kann ein Furbolg in der Holzschlundfeste etwas damit anfangen. Doch dort spricht man erst mit dir, wenn du dir genug Vertrauen erworben hast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Totem voller Verzweiflung.",
+            ["zone"] = "Teufelswald",
+        },
         [848] = {
             ["narrative"] = "Das Wasser der Oasen verändert alles, was es nährt. Apotheker Helbrim sucht die Sporen der Pilze, die dort wachsen, denn die Apotheker erforschen, was das Land hergibt.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Pilze mit seltsamen Eigenschaften.",
             ["zone"] = "Brachland",
+        },
+        [8481] = {
+            ["narrative"] = "Die Furbolgs der Holzschlundfeste haben einen Weg gefunden, den Dämon hervorzulocken, der die Winterfelle beherrscht. Gorn Einauge gibt dir eine Fackel zur Dämonenbeschwörung: Stell sie am Eingang der Höhle des Oberhäuptlings im Lager der Winterfelle in Winterspring auf, besiege den Dämon und bring Gorn die Essenz von Xandivious. Sie soll der erste Schritt zur Heilung der Winterfelle sein.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Dämon hält die Winterfelle in seinem Bann.",
+            ["zone"] = "Teufelswald",
+        },
+        [8485] = {
+            ["narrative"] = "Deine Taten haben die Furbolgs der Holzschlundfeste überzeugt: Sie wollen Frieden mit der Horde schließen. Thrall hatte schon früher versucht, mit ihnen in Kontakt zu treten. Gorn Einauge gibt dir das Friedensangebot der Holzschlundfeste mit, das du dem Kriegshäuptling in Orgrimmar überbringen sollst, denn für sie bist du der Schlüssel zu diesem Frieden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Friedensangebot für den Kriegshäuptling.",
+            ["zone"] = "Teufelswald",
         },
         [849] = {
             ["chain"] = {
