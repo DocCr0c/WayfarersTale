@@ -8,6 +8,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:15849"] = "Ghost-o-plasm",
         ["item:15924"] = "Soft-shelled Clam Meat",
         ["item:18706"] = "Arena Master",
+        ["item:2868"] = "Patterned Bronze Bracers",
         ["item:3388"] = "Strong Troll's Blood Potion",
         ["item:3477"] = "Creeper Ichor",
         ["item:3496"] = "Mountain Lion Blood",
@@ -28,6 +29,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:3708"] = "Helcular's Rod",
         ["item:3714"] = "Worn Stone Token",
         ["item:3715"] = "Bracers of Earth Binding",
+        ["item:3823"] = "Lesser Invisibility Potion",
+        ["item:3829"] = "Frost Oil",
         ["item:3839"] = "Pristine Tigress Fang",
         ["item:3876"] = "Fang of Bhag'thera",
         ["item:3877"] = "Talon of Tethis",
@@ -43,12 +46,15 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:3932"] = "Smotts' Chest",
         ["item:3935"] = "Smotts' Cutlass",
         ["item:4103"] = "Shackle Key",
+        ["item:4389"] = "Gyrochronatom",
         ["item:4392"] = "Advanced Target Dummy",
         ["item:4440"] = "Sigil of Strom",
         ["item:4458"] = "Sigil of Arathor",
         ["item:4466"] = "Sigil of Trollbane",
         ["item:4469"] = "Rod of Order",
         ["item:4473"] = "Eldritch Shackles",
+        ["item:4628"] = "Bracers of Rock Binding",
+        ["item:4640"] = "Sign of the Earth",
         ["item:5860"] = "Legacy of the Aspects",
         ["item:5862"] = "Seaforium Booster",
         ["item:6067"] = "Centaur Ear",
@@ -57,6 +63,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:6190"] = "Draenethyst Shard",
         ["item:6441"] = "Shadowstalker Scalp",
         ["item:6442"] = "Oracle Crystal",
+        ["item:8463"] = "Warchief's Orders",
+        ["item:929"] = "Healing Potion",
         ["npc:10079"] = "Brave Moonhorn",
         ["npc:10182"] = "Rexxar",
         ["npc:10321"] = "Emberstrife",
@@ -68,6 +76,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10638"] = "Kanati Greycloud",
         ["npc:10645"] = "Thalia Amberhide",
         ["npc:10646"] = "Lakota Windsong",
+        ["npc:1068"] = "Gorn",
         ["npc:10941"] = "Wizlo Bearingshiner",
         ["npc:11259"] = "Nataka Longhorn",
         ["npc:11317"] = "Jinar'Zillen",
@@ -110,9 +119,12 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:12863"] = "Warsong Runner",
         ["npc:12864"] = "Warsong Outrider",
         ["npc:12867"] = "Kuray'bin",
+        ["npc:1442"] = "Helgrum the Swift",
+        ["npc:1443"] = "Fel'zerul",
         ["npc:1449"] = "Witch Doctor Unbagwa",
         ["npc:14508"] = "Short John Mithril",
         ["npc:16399"] = "Bloodsail Traitor",
+        ["npc:1776"] = "Magtoor",
         ["npc:2055"] = "Master Apothecary Faranell",
         ["npc:2214"] = "Deathstalker Lesh",
         ["npc:2215"] = "High Executor Darthalia",
@@ -180,6 +192,10 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2785"] = "Theldurin the Lost",
         ["npc:2787"] = "Zaruk",
         ["npc:2792"] = "Gor'mul",
+        ["npc:2817"] = "Rigglefuzz",
+        ["npc:2920"] = "Lucien Tosselwrench",
+        ["npc:2921"] = "Lotwil Veriatus",
+        ["npc:2934"] = "Keeper Bel'dugur",
         ["npc:2986"] = "Dorn Plainstalker",
         ["npc:2995"] = "Tal",
         ["npc:3139"] = "Gar'Thok",
@@ -265,16 +281,23 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4943"] = "Mosarn",
         ["npc:4983"] = "Ogron",
         ["npc:5087"] = "Do'gol",
+        ["npc:5353"] = "Itharius",
+        ["npc:5391"] = "Galen Goodward",
+        ["npc:5394"] = "Neeka Bloodscar",
         ["npc:5395"] = "Felgur Twocuts",
         ["npc:5397"] = "Uthek the Wise",
         ["npc:5398"] = "Warug",
         ["npc:5412"] = "Gurda Wildmane",
+        ["npc:5591"] = "Dar",
+        ["npc:5592"] = "Tok'Kar",
+        ["npc:5593"] = "Katar",
         ["npc:5641"] = "Takata Steelblade",
         ["npc:5760"] = "Lord Azrethoc",
         ["npc:5769"] = "Arch Druid Hamuul Runetotem",
         ["npc:5771"] = "Jugkar Grim'rod",
         ["npc:6019"] = "Hornizz Brimbuzzle",
         ["npc:6786"] = "Ukor",
+        ["npc:6868"] = "Jarkal Mossmeld",
         ["npc:6928"] = "Innkeeper Grosk",
         ["npc:6929"] = "Innkeeper Gryshka",
         ["npc:715"] = "Hemet Nesingwary",
@@ -283,12 +306,18 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:718"] = "Sir S. J. Erlgadin",
         ["npc:737"] = "Kebok",
         ["npc:7572"] = "Fallen Hero of the Horde",
+        ["npc:7623"] = "Dispatch Commander Ruag",
+        ["npc:7643"] = "Bengor",
         ["npc:773"] = "Krazek",
         ["npc:7802"] = "Galvan the Ancient",
         ["npc:8359"] = "Ahanu",
         ["npc:8385"] = "Mura Runetotem",
         ["npc:8418"] = "Falla Sagewind",
         ["npc:8582"] = "Kadrak",
+        ["npc:8588"] = "Umbranse the Spiritspeaker",
+        ["npc:9079"] = "Hierophant Theodora Mulvadania",
+        ["npc:9082"] = "Thal'trak Proudtusk",
+        ["npc:9136"] = "Sha'ni Proudtusk",
         ["npc:9316"] = "Wenikee Boltbucket",
         ["npc:9317"] = "Rilli Greasygob",
         ["object:138492"] = "Shards of Myzrael",
@@ -304,6 +333,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:1638"] = "Thunder Bluff",
         ["zone:17"] = "the Barrens",
         ["zone:267"] = "Hillsbrad Foothills",
+        ["zone:3"] = "the Badlands",
         ["zone:33"] = "Stranglethorn Vale",
         ["zone:331"] = "Ashenvale",
         ["zone:35"] = "Booty Bay",
@@ -547,6 +577,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Thousand Needles",
+        },
+        [1116] = {
+            ["chain"] = {
+                ["next"] = 1117,
+                ["prev"] = 1115,
+            },
+            ["narrative"] = "Information about Nazz is quite a favor, says Krazek, even if you came all the way from Thousand Needles for it. While he contacts his sources, he wants you to gather dream dust from the dragon whelps of the Swamp of Sorrows for his snuff pouch.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
         },
         [1117] = {
             ["chain"] = {
@@ -1216,6 +1256,24 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Desolace",
         },
+        [1389] = {
+            ["narrative"] = "The Lost Ones to the east were once part of Magtoor's people, but the hardships of the journey to Azeroth drove them mad. Now they attack anyone who comes near, and they have stolen the sacred draenethyst crystals. The Harborage lacks the strength to take them back, and without the crystals its people fear losing their own way.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
+        },
+        [1392] = {
+            ["narrative"] = "For months Noboru the Cudgel has tormented the people of the Harborage. His cudgel stands for all the brutality they have suffered at the hands of the Lost Ones. Take it to Magtoor, the Harborage's leader.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
+        },
+        [1393] = {
+            ["narrative"] = "Galen Goodward is held by the Lost Ones and is sure they mean to eat him. Get him out, and he'll tell you how to open the strongbox at his camp north of Stonard. A treasure waits inside, and only he knows the trick.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
+        },
         [1394] = {
             ["chain"] = {
                 ["prev"] = 6628,
@@ -1224,6 +1282,93 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Thousand Needles",
+        },
+        [1418] = {
+            ["chain"] = {
+                ["next"] = 1420,
+            },
+            ["narrative"] = "Contact between Stonard and Kargath keeps breaking off, because the Badlands is harsh and borders Alliance land. Helgrum the Swift wants to know how things stand there. Travel to the Badlands, speak with Neeka Bloodscar, Kargath's head scout, and prove you have what it takes to be a courier.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
+        },
+        [1419] = {
+            ["narrative"] = "The coyotes in the Badlands have grown bold enough to sneak into Kargath and steal food. Neeka Bloodscar wants the thieves gone, and she sees the hunt as a test of how well you know this harsh land.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
+        [1420] = {
+            ["chain"] = {
+                ["prev"] = 1418,
+            },
+            ["narrative"] = "Neeka Bloodscar has written a fresh report for Stonard, and you are to carry it. The road is long and passes Alliance land, so stay clear of enemies. Helgrum the Swift is waiting there for word from Kargath.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
+        [1422] = {
+            ["chain"] = {
+                ["next"] = 1426,
+                ["prev"] = 699,
+            },
+            ["narrative"] = "While Tok'Kar works on your weapon, he doesn't want you sitting around drinking. Katar needs help patrolling the beach, and there's plenty to do on this coast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
+        },
+        [1424] = {
+            ["chain"] = {
+                ["next"] = 1429,
+            },
+            ["narrative"] = "The Warchief sent an expedition to the Temple of Atal'Hakkar, and it found the temple sunken and guarded by green dragons. Fel'zerul wants to understand what the Atal'ai attempted with their forbidden magic, and what went wrong. Their artifacts lie around the Pool of Tears, and their spells might even serve the Horde.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
+        },
+        [1426] = {
+            ["chain"] = {
+                ["next"] = 1427,
+                ["prev"] = 1422,
+            },
+            ["narrative"] = "Katar hates the murlocs with a passion and loves to see them fall to the Horde. He challenges you to prove yourself against their stronger bands: marsh murlocs, inkspewers and flesheaters, ten of each.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
+        },
+        [1427] = {
+            ["chain"] = {
+                ["prev"] = 1426,
+            },
+            ["narrative"] = "Katar reckons Tok'Kar has finished a few weapons by now. Go back and claim one as thanks, and then, he says, try it out on the murlocs.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
+        },
+        [1428] = {
+            ["chain"] = {
+                ["prev"] = 1427,
+            },
+            ["narrative"] = "Katar is glad to have found someone who shares his hatred of the murlocs. The fight on the beach isn't over, and he rewards anyone who keeps at it. This time it's marsh inkspewers, flesheaters and oracles.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
+        },
+        [1429] = {
+            ["chain"] = {
+                ["next"] = 1444,
+                ["prev"] = 1424,
+            },
+            ["narrative"] = "Among the finds was a document: an Atal'ai priest was once exiled to the Hinterlands. Fel'zerul wants to know what the artifacts were really for and hopes this exile can tell him. Take the bundle of artifacts to him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
+        },
+        [1430] = {
+            ["narrative"] = "Diners in Orgrimmar pay well for the meat of the huge crawlers on the coast. If you're heading to the beach anyway, Dar will buy ten monstrous crawler legs from you and ship them to the capital.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
         },
         [1480] = {
             ["chain"] = {
@@ -1466,6 +1611,24 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Durotar",
         },
+        [2203] = {
+            ["chain"] = {
+                ["prev"] = 2202,
+            },
+            ["narrative"] = "Jarkal Mossmeld needs drake blood, and the only source is the scorched guardian drakes in the Badlands. He gives you empty thaumaturgy vessels to fill from them. The drakes won't take kindly to it, so be ready for a hard fight.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
+        [2258] = {
+            ["chain"] = {
+                ["next"] = 2202,
+            },
+            ["narrative"] = "Jarkal Mossmeld needs to restock his alchemy supplies, and the ingredients roam the Badlands: buzzard gizzards, crag coyote fangs and rock elemental shards. He pays for the reagents and suggests bringing companions if the hunt proves too much alone.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
         [23] = {
             ["chain"] = {
                 ["prev"] = 6383,
@@ -1495,6 +1658,25 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Ashenvale",
+        },
+        [2622] = {
+            ["chain"] = {
+                ["next"] = 2623,
+                ["prev"] = 2621,
+            },
+            ["narrative"] = "Dispatch Commander Ruag claims murlocs ambushed the couriers carrying the orders. Only one survived, Bengor, and he is badly hurt. If you want to know what became of the orders, you'll have to ask him, though the commander advises you to be careful what you go looking into.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
+        },
+        [2623] = {
+            ["chain"] = {
+                ["prev"] = 2622,
+            },
+            ["narrative"] = "Bengor remembers: during the ambush, a murloc called the Swamp Talker took the orders. The trail leads to a cave in the east. Recover the Warchief's Orders, for the Fallen Hero of the Horde has been waiting for them a long time.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
         },
         [3261] = {
             ["chain"] = {
@@ -1532,6 +1714,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "the Barrens",
+        },
+        [3374] = {
+            ["chain"] = {
+                ["prev"] = 3373,
+            },
+            ["narrative"] = "Through the oathstone, Itharius speaks into your mind. He asks you to help Ysera's dragonflight redeem the corrupted soul of Eranikus. The first sacrifice: surrender the gem holding the chained essence, the last free-willed part of Eranikus' mind. Whether you agree, you decide when you meet him in the Swamp of Sorrows.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
         },
         [338] = {
             ["chain"] = {
@@ -1578,6 +1769,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Stranglethorn Vale",
         },
+        [3512] = {
+            ["chain"] = {
+                ["prev"] = 3374,
+            },
+            ["narrative"] = "Eranikus is not dead, but he hangs between sleep and death, trapped in nightmares. Itharius wants to reach him through the gem. Umbranse the Spiritspeaker, a medium in Winterspring, might help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
+        },
         [3513] = {
             ["chain"] = {
                 ["next"] = 3514,
@@ -1615,6 +1815,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Stranglethorn Vale",
+        },
+        [3821] = {
+            ["chain"] = {
+                ["next"] = 3822,
+            },
+            ["narrative"] = "Sha'ni Proudtusk set out with her platoon into the Burning Steppes to investigate the ogre rituals at Dreadmaul Rock, and there has been no sign of her since. Thal'trak Proudtusk cannot leave his post in Kargath, but he will not give up on his wife without answers. Find out what happened to her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
         },
         [3921] = {
             ["chain"] = {
@@ -1662,6 +1871,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "the Barrens",
+        },
+        [4062] = {
+            ["chain"] = {
+                ["next"] = 4063,
+                ["prev"] = 4061,
+            },
+            ["narrative"] = "The shards from the machines you destroyed in the Burning Steppes bear initials and a rank marking. Hierophant Theodora Mulvadania hopes someone can read those signs. Lotwil Veriatus, a respected scholar of elemental science, is camped east of Kargath. Take him a sample.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
         },
         [4402] = {
             ["chain"] = {
@@ -3442,11 +3661,39 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Arathi Highlands",
         },
+        [692] = {
+            ["chain"] = {
+                ["prev"] = 687,
+            },
+            ["narrative"] = "Theldurin the Lost fears that Myzrael may already be free, gathering strength in hiding. Calling her up might be the only way to stop her, but the scroll for that is gone: enraged elementals tore it apart and now fight over the scraps. Bring him the torn, crumpled and singed fragments so he can try to restore it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
         [6922] = {
             ["narrative"] = "The defeated Baron Aquanis leaves behind a globe that seems to have given him his power. Its water looks foul, and its shell resists all force. Je'neu Sancrea may be able to explain what you have found.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Ashenvale",
+        },
+        [698] = {
+            ["chain"] = {
+                ["next"] = 699,
+            },
+            ["narrative"] = "The soldiers at the beach camp have no time to hunt; guard duty and cooking keep them busy. No one has brought them sawtooth meat in a long while. Dar sends you out: collect unprepared sawtooth flanks from full-grown beasts and take them to Tok'Kar on the beach.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
+        },
+        [699] = {
+            ["chain"] = {
+                ["next"] = 1422,
+                ["prev"] = 698,
+            },
+            ["narrative"] = "Keeping watch on the murlocs leaves the beach defenders no rest. Tok'Kar can turn the claws of sawtooth snappers into fine weapons and wants to thank you for your help with one of them. Bring him six claws.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Swamp of Sorrows",
         },
         [701] = {
             ["chain"] = {
@@ -3467,6 +3714,110 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Arathi Highlands",
         },
+        [703] = {
+            ["narrative"] = "Rigglefuzz is proud of his barbecued buzzard wings and touts them to every hungry traveler in the Badlands. He has everything ready for the next batch except the wings themselves. Bring him some, and he might even share his recipe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
+        [705] = {
+            ["narrative"] = "Rigglefuzz keeps predators away from his camp in the Badlands with flash bombs, but he is running out of the pearl powder they need. Blue pearls are found in the clams of the Vile Reef in Stranglethorn Vale, far from here, and he needs nine of them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
+        [710] = {
+            ["chain"] = {
+                ["next"] = 711,
+            },
+            ["narrative"] = "Lotwil Veriatus is working on bindings meant to hold even powerful elementals. Before he goes further, he wants to test his spells and mechanisms on real stone, and for that he needs ten small stone shards from the rock elementals in the Badlands.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
+        [711] = {
+            ["chain"] = {
+                ["next"] = 712,
+                ["prev"] = 710,
+            },
+            ["narrative"] = "Lotwil Veriatus is still examining the small shards, but the next round of tests calls for bigger pieces. Only the stronger rock elementals carry slabs like that. Bring him three large stone slabs.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
+        [712] = {
+            ["chain"] = {
+                ["prev"] = 711,
+            },
+            ["narrative"] = "The greater rock elementals wear Bracers of Rock Binding. Lotwil Veriatus wants to compare them with his own shackles to judge how strong his invention really is. He asks for five pairs, since his assistant has a habit of misplacing things.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
+        [713] = {
+            ["chain"] = {
+                ["next"] = 714,
+            },
+            ["narrative"] = "Lotwil Veriatus plans to summon an elemental soon, and his bindings need to hold more magic for that. Frost Oil not only cools machinery but also boosts the power of the bindings. Without it, the experiment would be too dangerous for everyone nearby.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
+        [714] = {
+            ["chain"] = {
+                ["prev"] = 713,
+            },
+            ["narrative"] = "Lotwil Veriatus's device is nearly finished; only one small mechanical part is missing, a Gyrochronatom. Without it his work cannot go on, so he asks you to get him one.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
+        [715] = {
+            ["chain"] = {
+                ["prev"] = 714,
+            },
+            ["narrative"] = "Lucien Tosselwrench, the assistant of Lotwil Veriatus, is worried about the coming experiment. If something goes wrong, he wants a Healing Potion and a Lesser Invisibility Potion at hand. He asks you to get him both.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
+        [716] = {
+            ["chain"] = {
+                ["prev"] = 712,
+            },
+            ["narrative"] = "To thank you for your help, Lucien Tosselwrench wants to make you bracers and work the leftover stones into them. For that he needs a bronze base: Patterned Bronze Bracers, the kind a blacksmith can make.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
+        [728] = {
+            ["chain"] = {
+                ["next"] = 736,
+                ["prev"] = 709,
+            },
+            ["narrative"] = "Theldurin the Lost has learned much from the tablet, but not enough. More is written in Yagyin's Digest, kept by Keeper Bel'dugur in Undercity. Show him the Sigil of the Hammer, and he will take you for one of his own and hand over the book without asking what you want it for.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
+        [734] = {
+            ["chain"] = {
+                ["next"] = 777,
+            },
+            ["narrative"] = "Lotwil Veriatus is still refining his shackles and needs one particular part for it, a number five cog. His assistant Lucien Tosselwrench has it. Go and fetch it from him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
+        [737] = {
+            ["chain"] = {
+                ["prev"] = 735,
+            },
+            ["narrative"] = "Keeper Bel'dugur has Yagyin's Digest ready for you. The book holds many truths and must not fall into hostile hands. Theldurin the Lost is waiting for it in the Badlands. Take great care with it, the keeper warns, for the truth can burn.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
         [7541] = {
             ["chain"] = {
                 ["prev"] = 1262,
@@ -3476,11 +3827,39 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Dustwallow Marsh",
         },
+        [777] = {
+            ["chain"] = {
+                ["next"] = 778,
+                ["prev"] = 734,
+            },
+            ["narrative"] = "Lucien Tosselwrench hands you the number five cog for Lotwil Veriatus. He doesn't like what comes next at all and plans to take cover while you deliver the part.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
+        [778] = {
+            ["chain"] = {
+                ["prev"] = 777,
+            },
+            ["narrative"] = "The shackles are finished, and Lotwil Veriatus wants to show what alchemy, engineering and magic can achieve together. He will summon an elemental, the Fam'retor Guardian, and you are to stand ready to defeat it. Afterward he wants his shackles back.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
+        },
         [7810] = {
             ["narrative"] = "The arena's treasure chest has earned you the Arena Master trinket, but there seems to be more to it. Short John Mithril, the pirate who runs the Gurubashi contests, can tell you more. Speak with him at the Gurubashi Arena.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Stranglethorn Vale",
+        },
+        [782] = {
+            ["chain"] = {
+                ["next"] = 793,
+            },
+            ["narrative"] = "In the Second War the Horde fought alongside Deathwing. Two of his lieutenants, Blacklash and Hematus, have been imprisoned in a ravine far to the east ever since, and Gorn wants them silenced to restore the Horde's honor. Hired ogres were to obtain the key to their prison, the Sign of the Earth, but Boss Tho'grun kept it. Take it back.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
         },
         [7838] = {
             ["chain"] = {
@@ -3556,6 +3935,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Valley of Trials",
+        },
+        [793] = {
+            ["chain"] = {
+                ["prev"] = 782,
+            },
+            ["narrative"] = "The Sign of the Earth can draw the runestones out of three pillars of diamond, opal and amethyst. Placed on the Seal of the Earth, they open the prison of Blacklash and Hematus. Gorn warns you that both dragons are formidable foes, so come prepared.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Badlands",
         },
         [794] = {
             ["chain"] = {
