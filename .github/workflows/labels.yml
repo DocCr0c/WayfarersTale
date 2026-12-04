@@ -1,8 +1,9 @@
 name: Labels
-# Free label bots (GitHub Actions only). No code from pull requests is checked out or run here,
-# so pull_request_target is safe and also labels pull requests from forks.
+# Free label bots (GitHub Actions only). GitHub blocks pull_request_target on public repositories
+# by default, so this uses pull_request. Pull requests from forks and Dependabot get a read-only token
+# and are skipped (Dependabot sets its own labels).
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, edited, synchronize, reopened]
   issues:
     types: [opened, edited]
@@ -12,12 +13,16 @@ permissions:
   pull-requests: write
 jobs:
   paths:
-    if: github.event_name == 'pull_request_target'
+    if: >-
+      github.event_name == 'pull_request' && github.actor != 'dependabot[bot]' &&
+      github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     steps:
       - uses: actions/labeler@v7
   title-prefix:
-    if: github.event.action != 'synchronize'
+    if: >-
+      github.event.action != 'synchronize' && github.actor != 'dependabot[bot]' &&
+      (github.event_name == 'issues' || github.event.pull_request.head.repo.full_name == github.repository)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/github-script@v9

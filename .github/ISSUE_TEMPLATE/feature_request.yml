@@ -7,7 +7,7 @@ body:
       value: |
         Thanks for helping! Please read [CONTRIBUTING.md](https://github.com/DocCr0c/WayfarersTale/blob/main/CONTRIBUTING.md) first
         and search [existing issues](https://github.com/DocCr0c/WayfarersTale/issues?q=is%3Aissue) (also closed ones).
-        German or English are both fine. / Deutsch oder Englisch, beides ist in Ordnung.
+        Please write in English.
   - type: textarea
     id: idea
     attributes:
