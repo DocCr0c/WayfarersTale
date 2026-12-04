@@ -4,7 +4,8 @@ local _, ns = ...
 local Adapters = { list = {} }
 ns.Adapters = Adapters
 
--- definition = { addon = "FolderName", Enable = function(definition) end }
+-- definition = { addon = "FolderName", Enable = function(definition) end,
+--                Check = optional function() -> ok, detail (for /wt selftest) }
 function Adapters:Register(name, definition)
     assert(type(definition) == "table" and type(definition.addon) == "string" and type(definition.Enable) == "function",
         "adapter needs addon and Enable")
@@ -23,10 +24,34 @@ function Adapters:TryEnable()
     end
 end
 
+-- Runs the optional Check of every active adapter: does the foreign API still
+-- look the way the adapter expects?
+function Adapters:Check()
+    local broken = {}
+    for _, adapter in ipairs(self.list) do
+        local reason = adapter.state == "error" and adapter.err
+        if adapter.state == "active" and adapter.Check then
+            local ran, ok, detail = pcall(adapter.Check)
+            if not (ran and ok) then reason = tostring(ran and detail or ok) end
+        end
+        if reason then broken[#broken + 1] = adapter.name .. ": " .. reason end
+    end
+    return broken
+end
+
 function Adapters:Status()
     local result = {}
     for _, adapter in ipairs(self.list) do
         result[#result + 1] = { name = adapter.name, state = adapter.state, err = adapter.err }
     end
     return result
+end
+
+-- One line for /wt and /wt selftest, e.g. "RestedXP aktiv, Questie nicht installiert".
+function Adapters:Summary()
+    local parts = {}
+    for _, adapter in ipairs(self.list) do
+        parts[#parts + 1] = ns.L("SOURCE_" .. adapter.name) .. " " .. ns.L("ADAPTER_" .. adapter.state)
+    end
+    return ns.L("ADAPTERS"):format(#parts > 0 and table.concat(parts, ", ") or ns.L("ADAPTERS_NONE"))
 end

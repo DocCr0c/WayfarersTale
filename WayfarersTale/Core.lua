@@ -101,11 +101,7 @@ local function status()
     else
         ns.Print(ns.L("FOCUS_NONE"))
     end
-    local parts = {}
-    for _, adapter in ipairs(ns.Adapters:Status()) do
-        parts[#parts + 1] = adapter.name .. " " .. ns.L("ADAPTER_" .. adapter.state)
-    end
-    ns.Print(ns.L("ADAPTERS"), #parts > 0 and table.concat(parts, ", ") or ns.L("ADAPTERS_NONE"))
+    ns.Print(ns.Adapters:Summary())
 end
 
 local function history()

@@ -1,6 +1,6 @@
 # Architecture – Wayfarer's Tale
 
-As of 2026-12-04, after stage 2 (core, data). Based on the concept of 2026-12-04 in the project Drive.
+As of 2026-12-04, during stage 3 (integrations). Based on the concept of 2026-12-04 in the project Drive.
 
 ## Overview
 
@@ -13,7 +13,7 @@ Core (always loaded, small)
 ├─ Adapter registry (optional integrations, drop out silently)
 └─ /wt, /wt verlauf, /wt selftest
 
-Adapters (later stage): RestedXP, Questie, Polestar
+Adapters (WayfarersTale/Adapters/): RestedXP; Questie and Polestar follow
 Language packs: WayfarersTale_Data_deDE, _enUS, _esES (load on demand)
 ```
 
@@ -22,7 +22,7 @@ Language packs: WayfarersTale_Data_deDE, _enUS, _esES (load on demand)
 | Priority | Source | From | Status |
 |---|---|---|---|
 | 100 | `selection` | selected quest, only while the quest log is open | core |
-| 80 | `restedxp` | current guide step | adapter, later |
+| 80 | `restedxp` | quest of the current guide step that is in the log (turn-in before complete) | adapter |
 | 60 | `questie` | Questie public API | adapter, later |
 | 50 | `polestar` | Polestar waypoint | adapter, later |
 | 40 | `watch` | super-tracked or first tracked quest | core |
@@ -40,9 +40,20 @@ Game events are coalesced (one recalculation per 0.05 s).
 | `QUEST_TURNED_IN` | questID | core |
 | `TAXI_STARTED`, `TAXI_ENDED` | – | core |
 | `DATA_LOADED` | locale | core |
-| `GUIDE_STEP_CHANGED` | defined later | RestedXP adapter |
+| `GUIDE_STEP_CHANGED` | step or nil: `{ guide, index, accept = {ids}, complete = {ids}, turnin = {ids} }` (a copy) | RestedXP adapter |
 
 Subscribe: `ns.RegisterCallback(owner, ns.Events.FOCUS_CHANGED, fn)`.
+
+## Adapters
+
+Each adapter registers with `ns.Adapters:Register(name, { addon, Enable, Check })`. `Enable` runs once the
+addon is loaded; if it throws, only that adapter is off (state `error`). `Check` (optional) tells `/wt selftest`
+whether the foreign API still looks as expected. Adapters only read and never pass foreign tables on.
+
+- **RestedXP** (`RXPGuides`, CC BY-NC-SA, runtime only): its AceAddon object (`LibStub("AceAddon-3.0")
+  :GetAddon("RXPGuides")`) for `currentGuide` and `GetGuideProgress()`, and its AceEvent messages for WeakAuras
+  (`RXP_STEP_ACTIVATED`, `RXP_STEP_DEACTIVATED`). These are RestedXP internals, not a promised API: the
+  self-test checks them. Fires `GUIDE_STEP_CHANGED` and stores the guide name as `section` in the history.
 
 ## Language packs
 

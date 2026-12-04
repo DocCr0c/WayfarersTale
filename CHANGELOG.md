@@ -2,6 +2,9 @@
 
 ## 0.1.0 – unreleased
 
+- Integrations: RestedXP adapter (focus on the quest of the current guide step, step event, guide chapter in
+  the history); `/wt selftest` lists the integrations and checks that their interfaces still fit.
+
 - Data: one source file per quest with name placeholders, name lists per language, build script
   `tools/build.lua` with data checks (CI fails on invalid or stale packs).
 - Data: build-time import of official names, quest givers and chains from QuestieDB (Forever) for the

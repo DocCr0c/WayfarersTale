@@ -1,68 +1,100 @@
 local wow = require("spec.helpers.wow")
+local addons = require("spec.helpers.addons")
 
--- Stand-ins for the later RestedXP and Questie adapters. They prove that every
--- combination of installed addons keeps the core working.
-local function register(world, log)
-    local ns = world.ns
-    ns.Adapters:Register("restedxp", { addon = "RXPGuides", Enable = function()
-        log[#log + 1] = "restedxp"
-        ns.Focus:RegisterSource("restedxp", function() return 10 end)
-    end })
-    ns.Adapters:Register("questie", { addon = "Questie", Enable = function()
-        log[#log + 1] = "questie"
-        ns.Focus:RegisterSource("questie", function() return 20 end)
-    end })
+-- Quest 10 is RestedXP's current step, quest 30 is tracked.
+local quests = { { id = 10, title = "Guide" }, { id = 30, title = "Tracked" } }
+local GUIDE = { { { "accept", 10 } }, { { "complete", 10 } }, { { "turnin", 10 }, { "accept", 11 } } }
+
+local function newWorld(install, extra)
+    local options = { quests = quests, beforeLogin = function(world)
+        world.watched = { 30 }
+        install(world)
+    end }
+    for key, value in pairs(extra or {}) do options[key] = value end
+    local world = wow.new(options)
+    world.flush()
+    return world
 end
 
-local quests = { { id = 10, title = "Guide" }, { id = 20, title = "Questie" }, { id = 30, title = "Tracked" } }
+local function states(world)
+    local result = {}
+    for _, status in ipairs(world.ns.Adapters:Status()) do result[status.name] = status.state end
+    return result
+end
 
 describe("adapter combinations", function()
     local cases = {
-        { name = "neither", loaded = {}, focus = 30 },
-        { name = "only RestedXP", loaded = { RXPGuides = true }, focus = 10 },
-        { name = "only Questie", loaded = { Questie = true }, focus = 20 },
-        { name = "both", loaded = { RXPGuides = true, Questie = true }, focus = 10 },
+        { name = "no other addon", install = function() end, focus = 30, restedxp = "missing", selftest = "8 von 8" },
+        { name = "RestedXP", install = function(world) addons.restedxp(world, GUIDE).step = 2 end,
+            focus = 10, restedxp = "active", selftest = "8 von 8" },
+        { name = "RestedXP without its API",
+            install = function(world) addons.restedxp(world, GUIDE, { noAce = true }) end,
+            focus = 30, restedxp = "error", selftest = "7 von 8" },
     }
     for _, case in ipairs(cases) do
         it("works with " .. case.name, function()
-            local world = wow.new({ quests = quests, loaded = case.loaded })
-            world.watched = { 30 }
-            local log = {}
-            register(world, log)
-            world.fire("QUEST_WATCH_LIST_CHANGED")
+            local world = newWorld(case.install)
             assert.equals(case.focus, world.ns.Focus.questID)
-            local states = {}
-            for _, status in ipairs(world.ns.Adapters:Status()) do states[status.name] = status.state end
-            assert.equals(case.loaded.RXPGuides and "active" or "missing", states.restedxp)
-            assert.equals(case.loaded.Questie and "active" or "missing", states.questie)
+            assert.equals(case.restedxp, states(world).restedxp)
+            assert.matches(case.selftest, world.slash("selftest"))
             assert.same({}, world.errors)
         end)
     end
+end)
 
-    it("enables an adapter when its addon loads later", function()
-        local world = wow.new({ quests = quests })
-        local log = {}
-        register(world, log)
-        assert.same({}, log)
-        world.loaded.Questie = true
-        world.fire("ADDON_LOADED", "Questie")
-        assert.same({ "questie" }, log)
-        world.fire("ADDON_LOADED", "Other")
-        assert.same({ "questie" }, log) -- enabled once
-        assert.equals(20, world.ns.Focus.questID)
+describe("RestedXP adapter", function()
+    it("follows the current step: complete and turn-in name the focus, accept does not", function()
+        local world = newWorld(function(w) addons.restedxp(w, GUIDE) end)
+        assert.equals(30, world.ns.Focus.questID) -- step 1 only accepts quest 10
+        world.setStep(2)
+        assert.same({ 10, "restedxp" }, { world.ns.Focus.questID, world.ns.Focus.source })
+        world.setStep(3)
+        assert.equals(10, world.ns.Focus.questID)
     end)
 
-    it("contains an adapter that fails to start", function()
-        local world = wow.new({ quests = quests, loaded = { RXPGuides = true } })
-        world.watched = { 30 }
-        world.ns.Adapters:Register("restedxp", { addon = "RXPGuides", Enable = function()
-            world.ns.Focus:RegisterSource("restedxp", function() return 10 end)
-            error("boom")
-        end })
-        world.flush()
-        local status = world.ns.Adapters:Status()[1]
-        assert.equals("error", status.state)
-        assert.matches("boom", status.err)
+    it("fires GUIDE_STEP_CHANGED once per step with a plain copy of the step", function()
+        local world = newWorld(function(w) addons.restedxp(w, GUIDE) end)
+        local seen, owner = { n = 0 }, {}
+        world.ns.RegisterCallback(owner, world.ns.Events.GUIDE_STEP_CHANGED, function(_, step)
+            seen.n = seen.n + 1
+            seen[seen.n] = step
+        end)
+        world.setStep(3)
+        world.sendMessage("RXP_STEP_ACTIVATED")
+        assert.equals(1, seen.n)
+        assert.same({ guide = "1-6 Valley of Trials", index = 3, accept = { 11 }, complete = {}, turnin = { 10 } },
+            seen[1])
+        assert.are_not.equal(world.rxp.currentGuide.steps[3], seen[1])
+        world.rxp.currentGuide = nil
+        world.sendMessage("RXP_STEP_DEACTIVATED")
+        assert.same({ 2, true }, { seen.n, seen[2] == nil })
+    end)
+
+    it("stores the guide chapter in the history", function()
+        local world = newWorld(function(w) addons.restedxp(w, GUIDE) end)
+        world.accept(11, "Next")
+        assert.equals("1-6 Valley of Trials", world.ns.History:Get(11).section)
+    end)
+
+    it("starts when RestedXP loads after Wayfarer's Tale", function()
+        local world = newWorld(function() end)
+        addons.restedxp(world, GUIDE).step = 2
+        world.fire("ADDON_LOADED", "RXPGuides")
+        assert.same({ "active", 10 }, { states(world).restedxp, world.ns.Focus.questID })
+    end)
+
+    it("survives a RestedXP update that changes its internals", function()
+        local world = newWorld(function(w) addons.restedxp(w, GUIDE).step = 2 end)
+        world.rxp.GetGuideProgress = function() error("changed") end
+        world.fire("QUEST_LOG_UPDATE")
         assert.equals(30, world.ns.Focus.questID)
+        world.rxp.GetGuideProgress = function() return 2 end
+        world.rxp.currentGuide = { steps = "not a table" }
+        world.fire("QUEST_LOG_UPDATE")
+        assert.equals(30, world.ns.Focus.questID)
+        local output = world.slash("selftest")
+        assert.matches("restedxp: guide without steps", output)
+        assert.matches("RestedXP aktiv", output)
+        assert.same({}, world.errors)
     end)
 end)
