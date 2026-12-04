@@ -437,9 +437,6 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["zone"] = "the Barrens",
         },
         [6543] = {
-            ["chain"] = {
-                ["prev"] = 6541,
-            },
             ["narrative"] = "Warsong scouts are spread across Ashenvale. Kadrak needs a runner to bring them orders and fetch their reports, so that he knows what is happening in the territory they watch.",
             ["review"] = "checked",
             ["spoiler"] = 0,

@@ -486,9 +486,6 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["zone"] = "Brachland",
         },
         [6543] = {
-            ["chain"] = {
-                ["prev"] = 6541,
-            },
             ["narrative"] = "Die Späher des Warsong-Klans sind über ganz Ashenvale verteilt. Kadrak braucht jemanden, der ihnen Befehle bringt und ihre Berichte zurückholt, damit er weiß, was in dem Gebiet vor sich geht.",
             ["review"] = "checked",
             ["spoiler"] = 0,
