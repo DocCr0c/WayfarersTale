@@ -2,6 +2,8 @@
 
 ## 0.1.0 – unreleased
 
+- Stories: 43 Silithus quests (Horde and both factions) in German and English.
+
 - Stories: 47 Eastern Plaguelands quests (Horde and both factions) in German and English.
 
 - Stories: 36 Winterspring quests (Horde and both factions) in German and English.

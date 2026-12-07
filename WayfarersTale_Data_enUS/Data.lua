@@ -86,6 +86,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:18706"] = "Arena Master",
         ["item:19023"] = "Katoom's Best Lure",
         ["item:19034"] = "Lard's Lunch",
+        ["item:20452"] = "Smoked Desert Dumplings",
+        ["item:20466"] = "Vyral's Signet Ring",
         ["item:21027"] = "Lakmaeran's Carcass",
         ["item:21137"] = "Blue Scepter Shard",
         ["item:21938"] = "Magma Core",
@@ -255,6 +257,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11898"] = "Crusader Lord Valdelmar",
         ["npc:11920"] = "Goggeroc",
         ["npc:11936"] = "Artist Renfray",
+        ["npc:11939"] = "Umber",
         ["npc:12031"] = "Mai'Lahii",
         ["npc:12046"] = "Gor'marok the Ravager",
         ["npc:12277"] = "Melizza Brimbuzzle",
@@ -279,12 +282,14 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:12863"] = "Warsong Runner",
         ["npc:12864"] = "Warsong Outrider",
         ["npc:12867"] = "Kuray'bin",
+        ["npc:13220"] = "Layo Starstrike",
         ["npc:13278"] = "Duke Hydraxis",
         ["npc:1442"] = "Helgrum the Swift",
         ["npc:1443"] = "Fel'zerul",
         ["npc:1449"] = "Witch Doctor Unbagwa",
         ["npc:14508"] = "Short John Mithril",
         ["npc:14624"] = "Master Smith Burninate",
+        ["npc:14625"] = "Overseer Oilfist",
         ["npc:14626"] = "Taskmaster Scrange",
         ["npc:14627"] = "Hansel Heavyhands",
         ["npc:14628"] = "Evonice Sootsmoker",
@@ -300,9 +305,28 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:14757"] = "Elder Torntusk",
         ["npc:14875"] = "Molthor",
         ["npc:15165"] = "Haughty Modiste",
+        ["npc:15170"] = "Rutgar Glyphshaper",
+        ["npc:15171"] = "Frankal Stonebridge",
+        ["npc:15174"] = "Calandrath",
+        ["npc:15176"] = "Vargus",
+        ["npc:15180"] = "Baristolth of the Shifting Sands",
+        ["npc:15181"] = "Commander Mar'alith",
+        ["npc:15182"] = "Vish Kozus",
+        ["npc:15183"] = "Geologist Larksbane",
+        ["npc:15189"] = "Beetix Ficklespragg",
+        ["npc:15190"] = "Noggle Ficklespragg",
+        ["npc:15191"] = "Windcaller Proudhorn",
         ["npc:15192"] = "Anachronos",
+        ["npc:15194"] = "Hermit Ortell",
+        ["npc:15270"] = "Huum Wildmane",
+        ["npc:15282"] = "Aurel Goldleaf",
+        ["npc:15306"] = "Bor Wildmane",
         ["npc:15395"] = "Nafien",
         ["npc:15526"] = "Meridith the Mermaiden",
+        ["npc:15540"] = "Windcaller Kaldon",
+        ["npc:15797"] = "Colossus Researcher Sophia",
+        ["npc:15798"] = "Colossus Researcher Nestor",
+        ["npc:15799"] = "Colossus Researcher Eazel",
         ["npc:16012"] = "Mokvar",
         ["npc:16014"] = "Mux Manascrambler",
         ["npc:16016"] = "Anthion Harmon",
@@ -312,6 +336,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:16254"] = "Field Marshal Chambers",
         ["npc:16399"] = "Bloodsail Traitor",
         ["npc:17072"] = "Emmisary Gormok",
+        ["npc:17079"] = "General Kirika",
+        ["npc:17081"] = "Scout Bloodfist",
         ["npc:1776"] = "Magtoor",
         ["npc:1842"] = "Highlord Taelan Fordring",
         ["npc:1855"] = "Tirion Fordring",
@@ -955,6 +981,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Thousand Needles",
+        },
+        [1125] = {
+            ["chain"] = {
+                ["next"] = 1126,
+                ["prev"] = 1124,
+            },
+            ["narrative"] = "Southwind Village was once a night elf outpost, until the silithid overran it. Its fallen druids and sentinels still wander there in torment. Layo Starstrike asks you to free their tortured spirits so they can finally rest.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [1126] = {
+            ["chain"] = {
+                ["next"] = 6844,
+                ["prev"] = 1125,
+            },
+            ["narrative"] = "Layo Starstrike believes the silithid react to changes in their surroundings, and they have built a hive in the tower at Southwind. Climb up, find a way to stir the hive and bring him anything unusual you come across.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
         },
         [1127] = {
             ["chain"] = {
@@ -6846,6 +6892,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Azshara",
         },
+        [6844] = {
+            ["chain"] = {
+                ["next"] = 6845,
+                ["prev"] = 1126,
+            },
+            ["narrative"] = "Beneath the chitin of the object from the tower, there may be a journal. Umber, archivist of the Cenarion Circle, can restore even badly damaged books. Layo Starstrike asks you to take the encrusted silithid object to him in Nighthaven, Moonglade.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
         [687] = {
             ["chain"] = {
                 ["next"] = 692,
@@ -7581,6 +7637,31 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Hinterlands",
         },
+        [8277] = {
+            ["narrative"] = "Noggle Ficklespragg came back from gathering herbs with a poison that Beetix Ficklespragg has only managed to slow. To brew an antidote, she needs samples from the creatures that may have attacked him: stingers from Stonelash scorpids and fangs from sand skitterers in the northern desert.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8278] = {
+            ["chain"] = {
+                ["prev"] = 8277,
+            },
+            ["narrative"] = "The first antidote did not work. Beetix Ficklespragg suspects Noggle Ficklespragg was hurt by a stronger creature farther south. To adjust the remedy, she needs stingers from Stonelash pincers and flayers, and fangs from rock stalkers.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8279] = {
+            ["chain"] = {
+                ["next"] = 8287,
+                ["prev"] = 8285,
+            },
+            ["narrative"] = "Hermit Ortell needs the lexicon the Twilight's Hammer scribes use for their writings. As a precaution, its three chapters are kept by different keepers. Search the cult's camps and bring him all three.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
         [828] = {
             ["chain"] = {
                 ["next"] = 827,
@@ -7590,6 +7671,73 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Durotar",
+        },
+        [8280] = {
+            ["chain"] = {
+                ["next"] = 8281,
+            },
+            ["narrative"] = "Cenarion Hold depends on open supply routes, but desert worms have already destroyed one shipment. Windcaller Proudhorn asks you to thin out the dredge strikers so the caravans can get through safely.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8281] = {
+            ["chain"] = {
+                ["prev"] = 8280,
+            },
+            ["narrative"] = "With the dredge strikers thinned, the caravans are still not safe. Windcaller Proudhorn fears their larger cousins from the south will move into the gap. Cull the dredge crushers before they threaten the supply routes.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8282] = {
+            ["chain"] = {
+                ["prev"] = 8278,
+            },
+            ["narrative"] = "While fleeing the scorpid Deathclasp, Noggle Ficklespragg lost his satchel of rare reagents, and he is still too weak to fetch it himself. Without them, he and Beetix Ficklespragg cannot make the potions Cenarion Hold needs. Search for the satchel in the southern mountains of Silithus.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8283] = {
+            ["narrative"] = "A wanted poster at Cenarion Hold warns of Deathclasp, Terror of the Sands. The scorpid is believed to have retreated into the southern mountains, where it threatens patrols and expeditions. Vish Kozus, captain of the guard, pays a reward for its pincer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8284] = {
+            ["chain"] = {
+                ["next"] = 8285,
+            },
+            ["narrative"] = "A former Twilight's Hammer camp lies in ruins, now overrun by elementals. Geologist Larksbane hopes the tablet fragments scattered there will explain why the cult came to Silithus. Bring her enough pieces to put the tablet back together.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8285] = {
+            ["chain"] = {
+                ["next"] = 8279,
+                ["prev"] = 8284,
+            },
+            ["narrative"] = "The tablet is restored, but no one at Cenarion Hold can read it. Rumor has it that Hermit Ortell deserted the cult and now lives alone south of Southwind Village. Geologist Larksbane sends you to him with the tablet in the hope that he can make sense of it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8286] = {
+            ["narrative"] = "Baristolth of the Shifting Sands tells how death had nearly claimed him when he was saved and bound to his duty as a Watcher. Now a second war looms over the desert. He asks you to travel to the Caverns of Time in Tanaris and find out whether Anachronos has returned.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8287] = {
+            ["chain"] = {
+                ["prev"] = 8279,
+            },
+            ["narrative"] = "Using the lexicon, Hermit Ortell has deciphered the tablet, and what it says may help against the cult. Fearing the cult still hunts him, he stays in hiding. Take the transcription to Commander Mar'alith at Cenarion Hold.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
         },
         [829] = {
             ["chain"] = {
@@ -7610,6 +7758,45 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Durotar",
         },
+        [8304] = {
+            ["chain"] = {
+                ["next"] = 8306,
+            },
+            ["narrative"] = "Commander Mar'alith fears for his beloved Natalia. For weeks she acted strangely and insisted on continuing her research, then she vanished. With no soldiers to spare for a search, he asks you to question the people of Bronzebeard's Encampment south of Cenarion Hold, where she was last headed.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8306] = {
+            ["chain"] = {
+                ["prev"] = 8304,
+            },
+            ["narrative"] = "The clues point to Hive'Regal in the south, and word is that Natalia has lost her mind. Commander Mar'alith urges you to bring companions and to speak with the dwarves at Bronzebeard's Encampment first. His parting words weigh heavily: do what you must.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8307] = {
+            ["narrative"] = "Calandrath finds desert life hard: the food at Cenarion Hold is monotonous, and herbs are scarce out here. The Twilight's Hammer cultists at the camp west of the hold hunt sandworms for food, even though the meat is very bitter. Look around their camp to learn how they prepare it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8308] = {
+            ["narrative"] = "You have found a lost letter from Brann Bronzebeard. In it he reports losses among his expedition and asks that the news reach his old camp, and that his monkey be well looked after. Deliver the letter to Bronzebeard's Encampment in southern Silithus.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8309] = {
+            ["chain"] = {
+                ["prev"] = 8304,
+            },
+            ["narrative"] = "Since the first expedition and Natalia's disappearance, the silithid have grown more active. Rutgar Glyphshaper suspects a link to the glyphed crystals inside their hives. Use the geologist's transcription kit to take rubbings of the glyphs in Hive'Ashi, Hive'Zora and Hive'Regal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
         [831] = {
             ["chain"] = {
                 ["prev"] = 830,
@@ -7619,11 +7806,102 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Durotar",
         },
+        [8310] = {
+            ["chain"] = {
+                ["prev"] = 8304,
+            },
+            ["narrative"] = "Frankal Stonebridge believes an elixir could help decipher the language and glyphs of the silithid and Qiraji, building on Rutgar Glyphshaper's work. For that he needs a silithid brain from each hive: Hive'Ashi, Hive'Zora and Hive'Regal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8313] = {
+            ["narrative"] = "The sandworm recipe is easy enough to read, but it calls for herbs and spices you don't recognize. Calandrath knows a lot about desert plants and may be able to make sense of it. Take the torn recipe page to the inn at Cenarion Hold.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8314] = {
+            ["chain"] = {
+                ["next"] = 8315,
+            },
+            ["narrative"] = "Thanks to the rubbings, Rutgar Glyphshaper has reproduced glyphs that seem to be used to send messages to the silithid. What the crystals hold, however, remains locked away. Take the glyphed crystal prism to Geologist Larksbane at Cenarion Hold; she may know more.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8315] = {
+            ["chain"] = {
+                ["prev"] = 8314,
+            },
+            ["narrative"] = "The glyphs depict a meeting with a Qiraji emissary beside a dragon's bones. Geologist Larksbane believes their code can call him forth, and he carries the mechanism that unlocks the crystals. Draw the glyphs of calling in the sand at the Bones of Grakkarond, and bring a small army.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8317] = {
+            ["narrative"] = "With the new recipe in hand, Calandrath wants to make Smoked Desert Dumplings today and asks you to help with the cooking. Bring ten of them to the inn at Cenarion Hold.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8318] = {
+            ["narrative"] = "The Twilight's Hammer groups communicate through encrypted texts. Bor Wildmane doesn't need to read them to know they matter: every text taken out of circulation hampers the cult's coordination in Silithus. Bring him ten of them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
         [832] = {
             ["narrative"] = "The pendant you found in the cultists' cave whispers. A voice speaks to its former wearer, names Neeru Fireblade and warns of an attack. He should learn what the pendant reveals.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Durotar",
+        },
+        [8320] = {
+            ["chain"] = {
+                ["next"] = 8321,
+            },
+            ["narrative"] = "What the Twilight's Hammer rituals in Silithus are for is still unclear, but the threat demands action now. Huum Wildmane knows the geolords lead the cult's western camps. Strike there and cut the cult off at its head.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8321] = {
+            ["chain"] = {
+                ["prev"] = 8320,
+            },
+            ["narrative"] = "Another Twilight's Hammer base has been found in a cave in northeastern Silithus. Huum Wildmane wants you to deal with its leader, Vyral the Vile, and bring back Vyral's Signet Ring as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8323] = {
+            ["chain"] = {
+                ["prev"] = 8279,
+            },
+            ["narrative"] = "With the lexicon, Hermit Ortell can also read the cult's secret bulletins and learn whether he is still being hunted. Bring him encrypted Twilight texts, and he will share whatever else of use he finds in them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8331] = {
+            ["chain"] = {
+                ["next"] = 8332,
+            },
+            ["narrative"] = "The raids on the camps have revealed that an even darker power, the Abyssal Council, controls the Twilight's Hammer through the wind stones. The next step calls for a skilled crafter. Huum Wildmane sends you to Aurel Goldleaf at Cenarion Hold.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8332] = {
+            ["chain"] = {
+                ["next"] = 8349,
+                ["prev"] = 8331,
+            },
+            ["narrative"] = "To lure a duke of the council through a wind stone, you must pose as a Twilight's Hammer leader. Aurel Goldleaf can reproduce the badge of rank you need, a medallion of station. For that she needs a large brilliant shard and three abyssal crests.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
         },
         [834] = {
             ["chain"] = {
@@ -7634,6 +7912,44 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Durotar",
         },
+        [8341] = {
+            ["chain"] = {
+                ["next"] = 8351,
+                ["prev"] = 8343,
+            },
+            ["narrative"] = "The lords of the council receive only the highest-ranking Twilight's Hammer leaders, and only at greater wind stones. Aurel Goldleaf wants to add a ring of lordship to your disguise. To reproduce it, she needs five large brilliant shards and three abyssal signets.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8343] = {
+            ["chain"] = {
+                ["next"] = 8341,
+            },
+            ["narrative"] = "Aurel Goldleaf believes she has found a way to summon and fight a ruling member of the Abyssal Council. Your standing with the Cenarion Circle makes you the one to hear her dangerous plan. Huum Wildmane sends you to her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8348] = {
+            ["chain"] = {
+                ["prev"] = 8349,
+            },
+            ["narrative"] = "Now that you can summon a duke of the council, Bor Wildmane wants to strike at the council directly. A duke's defeat should put fear into its underlings. Bring him the abyssal signet as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8349] = {
+            ["chain"] = {
+                ["next"] = 8348,
+                ["prev"] = 8332,
+            },
+            ["narrative"] = "With the medallion, you can now call a duke of the council. Bor Wildmane, who is preparing the strike against the council, knows how to make use of it. Aurel Goldleaf sends you to him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
         [835] = {
             ["chain"] = {
                 ["prev"] = 834,
@@ -7643,6 +7959,25 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Durotar",
         },
+        [8351] = {
+            ["chain"] = {
+                ["next"] = 8352,
+                ["prev"] = 8341,
+            },
+            ["narrative"] = "Disguised as a high-ranking cultist, you are ready for an even harder mission. Bor Wildmane is planning a strike against the council, and Aurel Goldleaf asks you to speak with him about it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8352] = {
+            ["chain"] = {
+                ["prev"] = 8351,
+            },
+            ["narrative"] = "Bor Wildmane wants you to take on a lord of the council and warns that it cannot be done without a well-prepared fighting force. He asks for an abyssal scepter as proof and promises special recognition for it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
         [836] = {
             ["chain"] = {
                 ["prev"] = 485,
@@ -7651,6 +7986,12 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "the Hinterlands",
+        },
+        [8361] = {
+            ["narrative"] = "The elementals summoned by the Twilight's Hammer give the cult its orders. Bor Wildmane wants to disrupt that chain of command: contact an abyssal templar, defeat it and bring back its abyssal crest as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
         },
         [8365] = {
             ["narrative"] = "Haughty Modiste dresses the powerful all across Azeroth and needs fresh stock for her business: pirate hats. The Southsea pirates in their cove on the eastern coast of Tanaris wear just the thing. Bring her twenty of them.",
@@ -8203,6 +8544,12 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Barrens",
         },
+        [8800] = {
+            ["narrative"] = "The badges you earn on assignments for Cenarion Hold show your commitment to the Cenarion Circle. Windcaller Kaldon sends you to the blacksmith Vargus, who keeps gear set aside for those who serve.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
         [881] = {
             ["chain"] = {
                 ["next"] = 905,
@@ -8240,6 +8587,24 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "the Barrens",
+        },
+        [8857] = {
+            ["narrative"] = "At the fallen Colossus of Ashi, Colossus Researcher Nestor collects fresh samples of its husk. Oglethorpe Obnoticus in Booty Bay wants one, but the samples spoil quickly. Take one of the samples and hurry to Booty Bay.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8858] = {
+            ["narrative"] = "Colossus Researcher Eazel is stuck at the Colossus of Regal collecting samples from the overgrown bug, likely until the small hours. Overseer Oilfist in the Searing Gorge pays well for fresh specimens. Take one to him at Thorium Point, and be quick.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [8859] = {
+            ["narrative"] = "The sample from the Colossus of Zora was recovered at great risk, and Lord Maxwell Tyrosus is eagerly awaiting it. He believes the colossus may hold secrets useful against the Scourge. Colossus Researcher Sophia asks you to carry it to Light's Hope Chapel in the Eastern Plaguelands while it is still fresh.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
         },
         [886] = {
             ["chain"] = {
@@ -8537,6 +8902,24 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Stranglethorn Vale",
+        },
+        [9416] = {
+            ["chain"] = {
+                ["next"] = 9422,
+            },
+            ["narrative"] = "Scout Bloodfist takes you for one of General Kirika's new recruits. The desert wears her troops down while the dwarves get reinforcements daily, and the Horde cannot afford to lose ground in the struggle for Silithus's resources. Report to her at the Horde camp near Hive'Regal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
+        },
+        [9422] = {
+            ["chain"] = {
+                ["prev"] = 9416,
+            },
+            ["narrative"] = "The Horde was tapping Silithus's crystals before the Alliance understood their worth. Now General Kirika needs more hands to gather silithyst so the Alliance cannot seize the reserves. Find silithyst and bring it to the silithyst extractor.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Silithus",
         },
         [964] = {
             ["chain"] = {
