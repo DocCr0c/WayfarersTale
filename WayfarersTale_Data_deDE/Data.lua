@@ -34,15 +34,23 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:12738"] = "Dalsons Plumpskloschlüssel",
         ["item:12739"] = "Dalsons Schrankschlüssel",
         ["item:12822"] = "Toxinschrecken-Tröpfchen",
+        ["item:12894"] = "Josephs Ehering",
         ["item:12900"] = "Annalen von Darrowshire",
+        ["item:12954"] = "Davils Buchband",
+        ["item:12955"] = "Redpaths Schild",
         ["item:13542"] = "Dämonenkasten",
         ["item:13546"] = "Blutbauchfisch",
         ["item:14047"] = "Runenstoff",
         ["item:14610"] = "Arajs Skarabäus",
+        ["item:14613"] = "Taelans Hammer",
         ["item:14619"] = "Skelettfragmente",
+        ["item:14625"] = "Symbol der verlorenen Ehre",
         ["item:15750"] = "Szepter des Lichts",
         ["item:15803"] = "Buch der Uralten",
+        ["item:15847"] = "Quel'Thalas-Registratur",
         ["item:15849"] = "Geisterplasma",
+        ["item:15850"] = "Fellflicken von Dämmerschwinge",
+        ["item:15868"] = "Befehl des obersten Kreuzzüglers",
         ["item:15924"] = "Weichschaliges Muschelfleisch",
         ["item:17114"] = "Arajs Phylakterium-Splitter",
         ["item:17322"] = "Auge des Glutsehers",
@@ -149,6 +157,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10920"] = "Kelek Skykeeper",
         ["npc:10921"] = "Taronn Redfeather",
         ["npc:10922"] = "Greta Mosshoof",
+        ["npc:10926"] = "Pamela Redpath",
+        ["npc:10927"] = "Marlene Redpath",
         ["npc:10929"] = "Haleh",
         ["npc:10941"] = "Wizlo Bearingshiner",
         ["npc:10976"] = "Jeziba",
@@ -156,10 +166,15 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10978"] = "Legacki",
         ["npc:11019"] = "Jessir Moonbow",
         ["npc:11022"] = "Alexi Barov",
+        ["npc:11033"] = "Smokey LaRue",
+        ["npc:11034"] = "Lord Maxwell Tyrosus",
         ["npc:11036"] = "Leonid Barthalomew der Geachtete",
+        ["npc:11038"] = "Verwalter Alen",
         ["npc:11039"] = "Fürst Nicholas Zverenhoff",
         ["npc:11055"] = "Schattenpriesterin Vandis",
         ["npc:11057"] = "Apotheker Dithers",
+        ["npc:11063"] = "Carlin Redpath",
+        ["npc:11140"] = "Egan",
         ["npc:11259"] = "Nataka Longhorn",
         ["npc:11286"] = "Magistrat Marduke",
         ["npc:11317"] = "Jinar'Zillen",
@@ -176,6 +191,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11624"] = "Taiga Wisemane",
         ["npc:11625"] = "Cork Gizelton",
         ["npc:11626"] = "Rigger Gizelton",
+        ["npc:11629"] = "Jessica Redpath",
         ["npc:11754"] = "Meggi Peppinrocker",
         ["npc:11755"] = "Harlo Wigglesworth",
         ["npc:11758"] = "Andi Lynn",
@@ -192,11 +208,17 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11864"] = "Tammra Windfield",
         ["npc:11872"] = "Myranda die Vettel",
         ["npc:11877"] = "Roon Wildmane",
+        ["npc:11878"] = "Nathanos Blightcaller",
+        ["npc:11896"] = "Blutschlinger",
+        ["npc:11898"] = "Kreuzzüglerlord Valdelmar",
         ["npc:11920"] = "Goggeroc",
+        ["npc:11936"] = "Grafiker Renfray",
         ["npc:11943"] = "Magga",
         ["npc:12031"] = "Mail'Lahii",
         ["npc:12277"] = "Melizza Brimbuzzle",
+        ["npc:12339"] = "Demetria",
         ["npc:12340"] = "Drulzegar Skraghook",
+        ["npc:12384"] = "Augustus der Meschuggene",
         ["npc:12576"] = "Grish Longrunner",
         ["npc:12696"] = "Senani Thunderheart",
         ["npc:12717"] = "Muglash",
@@ -239,6 +261,11 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:15526"] = "Meridith die Meerjungfrau",
         ["npc:16012"] = "Mokvar",
         ["npc:16014"] = "Mux Manascrambler",
+        ["npc:16016"] = "Anthion Harmon",
+        ["npc:16031"] = "Ysida Harmon",
+        ["npc:16212"] = "Einsatzkommandant Metz",
+        ["npc:16226"] = "Wache Didier",
+        ["npc:16254"] = "Feldmarschall Chambers",
         ["npc:16399"] = "Verräter der Blutsegelbukaniere",
         ["npc:1776"] = "Magtoor",
         ["npc:1842"] = "Hochlord Taelan Fordring",
@@ -533,6 +560,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["object:177491"] = "Termitenfass",
         ["object:177787"] = "Rackmores Logbuch",
         ["zone:1377"] = "Silithus",
+        ["zone:139"] = "Östliche Pestländer",
         ["zone:14"] = "Durotar",
         ["zone:1497"] = "Undercity",
         ["zone:15"] = "Marschen von Dustwallow",
@@ -4529,6 +4557,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Geheime Treffen der Grimmtotem.",
             ["zone"] = "Tausend Nadeln",
         },
+        [5065] = {
+            ["chain"] = {
+                ["next"] = 4788,
+                ["prev"] = 3528,
+            },
+            ["narrative"] = "Ausgrabungsleiter Ironboot ist überzeugt, dass der Troll, mit dem du gesprochen hast, gelogen hat. Die Prophezeiung von Mosh'aru steht nicht auf zwei, sondern auf sechs Schrifttafeln, und was in den übrigen steht, bereitet ihm Sorgen. Die dritte und die vierte Tafel sollen Trolle der Moosschinder in den Östlichen Pestländern bei sich haben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Prophezeiung ist länger als gedacht.",
+            ["zone"] = "Östliche Pestländer",
+        },
         [5067] = {
             ["chain"] = {
                 ["prev"] = 5047,
@@ -4762,12 +4801,32 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Gemisch für den Meister in Undercity.",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
+        [5142] = {
+            ["chain"] = {
+                ["next"] = 5149,
+            },
+            ["narrative"] = "Als die Schlacht um Darrowshire begann, hat Marlene Redpath ihre Nichte Pamela versteckt. Was danach aus dem Mädchen wurde, weiß sie nicht, und selbst als wandernder Geist lässt ihr diese Frage keine Ruhe. Sie bittet dich, in Darrowshire nach Pamela zu suchen, östlich hinter Gahrrons Trauerfeld.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Tante sucht ihre verschollene Nichte.",
+            ["zone"] = "Östliche Pestländer",
+        },
         [5147] = {
             ["narrative"] = "Am Freiwindposten hängt ein Steckbrief: Arnak Grimmtotem wird wegen Mordes und Entführung gesucht. Er treibt sich beim Düsterwolkengipfel herum. Wer ihn zur Rechenschaft zieht, soll Klippenbehüter Longhorn einen Beweis bringen.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Mörder auf dem Steckbrief.",
             ["zone"] = "Tausend Nadeln",
+        },
+        [5149] = {
+            ["chain"] = {
+                ["prev"] = 5142,
+            },
+            ["narrative"] = "Pamela Redpath wartet in ihrem Elternhaus auf ihren Vater, der in den Kampf gezogen ist. Tante Marlene hat ihr gesagt, sie solle hierbleiben, doch er ist schon lange fort, und manchmal kommen böse Leute und flüstern ihr etwas zu. Wenn es dunkel wird, möchte sie mit ihrer Puppe spielen, aber die hat sie im Ort liegen lassen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein kleines Mädchen vermisst seine Puppe.",
+            ["zone"] = "Östliche Pestländer",
         },
         [515] = {
             ["chain"] = {
@@ -4786,6 +4845,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Panther mit wertvollem Halsschmuck.",
             ["zone"] = "Tausend Nadeln",
+        },
+        [5152] = {
+            ["chain"] = {
+                ["next"] = 5153,
+                ["prev"] = 5149,
+            },
+            ["narrative"] = "Pamela Redpath weiß nicht, wo ihr Vater und der Rest ihrer Familie geblieben sind, und wartet weiter in ihrem Haus. Tante Marlene wüsste vielleicht eine Antwort. Pamela bittet dich, Marlene Redpath aufzusuchen, die du südlich der Ruinen von Andorhal in den Westlichen Pestländern findest.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Vielleicht weiß Tante Marlene mehr.",
+            ["zone"] = "Östliche Pestländer",
+        },
+        [5153] = {
+            ["chain"] = {
+                ["next"] = 5154,
+                ["prev"] = 5152,
+            },
+            ["narrative"] = "Pamelas Vater Joseph wurde von der Geißel verdorben, und Marlene Redpath glaubt nicht, dass er je wieder bei seiner Tochter sein kann. Vielleicht lässt sich sein Schicksal aber doch noch ändern. Unter seinem Grabstein draußen bei den Gräbern liegt sein Ehering. Bring Josephs Ehering zu Chromie, einer sonderbaren Gnomin, die in der verfallenen Gaststätte im Nordwesten von Andorhal wohnt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ehering und eine seltsame Gnomin.",
+            ["zone"] = "Östliche Pestländer",
         },
         [5154] = {
             ["chain"] = {
@@ -4918,6 +4999,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Beinplatten für den Kampf gegen Drachen.",
             ["zone"] = "Westliche Pestländer",
         },
+        [5168] = {
+            ["chain"] = {
+                ["prev"] = 5210,
+            },
+            ["narrative"] = "Die Annalen von Darrowshire nennen die Helden der Schlacht und die Erinnerungsstücke, die von ihnen geblieben sind. Carlin Redpath möchte zwei davon wiederhaben: das Buchband von Davil Lightfire und den Schild seines Bruders Joseph, Captain Redpath. Bring ihm Davils Buchband und Redpaths Schild.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Erinnerungsstücke an die Helden von Darrowshire.",
+            ["zone"] = "Östliche Pestländer",
+        },
         [517] = {
             ["chain"] = {
                 ["next"] = 524,
@@ -4939,6 +5030,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Die Oger von Alterac müssen weniger werden.",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [5181] = {
+            ["chain"] = {
+                ["prev"] = 5210,
+            },
+            ["narrative"] = "Die Annalen von Darrowshire erzählen auch von den Feinden der Stadt und davon, was von ihnen übrig blieb. Carlin Redpath ist überzeugt, dass auch diese Überreste für deine Aufgabe wichtig sind. Er bittet dich um den Schädel von Horgus und das zertrümmerte Schwert von Marduk.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Auch die Feinde von Darrowshire haben Spuren hinterlassen.",
+            ["zone"] = "Östliche Pestländer",
         },
         [519] = {
             ["chain"] = {
@@ -4991,6 +5092,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Peiniger soll büßen, und ein Paladin soll heimkehren.",
             ["zone"] = "Teufelswald",
         },
+        [5206] = {
+            ["chain"] = {
+                ["next"] = 5941,
+            },
+            ["narrative"] = "Chromie braucht für einen mächtigen Zauber noch eine letzte Zutat: Schädel von Kriegern der Geißel, die bei Darrowshire gekämpft haben. Carlin Redpath gibt dir einen verzauberten Kristall, der über einem solchen Schädel widerhallt. Jage die Champions der Geißel im Norden und Westen und bring ihm fünf widerhallende Schädel und den Kristall.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Schädel aus der Schlacht um Darrowshire.",
+            ["zone"] = "Östliche Pestländer",
+        },
         [521] = {
             ["chain"] = {
                 ["prev"] = 520,
@@ -5000,6 +5111,27 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Die Krone für Undercity.",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [5210] = {
+            ["chain"] = {
+                ["next"] = 5181,
+                ["prev"] = 5154,
+            },
+            ["narrative"] = "Mit ihrer Magie hat Chromie die Annalen von Darrowshire um neue Seiten ergänzt, die über die Schlacht hinaus erzählen. Daraus geht hervor, dass Josephs Bruder Carlin noch lebt. Bring die erweiterten Annalen zu Carlin Redpath in den Östlichen Pestländern; vielleicht kann er weiterhelfen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bruder, der die Schlacht überlebt hat.",
+            ["zone"] = "Östliche Pestländer",
+        },
+        [5211] = {
+            ["chain"] = {
+                ["prev"] = 5241,
+            },
+            ["narrative"] = "Viele der Verteidiger von Darrowshire sind als Diener der Geißel wieder auferstanden, und ihre Seelen sind darin gefangen. Carlin Redpath kann ihr Leid nicht länger ertragen. Er bittet dich, im Pestwald, bei Corins Kreuzung und in anderen Hochburgen der Geißel 15 Geister von Darrowshire aus ihren untoten Körpern zu befreien.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Verteidiger von Darrowshire finden keine Ruhe.",
+            ["zone"] = "Östliche Pestländer",
         },
         [5228] = {
             ["chain"] = {
@@ -5119,6 +5251,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Fest für die gefangenen Bauern.",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
+        [5241] = {
+            ["chain"] = {
+                ["next"] = 5211,
+                ["prev"] = 5149,
+            },
+            ["narrative"] = "Nachts hört Pamela Redpath manchmal ihren Onkel Carlin weinen, irgendwo weit im Osten, und sie hofft, dass er nicht um sie weint. Sie bittet dich, ihn zu suchen und ihm zu sagen, dass es ihr gut geht. Und er soll wissen, dass sie auf seine Geschichte von den Hasen und der Beerenmarmelade wartet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Onkel, der nachts weint.",
+            ["zone"] = "Östliche Pestländer",
+        },
         [5242] = {
             ["chain"] = {
                 ["prev"] = 5165,
@@ -5128,6 +5271,27 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Der Anführer des Schattenrats hat jetzt einen Namen.",
             ["zone"] = "Teufelswald",
+        },
+        [5264] = {
+            ["chain"] = {
+                ["next"] = 5265,
+                ["prev"] = 5263,
+            },
+            ["narrative"] = "Deine Taten für die Argentumdämmerung sind nicht unbemerkt geblieben. Lord Maxwell Tyrosus empfängt seit Jahren keine Fremden mehr, doch dich möchte er persönlich sprechen. Fürst Nicholas Zverenhoff schickt dich zu ihm in die Kapelle.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine seltene Audienz in der Kapelle.",
+            ["zone"] = "Östliche Pestländer",
+        },
+        [5265] = {
+            ["chain"] = {
+                ["prev"] = 5264,
+            },
+            ["narrative"] = "Der Argentumtresor ist seit Jahren verschlossen. Nun hält Lord Maxwell Tyrosus dich für würdig: Die Argentumdämmerung öffnet ihn für dich, und du darfst dir eine der Belohnungen nehmen, die sie für ihre treuesten Verbündeten aufbewahrt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Tresor, der lange verschlossen war.",
+            ["zone"] = "Östliche Pestländer",
         },
         [527] = {
             ["chain"] = {
@@ -5149,6 +5313,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Die Flüchtenden sollen nicht entkommen.",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [5281] = {
+            ["chain"] = {
+                ["next"] = 5282,
+            },
+            ["narrative"] = "Beim Fall von Stratholme stürzten sich viele Bewohner lieber in die Flammen der brennenden Stadt, als Diener der Geißel zu werden. Nun streifen sie als ruhelose Geister durch die Straßen. Verwalter Alen will ihnen helfen und schickt dich zu Egan, der mit Geistern und Seelen erstaunliche Dinge vollbringt und zuletzt bei Stratholme gesehen wurde.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Toten von Stratholme brauchen Hilfe.",
+            ["zone"] = "Östliche Pestländer",
         },
         [529] = {
             ["chain"] = {
@@ -5325,6 +5499,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Wo gab Ras Frostraunen sein Leben hin?",
             ["zone"] = "Westliche Pestländer",
         },
+        [5464] = {
+            ["chain"] = {
+                ["next"] = 5465,
+                ["prev"] = 5463,
+            },
+            ["narrative"] = "Bei Menethils Geschenk in Stratholme hat sich die Seele des Gefallenen an das Andenken geklammert, das für ihr früheres Leben steht, und es verwandelt. Du nimmst das seelengebundene Andenken an dich. Bring es zu Leonid Barthalomew dem Geachteten in den Östlichen Pestländern.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Andenken, an das sich eine Seele klammert.",
+            ["zone"] = "Östliche Pestländer",
+        },
         [5465] = {
             ["chain"] = {
                 ["next"] = 5466,
@@ -5366,6 +5551,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin wittert ein Geschäft mit Knochen.",
             ["zone"] = "Desolace",
+        },
+        [5503] = {
+            ["narrative"] = "Wer für die Argentumdämmerung gegen die Geißel kämpft, trägt ihre Anstecknadel. Damit darfst du die Geißelsteine der erschlagenen Untoten sammeln und sie gegen Belohnungen eintauschen. Fürst Nicholas Zverenhoff überreicht dir die Nadel und lädt dich ein, dich dem Kampf anzuschließen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Argentumdämmerung nimmt dich in ihre Reihen.",
+            ["zone"] = "Östliche Pestländer",
         },
         [5511] = {
             ["chain"] = {
@@ -5443,6 +5635,36 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Satyrn entweihen heiliges Land.",
             ["zone"] = "Azshara",
         },
+        [5542] = {
+            ["chain"] = {
+                ["next"] = 5742,
+            },
+            ["narrative"] = "Wenn du bei Tirion Fordring bleiben willst, sollst du dir deinen Unterhalt verdienen. In der Gegend gibt es genug Plagegeister, die eine Lektion vertragen könnten, und den Anfang machen die Seuchenhunde samt ihren Welpen. Viel kann er dir nicht bieten, aber eine warme Mahlzeit und ein Gespräch sind dir sicher.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Einsiedler bittet um ein wenig Hilfe.",
+            ["zone"] = "Östliche Pestländer",
+        },
+        [5543] = {
+            ["chain"] = {
+                ["next"] = 5742,
+            },
+            ["narrative"] = "Nicht nur in den Wäldern lauern in den Östlichen Pestländern Gefahren, auch vom Himmel her greifen Seuchenfledermäuse Reisende an. Tirion Fordring bittet dich, ihre Zahl zu verringern. Erschlage 30 von ihnen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gefahr aus der Luft.",
+            ["zone"] = "Östliche Pestländer",
+        },
+        [5544] = {
+            ["chain"] = {
+                ["next"] = 5742,
+            },
+            ["narrative"] = "Tirion Fordring gehen die Vorräte aus, die er teilen kann, und der Winter steht bevor. Das Fleisch der Aaswürmer hält sich lange, und anders als die übrigen Tiere hier hat die Seuche ihnen nichts anhaben können. Jage Aaslarven und Aasverschlinger und bring ihm 15 Scheiben Aaswurmfleisch.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Vorräte für den Winter.",
+            ["zone"] = "Östliche Pestländer",
+        },
         [556] = {
             ["narrative"] = "Die Magier von Dalaran lenken Elementare mithilfe magischer Marken, und Magus Wordeen Voidglare möchte einige davon untersuchen. Bewahrer Bel'varil schickt dich in die Gebiete der Zauberer westlich von Hillsbrad. Jeder Bürger Dalarans könnte eine Abgenutzte Steinmarke bei sich tragen, doch das Internierungslager ist sicherer als die Stadt selbst.",
             ["review"] = "checked",
@@ -5476,6 +5698,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Portale, die geschlossen werden müssen.",
             ["zone"] = "Desolace",
+        },
+        [5601] = {
+            ["chain"] = {
+                ["next"] = 5149,
+            },
+            ["narrative"] = "Jessica Redpath konnte aus Lordaeron fliehen, bevor die Geißel ihre Heimat überrannte, doch ihre Familie hatte weniger Glück. Sie fürchtet, dass alle bei der Schlacht um Darrowshire umgekommen sind, einem Dorf in den südlichen Hügeln der heutigen Östlichen Pestländer. Vor allem vermisst sie ihre kleine Schwester Pamela und bittet dich, dort nach ihr zu suchen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Schwester, die in Lordaeron zurückblieb.",
+            ["zone"] = "Östliche Pestländer",
         },
         [566] = {
             ["narrative"] = "Auf Befehl von Hochexekutorin Darthalia wird Baron Vardus wegen Verbrechen gegen die Verlassenen gesucht. Er ist ein hochrangiges Mitglied des Syndikats und wurde zuletzt im Hochland des Alteracgebirges nördlich von Tarrens Mühle gesehen. Er wird tot gesucht, und als Beweis zählt der Kopf von Baron Vardus.",
@@ -5543,6 +5775,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Federn von Raptoren für die Verzauberung.",
             ["zone"] = "Schlingendorntal",
         },
+        [5721] = {
+            ["chain"] = {
+                ["next"] = 5942,
+                ["prev"] = 5941,
+            },
+            ["narrative"] = "Mit den Relikten kann Chromie die Geister von Darrowshire noch einmal ihre Schlacht schlagen lassen, und vielleicht lässt sich Josephs Seele dabei retten. Leg das Reliktbündel auf den Marktplatz von Darrowshire und greif ein, wenn es darauf ankommt. Halte Davil Lightfire und Captain Redpath so lange wie nötig am Leben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine alte Schlacht wird noch einmal geschlagen.",
+            ["zone"] = "Östliche Pestländer",
+        },
         [573] = {
             ["chain"] = {
                 ["prev"] = 571,
@@ -5562,6 +5805,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Szepter, das Städte versenken kann.",
             ["zone"] = "Desolace",
+        },
+        [5742] = {
+            ["chain"] = {
+                ["next"] = 5781,
+            },
+            ["narrative"] = "Du hast hart gearbeitet, findet Tirion Fordring. Jetzt sollst du dich ausruhen und ihm zuhören, denn er möchte sich dir endlich richtig vorstellen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zeit, den Einsiedler kennenzulernen.",
+            ["zone"] = "Östliche Pestländer",
         },
         [575] = {
             ["narrative"] = "Drizzlik hat einen großen Auftrag für Stiefel bekommen, und seiner Werkstatt fehlen frische Häute. Die Flusskrokilisken am Fluss im Norden des Schlingendorntals liefern genau das Leder, mit dem er anfangen kann.",
@@ -5604,6 +5857,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Dicke Häute für das Innere der Stiefel.",
             ["zone"] = "Schlingendorntal",
+        },
+        [5781] = {
+            ["chain"] = {
+                ["next"] = 5845,
+                ["prev"] = 5742,
+            },
+            ["narrative"] = "Als Tirion Fordring verbannt wurde, erzählte Taelans Mutter dem Jungen, sein Vater sei gestorben. Sein liebstes Spielzeug, einen kleinen Kriegshammer nach dem Vorbild von Tirions eigenem, vergrub Taelan an Tirions falschem Grab im Tiefgewölbe, ganz im Süden der Östlichen Pestländer. Tirion bittet dich, Taelans Hammer zurückzuholen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Kinderspielzeug an einem falschen Grab.",
+            ["zone"] = "Östliche Pestländer",
         },
         [580] = {
             ["narrative"] = "Whiskey Slim hatte sich während eines Sturms an einer erbeuteten Kiste Portwein bedient, als eine Welle die Flaschen über Bord spülte. Jetzt droht ihm sein Kapitän mit der Peitsche. Die Flaschen sollen an der Küste des Hinterlands angespült worden sein, und er bittet dich, sie zurückzuholen.",
@@ -5683,6 +5947,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein kleines Geschenk zum Start.",
             ["zone"] = "Tal der Prüfungen",
+        },
+        [5845] = {
+            ["chain"] = {
+                ["next"] = 5846,
+                ["prev"] = 5781,
+            },
+            ["narrative"] = "Als Uther fiel und mit ihm der Orden der Silbernen Hand, stellte sich der junge Taelan in Northdale zum letzten Gefecht. Dort ließ er das Zeichen des Ordens zurück und sagte sich von allem los, was er kannte. Tirion Fordring bittet dich, im Nordosten der Östlichen Pestländer nach dem Symbol der verlorenen Ehre zu suchen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ehre, die in Northdale zurückblieb.",
+            ["zone"] = "Östliche Pestländer",
+        },
+        [5846] = {
+            ["chain"] = {
+                ["next"] = 5848,
+                ["prev"] = 5845,
+            },
+            ["narrative"] = "Ein Gemälde, das ihn mit seiner Frau und seinem Sohn zeigt, ist die liebste Erinnerung von Tirion Fordring. Gemalt hat es Grafiker Renfray, und vielleicht ist auf der Insel Caer Darrow noch etwas von dem Bild oder seinem Maler zu finden. Tirion bittet dich, dort nach Hinweisen zu suchen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Auf der Spur eines alten Familienbildes.",
+            ["zone"] = "Östliche Pestländer",
         },
         [585] = {
             ["chain"] = {
@@ -5871,6 +6157,27 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Hilferuf in einer Flasche.",
             ["zone"] = "Schlingendorntal",
         },
+        [5941] = {
+            ["chain"] = {
+                ["next"] = 5721,
+                ["prev"] = 5206,
+            },
+            ["narrative"] = "Mit jedem Relikt ist in Carlin Redpath die Sehnsucht nach Darrowshire gewachsen und der Wunsch, es vor seinem Schicksal zu bewahren. Chromie glaubt, dass das noch möglich ist. Bring das Reliktbündel zu ihr nach Andorhal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Relikte sind beisammen.",
+            ["zone"] = "Östliche Pestländer",
+        },
+        [5942] = {
+            ["chain"] = {
+                ["prev"] = 5721,
+            },
+            ["narrative"] = "Zum Dank für alles, was du für ihre Familie getan hast, gibt dir Pamela Redpath Josephs Schlüssel. Er passt zu einer Truhe hinter ihrem Haus, und was darin liegt, ist für dich bestimmt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Schlüssel als Dank.",
+            ["zone"] = "Östliche Pestländer",
+        },
         [5943] = {
             ["narrative"] = "Vor der Karawane liegt Mannorocs Koven. Normalerweise lassen die Dämonen die Gizeltons in Ruhe, doch diesmal sind die Kodos unruhig. Rigger Gizelton bietet dir Geld, wenn du die Karawane sicher hindurchbringst. Die Belohnung zahlt ihr Geschäftspartner Smeed Scrabblescrew in Scrabblescrews Lager.",
             ["review"] = "checked",
@@ -5957,6 +6264,20 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine verwundete Späherin braucht Hilfe.",
             ["zone"] = "Westliche Pestländer",
         },
+        [6021] = {
+            ["narrative"] = "Die untoten Trolle von Zaeldarr dem Ausgestoßenen rauben nachts Leichen und schleppen sie ins Tiefgewölbe. Verwalter Alen will, dass diese Raubzüge aufhören. Stell Zaeldarr im Tiefgewölbe und bring Alen den Kopf des Trolls.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Leichenräuber bei Nacht.",
+            ["zone"] = "Östliche Pestländer",
+        },
+        [6022] = {
+            ["narrative"] = "Solange du auf dem Hof von Nathanos Blightcaller bleibst, wird nicht ohne Zweck getötet, und deine erste Aufgabe ist es, seine Hunde zu füttern. Mit Mörser und Stößel ziehst du nach Corins Kreuzung, sammelst lebendige Fäulnis von frisch erschlagenen Untoten und zerstößt sie zu geronnener Fäulnis. Beeil dich, denn lebendige Fäulnis bleibt nicht lange lebendig.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Futter für die Hunde des Waldläuferlords.",
+            ["zone"] = "Östliche Pestländer",
+        },
         [6023] = {
             ["chain"] = {
                 ["next"] = 6025,
@@ -5968,6 +6289,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Zwei Anführer vor Hearthglen.",
             ["zone"] = "Westliche Pestländer",
         },
+        [6024] = {
+            ["narrative"] = "Auf einer Schriftrolle bittet ein Troll namens Hameya darum, getötet zu werden. Auf dem Weg nach Zul'Mashar aßen er und seine Brüder verdorbenes Fleisch und wurden infiziert. Nun drängt ihn die Stimme eines Lichs, sein Volk anzustecken. Hinter dem Tiefgewölbe hat er eine Truhe vergraben, und nur sein Schlüssel öffnet sie.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Troll bittet um seinen eigenen Tod.",
+            ["zone"] = "Östliche Pestländer",
+        },
         [6025] = {
             ["chain"] = {
                 ["prev"] = 6023,
@@ -5977,6 +6305,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Blick auf Hearthglen von oben.",
             ["zone"] = "Westliche Pestländer",
+        },
+        [6026] = {
+            ["chain"] = {
+                ["next"] = 6041,
+            },
+            ["narrative"] = "Smokey LaRue hat von der Argentumdämmerung einen Abrissauftrag angenommen und bietet dir an, den Lohn zu teilen. Während er die Bauwerke der Geißel markiert, sollst du das Material für die Sprengladungen besorgen: Thoriumbarren, eine Goldrute, hochexplosive Bomben und instabile Auslöser. Dafür brauchst du die Hilfe eines Schmieds und eines Ingenieurs.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Abrissauftrag mit geteiltem Lohn.",
+            ["zone"] = "Östliche Pestländer",
         },
         [6027] = {
             ["chain"] = {
@@ -6019,6 +6357,23 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Karten und Befehle der Piraten erbeuten.",
             ["zone"] = "Schlingendorntal",
+        },
+        [6041] = {
+            ["chain"] = {
+                ["prev"] = 6026,
+            },
+            ["narrative"] = "Smokey LaRue hat die Ziggurats und Schlachthäuser im Pestwald nordwestlich der Kapelle des Hoffnungsvollen Lichts markieren lassen. Leg in acht dieser Bauwerke sein spezielles Präparat am Mal der Zerstörung und sieh zu, dass du rechtzeitig wieder draußen bist. Das Zeug ist nämlich ziemlich instabil.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zeit für ein paar Explosionen.",
+            ["zone"] = "Östliche Pestländer",
+        },
+        [6042] = {
+            ["narrative"] = "Jedes Mal, wenn Nathanos Blightcaller mit seinen Hunden auf die Jagd nach der Geißel geht, fallen Seuchenfledermäuse über ihn her. Sich selbst darum zu kümmern, hält er für unter seiner Würde; für dich ist es eine gute Übung. Erschlage 20 giftige und 10 monströse Seuchenfledermäuse.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Fledermäuse, die einem Jäger lästig sind.",
+            ["zone"] = "Östliche Pestländer",
         },
         [605] = {
             ["chain"] = {
@@ -6089,12 +6444,36 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Händlerin, die nicht im Kochtopf enden will.",
             ["zone"] = "Desolace",
         },
+        [6133] = {
+            ["narrative"] = "Die Hochelfen in der Quel'Lithien-Lodge besitzen etwas, das Nathanos Blightcaller gehört: ein Schriftstück über sein Leben als Sterblicher. Was darin steht, geht dich nichts an, sagt er. Hol die Quel'Thalas-Registratur aus der Lodge im äußersten Norden und lass dabei so viel Leid zurück, wie du kannst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Dokument aus einem früheren Leben.",
+            ["zone"] = "Östliche Pestländer",
+        },
         [6134] = {
             ["narrative"] = "Im Südosten liegt ein Tal voller Gebeine, in dem Geister der Magram umgehen. Hornizz Brimbuzzle glaubt, dass ihre Geisterenergie den Zentauren eine Menge wert sein könnte. Mit der Kiste mit Geistermagneten, die er dir gibt, sollst du die Geister anlocken, sie besiegen und ihr Geisterplasma für ihn sammeln.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin will mit Geistern handeln.",
             ["zone"] = "Desolace",
+        },
+        [6135] = {
+            ["chain"] = {
+                ["prev"] = 6133,
+            },
+            ["narrative"] = "Bisher hast du die Aufträge von Nathanos Blightcaller erledigt, wenn auch nicht gerade schnell. Nun hält er dich für bereit für eine größere Herausforderung: Nördlich seines Hofs streift Dämmerschwinge umher, ein Albino unter den Dämonenfledermäusen. Spür ihn auf und bring Nathanos Blightcaller als Beweis einen Fellflicken von Dämmerschwinge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Jagd auf eine weiße Fledermaus.",
+            ["zone"] = "Östliche Pestländer",
+        },
+        [6136] = {
+            ["narrative"] = "Hinter der Kapelle des Hoffnungsvollen Lichts, westlich von Northdale, haust Blutschlinger, ein gewaltiges Madenungetüm. Nathanos Blightcaller hat durch ihn ganze Regimenter verloren, und je mehr er frisst, desto größer wird er. Nathanos rät dir, dir Verbündete zu suchen, bevor du ihn angreifst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ungetüm, das ganze Regimenter frisst.",
+            ["zone"] = "Östliche Pestländer",
         },
         [6142] = {
             ["narrative"] = "Mail'Lahii angelt schon ihr ganzes Leben lang und kennt den besten Köder. Weichschaliges Muschelfleisch ist für sie unschlagbar, dem kann kein Fisch widerstehen. Im Norden liegt ein Schiffswrack vor der Küste, und rund um das Wrack gibt es diese Muscheln reichlich.",
@@ -6110,6 +6489,59 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Rache für eine verlorene Mannschaft.",
             ["zone"] = "Desolace",
         },
+        [6144] = {
+            ["chain"] = {
+                ["next"] = 6145,
+            },
+            ["narrative"] = "Varimathras sucht fähige Helfer für eine heikle Unternehmung, und Nathanos Blightcaller hat dich empfohlen. Reise nach Undercity und hol dir dort deine Anweisungen. Denk daran, dass dein Auftreten auch auf den zurückfällt, der dich geschickt hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Undercity braucht fähige Helfer.",
+            ["zone"] = "Östliche Pestländer",
+        },
+        [6145] = {
+            ["chain"] = {
+                ["next"] = 6146,
+                ["prev"] = 6144,
+            },
+            ["narrative"] = "Die Kommandozentrale des Scharlachroten Kreuzzugs in Stratholme ist kaum anzugreifen, also will Varimathras stattdessen die Verbindungen kappen, von denen ihre Führung abhängt. Jeden Tag geht von dort ein Bericht nach Tyrs Hand. Spür in den Östlichen Pestländern den Purpurroten Kurier auf, nimm ihm den Befehl des obersten Kreuzzüglers ab und bring ihn zu Nathanos Blightcaller.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Befehl auf dem Weg nach Tyrs Hand.",
+            ["zone"] = "Östliche Pestländer",
+        },
+        [6146] = {
+            ["chain"] = {
+                ["next"] = 6147,
+                ["prev"] = 6145,
+            },
+            ["narrative"] = "Nathanos Blightcaller hat den abgefangenen Befehl auf seine Weise abgeändert. Nun soll er seinen Empfänger trotzdem erreichen. Reise nach Tyrs Hand südöstlich der Siedlung Marris, beiß dort in den faulen Apfel, der dich wie einen Scharlachroten aussehen lässt, und übergib den Befehl an Kreuzzüglerlord Valdelmar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gefälschter Befehl für den Kreuzzug.",
+            ["zone"] = "Östliche Pestländer",
+        },
+        [6147] = {
+            ["chain"] = {
+                ["next"] = 6148,
+                ["prev"] = 6146,
+            },
+            ["narrative"] = "Kreuzzüglerlord Valdelmar hat den Befehl ohne Argwohn angenommen und trifft bereits seine Vorbereitungen. Kehr mit dieser Nachricht zu Nathanos Blightcaller zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die List scheint aufzugehen.",
+            ["zone"] = "Östliche Pestländer",
+        },
+        [6148] = {
+            ["chain"] = {
+                ["prev"] = 6147,
+            },
+            ["narrative"] = "Die List hat Demetria, das Orakel und die Ratgeberin des obersten Kreuzzüglers, der man viele Siege gegen die Geißel zuschreibt, aus ihrem Versteck gelockt. Sie reist mit ihrem Gefolge auf der Straße von Tyrs Hand nach Stratholme. Nathanos Blightcaller will, dass du sie abfängst, bevor sie wieder in Sicherheit ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das Orakel ist unterwegs.",
+            ["zone"] = "Östliche Pestländer",
+        },
         [6161] = {
             ["narrative"] = "Rackmores Logbuch erzählt, wie Käpt'n Rackmore auf dem Weg zur Festung Feathermoon von Kreaturen aus dem Meer angegriffen wurde. Damit seine Feinde den Schatz nicht bekämen, versteckte er seine Truhe auf einer Insel vor der Küste von Desolace. Zum Öffnen braucht es zwei Schlüssel, einen silbernen und einen goldenen, und beide gingen verloren.",
             ["review"] = "checked",
@@ -6123,6 +6555,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Eine Witwe will Rache für ihren Mann.",
             ["zone"] = "Teufelswald",
+        },
+        [6164] = {
+            ["narrative"] = "Augustus der Meschuggene will endlich seinen Laden eröffnen, doch ohne sein Quittungsbuch kann er nicht Buch führen. Er hatte ein Zimmer im Gasthaus im Ort und meint, das Buch müsse noch dort liegen. Bring es ihm zurück, und er verspricht dir wahnsinnige Preise.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Händler ohne Quittungsbuch.",
+            ["zone"] = "Östliche Pestländer",
         },
         [617] = {
             ["narrative"] = "Freibeuter Bloads kennt ein einträgliches Geschäft mit Akirisschilfrohr, das die Naga für sich beanspruchen. Wozu es gut ist, weiß er selbst nicht, nur dass sein Kontakt gut dafür bezahlt. Sammle ihm einen ordentlichen Vorrat.",
@@ -8791,6 +9230,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Woher haben die Stacheleber ihre Waffen?",
             ["zone"] = "Brachland",
         },
+        [8930] = {
+            ["chain"] = {
+                ["next"] = 8945,
+                ["prev"] = 8927,
+            },
+            ["narrative"] = "Es heißt, Anthion Harmon sei am Tor von Stratholme von den Untoten erschlagen worden. Jetzt muss sich zeigen, ob die Erfindung des Goblins wirklich hält, was sie verspricht. Mokvar schickt dich mit dem extradimensionalen Geisterdetektor zum Eingang der Stadt, wo du versuchen sollst, mit Anthions Geist zu sprechen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Kann man mit den Toten reden?",
+            ["zone"] = "Östliche Pestländer",
+        },
         [894] = {
             ["chain"] = {
                 ["next"] = 900,
@@ -8800,6 +9250,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein geheimnisvolles Gerät der Goblins.",
             ["zone"] = "Brachland",
+        },
+        [8946] = {
+            ["chain"] = {
+                ["next"] = 8947,
+                ["prev"] = 8945,
+            },
+            ["narrative"] = "Ysida Harmon weiß, dass ihr Mann Anthion Harmon bei dem Versuch starb, sie zu retten, und dass er noch immer nicht zur Ruhe kommt. Er soll erfahren, dass sie in Sicherheit ist. Bring ihm als Beweis ihr Medaillon.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Medaillon als Lebenszeichen.",
+            ["zone"] = "Östliche Pestländer",
+        },
+        [8947] = {
+            ["chain"] = {
+                ["next"] = 8948,
+                ["prev"] = 8946,
+            },
+            ["narrative"] = "Ein Bruchstück von Valthalaks Medaillon ging an einen Zwerg namens Theldren, der es nicht wieder hergeben wollte. Inzwischen kämpft er als Gladiator für die Dunkeleisenzwerge, und Anthion Harmon meint, du müsstest ihm das Bruchstück mit Gewalt abnehmen. Um ihn zum Kampf zu bewegen, will Anthion aus Dunkeleisenbarren, verzaubertem Leder, Mondstoff und geschmeidigen unverwüstlichen Bälgen etwas Passendes herstellen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Vorbereitungen für einen erzwungenen Kampf.",
+            ["zone"] = "Östliche Pestländer",
         },
         [895] = {
             ["narrative"] = "Gazlowe hat ein Kopfgeld auf Baron Küstenschipper ausgesetzt, der die Piratenschiffe anführen soll. Wer die Belohnung will, muss eindeutig beweisen, dass der Gesuchte erledigt ist.",
@@ -8922,6 +9394,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Beute am Himmel über der Ebene.",
             ["zone"] = "Brachland",
         },
+        [9165] = {
+            ["narrative"] = "Mit deiner Hilfe hat sich die Karawane durch die Angriffe der Geißel gekämpft, und Wache Didier ist erleichtert. Jetzt muss nur noch Feldmarschall Chambers deine Verfügung des freien Geleits unterschreiben, und er warnt dich: Mit dem Feldmarschall ist nicht zu spaßen. Bring die unterschriebene Verfügung zu Einsatzkommandant Metz.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Unterschrift von einem gefürchteten Feldmarschall.",
+            ["zone"] = "Östliche Pestländer",
+        },
         [924] = {
             ["chain"] = {
                 ["prev"] = 809,
@@ -8963,6 +9442,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Knochen aus Andorhal für einen Schlüssel.",
             ["zone"] = "Westliche Pestländer",
+        },
+        [9665] = {
+            ["narrative"] = "Agenten der Verlassenen haben herausgefunden, dass die Allianz in den verlassenen Türmen der Östlichen Pestländer Stützpunkte errichten will. Das darf an der Ostgrenze der Verlassenen nicht geschehen. Erobere den Turm der Kronenwache, den Ostwallturm, den Nordpassturm und den Pestwaldturm und kehr dann zur Kapelle des Hoffnungsvollen Lichts zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Allianz greift nach den Türmen.",
+            ["zone"] = "Östliche Pestländer",
         },
         [969] = {
             ["chain"] = {
