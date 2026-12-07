@@ -59,6 +59,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:18962"] = "Zornstachels Drüsen",
         ["item:19023"] = "Katooms bester Köder",
         ["item:19034"] = "Lards Brotzeit",
+        ["item:20466"] = "Vyrals Siegelring",
         ["item:21027"] = "Lakmaerans Kadaver",
         ["item:21938"] = "Magmakern",
         ["item:3388"] = "Starker Trollbluttrank",
@@ -213,6 +214,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11898"] = "Kreuzzüglerlord Valdelmar",
         ["npc:11920"] = "Goggeroc",
         ["npc:11936"] = "Grafiker Renfray",
+        ["npc:11939"] = "Umber",
         ["npc:11943"] = "Magga",
         ["npc:12031"] = "Mail'Lahii",
         ["npc:12277"] = "Melizza Brimbuzzle",
@@ -237,12 +239,14 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:12863"] = "Warsongläufer",
         ["npc:12864"] = "Warsongvorhut",
         ["npc:12867"] = "Kuray'bin",
+        ["npc:13220"] = "Layo Starstrike",
         ["npc:13278"] = "Fürst Hydraxis",
         ["npc:1442"] = "Helgrum der Hurtige",
         ["npc:1443"] = "Fel'zerul",
         ["npc:1449"] = "Hexendoktor Unbagwa",
         ["npc:14508"] = "Short John Mithril",
         ["npc:14624"] = "Meisterschmied Burninate",
+        ["npc:14625"] = "Aufseher Oilfist",
         ["npc:14626"] = "Zuchtmeister Scrange",
         ["npc:14627"] = "Hansel Heavyhands",
         ["npc:14628"] = "Evonice Sootsmoker",
@@ -256,9 +260,28 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:14740"] = "Katoom der Angler",
         ["npc:14741"] = "Jäger Markhor",
         ["npc:14875"] = "Molthor",
+        ["npc:15170"] = "Rutgar Glyphshaper",
+        ["npc:15171"] = "Frankal Stonebridge",
+        ["npc:15174"] = "Calandrath",
+        ["npc:15176"] = "Vargus",
+        ["npc:15180"] = "Baristolth der Sandstürme",
+        ["npc:15181"] = "Kommandant Mar'alith",
+        ["npc:15182"] = "Vish Kozus",
+        ["npc:15183"] = "Geologin Larksbane",
+        ["npc:15189"] = "Beetix Ficklespragg",
+        ["npc:15190"] = "Noggle Ficklespragg",
+        ["npc:15191"] = "Windruferin Proudhorn",
         ["npc:15192"] = "Anachronos",
+        ["npc:15194"] = "Ortell der Einsiedler",
+        ["npc:15270"] = "Huum Wildmane",
+        ["npc:15282"] = "Aurel Goldleaf",
+        ["npc:15306"] = "Bor Wildmane",
         ["npc:15395"] = "Nafien",
         ["npc:15526"] = "Meridith die Meerjungfrau",
+        ["npc:15540"] = "Windrufer Kaldon",
+        ["npc:15797"] = "Kolossforscherin Sophia",
+        ["npc:15798"] = "Kolossforscher Nestor",
+        ["npc:15799"] = "Kolossforscher Eazel",
         ["npc:16012"] = "Mokvar",
         ["npc:16014"] = "Mux Manascrambler",
         ["npc:16016"] = "Anthion Harmon",
@@ -267,6 +290,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:16226"] = "Wache Didier",
         ["npc:16254"] = "Feldmarschall Chambers",
         ["npc:16399"] = "Verräter der Blutsegelbukaniere",
+        ["npc:17079"] = "General Kirika",
+        ["npc:17081"] = "Späher Bloodfist",
         ["npc:1776"] = "Magtoor",
         ["npc:1842"] = "Hochlord Taelan Fordring",
         ["npc:1855"] = "Tirion Fordring",
@@ -950,6 +975,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Bericht für Booty Bay.",
             ["zone"] = "Tausend Nadeln",
+        },
+        [1125] = {
+            ["chain"] = {
+                ["next"] = 1126,
+                ["prev"] = 1124,
+            },
+            ["narrative"] = "Der Südwindposten war einst ein Stützpunkt der Nachtelfen, bis die Silithiden ihn überrannten. Die gefallenen Druiden und Schildwachen finden dort bis heute keine Ruhe. Layo Starstrike bittet dich, ihre gequälten Geister zu befreien.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gequälte Geister spuken in den Ruinen des Südwindpostens.",
+            ["zone"] = "Silithus",
+        },
+        [1126] = {
+            ["chain"] = {
+                ["next"] = 6844,
+                ["prev"] = 1125,
+            },
+            ["narrative"] = "Layo Starstrike glaubt, dass die Silithiden auf Veränderungen in ihrer Umgebung reagieren. Im Turm beim Südwindposten haben sie einen Schwarmbau angelegt. Steig hinauf, finde einen Weg, den Schwarm aufzuscheuchen, und bring Layo Starstrike alles Ungewöhnliche, das du dabei entdeckst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Schwarmbau im Turm will aufgescheucht werden.",
+            ["zone"] = "Silithus",
         },
         [1127] = {
             ["chain"] = {
@@ -7532,6 +7579,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Vier Hände aus dem geschmolzenen Kern.",
             ["zone"] = "Azshara",
         },
+        [6844] = {
+            ["chain"] = {
+                ["next"] = 6845,
+                ["prev"] = 1126,
+            },
+            ["narrative"] = "Unter der Chitinschicht des Fundstücks aus dem Turm könnte sich ein Tagebuch verbergen. Umber, der Archivar des Zirkels des Cenarius, kann selbst schwer beschädigte Bücher wiederherstellen. Layo Starstrike bittet dich, das verkrustete Silithidenobjekt ins Dorf Nighthaven in Moonglade zu bringen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verkrustetes Fundstück für den Archivar in Moonglade.",
+            ["zone"] = "Silithus",
+        },
         [687] = {
             ["chain"] = {
                 ["next"] = 692,
@@ -8360,6 +8418,34 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Gelehrte zeigt sich dankbar.",
             ["zone"] = "Hinterland",
         },
+        [8277] = {
+            ["narrative"] = "Noggle Ficklespragg kam vom Kräutersammeln mit einer Vergiftung zurück, deren Wirkung Beetix Ficklespragg bisher nur verlangsamen konnte. Für ein Gegengift braucht sie Proben der Tiere, die ihn angegriffen haben könnten: Stachel von Steinpanzerskorpiden und Giftzähne von Sandhuschern aus der nördlichen Wüste.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Goblin ringt mit einem tödlichen Wüstengift.",
+            ["zone"] = "Silithus",
+        },
+        [8278] = {
+            ["chain"] = {
+                ["prev"] = 8277,
+            },
+            ["narrative"] = "Das erste Gegengift hat nicht gewirkt. Beetix Ficklespragg vermutet, dass Noggle Ficklespragg von einem stärkeren Tier weiter im Süden verletzt wurde. Damit sie das Mittel anpassen kann, braucht sie Stachel von Steinpanzerzangen und Steinpanzerschindern sowie Giftzähne von Felspirschern.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Noggles Leben hängt an einem neuen Gegengift.",
+            ["zone"] = "Silithus",
+        },
+        [8279] = {
+            ["chain"] = {
+                ["next"] = 8287,
+                ["prev"] = 8285,
+            },
+            ["narrative"] = "Ortell der Einsiedler braucht das Lexikon, mit dem die Schreiber der Twilight-Kultisten ihre Texte verfassen. Aus Vorsicht verwahrt jeder der drei Bewahrer der Twilight nur ein Kapitel. Durchsuche die Lager des Kults und bring Ortell alle drei.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Drei Kapitel, drei Hüter, ein Lexikon.",
+            ["zone"] = "Silithus",
+        },
         [828] = {
             ["chain"] = {
                 ["next"] = 827,
@@ -8370,6 +8456,81 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schamane weiß mehr über den Kult.",
             ["zone"] = "Durotar",
+        },
+        [8280] = {
+            ["chain"] = {
+                ["next"] = 8281,
+            },
+            ["narrative"] = "Burg Cenarius ist auf offene Versorgungswege angewiesen, doch Wüstenwürmer haben bereits eine Lieferung vernichtet. Windruferin Proudhorn bittet dich, die Baggerschläger zu dezimieren, damit die Karawanen wieder sicher durchkommen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Wüstenwürmer bedrohen den Nachschub der Burg.",
+            ["zone"] = "Silithus",
+        },
+        [8281] = {
+            ["chain"] = {
+                ["prev"] = 8280,
+            },
+            ["narrative"] = "Weniger Baggerschläger allein machen die Karawanen noch nicht sicher. Windruferin Proudhorn fürchtet, dass die größeren Verwandten der Würmer aus dem Süden die Lücke füllen. Halte die Baggerbrecher in Schach, bevor sie die Versorgungswege bedrohen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die größeren Würmer aus dem Süden rücken nach.",
+            ["zone"] = "Silithus",
+        },
+        [8282] = {
+            ["chain"] = {
+                ["prev"] = 8278,
+            },
+            ["narrative"] = "Auf der Flucht vor dem Skorpid Totenstachel hat Noggle Ficklespragg seinen Ranzen mit seltenen Reagenzien verloren, und er ist noch zu schwach, ihn selbst zu holen. Ohne diese Zutaten können er und Beetix Ficklespragg die Tränke für Burg Cenarius nicht herstellen. Such den Ranzen im südlichen Gebirge von Silithus.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Noggles Ranzen liegt irgendwo im südlichen Gebirge.",
+            ["zone"] = "Silithus",
+        },
+        [8283] = {
+            ["narrative"] = "Ein Steckbrief auf Burg Cenarius warnt vor Totenstachel, dem Terror der Wüste. Der Skorpid soll sich ins südliche Gebirge zurückgezogen haben und bedroht dort Patrouillen und Expeditionen. Vish Kozus, der Captain der Wache, zahlt eine Belohnung für die Zange des Skorpids.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Kopfgeld auf den gefürchtetsten Skorpid der Wüste.",
+            ["zone"] = "Silithus",
+        },
+        [8284] = {
+            ["chain"] = {
+                ["next"] = 8285,
+            },
+            ["narrative"] = "Ein ehemaliges Lager der Twilight-Kultisten liegt in Trümmern und wird heute von Elementaren beherrscht. Geologin Larksbane hofft, dass die dort verstreuten Bruchstücke einer Schrifttafel erklären, warum der Kult nach Silithus kam. Bring ihr genug davon, damit sie die Tafel zusammensetzen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Tafelbruchstücke könnten das Geheimnis des Kults lüften.",
+            ["zone"] = "Silithus",
+        },
+        [8285] = {
+            ["chain"] = {
+                ["next"] = 8279,
+                ["prev"] = 8284,
+            },
+            ["narrative"] = "Die Schrifttafel ist wiederhergestellt, doch auf Burg Cenarius kann sie niemand lesen. Gerüchten zufolge hat Ortell der Einsiedler dem Kult den Rücken gekehrt und lebt nun allein südlich des Südwindpostens. Geologin Larksbane schickt dich mit der Tafel zu ihm, in der Hoffnung, dass er sie entziffern kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Deserteur des Kults könnte die Tafel lesen.",
+            ["zone"] = "Silithus",
+        },
+        [8286] = {
+            ["narrative"] = "Baristolth der Sandstürme erzählt, wie er dem Tod schon nahe war, als man ihn rettete und an seine Pflicht als Wächter band. Nun steht der Wüste ein zweiter Krieg bevor. Er bittet dich, zu den Höhlen der Zeit in Tanaris zu reisen und herauszufinden, ob Anachronos zurückgekehrt ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Wächter fragt, ob Anachronos zurückgekehrt ist.",
+            ["zone"] = "Silithus",
+        },
+        [8287] = {
+            ["chain"] = {
+                ["prev"] = 8279,
+            },
+            ["narrative"] = "Mit dem Lexikon hat Ortell der Einsiedler die Schrifttafel entschlüsselt, und ihr Inhalt könnte im Kampf gegen den Kult helfen. Aus Angst, dass der Kult ihn noch immer jagt, bleibt er in seinem Versteck. Bring die Abschrift zu Kommandant Mar'alith auf Burg Cenarius.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die entschlüsselte Tafel muss zum Kommandanten.",
+            ["zone"] = "Silithus",
         },
         [829] = {
             ["chain"] = {
@@ -8392,6 +8553,50 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Schreiben mit einem fremden Siegel.",
             ["zone"] = "Durotar",
         },
+        [8304] = {
+            ["chain"] = {
+                ["next"] = 8306,
+            },
+            ["narrative"] = "Kommandant Mar'alith sorgt sich um seine geliebte Natalia. Wochenlang benahm sie sich seltsam und bestand darauf, ihre Forschungen fortzusetzen, dann verschwand sie. Ihm fehlen Soldaten für eine Suche. Zuletzt war sie auf dem Weg nach Bronzebeards Lager südlich von Burg Cenarius; befrag dort die Bewohner.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Kommandant vermisst seine geliebte Natalia.",
+            ["zone"] = "Silithus",
+        },
+        [8306] = {
+            ["chain"] = {
+                ["prev"] = 8304,
+            },
+            ["narrative"] = "Die Spuren führen in den Bau des Regalschwarms im Süden, und es heißt, Natalia habe den Verstand verloren. Kommandant Mar'alith rät dir, Gefährten mitzunehmen und vorher noch einmal mit den Zwergen in Bronzebeards Lager zu sprechen. Zum Abschied gibt er dir mit auf den Weg: Tu, was du tun musst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Natalias Spur führt tief in einen Silithidenbau.",
+            ["zone"] = "Silithus",
+        },
+        [8307] = {
+            ["narrative"] = "Calandrath tut sich schwer mit dem Leben in der Wüste: Das Essen auf Burg Cenarius ist eintönig, und Kräuter gibt es hier kaum. Die Twilight-Kultisten im Lager westlich der Burg jagen Sandwürmer und essen sie, obwohl das Fleisch sehr bitter ist. Sieh dich in ihrem Lager um, wie sie Sandwurmfleisch zubereiten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Wie macht der Kult bitteres Sandwurmfleisch genießbar?",
+            ["zone"] = "Silithus",
+        },
+        [8308] = {
+            ["narrative"] = "Du hast einen verlorenen Brief von Brann Bronzebeard gefunden. Darin berichtet er von Verlusten seiner Expedition und bittet, dass die Nachricht sein altes Lager erreicht und man sich gut um seinen Affen kümmert. Bring den Brief nach Bronzebeards Lager im südlichen Silithus.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Brief von Brann Bronzebeard, verloren im Sand.",
+            ["zone"] = "Silithus",
+        },
+        [8309] = {
+            ["chain"] = {
+                ["prev"] = 8304,
+            },
+            ["narrative"] = "Seit der ersten Expedition und Natalias Verschwinden sind die Silithiden unruhiger geworden. Rutgar Glyphshaper vermutet einen Zusammenhang mit den glyphenverzierten Kristallen in ihren Bauten. Fertige mit dem Abschriftenset für Geologen Abpausbilder der Glyphen in den Bauten des Ashi-, Zora- und Regalschwarms an.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Uralte Glyphen in drei Silithidenbauten.",
+            ["zone"] = "Silithus",
+        },
         [831] = {
             ["chain"] = {
                 ["prev"] = 830,
@@ -8402,12 +8607,114 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Papiere gehören in erfahrenere Hände.",
             ["zone"] = "Durotar",
         },
+        [8310] = {
+            ["chain"] = {
+                ["prev"] = 8304,
+            },
+            ["narrative"] = "Frankal Stonebridge glaubt, dass ein Elixier helfen könnte, Sprache und Glyphen der Silithiden und Qiraji zu entschlüsseln, und will damit auf der Arbeit von Rutgar Glyphshaper aufbauen. Dafür braucht er je ein Silithidengehirn aus dem Ashi-, dem Zora- und dem Regalschwarm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Zwerg braucht Gehirne für ein besonderes Elixier.",
+            ["zone"] = "Silithus",
+        },
+        [8313] = {
+            ["narrative"] = "Das Rezept für Sandwurmfleisch lässt sich gut lesen, doch es nennt Kräuter und Gewürze, die du nicht kennst. Calandrath weiß viel über die Pflanzen der Wüste und kann es vielleicht entschlüsseln. Bring die ausgerissene Rezeptseite ins Gasthaus von Burg Cenarius.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Rezept mit rätselhaften Zutaten.",
+            ["zone"] = "Silithus",
+        },
+        [8314] = {
+            ["chain"] = {
+                ["next"] = 8315,
+            },
+            ["narrative"] = "Dank der Abpausbilder konnte Rutgar Glyphshaper Glyphen nachbilden, mit denen offenbar Botschaften an die Silithiden gesendet werden. Was in den Kristallen steckt, bleibt ihm jedoch verschlossen. Bring das glyphenverzierte Kristallprisma zu Geologin Larksbane auf Burg Cenarius, vielleicht weiß sie weiter.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Kristallprisma für die Geologin.",
+            ["zone"] = "Silithus",
+        },
+        [8315] = {
+            ["chain"] = {
+                ["prev"] = 8314,
+            },
+            ["narrative"] = "Die Glyphen zeigen ein Treffen mit einem Abgesandten der Qiraji neben den Knochen eines Drachen. Geologin Larksbane glaubt, dass sich der Abgesandte mit dem Code der Glyphen herbeirufen lässt, und er trägt den Mechanismus, der die Kristalle öffnet. Zeichne die Glyphen der Anrufung bei den Knochen von Grakkarond in den Sand und bring genug Mitstreiter mit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ruf in den Sand, und vielleicht antwortet ein Qiraji.",
+            ["zone"] = "Silithus",
+        },
+        [8317] = {
+            ["narrative"] = "Mit dem neuen Rezept will Calandrath noch heute geräucherte Wüstenknödel zubereiten und bittet dich, beim Kochen zu helfen. Bring zehn Stück davon ins Gasthaus von Burg Cenarius.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Wüstenrezept will ausprobiert werden.",
+            ["zone"] = "Silithus",
+        },
+        [8318] = {
+            ["narrative"] = "Die Gruppen der Twilight-Kultisten verständigen sich über verschlüsselte Texte. Bor Wildmane muss sie nicht lesen können, um zu wissen, wie wichtig sie sind: Jeder Text, der dem Kult fehlt, stört seine Absprachen in Silithus. Bring ihm zehn davon.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ohne seine Botschaften gerät der Kult ins Stolpern.",
+            ["zone"] = "Silithus",
+        },
         [832] = {
             ["narrative"] = "Der Anhänger, den du in der Höhle der Kultisten gefunden hast, flüstert. Eine Stimme richtet sich an seinen früheren Träger, nennt Neeru Fireblade und warnt vor einem Angriff. Er sollte erfahren, was der Anhänger verrät.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schmuckstück, das Botschaften trägt.",
             ["zone"] = "Durotar",
+        },
+        [8320] = {
+            ["chain"] = {
+                ["next"] = 8321,
+            },
+            ["narrative"] = "Was die Rituale der Twilight-Kultisten in Silithus bezwecken, ist noch unklar, doch die Gefahr verlangt sofortiges Handeln. Huum Wildmane weiß, dass die Geolords die westlichen Lager des Kults anführen. Schlag dort zu und triff den Kult an seiner Spitze.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Schlag gegen die Anführer des Kults.",
+            ["zone"] = "Silithus",
+        },
+        [8321] = {
+            ["chain"] = {
+                ["prev"] = 8320,
+            },
+            ["narrative"] = "In einer Höhle im Nordosten von Silithus wurde ein weiterer Stützpunkt der Twilight-Kultisten entdeckt. Huum Wildmane will, dass du dir dessen Anführer, Vyral den Üblen, vornimmst. Bring ihm Vyrals Siegelring als Beweis.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Vyral der Üble versteckt sich in einer Höhle.",
+            ["zone"] = "Silithus",
+        },
+        [8323] = {
+            ["chain"] = {
+                ["prev"] = 8279,
+            },
+            ["narrative"] = "Mit dem Lexikon kann Ortell der Einsiedler auch die geheimen Rundschreiben des Kults lesen und herausfinden, ob man ihn noch immer jagt. Bring ihm verschlüsselte Texte der Twilight, dann teilt er mit dir, was er darin sonst noch Nützliches findet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Einsiedler will wissen, ob der Kult ihn noch jagt.",
+            ["zone"] = "Silithus",
+        },
+        [8331] = {
+            ["chain"] = {
+                ["next"] = 8332,
+            },
+            ["narrative"] = "Die Angriffe auf die Lager haben gezeigt, dass eine noch dunklere Macht, der Abyssische Rat, die Twilight-Kultisten über die Windsteine lenkt. Für den nächsten Schritt braucht es geschickte Hände. Huum Wildmane schickt dich zu Aurel Goldleaf auf Burg Cenarius.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Für den nächsten Schritt braucht es eine Handwerkerin.",
+            ["zone"] = "Silithus",
+        },
+        [8332] = {
+            ["chain"] = {
+                ["next"] = 8349,
+                ["prev"] = 8331,
+            },
+            ["narrative"] = "Um einen Fürsten des Rates durch einen Windstein zu locken, musst du dich als Anführer der Twilight-Kultisten ausgeben. Aurel Goldleaf kann das nötige Rangabzeichen nachbilden, ein Standesmedaillon. Dafür braucht sie einen großen glänzenden Splitter und drei abyssische Wappen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Verkleidung, die selbst einen Fürsten täuscht.",
+            ["zone"] = "Silithus",
         },
         [834] = {
             ["chain"] = {
@@ -8419,6 +8726,48 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Gestohlene Vorräte in den Klauen von Harpyien.",
             ["zone"] = "Durotar",
         },
+        [8341] = {
+            ["chain"] = {
+                ["next"] = 8351,
+                ["prev"] = 8343,
+            },
+            ["narrative"] = "Die Lords des Rates empfangen nur die ranghöchsten Anführer der Twilight-Kultisten, und das nur an großen Windsteinen. Aurel Goldleaf will deine Verkleidung um einen Herrschaftsring ergänzen. Für die Nachbildung braucht sie fünf große glänzende Splitter und drei abyssische Siegel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Für einen Lord braucht es einen Herrschaftsring.",
+            ["zone"] = "Silithus",
+        },
+        [8343] = {
+            ["chain"] = {
+                ["next"] = 8341,
+            },
+            ["narrative"] = "Aurel Goldleaf glaubt, einen Weg gefunden zu haben, ein herrschendes Mitglied des Abyssischen Rates zu beschwören und zu besiegen. Weil du beim Zirkel des Cenarius hohes Ansehen genießt, soll gerade dir dieser gefährliche Plan anvertraut werden. Huum Wildmane schickt dich zu ihr.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Aurel Goldleaf hat eine gefährliche Entdeckung gemacht.",
+            ["zone"] = "Silithus",
+        },
+        [8348] = {
+            ["chain"] = {
+                ["prev"] = 8349,
+            },
+            ["narrative"] = "Jetzt, da du einen Fürsten des Rates beschwören kannst, will Bor Wildmane den Rat direkt treffen. Ein besiegter Fürst soll seine Untergebenen das Fürchten lehren. Bring ihm das abyssische Siegel als Beweis.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Fürst des Rates soll fallen.",
+            ["zone"] = "Silithus",
+        },
+        [8349] = {
+            ["chain"] = {
+                ["next"] = 8348,
+                ["prev"] = 8332,
+            },
+            ["narrative"] = "Mit dem Medaillon kannst du nun einen Fürsten des Rates herbeirufen. Wie sich diese Gelegenheit nutzen lässt, weiß Bor Wildmane, der den Schlag gegen den Rat vorbereitet. Aurel Goldleaf schickt dich zu ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Bor Wildmane plant den nächsten Schlag.",
+            ["zone"] = "Silithus",
+        },
         [835] = {
             ["chain"] = {
                 ["prev"] = 834,
@@ -8429,6 +8778,27 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Wege durch die Schluchten sollen sicher werden.",
             ["zone"] = "Durotar",
         },
+        [8351] = {
+            ["chain"] = {
+                ["next"] = 8352,
+                ["prev"] = 8341,
+            },
+            ["narrative"] = "Mit der Verkleidung eines ranghohen Kultisten ist nun eine noch schwierigere Mission möglich. Bor Wildmane plant einen Schlag gegen den Rat, und Aurel Goldleaf bittet dich, mit ihm darüber zu sprechen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Bor Wildmane will dich sprechen.",
+            ["zone"] = "Silithus",
+        },
+        [8352] = {
+            ["chain"] = {
+                ["prev"] = 8351,
+            },
+            ["narrative"] = "Bor Wildmane will, dass du es mit einem Lord des Rates aufnimmst, und warnt dich: Ohne eine gut vorbereitete Streitmacht ist das nicht zu schaffen. Als Beweis verlangt er ein abyssisches Szepter und verspricht dafür eine besondere Anerkennung.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Lord des Rates, nur mit einer Streitmacht zu besiegen.",
+            ["zone"] = "Silithus",
+        },
         [836] = {
             ["chain"] = {
                 ["prev"] = 485,
@@ -8438,6 +8808,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein angeschlagener Roboter will nach Hause.",
             ["zone"] = "Hinterland",
+        },
+        [8361] = {
+            ["narrative"] = "Die Elementare, die die Twilight-Kultisten beschwören, geben dem Kult seine Befehle. Bor Wildmane will diese Befehlskette stören: Nimm Kontakt zu einem abyssischen Templer auf, besiege ihn und bring das abyssische Wappen als Beweis zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Templer der Elementare als erstes Ziel.",
+            ["zone"] = "Silithus",
         },
         [8365] = {
             ["narrative"] = "Die eingebildete Modeschöpferin kleidet die Mächtigen in ganz Azeroth ein und braucht Nachschub für ihr Geschäft: Piratenhüte. Die Südmeerfreibeuter in der Piratenbucht an der Ostküste von Tanaris tragen genau das Richtige. Bring ihr zwanzig davon.",
@@ -9057,6 +9434,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Das Wasser verändert die Tiere.",
             ["zone"] = "Brachland",
         },
+        [8800] = {
+            ["narrative"] = "Die Abzeichen, die du bei deinen Aufträgen für Burg Cenarius verdienst, zeigen deine Treue zum Zirkel des Cenarius. Windrufer Kaldon schickt dich zum Schmied Vargus, der dafür Ausrüstung bereithält.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Abzeichen gegen Ausrüstung.",
+            ["zone"] = "Silithus",
+        },
         [881] = {
             ["chain"] = {
                 ["next"] = 905,
@@ -9099,6 +9483,27 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Eine Feder, die schmerzt.",
             ["zone"] = "Brachland",
+        },
+        [8857] = {
+            ["narrative"] = "Kolossforscher Nestor sammelt frische Hüllenproben vom gefallenen Koloss des Ashischwarms. Oglethorpe Obnoticus in Booty Bay möchte eine haben, doch die Proben verderben schnell. Nimm eine davon und eile nach Booty Bay.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Probe vom Koloss, bevor sie verdirbt.",
+            ["zone"] = "Silithus",
+        },
+        [8858] = {
+            ["narrative"] = "Kolossforscher Eazel sitzt am Koloss des Regalschwarms fest und sammelt Proben von dem riesigen Insekt, wohl bis in die frühen Morgenstunden. Aufseher Oilfist in der sengenden Schlucht zahlt gut für frische Proben. Bring ihm schnell eine zur Thoriumspitze.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Aufseher Oilfist zahlt gut für frische Proben.",
+            ["zone"] = "Silithus",
+        },
+        [8859] = {
+            ["narrative"] = "Die Probe vom Koloss des Zoraschwarms wurde unter Lebensgefahr geborgen, und Lord Maxwell Tyrosus wartet schon ungeduldig darauf. Er glaubt, dass die Geheimnisse des Kolosses gegen die Geißel helfen könnten. Kolossforscherin Sophia bittet dich, die Probe zur Kapelle des Hoffnungsvollen Lichts in den Östlichen Pestländern zu bringen, solange sie noch frisch ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Probe vom Koloss für den Kampf gegen die Geißel.",
+            ["zone"] = "Silithus",
         },
         [886] = {
             ["chain"] = {
@@ -9431,6 +9836,26 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Kleider machen Seebären.",
             ["zone"] = "Schlingendorntal",
+        },
+        [9416] = {
+            ["chain"] = {
+                ["next"] = 9422,
+            },
+            ["narrative"] = "Späher Bloodfist hält dich für Verstärkung, die General Kirika angefordert hat. Die Wüste zehrt an ihren Truppen, während die Zwerge täglich Nachschub bekommen, und im Kampf um die Rohstoffe von Silithus darf die Horde keinen Boden verlieren. Melde dich bei ihr im Lager der Horde in der Nähe des Regalschwarmbaus.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Horde braucht Verstärkung im Wüstensand.",
+            ["zone"] = "Silithus",
+        },
+        [9422] = {
+            ["chain"] = {
+                ["prev"] = 9416,
+            },
+            ["narrative"] = "Die Horde nutzte die Kristalle von Silithus schon, als die Allianz ihren Wert noch gar nicht erkannt hatte. Nun braucht General Kirika mehr Hände, damit die Allianz die Vorräte nicht an sich reißt. Finde Silithyst und bring es zum Silithystextraktor.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Jeder Brocken Silithyst zählt im Kampf um die Wüste.",
+            ["zone"] = "Silithus",
         },
         [964] = {
             ["chain"] = {
