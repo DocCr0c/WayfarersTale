@@ -2,6 +2,8 @@
 
 ## 0.1.0 – unreleased
 
+- Stories: 47 Eastern Plaguelands quests (Horde and both factions) in German and English.
+
 - Stories: 36 Winterspring quests (Horde and both factions) in German and English.
 
 - Stories: 34 Azshara, 18 Blasted Lands and 12 Burning Steppes quests (Horde and both factions) in German and English.

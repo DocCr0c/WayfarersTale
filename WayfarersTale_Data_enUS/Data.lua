@@ -54,17 +54,29 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:12800"] = "Azerothian Diamond",
         ["item:12812"] = "Unfired Plate Gauntlets",
         ["item:12829"] = "Winterfall Crate",
+        ["item:12894"] = "Joseph's Wedding Ring",
         ["item:12900"] = "Annals of Darrowshire",
+        ["item:12954"] = "Davil's Libram",
+        ["item:12955"] = "Redpath's Shield",
+        ["item:12956"] = "Skull of Horgus",
+        ["item:12957"] = "Shattered Sword of Marduk",
         ["item:13194"] = "Felstone Field Cauldron Key",
         ["item:13542"] = "Demon Box",
         ["item:13546"] = "Bloodbelly Fish",
         ["item:14047"] = "Runecloth",
         ["item:14610"] = "Araj's Scarab",
+        ["item:14613"] = "Taelan's Hammer",
         ["item:14619"] = "Skeletal Fragments",
+        ["item:14625"] = "Symbol of Lost Honor",
         ["item:14645"] = "Unfinished Skeleton Key",
         ["item:15750"] = "Sceptre of Light",
+        ["item:15767"] = "Hameya's Key",
+        ["item:15785"] = "Zaeldarr's Head",
         ["item:15803"] = "Book of the Ancients",
+        ["item:15847"] = "Quel'Thalas Registry",
         ["item:15849"] = "Ghost-o-plasm",
+        ["item:15850"] = "Patch of Duskwing's Fur",
+        ["item:15868"] = "The Grand Crusader's Command",
         ["item:15924"] = "Soft-shelled Clam Meat",
         ["item:16006"] = "Delicate Arcanite Converter",
         ["item:17114"] = "Araj's Phylactery Shard",
@@ -188,6 +200,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10920"] = "Kelek Skykeeper",
         ["npc:10921"] = "Taronn Redfeather",
         ["npc:10922"] = "Greta Mosshoof",
+        ["npc:10926"] = "Pamela Redpath",
+        ["npc:10927"] = "Marlene Redpath",
         ["npc:10929"] = "Haleh",
         ["npc:10941"] = "Wizlo Bearingshiner",
         ["npc:10976"] = "Jeziba",
@@ -195,10 +209,15 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10978"] = "Legacki",
         ["npc:11019"] = "Jessir Moonbow",
         ["npc:11022"] = "Alexi Barov",
+        ["npc:11033"] = "Smokey LaRue",
+        ["npc:11034"] = "Lord Maxwell Tyrosus",
         ["npc:11036"] = "Leonid Barthalomew the Revered",
+        ["npc:11038"] = "Caretaker Alen",
         ["npc:11039"] = "Duke Nicholas Zverenhoff",
         ["npc:11055"] = "Shadow Priestess Vandis",
         ["npc:11057"] = "Apothecary Dithers",
+        ["npc:11063"] = "Carlin Redpath",
+        ["npc:11140"] = "Egan",
         ["npc:11259"] = "Nataka Longhorn",
         ["npc:11286"] = "Magistrate Marduke",
         ["npc:11317"] = "Jinar'Zillen",
@@ -214,6 +233,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11624"] = "Taiga Wisemane",
         ["npc:11625"] = "Cork Gizelton",
         ["npc:11626"] = "Rigger Gizelton",
+        ["npc:11629"] = "Jessica Redpath",
         ["npc:11754"] = "Meggi Peppinrocker",
         ["npc:11755"] = "Harlo Wigglesworth",
         ["npc:11758"] = "Andi Lynn",
@@ -230,11 +250,17 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11864"] = "Tammra Windfield",
         ["npc:11872"] = "Myranda the Hag",
         ["npc:11877"] = "Roon Wildmane",
+        ["npc:11878"] = "Nathanos Blightcaller",
+        ["npc:11896"] = "Borelgore",
+        ["npc:11898"] = "Crusader Lord Valdelmar",
         ["npc:11920"] = "Goggeroc",
+        ["npc:11936"] = "Artist Renfray",
         ["npc:12031"] = "Mai'Lahii",
         ["npc:12046"] = "Gor'marok the Ravager",
         ["npc:12277"] = "Melizza Brimbuzzle",
+        ["npc:12339"] = "Demetria",
         ["npc:12340"] = "Drulzegar Skraghook",
+        ["npc:12384"] = "Augustus the Touched",
         ["npc:12576"] = "Grish Longrunner",
         ["npc:12696"] = "Senani Thunderheart",
         ["npc:12717"] = "Muglash",
@@ -279,7 +305,13 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:15526"] = "Meridith the Mermaiden",
         ["npc:16012"] = "Mokvar",
         ["npc:16014"] = "Mux Manascrambler",
+        ["npc:16016"] = "Anthion Harmon",
+        ["npc:16031"] = "Ysida Harmon",
+        ["npc:16212"] = "Dispatch Commander Metz",
+        ["npc:16226"] = "Guard Didier",
+        ["npc:16254"] = "Field Marshal Chambers",
         ["npc:16399"] = "Bloodsail Traitor",
+        ["npc:17072"] = "Emmisary Gormok",
         ["npc:1776"] = "Magtoor",
         ["npc:1842"] = "Highlord Taelan Fordring",
         ["npc:1855"] = "Tirion Fordring",
@@ -4151,6 +4183,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Thousand Needles",
         },
+        [5065] = {
+            ["chain"] = {
+                ["next"] = 4788,
+                ["prev"] = 3528,
+            },
+            ["narrative"] = "Prospector Ironboot is convinced the troll you spoke with lied to you. The prophecy of Mosh'aru fills not two tablets but six, and what the others hold worries him. The third and fourth tablets are said to be in the hands of the Mossflayer trolls in the Eastern Plaguelands.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [5067] = {
             ["chain"] = {
                 ["prev"] = 5047,
@@ -4361,11 +4403,29 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Hillsbrad Foothills",
         },
+        [5142] = {
+            ["chain"] = {
+                ["next"] = 5149,
+            },
+            ["narrative"] = "When the battle of Darrowshire began, Marlene Redpath hid her niece Pamela. She never learned what became of the girl, and even as a wandering spirit the question gives her no rest. She asks you to search for Pamela in Darrowshire, east beyond Gahrron's Withering.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [5147] = {
             ["narrative"] = "A wanted poster at Freewind Post names Arnak Grimtotem, sought for murder and kidnapping. He can be found near Darkcloud Pinnacle. Whoever brings him to justice is to take proof to Cliffwatcher Longhorn.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Thousand Needles",
+        },
+        [5149] = {
+            ["chain"] = {
+                ["prev"] = 5142,
+            },
+            ["narrative"] = "Pamela Redpath waits at home for her father, who went off to fight. Auntie Marlene told her to stay here, but he has been gone a long time, and sometimes bad people come and whisper to her. When it gets dark she wants to play with her doll, but she left it somewhere in town.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
         },
         [515] = {
             ["chain"] = {
@@ -4382,6 +4442,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Thousand Needles",
+        },
+        [5152] = {
+            ["chain"] = {
+                ["next"] = 5153,
+                ["prev"] = 5149,
+            },
+            ["narrative"] = "Pamela Redpath does not know where her father and the rest of her family have gone, so she keeps waiting at home. Auntie Marlene might have answers. Pamela asks you to look for Marlene Redpath, who can be found south of the ruins of Andorhal in the Western Plaguelands.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [5153] = {
+            ["chain"] = {
+                ["next"] = 5154,
+                ["prev"] = 5152,
+            },
+            ["narrative"] = "Pamela's father Joseph was twisted by the Scourge, and Marlene Redpath fears he can never be with his daughter again. Yet perhaps his fate can still be changed. Beneath his monument among the graves outside lies his wedding ring. Take Joseph's Wedding Ring to Chromie, a strange gnome staying in the ruined inn at the northwest corner of Andorhal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
         },
         [5154] = {
             ["chain"] = {
@@ -4501,6 +4581,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Western Plaguelands",
         },
+        [5168] = {
+            ["chain"] = {
+                ["prev"] = 5210,
+            },
+            ["narrative"] = "The annals of Darrowshire name the heroes of the battle and the relics they left behind. Carlin Redpath wants two of them recovered: the libram of Davil Lightfire and the shield of his brother Joseph, Captain Redpath. Bring him Davil's Libram and Redpath's Shield.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [517] = {
             ["chain"] = {
                 ["next"] = 524,
@@ -4520,6 +4609,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Hillsbrad Foothills",
+        },
+        [5181] = {
+            ["chain"] = {
+                ["prev"] = 5210,
+            },
+            ["narrative"] = "The annals of Darrowshire also tell of the town's enemies and what remained of them. Carlin Redpath is convinced those remains matter to your task as well. He asks you for the Skull of Horgus and the Shattered Sword of Marduk.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
         },
         [519] = {
             ["chain"] = {
@@ -4567,6 +4665,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Felwood",
         },
+        [5206] = {
+            ["chain"] = {
+                ["next"] = 5941,
+            },
+            ["narrative"] = "Chromie needs one more reagent for a powerful spell: skulls of Scourge champions who fought at Darrowshire. Carlin Redpath gives you an enchanted crystal that resonates over such a skull. Hunt the Scourge champions to the north and west and bring him five resonating skulls along with the crystal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [521] = {
             ["chain"] = {
                 ["prev"] = 520,
@@ -4575,6 +4682,25 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Hillsbrad Foothills",
+        },
+        [5210] = {
+            ["chain"] = {
+                ["next"] = 5181,
+                ["prev"] = 5154,
+            },
+            ["narrative"] = "With her magic, Chromie has added new pages to the annals of Darrowshire that carry its story past the battle. They reveal that Joseph's brother Carlin is still alive. Take the expanded annals to Carlin Redpath in the Eastern Plaguelands; perhaps he can help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [5211] = {
+            ["chain"] = {
+                ["prev"] = 5241,
+            },
+            ["narrative"] = "Many of Darrowshire's defenders have risen again as servants of the Scourge, their souls trapped inside. Carlin Redpath cannot bear their suffering any longer. He asks you to free 15 Darrowshire spirits from their undead shells in the Plaguewood, at Corin's Crossing and in other Scourge strongholds.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
         },
         [5228] = {
             ["chain"] = {
@@ -4683,6 +4809,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Hillsbrad Foothills",
         },
+        [5241] = {
+            ["chain"] = {
+                ["next"] = 5211,
+                ["prev"] = 5149,
+            },
+            ["narrative"] = "At night Pamela Redpath sometimes hears her Uncle Carlin crying somewhere far to the east, and she hopes he is not crying over her. She asks you to find him and tell him she is all right. He should also know she is waiting to hear his story about the rabbits and the berry jam.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [5242] = {
             ["chain"] = {
                 ["prev"] = 5165,
@@ -4691,6 +4827,25 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Felwood",
+        },
+        [5264] = {
+            ["chain"] = {
+                ["next"] = 5265,
+                ["prev"] = 5263,
+            },
+            ["narrative"] = "Your deeds for the Argent Dawn have not gone unnoticed. Lord Maxwell Tyrosus has not received outsiders in years, yet he wishes to speak with you in person. Duke Nicholas Zverenhoff sends you into the chapel to see him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [5265] = {
+            ["chain"] = {
+                ["prev"] = 5264,
+            },
+            ["narrative"] = "The Argent Hold has stayed sealed for years. Now Lord Maxwell Tyrosus deems you worthy: the Argent Dawn opens it for you, and you may take one of the rewards it keeps for its most trusted allies.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
         },
         [527] = {
             ["chain"] = {
@@ -4710,6 +4865,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Hillsbrad Foothills",
+        },
+        [5281] = {
+            ["chain"] = {
+                ["next"] = 5282,
+            },
+            ["narrative"] = "When Stratholme fell, many of its people threw themselves into the flames of the burning city rather than join the Scourge. Now they walk its streets as restless spirits. Caretaker Alen wants to help them and sends you to Egan, who does remarkable work with ghosts and souls and was last seen near Stratholme.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
         },
         [529] = {
             ["chain"] = {
@@ -4868,6 +5032,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Western Plaguelands",
         },
+        [5464] = {
+            ["chain"] = {
+                ["next"] = 5465,
+                ["prev"] = 5463,
+            },
+            ["narrative"] = "At Menethil's Gift in Stratholme, the soul of the fallen has clung to what stands for its former life and transformed the keepsake. You take the soulbound keepsake with you. Bring it to Leonid Barthalomew the Revered in the Eastern Plaguelands.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [5465] = {
             ["chain"] = {
                 ["next"] = 5466,
@@ -4904,6 +5078,12 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Desolace",
+        },
+        [5503] = {
+            ["narrative"] = "Everyone who fights the Scourge for the Argent Dawn wears its commission. With it you may gather Scourgestones from slain undead and trade them for rewards. Duke Nicholas Zverenhoff hands you the commission and invites you to join the fight.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
         },
         [5511] = {
             ["chain"] = {
@@ -4973,6 +5153,33 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Azshara",
         },
+        [5542] = {
+            ["chain"] = {
+                ["next"] = 5742,
+            },
+            ["narrative"] = "If you mean to stay with Tirion Fordring, he asks you to earn your keep. Plenty of nuisances around here could use some discipline, starting with the plaguehounds and their runts. He cannot offer much in return, but a warm meal and some conversation are guaranteed.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [5543] = {
+            ["chain"] = {
+                ["next"] = 5742,
+            },
+            ["narrative"] = "The dangers of the Eastern Plaguelands do not only lurk in the woods: plaguebats swoop on travelers from the sky. Tirion Fordring asks you to thin their numbers. Slay 30 of them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [5544] = {
+            ["chain"] = {
+                ["next"] = 5742,
+            },
+            ["narrative"] = "Tirion Fordring is running low on food to share, and winter is coming. Carrion worm meat keeps for a long time, and unlike the other beasts here, the worms have been spared by the plague. Hunt carrion grubs and devourers and bring him 15 slabs of carrion worm meat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [556] = {
             ["narrative"] = "The wizards of Dalaran control elementals with magical tokens, and Magus Wordeen Voidglare would like some to study. Keeper Bel'varil sends you into the wizards' lands west of Hillsbrad. Any citizen of Dalaran might carry a Worn Stone Token, but the internment camp is safer than the city itself.",
             ["review"] = "checked",
@@ -5002,6 +5209,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Desolace",
+        },
+        [5601] = {
+            ["chain"] = {
+                ["next"] = 5149,
+            },
+            ["narrative"] = "Jessica Redpath fled Lordaeron before the Scourge overran her homeland, but her family was not so lucky. She fears they all died in the battle of Darrowshire, a village in the southern hills of what is now the Eastern Plaguelands. Above all she misses her little sister Pamela and asks you to search for her there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
         },
         [566] = {
             ["narrative"] = "By order of High Executor Darthalia, Baron Vardus is wanted for crimes against the Forsaken. He is a high-ranking member of the Syndicate and was last seen in the Uplands of the Alterac Mountains, north of Tarren Mill. He is wanted dead, and the Head of Baron Vardus will serve as proof.",
@@ -5062,6 +5278,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Stranglethorn Vale",
         },
+        [5721] = {
+            ["chain"] = {
+                ["next"] = 5942,
+                ["prev"] = 5941,
+            },
+            ["narrative"] = "With the relics, Chromie can let the spirits of Darrowshire fight their battle once more, and perhaps Joseph's soul can be saved along the way. Place the relic bundle in Darrowshire's town square and step in when it matters most. Keep Davil Lightfire and Captain Redpath alive as long as they are needed.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [573] = {
             ["chain"] = {
                 ["prev"] = 571,
@@ -5079,6 +5305,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Desolace",
+        },
+        [5742] = {
+            ["chain"] = {
+                ["next"] = 5781,
+            },
+            ["narrative"] = "Tirion Fordring says you have worked hard. Now he asks you to rest your weary bones and listen, for he wants to introduce himself properly at last.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
         },
         [575] = {
             ["narrative"] = "Drizzlik has landed a big order for boots, and his workshop is short of fresh hides. The river crocolisks along the river in northern Stranglethorn provide just the leather he needs to get started.",
@@ -5116,6 +5351,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Stranglethorn Vale",
+        },
+        [5781] = {
+            ["chain"] = {
+                ["next"] = 5845,
+                ["prev"] = 5742,
+            },
+            ["narrative"] = "After Tirion Fordring was banished, Taelan's mother told the boy his father had died. Taelan buried his most cherished toy, a small war hammer modeled on Tirion's own, at Tirion's false grave in the Undercroft in the far south of the Eastern Plaguelands. Tirion asks you to bring back Taelan's Hammer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
         },
         [580] = {
             ["narrative"] = "During a storm, Whiskey Slim had helped himself to a captured crate of port when a wave swept the bottles overboard. Now his captain is threatening him with the lash. The bottles are said to have washed up along the coast of the Hinterlands, and he asks you to bring them back.",
@@ -5186,6 +5431,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Valley of Trials",
+        },
+        [5845] = {
+            ["chain"] = {
+                ["next"] = 5846,
+                ["prev"] = 5781,
+            },
+            ["narrative"] = "When Uther fell and the Order of the Silver Hand with him, young Taelan made his last stand at Northdale. There he left the order's symbol behind and renounced all he had known. Tirion Fordring asks you to search for the Symbol of Lost Honor in the northeast of the Eastern Plaguelands.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [5846] = {
+            ["chain"] = {
+                ["next"] = 5848,
+                ["prev"] = 5845,
+            },
+            ["narrative"] = "A painting of himself with his wife and son is Tirion Fordring's dearest memory. It was painted by Artist Renfray, and perhaps some trace of the picture or its painter remains on the isle of Caer Darrow. Tirion asks you to search there for clues.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
         },
         [585] = {
             ["chain"] = {
@@ -5354,6 +5619,25 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Stranglethorn Vale",
         },
+        [5941] = {
+            ["chain"] = {
+                ["next"] = 5721,
+                ["prev"] = 5206,
+            },
+            ["narrative"] = "With every relic, Carlin Redpath's longing for Darrowshire and his wish to spare it its fate have grown. Chromie believes it can still be done. Take the relic bundle to her in Andorhal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [5942] = {
+            ["chain"] = {
+                ["prev"] = 5721,
+            },
+            ["narrative"] = "In thanks for all you have done for her family, Pamela Redpath gives you Joseph's key. It fits a chest behind her house, and what lies inside is meant for you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [5943] = {
             ["narrative"] = "Mannoroc Coven lies ahead of the caravan. The demons usually ignore the Gizeltons, but this time something has the kodos spooked. Rigger Gizelton offers you money to see the caravan safely through. Their business partner Smeed Scrabblescrew at Scrabblescrew's Camp pays the reward.",
             ["review"] = "checked",
@@ -5431,6 +5715,18 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Western Plaguelands",
         },
+        [6021] = {
+            ["narrative"] = "The undead trolls of Zaeldarr the Outcast steal corpses at night and drag them to the Undercroft. Caretaker Alen wants these raids to end. Confront Zaeldarr in the Undercroft and bring back Zaeldarr's Head.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [6022] = {
+            ["narrative"] = "Whoever stays on Nathanos Blightcaller's stead kills with purpose, and your first task is to feed his hounds. Take his mortar and pestle to Corin's Crossing, gather living rot from freshly slain Scourge and grind it into coagulated rot. Be quick, for living rot does not stay living for long.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [6023] = {
             ["chain"] = {
                 ["next"] = 6025,
@@ -5441,6 +5737,12 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Western Plaguelands",
         },
+        [6024] = {
+            ["narrative"] = "On a scroll, a troll named Hameya begs to be killed. On the way to Zul'Mashar he and his brethren ate tainted meat and were infected, and now a lich's voice urges him to spread the sickness to his people. Behind the Undercroft he buried a chest, and only Hameya's Key opens it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [6025] = {
             ["chain"] = {
                 ["prev"] = 6023,
@@ -5449,6 +5751,15 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "the Western Plaguelands",
+        },
+        [6026] = {
+            ["chain"] = {
+                ["next"] = 6041,
+            },
+            ["narrative"] = "Smokey LaRue has taken a demolition job from the Argent Dawn and offers to split the pay with you. While he marks the Scourge buildings, you are to gather what the charges need: thorium bars, a golden rod, high-explosive bombs and unstable triggers. You will need a blacksmith and an engineer for that.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
         },
         [6027] = {
             ["chain"] = {
@@ -5486,6 +5797,21 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Stranglethorn Vale",
+        },
+        [6041] = {
+            ["chain"] = {
+                ["prev"] = 6026,
+            },
+            ["narrative"] = "Smokey LaRue has had the ziggurats and slaughterhouses of the Plaguewood, northwest of Light's Hope Chapel, marked for demolition. Use his special compound at the mark of destruction in eight of these structures, and make sure you get out in time. The stuff is rather unstable.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [6042] = {
+            ["narrative"] = "Every time Nathanos Blightcaller takes his hounds out to hunt the Scourge, plaguebats harass him. He considers dealing with them beneath him; for you it is good practice. Slay 20 noxious and 10 monstrous plaguebats.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
         },
         [605] = {
             ["chain"] = {
@@ -5549,11 +5875,32 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Desolace",
         },
+        [6133] = {
+            ["narrative"] = "The high elves of Quel'Lithien Lodge hold something that belongs to Nathanos Blightcaller: a document about his life as a mortal. What it says is none of your business, he tells you. Recover the Quel'Thalas Registry from the lodge in the far north and leave as much grief in your wake as you can.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [6134] = {
             ["narrative"] = "To the southeast lies the Valley of Bones, haunted by Magram ghosts. Hornizz Brimbuzzle believes their ghostly energy could be worth a lot to the centaurs. With a crate of ghost magnets you are to lure the spirits, defeat them and gather their Ghost-o-plasm for him.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Desolace",
+        },
+        [6135] = {
+            ["chain"] = {
+                ["prev"] = 6133,
+            },
+            ["narrative"] = "So far you have finished the tasks Nathanos Blightcaller set you, if not always quickly. Now he thinks you may be ready for a real challenge: north of his stead roams Duskwing, an albino demon bat. Track him down and bring back a Patch of Duskwing's Fur as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [6136] = {
+            ["narrative"] = "Past Light's Hope Chapel and west of Northdale lives Borelgore, a huge maggot beast. Nathanos Blightcaller has lost entire regiments to him, and the more he eats, the bigger he grows. Nathanos advises you to gather allies before you attack him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
         },
         [6142] = {
             ["narrative"] = "Mai'Lahii has been fishing all her life and knows the best bait there is: Soft-shelled Clam Meat, which no fish can resist. Up north lies a shipwreck off the coast, and soft-shelled clams are scattered all around it.",
@@ -5567,6 +5914,54 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Desolace",
         },
+        [6144] = {
+            ["chain"] = {
+                ["next"] = 6145,
+            },
+            ["narrative"] = "Varimathras needs capable agents for a delicate operation, and Nathanos Blightcaller has recommended you. Travel to Undercity for your orders, and remember that how you perform reflects on the one who sent you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [6145] = {
+            ["chain"] = {
+                ["next"] = 6146,
+                ["prev"] = 6144,
+            },
+            ["narrative"] = "The Scarlet Crusade's command inside Stratholme is nearly impossible to reach, so Varimathras means to cut the body out from under the head. Each day a report travels from their command to Tyr's Hand. Track down the Crimson Courier in the Eastern Plaguelands, take The Grand Crusader's Command and bring it to Nathanos Blightcaller.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [6146] = {
+            ["chain"] = {
+                ["next"] = 6147,
+                ["prev"] = 6145,
+            },
+            ["narrative"] = "Nathanos Blightcaller has altered the intercepted orders in his own way, and now they must still reach their recipient. Travel to Tyr's Hand, southeast of Marris Stead, bite into the rotten apple that makes you look Scarlet, and deliver the orders to Crusader Lord Valdelmar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [6147] = {
+            ["chain"] = {
+                ["next"] = 6148,
+                ["prev"] = 6146,
+            },
+            ["narrative"] = "Crusader Lord Valdelmar accepted the orders without suspicion and is already making his preparations. Return to Nathanos Blightcaller with the news.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [6148] = {
+            ["chain"] = {
+                ["prev"] = 6147,
+            },
+            ["narrative"] = "The ruse has drawn Demetria, the Grand Crusader's oracle and adviser, credited with many victories over the Scourge, into the open. She is traveling with her escort on the road from Tyr's Hand to Stratholme. Nathanos Blightcaller wants you to intercept her before she is safe again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [6161] = {
             ["narrative"] = "Rackmore's Log tells how Captain Rackmore was attacked by sea creatures while sailing to Feathermoon Stronghold. To keep his enemies from the treasure, he hid his chest on Ranazjar Isle. Opening it takes two keys, one silver and one gold, and both were lost.",
             ["review"] = "checked",
@@ -5578,6 +5973,12 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "Felwood",
+        },
+        [6164] = {
+            ["narrative"] = "Augustus the Touched is ready to open his shop at last, but he cannot keep track of anything without his receipt book. He had a room at the inn in town and thinks the book must still be there. Bring it back to him, and he promises you insane prices.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
         },
         [617] = {
             ["narrative"] = "Privateer Bloads knows of a profitable trade in akiris reeds, which the naga claim as their own. He has no idea what they are used for, only that his contact pays well for them. Gather him a decent supply.",
@@ -7957,6 +8358,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Barrens",
         },
+        [8930] = {
+            ["chain"] = {
+                ["next"] = 8945,
+                ["prev"] = 8927,
+            },
+            ["narrative"] = "Word has it that Anthion Harmon was slain by the undead at the gates of Stratholme. Now it is time to see whether the goblin's invention works. Mokvar sends you to the city's entrance with the Extra-Dimensional Ghost Revealer to try speaking with Anthion's spirit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [894] = {
             ["chain"] = {
                 ["next"] = 900,
@@ -7965,6 +8376,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "the Barrens",
+        },
+        [8946] = {
+            ["chain"] = {
+                ["next"] = 8947,
+                ["prev"] = 8945,
+            },
+            ["narrative"] = "Ysida Harmon knows her husband Anthion Harmon died trying to rescue her and still lingers in this world. He must learn that she is safe. Take him her locket as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [8947] = {
+            ["chain"] = {
+                ["next"] = 8948,
+                ["prev"] = 8946,
+            },
+            ["narrative"] = "A fragment of Valthalak's medallion went to a dwarf named Theldren, who refused to give it back. He now fights as a gladiator for the Dark Iron dwarves, and Anthion Harmon says you will have to take the fragment by force. To provoke that fight, Anthion wants to turn dark iron bars, enchanted leather, mooncloth and cured rugged hides into something suitable.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
         },
         [895] = {
             ["narrative"] = "Gazlowe has put a bounty on Baron Longshore, who is said to lead the pirate ships. Anyone who wants the reward must bring clear proof that the wanted man has been dealt with.",
@@ -8074,6 +8505,12 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "the Barrens",
         },
+        [9165] = {
+            ["narrative"] = "With your help the caravan fought its way through the Scourge attacks, and Guard Didier is relieved. Now Field Marshal Chambers only has to sign your writ of safe passage, and he warns you to mind your words around the field marshal. Take the signed writ to Dispatch Commander Metz.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [924] = {
             ["chain"] = {
                 ["prev"] = 809,
@@ -8110,6 +8547,12 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["zone"] = "the Western Plaguelands",
+        },
+        [9665] = {
+            ["narrative"] = "Forsaken agents have learned that the Alliance plans to set up bases in the abandoned towers of the Eastern Plaguelands. That cannot be allowed on the Forsaken's eastern border. Capture the Crown Guard, Eastwall, Northpass and Plaguewood towers, then return to Emmisary Gormok at Light's Hope Chapel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "the Eastern Plaguelands",
         },
         [969] = {
             ["chain"] = {
