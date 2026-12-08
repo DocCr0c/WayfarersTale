@@ -122,7 +122,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:9324"] = "Shadras Gift",
         ["item:9371"] = "Gordunnikugel",
         ["npc:10079"] = "Kriegerheld Moonhorn",
+        ["npc:10136"] = "Chemiker Fuely",
         ["npc:10176"] = "Kaltunk",
+        ["npc:10181"] = "Fürstin Sylvanas Windrunner",
         ["npc:10182"] = "Rexxar",
         ["npc:10267"] = "Tinkee Steamboil",
         ["npc:10302"] = "Krakle",
@@ -199,6 +201,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11754"] = "Meggi Peppinrocker",
         ["npc:11755"] = "Harlo Wigglesworth",
         ["npc:11758"] = "Andi Lynn",
+        ["npc:11801"] = "Rabine Saturna",
         ["npc:11811"] = "Narain Soothfancy",
         ["npc:11820"] = "Locke Okarr",
         ["npc:11821"] = "Darn Talongrip",
@@ -410,11 +413,14 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2984"] = "Seher Wiserunner",
         ["npc:2985"] = "Ruul Eagletalon",
         ["npc:2986"] = "Dorn Plainstalker",
+        ["npc:2987"] = "Eyahn Eagletalon",
         ["npc:2988"] = "Morin Cloudstalker",
         ["npc:2991"] = "Großmutter Hawkwind",
         ["npc:2993"] = "Baine Bloodhoof",
         ["npc:2994"] = "Vorfahrengeist",
         ["npc:2995"] = "Tal",
+        ["npc:3009"] = "Bena Winterhoof",
+        ["npc:3050"] = "Veren Tallstrider",
         ["npc:3052"] = "Skorn Whitecloud",
         ["npc:3054"] = "Zarlman Two-Moons",
         ["npc:3055"] = "Maur Raincaller",
@@ -472,6 +478,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3489"] = "Zargh",
         ["npc:3521"] = "Ak'Zeloth",
         ["npc:3615"] = "Devrak",
+        ["npc:3978"] = "Sage Truthseeker",
         ["npc:3995"] = "Hexendoktor Jin'Zil",
         ["npc:4046"] = "Magatha Grimmtotem",
         ["npc:4047"] = "Zor Lonetree",
@@ -486,6 +493,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4454"] = "Fizzle Brassbolts",
         ["npc:4483"] = "Moktar Krin",
         ["npc:4485"] = "Belgrom Rockmaul",
+        ["npc:4486"] = "Genavie Callow",
         ["npc:4488"] = "Parqual Fintallas",
         ["npc:4489"] = "Braug Dimspirit",
         ["npc:4495"] = "Gnomen-Boxenboss",
@@ -505,6 +513,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4706"] = "Razzeric",
         ["npc:4708"] = "Shreev",
         ["npc:4709"] = "Zamek",
+        ["npc:4721"] = "Zangen Stonehoof",
+        ["npc:4722"] = "Rau Cliffrunner",
         ["npc:4791"] = "Nazeer Bloodpike",
         ["npc:4792"] = "Sumpfauge Jarl",
         ["npc:4880"] = "Stinki Ignatz",
@@ -521,6 +531,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:5398"] = "Warug",
         ["npc:5411"] = "Krinkle Goodsteel",
         ["npc:5412"] = "Gurda Wildmane",
+        ["npc:5543"] = "Clarice Foster",
         ["npc:5591"] = "Dar",
         ["npc:5592"] = "Tok'Kar",
         ["npc:5593"] = "Katar",
@@ -538,6 +549,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:6134"] = "Lord Arkkoroc",
         ["npc:6389"] = "Todeswache Podrig",
         ["npc:6522"] = "Andron Gant",
+        ["npc:6741"] = "Gastwirt Norman",
+        ["npc:6746"] = "Gastwirtin Pala",
         ["npc:6747"] = "Gastwirt Kauth",
         ["npc:6775"] = "Antur Fallow",
         ["npc:6784"] = "Calvin Montague",
@@ -563,6 +576,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:7583"] = "Sprinkle",
         ["npc:7623"] = "Zentralen-Kommandant Ruag",
         ["npc:7643"] = "Bengor",
+        ["npc:7683"] = "Alessandro Luca",
         ["npc:7724"] = "Leitender Feldmesser Fizzledowser",
         ["npc:7729"] = "Geist von Kirith",
         ["npc:773"] = "Krazek",
@@ -592,6 +606,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:8379"] = "Erzmagier Xylem",
         ["npc:8380"] = "Captain Vanessa Beltis",
         ["npc:8385"] = "Mura Runetotem",
+        ["npc:8390"] = "Chemiker Cuely",
+        ["npc:8393"] = "Thersa Windsong",
         ["npc:8395"] = "Sanath Lim-yo",
         ["npc:8403"] = "Jeremiah Payson",
         ["npc:8418"] = "Falla Sagewind",
@@ -605,8 +621,10 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:8588"] = "Umbranse der Geistsprecher",
         ["npc:8659"] = "Jes'rimon",
         ["npc:8737"] = "Linken",
+        ["npc:9076"] = "Ghede",
         ["npc:9079"] = "Hierophantin Theodora Mulvadania",
         ["npc:9082"] = "Thal'trak Proudtusk",
+        ["npc:9087"] = "Bashana Runetotem",
         ["npc:9116"] = "Eridan Bluewind",
         ["npc:9117"] = "J.D. Collie",
         ["npc:9118"] = "Larion",
@@ -636,6 +654,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:9998"] = "Shizzle",
         ["npc:9999"] = "Ringo",
         ["object:138492"] = "Splitter von Myzrael",
+        ["object:144071"] = "Hochtalaufzeichnungen",
+        ["object:144072"] = "Hochtalnotizen",
+        ["object:144073"] = "Hochtalbericht",
         ["object:149025"] = "Wachposten-Kohlenpfanne",
         ["object:176091"] = "Kessel der Totenwaldfelle",
         ["object:1761"] = "Proklamation von Hillsbrad",
@@ -700,6 +721,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Feldmesser ist in der Wüste verschwunden.",
             ["title"] = "Die Erlösung von Scrimshank",
             ["zone"] = "Tanaris",
+        },
+        [1000] = {
+            ["chain"] = {
+                ["next"] = 1123,
+            },
+            ["narrative"] = "Der Zirkel des Cenarius sucht Freiwillige, die die gefährlichen Grenzgebiete von Kalimdor erkunden, vor allem das wenig bekannte Land westlich von Tanaris. Kliffläufer Windstrider verkündet den Aufruf. Wer sich traut, soll auf der Anhöhe der Ältesten mit Erzdruide Hamuul Runetotem sprechen, der den Auftrag erklärt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Zirkel des Cenarius ruft nach Freiwilligen.",
+            ["title"] = "Die neue Grenze",
+            ["zone"] = "Thunder Bluff",
+        },
+        [1004] = {
+            ["chain"] = {
+                ["next"] = 1123,
+            },
+            ["narrative"] = "Der Zirkel des Cenarius sucht Freiwillige, die die gefährlichen Grenzgebiete von Kalimdor erkunden, vor allem das wenig bekannte Land westlich von Tanaris. Künder Balthazad verkündet den Aufruf in Undercity. Wer sich traut, soll in Thunder Bluff auf der Anhöhe der Ältesten mit Erzdruide Hamuul Runetotem sprechen, der den Auftrag erklärt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Zirkel des Cenarius ruft nach Freiwilligen.",
+            ["title"] = "Die neue Grenze",
+            ["zone"] = "Undercity",
         },
         [1036] = {
             ["chain"] = {
@@ -769,6 +812,52 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Ältestengreisin",
             ["zone"] = "Steinkrallengebirge",
         },
+        [1064] = {
+            ["chain"] = {
+                ["next"] = 1065,
+                ["prev"] = 1063,
+            },
+            ["narrative"] = "Magatha Grimmtotem hört dich an und ist überzeugt: Das Steinkrallengebirge kann nicht genesen, solange die Ursache seiner Krankheit nicht beseitigt ist. Apothekerin Zamah bei den Teichen der Visionen könnte dabei helfen, und die Zusammenarbeit würde zugleich das Vertrauen zwischen Tauren und Verlassenen stärken. Sprich mit der Apothekerin.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Apothekerin der Verlassenen soll helfen.",
+            ["title"] = "Die Hilfe der Verlassenen",
+            ["zone"] = "Thunder Bluff",
+        },
+        [1065] = {
+            ["chain"] = {
+                ["next"] = 1066,
+                ["prev"] = 1064,
+            },
+            ["narrative"] = "Die Venture Company richtet im Steinkrallengebirge großen Schaden an. Apothekerin Zamah will die Goblins vertreiben, mit drastischen Mitteln, aber ohne Blutvergießen. Ihr Kollege Apotheker Lydon in Tarrens Mühle kann helfen. Bring ihm ihre Notiz. Der Weg führt mit dem Zeppelin nach Undercity und von dort über Tirisfal und den Silberwald ins Vorgebirge von Hillsbrad.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Notiz für einen Apotheker jenseits des Meeres.",
+            ["title"] = "Reise nach Tarrens Mühle",
+            ["zone"] = "Thunder Bluff",
+        },
+        [1066] = {
+            ["chain"] = {
+                ["prev"] = 1065,
+            },
+            ["narrative"] = "Apotheker Lydon weiß genau, wie er helfen kann: Ein Toxin soll den Arbeitern der Venture Company jede Gewalt austreiben und sie schwach und fügsam machen. Dafür braucht er das Blut Unschuldiger, und das ist schwer zu bekommen. Die Schattenmagier des Syndikats in Burg Durnholde sammeln es für ihre eigenen finsteren Zwecke. Nimm ihnen fünf Phiolen davon ab.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Toxin, das unschuldiges Blut verlangt.",
+            ["title"] = "Das Blut Unschuldiger",
+            ["zone"] = "Thunder Bluff",
+        },
+        [1067] = {
+            ["chain"] = {
+                ["prev"] = 1066,
+            },
+            ["narrative"] = "Das Toxin ist fertig. Damit es wirkt, muss Apothekerin Zamah nur noch einen Weg finden, es unter die Goblins zu bringen. Bring das Toxin von Apotheker Lydon zurück nach Thunder Bluff zu Apothekerin Zamah, damit der Plan gegen die Venture Company weitergehen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein fertiges Toxin auf dem Weg nach Kalimdor.",
+            ["title"] = "Rückkehr nach Thunder Bluff",
+            ["zone"] = "Thunder Bluff",
+        },
         [1068] = {
             ["chain"] = {
                 ["prev"] = 1062,
@@ -787,6 +876,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Spinneneier für ein neues Geschäft.",
             ["title"] = "Eier der Kluftmoosspinnen",
             ["zone"] = "Brachland",
+        },
+        [1086] = {
+            ["chain"] = {
+                ["prev"] = 1067,
+            },
+            ["narrative"] = "Apothekerin Zamah hat eine Idee: Die Venture Company schickt Nachrichten und leichte Fracht zwischen ihrem Hauptquartier und dem Steinkrallengebirge hin und her, vermutlich mit einer Flugmaschine. Irgendwo in ihren Gebieten müsste es also einen kleinen Flugplatz geben, falls es ihn überhaupt gibt. Such ihn, stell den Toxinvernebler dort ab, lauf und kehr dann zu ihr zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gift für einen Flugplatz, den es vielleicht gar nicht gibt.",
+            ["title"] = "Der Flugapparathafen",
+            ["zone"] = "Thunder Bluff",
         },
         [1087] = {
             ["chain"] = {
@@ -1080,6 +1180,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Meldet Euch bei Fizzlebub",
             ["zone"] = "Tausend Nadeln",
         },
+        [1123] = {
+            ["chain"] = {
+                ["next"] = 1124,
+            },
+            ["narrative"] = "Erzdruide Hamuul Runetotem erklärt dir den Auftrag: Rabine Saturna braucht Hilfe bei der Erkundung der weiten Einöden westlich von Tanaris und dem Un'Goro Krater. Doch zwischen Darnassus und dem Zirkel des Cenarius herrschen Spannungen. Reise nach Nighthaven in Moonglade, das du über einen Pfad aus der Holzschlundfeste erreichst. Sieh dort über die Unterschiede der Völker hinweg und hör den Mitgliedern des Zirkels zu.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ruf nach Moonglade.",
+            ["title"] = "Rabine Saturna",
+            ["zone"] = "Thunder Bluff",
+        },
         [1125] = {
             ["chain"] = {
                 ["next"] = 1126,
@@ -1125,6 +1236,39 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Warnung, die weit reisen soll.",
             ["title"] = "Insektenteil-Analyse",
             ["zone"] = "Tanaris",
+        },
+        [1130] = {
+            ["chain"] = {
+                ["next"] = 1131,
+            },
+            ["narrative"] = "Melor Stonehoof hat von deinen Taten gehört und hält einen neuen Weg für dich bereit. Das richtet dir Jorn Skyseer aus. Wenn du diesen Weg gehen willst, such Melor in Thunder Bluff auf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Lehrmeister hat von dir gehört.",
+            ["title"] = "Melor schickt Kunde",
+            ["zone"] = "Thunder Bluff",
+        },
+        [1131] = {
+            ["chain"] = {
+                ["prev"] = 1130,
+            },
+            ["narrative"] = "Tauren jagen für Nahrung, für Ehre und um die Lehren der Erdmutter zu verdienen, erklärt Melor Stonehoof. Diese Jagd ist nichts davon. Stahlbiss, eine Hyäne in Tausend Nadeln, schart andere Hyänen um sich und verbreitet Angst und Blut unter den friedlichen Tieren. Er steht außerhalb des Segens der Erdmutter. Töte ihn und bring Melor seine Rippe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Jagd, die keine gewöhnliche ist.",
+            ["title"] = "Stahlbiss",
+            ["zone"] = "Thunder Bluff",
+        },
+        [1136] = {
+            ["chain"] = {
+                ["prev"] = 1131,
+            },
+            ["narrative"] = "Die nächste Jagd führt dich weit fort, ins Alteracgebirge. Dort lebt Frostrachen, ein scheuer Yeti, dessen weißes Fell mit dem Schnee verschmilzt. Melor Stonehoof gibt dir eine Schriftrolle mit Hinweisen, wie man eine solche Beute anlockt. Erlege den Yeti und bring Melor seine Mähne.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Yeti, den man im Schnee kaum sieht.",
+            ["title"] = "Frostrachen",
+            ["zone"] = "Thunder Bluff",
         },
         [1137] = {
             ["chain"] = {
@@ -1251,6 +1395,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Weg führt nach Undercity.",
             ["title"] = "Test der Lehre",
             ["zone"] = "Tausend Nadeln",
+        },
+        [1164] = {
+            ["narrative"] = "Genavie Callow hat ihre Familie an die Seuche und ihr Gut an den Krieg verloren. Als wäre das nicht genug, haben ihr die Dabyries auch noch die letzten Habseligkeiten gestohlen. Zurück will sie die Sachen gar nicht mehr. Die Diebe sollen nicht länger in Wohlstand leben, während sie leidet. Geh zum Hof der Dabyries im Arathihochland und bring ihr die Köpfe von Kenata, Fardel und Marcel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Bestohlene will keine Entschädigung, sondern Rache.",
+            ["title"] = "Von Dieben stehlen",
+            ["zone"] = "Undercity",
         },
         [1166] = {
             ["narrative"] = "Oberanführer Mok'Morokk prahlt gern damit, wie gut er seinen Clan beschützt. Doch als Drachen die alte Heimat der Oger im Süden niederbrannten, floh er so eilig, dass er seine Habe zurückließ. Nun will er Grog, Schnupftabak und Geldkassette zurück. Sie liegen irgendwo in den Ruinen der alten Heimat und in einer feurigen Drachenhöhle.",
@@ -1504,6 +1656,40 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Rizzles Baupläne",
             ["zone"] = "Tausend Nadeln",
         },
+        [1195] = {
+            ["chain"] = {
+                ["next"] = 1196,
+            },
+            ["narrative"] = "Die Galak-Zentauren in Tausend Nadeln hüten ein uraltes Artefakt aus der Zeit, als die Zentauren entstanden. Um es zu bergen, braucht man Wasser aus einem Mondbrunnen der Nachtelfen. Zangen Stonehoof schickt dich nach Ashenvale: Besorg dir bei den Dryaden eine geätzte Phiole, fülle sie an einem Mondbrunnen und bring sie zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Mondbrunnenwasser für ein Relikt der Zentauren.",
+            ["title"] = "Die heilige Flamme",
+            ["zone"] = "Thunder Bluff",
+        },
+        [1196] = {
+            ["chain"] = {
+                ["next"] = 1197,
+                ["prev"] = 1195,
+            },
+            ["narrative"] = "Das Mondbrunnenwasser sollte genügen, meint Zangen Stonehoof. Nun muss die Phiole zu Rau Cliffrunner in den Freiwindposten in Tausend Nadeln, denn er braucht das Wasser für den nächsten Schritt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das Wasser muss nach Tausend Nadeln.",
+            ["title"] = "Die heilige Flamme",
+            ["zone"] = "Thunder Bluff",
+        },
+        [1197] = {
+            ["chain"] = {
+                ["prev"] = 1196,
+            },
+            ["narrative"] = "Mit dem Wasser lässt sich die Flamme, die das Relikt der Zentauren schützt, für kurze Zeit löschen. Sie brennt in der schwer bewachten Feste der Galak nördlich des Freiwindpostens, und die Zentauren geben ihren Schatz nicht kampflos her. Lösch die Flamme, schnapp dir den gespaltenen Huf und bring ihn zu Rau Cliffrunner. Beeil dich, die Wirkung hält nicht lange.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine heilige Flamme, die nur kurz erlischt.",
+            ["title"] = "Die heilige Flamme",
+            ["zone"] = "Thunder Bluff",
+        },
         [1201] = {
             ["chain"] = {
                 ["next"] = 1202,
@@ -1713,6 +1899,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Name auf dem Schild.",
             ["title"] = "Der Schwarze Schild",
             ["zone"] = "Marschen von Dustwallow",
+        },
+        [1358] = {
+            ["chain"] = {
+                ["prev"] = 1359,
+            },
+            ["narrative"] = "Apothekerin Zinge kann es kaum erwarten, mit den Wolfherzen zu experimentieren. Doch auch ein Kollege jenseits des Meeres soll etwas davon haben: Apotheker Helbrim erforscht in Crossroads im Brachland, wie die Gifte Lordaerons auf die Tiere Kalimdors wirken. Bring ihm eine Probe. Der Weg führt mit dem Zeppelin nach Orgrimmar und von dort nach Westen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Probe reist über das Meer.",
+            ["title"] = "Probe für Helbrim",
+            ["zone"] = "Undercity",
+        },
+        [1359] = {
+            ["chain"] = {
+                ["next"] = 1358,
+                ["prev"] = 3221,
+            },
+            ["narrative"] = "Die Wolfherzen, die du besorgt hast, sind erstaunlich giftig, so giftig, dass die Wölfe eigentlich daran hätten sterben müssen. Apotheker Renferrel kann sich das nicht erklären und will, dass die Königliche Apothekervereinigung der Sache nachgeht. Bring ein paar Proben zu Apothekerin Zinge nach Undercity.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Giftige Herzen, die es so nicht geben dürfte.",
+            ["title"] = "Zinges Lieferung",
+            ["zone"] = "Undercity",
         },
         [1361] = {
             ["chain"] = {
@@ -2400,6 +2609,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ursangus' Tatze",
             ["zone"] = "Ashenvale",
         },
+        [232] = {
+            ["chain"] = {
+                ["next"] = 238,
+            },
+            ["narrative"] = "Apothekerin Zinge von der Königlichen Apothekervereinigung hat einen Plan, von dem ihr beide etwas habt. Ihr Nachbar Keever mag etwas wirr sein, doch seine Forschung ist vielversprechend, und sie glaubt, mehr daraus machen zu können als er. Zuerst braucht sie ein Testset. Bring ihre Bestellung zu Alessandro Luca, der in Undercity einen Laden führt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Apothekerin schickt dich auf einen Botengang.",
+            ["title"] = "Kurierdienst für Apothekerin Zinge",
+            ["zone"] = "Undercity",
+        },
+        [238] = {
+            ["chain"] = {
+                ["next"] = 243,
+                ["prev"] = 232,
+            },
+            ["narrative"] = "Alessandro Luca hat das Feldprobenset schon bereitgelegt, denn er weiß, wie dringend Apothekerin Zinge es braucht. Die Kosten schreibt er der Apothekervereinigung an. Bring das Set zurück zu ihr, dann erklärt sie dir endlich, was sie damit vorhat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Feldprobenset für die Apothekerin.",
+            ["title"] = "Kurierdienst für Apothekerin Zinge",
+            ["zone"] = "Undercity",
+        },
         [24] = {
             ["chain"] = {
                 ["prev"] = 6383,
@@ -2422,6 +2654,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Apothekerin braucht Proben aus der Wüste.",
             ["title"] = "Auf ins Feld",
             ["zone"] = "Tanaris",
+        },
+        [2440] = {
+            ["chain"] = {
+                ["prev"] = 2280,
+            },
+            ["narrative"] = "Die Platinscheiben aus Uldaman geben ihre Geheimnisse nicht auf einmal preis, und Sage Truthseeker will sich nun ganz ihrer Erforschung widmen. Für deinen Fund hat er dir eine Belohnung versprochen. Bring seinen Gutschein zu Bena Winterhoof, der Alchemielehrerin in Thunder Bluff, die Gegenstände und Tränke aus seinem Vorrat für dich bereithält.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gutschein für deine Mühen.",
+            ["title"] = "Die Platinscheiben",
+            ["zone"] = "Thunder Bluff",
         },
         [247] = {
             ["narrative"] = "Wenn du alle drei Trophäen der Jagd in Ashenvale zusammengetragen hast, erkennt Senani Thunderheart deine Stärke und Ausdauer an. Mit ihrer Belohnung ist die Jagd abgeschlossen.",
@@ -2544,6 +2787,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Murloc mit gestohlenen Befehlen.",
             ["title"] = "Der Sumpfredner",
             ["zone"] = "Sümpfe des Elends",
+        },
+        [264] = {
+            ["narrative"] = "Clarice Foster hat ihrem Mann Yuriv nie verziehen, dass er sie und die Kinder verließ, um gegen die Untoten zu Felde zu ziehen. Nun ist er tot, und sie trägt selbst den Fluch, den er bekämpfen wollte. Mit seinem Anhänger will sie nichts mehr zu tun haben. Leg ihn auf Yurivs Grab beim Grabmal im Silberwald.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Anhänger, den niemand mehr tragen will.",
+            ["title"] = "Bis dass der Tod uns scheidet",
+            ["zone"] = "Thunder Bluff",
         },
         [2641] = {
             ["chain"] = {
@@ -2920,6 +3171,52 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Steinbehüter",
             ["zone"] = "Tanaris",
         },
+        [2965] = {
+            ["chain"] = {
+                ["next"] = 2966,
+                ["prev"] = 2440,
+            },
+            ["narrative"] = "Sage Truthseeker hat mit der Druidin Nara Wildmane über deine Funde aus Uldaman gesprochen und dabei gemerkt: Ihre früheren Reisen in die Wüste von Tanaris könnten für den nächsten Schritt wichtig sein. Sprich mit ihr auf der Anhöhe der Ältesten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Druidin, die schon weit gereist ist.",
+            ["title"] = "Omen von Uldum",
+            ["zone"] = "Thunder Bluff",
+        },
+        [2966] = {
+            ["chain"] = {
+                ["prev"] = 2965,
+            },
+            ["narrative"] = "Nara Wildmane hat auf den Scheiben Glyphen entdeckt, die Uldum nennen, einen Ort, den die meisten für eine Legende halten. Sie war dort, zumindest vor den Toren. Bring die Miniaturplatinscheiben zu den Toren von Uldum in Tanaris und sieh nach, ob sich etwas tut. Was genau geschehen könnte, weiß niemand, also sei vorsichtig.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Mal sehen, was vor den Toren von Uldum passiert.",
+            ["title"] = "Mal sehen, was passiert...",
+            ["zone"] = "Thunder Bluff",
+        },
+        [2967] = {
+            ["chain"] = {
+                ["next"] = 2968,
+                ["prev"] = 2954,
+            },
+            ["narrative"] = "Der Sockel in der Wüste hat dir die Scheiben zurückgegeben, und du weißt nun, was der Wächter verlangt: Ohne die Platten von Uldum bleibt das Tor verschlossen. Kehr nach Thunder Bluff zurück und berichte Nara Wildmane, was du herausgefunden hast.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Neuigkeiten aus der Wüste für die Druidin.",
+            ["title"] = "Rückkehr nach Thunder Bluff",
+            ["zone"] = "Thunder Bluff",
+        },
+        [2968] = {
+            ["chain"] = {
+                ["prev"] = 2967,
+            },
+            ["narrative"] = "Wo die Platten von Uldum liegen, weiß niemand, und so steckt die Suche vorerst fest. Nara Wildmane will weiter nach einem Weg forschen. Bring Sage Truthseeker die Neuigkeiten, denn auch er will deinen Anteil an der Entdeckung würdigen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Suche ruht, doch nicht für immer.",
+            ["title"] = "Eine zukünftige Aufgabe",
+            ["zone"] = "Thunder Bluff",
+        },
         [2973] = {
             ["chain"] = {
                 ["next"] = 2974,
@@ -3013,6 +3310,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Goblin wittert ein Geschäft.",
             ["title"] = "Gordunnikobalt",
             ["zone"] = "Feralas",
+        },
+        [2995] = {
+            ["narrative"] = "Die Hochtalelfen im Hinterland knüpfen Bande zu anderen Völkern und teilen ihr Wissen über die Trolle der Gegend. Ihre gesamte Korrespondenz bewahren sie in der Quel'Danil-Hütte auf. Oran Snakewrithe will verhindern, dass daraus Bündnisse werden. Reise ins Hinterland und verbrenne die Hochtalaufzeichnungen, den Hochtalbericht und die Hochtalnotizen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Briefe, die nie ankommen sollen.",
+            ["title"] = "Nachrichtenwege",
+            ["zone"] = "Undercity",
         },
         [3002] = {
             ["chain"] = {
@@ -3717,6 +4022,48 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "An die Spitze",
             ["zone"] = "Feralas",
         },
+        [3568] = {
+            ["narrative"] = "Eine Taurin namens Thersa Windsong wurde in den Ruinen von Eldarath in Azshara von Naga verwundet. Nach dem Kampf trank sie aus einem Gezeitenteich am Strand, und seitdem geht es ihr schlecht. Chemiker Cuely will wissen, was in dem Wasser war. Fülle seine vier leeren Phiolen an verschiedenen Teichen entlang der Küste und bring sie ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Taurin hat das falsche Wasser getrunken.",
+            ["title"] = "Verbreitete Verderbnis",
+            ["zone"] = "Undercity",
+        },
+        [3569] = {
+            ["chain"] = {
+                ["prev"] = 3568,
+            },
+            ["narrative"] = "Chemiker Cuely hat die Proben untersucht und ein Elixier für Thersa Windsong gebraut. Ob es sie heilt, weiß er selbst nicht, das zeigt sich erst, wenn sie es trinkt. Die Taurin fühlt sich in Undercity sichtlich fehl am Platz, doch Priester und Schamanen konnten ihr nicht helfen. Bring ihr das Elixier.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Elixier mit ungewisser Wirkung.",
+            ["title"] = "Verbreitete Verderbnis",
+            ["zone"] = "Undercity",
+        },
+        [357] = {
+            ["chain"] = {
+                ["next"] = 366,
+                ["prev"] = 405,
+            },
+            ["narrative"] = "Bethor Iceshard liest Sevrens Befehle und weiht dich ein: Auf einer Insel in einem See im Norden von Tirisfal haust ein Lich, der niemandem dient. Er hält alle anderen Untoten für Sklaven der Geißel und lässt sie von seinen Dienern angreifen. Die Bansheekönigin will wissen, wer er ist und was er kann, denn ein so begabter Nekromant wäre ein wertvoller Verbündeter. Schleich dich in sein Lager, stiehl sein Zauberbuch und bring es Bethor.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Lich, der niemandem dient.",
+            ["title"] = "Die Identität des Lichs",
+            ["zone"] = "Undercity",
+        },
+        [3570] = {
+            ["chain"] = {
+                ["prev"] = 3569,
+            },
+            ["narrative"] = "Kaum hat Thersa Windsong das Elixier getrunken, färbt sich ihre Haut grün, und sie bricht tot zusammen. Geheilt hat Cuelys Trank sie nicht. Doch der Chemiker ist bester Laune: So schnell hätte er die Wirkung nie erwartet. Er dankt dir und macht sich sofort an die übrigen Proben, die schon bald Sylvanas und den Verlassenen nützen sollen.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Zurück zum Chemiker, mit Neuigkeiten von seiner Patientin.",
+            ["title"] = "Verbreitete Verderbnis",
+            ["zone"] = "Undercity",
+        },
         [358] = {
             ["narrative"] = "In Tirisfal liegen die Opfer der Seuche in Massengräbern, und die Gnolle der Moderfelle graben sie für die Geißel wieder aus. Jede Leiche, die sie fortschaffen, kann bald als Soldat des Lichkönigs zurückkehren. Magistrat Sevren will dem ein Ende setzen: Töte Grabräuber und Bastarde der Moderfelle und bring ihm acht Einbalsamierungssekrete.",
             ["review"] = "checked",
@@ -3984,6 +4331,37 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Verdammten",
             ["zone"] = "Deathknell",
         },
+        [3761] = {
+            ["narrative"] = "Erzdruide Hamuul Runetotem hat gehört, dass die Erde im Un'Goro Krater starke magische Kräfte birgt. Der Zirkel braucht reichlich davon für seine Forschung. Sammle zwanzig Erdproben, am Boden oder von den Kreaturen des Kraters, an denen sie haftet, und bring sie zu Ghede auf der Anhöhe der Ältesten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Erde mit erstaunlichen Kräften.",
+            ["title"] = "Un'Goro-Erde",
+            ["zone"] = "Thunder Bluff",
+        },
+        [3762] = {
+            ["chain"] = {
+                ["next"] = 3761,
+            },
+            ["narrative"] = "Der Zirkel des Cenarius sucht erfahrene Abenteurer für ein wichtiges Forschungsvorhaben. Gastwirtin Pala kennt keine Einzelheiten, weiß aber, dass Erzdruide Hamuul Runetotem die Arbeit leitet. Such den Erzdruiden in Thunder Bluff auf und frag ihn, wie du helfen kannst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Druide sucht Hilfe für seine Forschung.",
+            ["title"] = "Erzdruide Runetotem helfen",
+            ["zone"] = "Thunder Bluff",
+        },
+        [3782] = {
+            ["chain"] = {
+                ["next"] = 3786,
+                ["prev"] = 3761,
+            },
+            ["narrative"] = "Auf Erde aus dem Krater ist ein rätselhaftes Kraut gewachsen, und Erzdruide Hamuul Runetotem will es für den Zirkel ergründen. Seine Tochter Bashana Runetotem gibt dir gegen seinen Gutschein Samenkörner, damit du Proben für die Forschung ziehen kannst. Bring ihr den Gutschein.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein rätselhaftes Kraut aus fremder Erde.",
+            ["title"] = "Morgenkornforschung",
+            ["zone"] = "Thunder Bluff",
+        },
         [3783] = {
             ["chain"] = {
                 ["next"] = 977,
@@ -3994,6 +4372,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Umi hat ein Geheimprojekt.",
             ["title"] = "Sind wir endlich da, Yeti?",
             ["zone"] = "Winterspring",
+        },
+        [3784] = {
+            ["chain"] = {
+                ["next"] = 3761,
+            },
+            ["narrative"] = "Der Zirkel des Cenarius sucht erfahrene Abenteurer für ein wichtiges Forschungsvorhaben. Gastwirt Norman kennt keine Einzelheiten, weiß aber, dass Erzdruide Hamuul Runetotem die Arbeit leitet. Reise nach Thunder Bluff und frag den Erzdruiden, wie du helfen kannst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Druide sucht Hilfe für seine Forschung.",
+            ["title"] = "Erzdruide Runetotem helfen",
+            ["zone"] = "Undercity",
+        },
+        [3786] = {
+            ["chain"] = {
+                ["prev"] = 3782,
+            },
+            ["narrative"] = "Bashana Runetotem gibt dir einen Immergrünbeutel. Mit Tharlendrissamen und zwei Proben Un'Goro-Erde als Dünger kannst du darin Morgenkorn ziehen. Bring ihr zehn Einheiten davon. Die Lieferungen nimmt sie selbst entgegen, damit ihr vielbeschäftigter Vater nicht gestört wird.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Morgenkorn aus dem Immergrünbeutel.",
+            ["title"] = "Morgenkornforschung",
+            ["zone"] = "Thunder Bluff",
         },
         [379] = {
             ["chain"] = {
@@ -4758,6 +5158,22 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ein Köder für Lar'korwi",
             ["zone"] = "Un'Goro Krater",
         },
+        [4293] = {
+            ["narrative"] = "Chemiker Fuely will herausfinden, wie stark Verderbnis verschiedene Lebewesen verändert. Als Vergleichsgruppe sollen ihm die Brühschlammer im Teufelswald dienen. Sammle Schleimproben von ihnen, prüfe sie an der Testausrüstung neben dem Chemiker in Undercity und bring ihm fünf der verderbtesten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Chemiker sucht den verderbtesten Schleim.",
+            ["title"] = "Eine Brühschleimerprobe...",
+            ["zone"] = "Undercity",
+        },
+        [4294] = {
+            ["narrative"] = "Berichten zufolge ist der Un'Goro Krater noch von keinem fremden Einfluss berührt. Chemiker Fuely will wissen, ob die Brühschleimer dort wirklich rein geblieben sind und wie sie sich entwickelt haben. Sammle Schleimproben im Krater, prüfe sie an seiner Testausrüstung in Undercity und bring ihm fünf der reinsten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Diesmal sucht der Chemiker den reinsten Schleim.",
+            ["title"] = "...und eine Menge Brühschlammer",
+            ["zone"] = "Undercity",
+        },
         [4296] = {
             ["narrative"] = "Die Sieben waren uralte Zwerge mit großem Wissen und großer Macht, und Maxwort Uberglint ist ihren Legenden in die brennende Steppe gefolgt. Er will reich werden und glaubt, ihr Wissen könne euch beide wohlhabend machen. In den Ruinen von Thaurissan soll die Schrifttafel der Sieben liegen; schreib ihren Text ab und bring ihm die Abschrift.",
             ["review"] = "checked",
@@ -5198,6 +5614,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Euer Platz in der Welt",
             ["zone"] = "Tal der Prüfungen",
         },
+        [4642] = {
+            ["narrative"] = "Verderbt trifft auf rein: Chemiker Fuely hat aus deinen Proben aus dem Teufelswald einen Brühschlammer gezogen und in ein Gefäß gesperrt. Bring ihn in den Un'Goro Krater, lass ihn neben einem reinen Brühschleimer frei und sieh zu, was geschieht. Was danach übrig ist, will der Chemiker untersuchen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Experiment mit zwei sehr verschiedenen Schleimen.",
+            ["title"] = "Vereinigung von Einflüssen",
+            ["zone"] = "Undercity",
+        },
         [4721] = {
             ["chain"] = {
                 ["prev"] = 4741,
@@ -5519,6 +5943,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine eilige Botschaft für Tarrens Mühle.",
             ["title"] = "Zeit zum Zuschlagen",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [495] = {
+            ["chain"] = {
+                ["next"] = 518,
+            },
+            ["narrative"] = "Sylvanas schickte den Oger Mug'Thol mit seiner Kriegerschar nach Alterac, um die Krone des Willens zu holen. Statt sie abzuliefern, setzte er sie selbst auf, und nun schützt sie ihn vor der Macht, mit der die Bansheekönigin ihre Diener lenkt. Sylvanas will an ihm ein Exempel statuieren. Sharlindra schickt dich nach Tarrens Mühle zu Melisara, die die Strafe vorbereitet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Oger hat etwas aufgesetzt, das ihm nicht gehört.",
+            ["title"] = "Die Krone des Willens",
+            ["zone"] = "Undercity",
         },
         [496] = {
             ["chain"] = {
@@ -7795,6 +8230,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Blutige Knochenhalskette",
             ["zone"] = "Schlingendorntal",
         },
+        [5961] = {
+            ["narrative"] = "Fürstin Sylvanas Windrunner hat von deinen Taten gehört und will sehen, ob du dein Können in ihren Diensten beweisen kannst. Sie schickt dich zu Nathanos Blightcaller, einem ihrer ersten und treuesten Champions. Er hat sich in Marris Siedlung in den Östlichen Pestländern niedergelassen und jagt von dort aus die Geißel und die Allianz.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Bansheekönigin schickt dich zu ihrem Champion.",
+            ["title"] = "Der Champion der Bansheekönigin",
+            ["zone"] = "Undercity",
+        },
         [597] = {
             ["chain"] = {
                 ["next"] = 599,
@@ -9539,6 +9982,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Das wird schwierig",
             ["zone"] = "Ödland",
         },
+        [736] = {
+            ["chain"] = {
+                ["next"] = 737,
+                ["prev"] = 728,
+            },
+            ["narrative"] = "Das Siegelzeichen wirkt: Bewahrer Bel'dugur hält dich für einen der Seinen und glaubt, du willst mit 'Yagyins Zusammenstellung' einen neuen Zweig seines Ordens gründen. Umsonst bekommst du die Abschrift aber nicht. Erst sollst du ihm drei Gegenstände der Macht bringen. Ihre Namen spricht er nicht aus, er hat sie dir auf einen Zettel geschrieben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bewahrer, der Namen nur auf Papier verrät.",
+            ["title"] = "Der Stern, die Hand und das Herz",
+            ["zone"] = "Undercity",
+        },
         [737] = {
             ["chain"] = {
                 ["prev"] = 735,
@@ -9550,6 +10005,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Verbotenes Wissen",
             ["zone"] = "Ödland",
         },
+        [742] = {
+            ["narrative"] = "Die Horde breitet sich nach Norden in die Wälder von Ashenvale aus und hat dort Außenposten errichtet. Junge Abenteurer, die sich beweisen wollen, sind willkommen. Kliffläufer Windstrider erzählt dir, dass Senani Thunderheart im Splintertreeposten Freiwillige für eine große Jagd sucht. Mach dich auf den Weg dorthin.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine große Jagd im Norden.",
+            ["title"] = "Die Jagd in Ashenvale",
+            ["zone"] = "Thunder Bluff",
+        },
         [743] = {
             ["narrative"] = "Ruul Eagletalon findet, dass du dich auf Abenteuer jenseits von Mulgore vorbereiten solltest. Wie weit du schon gekommen bist, zeigt sich am besten an einem alten Feind seines Volkes: den Harpyien. Bring ihm acht Windfurienkrallen als Beweis deiner Kraft und deines Geschicks.",
             ["review"] = "checked",
@@ -9557,6 +10020,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein alter Feind als Prüfstein.",
             ["title"] = "Windfuriengefahr",
             ["zone"] = "Mulgore",
+        },
+        [744] = {
+            ["narrative"] = "Eyahn Eagletalon fertigt einen Kopfschmuck für seinen Bruder, der bald vor Häuptling Bloodhoof treten soll. Mit den Lederriemen hat er alle Hände voll zu tun, für die Federn bleibt keine Zeit. Hol ihm sechs azurblaue und sechs bronzene Federn von den Harpyien weit im Norden und Nordwesten von Thunder Bluff.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Federn für einen festlichen Kopfschmuck.",
+            ["title"] = "Vorbereitungen auf die Zeremonie",
+            ["zone"] = "Thunder Bluff",
         },
         [745] = {
             ["narrative"] = "Die Gnolle der Bleichmähnen jagen in Mulgore ohne jedes Maß und weisen jeden Versuch einer Verständigung zurück. Baine Bloodhoof sieht, wie sie dem Land schaden, und will sie aufhalten, bevor die Gefahr weiter wächst. Töte zehn Gerber, acht Kürschner und fünf Wilderer der Bleichmähnen.",
@@ -9819,6 +10290,25 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der nächste Ritus beginnt mit einem Gespräch.",
             ["title"] = "Ritus der Sicht",
             ["zone"] = "Mulgore",
+        },
+        [768] = {
+            ["narrative"] = "Veren Tallstrider verarbeitet Tierhäute zu Kleidung und Rüstung für Thunder Bluff. Leder kann er immer brauchen, und die Arbeit der Jäger ist die Grundlage seines Handwerks. Bring ihm zwölf Stücke leichtes Leder, dann fertigt er dir dafür etwas an.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Lederer braucht Nachschub.",
+            ["title"] = "Leder sammeln",
+            ["zone"] = "Thunder Bluff",
+        },
+        [769] = {
+            ["chain"] = {
+                ["prev"] = 768,
+            },
+            ["narrative"] = "Veren Tallstrider schätzt die Kraft des Kodos und weiß, wie man seine Haut verarbeitet. Wer ihm Material für sein Handwerk bringt, dem zeigt er, wie man daraus eine Tasche fertigt. Bring ihm vier Stücke leichtes Leder und vier grobe Fäden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Tasche aus Kodobalg.",
+            ["title"] = "Kodobalgtasche",
+            ["zone"] = "Thunder Bluff",
         },
         [77] = {
             ["chain"] = {
@@ -11529,6 +12019,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Flucht auf eisernen Beinen.",
             ["title"] = "Die Flucht",
             ["zone"] = "Brachland",
+        },
+        [864] = {
+            ["chain"] = {
+                ["prev"] = 654,
+            },
+            ["narrative"] = "Geschafft: Chefingenieur Bilgewhizzle hat die Kraftquelle ausgebaut und die Daten im Testset gesichert. Der Goblin wünscht dir eine gute Reise und wendet sich wieder seinen eigenen Geschäften zu. Bring das versiegelte Set nach Undercity zu Apothekerin Zinge, die ungeduldig auf die Ergebnisse aus Tanaris wartet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Daten aus der Wüste müssen nach Hause.",
+            ["title"] = "Kehrt zu Apothekerin Zinge zurück",
+            ["zone"] = "Undercity",
         },
         [865] = {
             ["narrative"] = "Mebok Mizzyrix glaubt, dass die Hörner der hiesigen Raptoren ihre ungewöhnliche Klugheit erklären. Er will daraus ein Getränk machen, das sich gut verkauft, und braucht dafür unversehrte Hörner.",
