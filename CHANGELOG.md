@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.3.0-beta.1 – 2026-12-08
+
+Third beta, now with stories for 1347 quests. **Still not tested in game:** lint, unit tests with WoW API
+stand-ins and the data checks pass, but nobody has played with this version yet. Expect errors and please report
+them as issues.
+
 - Stories for the raids: Zul'Gurub, Molten Core, Onyxia's Lair, Blackwing Lair and both Ahn'Qiraj instances (14 one-time quests, German and English). Not tested in game.
 
 - Stories for Dire Maul, Stratholme and Scholomance (43 quests, German and English). Not tested in game.
@@ -22,6 +28,9 @@
 - Stories for Silverpine Forest (42 quests, German and English). Not tested in game.
 
 - Stories for the Undead starting zone: Deathknell and Tirisfal Glades (44 quests, German and English). Not tested in game.
+
+- Install: extract `WayfarersTale` and `WayfarersTale_Data_*` from the ZIP to
+  `World of Warcraft/_forever_/Interface/AddOns/` (replace the old folders).
 
 ## 0.2.0-beta.1 – 2026-12-08
 
