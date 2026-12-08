@@ -154,6 +154,19 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:251781"] = "Head Scratcher's Scratchers",
         ["item:253239"] = "Azgalor's Ashes",
         ["item:253249"] = "Horde Flag",
+        ["item:254663"] = "Gently Cursed Bone",
+        ["item:254841"] = "Petrified Bark",
+        ["item:254842"] = "Well Cursed Bone",
+        ["item:255656"] = "Pylon Fragment",
+        ["item:255657"] = "Pylon Shard",
+        ["item:255662"] = "Mana Sieve",
+        ["item:255875"] = "Necromantic Garb",
+        ["item:255945"] = "Accursed Skull",
+        ["item:256892"] = "Stolen Supplies",
+        ["item:259226"] = "Spectral Iron Ore",
+        ["item:259461"] = "Partially Digested Collar",
+        ["item:259893"] = "Corpsefeeder's Carapace",
+        ["item:260347"] = "Tattered Journal",
         ["item:262802"] = "Moonveil Moss",
         ["item:262818"] = "Bear Berries",
         ["item:265358"] = "Stolen Ore",
@@ -179,6 +192,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:274396"] = "Fel Ash Experimentation Notes",
         ["item:274979"] = "Hyjal Silphium",
         ["item:2842"] = "Silver Bar",
+        ["item:286647"] = "Depleted Crystal Heart",
         ["item:2868"] = "Patterned Bronze Bracers",
         ["item:3155"] = "Remedy of Arugal",
         ["item:3388"] = "Strong Troll's Blood Potion",
@@ -351,6 +365,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11548"] = "Loh'atu",
         ["npc:11554"] = "Grazle",
         ["npc:11556"] = "Salfa",
+        ["npc:11559"] = "Outcast Necromancer",
+        ["npc:11561"] = "Undead Ravager",
         ["npc:11596"] = "Smeed Scrabblescrew",
         ["npc:11610"] = "Kirsta Deepshadow",
         ["npc:11611"] = "Cavalier Durgen",
@@ -488,6 +504,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:15282"] = "Aurel Goldleaf",
         ["npc:15306"] = "Bor Wildmane",
         ["npc:15307"] = "Earthen Templar",
+        ["npc:15350"] = "Horde Warbringer",
         ["npc:15362"] = "Malfurion Stormrage",
         ["npc:15379"] = "Caelestrasz",
         ["npc:15395"] = "Nafien",
@@ -606,9 +623,26 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:252116"] = "Deadwood Totemic",
         ["npc:252457"] = "Mazzogore",
         ["npc:2530"] = "Yenniku",
+        ["npc:253136"] = "Orgrul",
+        ["npc:253177"] = "Nerlokh",
+        ["npc:253431"] = "Gelkis Captive",
+        ["npc:253446"] = "Haggard Bones",
+        ["npc:253471"] = "Mordent Evenshade",
+        ["npc:253527"] = "Kog'thug the Brave",
+        ["npc:253851"] = "Hagiak",
+        ["npc:254040"] = "Rokren",
         ["npc:254131"] = "Skylord Omnuron",
+        ["npc:254283"] = "Outcast Scout",
+        ["npc:254284"] = "Outcast Marauder",
         ["npc:2545"] = "\"Pretty Boy\" Duncan",
+        ["npc:254566"] = "Rowdy Rose",
+        ["npc:254567"] = "Terrible Tulip",
+        ["npc:254572"] = "Malevolent Marigold",
+        ["npc:254578"] = "Mithera",
         ["npc:2546"] = "Fleet Master Firallon",
+        ["npc:254656"] = "Magister Kirandis",
+        ["npc:254674"] = "Woodwyrd",
+        ["npc:254717"] = "Vindael",
         ["npc:2548"] = "Captain Keelhaul",
         ["npc:254915"] = "Thisalee Crow",
         ["npc:2550"] = "Captain Stillwater",
@@ -616,6 +650,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:255038"] = "Veteran of the Third War",
         ["npc:255191"] = "Veteran of the Third War",
         ["npc:255305"] = "Veteran of the Third War",
+        ["npc:255486"] = "Historian Biraxas",
+        ["npc:255678"] = "Quolga the Wise",
         ["npc:255683"] = "Shalla'kal",
         ["npc:255685"] = "Solstice",
         ["npc:255693"] = "Kala'th",
@@ -703,6 +739,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:268831"] = "Plains Prowler",
         ["npc:2703"] = "Zengu",
         ["npc:2706"] = "Tor'gan",
+        ["npc:275276"] = "Nizook Boof",
         ["npc:2766"] = "Lolo the Lookout",
         ["npc:2767"] = "First Mate Nilzlix",
         ["npc:2768"] = "Professor Phizzlethorpe",
@@ -1033,6 +1070,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["object:177787"] = "Rackmore's Log",
         ["object:180633"] = "Crystalline Tear",
         ["object:180717"] = "The Scarab Gong",
+        ["object:577959"] = "Shen'dralar Pylon",
         ["object:613848"] = "Battle Cache",
         ["object:629761"] = "Painted Hide",
         ["object:630887"] = "Venture Co. Ledger",
@@ -1053,6 +1091,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:1637"] = "Orgrimmar",
         ["zone:1638"] = "Thunder Bluff",
         ["zone:16591"] = "Riverglades",
+        ["zone:16606"] = "the Darkspear Islands",
+        ["zone:16651"] = "Shen'dralas",
         ["zone:16842"] = "Krol'dok Stronghold",
         ["zone:17"] = "the Barrens",
         ["zone:1717"] = "Razorfen Kraul",
@@ -14546,6 +14586,88 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Ve'han's Fall",
             ["zone"] = "Mount Hyjal",
         },
+        [92841] = {
+            ["chain"] = {
+                ["next"] = 92844,
+                ["prev"] = 92743,
+            },
+            ["narrative"] = "You brought Warug the conqueror's crown from the Badlands, and in return he promised you a look at the Magram's greatest discovery. He will not reveal it himself, though. At the southern edge of the Magram village, close to the Valley of Bones, waits Orgrul. He alone decides whether you deserve to share the clan's guarded knowledge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Valley of Bones",
+            ["zone"] = "Shen'dralas",
+        },
+        [92844] = {
+            ["chain"] = {
+                ["prev"] = 92841,
+            },
+            ["narrative"] = "A strange necromantic power permeates the Valley of Bones, and the Magram mean to exploit it. Those who do not fight with blade or club are to be trained in this magic, and you too must start small. Orgrul wants bones, a great many bones: exactly 426 Gently Cursed Bones. Whether he can actually count them is another matter.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Mountain of Bones",
+            ["zone"] = "Shen'dralas",
+        },
+        [92846] = {
+            ["chain"] = {
+                ["prev"] = 92841,
+            },
+            ["narrative"] = "Some Gelkis, cast out by their own clan, have followed the Magram into the canyon and are dabbling in necromancy there. Whether they want to join the Magram or overthrow them, Orgrul does not know, nor does he care. To him they are intruders meddling with his clan's power. Slay the Outcast Necromancers in the valley, but mind their fur and coloring so you do not cut down a Magram by mistake.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Outcast Necromancers",
+            ["zone"] = "Shen'dralas",
+        },
+        [92847] = {
+            ["chain"] = {
+                ["next"] = 92873,
+            },
+            ["narrative"] = "The outcast necromancers' staves reveal a trick that fascinates Orgrul: they channel their power through crystals. He means to turn it to his own use. Gather Petrified Bark from the cursed trees in the valley, and ask Warug to part with some of his imbued crystal tears. From these Orgrul will craft staves of his own, before the Gelkis make their next discovery.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Corrupting Tears",
+            ["zone"] = "Shen'dralas",
+        },
+        [92873] = {
+            ["chain"] = {
+                ["next"] = 92894,
+                ["prev"] = 92847,
+            },
+            ["narrative"] = "The Gelkis have shown that the crystals can be bent toward necromancy. Now it is time to see whether the Magram can do the same. Orgrul has pieced together enough bones for two skeletons and presses one of the new staves into your hand. Raise the dead and bring him Well Cursed Bones from a successful ritual as proof. Anyone who cannot do this is of no use to the Magram.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Proof of Concept",
+            ["zone"] = "Shen'dralas",
+        },
+        [92893] = {
+            ["chain"] = {
+                ["prev"] = 92873,
+            },
+            ["narrative"] = "Gelkis who strayed into Magram land are being held captive in the Valley of Bones. They were meant to be food for the bone worms, but the worms show no interest in living prey. For Orgrul, that settles it: the prisoners are to die. Seek out the Gelkis Captives in the valley and carry out the Magram's cruel order.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "No Mercy for the Weak",
+            ["zone"] = "Shen'dralas",
+        },
+        [92894] = {
+            ["chain"] = {
+                ["prev"] = 92873,
+            },
+            ["narrative"] = "Orgrul wants your necromancy refined and the Magram army enlarged. He has strengthened your staff. All over the valley, remains struggle half out of the earth, too weak to rise on their own. Raise these Haggard Bones fully. And whatever resists your control, like the failed attempts of the Gelkis, is to be smashed.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bone Raising",
+            ["zone"] = "Shen'dralas",
+        },
+        [92914] = {
+            ["chain"] = {
+                ["next"] = 96010,
+            },
+            ["narrative"] = "On an ancient pedestal in Shen'dralas rests a damaged crystal, guarded until moments ago by emaciated mana elementals. It is a Shen'dralar Pylon, but its magic is nearly spent, and what it once served is no longer clear. Perhaps the surroundings will tell you more. Search the ruins to see whether there are other pylons like it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Strange Pylons",
+            ["zone"] = "Shen'dralas",
+        },
         [92959] = {
             ["chain"] = {
                 ["prev"] = 91770,
@@ -14566,6 +14688,115 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Siphoned Ephemeral Essence",
             ["zone"] = "Mount Hyjal",
         },
+        [93016] = {
+            ["chain"] = {
+                ["next"] = 93394,
+                ["prev"] = 96018,
+            },
+            ["narrative"] = "The pylons shine again, and the sky over Shen'dralas has changed in a strange way. Mordent Evenshade notices that you seem less enthusiastic than before. He admits he handed you one task after another without ever explaining what it was all for. Now he wants to make up for that. Ask him what the crystals are really about.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Brief History Lesson",
+            ["zone"] = "Shen'dralas",
+        },
+        [93034] = {
+            ["chain"] = {
+                ["next"] = 93035,
+                ["prev"] = 1373,
+            },
+            ["narrative"] = "The draenethyst shard has made the Gelkis stronger, but now a scout brings troubling news: the Magram have found something evil in the Valley of Bones, far east of the Gelkis village. Uthek the Wise needs to understand what it is. Nerlokh waits at the southern entrance of the cursed valley. Before he lets you in on the matter, you may have to earn more of the Gelkis' trust.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Valley of Bones",
+            ["zone"] = "Shen'dralas",
+        },
+        [93035] = {
+            ["chain"] = {
+                ["prev"] = 93034,
+            },
+            ["narrative"] = "Skeletons roam the Valley of Bones, but Nerlokh sees at once that they are not centaurs: they walk on two legs. These are ancient remains whose graves the Magram have desecrated, and they have no part in the war of the clans. Disturbing the dead like this goes against everything he believes. You are to strike down the Undead Ravagers and give them a quick and merciful rest.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ravaging Ravagers",
+            ["zone"] = "Shen'dralas",
+        },
+        [93037] = {
+            ["chain"] = {
+                ["prev"] = 93034,
+            },
+            ["narrative"] = "Inside the valley, Nerlokh saw something he is not yet ready to say aloud. He hopes his eyes deceived him. Among the undead, weaker necromancers are working their rituals. Slay some of them and bring him a Necromantic Garb: the garb they wear for their rites will show who they truly are and whether his suspicion is right.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Outing Outcasts",
+            ["zone"] = "Shen'dralas",
+        },
+        [93041] = {
+            ["chain"] = {
+                ["next"] = 93044,
+            },
+            ["narrative"] = "The garb leaves no doubt: the necromancers in the valley bear the marks of the Gelkis. For the clan this truth is devastating, and Nerlokh wants it to reach only those who can act on it. Uthek the Wise must know, and she will demand proof. Besides the garb, you are to bring an Accursed Skull, freshly cursed. He suspects such skulls are hoarded in the jaws of a giant skeleton within the valley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Facing the Truth",
+            ["zone"] = "Shen'dralas",
+        },
+        [93058] = {
+            ["chain"] = {
+                ["prev"] = 93045,
+            },
+            ["narrative"] = "During a skirmish with the necromancers, Nerlokh caught a glimpse deeper into the valley. Not every missing Gelkis has deserted: some are being held captive there. A powerful Magram brute drove him off before he could learn more. He refuses to abandon his own people. Return to the Valley of Bones and free the Gelkis Captives.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Saving Our Own",
+            ["zone"] = "Shen'dralas",
+        },
+        [93062] = {
+            ["chain"] = {
+                ["prev"] = 93045,
+            },
+            ["narrative"] = "All over the Valley of Bones, remains jut half out of the soil, unable to rise and unable to rest. Nerlokh believes they are failed summonings of the outcast necromancers. Uthek's draenethyst staff, now in your hands, can dispel dark magic. Use it to lift the curse from eight of these Haggard Bones and let them rest at last.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bone Burying",
+            ["zone"] = "Shen'dralas",
+        },
+        [93066] = {
+            ["chain"] = {
+                ["next"] = 93072,
+            },
+            ["narrative"] = "Beyond the valley the Magram have raised a new outpost, but the way there is blocked. Bristleback quilboar have dug in at Bristleback Retreat and use an artifact from a nearby temple to hold the Magram warriors back. Orgrul wants you to thin out the quilboar. Afterwards, report to Hagiak at the Magram Front.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bristleback Retreat",
+            ["zone"] = "Shen'dralas",
+        },
+        [93072] = {
+            ["chain"] = {
+                ["prev"] = 93066,
+            },
+            ["narrative"] = "Hagiak has no use for outsiders at the front, but expendable fighters are another matter. To the southwest lies another Gelkis camp, the refuge of their outcasts. That is where you are sent. Kill their Outcast Scouts, Outcast Marauders and Outcast Necromancers. Anyone who wants to fight for the Magram, so the word at the front goes, must prove their loyalty in blood.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Long-Term Solutions",
+            ["zone"] = "Shen'dralas",
+        },
+        [93122] = {
+            ["chain"] = {
+                ["next"] = 93128,
+            },
+            ["narrative"] = "The Magram have sent many of their warriors into the Valley of Bones, and they take in no exiles from other clans. Nerlokh wonders whether that has left their own village poorly guarded. If so, it could be a chance to strike at their khan. Go deeper into the valley than before, look over the centaurs' camps and key places, and tell him what you find.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Checking Things Out",
+            ["zone"] = "Shen'dralas",
+        },
+        [93125] = {
+            ["narrative"] = "In a tent within the Outcast Hideaway, a Gelkis begs for help. Rokren was lured here with a promise of safety. Then he was asked to back his own kin's plan to buy their way into the Magram with necromancy. He refused and spoke against it, and they have threatened him ever since. He cannot get out alone. Lead him to safety.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Going Home",
+            ["zone"] = "Shen'dralas",
+        },
         [93127] = {
             ["chain"] = {
                 ["prev"] = 93407,
@@ -14575,6 +14806,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Summit Sentries",
             ["zone"] = "Mount Hyjal",
+        },
+        [93129] = {
+            ["chain"] = {
+                ["prev"] = 93066,
+            },
+            ["narrative"] = "If you are fighting in the Outcast Hideaway anyway, Hagiak wants its supplies as well. Without food the exiles will not hold out for long, and whatever you take from them strengthens the Magram occupation and their preparations against the other clans. Bring six loads of Stolen Supplies from the hideaway back to the front.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Threat of Starvation",
+            ["zone"] = "Shen'dralas",
+        },
+        [93188] = {
+            ["chain"] = {
+                ["next"] = 93196,
+            },
+            ["narrative"] = "The Magram Front stands firmer than before, and Hagiak considers your service there enough. Next, the outcasts' camp is to fall, but that will take more warriors. Return to Orgrul at the northern entrance of the Valley of Bones and tell him how the forces stand.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Orgrul",
+            ["zone"] = "Shen'dralas",
         },
         [93197] = {
             ["chain"] = {
@@ -14595,6 +14846,36 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Top of the Post",
             ["zone"] = "Mount Hyjal",
+        },
+        [93341] = {
+            ["chain"] = {
+                ["prev"] = 93394,
+            },
+            ["narrative"] = "Mithera once tended the gardens near Shen'dralas. When she sensed she could not do so much longer, she enchanted a necklace, a gift from her daughter, so that young saplings would grow into treants and guard the garden. The necklace rested on a pedestal in a small shrine. Now that the haze has lifted, she dreads what she might find there. Look into the Forlorn Gardens for her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Forlorn Gardens",
+            ["zone"] = "Shen'dralas",
+        },
+        [93362] = {
+            ["chain"] = {
+                ["prev"] = 93341,
+            },
+            ["narrative"] = "Without the necklace's spell, the flowers of the Forlorn Gardens have grown wild and angry. Mithera can hardly bear it, but they must be culled. Rowdy Roses, Terrible Tulips and Malevolent Marigolds lash out at anyone who comes too close. She asks you to be quick and merciful, for these plants feel pain too.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "What They've Done to My Peonies",
+            ["zone"] = "Shen'dralas",
+        },
+        [93394] = {
+            ["chain"] = {
+                ["prev"] = 93016,
+            },
+            ["narrative"] = "With the pylons' power restored, Shen'dralas is bound to its old energies once more. Mordent Evenshade advises you to visit the great temple and meet the people who live there. The Shen'dralar inside are wary and bitter toward strangers, but those who show respect are left alone. The one most likely to welcome you is his old friend Magister Kirandis.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Meeting the Magister",
+            ["zone"] = "Shen'dralas",
         },
         [93406] = {
             ["chain"] = {
@@ -14624,6 +14905,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Bait the Beast",
             ["zone"] = "Mount Hyjal",
         },
+        [93450] = {
+            ["chain"] = {
+                ["next"] = 93546,
+                ["prev"] = 93394,
+            },
+            ["narrative"] = "Near the temple of Shen'dralas works Vindael, a smith without a body. On his anvil lies his unfinished masterpiece, a sword he can no longer lift. He wants to bring it over to him in the spirit realm, but he does not know how. Take the blade and find a way to carry it from the world of the living across to the spirits.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Phantasmal Problems",
+            ["zone"] = "Shen'dralas",
+        },
         [93510] = {
             ["chain"] = {
                 ["prev"] = 96550,
@@ -14643,6 +14935,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Challenger of the Gods",
             ["zone"] = "Mount Hyjal",
+        },
+        [93546] = {
+            ["chain"] = {
+                ["next"] = 96060,
+                ["prev"] = 93450,
+            },
+            ["narrative"] = "At last Vindael has an anvil he can work on again, and he is eager to take up his craft. Ordinary iron is no use to a ghost, though. He presses his spectral pickaxe into your hands without much asking. Search the surroundings of Shen'dralas for spectral iron deposits and bring him ten pieces of Spectral Iron Ore.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Spectral Iron Ore",
+            ["zone"] = "Shen'dralas",
         },
         [93547] = {
             ["chain"] = {
@@ -14675,12 +14978,37 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Ends Meet",
             ["zone"] = "Mount Hyjal",
         },
+        [93568] = {
+            ["narrative"] = "Inside the stomach of a slain creature sat a grimy collar. The leather is well made, and the tarnished tag bears something in ornate Thalassian script. Someone once loved the animal that wore it. You could simply throw the Partially Digested Collar away, or you could search in and around Shen'dralas for someone who knows whose it was.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Partially Digested Collar",
+            ["zone"] = "Shen'dralas",
+        },
+        [93574] = {
+            ["narrative"] = "From the carcass of a giant worm you pried loose a shell, large, heavy and really quite ordinary. Perhaps someone would value such a thing. Not many besides the centaurs live in these parts, but surely someone had a score to settle with this beast. Find someone who is interested in the Corpsefeeder's Carapace.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Corpsefeeder's Carapace",
+            ["zone"] = "Shen'dralas",
+        },
         [93584] = {
             ["narrative"] = "Around the Well of Eternity, the followers of the Wild King have turned into zealots. They hinder the druids who tend Nordrassil and guard the Well. Thisalee Crow wants their ranks thinned before the greater assault begins. Kill ten Blackthorne adepts and ten wild-branded cultists. Druid against druid, a bitter fight, but a necessary one.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Cult Closure",
             ["zone"] = "Mount Hyjal",
+        },
+        [93594] = {
+            ["chain"] = {
+                ["next"] = 93404,
+                ["prev"] = 93341,
+            },
+            ["narrative"] = "Of all the treants born from the necklace, one stood above the rest. He tended the blossoms and sheltered small creatures, and Mithera calls him her good friend. She fears the other treants have fallen, but hopes he still lives and knows what happened. Seek Woodwyrd in the Forlorn Gardens.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Word of the Woods",
+            ["zone"] = "Shen'dralas",
         },
         [936] = {
             ["chain"] = {
@@ -14691,6 +15019,38 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Assisting Arch Druid Runetotem",
             ["zone"] = "Orgrimmar",
+        },
+        [93601] = {
+            ["chain"] = {
+                ["next"] = 93604,
+                ["prev"] = 93404,
+            },
+            ["narrative"] = "The flames that tormented Woodwyrd have gone out, and now he can say who is to blame for the dying gardens: the quilboar stole the woman's gift, the necklace from the pedestal. March north into the Valley of Bones and seek out a quilboar of some importance at Bristleback Retreat. You are not to forgive them, the old treant creaks.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Passing the Blame",
+            ["zone"] = "Shen'dralas",
+        },
+        [93606] = {
+            ["chain"] = {
+                ["next"] = 93609,
+                ["prev"] = 93604,
+            },
+            ["narrative"] = "Quolga the Wise is furious with her mate, Kog'thug the Brave, and the necklace from the gardens lies at the heart of their quarrel. If you want her to part with it, there must be peace first. Kog'thug wants to apologize, but of course not in person. Quolga likes flowers, so you are to bring her a bouquet from the Forlorn Gardens along with the Virulent Blood of Agamaggan. Perhaps then she will calm down.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Not on Squealing Terms",
+            ["zone"] = "Shen'dralas",
+        },
+        [93609] = {
+            ["chain"] = {
+                ["prev"] = 93606,
+            },
+            ["narrative"] = "At last you hold the necklace from the Forlorn Gardens. The quilboar treated it well, but the spell that once woke the treants is spent, and not a spark of magic stirs in it any more. Mithera is waiting at the temple of Shen'dralas for news. Bring the necklace back to her, even though your news is not good.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Forlorn Necklace",
+            ["zone"] = "Shen'dralas",
         },
         [93615] = {
             ["narrative"] = "Shalla'kal, a wild demigod of Mount Hyjal, is worried about the litter. The young ones have wandered off, and dark things are stirring near the summit. You are to look in on Solstice, Whisperfur and Brie in the wilds. The three are rambunctious, know no fear and roam wherever they please. What matters is that nothing happens to any of them before they find their way home.",
@@ -14708,6 +15068,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Prey and Predator",
             ["zone"] = "Mount Hyjal",
+        },
+        [93644] = {
+            ["narrative"] = "Near Shen'dralas you found a dirty, tattered journal. Most of its pages have faded, and hardly a letter can still be read. Only one word stands out, apparently a family name: Evenshade. Perhaps its author is still somewhere nearby. Find out who the Tattered Journal belongs to.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Tattered Journal",
+            ["zone"] = "Shen'dralas",
         },
         [93773] = {
             ["chain"] = {
@@ -15823,6 +16190,28 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Drawing Down the Malevolent",
             ["zone"] = "Mount Hyjal",
         },
+        [96010] = {
+            ["chain"] = {
+                ["next"] = 96018,
+                ["prev"] = 92914,
+            },
+            ["narrative"] = "Mordent Evenshade is certain: the centaurs stomping recklessly about damaged both pylons and shattered their crystals. The Magram and the Gelkis have most likely carried the pieces off to their villages as trophies. He would rather not draw the centaurs' attention to himself. So it falls to you to recover the Pylon Fragments and Pylon Shards from both villages.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Fragments of the Pylons",
+            ["zone"] = "Shen'dralas",
+        },
+        [96018] = {
+            ["chain"] = {
+                ["next"] = 93016,
+                ["prev"] = 96010,
+            },
+            ["narrative"] = "The shards of the pylons are gathered, but binding them takes malleable mana that can carry the power of the ley lines. Since the pylons were damaged, sparks of ancient mana have been drifting all over Shen'dralas. Mordent Evenshade sends you into the temple to fetch the Mana Sieve. Use it to gather ancient mana crystals and charge the pylons once more.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Powering the Pylons",
+            ["zone"] = "Shen'dralas",
+        },
         [96025] = {
             ["chain"] = {
                 ["prev"] = 96003,
@@ -15856,6 +16245,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Magic Over Might",
             ["zone"] = "Riverglades",
+        },
+        [96060] = {
+            ["chain"] = {
+                ["prev"] = 93546,
+            },
+            ["narrative"] = "Once Vindael was a master of the forge and the blade. Still, his relationship with his phantasmal sword is complicated: he doubts it is good against anything but spirits. Put it to the test. Slay eight wild creatures in Shen'dralas with the phantasmal blade. The forests here could do with some thinning anyway.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Tempered Expectations",
+            ["zone"] = "Shen'dralas",
         },
         [96063] = {
             ["chain"] = {
@@ -16402,6 +16801,62 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The New Springs",
             ["zone"] = "Un'Goro Crater",
         },
+        [98887] = {
+            ["narrative"] = "Theramore keeps sending fresh reinforcements to the Darkspear Islands, and the Alliance expedition is clinging to the beaches. The Horde means to answer, and a Horde Warbringer calls on every fighter to take part. Fight on the islands and bring back three marks of honor from those battles as proof of your service.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Conflict at Darkspear Islands",
+            ["zone"] = "the Darkspear Islands",
+        },
+        [98889] = {
+            ["narrative"] = "Theramore keeps sending fresh reinforcements to the Darkspear Islands, and the Alliance expedition is clinging to the beaches. The Horde means to answer, and a Horde Warbringer calls on every fighter to take part. Fight on the islands and bring back three marks of honor from those battles as proof of your service.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Conflict at Darkspear Islands",
+            ["zone"] = "the Darkspear Islands",
+        },
+        [98891] = {
+            ["narrative"] = "Theramore keeps sending fresh reinforcements to the Darkspear Islands, and the Alliance expedition is clinging to the beaches. The Horde means to answer, and a Horde Warbringer calls on every fighter to take part. Fight on the islands and bring back three marks of honor from those battles as proof of your service.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Conflict at Darkspear Islands",
+            ["zone"] = "the Darkspear Islands",
+        },
+        [98893] = {
+            ["narrative"] = "Theramore keeps sending fresh reinforcements to the Darkspear Islands, and the Alliance expedition is clinging to the beaches. The Horde means to answer, and a Horde Warbringer calls on every fighter to take part. Fight on the islands and bring back three marks of honor from those battles as proof of your service.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Conflict at Darkspear Islands",
+            ["zone"] = "the Darkspear Islands",
+        },
+        [98906] = {
+            ["narrative"] = "The battle for the Darkspear Islands is deadlocked, and neither side can gain the upper hand. On the Merchant Coast, Nizook Boof rallies fighters for the Darkspear cause: someone has to show that they are stronger than the Alliance. Go into battle, win a victory and come back. Beneath the gaze of the spirits, everyone shall see what the Darkspear fight for.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Battle for Darkspear Islands!",
+            ["zone"] = "the Darkspear Islands",
+        },
+        [98907] = {
+            ["narrative"] = "The battle for the Darkspear Islands is deadlocked, and neither side can gain the upper hand. On the Merchant Coast, Nizook Boof rallies fighters for the Darkspear cause: someone has to show that they are stronger than the Alliance. Go into battle, win a victory and come back. Beneath the gaze of the spirits, everyone shall see what the Darkspear fight for.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Battle for Darkspear Islands!",
+            ["zone"] = "the Darkspear Islands",
+        },
+        [98908] = {
+            ["narrative"] = "The battle for the Darkspear Islands is deadlocked, and neither side can gain the upper hand. On the Merchant Coast, Nizook Boof rallies fighters for the Darkspear cause: someone has to show that they are stronger than the Alliance. Go into battle, win a victory and come back. Beneath the gaze of the spirits, everyone shall see what the Darkspear fight for.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Battle for Darkspear Islands!",
+            ["zone"] = "the Darkspear Islands",
+        },
+        [98919] = {
+            ["narrative"] = "Beating the Alliance on the Darkspear Islands is no longer enough. They are to leave the islands for good. To do that, you must not only win the battle but command the land: hold at least three bases at the same time until victory is won. Afterwards, Nizook Boof awaits you on the Merchant Coast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Conquering the Island",
+            ["zone"] = "the Darkspear Islands",
+        },
         [99] = {
             ["chain"] = {
                 ["prev"] = 424,
@@ -16421,6 +16876,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Gadgetzan Water Survey",
             ["zone"] = "Tanaris",
+        },
+        [99257] = {
+            ["chain"] = {
+                ["next"] = 99258,
+                ["prev"] = 93394,
+            },
+            ["narrative"] = "Historian Biraxas is not pleased that you went off through the haunted woods with a relic. The rifts you met were once the source of the pylon protectors, and no new ones can be made. The historian fears the remaining guardians will fade away. Find a decrepit pylon protector near the end of its strength and bring back its Depleted Crystal Heart. Releasing it would be a mercy.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Heart of Crystal",
+            ["zone"] = "Shen'dralas",
+        },
+        [99258] = {
+            ["chain"] = {
+                ["prev"] = 99257,
+            },
+            ["narrative"] = "The crystal heart has weathered the centuries well: mana fades, but gemstones endure. Historian Biraxas is looking for new ways to defend Shen'dralas, but there is hardly any loose mana left to create elementals. Perhaps an Unstable Mana Rift will do. Throw the Depleted Crystal Heart into one and bring the historian proof of whether it worked.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Mana Mania",
+            ["zone"] = "Shen'dralas",
         },
         [99670] = {
             ["chain"] = {
