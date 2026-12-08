@@ -93,6 +93,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:21938"] = "Magma Core",
         ["item:21939"] = "Fel Elemental Rod",
         ["item:2868"] = "Patterned Bronze Bracers",
+        ["item:3155"] = "Remedy of Arugal",
         ["item:3388"] = "Strong Troll's Blood Potion",
         ["item:3477"] = "Creeper Ichor",
         ["item:3496"] = "Mountain Lion Blood",
@@ -365,11 +366,20 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:1842"] = "Highlord Taelan Fordring",
         ["npc:1855"] = "Tirion Fordring",
         ["npc:1937"] = "Apothecary Renferrel",
+        ["npc:1938"] = "Dalar Dawnweaver",
         ["npc:1946"] = "Lillith Nefara",
+        ["npc:1950"] = "Rane Yorick",
+        ["npc:1951"] = "Quinn Yorick",
+        ["npc:1952"] = "High Executor Hadrec",
+        ["npc:1978"] = "Deathstalker Erland",
+        ["npc:2050"] = "Raleigh Andrean",
         ["npc:2055"] = "Master Apothecary Faranell",
+        ["npc:2058"] = "Deathstalker Faerleia",
+        ["npc:2121"] = "Shadow Priest Allister",
         ["npc:2214"] = "Deathstalker Lesh",
         ["npc:2215"] = "High Executor Darthalia",
         ["npc:2216"] = "Apothecary Lydon",
+        ["npc:2226"] = "Karos Razok",
         ["npc:2227"] = "Sharlindra",
         ["npc:2229"] = "Krusk",
         ["npc:2230"] = "Umpi",
@@ -509,6 +519,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4502"] = "Tharg",
         ["npc:4503"] = "Mudcrush Durtfeet",
         ["npc:4544"] = "Krueg Skullsplitter",
+        ["npc:4551"] = "Michael Garrett",
+        ["npc:4556"] = "Gordon Wendham",
         ["npc:4618"] = "Martek the Exiled",
         ["npc:4629"] = "Trackmaster Zherin",
         ["npc:4630"] = "Pozzik",
@@ -548,6 +560,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:6015"] = "Torta",
         ["npc:6019"] = "Hornizz Brimbuzzle",
         ["npc:6134"] = "Lord Arkkoroc",
+        ["npc:6389"] = "Deathguard Podrig",
         ["npc:6522"] = "Andron Gant",
         ["npc:6784"] = "Calvin Montague",
         ["npc:6786"] = "Ukor",
@@ -2934,6 +2947,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Rise of the Silithid",
             ["zone"] = "Tanaris",
         },
+        [3221] = {
+            ["chain"] = {
+                ["next"] = 1359,
+                ["prev"] = 449,
+            },
+            ["narrative"] = "High Executor Hadrec takes the report and passes on a message: while you were helping the deathstalkers, Apothecary Renferrel asked for you. He did not say why, only that it concerns the worg hearts you brought him. Speak with him at the Sepulcher.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Speak with Renferrel",
+            ["zone"] = "Silverpine Forest",
+        },
         [3261] = {
             ["chain"] = {
                 ["next"] = 882,
@@ -4154,6 +4178,49 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Bloodpetal Zapper",
             ["zone"] = "Un'Goro Crater",
         },
+        [421] = {
+            ["chain"] = {
+                ["next"] = 422,
+            },
+            ["narrative"] = "Silverpine Forest matters to the Forsaken, but Arugal's magic has thrown it into chaos. Dalar Dawnweaver needs fighters who can stand against the mage's creatures. Before he trusts you with more, prove yourself: kill five Moonrage Whitescalps roaming near the road.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Prove Your Worth",
+            ["zone"] = "Silverpine Forest",
+        },
+        [422] = {
+            ["chain"] = {
+                ["next"] = 423,
+                ["prev"] = 421,
+            },
+            ["narrative"] = "You have proven yourself. Now Dalar Dawnweaver wants to understand Arugal's magic so he can turn it against him; he still wonders how the Kirin Tor ever accepted such a mage. Arugal first stayed at the wheat farm just north of the bridge, where a deathstalker spotted his spellbooks. Recover the spell known as the Remedy of Arugal from them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Arugal's Folly",
+            ["zone"] = "Silverpine Forest",
+        },
+        [423] = {
+            ["chain"] = {
+                ["next"] = 424,
+                ["prev"] = 422,
+            },
+            ["narrative"] = "The remedy confirms what Dalar Dawnweaver suspected: Arugal bolstered his feeble magic with enchanted objects, and Dalar wants to study such pieces himself. The worgen to the north and east wear enchanted shackles. Bring him six Glutton Shackles and three Darksoul Shackles.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Arugal's Folly",
+            ["zone"] = "Silverpine Forest",
+        },
+        [424] = {
+            ["chain"] = {
+                ["next"] = 99,
+                ["prev"] = 423,
+            },
+            ["narrative"] = "While Dalar Dawnweaver studies the shackles, Arugal's taint has spread to a mine in the hills to the southeast, and its foreman, Grimson the Pale, has fallen to it. The mine would serve the Forsaken advance well. Kill Grimson and bring Dalar his head so the mine can be taken.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Arugal's Folly",
+            ["zone"] = "Silverpine Forest",
+        },
         [4243] = {
             ["chain"] = {
                 ["next"] = 4244,
@@ -4184,6 +4251,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Chasing A-Me 01",
             ["zone"] = "Un'Goro Crater",
         },
+        [425] = {
+            ["chain"] = {
+                ["prev"] = 430,
+            },
+            ["narrative"] = "The potion works, and Quinn is slowly recovering. But Ivar the Foul could return at any time. Rane Yorick knows the ghoul usually lurks in the nearby barn. Kill Ivar and bring her his head so her brother can heal in peace.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ivar the Foul",
+            ["zone"] = "Silverpine Forest",
+        },
         [426] = {
             ["chain"] = {
                 ["prev"] = 404,
@@ -4204,6 +4281,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "At War With The Scarlet Crusade",
             ["zone"] = "Tirisfal Glades",
+        },
+        [428] = {
+            ["chain"] = {
+                ["next"] = 429,
+            },
+            ["narrative"] = "High Executor Hadrec sent two deathstalkers, Rane Yorick and her brother Quinn, to scout the north of Silverpine, and they have stopped reporting. He wants to know whether they are still standing and what they have learned. Go and find them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Lost Deathstalkers",
+            ["zone"] = "Silverpine Forest",
         },
         [4284] = {
             ["narrative"] = "J.D. Collie suspects that the crystals scattered across the crater hold power, though her experiments have not proved it yet. To keep testing she needs more samples: red, blue, yellow and green power crystals.",
@@ -4249,6 +4336,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Apes of Un'Goro",
             ["zone"] = "Un'Goro Crater",
         },
+        [429] = {
+            ["chain"] = {
+                ["next"] = 430,
+                ["prev"] = 428,
+            },
+            ["narrative"] = "You find Rane Yorick at the Ivar Patch north of the Sepulcher. Her brother Quinn was badly wounded by the ghoul Ivar the Foul and may not recover without alchemy. An apothecary can brew a healing potion from discolored worg hearts. Gather them from the worgs nearby and bring them to Apothecary Renferrel at the Sepulcher.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Wild Hearts",
+            ["zone"] = "Silverpine Forest",
+        },
         [4290] = {
             ["chain"] = {
                 ["next"] = 4291,
@@ -4287,6 +4385,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Tablet of the Seven",
             ["zone"] = "the Burning Steppes",
         },
+        [430] = {
+            ["chain"] = {
+                ["prev"] = 429,
+            },
+            ["narrative"] = "Apothecary Renferrel is not pleased that the deathstalkers failed their mission, but he brews the potion from the worg hearts. Quinn still lies wounded at the Ivar Patch north of the Sepulcher. Take the potion to Quinn Yorick as quickly as you can.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Quinn",
+            ["zone"] = "Silverpine Forest",
+        },
         [4301] = {
             ["chain"] = {
                 ["prev"] = 4289,
@@ -4304,6 +4412,59 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Making Sense of It",
             ["zone"] = "Un'Goro Crater",
         },
+        [435] = {
+            ["chain"] = {
+                ["next"] = 449,
+            },
+            ["narrative"] = "Deathstalker Erland is stuck inside a building, with hungry wolves at the door watching his every move. Yet he must report to his fellow deathstalker Rane Yorick. Escort him through the wolves to her; with so many of them, more allies are welcome.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Escorting Erland",
+            ["zone"] = "Silverpine Forest",
+        },
+        [437] = {
+            ["chain"] = {
+                ["next"] = 438,
+            },
+            ["narrative"] = "The Rot Hides, undead gnolls of the Scourge, hold the Dead Fields, an old farm to the north. Smaller Forsaken attacks have failed because the banshee Nightlash bolsters the gnolls with her magic. High Executor Hadrec sends you against the Rot Hides until Nightlash herself appears. Destroy her and bring him her essence as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Dead Fields",
+            ["zone"] = "Silverpine Forest",
+        },
+        [438] = {
+            ["chain"] = {
+                ["next"] = 439,
+                ["prev"] = 437,
+            },
+            ["narrative"] = "Nightlash is destroyed, but the Scourge have set up a new nest at the Decrepit Ferry east of the Sepulcher, heavily guarded by Rot Hides and other undead. High Executor Hadrec wants to know why. Go to the ferry and find out what the Scourge are doing there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Decrepit Ferry",
+            ["zone"] = "Silverpine Forest",
+        },
+        [439] = {
+            ["chain"] = {
+                ["next"] = 443,
+                ["prev"] = 438,
+            },
+            ["narrative"] = "At the ferry you find a heap of wrapped corpses, and across the lake a matching dock on Fenris Isle. Among the dead, a woman's hand sticks out, marked by the plague but still fairly fresh. On it is a ring engraved \"For Deliah.\" Take it to High Executor Hadrec.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rot Hide Clues",
+            ["zone"] = "Silverpine Forest",
+        },
+        [440] = {
+            ["chain"] = {
+                ["next"] = 441,
+                ["prev"] = 439,
+            },
+            ["narrative"] = "Magistrate Sevren in Brill keeps records of recent deaths and may know who gave Deliah her ring. High Executor Hadrec warns you not to hope for much: whoever gave it is likely dead, and if he is undead now, he probably no longer cares for her. Take the ring to the magistrate anyway.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Engraved Ring",
+            ["zone"] = "Silverpine Forest",
+        },
         [4402] = {
             ["chain"] = {
                 ["prev"] = 788,
@@ -4313,6 +4474,48 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Galgar's Cactus Apple Surprise",
             ["zone"] = "Valley of Trials",
+        },
+        [441] = {
+            ["chain"] = {
+                ["next"] = 530,
+                ["prev"] = 440,
+            },
+            ["narrative"] = "The records of Magistrate Sevren show that Deliah lived in Brill until recently and was buried in the mass grave; the Rot Hides must have stolen her body. Her husband Raleigh now lives in Undercity. If the ring truly was hers, Raleigh Andrean will recognize it. Take it to him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Raleigh and the Undercity",
+            ["zone"] = "Silverpine Forest",
+        },
+        [442] = {
+            ["chain"] = {
+                ["prev"] = 448,
+            },
+            ["narrative"] = "The time has come. The Scourge hold a stronghold on Fenris Isle, and High Executor Hadrec means to strike. Return to the isle, kill Thule Ravenclaw and bring back his head as proof. Hadrec makes no secret of how dangerous the mission is, nor of the fact that you must not fail.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Assault on Fenris Isle",
+            ["zone"] = "Silverpine Forest",
+        },
+        [443] = {
+            ["chain"] = {
+                ["next"] = 444,
+                ["prev"] = 439,
+            },
+            ["narrative"] = "The ring has convinced High Executor Hadrec: the Rot Hides are hauling bodies from the mass graves in Tirisfal Glades to Fenris Isle. Before he strikes there, he wants to know who creates or controls the gnolls, and the apothecaries suspect the answer lies in their ichor. Bring eight bottles of rot hide ichor from the gnolls on the isle to Apothecary Renferrel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rot Hide Ichor",
+            ["zone"] = "Silverpine Forest",
+        },
+        [444] = {
+            ["chain"] = {
+                ["prev"] = 443,
+            },
+            ["narrative"] = "Apothecary Renferrel has broken down the ichor and found warlock and necromantic magic in it, but the results are not conclusive. Bethor Iceshard is no apothecary, yet his knowledge of magic may solve the mystery of the Rot Hides. Take him the Sample Ichor in the Magic Quarter of Undercity.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rot Hide Origins",
+            ["zone"] = "Silverpine Forest",
         },
         [4449] = {
             ["chain"] = {
@@ -4348,6 +4551,49 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Key to Freedom",
             ["zone"] = "the Searing Gorge",
         },
+        [446] = {
+            ["chain"] = {
+                ["next"] = 448,
+                ["prev"] = 444,
+            },
+            ["narrative"] = "Bethor Iceshard recognizes the spells in the ichor. They belong to Thule Ravenclaw, once a promising young mage and his old colleague, who turned on his fellow mages and joined the Scourge when the Lich King rose. Bethor had no idea Thule still walked, let alone led the Rot Hides. With his scroll, Apothecary Renferrel can brew a counter-potion. Take it to him at the Sepulcher.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "Thule Ravenclaw",
+            ["zone"] = "Silverpine Forest",
+        },
+        [447] = {
+            ["chain"] = {
+                ["next"] = 450,
+            },
+            ["narrative"] = "The Lich King's armies are overwhelming, so Apothecary Renferrel is working toward a new plague deadly to the Scourge and the humans alike. An elixir of spider blood and a toxin from bear hearts looks promising. Collect six Grizzled Bear Hearts from the local bears and six samples of Skittering Blood from the spiders to the northwest, then deliver them to Master Apothecary Faranell in Undercity.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Recipe For Death",
+            ["zone"] = "Silverpine Forest",
+        },
+        [448] = {
+            ["chain"] = {
+                ["next"] = 442,
+                ["prev"] = 446,
+            },
+            ["narrative"] = "Using Bethor's incantations, Apothecary Renferrel brews a potion to aid you against Thule. Before the assault on Fenris Isle, though, High Executor Hadrec wants to see you. Report to him at the Sepulcher.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Report to Hadrec",
+            ["zone"] = "Silverpine Forest",
+        },
+        [449] = {
+            ["chain"] = {
+                ["next"] = 3221,
+                ["prev"] = 435,
+            },
+            ["narrative"] = "Erland made it through, and Quinn is recovering, but the deathstalkers' findings cannot wait until he is back on his feet. Rane Yorick hands you their notes. Take the Deathstalker Report to High Executor Hadrec at the Sepulcher.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Deathstalkers' Report",
+            ["zone"] = "Silverpine Forest",
+        },
         [4491] = {
             ["chain"] = {
                 ["prev"] = 4492,
@@ -4371,6 +4617,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Bungle in the Jungle",
             ["zone"] = "Tanaris",
+        },
+        [450] = {
+            ["chain"] = {
+                ["next"] = 451,
+                ["prev"] = 447,
+            },
+            ["narrative"] = "Master Apothecary Faranell has the samples and already needs you again. Arugal's curse turned Apothecary Berard, a promising member of the Royal Apothecary Society, into a mindless servant. His research is still valuable: he was studying an ancient plague that once wiped out the aquatic life of Lake Lordamere. Retrieve his journal from his study in the Pyrewood inn and take it to Apothecary Renferrel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Recipe For Death",
+            ["zone"] = "Silverpine Forest",
         },
         [4501] = {
             ["narrative"] = "A notice at Marshal's Refuge warns that the pterrordax are growing in number and threaten everyone traveling through the crater. It seeks someone to thin them out, with a reward from Spraggle Frock.",
@@ -4441,6 +4698,23 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Calm Before the Storm",
             ["zone"] = "Tanaris",
         },
+        [451] = {
+            ["chain"] = {
+                ["prev"] = 450,
+            },
+            ["narrative"] = "Berard's journal tells Apothecary Renferrel what the apothecary was after: moss from the lake skulkers and lake creepers of Lake Lordamere, and a rare hardened tumor carried by a murloc. Master Apothecary Faranell is to test whether they can serve the new plague. Bring him six samples of each moss and a Hardened Tumor in Undercity.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Recipe For Death",
+            ["zone"] = "Silverpine Forest",
+        },
+        [452] = {
+            ["narrative"] = "Deathstalker Faerleia says you have arrived just in time: the Pyrewood Council is about to return. Arugal is busy in Shadowfang Keep and uses the Council as puppets to control the mindless villagers. Without that guidance, Faerleia believes, Arugal's sons will turn against him. She cannot face the Council alone. Help her destroy it in the Dark Lady's name.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Pyrewood Ambush",
+            ["zone"] = "Silverpine Forest",
+        },
         [4521] = {
             ["chain"] = {
                 ["next"] = 4741,
@@ -4460,6 +4734,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Message to Freewind Post",
             ["zone"] = "Thousand Needles",
+        },
+        [460] = {
+            ["chain"] = {
+                ["next"] = 461,
+            },
+            ["narrative"] = "On Fenris Isle, a severed head falls into your hands, and it speaks. It belongs to Alaric, once Thule Ravenclaw's head servant and bodyguard. Thule's magic \"protected\" him from the plague and trapped him in unlife; later Thule cut off his head and gave it to the gnolls as a toy. Alaric asks you to carry him to his body, which he believes lies in an unmarked grave near the keep's stable.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "Resting in Pieces",
+            ["zone"] = "Silverpine Forest",
+        },
+        [461] = {
+            ["chain"] = {
+                ["next"] = 491,
+                ["prev"] = 460,
+            },
+            ["narrative"] = "Alaric is relieved that the gnolls left his body intact. Now he tells you of a hiding place: a niche behind a dusty shelf in the keep's southwestern tower. Inside lies something that meant much to Thule and his old colleagues, and something you may find useful. Carry Alaric's remains to the alcove.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "The Hidden Niche",
+            ["zone"] = "Silverpine Forest",
         },
         [4621] = {
             ["chain"] = {
@@ -4531,12 +4826,33 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Wind Rider",
             ["zone"] = "Thousand Needles",
         },
+        [477] = {
+            ["chain"] = {
+                ["next"] = 478,
+            },
+            ["narrative"] = "Ambermill still resists the Forsaken, largely because the wizards of Dalaran back the village. Shadow Priest Allister does not know what they are planning, but their interest in such a minor place makes him wary. Their crates arrive by wagon from Hillsbrad, and many end up at a small camp north of Pyrewood. Bring him the contents of one of them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Border Crossings",
+            ["zone"] = "Silverpine Forest",
+        },
         [4770] = {
             ["narrative"] = "Pao'ka Swiftmountain went to Highperch to study the wyverns, got too close to a nest and had to flee. The young researcher has been hiding for days and can't find his way out. Bring him safely to Motega Firemane at Whitereach Post, who knows nothing of his outing.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Homeward Bound",
             ["zone"] = "Thousand Needles",
+        },
+        [478] = {
+            ["chain"] = {
+                ["next"] = 481,
+                ["prev"] = 477,
+            },
+            ["narrative"] = "You open one of the Dalaran crates. On top lie yellowed maps of Silverpine and other parts of western Lordaeron, and beneath them a strange rune-inscribed pendant. You quickly take everything and put the lid back on. Bring your find to Shadow Priest Allister at the Sepulcher.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Maps and Runes",
+            ["zone"] = "Silverpine Forest",
         },
         [4787] = {
             ["chain"] = {
@@ -4548,6 +4864,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Ancient Egg",
             ["zone"] = "the Hinterlands",
+        },
+        [479] = {
+            ["chain"] = {
+                ["next"] = 480,
+                ["prev"] = 482,
+            },
+            ["narrative"] = "Shadow Priest Allister means to buy time. Without their pendants, the mages' work on the ley node will stall, giving the Forsaken time to prepare a response. Take eight Dalaran Pendants from the wizards around Ambermill and bring them to him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ambermill Investigations",
+            ["zone"] = "Silverpine Forest",
+        },
+        [480] = {
+            ["chain"] = {
+                ["prev"] = 479,
+            },
+            ["narrative"] = "The pendants alone will not stop the mages. A Dalaran archmage is overseeing the reawakening of the ley node, and Shadow Priest Allister sees no other way left than to kill him. Other mages and warders guard him. Strike quickly, kill the archmage and bring Allister his staff.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Weaver",
+            ["zone"] = "Silverpine Forest",
         },
         [4808] = {
             ["chain"] = {
@@ -4571,6 +4908,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Chillwind Horns",
             ["zone"] = "Winterspring",
         },
+        [481] = {
+            ["chain"] = {
+                ["next"] = 482,
+                ["prev"] = 478,
+            },
+            ["narrative"] = "The maps and pendant prove to Shadow Priest Allister that Dalaran has its eye on Ambermill, but he cannot tell why. The runes on the pendant call for someone versed in magic. Take it to Dalar Dawnweaver; he may know what it is for.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Dalar's Analysis",
+            ["zone"] = "Silverpine Forest",
+        },
         [4810] = {
             ["chain"] = {
                 ["prev"] = 4809,
@@ -4580,6 +4928,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Return to Tinkee",
             ["zone"] = "Winterspring",
+        },
+        [482] = {
+            ["chain"] = {
+                ["next"] = 479,
+                ["prev"] = 481,
+            },
+            ["narrative"] = "Dalar Dawnweaver has read the runes: a dormant node of ley energy lies beneath Ambermill, and the Dalaran mages seem intent on reawakening it. The pendants are part of their work. Speak with Shadow Priest Allister so he can weigh how to stop it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Dalaran's Intentions",
+            ["zone"] = "Silverpine Forest",
         },
         [4821] = {
             ["narrative"] = "Rumor has it that a strange egg lies in a serpent den in Thousand Needles, guarded by the serpents as if it were one of their own. So far no one has gotten close enough to examine it. Hagar Lightninghoof at Freewind Post wants to study it, and you are to find it.",
@@ -4667,6 +5026,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Free at Last",
             ["zone"] = "Thousand Needles",
         },
+        [491] = {
+            ["chain"] = {
+                ["prev"] = 461,
+            },
+            ["narrative"] = "In the niche lies a woven wand. Long ago, Thule and two fellow mages wove their apprentice wands into this one as a symbol of their friendship. Thule later came to resent it but could not part with it, and stole it so the others could not have it. Take it to Bethor Iceshard, one of those old friends, in the Magic Quarter of Undercity.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "Wand to Bethor",
+            ["zone"] = "Silverpine Forest",
+        },
         [492] = {
             ["chain"] = {
                 ["prev"] = 369,
@@ -4683,6 +5052,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Lost in Battle",
             ["zone"] = "the Barrens",
+        },
+        [493] = {
+            ["narrative"] = "The Dark Lady is pressing the Royal Apothecary Society to advance the new plague, and sharing results gets the work done faster. So Apothecary Renferrel is sending his findings from Silverpine to a colleague. Take them to Apothecary Lydon in Tarren Mill, in the Hillsbrad Foothills.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Journey to Hillsbrad Foothills",
+            ["zone"] = "Silverpine Forest",
         },
         [494] = {
             ["narrative"] = "Deathstalker Lesh was sent to scout the town of Hillsbrad. Her message for High Executor Darthalia in Tarren Mill cannot wait, and she wants you to carry it there without delay.",
@@ -5402,6 +5778,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Cleansed Water Returns to Felwood",
             ["zone"] = "Felwood",
         },
+        [516] = {
+            ["narrative"] = "An informant reports undead gathering in a cave called Beren's Peril to prepare an attack. Shadow Priest Allister wants to strike first. Nobody knows exactly where the cave is; it is thought to lie in the hills near the Dalaran wizards. Find it and kill six Ravenclaw Drudgers and six Ravenclaw Guardians.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Beren's Peril",
+            ["zone"] = "Silverpine Forest",
+        },
         [5161] = {
             ["chain"] = {
                 ["next"] = 5162,
@@ -5809,6 +6192,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Battle of Hillsbrad",
             ["zone"] = "Hillsbrad Foothills",
+        },
+        [530] = {
+            ["chain"] = {
+                ["prev"] = 441,
+            },
+            ["narrative"] = "Raleigh Andrean recognizes his wife's ring but no longer feels any grief. All that remains is a thirst for revenge: his former friend Valdred Moray murdered Deliah. Valdred was last heard of at the Greymane Wall in southern Silverpine, likely trying to slip into Gilneas. Kill him and bring Raleigh his cursed hands.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "A Husband's Revenge",
+            ["zone"] = "Silverpine Forest",
         },
         [532] = {
             ["chain"] = {
@@ -7192,6 +7585,48 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Cycle of Rebirth",
             ["zone"] = "the Stonetalon Mountains",
+        },
+        [6321] = {
+            ["chain"] = {
+                ["next"] = 6323,
+            },
+            ["narrative"] = "The deathguards at the Sepulcher must be well armed against the Scourge and worse in these woods, but they lack weapons to replace those lost in the field. Deathguard Podrig has written an order for the weapon dealer Gordon Wendham in Undercity. Take his list to the bat master Karos Razok first, who handles the flights there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Supplying the Sepulcher",
+            ["zone"] = "Silverpine Forest",
+        },
+        [6322] = {
+            ["chain"] = {
+                ["next"] = 6324,
+                ["prev"] = 6323,
+            },
+            ["narrative"] = "Gordon Wendham has packed the Sepulcher's weapons into a crate, and they too will travel by bat. Take Gordon's Crate to Michael Garrett, the bat master of Undercity.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Michael Garrett",
+            ["zone"] = "Silverpine Forest",
+        },
+        [6323] = {
+            ["chain"] = {
+                ["next"] = 6322,
+                ["prev"] = 6321,
+            },
+            ["narrative"] = "Karos Razok recognizes the order and urges you to hurry, since the Sepulcher cannot be left short of supplies. Buy a bat ride to Undercity from him and take Podrig's Order to Gordon Wendham.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ride to the Undercity",
+            ["zone"] = "Silverpine Forest",
+        },
+        [6324] = {
+            ["chain"] = {
+                ["prev"] = 6322,
+            },
+            ["narrative"] = "With Michael Garrett, the way back is quickly found. Buy a bat ride to the Sepulcher from him and bring Gordon's Crate to Deathguard Podrig, so his deathguards finally get their new weapons.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Podrig",
+            ["zone"] = "Silverpine Forest",
         },
         [6361] = {
             ["chain"] = {
@@ -10407,6 +10842,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The New Springs",
             ["zone"] = "Un'Goro Crater",
+        },
+        [99] = {
+            ["chain"] = {
+                ["prev"] = 424,
+            },
+            ["narrative"] = "The mine is free, and Dalar Dawnweaver turns back to Arugal's so-called remedy. In Pyrewood, the villagers look human by day but become Moonrage worgen at night. To learn what enchantment lies behind it, Dalar wants to draw energy from their shackles. Bring him six Pyrewood Shackles; with this knowledge, Arugal's reckless magic may finally be undone.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Arugal's Folly",
+            ["zone"] = "Silverpine Forest",
         },
         [992] = {
             ["chain"] = {

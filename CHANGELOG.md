@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Stories for Silverpine Forest (42 quests, German and English). Not tested in game.
+
 - Stories for the Undead starting zone: Deathknell and Tirisfal Glades (44 quests, German and English). Not tested in game.
 
 ## 0.2.0-beta.1 – 2026-12-08
