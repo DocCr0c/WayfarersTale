@@ -61,6 +61,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:12358"] = "Darkstone Tablet",
         ["item:12360"] = "Arcanite Bar",
         ["item:12361"] = "Blue Sapphire",
+        ["item:12363"] = "Arcane Crystal",
         ["item:12366"] = "Thick Yeti Fur",
         ["item:12402"] = "Ancient Egg",
         ["item:12530"] = "Spire Spider Egg",
@@ -93,6 +94,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:13725"] = "Krastinov's Bag of Horrors",
         ["item:13755"] = "Winter Squid",
         ["item:14047"] = "Runecloth",
+        ["item:14344"] = "Large Brilliant Shard",
         ["item:14610"] = "Araj's Scarab",
         ["item:14613"] = "Taelan's Hammer",
         ["item:14619"] = "Skeletal Fragments",
@@ -121,6 +123,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:17758"] = "Amulet of Union",
         ["item:18250"] = "Gordok Shackle Key",
         ["item:18261"] = "Book of Incantations",
+        ["item:18335"] = "Pristine Black Diamond",
         ["item:18336"] = "Gauntlet of Gordok Might",
         ["item:18412"] = "Core Fragment",
         ["item:18562"] = "Elementium Ore",
@@ -136,6 +139,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:20803"] = "Twilight Battle Orders",
         ["item:20951"] = "Narain's Scrying Goggles",
         ["item:21027"] = "Lakmaeran's Carcass",
+        ["item:211269"] = "Primitive Drawing",
+        ["item:211293"] = "Crimson Trophy Quill",
         ["item:21137"] = "Blue Scepter Shard",
         ["item:21138"] = "Red Scepter Shard",
         ["item:21147"] = "Fragment of the Nightmare's Corruption",
@@ -148,6 +153,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:21982"] = "Ogre Warbeads",
         ["item:21984"] = "Left Piece of Lord Valthalak's Amulet",
         ["item:22014"] = "Hallowed Brazier",
+        ["item:220213"] = "Fel Lifeblood",
+        ["item:220214"] = "Infernal Chain Link",
         ["item:22056"] = "Brazier of Beckoning",
         ["item:22216"] = "Venoxis's Venom Sac",
         ["item:22217"] = "Kurinnaxx's Venom Sac",
@@ -197,6 +204,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:256892"] = "Stolen Supplies",
         ["item:257941"] = "Windsong Crawler Meat",
         ["item:257942"] = "Vulgara's Head",
+        ["item:258530"] = "Lucky Lure",
+        ["item:258774"] = "Gimashi's Findings",
         ["item:259226"] = "Spectral Iron Ore",
         ["item:259461"] = "Partially Digested Collar",
         ["item:259893"] = "Corpsefeeder's Carapace",
@@ -204,6 +213,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:262802"] = "Moonveil Moss",
         ["item:262818"] = "Bear Berries",
         ["item:263418"] = "Shadowsong Family Signet",
+        ["item:264360"] = "Diemetradon Meat",
+        ["item:264361"] = "Pterrordax Meat",
         ["item:264501"] = "Ancient Skyborne Blade",
         ["item:265105"] = "Lady's Tear Moss",
         ["item:265358"] = "Stolen Ore",
@@ -249,6 +260,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:276235"] = "Seeping Slime Essence",
         ["item:276893"] = "Blackmaw Ritual Totem",
         ["item:276894"] = "Ancient Gurubashi Idol",
+        ["item:277129"] = "Fragment of the Firelands",
         ["item:277140"] = "An'she's Radiance",
         ["item:277958"] = "Putrescent Bear Organs",
         ["item:277959"] = "Putrescent Wolf Organs",
@@ -256,14 +268,20 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:278098"] = "Kamuro's Head",
         ["item:278191"] = "Desert Debris",
         ["item:278201"] = "Mirkweed Pods",
+        ["item:278515"] = "Mus'hale's Stolen Supplies",
+        ["item:278744"] = "Mirage Mirror",
         ["item:279601"] = "Intact Raptor Hide",
+        ["item:279913"] = "Ti'ik's Head",
         ["item:279934"] = "Shed Dark Dragonscale",
         ["item:280092"] = "Wyrmtail",
         ["item:280375"] = "Worgen Bits",
+        ["item:280417"] = "Damaged Blue Crystal",
+        ["item:280459"] = "Crystal Infused Scale",
         ["item:281048"] = "Clearcutter Key",
         ["item:281241"] = "Chillwind Chimaera Fur",
         ["item:281242"] = "Winterspring Owl Feather",
         ["item:281300"] = "Blisterweed",
+        ["item:282712"] = "Libram of Binding",
         ["item:2842"] = "Silver Bar",
         ["item:284844"] = "Dragonmaw Dispatch",
         ["item:286647"] = "Depleted Crystal Heart",
@@ -407,6 +425,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10811"] = "Archivist Galford",
         ["npc:10837"] = "High Executor Derrington",
         ["npc:10839"] = "Argent Officer Garush",
+        ["npc:10840"] = "Argent Officer Pureheart",
         ["npc:10879"] = "Harbinger Balthazad",
         ["npc:10880"] = "Warcaller Gorlach",
         ["npc:10881"] = "Bluff Runner Windstrider",
@@ -464,6 +483,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11625"] = "Cork Gizelton",
         ["npc:11626"] = "Rigger Gizelton",
         ["npc:11629"] = "Jessica Redpath",
+        ["npc:11701"] = "Mor'vek",
+        ["npc:11706"] = "Adon",
         ["npc:11751"] = "Rilan Howard",
         ["npc:11752"] = "Blaise Montgomery",
         ["npc:11754"] = "Meggi Peppinrocker",
@@ -630,6 +651,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:16212"] = "Dispatch Commander Metz",
         ["npc:16226"] = "Guard Didier",
         ["npc:16254"] = "Field Marshal Chambers",
+        ["npc:16284"] = "Argent Medic",
         ["npc:16399"] = "Bloodsail Traitor",
         ["npc:1652"] = "Deathguard Burgess",
         ["npc:1661"] = "Novice Elreth",
@@ -661,6 +683,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:215643"] = "Tokal",
         ["npc:215655"] = "Illari Duskfeather",
         ["npc:217300"] = "Skonk",
+        ["npc:217412"] = "Amaryllis Webb",
         ["npc:218229"] = "Captain Aransas",
         ["npc:218230"] = "Wendel Mathers",
         ["npc:220984"] = "Fizbuz Mithril",
@@ -806,6 +829,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:254656"] = "Magister Kirandis",
         ["npc:254674"] = "Woodwyrd",
         ["npc:254717"] = "Vindael",
+        ["npc:254770"] = "Pelluk",
+        ["npc:254775"] = "Karana",
         ["npc:2548"] = "Captain Keelhaul",
         ["npc:254915"] = "Thisalee Crow",
         ["npc:2550"] = "Captain Stillwater",
@@ -816,6 +841,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:255486"] = "Historian Biraxas",
         ["npc:255534"] = "\"Badwind\" Bennic",
         ["npc:255678"] = "Quolga the Wise",
+        ["npc:255679"] = "Corswyn Aseril",
         ["npc:255683"] = "Shalla'kal",
         ["npc:255685"] = "Solstice",
         ["npc:255693"] = "Kala'th",
@@ -890,6 +916,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2610"] = "Shakes O'Breen",
         ["npc:261366"] = "Walton",
         ["npc:261367"] = "Terry Longdrink",
+        ["npc:2614"] = "Argent Medic",
         ["npc:262399"] = "Gelinda Coppergleam",
         ["npc:262473"] = "Cinderscale Whelp",
         ["npc:262477"] = "Cinderscale Warrior",
@@ -953,12 +980,14 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:269127"] = "Image of Archmage Modera",
         ["npc:269152"] = "Tylana Clawhoof",
         ["npc:269166"] = "Gemmil",
+        ["npc:269647"] = "Mus'hale",
         ["npc:270038"] = "Calder Gray",
         ["npc:2703"] = "Zengu",
         ["npc:270438"] = "Deathstalker Masoj",
         ["npc:2706"] = "Tor'gan",
         ["npc:270723"] = "Drazzit Dripvalve",
         ["npc:270727"] = "Gizzix Grimegurgle",
+        ["npc:270780"] = "Qujo",
         ["npc:271613"] = "Unfinished Abomination",
         ["npc:272203"] = "Perith Stormhoof",
         ["npc:272526"] = "Glix Xizzix",
@@ -1337,6 +1366,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["object:177787"] = "Rackmore's Log",
         ["object:180633"] = "Crystalline Tear",
         ["object:180717"] = "The Scarab Gong",
+        ["object:441061"] = "Weathered Etching",
         ["object:506307"] = "Legashi Cauldron",
         ["object:577959"] = "Shen'dralar Pylon",
         ["object:613848"] = "Battle Cache",
@@ -12023,6 +12053,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "This Is Going to Be Hard",
             ["zone"] = "the Badlands",
         },
+        [7790] = {
+            ["chain"] = {
+                ["next"] = 8152,
+            },
+            ["narrative"] = "On the bank of the Thondroril River in the Eastern Plaguelands lies a dead Skyborne woman, and not far from her another elf, as if the two had killed each other. Bags and gear lie scattered across the stones, soaked by the current. What brought Skyborne so far from home into the Plaguelands? Follow the river upstream to its source and look for anything that explains this struggle.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "River Ends",
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [780] = {
             ["chain"] = {
                 ["prev"] = 750,
@@ -12269,6 +12309,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Cutting Teeth",
             ["zone"] = "Valley of Trials",
+        },
+        [78823] = {
+            ["chain"] = {
+                ["next"] = 78830,
+            },
+            ["narrative"] = "In the Badlands you come across a Primitive Drawing: a crude sketch of a huge bird of prey, drawn by a hand that must have trembled with fear and awe. Whatever this creature is, it left a deep mark on the artist. A big-game expert might recognize it. Hemet Nesingwary in Stranglethorn Vale knows dangerous beasts like no one else. Show him the drawing and hear what he makes of it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Terror of the Desert Skies",
+            ["zone"] = "the Badlands",
+        },
+        [78830] = {
+            ["chain"] = {
+                ["prev"] = 78823,
+            },
+            ["narrative"] = "Hemet Nesingwary knows the bird at once: Gharrik, the apex predator of the skies over the Badlands. Hemet has heard the tales and wants a trophy. Small game is scarce in that desert, so he lends you a cage to catch live bait and lure the great bird down. Hunt Gharrik and bring a Crimson Trophy Quill back to Hemet in Stranglethorn Vale.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Terror of the Desert Skies",
+            ["zone"] = "the Badlands",
         },
         [789] = {
             ["chain"] = {
@@ -12537,6 +12597,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Break a Few Eggs",
             ["zone"] = "Durotar",
         },
+        [8152] = {
+            ["chain"] = {
+                ["next"] = 97986,
+                ["prev"] = 7790,
+            },
+            ["narrative"] = "Below the falls the water rushes so hard that every step on the slick stones is a gamble. Elven regalia and gear drift in the current. You fish out a scrap of dark cloth and the broken hilt of an elven blade. The Argent Dawn keeps watch over these lands; someone at Light's Hope Chapel may know what elves have been doing in the area.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rapid Escape",
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [816] = {
             ["narrative"] = "Kron, the son of Misha Tor'kren, went out to hunt crocolisks and never came back. His mother fears his pride carried him too far. She asks you to search for him, or at least to bring her certainty about his fate.",
             ["review"] = "checked",
@@ -12595,6 +12666,36 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Chen's Empty Keg",
             ["zone"] = "the Barrens",
         },
+        [81900] = {
+            ["chain"] = {
+                ["next"] = 81917,
+            },
+            ["narrative"] = "The Weathered Etching shows a beast like no other: two heads, breathing fel fire, bursting forth from the Dark Portal. You suspect that the Twilight's Hammer wants to harness the creature's power. If the beast is real, the answers lie in the Blasted Lands, where the Portal stands. Find someone there who knows the creatures of that land.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Burning Beast",
+            ["zone"] = "the Badlands",
+        },
+        [81917] = {
+            ["chain"] = {
+                ["prev"] = 81900,
+            },
+            ["narrative"] = "Bloodmage Lynnore knows the beast you describe: Calefactus. If the Twilight's Hammer means to enslave it, then it can be subdued. The cultists to the southeast perform dark rituals with fel creatures, and the tools they use may be the key to weakening Calefactus. Take five Infernal Chain Links from them and bring them to Lynnore.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Chains That Bind",
+            ["zone"] = "the Blasted Lands",
+        },
+        [81919] = {
+            ["chain"] = {
+                ["prev"] = 81917,
+            },
+            ["narrative"] = "From the infernal chain links, Bloodmage Lynnore has made a lasso fit for binding demons. Now it is time to put it to use. Track down Calefactus the Unleashed in the Blasted Lands, bring the core hound to heel and return to Lynnore with a sample of its Fel Lifeblood for her studies. Be quick, for the Twilight's Hammer is hunting the same beast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Brought to Heel",
+            ["zone"] = "the Blasted Lands",
+        },
         [82] = {
             ["chain"] = {
                 ["prev"] = 992,
@@ -12611,6 +12712,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Collection of Heads",
             ["zone"] = "Zul'Gurub",
+        },
+        [82062] = {
+            ["narrative"] = "A rugged traveler has been watching you for a while, making sure you can be trusted, and now asks for a word. Whom this stranger works for is unclear. There are whispers of a hidden power steering Horde and Alliance alike, and of a few who quietly gather knowledge to stand against it. Seek out the traveler and hear what is on offer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ever After",
+            ["zone"] = "Blackrock Depths",
         },
         [821] = {
             ["chain"] = {
@@ -14082,6 +14190,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Treasure of the Timeless One",
             ["zone"] = "Silithus",
         },
+        [87451] = {
+            ["narrative"] = "The ogre you slew carried a small carving: an orc family, carefully cut from stone. It must have belonged to the orcs who lived at Rockard before the ogres overran it. To the survivors in Stonard, such a keepsake is worth far more than its weight in stone. Take the Carved Stone Trinket to Dispatch Commander Ruag in Stonard, in the Swamp of Sorrows.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Memories of Rockard",
+            ["zone"] = "the Blasted Lands",
+        },
+        [87492] = {
+            ["narrative"] = "While foraging, Torwa Pathfinder has noticed crystal growths in Un'Goro Crater that do not match the crater's soil. To a hunter who sees the life here as an expression of the Earth Mother, anything foreign is cause for concern. He spotted a damaged crystal nearby, and before he starts guessing, he wants a sample to study. Fetch the Damaged Blue Crystal and bring it back to Torwa.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Uncanny Crystal",
+            ["zone"] = "Un'Goro Crater",
+        },
+        [87494] = {
+            ["narrative"] = "Among the scales of your kill, one stands out: it is more reflective and iridescent than the rest, as if tiny crystal particles were embedded in it. You have not seen anything like it in Un'Goro Crater. Torwa Pathfinder knows the crater's creatures better than most and may be able to make sense of the Crystal Infused Scale. Bring it to him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Microcrystal Contamination",
+            ["zone"] = "Un'Goro Crater",
+        },
         [875] = {
             ["chain"] = {
                 ["next"] = 876,
@@ -15213,6 +15342,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Cleansing Winds",
             ["zone"] = "Mount Hyjal",
         },
+        [92020] = {
+            ["narrative"] = "Hol'anyee Marshal has filled a whole book with sketches and notes on the great lizards of Un'Goro Crater. She would like a copy to reach the druids of Mount Hyjal, who study the natural world and might put it to good use. If your road leads to Hyjal, take Hol'anyee's Big Book of Big Lizards along and hand it to a druid at the summit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Hol'anyee's Big Book of Big Lizards",
+            ["zone"] = "Un'Goro Crater",
+        },
         [92065] = {
             ["chain"] = {
                 ["prev"] = 86814,
@@ -15974,6 +16110,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Valley of Bones",
             ["zone"] = "Shen'dralas",
         },
+        [92842] = {
+            ["narrative"] = "Argent Officer Pureheart has a worry that has nothing to do with the Scourge. His cousin wrote of plans to visit Mount Hyjal and see for himself what was happening there, and since then there has been silence. Letters take months to travel that far, so waiting for word is pointless. If your travels take you to Mount Hyjal, keep an eye out for the cousin and find out how he is faring.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Cousin Abroad",
+            ["zone"] = "the Western Plaguelands",
+        },
         [92844] = {
             ["chain"] = {
                 ["prev"] = 92841,
@@ -16366,6 +16509,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Free the Hollows",
             ["zone"] = "Zephras Isle",
         },
+        [93176] = {
+            ["narrative"] = "Amaryllis Webb has spent years studying the smallest inhabitants of the Swamp of Sorrows: how they are built, what they eat and how they live together. Now Amaryllis wants to share the hobby and hands you an Entomology Starter Kit with notes and tools for your own observations. Use it to catch an Arbor Tarantula, a Hay Weevil and a Flesh Picker. Take good care of the kit, though: a replacement will cost you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "My Little Friends",
+            ["zone"] = "the Swamp of Sorrows",
+        },
         [93188] = {
             ["chain"] = {
                 ["next"] = 93196,
@@ -16534,6 +16684,20 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Thorn in the Paw",
             ["zone"] = "Mount Hyjal",
         },
+        [93429] = {
+            ["narrative"] = "To Karana, the Lost Ones are no strangers: they were once the same people as those at the Harborage, bound by the same blood. But madness has left them nothing but violence and hatred, and Karana no longer believes they can be saved. To protect those in the swamp who still have their minds, their suffering must end. Go to their sanctuary in the east and slay ten of them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Blood of My Blood",
+            ["zone"] = "the Swamp of Sorrows",
+        },
+        [93430] = {
+            ["narrative"] = "While Pelluk was fishing, a Lost One cut the line and ran off with Pelluk's Lucky Lure. It sounds like a small loss, but the camp's fish supply depends on that lure, and without it Pelluk catches nothing at all. The Lost Ones fish along the banks further east. Find the thief among them and take the lure back.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Taking the Bait Back",
+            ["zone"] = "the Swamp of Sorrows",
+        },
         [93444] = {
             ["narrative"] = "Ghansurok, the most dangerous fel chimaera on Mount Hyjal, has tormented the mountain's creatures with its venom for far too long, and it even threatens the hippogryph routes. That is why Fayran Elthas wants it dead. Hunt a nightsaber guardian in the shadows of the summit and lay its haunch on the northern ridge where chimaeras feed. Lure the beast in, slay it and bring back its heart. Marn Euhorn wants to study it to help heal the mountain.",
             ["review"] = "checked",
@@ -16551,6 +16715,28 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Phantasmal Problems",
             ["zone"] = "Shen'dralas",
+        },
+        [93464] = {
+            ["chain"] = {
+                ["next"] = 93465,
+                ["prev"] = 1389,
+            },
+            ["narrative"] = "Draenethyst keeps the people of the Harborage sane, yet Magtoor admits that none of them truly understand it. Once a human mage warned them of the crystals' power, and the draenei drove him away for it. Now Magtoor wonders whether that warning was dismissed too quickly. The mage, Azore Aldamort, is said to be in Desolace. Find him and learn what he knows.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Visiting Mage",
+            ["zone"] = "the Swamp of Sorrows",
+        },
+        [93465] = {
+            ["chain"] = {
+                ["next"] = 93678,
+                ["prev"] = 93464,
+            },
+            ["narrative"] = "Azore Aldamort has not forgotten about draenethyst. The Burning Blade's warlocks are studying the crystals, which came to this world from beyond the Dark Portal, and he fears they mean to bend that power to dark ends. One of them, Gimashi, keeps her research atop a tower in the ravine to the southeast. Take Gimashi's Findings from her and bring them to Azore, so that this knowledge does not stay in the cult's hands alone.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Notes on Draenethyst",
+            ["zone"] = "Desolace",
         },
         [93510] = {
             ["chain"] = {
@@ -16630,6 +16816,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Partially Digested Collar",
             ["zone"] = "Shen'dralas",
+        },
+        [93572] = {
+            ["chain"] = {
+                ["prev"] = 93685,
+            },
+            ["narrative"] = "With the Flawless Draenethyst Sphere, Kum'isha the Collector can at last tear open a rift to Outland. Draenei who have long been stranded in Azeroth stand ready to pass through it, back to their own kind. But a rift like this draws whatever lurks on the other side. Stand guard at Kum'isha's side and fight off anything that comes through. Not a single refugee may fall, or your reward is forfeit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "To Serve The Draenei",
+            ["zone"] = "the Blasted Lands",
         },
         [93574] = {
             ["narrative"] = "From the carcass of a giant worm you pried loose a shell, large, heavy and really quite ordinary. Perhaps someone would value such a thing. Not many besides the centaurs live in these parts, but surely someone had a score to settle with this beast. Find someone who is interested in the Corpsefeeder's Carapace.",
@@ -16732,6 +16928,57 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Tattered Journal",
             ["zone"] = "Shen'dralas",
+        },
+        [93663] = {
+            ["narrative"] = "Dar trades with the draenei fishermen of the Harborage, but the latest shipment never arrived. The goblin courier carrying it vanished somewhere along the road, and Dar suspects a crocolisk had a good meal. Without the delivery, Dar's good name as a trader is at stake. Search the waters along the road for the courier's shipment and carry it on to Magtoor at the Harborage.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Lost in Transit",
+            ["zone"] = "the Swamp of Sorrows",
+        },
+        [93678] = {
+            ["chain"] = {
+                ["next"] = 93679,
+                ["prev"] = 93465,
+            },
+            ["narrative"] = "Azore Aldamort has transcribed Gimashi's notes into something the people of the Harborage can understand. Draenethyst fragments hold some power, the notes suggest, but a pure sphere would hold far more, perhaps what the Burning Blade was after. There is talk of portals and of summoning demons, yet where those portals lead, Azore cannot say. He will not travel to the swamp himself. Take his transcription to Magtoor at the Harborage in the Swamp of Sorrows.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Abridged Notes on Draenethyst",
+            ["zone"] = "Desolace",
+        },
+        [93679] = {
+            ["chain"] = {
+                ["next"] = 93684,
+                ["prev"] = 93678,
+            },
+            ["narrative"] = "Azore's notes have given Magtoor much to think about, and now Onku, the eldest seer of the Harborage, has had a vision. Magtoor believes it may point the way to a pure draenethyst sphere, the very power the notes speak of. A sign like this is not to be taken lightly. Stay at Magtoor's side and watch with him as the seer's vision unfolds.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Visions of Another",
+            ["zone"] = "the Swamp of Sorrows",
+        },
+        [93684] = {
+            ["chain"] = {
+                ["next"] = 93685,
+                ["prev"] = 93679,
+            },
+            ["narrative"] = "Onku's vision showed a lone draenei wandering the wastes of the Blasted Lands in search of draenethyst. Lost draenei have been sighted there before, as hostile and mindless as those in the east of the swamp. But the vision speaks of one who is different. Magtoor asks you to travel to the Blasted Lands, find this seeker and offer your help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Found One",
+            ["zone"] = "the Blasted Lands",
+        },
+        [93685] = {
+            ["chain"] = {
+                ["next"] = 93686,
+                ["prev"] = 93684,
+            },
+            ["narrative"] = "Kum'isha the Collector meets you with suspicion at first: what could you know of draenethyst? Yet you come with word from the Harborage, and his own search has lasted a lifetime. He seeks a flawless draenethyst sphere, one of the rarest crystals in all of Azeroth, and any creature in the Blasted Lands might be carrying one. Find a Flawless Draenethyst Sphere and bring it to Kum'isha. He promises a generous reward.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "To Serve Kum'isha",
+            ["zone"] = "the Blasted Lands",
         },
         [93735] = {
             ["chain"] = {
@@ -17029,6 +17276,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Scouring the Desert",
             ["zone"] = "Silithus",
+        },
+        [94399] = {
+            ["narrative"] = "The ravasaurs that Mor'vek raises are meat-eaters through and through, and in Un'Goro Crater prey is not always easy to find. To keep his pack fed, Mor'vek needs fresh meat. Hunt the diemetradons and pterrordaxes of the crater and bring him five pieces each of Diemetradon Meat and Pterrordax Meat. Judging by the way he licks his lips, he would gladly take a bite himself.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ravasaur Provisions",
+            ["zone"] = "Un'Goro Crater",
         },
         [94411] = {
             ["chain"] = {
@@ -19480,6 +19734,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Coldbringer's Eye",
             ["zone"] = "Razorfen Downs",
         },
+        [97197] = {
+            ["narrative"] = "The barrier between Azeroth and the Firelands, the elemental plane of fire, has been damaged. Giant elementals have broken through into the deepest halls of Blackrock Depths. To Alaana Stormwalker of the Windshapers in Mulgore, a towering giant of molten rock is as thrilling as it is frightening, and a sample from one of them could teach the Windshapers a great deal. Descend into the depths and recover a Fragment of the Firelands.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Fragment of the Firelands",
+            ["zone"] = "Blackrock Depths",
+        },
         [97198] = {
             ["narrative"] = "Word has reached Muln Earthfury of the Earthen Ring that the furbolgs in the mountains of Azshara have been twisted by dark magic, though no one knows how far the corruption runs. Elemental power is neither good nor evil; it takes the shape of the hand that wields it. To understand how the corrupters use it, Muln needs a Blackmaw Ritual Totem from one of the mightiest shamans in Blackmaw Hold. Bring allies: it will be a hard fight.",
             ["review"] = "checked",
@@ -19678,6 +19939,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Unending Torment",
             ["zone"] = "the Ruins of Lordaeron",
         },
+        [97319] = {
+            ["narrative"] = "Argent Officer Garush would rather not admit it, but he is worried. His cousin has been cutting a path through the most dangerous places in Kalimdor, and the last word was that he was heading for Mount Hyjal. Garush thinks the search is a waste of time, yet he hopes the fool is still alive. If you are bound for Mount Hyjal, look for his cousin there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Cousin Abroad",
+            ["zone"] = "the Western Plaguelands",
+        },
         [97326] = {
             ["chain"] = {
                 ["prev"] = 97249,
@@ -19859,6 +20127,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Hides for the Forsaken",
             ["zone"] = "Tirisfal Glades",
         },
+        [97663] = {
+            ["narrative"] = "Mus'hale found strange carvings on the rocks of the Dustbowl and was busy taking rubbings when ogres fell upon Mus'hale. Now the supplies are gone, and with them everything the work requires. Head east into the Dustbowl, take Mus'hale's Stolen Supplies back from the ogres and use them to make rubbings of the etched stones. Then return to Mus'hale at Kargath.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Supplies and Studies",
+            ["zone"] = "the Badlands",
+        },
         [977] = {
             ["chain"] = {
                 ["next"] = 5163,
@@ -19869,6 +20144,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Are We There, Yeti?",
             ["zone"] = "Winterspring",
+        },
+        [97821] = {
+            ["narrative"] = "The elemental you slew left something behind: a relic that all but vanishes before your eyes and only shows itself clearly through its own cracked surface. The Mirage Mirror seems to bend the desert light around itself. Someone in the Badlands who studies the secrets of this land would surely be eager to see it. Find such a person and show them what you found.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Mirage Mirror",
+            ["zone"] = "the Badlands",
         },
         [97884] = {
             ["narrative"] = "Mirelle Tremayne has not seen her family's forge since her death. The Tremaynes once ran an armory in Sunnyglade, north of Redridge in the Riverglades. In its basement lay the work of generations: a tome of the family's blacksmithing techniques. When she last saw the town it was burning; of any rebuilding she knows only rumors. Travel there and search the basement for the book.",
@@ -19890,6 +20172,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Thundering Hearts",
             ["zone"] = "Undercity",
+        },
+        [97986] = {
+            ["chain"] = {
+                ["next"] = 98109,
+                ["prev"] = 8152,
+            },
+            ["narrative"] = "The Argent Medic at Light's Hope Chapel turns your waterlogged finds over with a grave face. An Argent Dawn scout named Hailen ranges through the outskirts and the highlands to the north. Could the remains by the river be hers? The medic at the Dawn's other field camp, northwest of Blackwood Lake, may know more. Make your way there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Argent Arbiter",
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [97988] = {
+            ["chain"] = {
+                ["prev"] = 98109,
+            },
+            ["narrative"] = "Adon studies the dark cloth with its silver trim. Not long ago he heard elven ballistae fire near his home on the road to Quel'Thalas, and then the cliffs came crashing down. He fled, but caught some of the shouting: a few words about a traitor, about blood, about an enemy. This is a matter for the Skyborne. Carry his account to Corswyn Aseril of the Windshapers in the Valley of Wisdom in Orgrimmar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Orgrimmar's Windshapers",
+            ["zone"] = "the Eastern Plaguelands",
         },
         [980] = {
             ["chain"] = {
@@ -19944,12 +20247,29 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Valuable Vantages",
             ["zone"] = "Hillsbrad Foothills",
         },
+        [98109] = {
+            ["chain"] = {
+                ["prev"] = 97986,
+            },
+            ["narrative"] = "The Argent Medic at the field camp listens and falls silent. Hailen meant only to survey the northern reaches, and her last report mentioned Quel'Lithien Lodge, a ranger redoubt near the border of Quel'Thalas. There is more to this than one dead scout. Northwest of the ruins of Northdale, on the road to Quel'Thalas, lives a high elf named Adon who knows the comings and goings of elves here. Show him your finds; the Dawn will see to a burial.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bleeding Edge",
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [98192] = {
             ["narrative"] = "Krak makes armor in Brackenwall Village, and for that he needs the scaled hides of raptors. The ogre can smash the beasts well enough, but his hands are too big, and the hides get crushed along with them. You are smaller and nimbler. The raptors hunt in the marsh south of the village, fast and vicious, so take care you are not eaten yourself. Bring Krak eight Intact Raptor Hides.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Skin Careful, Skin Sharp",
             ["zone"] = "Dustwallow Marsh",
+        },
+        [98203] = {
+            ["narrative"] = "To keep their tribe safe from attack, the Witherbark have gone to ground in the caves of the Hinterlands. One of them, the witch doctor Ti'ik, works dark magic with rot, decay and crawling larvae, and the Revantusk want him stopped. Qujo warns you that he is tougher than he looks. Seek out his cave west of Hiri'watha, kill him and bring back Ti'ik's Head as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Witch Doctor Ti'ik",
+            ["zone"] = "the Hinterlands",
         },
         [98205] = {
             ["narrative"] = "Drazzit Dripvalve wants to build an outpost in Dustwallow Marsh, but the neighbors are anything but friendly. Little black dragons swarm the area and have already singed Miss Melly, the crew's pack kodo. Drazzit pays good coin to anyone who thins them out. Slay eight Searing Hatchlings and eight Searing Whelps before the whole venture goes up in smoke.",
@@ -20008,6 +20328,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Stop the Spread",
             ["zone"] = "Silverpine Forest",
+        },
+        [98325] = {
+            ["narrative"] = "Warlord Goretooth has no use for the faint of heart. The Kargath Expeditionary Force takes on the most dangerous tasks the Horde has to offer in Blackrock Mountain, and he wants only the most valorous at his side. Anyone who lacks courage may leave now. If you mean to fight for the Warchief, step forward and tell Goretooth you are ready to serve.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Blood and Thunder",
+            ["zone"] = "Blackrock Spire",
         },
         [98389] = {
             ["chain"] = {
@@ -20082,6 +20409,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Leonid's Letter",
             ["zone"] = "Tirisfal Glades",
+        },
+        [98685] = {
+            ["narrative"] = "The Libram of Binding holds no battle magic; its pages contain a working for binding certain beings. The Shen'dralar's master never found a vessel for it, but the Shen'dralar of Dire Maul know how to fashion such a libram into an arcanum. Bring a Pristine Black Diamond, two Large Brilliant Shards and an Arcane Crystal, together with the libram, to Lorekeeper Lydros.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Libram of Binding",
+            ["zone"] = "Dire Maul",
         },
         [98823] = {
             ["chain"] = {
