@@ -9,7 +9,8 @@ nobody has played with this version. Expect errors and please report them as iss
   Trials to Silithus (level 1–60), in German and English. Alliance, dungeons and raids are not covered yet.
 - Install: extract `WayfarersTale` and `WayfarersTale_Data_*` from the ZIP to
   `World of Warcraft/_forever_/Interface/AddOns/`.
-- Release: tags with a suffix such as `-beta.1` are published as pre-releases; the notes come from this file.
+- Release: started by a tag or by hand (Actions > Release > Run workflow on main, creates the tag from the TOC
+  version); versions with a suffix such as `-beta.1` are published as pre-releases; the notes come from this file.
 
 - Stories: 43 Silithus quests (Horde and both factions) in German and English.
 
