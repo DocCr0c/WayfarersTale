@@ -44,6 +44,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:12955"] = "Redpaths Schild",
         ["item:13176"] = "Geißeldaten",
         ["item:13180"] = "Weihwasser von Stratholme",
+        ["item:13512"] = "Fläschchen mit oberster Macht",
         ["item:13542"] = "Dämonenkasten",
         ["item:13546"] = "Blutbauchfisch",
         ["item:13725"] = "Krastinovs Tasche der Schrecken",
@@ -79,7 +80,14 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:21027"] = "Lakmaerans Kadaver",
         ["item:21938"] = "Magmakern",
         ["item:21982"] = "Ogerkriegsperlen",
+        ["item:22014"] = "Geheiligtes Räuchergefäß",
+        ["item:22056"] = "Räuchergefäß der Beschwörung",
+        ["item:22138"] = "Blackrockarmschienen",
         ["item:22224"] = "Essenz eines spöttischen Geisterwesens",
+        ["item:22226"] = "Druidenüberreste",
+        ["item:22227"] = "Relikt von Starbreeze",
+        ["item:22228"] = "Gleißendes Schwert des Zeloten",
+        ["item:22229"] = "Seelenasche der Verbannten",
         ["item:2842"] = "Silberbarren",
         ["item:3388"] = "Starker Trollbluttrank",
         ["item:3477"] = "Krabblersekret",
@@ -385,7 +393,12 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:16031"] = "Ysida Harmon",
         ["npc:16032"] = "Falrin Treeshaper",
         ["npc:16033"] = "Bodley",
+        ["npc:16073"] = "Geist von Lord Valthalak",
         ["npc:16080"] = "Mor Grayhoof",
+        ["npc:16097"] = "Isalien",
+        ["npc:16101"] = "Jarien",
+        ["npc:16102"] = "Sothos",
+        ["npc:16118"] = "Kormok",
         ["npc:16212"] = "Einsatzkommandant Metz",
         ["npc:16226"] = "Wache Didier",
         ["npc:16254"] = "Feldmarschall Chambers",
@@ -731,6 +744,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:9017"] = "Lord Incendius",
         ["npc:9019"] = "Imperator Dagran Thaurissan",
         ["npc:9020"] = "Kommandant Gor'shak",
+        ["npc:9026"] = "Übermeister Pyron",
         ["npc:9033"] = "General Zornesschmied",
         ["npc:9076"] = "Ghede",
         ["npc:9077"] = "Kriegsherr Goretooth",
@@ -816,6 +830,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:220"] = "Red Cloud Mesa",
         ["zone:221"] = "Camp Narache",
         ["zone:2437"] = "Ragefireabgrund",
+        ["zone:25"] = "Blackrock",
         ["zone:2557"] = "Düsterbruch",
         ["zone:267"] = "Vorgebirge von Hillsbrad",
         ["zone:2677"] = "Pechschwingenhort",
@@ -5375,6 +5390,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Beutesuche in Deathknell",
             ["zone"] = "Deathknell",
         },
+        [3906] = {
+            ["chain"] = {
+                ["next"] = 3907,
+            },
+            ["narrative"] = "Die Ältesten spüren, dass die Elemente aus dem Gleichgewicht geraten, und Thunderheart in Kargath hat die Ursache gefunden: Die Dunkeleisenzwerge haben einen bösartigen Feuergeist beschworen. Lässt man ihn gewähren, könnte das Land unter einer Dürre verdorren, die nie mehr endet. Zieh zum Steinbruch im Blackrock, töte Übermeister Pyron und kehr danach zu Thunderheart zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Elemente sind in Aufruhr, und die Ältesten fürchten das Schlimmste.",
+            ["title"] = "Disharmonie der Flamme",
+            ["zone"] = "Blackrock",
+        },
         [3907] = {
             ["chain"] = {
                 ["prev"] = 3906,
@@ -5776,6 +5802,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Nun sind die Offiziere dran.",
             ["title"] = "SOFORT TÖTEN: Hochrangige Führungskräfte der Dunkeleisenzwerge",
+            ["zone"] = "Blackrocktiefen",
+        },
+        [4083] = {
+            ["narrative"] = "Für Bergleute, die ihr Handwerk beherrschen, ruft einer der Dunkeleisengeister in den Blackrocktiefen einen spektralen Kelch herbei. Er schwebt in der Luft und wippt sanft auf und ab, wie ein Puls kurz vor dem Erlöschen. Der Kelch verlangt ein Opfer: zwei Sternrubine, zwanzig Goldbarren und zehn Echtsilberbarren. Wer es bringt, erfährt danach von dem Geist, wie man Dunkeleisenerz zu Barren schmilzt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein geisterhafter Kelch wartet auf ein kostbares Opfer.",
+            ["title"] = "Der spektrale Kelch",
             ["zone"] = "Blackrocktiefen",
         },
         [4084] = {
@@ -7169,6 +7203,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine eilige Botschaft für Tarrens Mühle.",
             ["title"] = "Zeit zum Zuschlagen",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [4941] = {
+            ["chain"] = {
+                ["next"] = 4974,
+                ["prev"] = 4903,
+            },
+            ["narrative"] = "Unter den Papieren, die du aus der Blackrockspitze mitgebracht hast, findet Kriegsherr Goretooth etwas, das er kaum glauben kann: Rend Blackhand lebt, dabei hielten ihn alle längst für tot. Bevor der Kriegshäuptling davon erfährt, soll Etrigg die Beweise sehen, denn niemand kennt die Blackrock besser als er. Sprich mit ihm in Thralls Gemächern in Orgrimmar und such danach bei Thrall Rat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Nachricht, die es eigentlich nicht geben dürfte.",
+            ["title"] = "Eitriggs Weisheit",
+            ["zone"] = "Orgrimmar",
         },
         [495] = {
             ["chain"] = {
@@ -11041,6 +11087,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Treue zu den Alten Göttern",
             ["zone"] = "Blackfathom-Tiefe",
         },
+        [6566] = {
+            ["chain"] = {
+                ["next"] = 6567,
+                ["prev"] = 4974,
+            },
+            ["narrative"] = "Der Wind hat Thrall Neuigkeiten aus dem Osten zugetragen. Spione der Horde in der oberen Blackrockspitze haben erfahren, dass der schwarze Drachenschwarm seine Klauen bis an den Hof von Stormwind ausgestreckt hatte: Onyxia hatte sich dort in Menschengestalt eingeschlichen und Hochlord Bolvar Fordragon gelenkt, bis man sie entlarvte und vertrieb. Die Allianz ihrem Schicksal zu überlassen, kommt für Thrall nicht in Frage, denn der Frieden mit ihr ist brüchig, aber zu kostbar, um ihn aufzugeben. Setz dich zu ihm und hör ihm zu.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Der Kriegshäuptling bittet dich, Platz zu nehmen und zuzuhören.",
+            ["title"] = "Was der Wind erzählt",
+            ["zone"] = "Orgrimmar",
+        },
         [6567] = {
             ["chain"] = {
                 ["next"] = 6568,
@@ -14732,6 +14790,65 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Des Minenarbeiters Vermögen",
             ["zone"] = "Brachland",
         },
+        [8961] = {
+            ["chain"] = {
+                ["prev"] = 9032,
+            },
+            ["narrative"] = "Mokvar hatte recht: Bodley ist tot, doch sein Geist weiß, wie sich der Fluch brechen lässt. Lord Valthalak muss beschworen werden, und dafür braucht es die beiden übrigen Stücke seines Amuletts. Um ihre einstigen Träger zu rufen, will Bodley ein Räuchergefäß mit besonderen Kohlen entzünden, wie sie nur drei Fürsten des Feuers in sich tragen: Lord Incendius in den Blackrocktiefen, Glutseher in der Blackrockspitze und der Fürst der Asche in Silithus. Bring ihm von jedem einen Überrest und dazu ein Geheiligtes Räuchergefäß von der Argentumdämmerung.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Drei Herren des Feuers hüten, was Bodley braucht.",
+            ["title"] = "Die drei Könige der Flammen",
+            ["zone"] = "Blackrock",
+        },
+        [8962] = {
+            ["chain"] = {
+                ["next"] = 8966,
+                ["prev"] = 8961,
+            },
+            ["narrative"] = "Das Räuchergefäß ist bereit, doch um den Geist von Mor Grayhoof anzulocken, braucht es noch einen Fokus, der ihn persönlich berührt. Der Druide kämpfte einst an Bodleys Seite und hatte viele Freunde im Zirkel des Cenarius, von denen einige den Silithiden zum Opfer fielen. Hol bei den Silithiden im Südosten von Silithus Druidenüberreste und bring sie Bodley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein alter Gefährte lässt sich nur mit Erinnerungen rufen.",
+            ["title"] = "Komponenten von großer Wichtigkeit",
+            ["zone"] = "Blackrock",
+        },
+        [8963] = {
+            ["chain"] = {
+                ["next"] = 8967,
+                ["prev"] = 8961,
+            },
+            ["narrative"] = "Das Räuchergefäß ist bereit, doch um den Geist von Isalien herbeizurufen, braucht es einen Fokus aus ihrem früheren Leben. Die Priesterin aus Bodleys alter Truppe wuchs im Dorf Starbreeze in Winterspring auf. Riesen, die in einer Schlucht im Süden von Winterspring hausen und manchmal nach Norden ziehen, haben Relikte des Dorfes geraubt. Nimm ihnen ein Relikt von Starbreeze ab und bring es Bodley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Priesterin, gerufen durch ein Stück ihrer Kindheit.",
+            ["title"] = "Komponenten von großer Wichtigkeit",
+            ["zone"] = "Blackrock",
+        },
+        [8964] = {
+            ["chain"] = {
+                ["next"] = 8968,
+                ["prev"] = 8961,
+            },
+            ["narrative"] = "Das Räuchergefäß ist bereit, doch um die Geschwister Jarien und Sothos herbeizurufen, braucht es einen Fokus, der stark genug ist. Die beiden glaubten an den Scharlachroten Kreuzzug und träumten davon, seine Ritter zu werden. Ein Schwert der Prätorianer von Tyrs Hand in den Östlichen Pestländern passt dazu. Besorg Bodley ein Gleißendes Schwert des Zeloten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zwei Geschwister, die von der Ritterschaft träumten.",
+            ["title"] = "Komponenten von großer Wichtigkeit",
+            ["zone"] = "Blackrock",
+        },
+        [8965] = {
+            ["chain"] = {
+                ["next"] = 8969,
+                ["prev"] = 8961,
+            },
+            ["narrative"] = "Das Räuchergefäß ist bereit, doch um den Geist von Kormok anzulocken, braucht es einen starken Fokus. Der Oger aus Bodleys alter Truppe war Nekromant und rief mit Vergnügen die Seelen der Toten herbei, die auf eine Insel vor der Südküste des Vorgebirges von Hillsbrad verbannt worden waren. Sammle dort aus ihren Überresten Seelenasche der Verbannten und bring sie Bodley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Nekromant und die Asche seiner liebsten Opfer.",
+            ["title"] = "Komponenten von großer Wichtigkeit",
+            ["zone"] = "Blackrock",
+        },
         [8966] = {
             ["chain"] = {
                 ["next"] = 8970,
@@ -14788,6 +14905,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Ernter",
             ["zone"] = "Brachland",
         },
+        [8970] = {
+            ["narrative"] = "Früher wollte Bodley einmal Wahrsager werden, doch das Geschäft war ihm zu gefährlich und die Zutaten zu teuer. Ein wenig kann er trotzdem: Er traut sich zu, das letzte Stück von Lord Valthalaks Amulett und den Geist, der es trägt, aufzuspüren. Für seine Zauber braucht er aber Bluttang. Hol 20 davon von den Naga der Strashaz auf der Insel Alcaz vor der Küste der Marschen von Dustwallow, und nimm besser Freunde mit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Bodley braucht Zutaten für einen Blick in die Ferne.",
+            ["zone"] = "Blackrock",
+        },
         [8978] = {
             ["chain"] = {
                 ["prev"] = 8928,
@@ -14806,6 +14930,54 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Gefangener will nach Hause.",
             ["title"] = "Aus der Gefangenschaft befreit",
             ["zone"] = "Brachland",
+        },
+        [8985] = {
+            ["chain"] = {
+                ["next"] = 8990,
+                ["prev"] = 8970,
+            },
+            ["narrative"] = "Bodleys Wahrsagerei hat das letzte Stück von Lord Valthalaks Amulett aufgespürt, und die Spur führt zu Isalien. Um ihren Geist herbeizurufen, braucht das Räuchergefäß einen Fokus aus ihrer Kindheit im Dorf Starbreeze in Winterspring. Riesen aus einer Schlucht im Süden von Winterspring haben Relikte des Dorfes geraubt. Nimm ihnen ein Relikt von Starbreeze ab und bring es Bodley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die letzte Spur führt nach Winterspring.",
+            ["title"] = "Mehr Komponenten von großer Wichtigkeit",
+            ["zone"] = "Blackrock",
+        },
+        [8986] = {
+            ["chain"] = {
+                ["next"] = 8989,
+                ["prev"] = 8970,
+            },
+            ["narrative"] = "Bodleys Wahrsagerei hat das letzte Stück von Lord Valthalaks Amulett aufgespürt, und die Spur führt zu Mor Grayhoof. Um den Geist des Druiden anzulocken, braucht das Räuchergefäß einen Fokus, der ihn persönlich berührt. Mor hatte viele Freunde im Zirkel des Cenarius, von denen einige den Silithiden zum Opfer fielen. Hol bei den Silithiden im Südosten von Silithus Druidenüberreste und bring sie Bodley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die letzte Spur führt zu einem alten Druiden.",
+            ["title"] = "Mehr Komponenten von großer Wichtigkeit",
+            ["zone"] = "Blackrock",
+        },
+        [8987] = {
+            ["chain"] = {
+                ["next"] = 8991,
+                ["prev"] = 8970,
+            },
+            ["narrative"] = "Bodleys Wahrsagerei hat das letzte Stück von Lord Valthalaks Amulett aufgespürt, und die Spur führt zu den Geschwistern Jarien und Sothos. Um sie herbeizurufen, braucht das Räuchergefäß einen Fokus, der stark genug ist. Die beiden glaubten an den Scharlachroten Kreuzzug und träumten davon, seine Ritter zu werden. Besorg Bodley ein Gleißendes Schwert des Zeloten von den Prätorianern in Tyrs Hand in den Östlichen Pestländern.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die letzte Spur führt zu zwei verblendeten Geschwistern.",
+            ["title"] = "Mehr Komponenten von großer Wichtigkeit",
+            ["zone"] = "Blackrock",
+        },
+        [8988] = {
+            ["chain"] = {
+                ["next"] = 8992,
+                ["prev"] = 8970,
+            },
+            ["narrative"] = "Bodleys Wahrsagerei hat das letzte Stück von Lord Valthalaks Amulett aufgespürt, und die Spur führt zu Kormok. Um den Geist des Ogers anzulocken, braucht das Räuchergefäß einen Fokus, der an seine Nekromantie erinnert. Mit Vergnügen rief er einst die Seelen der Toten herbei, die auf eine Insel vor der Südküste des Vorgebirges von Hillsbrad verbannt worden waren. Sammle dort aus ihren Überresten Seelenasche der Verbannten und bring sie Bodley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die letzte Spur führt zu einem toten Nekromanten.",
+            ["title"] = "Mehr Komponenten von großer Wichtigkeit",
+            ["zone"] = "Blackrock",
         },
         [8989] = {
             ["chain"] = {
@@ -14863,6 +15035,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Das rechte Stück von Lord Valthalaks Amulett",
             ["zone"] = "Scholomance",
         },
+        [8994] = {
+            ["chain"] = {
+                ["next"] = 8995,
+                ["prev"] = 8989,
+            },
+            ["narrative"] = "Das Amulett ist wieder ganz, jetzt fehlt nur noch Lord Valthalak selbst. Damit er erscheint, will Bodley das Räuchergefäß ein letztes Mal abstimmen. Die Armschienen der Orcs in der Blackrockspitze enthalten Spuren eines Metalls, das er dafür braucht, allerdings in jeder nur wenig. Bring ihm 40 Blackrockarmschienen und ein Fläschchen mit oberster Macht, damit er die Verzauberung vollenden kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein letzter Schliff für das Räuchergefäß.",
+            ["title"] = "Letzte Vorbereitungen",
+            ["zone"] = "Blackrock",
+        },
         [8995] = {
             ["chain"] = {
                 ["next"] = 8996,
@@ -14874,6 +15058,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Zeit für eine Entschuldigung.",
             ["title"] = "Mea Culpa, Lord Valthalak",
             ["zone"] = "Blackrockspitze",
+        },
+        [8996] = {
+            ["chain"] = {
+                ["prev"] = 8995,
+            },
+            ["narrative"] = "Der Geist von Lord Valthalak hat zurück, was man ihm gestohlen hat: den Rest seiner Seele. Für einen schwachen Sterblichen hast du Mut bewiesen, das gesteht er dir zu. Nun sollst du zu den Dieben zurückkehren und ihnen sagen, dass sie sicher sind. Vorerst. Geh, bevor er es sich anders überlegt, und bring das Räuchergefäß der Beschwörung zurück zu Bodley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Geist lässt Gnade walten, wenigstens für den Augenblick.",
+            ["title"] = "Rückkehr zu Bodley",
+            ["zone"] = "Blackrock",
+        },
+        [8998] = {
+            ["chain"] = {
+                ["prev"] = 8996,
+            },
+            ["narrative"] = "Lord Valthalak hat bekommen, was ihm gehört, und Bodley dankt dir dafür. Wenn du wieder einmal mit ihm reden willst, weißt du, wo du ihn findest. Jetzt aber wartet Mokvar auf deinen Bericht. Kehr nach Orgrimmar zurück und erzähl ihm in der Feste Grommash im Tal der Weisheit, was geschehen ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zeit, nach Hause zu berichten.",
+            ["title"] = "Zurück zum Anfang",
+            ["zone"] = "Orgrimmar",
         },
         [900] = {
             ["chain"] = {
@@ -14932,6 +15138,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Wenn der Jäger zur Beute wird.",
             ["title"] = "Streuner des Brachlandes",
             ["zone"] = "Brachland",
+        },
+        [9032] = {
+            ["chain"] = {
+                ["next"] = 8961,
+                ["prev"] = 8957,
+            },
+            ["narrative"] = "Anthions letzte Worte lassen Mokvar keine Ruhe: Im Amulett steckte wohl Valthalaks Seele, das erklärt die Macht seines Fluchs, und brechen lässt er sich nur, wenn die Stücke wieder vereint sind. Finden kann sie nur Bodley. Der wollte zuletzt noch einmal in die Blackrockspitze, seitdem hat ihn niemand mehr gesehen, und Mokvar fürchtet, dass er tot ist. Nimm den extradimensionalen Geisterdetektor mit zum Blackrock und such nahe der Blackrockspitze nach ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Verschwundener und ein Gerät, das Geister sichtbar macht.",
+            ["title"] = "Bodleys trauriges Schicksal",
+            ["zone"] = "Blackrock",
         },
         [905] = {
             ["chain"] = {
