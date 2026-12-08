@@ -5,7 +5,7 @@ return {
     source = "enUS: own text after QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text",
     text = {
         deDE = {
-            narrative = "Für die nächste Prüfung verlangt {npc:10321} einen Schlag gegen den grünen Drachenschwarm, als Beweis deiner Treue zu Todesschwinges Kindern. Ziel ist Somnus, der Champion der Grünen, und nur sein Schädel überzeugt den alten Drachen von deinem Sieg.",
+            narrative = "Für die nächste Prüfung verlangt {npc:10321} einen Schlag gegen den grünen Drachenschwarm, als Beweis deiner Treue zu Deathwings Kindern. Ziel ist Somnus, der Champion der Grünen, und nur sein Schädel überzeugt den alten Drachen von deinem Sieg.",
             teaser = "Eine Prüfung gegen den grünen Drachenschwarm.",
             review = "checked",
             by = "DocCr0c",

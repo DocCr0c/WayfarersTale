@@ -5,7 +5,7 @@ return {
     source = "enUS: own text after QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text",
     text = {
         deDE = {
-            narrative = "Seit Monaten quält Noboru der Knüppler die Bewohner des sicheren Hafens. Sein Knüppel steht für all die Gewalt, die sie von den Verirrten erlitten haben. Bring ihn zu {npc:1776}, dem Anführer des Hafens.",
+            narrative = "Seit Monaten quält Noboru der Knüppel die Bewohner des sicheren Hafens. Sein Knüppel steht für all die Gewalt, die sie von den Verirrten erlitten haben. Bring ihn zu {npc:1776}, dem Anführer des Hafens.",
             teaser = "Ein Knüppel, der für viel Leid steht.",
             review = "checked",
             by = "DocCr0c",

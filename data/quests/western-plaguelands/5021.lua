@@ -5,7 +5,7 @@ return {
     source = "enUS: own text after QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text",
     text = {
         deDE = {
-            narrative = "In einem verfallenen Haus auf dem Teufelssteinfeld kauert der verwirrte Geist von Janice Felstone. Sie glaubt, ein Paket müsse noch ausgeliefert werden, bevor sie hier festsitzt, und meint, es stehe bei ihrem Pferd. Mehr weiß sie nicht zu sagen.",
+            narrative = "In einem verfallenen Haus auf dem Teufelssteinfeld kauert der verwirrte Geist von {npc:10778}. Sie glaubt, ein Paket müsse noch ausgeliefert werden, bevor sie hier festsitzt, und meint, es stehe bei ihrem Pferd. Mehr weiß sie nicht zu sagen.",
             teaser = "Ein Geist wartet auf ein Paket.",
             review = "checked",
             by = "DocCr0c",

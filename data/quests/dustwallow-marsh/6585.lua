@@ -5,7 +5,7 @@ return {
     source = "enUS: own text after QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text",
     text = {
         deDE = {
-            narrative = "Der rote Drachenschwarm bewacht Grim Batol, und {npc:10321} will, dass einer seiner Champions im Namen Todesschwinges bestraft wird. Ziel ist Axtroz. Bring seinen Schädel zurück, damit deine Tarnung hält und dein Aufstieg weitergeht.",
+            narrative = "Der rote Drachenschwarm bewacht Grim Batol, und {npc:10321} will, dass einer seiner Champions im Namen Deathwings bestraft wird. Ziel ist Axtroz. Bring seinen Schädel zurück, damit deine Tarnung hält und dein Aufstieg weitergeht.",
             teaser = "Eine Prüfung gegen den roten Drachenschwarm.",
             review = "checked",
             by = "DocCr0c",

@@ -5,7 +5,7 @@ return {
     source = "enUS: own text after QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text",
     text = {
         deDE = {
-            narrative = "Das Andenken muss an dem Ort eingestimmt werden, an dem Ras sein Leben dem Lichkönig übergab. Das soll in Stratholme geschehen sein. {npc:11286} schickt dich zur Hoffnung des Lichts in den Östlichen Pestländern, wo {npc:11036} den genauen Ort kennen könnte.",
+            narrative = "Das Andenken muss an dem Ort eingestimmt werden, an dem Ras sein Leben dem Lichkönig übergab. Das soll in Stratholme geschehen sein. {npc:11286} schickt dich zur Kapelle des hoffnungsvollen Lichts in den Östlichen Pestländern, wo {npc:11036} den genauen Ort kennen könnte.",
             teaser = "Wo gab Ras Frostraunen sein Leben hin?",
             review = "checked",
             by = "DocCr0c",

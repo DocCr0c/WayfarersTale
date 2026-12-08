@@ -5,7 +5,7 @@ return {
     source = "enUS: own text after QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text",
     text = {
         deDE = {
-            narrative = "{npc:4630} ist überzeugt, dass die Brassbolts-Brüder ein neues Material entdeckt haben, das ihre Wagen verbessert, ohne die Bauweise zu ändern. Er will die Pläne von Rizzle sehen. {npc:4709} kann für ein Ablenkungsmanöver sorgen, während du dir die Pläne schnappst.",
+            narrative = "{npc:4630} ist überzeugt, dass die Brüder Brassbolt ein neues Material entdeckt haben, das ihre Wagen verbessert, ohne die Bauweise zu ändern. Er will die Pläne von Rizzle sehen. {npc:4709} kann für ein Ablenkungsmanöver sorgen, während du dir die Pläne schnappst.",
             teaser = "Ein Blick in die Pläne der Konkurrenz.",
             review = "checked",
             by = "DocCr0c",

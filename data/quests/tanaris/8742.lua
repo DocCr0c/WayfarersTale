@@ -5,8 +5,8 @@ return {
     source = "enUS: own text after QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text",
     text = {
         deDE = {
-            narrative = "Nach allem, was du für den bronzenen Drachenschwarm getan hast, sieht {npc:15192} eine Möglichkeit, der Prophezeiung C'Thuns zu trotzen. Sag ihm, dass du bereit bist, und er vertraut dir das Zepter an, mit dem sich der Weg nach Ahn'Qiraj öffnen lässt.",
-            teaser = "Bist du bereit für das Zepter?",
+            narrative = "Nach allem, was du für den bronzenen Drachenschwarm getan hast, sieht {npc:15192} eine Möglichkeit, der Prophezeiung C'Thuns zu trotzen. Sag ihm, dass du bereit bist, und er vertraut dir das Szepter an, mit dem sich der Weg nach Ahn'Qiraj öffnen lässt.",
+            teaser = "Bist du bereit für das Szepter?",
             review = "checked",
             by = "DocCr0c",
         },

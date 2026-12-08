@@ -5,7 +5,7 @@ return {
     source = "enUS: own text after QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text",
     text = {
         deDE = {
-            narrative = "Als die Dunkelspeere mit Thrall fortzogen, blieb {npc:2530} zurück, der Sohn ihres Häuptlings. {npc:2497} glaubt, dass ihn ein anderer Stamm gefangen hält, und hat die Bloodscalp im Verdacht. Setz den Bloodscalp zu und bring {npc:2497} ihre Hauer, während er weiter nach {npc:2530} sucht.",
+            narrative = "Als die Darkspear-Trolle mit Thrall fortzogen, blieb {npc:2530} zurück, der Sohn ihres Häuptlings. {npc:2497} glaubt, dass ihn ein anderer Stamm gefangen hält, und hat die Bloodscalp im Verdacht. Setz den Bloodscalp zu und bring {npc:2497} ihre Hauer, während er weiter nach {npc:2530} sucht.",
             teaser = "Der Sohn eines Häuptlings wird vermisst.",
             review = "checked",
             by = "DocCr0c",
