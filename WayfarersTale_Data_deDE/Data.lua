@@ -3132,10 +3132,15 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["zone"] = "Hinterland",
         },
         [2936] = {
+            ["chain"] = {
+                ["next"] = 2937,
+                ["prev"] = 2935,
+            },
             ["narrative"] = "Laut Meister Gadrin gewinnen die Witherbark ihr stärkstes Gift von ihrem Spinnengott. Wer dieses Gift will, muss den Gott herbeirufen, und dafür braucht es seinen wahren Namen. Er steht auf der Schrifttafel des Theka, die in einem Grabmal in Zul'Farrak liegt, der Trollstadt in Tanaris. Lies sie und kehr dann zu Gadrin nach Sen'jin zurück.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Name, verborgen in Zul'Farrak.",
+            ["title"] = "Der Spinnengott",
             ["zone"] = "Hinterland",
         },
         [2937] = {
@@ -3570,10 +3575,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["zone"] = "Schlingendorntal",
         },
         [3380] = {
+            ["chain"] = {
+                ["next"] = 3444,
+            },
             ["narrative"] = "Rastlose Geister wandern durch diese Welt, manche verdorben von langer Einsamkeit und an ein uraltes Übel gebunden. Hexendoktor Uzer'i spricht von einem versunkenen Tempel tief unter der Erde, versiegelt von Mächten, die größer sind als alles, was du kennst. Mehr weiß vielleicht Marvon Rivetseeker, ein Goblingelehrter, der Ratchet verlassen hat, um Trollruinen in Tanaris zu erforschen.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Tempel, tief unter der Erde versiegelt.",
+            ["title"] = "Der versunkene Tempel",
             ["zone"] = "Feralas",
         },
         [3382] = {
@@ -4884,10 +4893,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["zone"] = "Feralas",
         },
         [4121] = {
+            ["chain"] = {
+                ["prev"] = 4122,
+            },
             ["narrative"] = "Grark Lorkrub liegt in Fesseln und höhnt, aus einer Festung der Blackrock komme niemand heraus, ohne dass die Wachen es merken. Bring deinen Gefangenen trotzdem durch die brennende Steppe und über den Blackrock in die sengende Schlucht, wo Lexlorts Männer ihn in Gewahrsam nehmen. Die Thoriumfesseln gibst du danach Lexlort zurück.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Gefangener muss aus der Festung.",
+            ["title"] = "Gefährliche Zwickmühle",
             ["zone"] = "Brennende Steppe",
         },
         [4122] = {
@@ -4895,6 +4908,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Verräter soll gefasst werden.",
+            ["title"] = "Grark Lorkrub",
             ["zone"] = "Brennende Steppe",
         },
         [4145] = {
@@ -4909,10 +4923,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["zone"] = "Un'Goro Krater",
         },
         [4146] = {
+            ["chain"] = {
+                ["prev"] = 4147,
+            },
             ["narrative"] = "Marvon Rivetseeker ist schon lange fort, doch Liv Rizzlefix hat in der Zwischenzeit selbst getüftelt, unter anderem an einem kleinen Schrumpfer gegen Insekten. Mit ein paar Änderungen taugt er gegen die Blutblüten. Den ungeladenen Prototyp gibt sie dir mit, den Treibstoff musst du aber selbst besorgen: Dunst der Atal'ai aus dem Tempel von Atal'Hakkar. Larion wartet auf beides.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Gerät ohne Treibstoff.",
+            ["title"] = "Schrumpf-Treibstoff",
             ["zone"] = "Un'Goro Krater",
         },
         [4147] = {
@@ -5645,17 +5663,25 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["zone"] = "Brennende Steppe",
         },
         [4734] = {
+            ["chain"] = {
+                ["prev"] = 4810,
+            },
             ["narrative"] = "Tinkee Steamboil hat ein neues Gerät gebaut, den Prototyp des Eiszilloskops. Es soll ein Drachenei mit einem Kältestoß durch und durch gefrieren lassen, denn gefrorene Eier hält sie für harmlos. Probier es an einem Ei im Horst oben in der Blackrockspitze aus und berichte ihr, wie es wirkt.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Kältegerät für Dracheneier.",
+            ["title"] = "Ei-Frosten",
             ["zone"] = "Brennende Steppe",
         },
         [4735] = {
+            ["chain"] = {
+                ["prev"] = 4734,
+            },
             ["narrative"] = "Tinkee Steamboil braucht echte Dracheneier für ihre Forschung. Mit dem kollektronischen Modul kannst du ein Ei herauslösen und für den Transport vorbereiten, doch friere es vorher ein, sonst könnte es schlüpfen. Bring ihr acht Eier aus dem Horst der Blackrockspitze; ihr Auftraggeber kann es kaum erwarten.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Echte Dracheneier für Tinkee.",
+            ["title"] = "Eiersammlung",
             ["zone"] = "Brennende Steppe",
         },
         [4741] = {
@@ -7229,10 +7255,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5341] = {
+            ["chain"] = {
+                ["next"] = 5342,
+            },
             ["narrative"] = "Alexi Barov sagt, das Vermögen seiner Familie liege in der Scholomance verborgen. Außer ihm lebt nur noch sein Bruder Weldon, den er einen Feigling nennt, und der ist bereits hinter den Besitzurkunden her. Hol die Urkunden für Caer Darrow, Brill, Tarrens Mühle und Southshore vor ihm, dann winkt eine großzügige Belohnung.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Vier Urkunden, zwei Erben.",
+            ["title"] = "Das Familienvermögen der Barovs",
             ["zone"] = "Westliche Pestländer",
         },
         [5342] = {

@@ -157,10 +157,21 @@ local function sortedKeys(map)
     return keys
 end
 
+-- A list only when its keys are exactly 1..n; a sparse ID table like { [2] = … } must stay a map
+-- (the length operator gives no reliable answer for those).
+local function isList(value)
+    local count = 0
+    for _ in pairs(value) do count = count + 1 end
+    for index = 1, count do
+        if value[index] == nil then return false end
+    end
+    return count > 0
+end
+
 local function render(value, indent)
     if type(value) == "string" then return string.format("%q", value) end
     if type(value) ~= "table" then return tostring(value) end
-    if #value > 0 then
+    if isList(value) then
         local parts = {}
         for _, item in ipairs(value) do parts[#parts + 1] = render(item, indent) end
         return "{ " .. table.concat(parts, ", ") .. " }"
