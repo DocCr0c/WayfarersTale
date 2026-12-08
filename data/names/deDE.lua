@@ -67,4 +67,6 @@ return {
     ["zone:2677"] = "Pechschwingenhort",
     ["zone:3429"] = "Ruinen von Ahn'Qiraj",
     ["zone:3428"] = "Tempel von Ahn'Qiraj",
+    ["zone:493"] = "Moonglade",
+    ["zone:25"] = "Blackrock",
 }

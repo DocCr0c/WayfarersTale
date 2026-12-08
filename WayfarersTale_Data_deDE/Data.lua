@@ -3839,6 +3839,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         [2975] = {
             ["chain"] = {
                 ["next"] = 2980,
+                ["prev"] = 2981,
             },
             ["narrative"] = "Die Oger der Gordunni breiten sich in Feralas aus, und Rok Orhan sieht, welchen Schaden sie dem Land zufügen. Sie will ihren Vormarsch aufhalten, bevor er weitergeht. Folge dem Fluss nach Norden zu ihrem Außenposten und dünne dort ihre Reihen aus.",
             ["review"] = "checked",
@@ -3893,10 +3894,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["zone"] = "Feralas",
         },
         [2981] = {
+            ["chain"] = {
+                ["next"] = 2975,
+            },
             ["narrative"] = "In Feralas können sich fähige Abenteurer beweisen. Die Oger der Gordunni sind dort die stärkste Macht, und ihre Reihen wachsen. Belgrom Rockmaul will sie aufhalten, bevor sie die Stellung der Horde gefährden, und schickt dich zu Rok Orhan ins Camp Mojache, die dir die Lage erklärt.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Belgrom braucht Kämpfer für Feralas.",
+            ["title"] = "Eine Bedrohung in Feralas",
             ["zone"] = "Feralas",
         },
         [2987] = {
@@ -4402,31 +4407,49 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["zone"] = "Verwüstete Lande",
         },
         [3504] = {
+            ["chain"] = {
+                ["next"] = 3505,
+            },
             ["narrative"] = "Belgrom Rockmaul hat einer Magierin der Blutelfen vertraut. Sie versprach Reichtümer und mächtige Gegenstände in Azshara, doch die Krieger, die er zu ihrem Schutz mitschickte, hat sie niedergemetzelt. Belgrom will Rache, kann aber niemanden mehr entbehren. Bring seinen versiegelten Brief zu Ag'tor Bloodfist, der das Lager der Überlebenden in Azshara anführt.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Belgrom sinnt auf Rache an einer Verräterin.",
+            ["title"] = "Verraten",
             ["zone"] = "Azshara",
         },
         [3505] = {
+            ["chain"] = {
+                ["next"] = 3506,
+                ["prev"] = 3504,
+            },
             ["narrative"] = "Ag'tor Bloodfist hat das Gemetzel überlebt und will Rache für seine Gefährten. Fang bei den Arbeitern der Blutelfen an, den Wiederbeschaffern und Feldmessern auf der nördlichen Halbinsel. Magus Rimtori selbst bleibt meist bei ihren Leibwächtern; erkunde danach ihr Lager und such dort nach der Quelle ihrer Macht.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Blutelfen sollen für ihren Verrat bezahlen.",
+            ["title"] = "Verraten",
             ["zone"] = "Azshara",
         },
         [3506] = {
+            ["chain"] = {
+                ["next"] = 3507,
+                ["prev"] = 3505,
+            },
             ["narrative"] = "Der Kaldorei Foliant des Beschwörens in Rimtoris Lager zeigt den Kreis aus Kristallen, der dort am Boden liegt. Laut dem Buch ist einer der Kristalle an Magus Rimtori gebunden. Zerstör ihn, stell dich der Magierin und bring ihren Kopf zu Ag'tor Bloodfist.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein alter Foliant verrät eine Schwäche.",
+            ["title"] = "Verraten",
             ["zone"] = "Azshara",
         },
         [3507] = {
+            ["chain"] = {
+                ["prev"] = 3506,
+            },
             ["narrative"] = "Ag'tor Bloodfist schickt dich mit dem Kopf von Magus Rimtori zu Belgrom Rockmaul nach Orgrimmar. Belgrom soll mit eigenen Augen sehen, dass die Verräterin für den Tod seiner Krieger bezahlt hat.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Beweis für Belgrom in Orgrimmar.",
+            ["title"] = "Verraten",
             ["zone"] = "Azshara",
         },
         [3508] = {
@@ -6348,6 +6371,9 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["zone"] = "Un'Goro Krater",
         },
         [4496] = {
+            ["chain"] = {
+                ["prev"] = 4494,
+            },
             ["narrative"] = "Alchimist Pestlezugg hat einen Plan gegen die Silithiden im Un'Goro Krater: Wie bei Bienen soll der Tod der Königin den ganzen Schwarm durcheinanderbringen. Für einen Köder braucht er eine Gorishiduftdrüse und Un'Goro-Erde. Bring ihm beides, damit du nicht unvorbereitet in den Bau gehst.",
             ["review"] = "checked",
             ["spoiler"] = 0,
@@ -12940,6 +12966,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         [8280] = {
             ["chain"] = {
                 ["next"] = 8281,
+                ["prev"] = 8276,
             },
             ["narrative"] = "Burg Cenarius ist auf offene Versorgungswege angewiesen, doch Wüstenwürmer haben bereits eine Lieferung vernichtet. Windruferin Proudhorn bittet dich, die Baggerschläger zu dezimieren, damit die Karawanen wieder sicher durchkommen.",
             ["review"] = "checked",

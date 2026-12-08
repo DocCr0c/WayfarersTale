@@ -3630,6 +3630,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         [2975] = {
             ["chain"] = {
                 ["next"] = 2980,
+                ["prev"] = 2981,
             },
             ["narrative"] = "The Gordunni ogres are spreading through Feralas, and Rok Orhan sees the damage they do to the land. She wants their advance stopped before it goes any further. Follow the river north to their outpost and thin their ranks there.",
             ["review"] = "checked",
@@ -3679,9 +3680,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["zone"] = "Feralas",
         },
         [2981] = {
+            ["chain"] = {
+                ["next"] = 2975,
+            },
             ["narrative"] = "Feralas is a place where capable adventurers can prove themselves. The Gordunni ogres are the strongest power there, and their ranks keep swelling. Belgrom Rockmaul wants them checked before they endanger the Horde's foothold, and sends you to Rok Orhan at Camp Mojache, who will explain the situation.",
             ["review"] = "checked",
             ["spoiler"] = 0,
+            ["title"] = "A Threat in Feralas",
             ["zone"] = "Feralas",
         },
         [2987] = {
@@ -4137,27 +4142,45 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["zone"] = "the Blasted Lands",
         },
         [3504] = {
+            ["chain"] = {
+                ["next"] = 3505,
+            },
             ["narrative"] = "Belgrom Rockmaul trusted a blood elf mage. She promised riches and powerful items in Azshara, but she slaughtered the warriors he sent to protect her. Belgrom wants revenge but cannot spare anyone else. Take his sealed letter to Ag'tor Bloodfist, who leads the survivors' camp in Azshara.",
             ["review"] = "checked",
             ["spoiler"] = 0,
+            ["title"] = "Betrayed",
             ["zone"] = "Azshara",
         },
         [3505] = {
+            ["chain"] = {
+                ["next"] = 3506,
+                ["prev"] = 3504,
+            },
             ["narrative"] = "Ag'tor Bloodfist survived the slaughter and wants revenge for his companions. Start with the blood elves' workers, the reclaimers and surveyors on the northern peninsula. Magus Rimtori herself rarely leaves her bodyguards, so afterward scout her camp and look for the source of her power.",
             ["review"] = "checked",
             ["spoiler"] = 0,
+            ["title"] = "Betrayed",
             ["zone"] = "Azshara",
         },
         [3506] = {
+            ["chain"] = {
+                ["next"] = 3507,
+                ["prev"] = 3505,
+            },
             ["narrative"] = "The Kaldorei Tome of Summoning in Rimtori's camp shows the circle of crystals laid out on the ground there. According to the book, one of the crystals is bound to Magus Rimtori. Destroy it, face the mage and bring her head to Ag'tor Bloodfist.",
             ["review"] = "checked",
             ["spoiler"] = 0,
+            ["title"] = "Betrayed",
             ["zone"] = "Azshara",
         },
         [3507] = {
+            ["chain"] = {
+                ["prev"] = 3506,
+            },
             ["narrative"] = "Ag'tor Bloodfist sends you with the head of Magus Rimtori to Belgrom Rockmaul in Orgrimmar. Belgrom should see for himself that the traitor has paid for the deaths of his warriors.",
             ["review"] = "checked",
             ["spoiler"] = 0,
+            ["title"] = "Betrayed",
             ["zone"] = "Azshara",
         },
         [3508] = {
@@ -5901,6 +5924,9 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["zone"] = "Un'Goro Crater",
         },
         [4496] = {
+            ["chain"] = {
+                ["prev"] = 4494,
+            },
             ["narrative"] = "Alchemist Pestlezugg has a plan against the silithid of Un'Goro Crater: just as with bees, killing the queen should throw the whole hive into chaos. To make a lure he needs a Gorishi Scent Gland and some Un'Goro Soil. Bring him both so you don't go into the hive unprepared.",
             ["review"] = "checked",
             ["spoiler"] = 0,
@@ -11856,6 +11882,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         [8280] = {
             ["chain"] = {
                 ["next"] = 8281,
+                ["prev"] = 8276,
             },
             ["narrative"] = "Cenarion Hold depends on open supply routes, but desert worms have already destroyed one shipment. Windcaller Proudhorn asks you to thin out the dredge strikers so the caravans can get through safely.",
             ["review"] = "checked",
