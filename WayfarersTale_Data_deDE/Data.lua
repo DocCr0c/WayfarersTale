@@ -67,12 +67,14 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:18250"] = "Gordokfesselschlüssel",
         ["item:18261"] = "Buch der Zauberformeln",
         ["item:18336"] = "Stulpen der Gordokmacht",
+        ["item:18412"] = "Kernfragment",
         ["item:18562"] = "Elementiumerz",
         ["item:18706"] = "Meister der Arena",
         ["item:18962"] = "Zornstachels Drüsen",
         ["item:19023"] = "Katooms bester Köder",
         ["item:19034"] = "Lards Brotzeit",
         ["item:20466"] = "Vyrals Siegelring",
+        ["item:20951"] = "Narains Wahrsagebrille",
         ["item:21027"] = "Lakmaerans Kadaver",
         ["item:21938"] = "Magmakern",
         ["item:21982"] = "Ogerkriegsperlen",
@@ -297,6 +299,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:12866"] = "Myriam Moonsinger",
         ["npc:12867"] = "Kuray'bin",
         ["npc:12902"] = "Lorgus Jett",
+        ["npc:12919"] = "Nat Pagle",
+        ["npc:13020"] = "Vaelastrasz der Verdorbene",
         ["npc:13220"] = "Layo Starstrike",
         ["npc:13278"] = "Fürst Hydraxis",
         ["npc:13656"] = "Willow",
@@ -310,6 +314,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:14358"] = "Uralte Shen'dralar",
         ["npc:14368"] = "Hüter des Wissens Lydros",
         ["npc:14373"] = "Sage Korolusk",
+        ["npc:14387"] = "Lothos Riftwaker",
         ["npc:1442"] = "Helgrum der Hurtige",
         ["npc:1443"] = "Fel'zerul",
         ["npc:1449"] = "Hexendoktor Unbagwa",
@@ -329,12 +334,14 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:14740"] = "Katoom der Angler",
         ["npc:14741"] = "Jäger Markhor",
         ["npc:14875"] = "Molthor",
+        ["npc:14910"] = "Exzhal",
         ["npc:1495"] = "Todeswache Linnea",
         ["npc:1496"] = "Todeswache Dillinger",
         ["npc:1497"] = "Gunther Arcanus",
         ["npc:1498"] = "Bethor Iceshard",
         ["npc:1499"] = "Magistrat Sevren",
         ["npc:1500"] = "Coleman Farthing",
+        ["npc:15070"] = "Vinchaxa",
         ["npc:1515"] = "Exekutor Zygand",
         ["npc:15170"] = "Rutgar Glyphshaper",
         ["npc:15171"] = "Frankal Stonebridge",
@@ -356,7 +363,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:15282"] = "Aurel Goldleaf",
         ["npc:15306"] = "Bor Wildmane",
         ["npc:15362"] = "Malfurion Stormrage",
+        ["npc:15379"] = "Caelestrasz",
         ["npc:15395"] = "Nafien",
+        ["npc:15503"] = "Kandrostrasz",
         ["npc:15526"] = "Meridith die Meerjungfrau",
         ["npc:15540"] = "Windrufer Kaldon",
         ["npc:1560"] = "Yvette Farthing",
@@ -791,6 +800,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:1638"] = "Thunder Bluff",
         ["zone:17"] = "Brachland",
         ["zone:1717"] = "Kral von Razorfen",
+        ["zone:1977"] = "Zul'Gurub",
         ["zone:2017"] = "Stratholme",
         ["zone:2057"] = "Scholomance",
         ["zone:209"] = "Burg Schattenfang",
@@ -803,10 +813,13 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:2557"] = "Düsterbruch",
         ["zone:267"] = "Vorgebirge von Hillsbrad",
         ["zone:2677"] = "Pechschwingenhort",
+        ["zone:2717"] = "Geschmolzener Kern",
         ["zone:28"] = "Westliche Pestländer",
         ["zone:3"] = "Ödland",
         ["zone:33"] = "Schlingendorntal",
         ["zone:331"] = "Ashenvale",
+        ["zone:3428"] = "Tempel von Ahn'Qiraj",
+        ["zone:3429"] = "Ruinen von Ahn'Qiraj",
         ["zone:35"] = "Booty Bay",
         ["zone:357"] = "Feralas",
         ["zone:361"] = "Teufelswald",
@@ -11815,6 +11828,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Das Schmieden von Quel'Serrar",
             ["zone"] = "Düsterbruch",
         },
+        [7509] = {
+            ["chain"] = {
+                ["prev"] = 7508,
+            },
+            ["narrative"] = "Hüter des Wissens Lydros in Düsterbruch hat die stumpfe Elfenklinge vorbereitet, doch eine Schneide gibt ihr erst Drachenfeuer. Trag die unerhitzte Klinge in Onyxias Hort, leg sie vor Onyxia ab und lass die Drachin ihren Feueratem darauf speien. Heb die glühende Klinge rasch auf, denn sie kühlt aus. Töte dann Onyxia und stoß die Klinge in ihren Leib. Bring sie anschließend zu Lydros zurück, und Quel'Serrar gehört dir.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Klinge, geschmiedet im Atem eines Drachen.",
+            ["title"] = "Das Schmieden von Quel'Serrar",
+            ["zone"] = "Onyxias Hort",
+        },
         [751] = {
             ["chain"] = {
                 ["prev"] = 749,
@@ -12457,6 +12481,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Rückkehr zu Primal Torntusk",
             ["zone"] = "Hinterland",
         },
+        [7848] = {
+            ["narrative"] = "Lothos Riftwaker spürt, wie sich ringsum Risse öffnen und wieder schließen. Einer davon, nur zwei Schritte von ihm entfernt, führt tief durch den Blackrock bis ins Reich des Feuerfürsten. Das Portal ist echt, nur können Sterbliche es nicht sehen. Damit er dein Wesen darauf abstimmen kann, braucht er ein Kernfragment: Dring in die Blackrocktiefen bis zum Portal in den Geschmolzenen Kern vor und birg eines.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Portal, das kein Sterblicher sieht.",
+            ["title"] = "Abstimmung mit dem Kern",
+            ["zone"] = "Geschmolzener Kern",
+        },
         [7849] = {
             ["narrative"] = "Die Vilebranch haben den Zwillingsbruder von Jäger Markhor, den Jäger Malkhor, hingerichtet und seine Überreste an ihre Brühschlammer und Wölfe verfüttert. Retten kann Markhor ihn nicht mehr, aber vielleicht seiner Seele helfen. Hol Schädel und Knochen aus der Grube der Brühschlammer und dem Wolfsbau nahe der Tempelspitze von Jintha'Alor.",
             ["review"] = "checked",
@@ -12703,6 +12735,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ein geistvolles Getränk",
             ["zone"] = "Durotar",
         },
+        [8181] = {
+            ["chain"] = {
+                ["prev"] = 4788,
+            },
+            ["narrative"] = "Die Mosh'aru-Tafeln sind entziffert, und was Ausgrabungsleiter Ironboot darin liest, entsetzt ihn: Das Ei, in dem du für Yeh'kinya Hakkars Essenz eingefangen hast, sollte ihn nie gefangen halten. Es sollte ihn zurückbringen. Der Troll hat dich belogen. Stell ihn zur Rede und verlange das Ei zurück, und hoffe, dass es noch nicht zu spät ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Die letzten Tafeln verraten mehr über das Ei.",
+            ["title"] = "Konfrontiert Yeh'kinya",
+            ["zone"] = "Zul'Gurub",
+        },
         [8182] = {
             ["chain"] = {
                 ["prev"] = 8181,
@@ -12713,6 +12756,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Zandalar könnten Hakkar aufhalten.",
             ["title"] = "Die Hand von Rastakhan",
             ["zone"] = "Tanaris",
+        },
+        [8183] = {
+            ["narrative"] = "Hakkar ist gefallen, doch sein Herz glüht noch immer vom letzten Rest seiner Macht, eingeschlossen in dem verfluchten Organ. Das ist zu gefährlich, um es einfach liegen zu lassen. Bring das Herz von Hakkar zu Molthor auf die Insel Yojamba, wo die Zandalar auf diese Nachricht warten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Herz, das noch immer brennt.",
+            ["title"] = "Das Herz von Hakkar",
+            ["zone"] = "Zul'Gurub",
         },
         [819] = {
             ["chain"] = {
@@ -12735,6 +12786,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Insekten graben Gadgetzan das Wasser ab.",
             ["title"] = "Erkundung des Giftigen Unterschlupfes",
             ["zone"] = "Tanaris",
+        },
+        [8201] = {
+            ["narrative"] = "In Zul'Gurub schöpft Hakkar Kraft aus den alten Trollgöttern, und ihre Hohepriester, ihm verfallen, leiten diese Macht zu ihm weiter. Exzhal will den Strom kappen und gibt dir eine heilige Kordel. Reih die Köpfe von fünf dieser Kanalisierer darauf auf und bring ihm die Sammlung auf die Insel Yojamba.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Zandalar will fünf Köpfe an einer Schnur.",
+            ["title"] = "Die Schädelsammlung",
+            ["zone"] = "Zul'Gurub",
         },
         [821] = {
             ["chain"] = {
@@ -12759,6 +12818,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Chens leeres Fässchen",
             ["zone"] = "Brachland",
         },
+        [8227] = {
+            ["narrative"] = "Zwischen zerbrochenen Ködern und Angelzeug in Zul'Gurub findest du ein aufgerolltes Maßband aus Seide. Das Schildchen daran trägt einen Namen, Nat Pagle, und eine Anschrift in den Marschen von Dustwallow. Bring das Band seinem Besitzer zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Jemand vermisst sein Maßband.",
+            ["title"] = "Nats Maßband",
+            ["zone"] = "Zul'Gurub",
+        },
         [823] = {
             ["narrative"] = "Meister Gadrin fürchtet, dass der Kult aus dem Tal der Prüfungen ganz Durotar bedroht. Orgnil Soulscar in Klingenhügel kämpft gegen genau diese Art von Verderbnis. Er muss erfahren, was du im Tal entdeckt hast, und auch, welche Sorgen man in Sen'jin hat.",
             ["review"] = "checked",
@@ -12777,6 +12844,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Rätsel für den Irdenen Ring.",
             ["title"] = "Je'neu vom Irdenen Ring",
             ["zone"] = "Ashenvale",
+        },
+        [8240] = {
+            ["narrative"] = "Für die Zandalar zählt jedes Schmuckstück der Hakkari, das Hakkars Dienern in Zul'Gurub abgenommen wird: Mit jedem rückt ihr Sieg ein Stück näher. Vinchaxa heißt dabei auch fremde Helfer willkommen. Bring eines dieser Schmuckstücke zum Altar von Zanza auf der Insel Yojamba, zerstöre es dort und empfange Zanzas Segen. Sprich danach mit Vinchaxa, der ganz in der Nähe wartet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Zandalar heißen fremde Helfer willkommen.",
+            ["title"] = "Ein Schmuckstück für Zanza",
+            ["zone"] = "Zul'Gurub",
         },
         [825] = {
             ["chain"] = {
@@ -12944,6 +13019,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die entschlüsselte Tafel muss zum Kommandanten.",
             ["title"] = "Ein teuflischer Plan",
             ["zone"] = "Silithus",
+        },
+        [8288] = {
+            ["chain"] = {
+                ["next"] = 8301,
+                ["prev"] = 8286,
+            },
+            ["narrative"] = "Anachronos ist tatsächlich zurückgekehrt, und für Baristolth der Sandstürme drängt nun die Zeit: Er sucht einen Helden. Die Aufgabe verlangt ein ganzes Heer, doch nur einer wird auserwählt, die Bürde eines Verbündeten der Brut Nozdormus zu tragen. Die erste Prüfung heißt Brutwächter Dreschbringer. Er bewacht im Pechschwingenhort den Weg zu Nefarians innerem Heiligtum. Töte ihn und bring Baristolth seinen Kopf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Brut Nozdormus sucht einen Verbündeten.",
+            ["title"] = "Nur einer kann sich erheben",
+            ["zone"] = "Pechschwingenhort",
         },
         [829] = {
             ["chain"] = {
@@ -13620,6 +13707,25 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Stewvul, Ex-B.F.F.I.",
             ["zone"] = "Tanaris",
         },
+        [8578] = {
+            ["chain"] = {
+                ["prev"] = 8577,
+            },
+            ["narrative"] = "Du hast Stewvul gefunden, versteckt in einer Kiste. Die Brille würde er dir ja gern geben, wenn er sie noch hätte: Letzten Monat hat er sie bei einem Streifzug durch den Geschmolzenen Kern verloren. Also geht die Suche dort weiter. Finde Narains Wahrsagebrille und bring sie zu Narain Soothfancy nach Tanaris zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Brille ist schon wieder woanders.",
+            ["title"] = "Wahrsagerbrille? Kein Problem!",
+            ["zone"] = "Geschmolzener Kern",
+        },
+        [8579] = {
+            ["narrative"] = "Kandrostrasz wacht mit anderen Drachen nahe dem Eingang des Tempels. Tiefer hinein wagen sie sich nicht: Derselbe Zauber, der ihre Artgenossen versklavt hat, würde auch sie an C'Thun binden. Sterbliche aber könnten schaffen, was Drachen verwehrt ist, wenn sie zuerst das Vertrauen des bronzenen Drachenschwarms gewinnen. Beweise dich und bring ihm die Insignien eines Qirajilords.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Drachen suchen sterbliche Verbündete.",
+            ["title"] = "Sterbliche Helden",
+            ["zone"] = "Tempel von Ahn'Qiraj",
+        },
         [858] = {
             ["narrative"] = "Wizzlecrank ist in einen Schredder gestiegen, ohne zu wissen, dass er zum Fahren einen Schlüssel braucht. Nun sitzt er in der Maschine fest und braucht den Schlüssel des Vorstehers, bevor sein Plan auffliegt.",
             ["review"] = "checked",
@@ -13875,6 +13981,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Isha Awak",
             ["zone"] = "Brachland",
         },
+        [8730] = {
+            ["chain"] = {
+                ["prev"] = 8555,
+            },
+            ["narrative"] = "Im Pechschwingenhort findest du Vaelastrasz der Verdorbene, schwer gezeichnet von der Verderbnis. Tausend Jahre hat er seinen Splitter des Szepters gehütet und würde ihn dir nun gern anvertrauen, doch Nefarian hat ihn schon an sich gerissen und will ihn zerstören. Töte Nefarian, nimm ihm den roten Szeptersplitter ab und bring ihn binnen fünf Stunden zu Anachronos in die Höhlen der Zeit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Splitter in den Klauen des Feindes.",
+            ["title"] = "Nefarius' Verderbnis",
+            ["zone"] = "Pechschwingenhort",
+        },
         [8733] = {
             ["chain"] = {
                 ["next"] = 8734,
@@ -13961,6 +14078,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Verräter in den eigenen Reihen",
             ["zone"] = "Brachland",
         },
+        [8791] = {
+            ["narrative"] = "In den Ruinen von Ahn'Qiraj ist Ossirian der Narbenlose gefallen, und die Völker Kalimdors werden die Nachricht mit Erleichterung hören. Bring seinen Kopf zu Kommandant Mar'alith auf Burg Cenarius in Silithus, als Beweis, dass diese Gefahr gebannt ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Kalimdor soll von deinem Sieg erfahren.",
+            ["title"] = "Der Untergang von Ossirian",
+            ["zone"] = "Ruinen von Ahn'Qiraj",
+        },
         [8798] = {
             ["chain"] = {
                 ["prev"] = 5163,
@@ -13990,6 +14115,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Abzeichen gegen Ausrüstung.",
             ["title"] = "Schlachtrüstung des Cenarius",
             ["zone"] = "Silithus",
+        },
+        [8801] = {
+            ["chain"] = {
+                ["next"] = 8802,
+            },
+            ["narrative"] = "Mit C'Thuns Tod erzittern die Mauern von Ahn'Qiraj. Aus seinen Überresten hast du einen Augenstiel geborgen, der noch immer Böses ausstrahlt. Bring das Auge von C'Thun zu Caelestrasz und den anderen Drachen, die in der nächsten Kammer warten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Selbst jetzt strahlt es noch Böses aus.",
+            ["title"] = "C'Thuns Vermächnis",
+            ["zone"] = "Tempel von Ahn'Qiraj",
+        },
+        [8802] = {
+            ["chain"] = {
+                ["prev"] = 8801,
+            },
+            ["narrative"] = "Caelestrasz und die Drachen bleiben, bis sie sicher sind, dass das Böse ganz vernichtet ist. Deine eigene Reise aber ist fast zu Ende: Bring das Auge von C'Thun zu Anachronos in die Höhlen der Zeit. Er wird es wohl für die Sammlung seines Meisters haben wollen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der letzte Weg führt zu den Höhlen der Zeit.",
+            ["title"] = "Der Retter von Kalimdor",
+            ["zone"] = "Tempel von Ahn'Qiraj",
         },
         [881] = {
             ["chain"] = {
