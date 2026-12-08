@@ -5,7 +5,7 @@ return {
     source = "enUS: own text after QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text",
     text = {
         deDE = {
-            narrative = "Eine versunkene Steintafel bewahrt eine Legende, die den Dunkelspeeren heilig ist. {npc:2519} will ein Bruchstück davon in {zone:1637} aufbewahren lassen. Die Tafel selbst lässt sich nicht bewegen, und in den Ruinen unter Wasser hausen feindselige Murlocs.",
+            narrative = "Eine versunkene Steintafel bewahrt eine Legende, die den Darkspear-Trollen heilig ist. {npc:2519} will ein Bruchstück davon in {zone:1637} aufbewahren lassen. Die Tafel selbst lässt sich nicht bewegen, und in den Ruinen unter Wasser hausen feindselige Murlocs.",
             teaser = "Ein heiliges Bruchstück aus der Tiefe.",
             review = "checked",
             by = "DocCr0c",

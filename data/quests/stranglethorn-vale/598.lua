@@ -5,8 +5,8 @@ return {
     source = "enUS: own text after QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text",
     text = {
         deDE = {
-            narrative = "Die Dunkelspeere haben das {zone:33} verlassen, doch ihr Krieg mit den Skullsplitter geht weiter. {npc:2519} bietet dir seine Freundschaft an, wenn du gegen den verfeindeten Stamm kämpfst und ihm als Beweis ihre Spaltknochenhalsketten bringst.",
-            teaser = "Ein alter Krieg der Dunkelspeere geht weiter.",
+            narrative = "Die Darkspear-Trolle haben das {zone:33} verlassen, doch ihr Krieg mit den Skullsplitter geht weiter. {npc:2519} bietet dir seine Freundschaft an, wenn du gegen den verfeindeten Stamm kämpfst und ihm als Beweis ihre Spaltknochenhalsketten bringst.",
+            teaser = "Ein alter Krieg der Darkspear-Trolle geht weiter.",
             review = "checked",
             by = "DocCr0c",
         },

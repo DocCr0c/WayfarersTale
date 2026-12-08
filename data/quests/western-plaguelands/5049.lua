@@ -5,7 +5,7 @@ return {
     source = "deDE and enUS: own text",
     text = {
         deDE = {
-            narrative = "{npc:10781} glaubt, dass das Paket von Janice Felstone für {npc:8403} bestimmt ist, den Kakerlakenverkäufer von {zone:1497}. Er hält sich in der Nähe der Bank unter einem der Stege auf. Finde heraus, ob er tatsächlich Jeremiah Felstone ist.",
+            narrative = "{npc:10781} glaubt, dass das Paket von {npc:10778} für {npc:8403} bestimmt ist, den Kakerlakenverkäufer von {zone:1497}. Er hält sich in der Nähe der Bank unter einem der Stege auf. Finde heraus, ob er tatsächlich Jeremiah Felstone ist.",
             teaser = "Ist der Kakerlakenverkäufer der richtige Empfänger?",
             review = "checked",
             by = "DocCr0c",

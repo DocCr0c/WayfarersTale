@@ -5,7 +5,7 @@ return {
     source = "enUS: own text after QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text",
     text = {
         deDE = {
-            narrative = "Die Hochtalelfen im {zone:47} knüpfen Bande zu anderen Völkern und teilen ihr Wissen über die Trolle der Gegend. Ihre gesamte Korrespondenz bewahren sie in der Quel'Danil-Hütte auf. {npc:7825} will verhindern, dass daraus Bündnisse werden. Reise ins {zone:47} und verbrenne die {object:144071}, den {object:144073} und die {object:144072}.",
+            narrative = "Die Hochtalelfen im {zone:47} knüpfen Bande zu anderen Völkern und teilen ihr Wissen über die Trolle der Gegend. Ihre gesamte Korrespondenz bewahren sie in der Jagdhütte Quel'Danil auf. {npc:7825} will verhindern, dass daraus Bündnisse werden. Reise ins {zone:47} und verbrenne die {object:144071}, den {object:144073} und die {object:144072}.",
             teaser = "Briefe, die nie ankommen sollen.",
             review = "checked",
             by = "DocCr0c",

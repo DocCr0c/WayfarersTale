@@ -5,7 +5,7 @@ return {
     source = "enUS: own text after QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text",
     text = {
         deDE = {
-            narrative = "{npc:4791} will unbedingt wissen, wie Marg ums Leben kam, und das kann nur die Hexenmagie der Trolle klären. {npc:2519}, der mächtigste Hexendoktor der Dunkelspeere, könnte mit Margs Geist sprechen. Also sollst du den Kopf zu ihm ins Basislager von Grom'gol im Schlingendorntal bringen.",
+            narrative = "{npc:4791} will unbedingt wissen, wie Marg ums Leben kam, und das kann nur die Hexenmagie der Trolle klären. {npc:2519}, der mächtigste Hexendoktor der Darkspear-Trolle, könnte mit Margs Geist sprechen. Also sollst du den Kopf zu ihm ins Basislager von Grom'gol im Schlingendorntal bringen.",
             teaser = "Ein Toter soll sprechen.",
             review = "checked",
             by = "DocCr0c",
