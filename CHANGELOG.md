@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Stories for the raids: Zul'Gurub, Molten Core, Onyxia's Lair, Blackwing Lair and both Ahn'Qiraj instances (14 one-time quests, German and English). Not tested in game.
+
 - Stories for Dire Maul, Stratholme and Scholomance (43 quests, German and English). Not tested in game.
 
 - Stories for Blackrock Depths and Blackrock Spire (47 quests, German and English). Not tested in game.
