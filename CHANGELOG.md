@@ -2,12 +2,17 @@
 
 ## Unreleased
 
+## 0.2.0-beta.1 – 2026-12-08
+
+Second beta. **Still not tested in game:** lint, unit tests with WoW API stand-ins and the data checks pass, but
+nobody has played with this version yet. Expect errors and please report them as issues.
+
 - Journal: the History tab is now a journal of your journey, one chapter per zone (latest zone first) with its
   dates, how many quests you turned in there and the zone introduction, then the quests in the order they
   happened. `/wt tagebuch` / `/wt journal` open it (`/wt verlauf` and `/wt history` still work). Not tested in game.
-- Zone introductions: on first entering a zone of the Horde route (27 zones, German and English), a parchment note
-  says in a few lines what the zone is about; once per character, never during combat or a flight, closes by
-  itself. `/wt zone` shows it again; it can be switched off in the settings. Not tested in game.
+- Zone introductions: on first entering a zone (34 zones: the Horde route from the Valley of Trials to Silithus,
+  plus the Undead and Tauren lands; German and English), a parchment note says in a few lines what the zone is
+  about; once per character, never during combat or a flight, closes by itself. `/wt zone` shows it again; it can be switched off in the settings. Not tested in game.
 - Reading window: quest chains read as one story. The finished earlier chapters stand faded above the current
   one (scrolled into view), the zone line names the chapter, and "To be continued …" marks a chain that goes on;
   later chapters are never shown. Quests no longer in the log are named by their official title. Not tested in game.
@@ -16,6 +21,8 @@
 - Reading window: ink text without the dark game-font shadow, history rows with the state on the right (long
   titles end in "..."), a framed text size button and a slim ink scroll bar that only shows when needed.
   Not tested in game.
+- Install: extract `WayfarersTale` and `WayfarersTale_Data_*` from the ZIP to
+  `World of Warcraft/_forever_/Interface/AddOns/` (replace the old folders).
 
 ## 0.1.0-beta.1 – 2026-12-08
 
