@@ -1,6 +1,7 @@
 name: Release
-# Push a tag like v0.2.0: CI runs, then the addon ZIP is attached to a new GitHub release
-# with notes generated from the pull request labels (.github/release.yml).
+# Push a tag like v0.2.0 (= TOC version): CI runs, then the addon ZIP is attached to a new GitHub release.
+# Notes: the version's section of CHANGELOG.md, then the pull request list (.github/release.yml).
+# Tags with a suffix (v0.2.0-beta.1) become pre-releases.
 on:
   push:
     tags: ["v*"]
@@ -25,7 +26,14 @@ jobs:
           mkdir dist && cp -r WayfarersTale WayfarersTale_Data_* dist/
           cp LICENSE NOTICE.md CREDITS.md dist/WayfarersTale/
           cd dist && zip -qr "../WayfarersTale-$GITHUB_REF_NAME.zip" .
+      - name: Take the notes from CHANGELOG.md
+        run: |
+          awk -v v="${GITHUB_REF_NAME#v}" '/^## /{f = ($2 == v)} f && !/^## /' CHANGELOG.md > notes.md
+          [ -s notes.md ] || { echo "CHANGELOG.md has no section '## ${GITHUB_REF_NAME#v}'"; exit 1; }
       - name: Create release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" "WayfarersTale-$GITHUB_REF_NAME.zip" --generate-notes --verify-tag
+        run: |
+          PRE=""; case "$GITHUB_REF_NAME" in *-*) PRE="--prerelease" ;; esac
+          gh release create "$GITHUB_REF_NAME" "WayfarersTale-$GITHUB_REF_NAME.zip" --verify-tag $PRE \
+            --title "Wayfarer's Tale ${GITHUB_REF_NAME#v}" --notes-file notes.md --generate-notes
