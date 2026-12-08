@@ -28,7 +28,8 @@ local function setup(quest, names)
     local dir = tempDir()
     write(dir .. "quests/area/788.lua", quest or GOOD)
     write(dir .. "names/deDE.lua", names or 'return { ["npc:3143"] = "Gornek", ["zone:363"] = "Tal der Prüfungen" }')
-    write(dir .. "names/enUS.lua", 'return { ["npc:3143"] = "Gornek", ["zone:363"] = "Valley of Trials" }')
+    write(dir .. "names/enUS.lua",
+        'return { ["npc:3143"] = "Gornek", ["zone:363"] = "Valley of Trials", ["quest:788"] = "Lazy Peons" }')
     return dir
 end
 
@@ -66,6 +67,8 @@ describe("build script", function()
         assert.same({ prev = 4641, next = 789 }, (Data:GetChain(788)))
         assert.equals("Gornek", (Data:GetEntity("npc:3143")))
         assert.equals("checked", Data:Quest(788).review)
+        assert.is_nil(Data:Quest(788).title) -- no German title in the name list
+        assert.matches('"Lazy Peons"', files["WayfarersTale_Data_enUS/Data.lua"])
     end)
 
     it("is deterministic", function()

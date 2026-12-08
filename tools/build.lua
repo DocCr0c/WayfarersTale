@@ -205,6 +205,7 @@ function Build.Run(root, dataDir)
                     local pack = packs[locale] or { quests = {}, entities = {} }
                     packs[locale] = pack
                     pack.quests[record.id] = {
+                        title = names[locale]["quest:" .. record.id],
                         narrative = (Build.Resolve(entry.narrative, names[locale], pack.entities)),
                         teaser = entry.teaser and (Build.Resolve(entry.teaser, names[locale], pack.entities)),
                         review = entry.review, spoiler = record.spoiler, chain = record.chain,
