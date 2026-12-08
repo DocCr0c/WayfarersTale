@@ -22,6 +22,9 @@ local TABS = { "story", "history", "settings" }
 
 local L = ns.L
 
+-- The look shared with other parchment frames (the zone note).
+Window.Ink = { MEDIA = MEDIA, PARCHMENT = PARCHMENT, INK = INK, FADED = FADED, EDGE = EDGE }
+
 -- The client's book fonts where it has them, else its standard fonts.
 local function fontObject(preferred, fallback)
     return _G[preferred] and preferred or fallback
@@ -34,6 +37,7 @@ local function label(parent, font, color)
     text:SetJustifyH("LEFT")
     return text
 end
+Window.Ink.font, Window.Ink.label = fontObject, label
 
 -- A button written in ink on the parchment: faint wash on hover, underline when marked.
 local function inkButton(parent, text, width, onClick)
@@ -252,8 +256,16 @@ function Window:BuildSettings(page)
     outline(self.sizeButton)
     self.sizeButton:SetPoint("TOPLEFT", self.attachCheck, "BOTTOMLEFT", 4, -12)
 
+    self.zoneCheck = CreateFrame("CheckButton", nil, page, "UICheckButtonTemplate")
+    self.zoneCheck:SetSize(26, 26)
+    self.zoneCheck:SetPoint("TOPLEFT", self.sizeButton, "BOTTOMLEFT", -4, -12)
+    self.zoneCheck:SetScript("OnClick", function(check) settings.zoneIntro = check:GetChecked() and true or false end)
+    local zoneText = label(page, "GameFontHighlight", INK)
+    zoneText:SetPoint("LEFT", self.zoneCheck, "RIGHT", 2, 0)
+    zoneText:SetText(L("OPT_ZONE_INTRO"))
+
     local hint = label(page, "GameFontHighlightSmall", FADED)
-    hint:SetPoint("TOPLEFT", self.sizeButton, "BOTTOMLEFT", 0, -16)
+    hint:SetPoint("TOPLEFT", self.zoneCheck, "BOTTOMLEFT", 4, -16)
     hint:SetWidth(WIDTH - 2 * PAD)
     hint:SetText(L("SETTINGS_HINT"))
 end
@@ -419,6 +431,7 @@ function Window:Update()
         markButton(self.tabs[name], name == self.tab)
     end
     self.attachCheck:SetChecked(self.settings.attach)
+    self.zoneCheck:SetChecked(self.settings.zoneIntro)
     self.sizeButton:SetText(L("OPT_SIZE"):format(L("SIZE_" .. self.settings.size)))
     if self.tab == "story" then self:UpdateStory() elseif self.tab == "history" then self:UpdateHistory() end
     self:UpdateVoice()

@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Zone introductions: on first entering a zone of the Horde route (27 zones, German and English), a parchment note
+  says in a few lines what the zone is about; once per character, never during combat or a flight, closes by
+  itself. `/wt zone` shows it again; it can be switched off in the settings. Not tested in game.
 - Reading window: quest chains read as one story. The finished earlier chapters stand faded above the current
   one (scrolled into view), the zone line names the chapter, and "To be continued …" marks a chain that goes on;
   later chapters are never shown. Quests no longer in the log are named by their official title. Not tested in game.
