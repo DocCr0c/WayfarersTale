@@ -24,11 +24,12 @@ Date: 2026-12-08
 ## Scope and count
 
 The count of 08.12. ("about 480 remaining quests in finished zones") was too high. Counted again from QuestieDB
-Forever (Horde races or none, no class): the zones with stories held 98 one-time quests without a story plus
-about 230 repeatable ones. The 57 stories cover every one-time quest with something to tell, including chain
-links that QuestieDB files under Orgrimmar, Moonglade, Blackrock Mountain, Booty Bay or Alcaz Island.
+Forever (Horde races or none, no class): the zones with stories, together with the missing links of chains told
+there, held 107 one-time quests without a story plus about 230 repeatable ones. The 57 stories (56 one-time quests
+and 1191) cover every one-time quest with something to tell, including chain links that QuestieDB files under
+Orgrimmar, Moonglade, Blackrock Mountain, Booty Bay or Alcaz Island.
 
-Skipped (no story), 34 one-time quests and all repeatable ones:
+Skipped (no story), 51 one-time quests and all other repeatable ones:
 
 - Cloth donations (Undercity, Thunder Bluff), Outrider care packages (Ashenvale), Argent Dawn mantle exchanges,
   Superior Armaments, Silithus supply turn-ins (Desert Survival Kits, Boots, Grinding Stones, Scrying Materials).
