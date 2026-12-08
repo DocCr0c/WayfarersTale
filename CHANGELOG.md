@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Stories for 256 quests that WoW: Forever added to zones that already had stories (Durotar, the Barrens, Mulgore,
+  Tirisfal, Stranglethorn, Azshara, Desolace and more), German and English. Not tested in game.
+
 ## 0.4.0-beta.1 – 2026-12-08
 
 Fourth beta, now with stories for 1809 quests, including the new WoW: Forever areas. **Still not tested in game:**
