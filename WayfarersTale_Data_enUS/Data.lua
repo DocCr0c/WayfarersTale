@@ -68,21 +68,29 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:12806"] = "Unforged Rune Covered Breastplate",
         ["item:12812"] = "Unfired Plate Gauntlets",
         ["item:12829"] = "Winterfall Crate",
+        ["item:12845"] = "Medallion of Faith",
         ["item:12894"] = "Joseph's Wedding Ring",
         ["item:12900"] = "Annals of Darrowshire",
         ["item:12954"] = "Davil's Libram",
         ["item:12955"] = "Redpath's Shield",
         ["item:12956"] = "Skull of Horgus",
         ["item:12957"] = "Shattered Sword of Marduk",
+        ["item:13172"] = "Siabi's Premium Tobacco",
+        ["item:13174"] = "Plagued Flesh Sample",
+        ["item:13176"] = "Scourge Data",
+        ["item:13180"] = "Stratholme Holy Water",
         ["item:13194"] = "Felstone Field Cauldron Key",
         ["item:13542"] = "Demon Box",
         ["item:13546"] = "Bloodbelly Fish",
+        ["item:13626"] = "Human Head of Ras Frostwhisper",
+        ["item:13725"] = "Krastinov's Bag of Horrors",
         ["item:14047"] = "Runecloth",
         ["item:14610"] = "Araj's Scarab",
         ["item:14613"] = "Taelan's Hammer",
         ["item:14619"] = "Skeletal Fragments",
         ["item:14625"] = "Symbol of Lost Honor",
         ["item:14645"] = "Unfinished Skeleton Key",
+        ["item:14679"] = "Of Love and Family",
         ["item:15750"] = "Sceptre of Light",
         ["item:15767"] = "Hameya's Key",
         ["item:15785"] = "Zaeldarr's Head",
@@ -92,6 +100,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:15850"] = "Patch of Duskwing's Fur",
         ["item:15868"] = "The Grand Crusader's Command",
         ["item:15924"] = "Soft-shelled Clam Meat",
+        ["item:15994"] = "Thorium Widget",
         ["item:16006"] = "Delicate Arcanite Converter",
         ["item:16786"] = "Black Dragonspawn Eye",
         ["item:17009"] = "Ambassador Malcin's Head",
@@ -102,6 +111,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:17702"] = "Celebrian Rod",
         ["item:17703"] = "Celebrian Diamond",
         ["item:17758"] = "Amulet of Union",
+        ["item:18250"] = "Gordok Shackle Key",
+        ["item:18261"] = "Book of Incantations",
+        ["item:18336"] = "Gauntlet of Gordok Might",
         ["item:18562"] = "Elementium Ore",
         ["item:18706"] = "Arena Master",
         ["item:19023"] = "Katoom's Best Lure",
@@ -112,6 +124,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:21137"] = "Blue Scepter Shard",
         ["item:21938"] = "Magma Core",
         ["item:21939"] = "Fel Elemental Rod",
+        ["item:21982"] = "Ogre Warbeads",
+        ["item:21984"] = "Left Piece of Lord Valthalak's Amulet",
+        ["item:22224"] = "Jeering Spectre's Essence",
         ["item:2868"] = "Patterned Bronze Bracers",
         ["item:3155"] = "Remedy of Arugal",
         ["item:3388"] = "Strong Troll's Blood Potion",
@@ -215,8 +230,10 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10427"] = "Pao'ka Swiftmountain",
         ["npc:10428"] = "Motega Firemane",
         ["npc:10431"] = "Gregor Greystone",
+        ["npc:10432"] = "Vectus",
         ["npc:10460"] = "Prospector Ironboot",
         ["npc:10468"] = "Felnok Steelspring",
+        ["npc:10506"] = "Kirtonos the Herald",
         ["npc:10537"] = "Cliffwatcher Longhorn",
         ["npc:10539"] = "Hagar Lightninghoof",
         ["npc:10637"] = "Malyfous Darkhammer",
@@ -226,6 +243,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10665"] = "Junior Apothecary Holland",
         ["npc:10666"] = "Gordo",
         ["npc:10667"] = "Chromie",
+        ["npc:10678"] = "Plagued Hatchling",
         ["npc:1068"] = "Gorn",
         ["npc:10737"] = "Shy-Rotam",
         ["npc:10738"] = "High Chief Winterfall",
@@ -237,11 +255,13 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10799"] = "Warosh",
         ["npc:10806"] = "Ursius",
         ["npc:10807"] = "Brumeran",
+        ["npc:10811"] = "Archivist Galford",
         ["npc:10837"] = "High Executor Derrington",
         ["npc:10839"] = "Argent Officer Garush",
         ["npc:10879"] = "Harbinger Balthazad",
         ["npc:10880"] = "Warcaller Gorlach",
         ["npc:10881"] = "Bluff Runner Windstrider",
+        ["npc:10917"] = "Aurius",
         ["npc:10918"] = "Lorax",
         ["npc:10920"] = "Kelek Skykeeper",
         ["npc:10921"] = "Taronn Redfeather",
@@ -257,6 +277,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11022"] = "Alexi Barov",
         ["npc:11033"] = "Smokey LaRue",
         ["npc:11034"] = "Lord Maxwell Tyrosus",
+        ["npc:11035"] = "Betina Bigglezink",
         ["npc:11036"] = "Leonid Barthalomew the Revered",
         ["npc:11038"] = "Caretaker Alen",
         ["npc:11039"] = "Duke Nicholas Zverenhoff",
@@ -264,10 +285,14 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11057"] = "Apothecary Dithers",
         ["npc:11063"] = "Carlin Redpath",
         ["npc:11140"] = "Egan",
+        ["npc:11216"] = "Eva Sarkhoff",
         ["npc:11259"] = "Nataka Longhorn",
+        ["npc:11261"] = "Doctor Theolen Krastinov",
         ["npc:11286"] = "Magistrate Marduke",
         ["npc:11317"] = "Jinar'Zillen",
         ["npc:11438"] = "Bibbly F'utzbuckle",
+        ["npc:11486"] = "Prince Tortheldrin",
+        ["npc:11496"] = "Immol'thar",
         ["npc:11518"] = "Jergosh the Invoker",
         ["npc:11519"] = "Bazzalan",
         ["npc:11548"] = "Loh'atu",
@@ -347,6 +372,13 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:13699"] = "Selendra",
         ["npc:13716"] = "Celebras the Redeemed",
         ["npc:13717"] = "Centaur Pariah",
+        ["npc:14322"] = "Stomper Kreeg",
+        ["npc:14325"] = "Captain Kromcrush",
+        ["npc:14338"] = "Knot Thimblejack",
+        ["npc:14355"] = "Azj'Tordin",
+        ["npc:14358"] = "Shen'dralar Ancient",
+        ["npc:14368"] = "Lorekeeper Lydros",
+        ["npc:14373"] = "Sage Korolusk",
         ["npc:1442"] = "Helgrum the Swift",
         ["npc:1443"] = "Fel'zerul",
         ["npc:1449"] = "Witch Doctor Unbagwa",
@@ -808,6 +840,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["object:176091"] = "Deadwood Cauldron",
         ["object:1761"] = "Hillsbrad Proclamation",
         ["object:176192"] = "Catalogue of the Wayward",
+        ["object:176245"] = "Scarlet Archive",
         ["object:1768"] = "Flame of Azel",
         ["object:1769"] = "Flame of Veraz",
         ["object:1770"] = "Flame of Uzel",
@@ -830,6 +863,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:1638"] = "Thunder Bluff",
         ["zone:17"] = "the Barrens",
         ["zone:1717"] = "Razorfen Kraul",
+        ["zone:2017"] = "Stratholme",
+        ["zone:2057"] = "Scholomance",
         ["zone:209"] = "Shadowfang Keep",
         ["zone:2100"] = "Maraudon",
         ["zone:215"] = "Mulgore",
@@ -837,6 +872,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:220"] = "Red Cloud Mesa",
         ["zone:221"] = "Camp Narache",
         ["zone:2437"] = "Ragefire Chasm",
+        ["zone:2557"] = "Dire Maul",
         ["zone:267"] = "Hillsbrad Foothills",
         ["zone:2677"] = "Blackwing Lair",
         ["zone:28"] = "the Western Plaguelands",
@@ -1808,6 +1844,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Indurium Ore",
             ["zone"] = "Thousand Needles",
+        },
+        [1193] = {
+            ["narrative"] = "In Dire Maul you come across a broken trap. The ogres have clearly tried and failed to fix it. Beside it lies a hastily scribbled note that spells out exactly what it needs. With a Thorium Widget and some Frost Oil it would snap shut again, and an ogre nearby would be caught in it instead of standing in your way.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Broken Trap",
+            ["zone"] = "Dire Maul",
         },
         [1194] = {
             ["chain"] = {
@@ -6177,6 +6220,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Homeward Bound",
             ["zone"] = "Thousand Needles",
         },
+        [4771] = {
+            ["chain"] = {
+                ["prev"] = 5531,
+            },
+            ["narrative"] = "Betina Bigglezink has packed her invention into the container that once held the dragon eggs: Dawn's Gambit. Carry it deep into Scholomance to the Viewing Room, where the undead mage Vectus and his Scourge scholars do their research. With a little luck the device will react with the undead and destroy them, leaving Vectus easy prey. Whether it works, Betina admits she does not quite know.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Dawn's Gambit",
+            ["zone"] = "Scholomance",
+        },
         [478] = {
             ["chain"] = {
                 ["next"] = 481,
@@ -7048,6 +7101,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "High Chief Winterfall",
             ["zone"] = "Winterspring",
         },
+        [5122] = {
+            ["narrative"] = "Aurius is hiding in a chapel in Stratholme. Only the power of the holy place keeps him from becoming a death knight. With the Medallion of Faith he would have the strength to leave the chapel and face Baron Rivendare, who corrupted him and many others. A Scarlet zealot named Malor guards the medallion deep in the Scarlet Bastion.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Medallion of Faith",
+            ["zone"] = "Stratholme",
+        },
         [5123] = {
             ["chain"] = {
                 ["prev"] = 5087,
@@ -7067,6 +7127,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Fiery Plate Gauntlets",
             ["zone"] = "Winterspring",
+        },
+        [5125] = {
+            ["chain"] = {
+                ["prev"] = 5122,
+            },
+            ["narrative"] = "With the medallion, Aurius was able to leave the chapel and stand against Baron Rivendare. Now he is dying, but his soul is saved. He can hardly put his gratitude into words. Instead he gives you something to carry on the fight with, now that his own road is ending.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "Aurius' Reckoning",
+            ["zone"] = "Stratholme",
         },
         [5126] = {
             ["narrative"] = "A satyr named Lorax paces back and forth, talking to himself. He seems willing to answer your questions. Hear what he has to say before you decide what to make of him.",
@@ -7455,6 +7525,33 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Defenders of Darrowshire",
             ["zone"] = "the Eastern Plaguelands",
         },
+        [5212] = {
+            ["chain"] = {
+                ["next"] = 5213,
+            },
+            ["narrative"] = "Betina Bigglezink of the Argent Dawn has studied the plague for years, and now something worries her: the disease seems to be growing stronger instead of fading. To be sure, she needs flesh from the most recently infected. Gather Plagued Flesh Samples in Stratholme, which any creature in the city should yield, and bring them to her at Light's Hope Chapel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Flesh Does Not Lie",
+            ["zone"] = "Stratholme",
+        },
+        [5213] = {
+            ["chain"] = {
+                ["prev"] = 5212,
+            },
+            ["narrative"] = "The flesh samples feed Betina Bigglezink's suspicions. Now she wants to know where the Scourge draws its strength from. The ziggurats of Stratholme are sources of great power for the undead. Search them and bring Betina new Scourge Data.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Active Agent",
+            ["zone"] = "Stratholme",
+        },
+        [5214] = {
+            ["narrative"] = "At Light's Hope Chapel, Smokey LaRue mourns the finest tobacco in the world. When Stratholme fell, the tobacconist Fras Siabi refused to abandon his shop and swore he would burn every leaf before letting the enemy have it. Fras surely died in the flames, but perhaps a box of Siabi's Premium Tobacco survived. Search his smoke shop in Stratholme.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Great Fras Siabi",
+            ["zone"] = "Stratholme",
+        },
         [5228] = {
             ["chain"] = {
                 ["next"] = 5229,
@@ -7594,6 +7691,41 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Final Blow",
             ["zone"] = "Felwood",
         },
+        [5243] = {
+            ["narrative"] = "Leonid Barthalomew the Revered is undead himself, but he puts his condition to use for the Argent Dawn against the Scourge. Stratholme still holds the Dawn's stores of holy water, scattered in crates throughout the city, and the Scourge dare not touch it. Search the supply crates and bring Leonid five Stratholme Holy Water.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Houses of the Holy",
+            ["zone"] = "Stratholme",
+        },
+        [5251] = {
+            ["narrative"] = "To Duke Nicholas Zverenhoff, zeal without measure is dangerous, and the Scarlet Crusade has killed countless innocents in the name of the Light. In Stratholme, Archivist Galford guards the Crusade's most valued documents. Destroy him and burn the Scarlet Archive, and years of the Crusade's intelligence will go up in smoke.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Archivist",
+            ["zone"] = "Stratholme",
+        },
+        [5262] = {
+            ["chain"] = {
+                ["next"] = 5263,
+                ["prev"] = 5251,
+            },
+            ["narrative"] = "As the dust settles, you can hardly grasp what just happened: the leader of the Scarlet Crusade in Stratholme was in truth Balnazzar, a dreadlord, perhaps even a brother of Varimathras, who serves in Undercity. Without proof no one would believe you, so you take the demon's head. Bring it to Duke Nicholas Zverenhoff at Light's Hope Chapel at once.",
+            ["review"] = "checked",
+            ["spoiler"] = 2,
+            ["title"] = "The Truth Comes Crashing Down",
+            ["zone"] = "Stratholme",
+        },
+        [5263] = {
+            ["chain"] = {
+                ["prev"] = 5262,
+            },
+            ["narrative"] = "Duke Nicholas Zverenhoff has seen what you are capable of and believes you could be an excellent instrument of divine justice. Now he wants you to prove yourself his champion: Baron Rivendare rules Stratholme as Kel'Thuzad's errand boy. Destroy the baron and bring Zverenhoff his head.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Above and Beyond",
+            ["zone"] = "Stratholme",
+        },
         [5264] = {
             ["chain"] = {
                 ["next"] = 5265,
@@ -7645,6 +7777,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Restless Souls",
             ["zone"] = "the Eastern Plaguelands",
+        },
+        [5282] = {
+            ["chain"] = {
+                ["prev"] = 5281,
+            },
+            ["narrative"] = "You have found Egan outside Stratholme. He hates the Scourge, but he draws a line between its creatures and the city's innocent souls. For the ghosts of its citizens he has built a blaster: hit one with it, and when the restless soul breaks free of its ghostly shell, fire again to set it free. Free fifteen souls and return to Egan.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Restless Souls",
+            ["zone"] = "Stratholme",
         },
         [529] = {
             ["chain"] = {
@@ -7725,6 +7867,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Hand of Iruxos",
             ["zone"] = "Desolace",
+        },
+        [5382] = {
+            ["chain"] = {
+                ["next"] = 5515,
+            },
+            ["narrative"] = "Eva Sarkhoff, a ghost on Caer Darrow, blames Doctor Theolen Krastinov for thousands of deaths. The butcher must pay for what he did to the innocent. Find him in Scholomance and destroy him. Then burn the remains of Eva and her husband Lucien to ashes and return to her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Doctor Theolen Krastinov, the Butcher",
+            ["zone"] = "Scholomance",
+        },
+        [5384] = {
+            ["chain"] = {
+                ["prev"] = 5515,
+            },
+            ["narrative"] = "In Krastinov's bag, Eva Sarkhoff found a vial of the blood of innocents, used to appease Krastinov's master. Now that same blood will be his undoing. Place it in the brazier on the porch of Scholomance. Kirtonos the Herald will come to feast on your soul. Give no ground, destroy him and return to Eva.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Kirtonos the Herald",
+            ["zone"] = "Scholomance",
         },
         [5385] = {
             ["chain"] = {
@@ -7834,6 +7996,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Dying, Ras Frostwhisper",
             ["zone"] = "the Western Plaguelands",
         },
+        [5463] = {
+            ["chain"] = {
+                ["next"] = 5464,
+                ["prev"] = 5462,
+            },
+            ["narrative"] = "Leonid Barthalomew the Revered witnessed Ras Frostwhisper giving his life to the Lich King and knows the place: Menethil's Gift, unholy ground in Stratholme consecrated to the Lich King. Go there and set the Keepsake of Remembrance upon that ground so it can be attuned to the lich.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Menethil's Gift",
+            ["zone"] = "Stratholme",
+        },
         [5464] = {
             ["chain"] = {
                 ["next"] = 5465,
@@ -7855,6 +8028,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Soulbound Keepsake",
             ["zone"] = "the Western Plaguelands",
+        },
+        [5466] = {
+            ["chain"] = {
+                ["prev"] = 5465,
+            },
+            ["narrative"] = "Back on Caer Darrow, Magistrate Marduke explains how the soulbound keepsake works. Find Ras Frostwhisper in Scholomance and use the keepsake on his undead visage. If you withstand his attacks long enough, the lich becomes mortal again. Then strike him down and bring Marduke the Human Head of Ras Frostwhisper.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Lich, Ras Frostwhisper",
+            ["zone"] = "Scholomance",
         },
         [547] = {
             ["narrative"] = "High Executor Darthalia sent Deathguard Humbert to watch Dun Garok from a distance. While he was out gathering firewood, dwarven scouts stole his gear, including Humbert's Sword. With so many dwarves around, the thief is hard to find, and Deathguard Humbert dreads what the High Executor will do if she hears of it.",
@@ -7935,6 +8118,24 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Mold Rhymes With...",
             ["zone"] = "the Western Plaguelands",
         },
+        [5515] = {
+            ["chain"] = {
+                ["next"] = 5384,
+                ["prev"] = 5382,
+            },
+            ["narrative"] = "Eva's spirit has begun to heal, but there is more to do: Kirtonos the Herald, Krastinov's master, still exists. Summoning him takes the blood of innocents, and Jandice Barov is said to carry it to her master. Destroy Jandice in Scholomance, take Krastinov's Bag of Horrors from her corpse and bring the bag to Eva Sarkhoff.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Krastinov's Bag of Horrors",
+            ["zone"] = "Scholomance",
+        },
+        [5518] = {
+            ["narrative"] = "Knot Thimblejack hangs in chains in the Gordok wing of Dire Maul. He tells you the way to the ogre king leads past Captain Kromcrush. You could kill the captain, or you could fool him: Knot offers to stitch you an ogre disguise if you bring him bolts of runecloth, rugged leather, rune thread and ogre tannin. The tannin is the hard part; he thinks there may be some upstairs. Just don't expect the suit to last long.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Gordok Ogre Suit",
+            ["zone"] = "Dire Maul",
+        },
         [552] = {
             ["chain"] = {
                 ["next"] = 553,
@@ -7956,6 +8157,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Leonid Barthalomew",
             ["zone"] = "the Burning Steppes",
         },
+        [5525] = {
+            ["narrative"] = "Knot Thimblejack has no wish to end up as a Gordok meal. Only a Gordok Shackle Key, as the ogres call it, will open his shackles. Any of them might carry one, the guards most likely of all. Get Knot the key so he can be rid of his chains.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Free Knot!",
+            ["zone"] = "Dire Maul",
+        },
+        [5528] = {
+            ["narrative"] = "King Gordok has fallen, and to the ogres of Dire Maul you are now the new boss. Stomper Kreeg, who serves the Gordok their brews, wants to stay on your good side and offers you free samples of his best drinks. They are supposed to make you stronger and give you a fine buzz on top.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Gordok Taste Test",
+            ["zone"] = "Dire Maul",
+        },
+        [5529] = {
+            ["narrative"] = "The Argent Dawn has learned that the Scourge is creating a plagued dragonflight of its own. The necromancers breed the dragons in Scholomance on the isle of Caer Darrow, and Betina Bigglezink fears they could one day sweep across all of Azeroth. Kill twenty Plagued Hatchlings before they grow any larger, then return to Betina at Light's Hope Chapel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Plagued Hatchlings",
+            ["zone"] = "Scholomance",
+        },
         [553] = {
             ["chain"] = {
                 ["prev"] = 552,
@@ -7965,6 +8187,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Helcular's Revenge",
             ["zone"] = "Hillsbrad Foothills",
+        },
+        [5531] = {
+            ["chain"] = {
+                ["next"] = 4771,
+                ["prev"] = 5522,
+            },
+            ["narrative"] = "From Leonid Barthalomew the Revered you learn why the frozen eggs matter: the Scourge is experimenting with black dragon eggs to breed a plagued dragonflight of its own, and these eggs would have pushed that research far ahead. It is time to put an end to it. Take the eggs to Betina Bigglezink outside the chapel. She is a scholar and alchemist and has built a weapon against the Scourge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Betina Bigglezink",
+            ["zone"] = "Scholomance",
         },
         [5534] = {
             ["chain"] = {
@@ -8390,6 +8623,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Welcome!",
             ["zone"] = "Deathknell",
+        },
+        [5848] = {
+            ["chain"] = {
+                ["next"] = 5861,
+                ["prev"] = 5846,
+            },
+            ["narrative"] = "On Caer Darrow you have found Artist Renfray. The painting \"Of Love and Family\" hung for years in Renfray's workshop in the Order's barracks. After Tirion's trial it was hidden where no one would think to look: beneath a painting of the twin moons. That old workshop now lies within the Scarlet Bastion in Stratholme. Chip away the top layer of paint there and bring the painting to Tirion Fordring.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Of Love and Family",
+            ["zone"] = "Stratholme",
         },
         [585] = {
             ["chain"] = {
@@ -8999,6 +9243,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Husband's Last Battle",
             ["zone"] = "Felwood",
+        },
+        [6163] = {
+            ["chain"] = {
+                ["prev"] = 6135,
+            },
+            ["narrative"] = "After the hunt for Duskwing, Nathanos Blightcaller trusts you with a personal vengeance. When the Scourge overran his farm, he fell fighting and woke as one of its servants, until Sylvanas freed him. For months he hunted the beast that took his life, until it fled into Stratholme: Ramstein the Gorger. Slay him and bring Nathanos his head as a souvenir.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ramstein",
+            ["zone"] = "Stratholme",
         },
         [6164] = {
             ["narrative"] = "Augustus the Touched is ready to open his shop at last, but he cannot keep track of anything without his receipt book. He had a room at the inn in town and thinks the book must still be there. Bring it back to him, and he promises you insane prices.",
@@ -10460,6 +10714,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Preparation for Ceremony",
             ["zone"] = "Thunder Bluff",
         },
+        [7441] = {
+            ["narrative"] = "Azj'Tordin traded his immortality for freedom and escaped the fallen prince of Eldre'Thalas. As he fled, the imp Pusillin stole his book of spells and the key to the city's halls. He no longer cares about the key, but he wants the Book of Incantations back. Track down Pusillin in Dire Maul and recover it by any means necessary. Azj'Tordin waits at the Lariss Pavilion in Feralas.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Pusillin and the Elder Azj'Tordin",
+            ["zone"] = "Dire Maul",
+        },
         [745] = {
             ["narrative"] = "The Palemane gnolls hunt Mulgore without restraint and reject every attempt to talk. Baine Bloodhoof sees the harm they do to the land and wants them challenged before the threat grows any further. Kill ten Palemane Tanners, eight Palemane Skinners and five Palemane Poachers.",
             ["review"] = "checked",
@@ -10473,6 +10734,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Dwarven Digging",
             ["zone"] = "Mulgore",
+        },
+        [7461] = {
+            ["chain"] = {
+                ["next"] = 7877,
+            },
+            ["narrative"] = "In the courtyard of Dire Maul, the Shen'dralar Ancient wants an end to the madness that holds old Eldre'Thalas. Five guarded pylons power the force field around the prison of the demon Immol'thar. Destroy the guardians, slay the demon, then confront Prince Tortheldrin in the Athenaeum. Only then will the city's spirits find rest.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Madness Within",
+            ["zone"] = "Dire Maul",
         },
         [747] = {
             ["chain"] = {
@@ -10494,6 +10765,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Poison Water",
             ["zone"] = "Mulgore",
         },
+        [7481] = {
+            ["narrative"] = "At Camp Mojache, Sage Korolusk is following the trail of an elven master who fled his ruined homeland carrying ancient artifacts. The trail leads to Feralas, and he most likely sought refuge in old Eldre'Thalas, now Dire Maul. Search for him there, dead or alive, and report back with whatever you find.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Elven Legends",
+            ["zone"] = "Dire Maul",
+        },
         [7486] = {
             ["chain"] = {
                 ["prev"] = 6824,
@@ -10503,6 +10781,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Hero's Reward",
             ["zone"] = "Azshara",
+        },
+        [7489] = {
+            ["chain"] = {
+                ["prev"] = 7492,
+            },
+            ["narrative"] = "Talo explains the matter: the blood elf Lethtendris has turned from her own people and built a device that siphons the tainted magic of Dire Maul. She means to unleash that power on her enemies. Stop her and bring Talo Thornhoof her web, so that clearer-headed blood elves can study it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Lethtendris's Web",
+            ["zone"] = "Dire Maul",
         },
         [749] = {
             ["chain"] = {
@@ -10514,6 +10802,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Ravaged Caravan",
             ["zone"] = "Mulgore",
         },
+        [7492] = {
+            ["chain"] = {
+                ["next"] = 7489,
+            },
+            ["narrative"] = "Talo Thornhoof, a tauren elder in Feralas, has asked the Horde for help with a delicate and grave matter, though he gives few details. Warcaller Gorlach in Orgrimmar sends you to see him at Camp Mojache.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Camp Mojache",
+            ["zone"] = "Dire Maul",
+        },
         [750] = {
             ["chain"] = {
                 ["next"] = 780,
@@ -10524,6 +10822,24 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Hunt Continues",
             ["zone"] = "Red Cloud Mesa",
+        },
+        [7507] = {
+            ["narrative"] = "In Dire Maul you come upon a book unlike any you have seen: Foror's Compendium of Dragon Slaying. Someone has broken the Athenaeum's seal, and the text is barely legible. A work this important belongs back in the library, with Lorekeeper Lydros.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Foror's Compendium",
+            ["zone"] = "Dire Maul",
+        },
+        [7508] = {
+            ["chain"] = {
+                ["next"] = 7509,
+                ["prev"] = 7507,
+            },
+            ["narrative"] = "Lorekeeper Lydros is glad to have the compendium back and offers you a task that will take great effort: the forging of Quel'Serrar. The dull and flat elven blade must be heated in Onyxia's fiery breath and tempered in her blood, deep in Onyxia's Lair. If you accept, hand Lydros the blade.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Forging of Quel'Serrar",
+            ["zone"] = "Dire Maul",
         },
         [751] = {
             ["chain"] = {
@@ -10738,6 +11054,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "WANTED: Overseer Maltorius",
             ["zone"] = "the Searing Gorge",
+        },
+        [7703] = {
+            ["narrative"] = "As the new Gordok king, you have inherited an old duty in the eyes of Captain Kromcrush. An old story tells how a creepy elf who called himself a prince stole the Gauntlet of Gordok Might from a Gordok king. None of the kings since has won it back, for only the true king is meant to. Find Prince Tortheldrin and bring the gauntlet back to Kromcrush.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Unfinished Gordok Business",
+            ["zone"] = "Dire Maul",
         },
         [7704] = {
             ["narrative"] = "Chambermaid Pillaclencher owned a gigantic, ornate pillow, and now it is yours. Evonice Sootsmoker will surely want to get her hands on it. Take it to her and see whether she offers you something for it.",
@@ -11140,6 +11463,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The New Horde",
             ["zone"] = "Valley of Trials",
+        },
+        [7877] = {
+            ["chain"] = {
+                ["prev"] = 7461,
+            },
+            ["narrative"] = "The madness is broken, and the Shen'dralar Ancient keeps her word: beneath the stairs of the Athenaeum stands an ancient chest, the Treasure of the Shen'dralar. Return to the library and take whatever you desire from it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Treasure of the Shen'dralar",
+            ["zone"] = "Dire Maul",
         },
         [788] = {
             ["chain"] = {
@@ -12683,6 +13016,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Samophlange",
             ["zone"] = "the Barrens",
         },
+        [8945] = {
+            ["chain"] = {
+                ["next"] = 8946,
+                ["prev"] = 8930,
+            },
+            ["narrative"] = "At the gates of Stratholme you have spoken with the ghost of Anthion Harmon. He knows things that could help you, but something else is more urgent: his wife Ysida Harmon is a prisoner of Baron Rivendare's undead. Anthion was against her joining the Argent Dawn's crusade, but that no longer matters. Fight your way into Stratholme and rescue Ysida from the baron.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Dead Man's Plea",
+            ["zone"] = "Stratholme",
+        },
         [8946] = {
             ["chain"] = {
                 ["next"] = 8947,
@@ -12705,12 +13049,44 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Anthion's Strange Request",
             ["zone"] = "the Eastern Plaguelands",
         },
+        [8948] = {
+            ["chain"] = {
+                ["next"] = 8949,
+                ["prev"] = 8947,
+            },
+            ["narrative"] = "From the materials, Anthion Harmon has made a banner in the colors of Theldren's family. To provoke the gladiator beyond all resistance, it still needs an enchantment. Anthion's old acquaintance Falrin Treeshaper, found in the library of Dire Maul, knows how it is done. Take him the incomplete Banner of Provocation.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Anthion's Old Friend",
+            ["zone"] = "Dire Maul",
+        },
+        [8949] = {
+            ["chain"] = {
+                ["next"] = 8950,
+                ["prev"] = 8948,
+            },
+            ["narrative"] = "Falrin Treeshaper is surprised to hear from Anthion, whom he thought dead, and he does know the enchantment. But he does no one favors for free. He hates ogres, whether they follow King Gordok or Omokk, and wants proof: bring him 25 Ogre Warbeads, the beads the ogres of Dire Maul and Blackrock Spire wear around their necks.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Falrin's Vendetta",
+            ["zone"] = "Dire Maul",
+        },
         [895] = {
             ["narrative"] = "Gazlowe has put a bounty on Baron Longshore, who is said to lead the pirate ships. Anyone who wants the reward must bring clear proof that the wanted man has been dealt with.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "WANTED: Baron Longshore",
             ["zone"] = "the Barrens",
+        },
+        [8950] = {
+            ["chain"] = {
+                ["prev"] = 8949,
+            },
+            ["narrative"] = "The warbeads did nothing to ease Falrin's grief over his brother, killed by ogres, but he keeps his word. All he lacks for the banner's enchantment are the reagents, since hardly anyone ever asks for it. Bring him a Jeering Spectre's Essence from Dire Maul, four Dark Runes from Scholomance and eight Large Brilliant Shards.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Instigator's Enchantment",
+            ["zone"] = "Dire Maul",
         },
         [896] = {
             ["narrative"] = "Wharfmaster Dizzywig has heard of an exceptional emerald found in a Venture Company mine. He knows buyers and offers to share the profit with whoever brings him the gem.",
@@ -12729,6 +13105,39 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Left Piece of Lord Valthalak's Amulet",
             ["zone"] = "Blackrock Spire",
+        },
+        [8967] = {
+            ["chain"] = {
+                ["next"] = 8970,
+                ["prev"] = 8963,
+            },
+            ["narrative"] = "Bodley, the ghost of a former mercenary in Blackrock Mountain, wants back the left piece of Lord Valthalak's amulet. Isalien, a night elf priestess from his old company, took it to Dire Maul to unlock its secrets and died there in an ambush. Summon her spirit with the Brazier of Beckoning, defeat it, and bring Bodley the Left Piece of Lord Valthalak's Amulet along with the brazier.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Left Piece of Lord Valthalak's Amulet",
+            ["zone"] = "Dire Maul",
+        },
+        [8968] = {
+            ["chain"] = {
+                ["next"] = 8970,
+                ["prev"] = 8964,
+            },
+            ["narrative"] = "Bodley, the ghost of a former mercenary in Blackrock Mountain, wants back the left piece of Lord Valthalak's amulet. Jarien and Sothos took it when his company broke up and joined the Scarlet Crusade. Rumor has it both failed their initiation in Stratholme's Scarlet Bastion and were killed. Summon them there with the Brazier of Beckoning, defeat them, and bring Bodley the Left Piece of Lord Valthalak's Amulet along with the brazier.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Left Piece of Lord Valthalak's Amulet",
+            ["zone"] = "Stratholme",
+        },
+        [8969] = {
+            ["chain"] = {
+                ["next"] = 8970,
+                ["prev"] = 8965,
+            },
+            ["narrative"] = "Bodley, the ghost of a former mercenary in Blackrock Mountain, wants back the left piece of Lord Valthalak's amulet. Kormok, an ogre from his old company, took up necromancy and carried his piece to Scholomance. There spectral assassins killed him before the eyes of his master, Ras Frostwhisper. Summon Kormok's spirit with the Brazier of Beckoning, defeat it, and bring Bodley the Left Piece of Lord Valthalak's Amulet along with the brazier.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Left Piece of Lord Valthalak's Amulet",
+            ["zone"] = "Scholomance",
         },
         [897] = {
             ["narrative"] = "The insect-like creature known as the Harvester does not belong to the natural order of the Barrens. Its head is a piece of evidence that Jorn Skyseer in Camp Taurajo should see.",
@@ -12761,6 +13170,39 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Consumed by Hatred",
             ["zone"] = "the Barrens",
+        },
+        [8990] = {
+            ["chain"] = {
+                ["next"] = 8994,
+                ["prev"] = 8985,
+            },
+            ["narrative"] = "Bodley holds the left piece of Lord Valthalak's amulet, and his divination now reveals who carried the right one: Isalien, a night elf priestess from his old mercenary company. She went to Dire Maul to unlock the secrets of her piece and died there in an ambush. Summon her spirit with the Brazier of Beckoning, defeat it, join the two pieces and bring Bodley in Blackrock Mountain the whole amulet along with the brazier.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Right Piece of Lord Valthalak's Amulet",
+            ["zone"] = "Dire Maul",
+        },
+        [8991] = {
+            ["chain"] = {
+                ["next"] = 8994,
+                ["prev"] = 8987,
+            },
+            ["narrative"] = "Bodley holds the left piece of Lord Valthalak's amulet, and his divination now reveals who carried the right one: the siblings Jarien and Sothos from his old mercenary company. They joined the Scarlet Crusade and are said to have failed their initiation in Stratholme's Scarlet Bastion and been killed. Summon the two with the Brazier of Beckoning, defeat them, join the pieces and bring Bodley in Blackrock Mountain the whole amulet along with the brazier.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Right Piece of Lord Valthalak's Amulet",
+            ["zone"] = "Stratholme",
+        },
+        [8992] = {
+            ["chain"] = {
+                ["next"] = 8994,
+                ["prev"] = 8988,
+            },
+            ["narrative"] = "Bodley holds the left piece of Lord Valthalak's amulet, and his divination now reveals who carried the right one: Kormok, an ogre from his old mercenary company who took up necromancy. He carried his piece to Scholomance, where spectral assassins killed him. Summon his spirit with the Brazier of Beckoning, defeat it, join the two pieces and bring Bodley in Blackrock Mountain the whole amulet along with the brazier.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Right Piece of Lord Valthalak's Amulet",
+            ["zone"] = "Scholomance",
         },
         [8995] = {
             ["chain"] = {
