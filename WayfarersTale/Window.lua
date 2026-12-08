@@ -12,7 +12,7 @@ local PARCHMENT = { 0.92, 0.85, 0.69, 0.97 }    -- plain fill if the parchment t
 local EDGE = { 0.45, 0.31, 0.15 }
 local INK = { 0.25, 0.16, 0.07 }
 local FADED = { 0.47, 0.36, 0.22 }
-local HISTORY_LIMIT = 100                        -- rows in the history list
+local HISTORY_LIMIT = 300                        -- newest history entries in the journal
 local ROW_HEIGHT = 18
 local WHEEL_STEP = 3 * ROW_HEIGHT                -- scroll distance per mouse wheel notch
 local TEXT_WIDTH = WIDTH - 2 * PAD - 26          -- text column beside the scroll bar
@@ -233,7 +233,7 @@ function Window:BuildHistory(page)
     self.historyEmpty = label(page, "GameFontHighlight", FADED)
     self.historyEmpty:SetPoint("TOPLEFT", page, "TOPLEFT", 0, 0)
     self.historyEmpty:SetText(L("HISTORY_EMPTY"))
-    self.rows = {}
+    self.rows, self.headings = {}, {}
 end
 
 function Window:BuildSettings(page)
@@ -392,36 +392,107 @@ function Window:UpdateStory()
     end
 end
 
+-- The journal: the history as a chronicle of the journey, one chapter per zone. The zone visited last
+-- comes first; inside a chapter the quests follow in the order they happened, under the zone's introduction.
+local function journal(entries)
+    local result, byKey = {}, {}
+    for position = #entries, 1, -1 do
+        local entry = entries[position]
+        local record = ns.Data:Quest(entry.id)
+        local name = entry.zone or record and record.zone or L("JOURNAL_ELSEWHERE")
+        local key = ns.Data.ZoneKey(name)
+        local chapter = byKey[key]
+        if not chapter then
+            chapter = { name = name, entries = {}, done = 0, first = entry.at, last = entry.at }
+            byKey[key] = chapter
+            result[#result + 1] = chapter
+        end
+        if entry.zone then chapter.name = entry.zone end -- the client's spelling wins over the name list
+        chapter.entries[#chapter.entries + 1] = entry
+        if entry.state == "done" then chapter.done = chapter.done + 1 end
+        chapter.first = math.min(chapter.first or entry.at or 0, entry.at or 0)
+        chapter.last = math.max(chapter.last or 0, entry.at or 0)
+    end
+    table.sort(result, function(a, b) return a.last > b.last end)
+    return result
+end
+
+local function day(at)
+    return type(at) == "number" and at > 0 and date(L("JOURNAL_DATE"), at) or "?"
+end
+
+function Window:JournalRow(position)
+    local row = self.rows[position]
+    if row then return row end
+    row = CreateFrame("Button", nil, self.historyChild)
+    row:SetSize(TEXT_WIDTH, ROW_HEIGHT)
+    -- The state stands apart on the right; a title too long for the rest is cut off with "...".
+    row.state = label(row, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED)
+    row.state:SetJustifyH("RIGHT")
+    row.state:SetPoint("RIGHT", row, "RIGHT", 0, 0)
+    row.text = label(row, fontObject("QuestFont", "GameFontHighlight"), INK)
+    row.text:SetWordWrap(false)
+    row.text:SetPoint("LEFT", row, "LEFT", 8, 0)
+    row.text:SetPoint("RIGHT", row.state, "LEFT", -8, 0)
+    local wash = row:CreateTexture(nil, "HIGHLIGHT")
+    wash:SetAllPoints()
+    wash:SetColorTexture(EDGE[1], EDGE[2], EDGE[3], 0.12)
+    row:SetScript("OnClick", function() Window:ShowQuest(row.questID) end)
+    self.rows[position] = row
+    return row
+end
+
+function Window:JournalHeading(position)
+    local heading = self.headings[position]
+    if heading then return heading end
+    heading = {
+        title = label(self.historyChild, fontObject("QuestTitleFont", "GameFontNormalLarge"), INK),
+        dates = label(self.historyChild, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED),
+        intro = label(self.historyChild, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED),
+    }
+    for _, text in pairs(heading) do text:SetWidth(TEXT_WIDTH) end
+    heading.intro:SetJustifyV("TOP")
+    self.headings[position] = heading
+    return heading
+end
+
 function Window:UpdateHistory()
     local entries = ns.History:Recent(nil, HISTORY_LIMIT)
     self.historyEmpty:SetShown(#entries == 0)
-    for position, entry in ipairs(entries) do
-        local row = self.rows[position]
-        if not row then
-            row = CreateFrame("Button", nil, self.historyChild)
-            row:SetSize(WIDTH - 2 * PAD - 26, ROW_HEIGHT)
-            row:SetPoint("TOPLEFT", self.historyChild, "TOPLEFT", 0, -(position - 1) * ROW_HEIGHT)
-            -- The state stands apart on the right; a title too long for the rest is cut off with "...".
-            row.state = label(row, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED)
-            row.state:SetJustifyH("RIGHT")
-            row.state:SetPoint("RIGHT", row, "RIGHT", 0, 0)
-            row.text = label(row, fontObject("QuestFont", "GameFontHighlight"), INK)
-            row.text:SetWordWrap(false)
-            row.text:SetPoint("LEFT", row, "LEFT", 0, 0)
-            row.text:SetPoint("RIGHT", row.state, "LEFT", -8, 0)
-            local wash = row:CreateTexture(nil, "HIGHLIGHT")
-            wash:SetAllPoints()
-            wash:SetColorTexture(EDGE[1], EDGE[2], EDGE[3], 0.12)
-            row:SetScript("OnClick", function() Window:ShowQuest(row.questID) end)
-            self.rows[position] = row
-        end
-        row.questID = entry.id
-        row.text:SetText(entry.title or questTitle(entry.id))
-        row.state:SetText(L("STATE_" .. entry.state))
-        row:Show()
+    local y, rows = 0, 0
+    local function place(region, height, gap)
+        region:ClearAllPoints()
+        region:SetPoint("TOPLEFT", self.historyChild, "TOPLEFT", 0, -y)
+        region:Show()
+        y = y + height + gap
     end
-    for position = #entries + 1, #self.rows do self.rows[position]:Hide() end
-    self.historyChild:SetHeight(math.max(1, #entries * ROW_HEIGHT))
+    local zones = journal(entries)
+    for position, chapter in ipairs(zones) do
+        local heading = self:JournalHeading(position)
+        if position > 1 then y = y + 12 end
+        heading.title:SetText(chapter.name)
+        place(heading.title, heading.title:GetStringHeight(), 2)
+        local first, last = day(chapter.first), day(chapter.last)
+        heading.dates:SetText((first == last and first or first .. " – " .. last) .. " · "
+            .. L("JOURNAL_COUNT"):format(chapter.done, #chapter.entries))
+        place(heading.dates, heading.dates:GetStringHeight(), 6)
+        local intro = ns.Data:GetZoneIntro(chapter.name)
+        heading.intro:SetText(intro or "")
+        if intro then place(heading.intro, heading.intro:GetStringHeight(), 6) else heading.intro:Hide() end
+        for _, entry in ipairs(chapter.entries) do
+            rows = rows + 1
+            local row = self:JournalRow(rows)
+            row.questID = entry.id
+            row.text:SetText(entry.title or questTitle(entry.id))
+            row.state:SetText(L("STATE_" .. entry.state))
+            place(row, ROW_HEIGHT, 0)
+        end
+    end
+    for position = rows + 1, #self.rows do self.rows[position]:Hide() end
+    for position = #zones + 1, #self.headings do
+        for _, text in pairs(self.headings[position]) do text:Hide() end
+    end
+    self.historyChild:SetHeight(math.max(1, y))
 end
 
 function Window:Update()

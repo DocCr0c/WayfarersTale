@@ -104,18 +104,57 @@ describe("reading window", function()
         assert.is_true(Window.pages.history:IsShown())
         assert.is_false(Window.pages.story:IsShown())
         assert.is_false(Window.historyEmpty:IsShown())
-        assert.same({ "Skorpide", "angenommen" }, { Window.rows[1].text:GetText(), Window.rows[1].state:GetText() })
-        assert.same({ "Eberjagd", "abgegeben" }, { Window.rows[2].text:GetText(), Window.rows[2].state:GetText() })
-        Window.rows[2]:Click()
+        assert.same({ "Eberjagd", "abgegeben" }, { Window.rows[1].text:GetText(), Window.rows[1].state:GetText() })
+        assert.same({ "Skorpide", "angenommen" }, { Window.rows[2].text:GetText(), Window.rows[2].state:GetText() })
+        Window.rows[1]:Click()
         assert.is_true(Window.pages.story:IsShown())
         assert.equals("Eberjagd", Window.heading:GetText())
         assert.equals("Eber jagen im Tal.", Window.body:GetText())
         Window.tabs.story:Click()
         assert.equals("Skorpide", Window.heading:GetText())
         Window.tabs.history:Click()
-        Window.rows[2]:Click()
+        Window.rows[1]:Click()
         world.accept(4, "Neu")
         assert.equals("Neu", Window.heading:GetText())
+    end)
+
+    it("reads the history as a journal with one chapter per zone, the latest zone first", function()
+        local world, Window = window({ packs = { WayfarersTale_Data_deDE = function(api)
+            api.RegisterDataPack("deDE", { quests = {
+                [1] = { narrative = "Eins.", zone = "Tal der Prüfungen" },
+                [5] = { narrative = "Fünf.", zone = "the Barrens" },
+            }, zones = { ["the Barrens"] = "Weites Land." } })
+        end } })
+        world.zone = "Durotar"
+        world.accept(1, "Eberjagd")
+        world.turnIn(1)
+        world.accept(2, "Skorpide")
+        world.zone = "The Barrens"
+        world.accept(3, "Kodos")
+        world.zone = "Durotar"
+        world.accept(4, "Zurück")
+        world.ns.History:Record(5, "done", { title = "Ohne Ort" }) -- accepted before the addon knew the zone
+        world.slash("tagebuch")
+        local headings = Window.headings
+        assert.equals("The Barrens", headings[1].title:GetText()) -- client spelling, merged with "the Barrens"
+        assert.equals("Durotar", headings[2].title:GetText())
+        assert.matches("1 von 2 abgegeben", headings[1].dates:GetText())
+        assert.matches("%d%d%.%d%d%.", headings[1].dates:GetText())
+        assert.equals("Weites Land.", headings[1].intro:GetText())
+        assert.is_true(headings[1].intro:IsShown())
+        assert.is_false(headings[2].intro:IsShown())
+        local titles = {}
+        for position = 1, 5 do titles[position] = Window.rows[position].text:GetText() end
+        assert.same({ "Kodos", "Ohne Ort", "Eberjagd", "Skorpide", "Zurück" }, titles)
+        assert.matches("%d+ von 3 abgegeben", headings[2].dates:GetText())
+    end)
+
+    it("names a chapter \"Unterwegs\" when nobody knows the zone", function()
+        local world, Window = window()
+        world.ns.History:Record(9, "done", { title = "Irgendwo" })
+        world.slash("journal")
+        assert.equals("Unterwegs", Window.headings[1].title:GetText())
+        assert.equals("Irgendwo", Window.rows[1].text:GetText())
     end)
 
     it("shows an empty history and hides rows that are gone", function()

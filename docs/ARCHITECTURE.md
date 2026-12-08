@@ -11,9 +11,9 @@ Core (always loaded, small)
 ├─ Data interface: GetNarrative, GetTeaser, GetChain, GetEntity
 ├─ Per-character history
 ├─ Adapter registry (optional integrations, drop out silently)
-├─ Reading window: story of the focus quest beside the quest log, history, settings
+├─ Reading window: story of the focus quest beside the quest log, journal, settings
 ├─ Zone introductions: a note on first entering a zone
-└─ /wt, /wt verlauf, /wt gebiet, /wt optionen, /wt status, /wt selftest
+└─ /wt, /wt tagebuch, /wt gebiet, /wt optionen, /wt status, /wt selftest
 
 Adapters (WayfarersTale/Adapters/): RestedXP, Questie, Polestar
 Language packs: WayfarersTale_Data_deDE, _enUS (load on demand)
@@ -80,7 +80,7 @@ Language order: client language, then German, then English (`enGB` → `enUS`). 
 ## Reading window
 
 `WayfarersTale/Window.lua`, built on first use (`Window:Ensure`). Three tabs: story (focus quest, or a quest
-picked in the history until the focus changes), history (newest 100 entries) and settings. It opens beside the quest
+picked in the history until the focus changes), journal (the newest 300 history entries, see below) and settings. It opens beside the quest
 log while that is shown (anchored to its outermost frame, the world map on retail-style clients) and closes with it;
 opened with `/wt` it stands on its own, can be dragged, and keeps its position.
 
@@ -104,6 +104,14 @@ with `Data:GetZoneIntro` and shows the first one this character has not seen in 
 the screen (look shared with the reading window via `Window.Ink`). One note at a time; not during combat or a
 flight (asked again on `PLAYER_REGEN_ENABLED` and `TAXI_ENDED`); hidden when combat starts; closes after 45 s
 unless the mouse is over it. Seen zones: `WayfarersTaleCharDB.zones[name] = time`; switch: `settings.zoneIntro`.
+
+## Journal
+
+The history tab reads as a journal (`Window:UpdateHistory`): one chapter per zone, the zone with the latest entry
+first. A chapter is the zone the player stood in when accepting (`entry.zone`), else the quest's zone from the pack,
+else "On the road"; names are compared like zone introductions (`Data.ZoneKey`), and the client's spelling wins.
+Each chapter shows its first and last date, "n of m turned in", the zone introduction if there is one, then its
+quests in the order they happened (click: story).
 
 ## History
 

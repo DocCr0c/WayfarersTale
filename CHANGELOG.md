@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Journal: the History tab is now a journal of your journey, one chapter per zone (latest zone first) with its
+  dates, how many quests you turned in there and the zone introduction, then the quests in the order they
+  happened. `/wt tagebuch` / `/wt journal` open it (`/wt verlauf` and `/wt history` still work). Not tested in game.
 - Zone introductions: on first entering a zone of the Horde route (27 zones, German and English), a parchment note
   says in a few lines what the zone is about; once per character, never during combat or a flight, closes by
   itself. `/wt zone` shows it again; it can be switched off in the settings. Not tested in game.

@@ -188,6 +188,7 @@ function M.new(options)
     env.GetSubZoneText = function() return world.subzone or "" end
     env.InCombatLockdown = function() return world.inCombat == true end
     env.UnitOnTaxi = function() return world.onTaxi == true end
+    env.date = function(format, at) return os.date("!" .. format, at) end
     env.time = function() world.now = world.now + 1; return world.now end
     env.strtrim = function(text) return (text:gsub("^%s+", ""):gsub("%s+$", "")) end
     env.SlashCmdList = {}
