@@ -86,4 +86,43 @@ function M.polestar(world, options)
     return polestar
 end
 
+-- Spoken: its Public API version 1 (docs/spoken/API.md): quest stories and the queue events.
+-- voiced = { [questID] = true } for the quests a voice pack covers.
+function M.spoken(world, voiced, options)
+    options = options or {}
+    world.loaded.Spoken = true
+    local callbacks, calls = {}, {}
+    local spoken = { API_VERSION = options.version or 1 }
+    function spoken:IsCompatible(required) return type(required) == "number" and required <= self.API_VERSION end
+    function spoken.RegisterCallback(_, event, fn)
+        callbacks[event] = callbacks[event] or {}
+        table.insert(callbacks[event], fn)
+        return fn
+    end
+    local function changed()
+        for _, fn in ipairs(callbacks.AUDIO_CHANGED or {}) do fn() end
+        world.flush()
+    end
+    function spoken.HasStory(_, kind, id) return kind == "quest" and voiced[id] == true end
+    function spoken.IsPlayingStory(_, kind, id) return kind == "quest" and world.spokenPlaying == id end
+    function spoken.PlayStory(_, kind, id)
+        calls[#calls + 1] = { "play", kind, id }
+        if not voiced[id] then return false end
+        world.spokenPlaying = id
+        changed()
+        return true
+    end
+    function spoken.StopStory(_, kind, id)
+        calls[#calls + 1] = { "stop", kind, id }
+        if world.spokenPlaying ~= id then return false end
+        world.spokenPlaying = nil
+        changed()
+        return true
+    end
+    world.env.Spoken = spoken
+    world.spokenCalls = calls
+    world.spokenChanged = changed
+    return spoken
+end
+
 return M

@@ -308,6 +308,7 @@ function Window:Build()
     self:BuildStory(self.pages.story)
     self:BuildHistory(self.pages.history)
     self:BuildSettings(self.pages.settings)
+    self:BuildVoice(self.pages.story)
 end
 
 -- Builds the window once. Returns false and the reason if the client lacks something.
@@ -420,6 +421,7 @@ function Window:Update()
     self.attachCheck:SetChecked(self.settings.attach)
     self.sizeButton:SetText(L("OPT_SIZE"):format(L("SIZE_" .. self.settings.size)))
     if self.tab == "story" then self:UpdateStory() elseif self.tab == "history" then self:UpdateHistory() end
+    self:UpdateVoice()
 end
 
 -- Beside the quest log while it is open and the setting allows it; else where the player left it.
@@ -492,4 +494,26 @@ function Window:QuestLogHidden()
         self.attached = false
         self:Hide()
     end
+end
+
+-- Optional, with Spoken: a button below the story that plays the quest's own text as Spoken voices it.
+-- Shown only while Spoken has a recording for the quest; the story scrolls in the space above it.
+function Window:BuildVoice(page)
+    self.storyScroll = self.storyChild:GetParent()
+    self.voiceButton = inkButton(page, "", WIDTH - 2 * PAD, function()
+        ns.Voice:Toggle(Window.pinned or ns.Focus.questID)
+    end)
+    outline(self.voiceButton)
+    self.voiceButton:SetPoint("BOTTOMLEFT", page, "BOTTOMLEFT", 0, 0)
+    self.voiceButton:Hide()
+    ns.RegisterCallback(self, ns.Events.VOICE_CHANGED, "UpdateVoice")
+end
+
+function Window:UpdateVoice()
+    if not (self.frame and self.frame:IsShown() and self.tab == "story") then return end
+    local questID = self.pinned or ns.Focus.questID
+    local shown = ns.Voice:Has(questID)
+    self.voiceButton:SetShown(shown)
+    if shown then self.voiceButton:SetText(L(ns.Voice:IsPlaying(questID) and "VOICE_STOP" or "VOICE_PLAY")) end
+    self.storyScroll:SetPoint("BOTTOMRIGHT", self.pages.story, "BOTTOMRIGHT", -24, shown and 30 or 0)
 end

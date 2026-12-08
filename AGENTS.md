@@ -25,7 +25,7 @@ WayfarersTale/Data.lua           story data packs per language, loaded on demand
 WayfarersTale/History.lua        per-character history
 WayfarersTale/Focus.lua          focus resolver and source priorities
 WayfarersTale/Adapters.lua       adapter registry for optional integrations
-WayfarersTale/Adapters/          one file per integration (RestedXP, Questie, Polestar)
+WayfarersTale/Adapters/          one file per integration (RestedXP, Questie, Polestar, Spoken)
 WayfarersTale/Window.lua         reading window: story, history, settings
 WayfarersTale/SelfTest.lua       /wt selftest
 WayfarersTale/Core.lua           start-up, game events, /wt
@@ -38,8 +38,9 @@ spec/                            busted specs; spec/helpers/addons.lua imitates 
 
 ## Rules
 
-- The addon must work fully without RestedXP, Questie and Polestar.
-- Everything foreign goes through an adapter; adapters register a focus source and may fire bus events.
+- The addon must work fully without RestedXP, Questie, Polestar and Spoken.
+- Everything foreign goes through an adapter; adapters register a focus source (Spoken: plays voiced quest text
+  instead) and may fire bus events.
   A failing adapter must never break the core (wrap foreign calls in `ns.Call`).
 - Only `WayfarersTale` and the saved variable `WayfarersTaleCharDB` are globals.
 - Never copy RestedXP code or data (CC BY-NC-SA). Questie data only at build time, origin noted.
