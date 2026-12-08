@@ -43,13 +43,61 @@ local function fakeQuestieDB()
     write(l .. "traces/lookupQuests/deDE.lua", l10n("deDE", "questLookup", '[788] = {"Scharfe Zähne", {"x"}},'))
     write(l .. "lookupNpcs/deDE.lua", l10n("deDE", "npcNameLookup",
         '[3143] = {"Gornek",nil},\n[3098] = {"Scheckiger Eber",nil},'))
+    -- Forever's own content comes from correction providers, not from the raw tables.
+    write(root .. "/src/meta/questMeta.lua", "local meta = {\n  keys = {\n    ['name'] = 1,\n    ['startedBy'] = 2,\n"
+        .. "    ['finishedBy'] = 3,\n    ['zoneOrSort'] = 17,\n    ['nextQuestInChain'] = 22,\n  },\n}\n")
+    write(root .. "/src/meta/npcMeta.lua", "local meta = {\n  keys = {\n    ['name'] = 1,\n  },\n}\n")
+    write(root .. "/src/corrections/enum/zones.lua",
+        "local _, LibQuestieDB = ...\nLibQuestieDB.Enum.zoneIDs = { RIVERGLADES = 16591 }\n")
+    local fixes = root .. "/src/corrections/Forever/"
+    write(fixes .. "generated/foreverBaseQuest.lua", [[
+local Base = QuestieLoader:CreateModule("ForeverBaseQuest")
+local QuestieDB = QuestieLoader:ImportModule("QuestieDB")
+local ZoneDB = QuestieLoader:ImportModule("ZoneDB")
+function Base:Load()
+    local questKeys, zoneIDs = QuestieDB.questKeys, ZoneDB.zoneIDs
+    return {
+        [90001] = { [questKeys.name] = "New Quest", [questKeys.startedBy] = {{900}},
+            [questKeys.zoneOrSort] = zoneIDs.RIVERGLADES, [questKeys.nextQuestInChain] = 90002 },
+        [788] = { [questKeys.name] = "Changed", [questKeys.zoneOrSort] = 12 },
+    }
+end
+]])
+    write(fixes .. "foreverQuestFixes.lua", [[
+local Fixes = QuestieLoader:CreateModule("ForeverQuestFixes")
+local QuestieDB = QuestieLoader:ImportModule("QuestieDB")
+function Fixes:Load()
+    local questKeys = QuestieDB.questKeys
+    return { [90001] = { [questKeys.startedBy_add] = {{901}}, [questKeys.finishedBy] = {{901}} } }
+end
+]])
+    write(fixes .. "foreverNPCFixes.lua", [[
+local Fixes = QuestieLoader:CreateModule("ForeverNPCFixes")
+local QuestieDB = QuestieLoader:ImportModule("QuestieDB")
+function Fixes:Load()
+    return { [900] = { [QuestieDB.npcKeys.name] = "New Giver" }, [3143] = { [QuestieDB.npcKeys.name] = "Renamed" } }
+end
+]])
     return root
 end
 
 describe("QuestieDB import", function()
     local data
     setup(function()
-        data = Import.Collect(fakeQuestieDB(), { { key = "valley-of-trials", zone = 363 } })
+        data = Import.Collect(fakeQuestieDB(), { { key = "valley-of-trials", zone = 363 },
+            { key = "riverglades", zone = 16591 } })
+    end)
+
+    it("adds Forever's new quests from the correction providers", function()
+        assert.same({ area = "riverglades", givers = { 900, 901 }, enders = { 901 }, next = 90002,
+            npcs = {}, items = {}, objects = {} }, data.quests[90001])
+        assert.equals("New Quest", data.names.enUS["quest:90001"])
+        assert.equals("New Giver", data.names.enUS["npc:900"])
+    end)
+
+    it("keeps the raw facts of quests and names the raw tables already have", function()
+        assert.equals("valley-of-trials", data.quests[788].area)
+        assert.equals("Gornek", data.names.enUS["npc:3143"])
     end)
 
     it("takes only quests of the configured areas", function()
