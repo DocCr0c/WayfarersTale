@@ -57,6 +57,11 @@ local function lookup(root, dir, field, locale)
     return result
 end
 
+-- QuestieDB writes 0 for "no quest" in some Forever rows.
+local function nonzero(id)
+    if id ~= 0 then return id end
+end
+
 local function first(list)
     return type(list) == "table" and list[1] or nil
 end
@@ -273,8 +278,8 @@ function Import.Collect(root, areas)
                 area = area,
                 givers = sortedUnique(ids(started[1], {})),
                 enders = sortedUnique(ids(finished[1], {})),
-                prev = first(row[Q.preQuestSingle]),
-                next = row[Q.nextQuestInChain],
+                prev = nonzero(first(row[Q.preQuestSingle])),
+                next = nonzero(row[Q.nextQuestInChain]),
             }
             local mobs, loot, things = {}, {}, {}
             for _, objective in ipairs(objectives[1] or {}) do mobs[#mobs + 1] = objective[1] end

@@ -59,6 +59,8 @@ function Base:Load()
     return {
         [90001] = { [questKeys.name] = "New Quest", [questKeys.startedBy] = {{900}},
             [questKeys.zoneOrSort] = zoneIDs.RIVERGLADES, [questKeys.nextQuestInChain] = 90002 },
+        [90003] = { [questKeys.name] = "No Follow-up", [questKeys.zoneOrSort] = zoneIDs.RIVERGLADES,
+            [questKeys.nextQuestInChain] = 0 },
         [788] = { [questKeys.name] = "Changed", [questKeys.zoneOrSort] = 12 },
     }
 end
@@ -93,6 +95,7 @@ describe("QuestieDB import", function()
             npcs = {}, items = {}, objects = {} }, data.quests[90001])
         assert.equals("New Quest", data.names.enUS["quest:90001"])
         assert.equals("New Giver", data.names.enUS["npc:900"])
+        assert.is_nil(data.quests[90003].next) -- QuestieDB's 0 means "none"
     end)
 
     it("keeps the raw facts of quests and names the raw tables already have", function()
