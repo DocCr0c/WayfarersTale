@@ -84,6 +84,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:20803"] = "Schlachtordnungen der Twilight",
         ["item:20951"] = "Narains Wahrsagebrille",
         ["item:21027"] = "Lakmaerans Kadaver",
+        ["item:211269"] = "Einfache Zeichnung",
+        ["item:211293"] = "Blutrote Trophäenfeder",
         ["item:21147"] = "Verderbnisfragment des Alptraums",
         ["item:21175"] = "Das Szepter der Sandstürme",
         ["item:213526"] = "Hybride Keule",
@@ -123,11 +125,15 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:255875"] = "Nekromantisches Gewand",
         ["item:257941"] = "Windsongkriecherfleisch",
         ["item:257942"] = "Vulgaras Kopf",
+        ["item:258530"] = "Glücksköder",
+        ["item:258774"] = "Gimashis Erkenntnisse",
         ["item:259226"] = "Spektraleisenerz",
         ["item:259893"] = "Leichenfresserpanzer",
         ["item:262802"] = "Mondschleiermoos",
         ["item:262818"] = "Bärenbeeren",
         ["item:263418"] = "Schattensang-Familiensiegel",
+        ["item:264360"] = "Dimetrodonfleisch",
+        ["item:264361"] = "Pterrordaxfleisch",
         ["item:265105"] = "Damentränenmoos",
         ["item:267073"] = "Twilightfingerknochen",
         ["item:268346"] = "Pulverfässchen der östlichen See",
@@ -152,15 +158,22 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:274979"] = "Silphium des Hyjal",
         ["item:275996"] = "Die Gründung von Dalaran",
         ["item:276893"] = "Ritualtotem des Schwarzschlunds",
+        ["item:277129"] = "Fragment der Feuerlande",
         ["item:277140"] = "An'shes Strahlen",
         ["item:278097"] = "Kuromas Kopf",
         ["item:278098"] = "Kamuros Kopf",
         ["item:278191"] = "Wüstenschutt",
         ["item:278201"] = "Mirkkrautsamenkapseln",
+        ["item:278515"] = "Mus'hales gestohlene Vorräte",
+        ["item:278744"] = "Illusionsspiegel",
+        ["item:279913"] = "Ti'iks Kopf",
         ["item:280092"] = "Drachenwinde",
         ["item:280375"] = "Worgenstückchen",
+        ["item:280417"] = "Beschädigter blauer Kristall",
+        ["item:280459"] = "Kristalldurchdrungene Schuppe",
         ["item:281048"] = "Mechanoroderschlüssel",
         ["item:281300"] = "Blasenkraut",
+        ["item:282712"] = "Buchband der Bindung",
         ["item:2842"] = "Silberbarren",
         ["item:284844"] = "Dragonmaw-Bericht",
         ["item:3388"] = "Starker Trollbluttrank",
@@ -222,6 +235,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:769"] = "Brocken Eberfleisch",
         ["item:8026"] = "Familienschatz der Garretts",
         ["item:8150"] = "Tiefsteinsalz",
+        ["item:8244"] = "Fehlerlose Draenethystsphäre",
         ["item:8463"] = "Kriegshäuptlingsbefehle",
         ["item:8523"] = "Feldtestset",
         ["item:8548"] = "Wünschel-mato-Rute",
@@ -284,6 +298,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10811"] = "Archivar Galford",
         ["npc:10837"] = "Hochexekutor Derrington",
         ["npc:10839"] = "Argentumoffizier Garush",
+        ["npc:10840"] = "Argentumoffizier Pureheart",
         ["npc:10879"] = "Künder Balthazad",
         ["npc:10880"] = "Kriegsrufer Gorlach",
         ["npc:10881"] = "Kliffläufer Windstrider",
@@ -340,6 +355,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11625"] = "Cork Gizelton",
         ["npc:11626"] = "Rigger Gizelton",
         ["npc:11629"] = "Jessica Redpath",
+        ["npc:11701"] = "Mor'vek",
+        ["npc:11706"] = "Adon",
         ["npc:11718"] = "Sarna Braunhorn",
         ["npc:11751"] = "Rilan Howard",
         ["npc:11752"] = "Blaise Montgomery",
@@ -502,6 +519,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:16212"] = "Einsatzkommandant Metz",
         ["npc:16226"] = "Wache Didier",
         ["npc:16254"] = "Feldmarschall Chambers",
+        ["npc:16284"] = "Argentumsanitäter",
         ["npc:16399"] = "Verräter der Blutsegelbukaniere",
         ["npc:1652"] = "Todeswache Burgess",
         ["npc:1661"] = "Novize Elreth",
@@ -532,6 +550,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:215643"] = "Tokal",
         ["npc:215655"] = "Illari Dämmerfeder",
         ["npc:217300"] = "Skonk",
+        ["npc:217412"] = "Amaryllis Weber",
         ["npc:218229"] = "Kapitänin Aransas",
         ["npc:218230"] = "Wendel Mathers",
         ["npc:220984"] = "Fizbuz Mithril",
@@ -670,6 +689,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:254656"] = "Magister Kirandis",
         ["npc:254674"] = "Waldemar",
         ["npc:254717"] = "Vindael",
+        ["npc:254770"] = "Pelluk",
+        ["npc:254775"] = "Karana",
         ["npc:2548"] = "Käpt'n Kielhol",
         ["npc:254915"] = "Thisalee Crow",
         ["npc:2550"] = "Kapitän Stillwasser",
@@ -679,6 +700,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:255305"] = "Veteran des Dritten Krieges",
         ["npc:255486"] = "Historiker Biraxas",
         ["npc:255534"] = "\"Übelwind\" Bennic",
+        ["npc:255679"] = "Corswyn Aseril",
         ["npc:255683"] = "Shalla'kal",
         ["npc:255685"] = "Solstice",
         ["npc:255693"] = "Kala'th",
@@ -750,6 +772,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2610"] = "Shakes O'Breen",
         ["npc:261366"] = "Walton",
         ["npc:261367"] = "Terry Longdrink",
+        ["npc:2614"] = "Argentumsanitäter",
         ["npc:262399"] = "Gelinda Coppergleam",
         ["npc:263113"] = "Myriaal Mistwake",
         ["npc:263190"] = "Tan'jani",
@@ -811,12 +834,14 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:269127"] = "Abbild der Erzmagierin Modera",
         ["npc:269152"] = "Tylana Clawhoof",
         ["npc:269166"] = "Gemmil",
+        ["npc:269647"] = "Mus'hale",
         ["npc:270038"] = "Calder Gray",
         ["npc:2703"] = "Zengu",
         ["npc:270438"] = "Todespirscher Masoj",
         ["npc:2706"] = "Tor'gan",
         ["npc:270723"] = "Drazzit Dripvalve",
         ["npc:270727"] = "Gizzix Grimegurgle",
+        ["npc:270780"] = "Qujo",
         ["npc:271613"] = "Unfertige Monstrosität",
         ["npc:272203"] = "Perith Stormhoof",
         ["npc:272526"] = "Glix Xizzix",
@@ -1192,6 +1217,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["object:177787"] = "Rackmores Logbuch",
         ["object:180633"] = "Kristallträne",
         ["object:180717"] = "Der Skarabäusgong",
+        ["object:441061"] = "Verwitterte Gravur",
         ["object:506307"] = "Kessel der Legashi",
         ["object:577959"] = "Pylon der Shen'dralar",
         ["object:613848"] = "Kampfvorrat",
@@ -12990,6 +13016,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Das wird schwierig",
             ["zone"] = "Ödland",
         },
+        [7790] = {
+            ["chain"] = {
+                ["next"] = 8152,
+            },
+            ["narrative"] = "Am Ufer des Thondroril in den Östlichen Pestländern liegt eine tote Himmelsgeborene, und unweit davon ein weiterer Elf, als hätten sich die beiden gegenseitig umgebracht. Taschen und Ausrüstung liegen verstreut zwischen den Steinen, von der Strömung durchnässt. Was hat Himmelsgeborene so weit von ihrer Heimat in die Pestländer geführt? Folge dem Fluss hinauf zu seiner Quelle und such nach Spuren, die diesen Kampf erklären.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zwei tote Elfen am Ufer eines Flusses.",
+            ["title"] = "Flussende",
+            ["zone"] = "Östliche Pestländer",
+        },
         [780] = {
             ["chain"] = {
                 ["prev"] = 750,
@@ -13265,6 +13302,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine erste Kampfprobe ganz in der Nähe.",
             ["title"] = "Scharfe Zähne",
             ["zone"] = "Tal der Prüfungen",
+        },
+        [78823] = {
+            ["chain"] = {
+                ["next"] = 78830,
+            },
+            ["narrative"] = "Im Ödland fällt dir eine Einfache Zeichnung in die Hände: die grobe Skizze eines riesigen Raubvogels, gezeichnet von einer Hand, die vor Furcht und Ehrfurcht gezittert haben muss. Was immer dieses Tier ist, es hat den Zeichner tief beeindruckt. Ein Großwildjäger könnte es erkennen. Hemet Nesingwary im Schlingendorntal kennt sich mit gefährlichen Bestien aus wie kein Zweiter. Zeig ihm die Zeichnung und hör, was er dazu sagt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Zeichnung eines Vogels, der Furcht einflößt.",
+            ["title"] = "Schrecken des Wüstenhimmels",
+            ["zone"] = "Ödland",
+        },
+        [78830] = {
+            ["chain"] = {
+                ["prev"] = 78823,
+            },
+            ["narrative"] = "Hemet Nesingwary erkennt den Vogel sofort: Gharrik, das gefürchtetste Raubtier am Himmel über dem Ödland. Hemet kennt die Geschichten und will eine Trophäe. Kleine Beutetiere sind in der Wüste rar, also leiht er dir einen Käfig, mit dem du lebende Köder fangen kannst, um den großen Vogel anzulocken. Jag Gharrik und bring Hemet eine Blutrote Trophäenfeder in den Schlingendorntal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Feder vom gefürchtetsten Vogel des Ödlands.",
+            ["title"] = "Schrecken des Wüstenhimmels",
+            ["zone"] = "Ödland",
         },
         [789] = {
             ["chain"] = {
@@ -13561,6 +13620,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Zerbrecht ein paar Eier",
             ["zone"] = "Durotar",
         },
+        [8152] = {
+            ["chain"] = {
+                ["next"] = 97986,
+                ["prev"] = 7790,
+            },
+            ["narrative"] = "Unterhalb der Wasserfälle tost das Wasser so heftig, dass jeder Schritt auf den glatten Steinen ein Wagnis ist. In der Strömung treiben elfische Insignien und Ausrüstung. Du fischst einen Fetzen dunklen Stoffs und den abgebrochenen Griff einer elfischen Klinge heraus. Die Argentumdämmerung wacht über dieses Land; vielleicht weiß jemand an der Kapelle des hoffnungsvollen Lichts, was Elfen hier in der Gegend zu suchen hatten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Durchnässte Spuren, die nach Antworten verlangen.",
+            ["title"] = "Eilige Flucht",
+            ["zone"] = "Östliche Pestländer",
+        },
         [816] = {
             ["narrative"] = "Kron, der Sohn von Misha Tor'kren, wollte Krokilisken jagen und ist nicht zurückgekehrt. Seine Mutter fürchtet, dass sein Stolz ihn zu weit getrieben hat. Sie bittet dich, nach ihm zu suchen oder ihr wenigstens Gewissheit über sein Schicksal zu bringen.",
             ["review"] = "checked",
@@ -13626,6 +13697,39 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Chens leeres Fässchen",
             ["zone"] = "Brachland",
         },
+        [81900] = {
+            ["chain"] = {
+                ["next"] = 81917,
+            },
+            ["narrative"] = "Die Verwitterte Gravur zeigt eine Bestie wie keine andere: zwei Köpfe, Teufelsfeuer im Atem, aus dem Dunklen Portal hervorbrechend. Du hast den Verdacht, dass der Twilight-Hammer sich die Macht dieses Wesens zunutze machen will. Wenn es die Bestie wirklich gibt, findest du Antworten in den Verwüsteten Landen, wo das Portal steht. Such dort jemanden, der sich mit den Tieren des Landes auskennt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine alte Gravur zeigt eine zweiköpfige Bestie.",
+            ["title"] = "Die brennende Bestie",
+            ["zone"] = "Ödland",
+        },
+        [81917] = {
+            ["chain"] = {
+                ["prev"] = 81900,
+            },
+            ["narrative"] = "Blutmagierin Lynnore kennt die Bestie, die du beschreibst: Calefactus. Wenn der Twilight-Hammer sie versklaven will, dann lässt sie sich auch bändigen. Die Kultisten im Südosten vollziehen finstere Rituale mit Teufelswesen, und was sie dafür benutzen, könnte der Schlüssel sein, um Calefactus zu schwächen. Nimm ihnen fünf höllische Kettenverbunde ab und bring sie zu Lynnore.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ketten für eine Bestie aus Teufelsfeuer.",
+            ["title"] = "Bindende Ketten",
+            ["zone"] = "Verwüstete Lande",
+        },
+        [81919] = {
+            ["chain"] = {
+                ["prev"] = 81917,
+            },
+            ["narrative"] = "Aus den höllischen Kettenverbunden hat Blutmagierin Lynnore ein Lasso gefertigt, mit dem sich Dämonen binden lassen. Nun ist es Zeit, es einzusetzen. Spür Calefactus den Entfesselten in den Verwüsteten Landen auf, zwing den Kernhund nieder und bring Lynnore eine Probe seines teuflischen Lebensbluts für ihre Studien. Beeil dich, denn der Twilight-Hammer jagt dieselbe Bestie.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Lasso für einen Kernhund aus Teufelsfeuer.",
+            ["title"] = "Unter Kontrolle",
+            ["zone"] = "Verwüstete Lande",
+        },
         [82] = {
             ["chain"] = {
                 ["prev"] = 992,
@@ -13644,6 +13748,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Zandalar will fünf Köpfe an einer Schnur.",
             ["title"] = "Die Schädelsammlung",
             ["zone"] = "Zul'Gurub",
+        },
+        [82062] = {
+            ["narrative"] = "Ein zerlumpter Reisender hat dich eine Weile beobachtet, um sicherzugehen, dass man dir trauen kann. Nun bittet er um ein Gespräch, doch für wen er arbeitet, bleibt unklar. Es gibt Gerüchte über eine verborgene Macht, die Horde und Allianz gleichermaßen lenkt, und über einige wenige, die im Stillen Wissen sammeln, um sich ihr entgegenzustellen. Such den Reisenden auf und hör dir an, was er zu sagen hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Fremder mit gezielten Fragen.",
+            ["title"] = "Mehr denn je",
+            ["zone"] = "Blackrocktiefen",
         },
         [821] = {
             ["chain"] = {
@@ -15273,6 +15385,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Schatz des Zeitlosen",
             ["zone"] = "Silithus",
         },
+        [87451] = {
+            ["narrative"] = "Der Oger, den du erschlagen hast, trug ein kleines Schnitzwerk bei sich: eine Orcfamilie, sorgfältig aus Stein gemeißelt. Es muss den Orcs gehört haben, die in Rockard lebten, bevor die Oger alles überrannten. Für die Überlebenden in Stonard ist ein solches Andenken mehr wert als sein Gewicht in Stein. Bring das gemeißelte Steinschmuckstück zu Zentralen-Kommandant Ruag in Stonard in den Sümpfen des Elends.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein steinernes Andenken an eine verlorene Heimat.",
+            ["title"] = "Erinnerungen an Rockard",
+            ["zone"] = "Verwüstete Lande",
+        },
+        [87492] = {
+            ["narrative"] = "Beim Sammeln sind Torwa Pathfinder Kristallgewächse im Un'Goro Krater aufgefallen, die nicht zum Boden des Kraters passen. Für einen Jäger, der im Leben hier einen Ausdruck der Erdenmutter sieht, ist alles Fremde ein Grund zur Sorge. In der Nähe hat er einen beschädigten Kristall gesehen, und bevor er Vermutungen anstellt, will er eine Probe untersuchen. Hol den Beschädigter blauer Kristall und bring ihn zu Torwa.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Kristalle, die nicht in den Krater gehören.",
+            ["title"] = "Unheimlicher Kristall",
+            ["zone"] = "Un'Goro Krater",
+        },
+        [87494] = {
+            ["narrative"] = "Unter den Schuppen deiner Beute fällt dir eine auf: Sie glänzt stärker und schillernder als die anderen, als stecke feiner Kristallstaub darin. So etwas hast du im Un'Goro Krater noch nicht gesehen. Torwa Pathfinder kennt die Tiere des Kraters besser als die meisten und kann sich vielleicht einen Reim auf die Kristalldurchdrungene Schuppe machen. Bring sie ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Schuppe, die seltsam funkelt.",
+            ["title"] = "Mikrokristallkontamination",
+            ["zone"] = "Un'Goro Krater",
+        },
         [875] = {
             ["chain"] = {
                 ["next"] = 876,
@@ -16523,6 +16659,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Reinigende Winde",
             ["zone"] = "Hyjal",
         },
+        [92020] = {
+            ["narrative"] = "Hol'anyee Marshal hat ein ganzes Buch mit Skizzen und Notizen über die großen Echsen im Un'Goro Krater gefüllt. Eine Abschrift soll zu den Druiden auf dem Hyjal gelangen, die die Natur erforschen und damit vielleicht etwas anfangen können. Führt dich dein Weg zum Hyjal, nimm Hol'anyees großes Buch der großen Echsen mit und gib es einem Druiden am Gipfel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Buch voller Echsen für die Druiden des Hyjal.",
+            ["title"] = "Hol'anyees großes Buch der großen Echsen",
+            ["zone"] = "Un'Goro Krater",
+        },
         [92065] = {
             ["chain"] = {
                 ["prev"] = 86814,
@@ -17365,6 +17509,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Tal der Knochen",
             ["zone"] = "Shen'dralas",
         },
+        [92842] = {
+            ["narrative"] = "Argentumoffizier Pureheart plagt eine Sorge, die nichts mit der Geißel zu tun hat. Sein Cousin schrieb, er wolle den Hyjal besuchen und selbst sehen, was dort vor sich geht, und seither herrscht Schweigen. Briefe brauchen Monate bis dorthin, Warten bringt also nichts. Falls dich deine Reisen auf den Hyjal führen, halte nach dem Cousin Ausschau und finde heraus, wie es ihm geht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Cousin, der unbedingt auf den Hyjal wollte.",
+            ["title"] = "Ein Cousin in der Ferne",
+            ["zone"] = "Westliche Pestländer",
+        },
         [92844] = {
             ["chain"] = {
                 ["prev"] = 92841,
@@ -17796,6 +17948,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Hüllen befreien",
             ["zone"] = "Insel Zephras",
         },
+        [93176] = {
+            ["narrative"] = "Amaryllis Weber erforscht seit Jahren die kleinsten Bewohner der Sümpfe des Elends: wie sie gebaut sind, was sie fressen und wie sie zusammenleben. Nun möchte Amaryllis diese Leidenschaft teilen und drückt dir ein Einsteigerpaket für Entomologen mit Notizen und Werkzeug in die Hand. Fang damit eine Laubengangtarantel, einen Heurüsselkäfer und einen Fleischpflücker. Pass aber gut auf das Paket auf, denn Ersatz kostet Geld.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Einführung in die Welt der kleinen Krabbeltiere des Sumpfes.",
+            ["title"] = "Meine kleinen Freunde",
+            ["zone"] = "Sümpfe des Elends",
+        },
         [93188] = {
             ["chain"] = {
                 ["next"] = 93196,
@@ -17981,6 +18141,22 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ein Dorn in der Tatze",
             ["zone"] = "Hyjal",
         },
+        [93429] = {
+            ["narrative"] = "Für Karana sind die Verirrten keine Fremden: Sie gehörten einst zum selben Volk wie die Bewohner des sicheren Hafens, verbunden durch dasselbe Blut. Doch der Wahnsinn hat ihnen nichts als Gewalt und Hass gelassen, und Karana glaubt nicht mehr an ihre Rettung. Um jene zu schützen, die im Sumpf noch bei Verstand sind, muss ihr Leiden enden. Zieh zu ihrem Heiligtum im Osten und töte zehn von ihnen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine bittere Pflicht gegenüber verlorenen Verwandten.",
+            ["title"] = "Blut meines Blutes",
+            ["zone"] = "Sümpfe des Elends",
+        },
+        [93430] = {
+            ["narrative"] = "Beim Angeln hat ein Verirrter die Schnur von Pelluk gekappt und ist mit dem Glücksköder davongelaufen. Das klingt nach einer Kleinigkeit, doch die Fischvorräte des Lagers hängen an diesem Köder, und ohne ihn fängt Pelluk überhaupt nichts mehr. Die Verirrten angeln an den Ufern weiter östlich. Such den Dieb unter ihnen und hol dir den Köder zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gestohlener Köder und ein Lager ohne Fisch.",
+            ["title"] = "Den Köder einholen",
+            ["zone"] = "Sümpfe des Elends",
+        },
         [93444] = {
             ["narrative"] = "Ghansurok, die gefährlichste Teufelsschimäre am Hyjal, quält mit ihrem Gift seit viel zu langer Zeit die Geschöpfe des Berges und bedroht sogar die Flugrouten der Hippogryphen. Deshalb will Fayran Elthas sie tot sehen. Erlege einen Nachtsäblerwächter in den Schatten des Gipfels und leg seine Keule auf dem nördlichen Kamm aus, wo die Schimären fressen. Lock die Bestie an, töte sie und bring ihr Herz zurück. Marn Euhorn will es untersuchen, um dem Berg zu helfen.",
             ["review"] = "checked",
@@ -18000,6 +18176,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Geisterschmied vermisst sein Schwert.",
             ["title"] = "Geisterhafte Probleme",
             ["zone"] = "Shen'dralas",
+        },
+        [93464] = {
+            ["chain"] = {
+                ["next"] = 93465,
+                ["prev"] = 1389,
+            },
+            ["narrative"] = "Draenethyst bewahrt die Bewohner des sicheren Hafens vor dem Wahnsinn, doch Magtoor gibt zu, dass keiner von ihnen ihn wirklich versteht. Einst warnte ein menschlicher Magier vor der Macht der Kristalle, und die Draenei jagten ihn dafür davon. Nun fragt sich Magtoor, ob man diese Warnung zu schnell abgetan hat. Der Magier, Azore Aldamort, soll sich in Desolace aufhalten. Such ihn auf und finde heraus, was er weiß.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine alte Warnung, die niemand hören wollte.",
+            ["title"] = "Magier auf Besuch",
+            ["zone"] = "Sümpfe des Elends",
+        },
+        [93465] = {
+            ["chain"] = {
+                ["next"] = 93678,
+                ["prev"] = 93464,
+            },
+            ["narrative"] = "Azore Aldamort hat den Draenethyst nicht vergessen. Die Hexenmeister der Burning Blade erforschen die Kristalle, die von jenseits des Dunklen Portals in diese Welt kamen, und er fürchtet, dass sie ihre Macht für finstere Zwecke nutzen wollen. Eine von ihnen, Gimashi, hütet ihre Forschung oben auf einem Turm in der Schlucht im Südosten. Nimm ihr Gimashis Erkenntnisse ab und bring sie zu Azore, damit dieses Wissen nicht allein in den Händen der Sekte bleibt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Burning Blade forscht an Draenethyst.",
+            ["title"] = "Notizen über Draenethyst",
+            ["zone"] = "Desolace",
         },
         [93510] = {
             ["chain"] = {
@@ -18087,6 +18287,16 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Halsband mit einer Marke in elfischer Schrift.",
             ["title"] = "Teilweise verdautes Halsband",
             ["zone"] = "Shen'dralas",
+        },
+        [93572] = {
+            ["chain"] = {
+                ["prev"] = 93685,
+            },
+            ["narrative"] = "Mit der Fehlerlose Draenethystsphäre kann Kum'isha der Sammler endlich einen Riss in die Heimat jenseits des Dunklen Portals öffnen. Draenei, die lange in Azeroth gestrandet waren, stehen bereit, um hindurchzugehen, zurück zu ihresgleichen. Doch ein solcher Riss lockt an, was auf der anderen Seite lauert. Halte an Kum'ishas Seite Wache und wehre alles ab, was hindurchkommt. Kein einziger Flüchtling darf fallen, sonst ist dein Lohn verwirkt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Riss in eine ferne Heimat muss bewacht werden.",
+            ["zone"] = "Verwüstete Lande",
         },
         [93574] = {
             ["narrative"] = "Aus dem Kadaver eines riesigen Wurms hast du einen Panzer gelöst, groß, schwer und eigentlich ganz gewöhnlich. Vielleicht findet sich jemand, der so etwas zu schätzen weiß. Außer den Zentauren leben nicht viele in der Gegend, aber irgendwer hatte mit diesem Untier gewiss eine Rechnung offen. Such jemanden, der sich für den Leichenfresserpanzer interessiert.",
@@ -18200,6 +18410,62 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein verblasster Name in einem alten Tagebuch.",
             ["title"] = "Zerlumptes Tagebuch",
             ["zone"] = "Shen'dralas",
+        },
+        [93663] = {
+            ["narrative"] = "Dar handelt mit den Draenei-Fischern im sicheren Hafen, doch die letzte Lieferung ist nie angekommen. Der Goblinkurier, der sie bringen sollte, ist irgendwo an der Straße verschwunden, und Dar vermutet, dass ein Krokilisk ihn gefressen hat. Ohne die Ware steht Dars Ruf als Händler auf dem Spiel. Such am Wasser entlang der Straße nach der Kiste des Kuriers und bring sie zu Magtoor in den sicheren Hafen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verschwundener Kurier und eine Lieferung, die ankommen muss.",
+            ["title"] = "Auf dem Sendungsweg verloren",
+            ["zone"] = "Sümpfe des Elends",
+        },
+        [93678] = {
+            ["chain"] = {
+                ["next"] = 93679,
+                ["prev"] = 93465,
+            },
+            ["narrative"] = "Azore Aldamort hat Gimashis Notizen so abgeschrieben, dass auch die Bewohner des sicheren Hafens sie verstehen. Draenethystfragmente bergen etwas Macht, heißt es darin, eine reine Sphäre aber weit mehr, vielleicht genau das, worauf es die Burning Blade abgesehen hatte. Von Portalen und der Beschwörung von Dämonen ist die Rede, doch wohin diese Portale führen, kann Azore nicht sagen. Er selbst reist nicht in den Sumpf. Bring seine Abschrift zu Magtoor in den sicheren Hafen in den Sümpfen des Elends.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Antworten aus Desolace für den sicheren Hafen.",
+            ["title"] = "Gekürzte Notizen über Draenethyst",
+            ["zone"] = "Desolace",
+        },
+        [93679] = {
+            ["chain"] = {
+                ["next"] = 93684,
+                ["prev"] = 93678,
+            },
+            ["narrative"] = "Azores Notizen geben Magtoor viel zu denken, und nun hatte Onku, der älteste Seher des sicheren Hafens, eine Vision. Magtoor glaubt, dass sie den Weg zu einer reinen Draenethystsphäre weisen könnte, genau jener Macht, von der die Notizen sprechen. Ein solches Zeichen nimmt man nicht auf die leichte Schulter. Bleib an Magtoors Seite und sieh mit ihm zu, wie sich die Vision des Sehers entfaltet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der älteste Seher des sicheren Hafens hatte eine Vision.",
+            ["title"] = "Visionen eines Anderen",
+            ["zone"] = "Sümpfe des Elends",
+        },
+        [93684] = {
+            ["chain"] = {
+                ["next"] = 93685,
+                ["prev"] = 93679,
+            },
+            ["narrative"] = "Onkus Vision zeigte einen einsamen Draenei, der auf der Suche nach Draenethyst durch die Verwüsteten Lande irrt. Zwar wurden dort schon verirrte Draenei gesichtet, so feindselig und geistlos wie jene im Osten des Sumpfes. Doch die Vision spricht von einem, der anders ist. Magtoor bittet dich, in die Verwüsteten Lande zu reisen, diesen Suchenden zu finden und ihm deine Hilfe anzubieten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Vision weist in die Verwüsteten Lande.",
+            ["title"] = "Der Gefundene",
+            ["zone"] = "Verwüstete Lande",
+        },
+        [93685] = {
+            ["chain"] = {
+                ["next"] = 93686,
+                ["prev"] = 93684,
+            },
+            ["narrative"] = "Kum'isha der Sammler begegnet dir zunächst mit Misstrauen: Was kannst du schon von Draenethyst wissen? Doch du kommst mit Nachricht aus dem sicheren Hafen, und seine eigene Suche währt schon ein Leben lang. Er sucht eine fehlerlose Draenethystsphäre, einen der seltensten Kristalle in ganz Azeroth, und jedes Wesen in den Verwüsteten Landen könnte eine bei sich tragen. Finde eine Fehlerlose Draenethystsphäre und bring sie Kum'isha. Er verspricht dir eine großzügige Belohnung.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Kum'isha sucht den seltensten Kristall von Azeroth.",
+            ["title"] = "Ein Dienst für Kum'isha",
+            ["zone"] = "Verwüstete Lande",
         },
         [93735] = {
             ["chain"] = {
@@ -18529,6 +18795,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Jeder Brocken Silithyst zählt im Kampf um die Wüste.",
             ["title"] = "Durchkämmen der Wüste",
             ["zone"] = "Silithus",
+        },
+        [94399] = {
+            ["narrative"] = "Die Tiere, die Mor'vek als Ravasaurusausbilder aufzieht, sind reine Fleischfresser, und im Un'Goro Krater ist Beute nicht immer leicht zu finden. Damit sein Rudel satt wird, braucht Mor'vek frisches Fleisch. Jag die Echsen des Kraters, am Boden wie in der Luft, und bring ihm je fünf Stücke Dimetrodonfleisch und Pterrordaxfleisch. So wie er sich die Lippen leckt, würde er wohl am liebsten selbst zubeißen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein hungriges Rudel will gefüttert werden.",
+            ["title"] = "Ravasaurusverpflegung",
+            ["zone"] = "Un'Goro Krater",
         },
         [94411] = {
             ["chain"] = {
@@ -21246,6 +21520,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Das Auge des Kältebringers",
             ["zone"] = "Hügel von Razorfen",
         },
+        [97197] = {
+            ["narrative"] = "Die Grenze zwischen Azeroth und den Feuerlanden, der Elementarebene des Feuers, hat Risse bekommen. Riesige Elementare sind bis in die tiefsten Hallen der Blackrocktiefen vorgedrungen. Für Alaana Stormwalker von den Windformern in Mulgore ist ein turmhoher Riese aus geschmolzenem Gestein ebenso aufregend wie beängstigend, und eine Probe von einem dieser Wesen könnte den Windformern viel verraten. Steig hinab und beschaffe ein Fragment der Feuerlande.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Riesen aus geschmolzenem Gestein in den Blackrocktiefen.",
+            ["title"] = "Fragment der Feuerlande",
+            ["zone"] = "Blackrocktiefen",
+        },
         [97198] = {
             ["narrative"] = "Muln Earthfury vom Irdenen Ring hat gehört, dass die Furbolgs in den Bergen von Azshara von finsterer Magie verdorben wurden, doch niemand weiß, wie tief die Verderbnis reicht. Elementare Kraft ist weder gut noch böse, sie nimmt die Gestalt der Hand an, die sie führt. Um zu verstehen, wie die Verderber sie nutzen, braucht Muln ein Ritualtotem des Schwarzschlunds von einem der mächtigsten Schamanen in der Schwarzschlundfeste. Nimm Verbündete mit, es wird ein harter Kampf.",
             ["review"] = "checked",
@@ -21467,6 +21749,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Endlose Qual",
             ["zone"] = "Ruinen von Lordaeron",
         },
+        [97319] = {
+            ["narrative"] = "Argentumoffizier Garush gibt es ungern zu, aber er macht sich Sorgen. Sein Cousin zieht seit einer Weile durch die gefährlichsten Orte Kalimdors, und zuletzt hieß es, er sei auf dem Weg zum Hyjal. Garush hält die Suche für Zeitverschwendung, hofft aber doch, dass der Narr noch lebt. Wenn du zum Hyjal aufbrichst, halte dort nach seinem Cousin Ausschau.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Cousin, der die Gefahr sucht.",
+            ["title"] = "Ein Cousin in der Ferne",
+            ["zone"] = "Westliche Pestländer",
+        },
         [97326] = {
             ["chain"] = {
                 ["prev"] = 97249,
@@ -21670,6 +21960,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Häute, Bälge, Membranen",
             ["zone"] = "Tirisfal",
         },
+        [97663] = {
+            ["narrative"] = "Mus'hale hat im Staubbecken seltsame Gravuren auf den Felsen entdeckt und wollte gerade Abdrücke davon nehmen, als Oger über Mus'hale herfielen. Nun sind die Vorräte fort und mit ihnen alles, was man für die Arbeit braucht. Zieh nach Osten ins Staubbecken, hol dir Mus'hales gestohlene Vorräte von den Ogern zurück und fertige damit Abdrücke der gravierten Steine an. Kehr dann zu Mus'hale nach Kargath zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Rätselhafte Gravuren im Staubbecken und gestohlene Vorräte.",
+            ["title"] = "Vorräte und Forscherdrang",
+            ["zone"] = "Ödland",
+        },
         [977] = {
             ["chain"] = {
                 ["next"] = 5163,
@@ -21681,6 +21979,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Yeti ohne Hörner? Undenkbar.",
             ["title"] = "Sind wir endlich da, Yeti?",
             ["zone"] = "Winterspring",
+        },
+        [97821] = {
+            ["narrative"] = "Der Elementar, den du erschlagen hast, hat etwas zurückgelassen: ein Relikt, das vor deinen Augen fast verschwindet und sich nur durch seine eigene gesprungene Oberfläche deutlich zeigt. Der Illusionsspiegel scheint das Licht der Wüste um sich zu biegen. Jemand im Ödland, der die Geheimnisse dieses Landes erforscht, wäre sicher begierig, ihn zu sehen. Such diese Person und zeig ihr deinen Fund.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Relikt, das man kaum sehen kann.",
+            ["title"] = "Illusionsspiegel",
+            ["zone"] = "Ödland",
         },
         [97884] = {
             ["narrative"] = "Mirelle Tremayne hat die Schmiede ihrer Familie seit ihrem Tod nicht mehr gesehen. Die Tremaynes betrieben einst eine Waffenkammer in Sonnengrund, nördlich des Rotkammgebirges in den Flusslanden. Im Keller lag das Werk von Generationen: ein Foliant mit den Schmiedetechniken der Familie. Als sie den Ort zuletzt sah, stand er in Flammen; vom Wiederaufbau kennt sie nur Gerüchte. Reis hin und such im Keller nach dem Buch.",
@@ -21705,6 +22011,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Experiment braucht ein riesiges Herz.",
             ["title"] = "Donnernde Herzen",
             ["zone"] = "Undercity",
+        },
+        [97986] = {
+            ["chain"] = {
+                ["next"] = 98109,
+                ["prev"] = 8152,
+            },
+            ["narrative"] = "Der Argentumsanitäter an der Kapelle des hoffnungsvollen Lichts betrachtet deine durchnässten Fundstücke mit ernster Miene. Eine Späherin der Argentumdämmerung namens Hailen streift durch das Umland und die Höhen im Norden. Könnten die Überreste am Fluss ihre sein? Im zweiten Feldlager der Dämmerung nordwestlich des Blackwoodsees weiß der Sanitäter vielleicht mehr. Mach dich auf den Weg dorthin.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Späherin der Argentumdämmerung und ein böser Verdacht.",
+            ["title"] = "Argentumrichter",
+            ["zone"] = "Östliche Pestländer",
+        },
+        [97988] = {
+            ["chain"] = {
+                ["prev"] = 98109,
+            },
+            ["narrative"] = "Adon mustert den dunklen Stoff mit dem silbernen Saum. Vor Kurzem hörte er nahe seinem Heim an der Straße nach Quel'Thalas elfische Ballisten feuern, dann stürzten die Klippen ein. Er floh, schnappte aber noch Rufe auf: ein paar Worte über einen Verräter, über Blut, über einen Feind. Das geht die Himmelsgeborenen an. Bring seinen Bericht zu Corswyn Aseril von den Windformern im Tal der Weisheit in Orgrimmar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Hochelf hat etwas gehört, das die Windformer wissen sollten.",
+            ["title"] = "Die Windformer von Orgrimmar",
+            ["zone"] = "Östliche Pestländer",
         },
         [980] = {
             ["chain"] = {
@@ -21765,6 +22094,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Nützliche Vorteile",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
+        [98109] = {
+            ["chain"] = {
+                ["prev"] = 97986,
+            },
+            ["narrative"] = "Der Argentumsanitäter im Feldlager hört dir zu und wird still. Hailen wollte nur die nördlichen Gebiete erkunden, und ihr letzter Bericht erwähnte Quel'Lithien, einen Stützpunkt der Waldläufer an der Grenze zu Quel'Thalas. Hinter dieser Sache steckt mehr als eine tote Späherin. Nordwestlich der Ruinen von Northdale, an der Straße nach Quel'Thalas, lebt der Hochelf Adon, der weiß, welche Elfen hier unterwegs sind. Zeig ihm deine Funde; um die Bestattung kümmert sich die Dämmerung.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein letzter Bericht führt nach Norden.",
+            ["title"] = "Blutende Schneide",
+            ["zone"] = "Östliche Pestländer",
+        },
         [98192] = {
             ["narrative"] = "Krak fertigt in Brackenwall Rüstungen, und dafür braucht er die Schuppenhäute der Raptoren. Erschlagen kann der Oger die Biester selbst, doch seine Pranken sind zu groß und zermalmen die Bälge gleich mit. Du bist kleiner und geschickter. Die Raptoren jagen im Sumpf südlich des Dorfes, flink und bissig, also pass auf, dass du nicht selbst gefressen wirst. Bring Krak acht intakte Raptorbälge.",
             ["review"] = "checked",
@@ -21772,6 +22112,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Krak braucht Bälge ohne Löcher.",
             ["title"] = "Vorsichtig häuten",
             ["zone"] = "Marschen von Dustwallow",
+        },
+        [98203] = {
+            ["narrative"] = "Um ihren Stamm vor Angriffen zu schützen, haben sich die Witherbark in die Höhlen im Hinterland zurückgezogen. Einer von ihnen, der Hexendoktor Ti'ik, wirkt finstere Magie mit Fäulnis, Verwesung und Larven, und die Revantusk wollen ihm das Handwerk legen. Qujo warnt dich, dass er zäher ist, als er aussieht. Such seine Höhle westlich von Hiri'watha auf, töte ihn und bring Ti'iks Kopf als Beweis mit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Hexendoktor der Witherbark treibt in einer Höhle sein Unwesen.",
+            ["title"] = "Hexendoktor Ti'ik",
+            ["zone"] = "Hinterland",
         },
         [98205] = {
             ["narrative"] = "Drazzit Dripvalve will in den Marschen von Dustwallow einen Außenposten errichten, doch die Nachbarn sind alles andere als freundlich. Kleine schwarze Drachen schwirren durch die Gegend und haben schon Fräulein Müffel angesengt, den Lastkodo der Truppe. Drazzit zahlt gut, wenn jemand ihre Zahl verringert. Erlege acht sengende Jungtiere und acht sengende Welpen, bevor das ganze Unternehmen in Rauch aufgeht.",
@@ -21837,6 +22185,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Fluch darf sich nicht weiter ausbreiten.",
             ["title"] = "Die Ausbreitung eindämmen",
             ["zone"] = "Silberwald",
+        },
+        [98325] = {
+            ["narrative"] = "Kriegsherr Goretooth kann keine Zaghaften gebrauchen. Das Expeditionskorps von Kargath übernimmt die gefährlichsten Aufgaben, die die Horde im Blackrock zu vergeben hat, und er will nur die Tapfersten an seiner Seite. Wer keinen Mut hat, soll gleich wieder gehen. Willst du für den Kriegshäuptling kämpfen, dann tritt vor und melde dich bei Goretooth zum Dienst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Nur die Tapfersten dienen dem Expeditionskorps.",
+            ["title"] = "Blut und Donner",
+            ["zone"] = "Blackrockspitze",
         },
         [98389] = {
             ["chain"] = {
@@ -21919,6 +22275,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein alter Paladin braucht einen Boten nach Undercity.",
             ["title"] = "Leonids Brief",
             ["zone"] = "Tirisfal",
+        },
+        [98685] = {
+            ["narrative"] = "Im Buchband der Bindung steckt keine Kampfmagie; seine Seiten bergen ein Werk, mit dem sich bestimmte Wesen binden lassen. Der Meister der Shen'dralar fand nie ein Gefäß dafür, doch die Shen'dralar in Düsterbruch verstehen es, aus einem solchen Buchband ein Arkanum zu fertigen. Bring einen makellosen schwarzen Diamanten, zwei große glänzende Splitter und einen Arkankristall zusammen mit dem Buchband zum Hüter des Wissens Lydros.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein altes Werk, das Wesen binden kann.",
+            ["zone"] = "Düsterbruch",
         },
         [98823] = {
             ["chain"] = {
