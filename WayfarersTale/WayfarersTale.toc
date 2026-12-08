@@ -24,5 +24,6 @@ Adapters\Questie.lua
 Adapters\Polestar.lua
 Adapters\Spoken.lua
 Window.lua
+Zones.lua
 SelfTest.lua
 Core.lua

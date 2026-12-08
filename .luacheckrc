@@ -7,7 +7,7 @@ files["WayfarersTale/**"] = {
     globals = { "WayfarersTale", "WayfarersTaleCharDB", "SLASH_WAYFARERSTALE1", "SLASH_WAYFARERSTALE2", "SlashCmdList" },
     read_globals = {
         "LibStub", "C_QuestLog", "C_SuperTrack", "C_Timer", "C_AddOns", "CreateFrame", "DEFAULT_CHAT_FRAME",
-        "GetLocale", "GetRealZoneText", "GetAddOnMetadata", "IsAddOnLoaded", "LoadAddOn", "UnitOnTaxi",
+        "GetLocale", "GetRealZoneText", "GetSubZoneText", "InCombatLockdown", "GetAddOnMetadata", "IsAddOnLoaded", "LoadAddOn", "UnitOnTaxi",
         "hooksecurefunc", "issecretvalue", "securecallfunction", "strtrim", "time",
         "QuestMapFrame", "QuestLogFrame", "UIParent", "SelectQuestLogEntry", "Questie", "Polestar", "Spoken",
     },

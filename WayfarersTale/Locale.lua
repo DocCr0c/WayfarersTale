@@ -10,7 +10,7 @@ local texts = {
         ADAPTERS = "Anbindungen: %s",
         ADAPTERS_NONE = "keine",
         HISTORY_EMPTY = "Der Verlauf ist noch leer.",
-        HELP = "Befehle: /wt (Fenster), /wt verlauf, /wt optionen, /wt status, /wt selftest",
+        HELP = "Befehle: /wt (Fenster), /wt verlauf, /wt gebiet, /wt optionen, /wt status, /wt selftest",
         TAB_story = "Geschichte", TAB_history = "Verlauf", TAB_settings = "Einstellungen",
         OPT_ATTACH = "Neben dem Questlog öffnen",
         OPT_SIZE = "Schriftgröße: %s",
@@ -31,6 +31,8 @@ local texts = {
         CHAPTER = "Kapitel %d", CHAIN_MORE = "Fortsetzung folgt …",
         SOURCE_spoken = "Spoken",
         VOICE_PLAY = "Questtext anhören (Spoken)", VOICE_STOP = "Vorlesen beenden",
+        OPT_ZONE_INTRO = "Gebiete beim ersten Betreten vorstellen",
+        ZONE_NONE = "Zu diesem Gebiet gibt es keine Einleitung.",
     },
     enUS = {
         FOCUS = "In focus: %s (source: %s)",
@@ -40,7 +42,7 @@ local texts = {
         ADAPTERS = "Integrations: %s",
         ADAPTERS_NONE = "none",
         HISTORY_EMPTY = "Your history is still empty.",
-        HELP = "Commands: /wt (window), /wt history, /wt options, /wt status, /wt selftest",
+        HELP = "Commands: /wt (window), /wt history, /wt zone, /wt options, /wt status, /wt selftest",
         TAB_story = "Story", TAB_history = "History", TAB_settings = "Settings",
         OPT_ATTACH = "Open beside the quest log",
         OPT_SIZE = "Text size: %s",
@@ -60,6 +62,8 @@ local texts = {
         CHAPTER = "Chapter %d", CHAIN_MORE = "To be continued …",
         SOURCE_spoken = "Spoken",
         VOICE_PLAY = "Listen to the quest text (Spoken)", VOICE_STOP = "Stop reading aloud",
+        OPT_ZONE_INTRO = "Introduce zones on first visit",
+        ZONE_NONE = "There is no introduction for this zone.",
     },
 }
 

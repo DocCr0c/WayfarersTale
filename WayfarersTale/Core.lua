@@ -38,8 +38,10 @@ local function initialise()
     local db = WayfarersTaleCharDB
     db.history = type(db.history) == "table" and db.history or {}
     db.settings = type(db.settings) == "table" and db.settings or {}
+    db.zones = type(db.zones) == "table" and db.zones or {}
     ns.History:Attach(db.history)
     ns.Window:Init(db.settings)
+    ns.Zones:Init(db.zones, db.settings)
     ns.ready = true
     ns.Focus:RegisterBuiltInSources()
     installHooks()
@@ -121,6 +123,7 @@ local commands = {
     verlauf = open("history"), history = open("history"),
     optionen = open("settings"), einstellungen = open("settings"),
     options = open("settings"), settings = open("settings"),
+    gebiet = function() ns.Zones:ShowCurrent() end, zone = function() ns.Zones:ShowCurrent() end,
 }
 
 SLASH_WAYFARERSTALE1 = "/wt"

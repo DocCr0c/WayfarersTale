@@ -12,7 +12,8 @@ Core (always loaded, small)
 ├─ Per-character history
 ├─ Adapter registry (optional integrations, drop out silently)
 ├─ Reading window: story of the focus quest beside the quest log, history, settings
-└─ /wt, /wt verlauf, /wt optionen, /wt status, /wt selftest
+├─ Zone introductions: a note on first entering a zone
+└─ /wt, /wt verlauf, /wt gebiet, /wt optionen, /wt status, /wt selftest
 
 Adapters (WayfarersTale/Adapters/): RestedXP, Questie, Polestar
 Language packs: WayfarersTale_Data_deDE, _enUS (load on demand)
@@ -94,6 +95,15 @@ Settings per character in `WayfarersTaleCharDB.settings`: `attach` (open beside 
 
 If the client lacks a template or method the window needs, building fails once, the window stays off, `/wt` says so
 and the self-test names the reason; focus, history and adapters keep working.
+
+## Zone introductions
+
+`WayfarersTale/Zones.lua`. On `PLAYER_ENTERING_WORLD`, `ZONE_CHANGED_NEW_AREA` and `ZONE_CHANGED` it waits 5 s
+(the client's zone banner fades), then looks up the subzone, then the zone (`GetSubZoneText`, `GetRealZoneText`)
+with `Data:GetZoneIntro` and shows the first one this character has not seen in a parchment note at the top of
+the screen (look shared with the reading window via `Window.Ink`). One note at a time; not during combat or a
+flight (asked again on `PLAYER_REGEN_ENABLED` and `TAXI_ENDED`); hidden when combat starts; closes after 45 s
+unless the mouse is over it. Seen zones: `WayfarersTaleCharDB.zones[name] = time`; switch: `settings.zoneIntro`.
 
 ## History
 

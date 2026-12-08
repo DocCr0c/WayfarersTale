@@ -27,6 +27,7 @@ WayfarersTale/Focus.lua          focus resolver and source priorities
 WayfarersTale/Adapters.lua       adapter registry for optional integrations
 WayfarersTale/Adapters/          one file per integration (RestedXP, Questie, Polestar, Spoken)
 WayfarersTale/Window.lua         reading window: story, history, settings
+WayfarersTale/Zones.lua          zone introduction note on first entering a zone
 WayfarersTale/SelfTest.lua       /wt selftest
 WayfarersTale/Core.lua           start-up, game events, /wt
 WayfarersTale/Libs/              embedded third-party libraries, do not edit

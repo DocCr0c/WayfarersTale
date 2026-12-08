@@ -21,6 +21,8 @@ Everything passes the automatic checks, but nothing has been played with the add
   settings in the same window.
 - **Chains read as one story:** in a quest chain, the chapters you have finished stand above the current one,
   so the story grows chapter by chapter. Later chapters stay hidden.
+- **Zone introductions:** the first time you enter a zone of the Horde route, a parchment note tells you in a few
+  lines what the zone is about. Never during combat or a flight; `/wt zone` shows it again.
 - **Focus:** finds the quest you are on right now. Order: selection in the open quest log,
   RestedXP step, Questie, Polestar, quest tracker, last accepted.
 - **Spoken (optional):** if Spoken has a voiced recording of the quest, a button below the story plays the
@@ -35,7 +37,8 @@ Everything passes the automatic checks, but nothing has been played with the add
 |---|---|
 | `/wt` | opens or closes the reading window with the story of the quest in focus |
 | `/wt verlauf` (`/wt history`) | the window with your history; click a quest to read its story |
-| `/wt optionen` (`/wt options`) | the window's settings: open beside the quest log, text size |
+| `/wt gebiet` (`/wt zone`) | the introduction of the zone you are in |
+| `/wt optionen` (`/wt options`) | the window's settings: open beside the quest log, text size, zone introductions |
 | `/wt status` | the quest in focus, whether it has a story, and the state of the integrations, in the chat |
 | `/wt selftest` | in-game self-test with a short report (the result is saved too) |
 

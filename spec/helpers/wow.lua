@@ -52,6 +52,7 @@ function widget:Hide()
 end
 function widget:SetShown(shown) if shown then self:Show() else self:Hide() end end
 function widget:IsShown() return self.shown end
+function widget:IsMouseOver() return self.mouseOver == true end
 function widget:IsVisible() return self.shown and (not self.parent or self.parent:IsVisible()) end
 function widget:GetParent() return self.parent end
 function widget:SetPoint(point, relative, relativePoint, x, y)
@@ -116,7 +117,7 @@ end
 -- badTemplates = { TemplateName = true } (CreateFrame fails with it), noMedia (textures fail to load)
 function M.new(options)
     options = options or {}
-    local world = { events = {}, timers = {}, printed = {}, errors = {}, now = 1000,
+    local world = { events = {}, timers = {}, later = {}, printed = {}, errors = {}, now = 1000,
         quests = options.quests or {}, watched = {}, loaded = options.loaded or {}, packs = options.packs or {},
         loadCalls = {}, frames = {}, badTemplates = options.badTemplates or {},
         noMedia = options.noMedia }
@@ -146,7 +147,10 @@ function M.new(options)
         GetQuestIDForQuestWatchIndex = function(position) return world.watched[position] end,
     }
     env.C_SuperTrack = { GetSuperTrackedQuestID = function() return world.superTracked or 0 end }
-    env.C_Timer = { After = function(_, fn) table.insert(world.timers, fn) end }
+    -- Short timers run when an event is done (world.flush); long ones only on world.wait().
+    env.C_Timer = { After = function(delay, fn)
+        table.insert(delay < 10 and world.timers or world.later, fn)
+    end }
     env.C_AddOns = {
         IsAddOnLoaded = function(name) return world.loaded[name] == true end,
         LoadAddOn = function(name)
@@ -181,6 +185,8 @@ function M.new(options)
     env.geterrorhandler = function() return function(err) table.insert(world.errors, err) end end
     env.GetLocale = function() return options.locale or "deDE" end
     env.GetRealZoneText = function() return world.zone or "Tirisfal" end
+    env.GetSubZoneText = function() return world.subzone or "" end
+    env.InCombatLockdown = function() return world.inCombat == true end
     env.UnitOnTaxi = function() return world.onTaxi == true end
     env.time = function() world.now = world.now + 1; return world.now end
     env.strtrim = function(text) return (text:gsub("^%s+", ""):gsub("%s+$", "")) end
@@ -207,6 +213,12 @@ function M.new(options)
             assert(guard < 100, "timer loop")
             table.remove(world.timers, 1)()
         end
+    end
+    function world.wait()
+        local due = world.later
+        world.later = {}
+        for _, fn in ipairs(due) do fn() end
+        world.flush()
     end
     function world.slash(text)
         world.printed = {}
