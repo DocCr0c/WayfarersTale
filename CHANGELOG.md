@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Stories for the low-level dungeons: Ragefire Chasm, Wailing Caverns, Shadowfang Keep, Blackfathom Deeps, Razorfen Kraul and Gnomeregan (40 quests, German and English). Not tested in game.
+
 - Logo: a red wax seal with an open book, our own artwork (`tools/make_icon.py`). It shows in the README and as
   the addon's icon in the AddOn list (`## IconTexture`), where the client supports it. Not tested in game.
 

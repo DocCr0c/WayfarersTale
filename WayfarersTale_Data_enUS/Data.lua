@@ -230,6 +230,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11286"] = "Magistrate Marduke",
         ["npc:11317"] = "Jinar'Zillen",
         ["npc:11438"] = "Bibbly F'utzbuckle",
+        ["npc:11518"] = "Jergosh the Invoker",
+        ["npc:11519"] = "Bazzalan",
         ["npc:11548"] = "Loh'atu",
         ["npc:11554"] = "Grazle",
         ["npc:11556"] = "Salfa",
@@ -249,6 +251,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11811"] = "Narain Soothfancy",
         ["npc:11820"] = "Locke Okarr",
         ["npc:11821"] = "Darn Talongrip",
+        ["npc:11833"] = "Rahauro",
+        ["npc:11834"] = "Maur Grimtotem",
         ["npc:11856"] = "Kaya Flathoof",
         ["npc:11857"] = "Makaba Flathoof",
         ["npc:11858"] = "Grundig Darkcloud",
@@ -291,6 +295,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:12863"] = "Warsong Runner",
         ["npc:12864"] = "Warsong Outrider",
         ["npc:12867"] = "Kuray'bin",
+        ["npc:12902"] = "Lorgus Jett",
         ["npc:13220"] = "Layo Starstrike",
         ["npc:13278"] = "Duke Hydraxis",
         ["npc:1442"] = "Helgrum the Swift",
@@ -501,6 +506,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3389"] = "Regthar Deathgate",
         ["npc:3390"] = "Apothecary Helbrim",
         ["npc:3391"] = "Gazlowe",
+        ["npc:3412"] = "Nogg",
+        ["npc:3413"] = "Sovik",
         ["npc:3418"] = "Kirge Sternhorn",
         ["npc:3419"] = "Apothecary Zamah",
         ["npc:3421"] = "Feegly the Exiled",
@@ -521,6 +528,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3489"] = "Zargh",
         ["npc:3521"] = "Ak'Zeloth",
         ["npc:3615"] = "Devrak",
+        ["npc:3665"] = "Crane Operator Bigglefuzz",
         ["npc:3978"] = "Sage Truthseeker",
         ["npc:3995"] = "Witch Doctor Jin'Zil",
         ["npc:4046"] = "Magatha Grimtotem",
@@ -531,6 +539,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4198"] = "Braelyn Firehand",
         ["npc:4201"] = "Ziz Fizziks",
         ["npc:4276"] = "Piznik",
+        ["npc:4444"] = "Deathstalker Vincent",
+        ["npc:4451"] = "Auld Stonespire",
         ["npc:4452"] = "Kravel Koalbeard",
         ["npc:4453"] = "Wizzle Brassbolts",
         ["npc:4454"] = "Fizzle Brassbolts",
@@ -546,6 +556,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4501"] = "Draz'Zilb",
         ["npc:4502"] = "Tharg",
         ["npc:4503"] = "Mudcrush Durtfeet",
+        ["npc:4508"] = "Willix the Importer",
         ["npc:4544"] = "Krueg Skullsplitter",
         ["npc:4551"] = "Michael Garrett",
         ["npc:4556"] = "Gordon Wendham",
@@ -558,11 +569,13 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4709"] = "Zamek",
         ["npc:4721"] = "Zangen Stonehoof",
         ["npc:4722"] = "Rau Cliffrunner",
+        ["npc:4787"] = "Argent Guard Thaelrid",
         ["npc:4791"] = "Nazeer Bloodpike",
         ["npc:4792"] = "\"Swamp Eye\" Jarl",
         ["npc:4880"] = "\"Stinky\" Ignatz",
         ["npc:4926"] = "Krog",
         ["npc:4943"] = "Mosarn",
+        ["npc:4949"] = "Thrall",
         ["npc:4983"] = "Ogron",
         ["npc:5087"] = "Do'gol",
         ["npc:5204"] = "Apothecary Zinge",
@@ -583,6 +596,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:5641"] = "Takata Steelblade",
         ["npc:5688"] = "Innkeeper Renee",
         ["npc:5760"] = "Lord Azrethoc",
+        ["npc:5767"] = "Nalpak",
+        ["npc:5768"] = "Ebru",
         ["npc:5769"] = "Arch Druid Hamuul Runetotem",
         ["npc:5770"] = "Nara Wildmane",
         ["npc:5771"] = "Jugkar Grim'rod",
@@ -634,10 +649,13 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:7780"] = "Rin'ji",
         ["npc:7783"] = "Loramus Thalipedes",
         ["npc:7784"] = "Homing Robot OOX-17/TN",
+        ["npc:7800"] = "Mekgineer Thermaplugg",
         ["npc:7801"] = "Gilveradin Sunchaser",
         ["npc:7802"] = "Galvan the Ancient",
         ["npc:7806"] = "Homing Robot OOX-09/HL",
         ["npc:7825"] = "Oran Snakewrithe",
+        ["npc:7850"] = "Kernobee",
+        ["npc:7853"] = "Scooty",
         ["npc:7854"] = "Jangdor Swiftstrider",
         ["npc:7875"] = "Hadoken Swiftstrider",
         ["npc:7876"] = "Tran'rek",
@@ -711,6 +729,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["object:177491"] = "Termite Barrel",
         ["object:177787"] = "Rackmore's Log",
         ["zone:130"] = "Silverpine Forest",
+        ["zone:133"] = "Gnomeregan",
         ["zone:1377"] = "Silithus",
         ["zone:139"] = "the Eastern Plaguelands",
         ["zone:14"] = "Durotar",
@@ -721,9 +740,12 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:1637"] = "Orgrimmar",
         ["zone:1638"] = "Thunder Bluff",
         ["zone:17"] = "the Barrens",
+        ["zone:1717"] = "Razorfen Kraul",
+        ["zone:209"] = "Shadowfang Keep",
         ["zone:215"] = "Mulgore",
         ["zone:220"] = "Red Cloud Mesa",
         ["zone:221"] = "Camp Narache",
+        ["zone:2437"] = "Ragefire Chasm",
         ["zone:267"] = "Hillsbrad Foothills",
         ["zone:28"] = "the Western Plaguelands",
         ["zone:3"] = "the Badlands",
@@ -750,6 +772,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:490"] = "Un'Goro Crater",
         ["zone:51"] = "the Searing Gorge",
         ["zone:618"] = "Winterspring",
+        ["zone:718"] = "Wailing Caverns",
+        ["zone:719"] = "Blackfathom Deeps",
         ["zone:8"] = "the Swamp of Sorrows",
         ["zone:85"] = "Tirisfal Glades",
     },
@@ -784,6 +808,20 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The New Frontier",
             ["zone"] = "Undercity",
+        },
+        [1013] = {
+            ["narrative"] = "Ur was a great mage of Dalaran long before the Scourge came, and his studies of other worlds are prized by certain Forsaken. Keeper Bel'dugur collects writings on his work. Ur had great knowledge, the keeper says, but his conscience held him back from true power, a weakness the Forsaken cannot afford. Recover the Book of Ur from Shadowfang Keep.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Book of Ur",
+            ["zone"] = "Shadowfang Keep",
+        },
+        [1014] = {
+            ["narrative"] = "Arugal still holds Shadowfang Keep, and as long as he lives, the Dark Lady cannot make Silverpine Forest her stronghold. Dalar Dawnweaver vows to wipe out the wizard's magic that plagues the forest. Storm the keep, kill Arugal, and bring Dalar his head at the Sepulcher.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Arugal Must Die",
+            ["zone"] = "Shadowfang Keep",
         },
         [1036] = {
             ["chain"] = {
@@ -1009,6 +1047,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Gerenzo Wrenchwhistle",
             ["zone"] = "the Stonetalon Mountains",
         },
+        [1098] = {
+            ["narrative"] = "Before the planned assault on Shadowfang Keep, two deathstalkers were sent to scout the keep and report to High Executor Hadrec. Adamant and Deathstalker Vincent have been missing for many days, and without their report the Forsaken's preparations have stalled. Head south to the keep, find them both, and help them if they need it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Deathstalkers in Shadowfang",
+            ["zone"] = "Shadowfang Keep",
+        },
         [110] = {
             ["chain"] = {
                 ["next"] = 113,
@@ -1019,6 +1064,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Insect Part Analysis",
             ["zone"] = "Tanaris",
+        },
+        [1102] = {
+            ["narrative"] = "Auld Stonespire stands loyally behind Cairne, yet one thing he cannot forgive: for decades his people lived in the south of the Barrens, on holy land, until enemies drove them out. Now the crone Charlga Razorflank is raising a foul army in Razorfen Kraul. Bring Auld her heart so he can rest in peace.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Vengeful Fate",
+            ["zone"] = "Razorfen Kraul",
         },
         [1104] = {
             ["narrative"] = "Out on the Shimmering Flats, Fizzle Brassbolts is working on a fuel that should make his rocket car faster. One ingredient is still missing from the mix: the salty venom of the scorpids that crawl across the salt flats. Bring him enough of it so he can keep experimenting.",
@@ -1063,6 +1115,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Indurium",
             ["zone"] = "Thousand Needles",
+        },
+        [1109] = {
+            ["chain"] = {
+                ["next"] = 1113,
+            },
+            ["narrative"] = "The Royal Apothecary Society is planning unusually ambitious alchemical experiments, and Master Apothecary Faranell needs a rare, foul-smelling substance to begin. It comes from a special kind of bat found only in Razorfen Kraul. Bring the master apothecary a pile of Kraul Guano in Undercity, however unpleasant the gathering may be.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Going, Going, Guano!",
+            ["zone"] = "Razorfen Kraul",
         },
         [1110] = {
             ["narrative"] = "With all the races on the Shimmering Flats, crashes are bound to happen, and wreckage from earlier accidents lies everywhere. Kravel Koalbeard knows that gnomes and goblins pay good money for such parts. Gather a decent heap of them and it will be worth your while.",
@@ -1271,6 +1333,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "News for Fizzle",
             ["zone"] = "Thousand Needles",
+        },
+        [1144] = {
+            ["narrative"] = "Willix the Importer considers himself an entrepreneur with a nose for profit. He had heard that Mebok Mizzyrix pays well for tubers from Razorfen Kraul and expected a quick, easy job. Instead, he has long been held prisoner in the Kraul. Lead him safely out; he promises to reward you well.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Willix the Importer",
+            ["zone"] = "Razorfen Kraul",
         },
         [1145] = {
             ["chain"] = {
@@ -1701,6 +1770,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Soothing Spices",
             ["zone"] = "Dustwallow Marsh",
+        },
+        [1221] = {
+            ["narrative"] = "Blueleaf tubers grow deep underground in Razorfen Kraul and are hard to find, but Mebok Mizzyrix pays well for the rare delicacy. He provides a crate with holes, a command stick and an owner's manual for Snufflenose gophers. Let a gopher sniff out the tubers in the Kraul, then bring Mebok six of them along with the crate and the stick.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Blueleaf Tubers",
+            ["zone"] = "Razorfen Kraul",
         },
         [1238] = {
             ["narrative"] = "In loose dirt, you come across the severed hand of an orc. It clutches a tube carved from bone, holding a dirt-stained report on Theramore, the fruit of weeks of watching. The spymaster in Brackenwall, Nazeer Bloodpike, should have it as soon as possible.",
@@ -2187,6 +2263,20 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Corrupter",
             ["zone"] = "Desolace",
         },
+        [1486] = {
+            ["narrative"] = "Since Naralex sank into his nightmare, strange beasts have crept into the Wailing Caverns. Nalpak, a disciple of Naralex, considers these deviates evil but sees valuable leatherworking material in their hides. Head into the caves and collect 20 Deviate Hides.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Deviate Hides",
+            ["zone"] = "Wailing Caverns",
+        },
+        [1487] = {
+            ["narrative"] = "Naralex hoped to heal the Barrens through the Emerald Dream, but his dream became a nightmare. While others try to wake him, the corrupted creatures in the caves must be driven back. Ebru asks you to kill seven each of the Deviate Ravagers, Vipers, Shamblers and Dreadfangs in the Wailing Caverns.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Deviate Eradication",
+            ["zone"] = "Wailing Caverns",
+        },
         [1488] = {
             ["chain"] = {
                 ["prev"] = 1484,
@@ -2196,6 +2286,38 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Corrupter",
             ["zone"] = "Desolace",
+        },
+        [1489] = {
+            ["chain"] = {
+                ["next"] = 1490,
+                ["prev"] = 880,
+            },
+            ["narrative"] = "The shells you brought Tonga Runetotem carry a taint he has never seen before. He suspects the oasis water is confusing the land, as if it were dreaming and could not wake. The trail most likely leads into the Wailing Caverns, but first he sends you to Arch Druid Hamuul Runetotem in Thunder Bluff for counsel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Hamuul Runetotem",
+            ["zone"] = "Wailing Caverns",
+        },
+        [1490] = {
+            ["chain"] = {
+                ["next"] = 914,
+                ["prev"] = 1489,
+            },
+            ["narrative"] = "In a dreamlike realm, Arch Druid Hamuul Runetotem saw a cult of druids in the Wailing Caverns. Once their aims were noble; now they serve the corruption spreading through the Barrens. The old druid could not stay long in the dream, but Nara Wildmane, younger and more determined, remained there. Speak with her; she is close by.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Nara Wildmane",
+            ["zone"] = "Wailing Caverns",
+        },
+        [1491] = {
+            ["chain"] = {
+                ["prev"] = 865,
+            },
+            ["narrative"] = "The raptor horns did not work out, but Mebok Mizzyrix is not giving up. His new smart drink will rely on Wailing Essence from the Wailing Caverns, a substance he suspects lies behind the strange plants and animals of the Barrens. Bring him six portions in Ratchet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Smart Drinks",
+            ["zone"] = "Wailing Caverns",
         },
         [1492] = {
             ["narrative"] = "A crate of potions and reagents must reach partners overseas, but the last caravan has already left. Apothecary Helbrim asks you to take it to Wharfmaster Dizzywig in Ratchet so it can go aboard a ship.",
@@ -2822,6 +2944,33 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Mark of Quality",
             ["zone"] = "Feralas",
         },
+        [2841] = {
+            ["narrative"] = "Nogg used to laugh at gnomish technology, but no longer: a new gnome rig is said to outclass all the goblins' shredders combined. He wants its blueprints to turn its innovations into goblin ones. They are locked in a safe near Mekgineer Thermaplugg in Gnomeregan, and only Thermaplugg knows the combination. Get both and bring them to Nogg in Orgrimmar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rig Wars",
+            ["zone"] = "Gnomeregan",
+        },
+        [2842] = {
+            ["chain"] = {
+                ["next"] = 2843,
+            },
+            ["narrative"] = "News of the new gnome rig has kept the goblins busy: instead of the dangerous journey through the dwarven mountains, there is now a direct route to Gnomeregan. Sovik sends you to Scooty in Booty Bay, who is ready to receive travelers.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Chief Engineer Scooty",
+            ["zone"] = "Gnomeregan",
+        },
+        [2843] = {
+            ["chain"] = {
+                ["prev"] = 2842,
+            },
+            ["narrative"] = "Scooty explains his transport platforms: to send you to Gnomeregan and back, the Goblin Transponder has to be adjusted to your size and weight. Wait while he finishes the calibration. There may be some unusual side effects, he admits, but none of them permanent.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Gnomer-gooooone!",
+            ["zone"] = "Gnomeregan",
+        },
         [2862] = {
             ["chain"] = {
                 ["next"] = 2863,
@@ -2909,6 +3058,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Battle Plans",
             ["zone"] = "Feralas",
         },
+        [2904] = {
+            ["narrative"] = "In Gnomeregan you meet Kernobee. Dark Iron dwarves beat him and threw him in with the troggs. Now he wants to reach Ratchet to warn Tinkerwiz that the Dark Irons are helping to build a giant rig. Escort Kernobee to the Clockwerk Run exit, then tell Scooty in Booty Bay where he has gone.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Fine Mess",
+            ["zone"] = "Gnomeregan",
+        },
         [2932] = {
             ["narrative"] = "To Nimboya at Grom'gol Base Camp, the Witherbark are traitors: once allies of the Horde, they betrayed Thrall. Gather their skulls in the Hinterlands, hang them on his pike and drive it into the ground in one of their smaller villages. The trolls are to see that betrayal has consequences.",
             ["review"] = "checked",
@@ -2978,6 +3134,41 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Venom to the Undercity",
             ["zone"] = "the Hinterlands",
+        },
+        [2945] = {
+            ["narrative"] = "The ring you took from a Dark Iron dwarf is so encrusted with grime that it cannot be worn. Yet beneath the crust gleams precious metal, perhaps even a gem. Find a way to remove the grime; perhaps the gnomes of Gnomeregan have built a machine for exactly that.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Grime-Encrusted Ring",
+            ["zone"] = "Gnomeregan",
+        },
+        [2949] = {
+            ["chain"] = {
+                ["next"] = 2950,
+                ["prev"] = 2945,
+            },
+            ["narrative"] = "The Sparklematic 5200 has done its job: the ring is clean and holds magic. Inside the band, the seal of Orgrimmar sits beside an unfinished inscription. You can simply keep the jewel, or follow the engraving and find out who is responsible for the imprint and lettering.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return of the Ring",
+            ["zone"] = "Gnomeregan",
+        },
+        [2951] = {
+            ["narrative"] = "Among the gnomes holding out in this room against the madness outside stands the Sparklematic 5200. Its plaque promises to restore the shine to grimy valuables. Put a grime-encrusted object inside and drop in three silver coins, and the machine will get to work.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Sparklematic 5200!",
+            ["zone"] = "Gnomeregan",
+        },
+        [2952] = {
+            ["chain"] = {
+                ["prev"] = 2951,
+            },
+            ["narrative"] = "The Sparklematic has shaken, groaned and wheezed, and now it is quiet. Inside lies a small package tied with a bow. Only a look inside will tell whether the grime is really gone, so take the package out.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Sparklematic 5200!",
+            ["zone"] = "Gnomeregan",
         },
         [2954] = {
             ["chain"] = {
@@ -5181,6 +5372,40 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Resting in Pieces",
             ["zone"] = "Silverpine Forest",
         },
+        [4601] = {
+            ["narrative"] = "Among the gnomes defying the chaos of Gnomeregan rises a cleaning machine: the Sparklematic 5200. Its plaque claims it removes grime and residue from any find. It asks only two things: a grime-encrusted object and three silver coins.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Sparklematic 5200!",
+            ["zone"] = "Gnomeregan",
+        },
+        [4602] = {
+            ["narrative"] = "Can you barely make out your find under all that grime? The Sparklematic 5200, set up among the gnomes sheltering in this room, promises a remedy. Insert a grime-encrusted object, pay three silver coins, and let the machine do its work.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Sparklematic 5200!",
+            ["zone"] = "Gnomeregan",
+        },
+        [4605] = {
+            ["chain"] = {
+                ["prev"] = 4601,
+            },
+            ["narrative"] = "The cleaning cycle is over. Instead of your grimy find, a small box tied with a bow waits inside the Sparklematic. What it holds, and whether it shines now, you will only learn once you take it out and open it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Sparklematic 5200!",
+            ["zone"] = "Gnomeregan",
+        },
+        [4606] = {
+            ["chain"] = {
+                ["prev"] = 4602,
+            },
+            ["narrative"] = "A chime announces that the Sparklematic 5200 is done. The machine apparently wraps everything it cleans, for a neatly tied package now sits ready. Whether it kept its promise will only show when you unwrap it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Sparklematic 5200!",
+            ["zone"] = "Gnomeregan",
+        },
         [461] = {
             ["chain"] = {
                 ["next"] = 491,
@@ -7138,6 +7363,51 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Battle of Darrowshire",
             ["zone"] = "the Eastern Plaguelands",
         },
+        [5722] = {
+            ["chain"] = {
+                ["next"] = 5724,
+            },
+            ["narrative"] = "Maur Grimtotem, a servant of Magatha Grimtotem, went into Ragefire Chasm to speak with the troggs and is said to have found something strange there. He never came back. Rahauro asks you to find his body, if anything remains of it, and search it for anything that might reveal what he discovered.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Searching for the Lost Satchel",
+            ["zone"] = "Ragefire Chasm",
+        },
+        [5723] = {
+            ["narrative"] = "Magatha Grimtotem sent tauren envoys to the troggs that emerged beneath Orgrimmar, and the troggs killed them. Now Magatha sees them as a threat to the whole Horde. Her servant Rahauro sends you into Ragefire Chasm: kill eight Ragefire Troggs and eight Ragefire Shamans, then report back to him in Thunder Bluff.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Testing an Enemy's Strength",
+            ["zone"] = "Ragefire Chasm",
+        },
+        [5724] = {
+            ["chain"] = {
+                ["prev"] = 5722,
+            },
+            ["narrative"] = "You have found Maur Grimtotem, badly beaten by fists and clubs. Even in death he clutches a satchel he seems to have defended against the troggs. Carry the Grimtotem Satchel out of the tunnels to Rahauro in Thunder Bluff; perhaps it explains why Maur had to die.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Returning the Lost Satchel",
+            ["zone"] = "Ragefire Chasm",
+        },
+        [5725] = {
+            ["narrative"] = "The Legion often grants its followers powerful gifts, and the Dark Lady believes some of them would be better off in her hands than with those of lesser vision. In the caverns beneath Orgrimmar, the Searing Blade, a sect of the Shadow Council, guards two spellbooks. Varimathras sends you into Ragefire Chasm to bring back Spells of Shadow and Incantations from the Nether.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Power to Destroy...",
+            ["zone"] = "Ragefire Chasm",
+        },
+        [5728] = {
+            ["chain"] = {
+                ["next"] = 5729,
+                ["prev"] = 5727,
+            },
+            ["narrative"] = "What Neeru Fireblade told you as a supposed ally is enough for Thrall: two leaders of the Searing Blade must fall first, the satyr Bazzalan and Jergosh the Invoker. Descend into Ragefire Chasm and kill them both. But Neeru must never learn who was behind it, or your cover is blown, and with it the hunt for the hidden enemies.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "Hidden Enemies",
+            ["zone"] = "Ragefire Chasm",
+        },
         [573] = {
             ["chain"] = {
                 ["prev"] = 571,
@@ -7184,6 +7454,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Keep An Eye Out",
             ["zone"] = "Stranglethorn Vale",
+        },
+        [5761] = {
+            ["narrative"] = "Thrall has ordered the Horde to root out every creature spreading demonic influence through Orgrimmar. The Searing Blade hides in Ragefire Chasm and tries to lure members of the Horde to its side. Neeru Fireblade believes the sect will crumble without its leader, the felguard Taragaman the Hungerer. Slay him and bring Neeru his heart.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Slaying the Beast",
+            ["zone"] = "Ragefire Chasm",
         },
         [5762] = {
             ["narrative"] = "A crate for Hemet Nesingwary took weeks to arrive, and by now the hunter has moved on to Stranglethorn. Kravel Koalbeard doesn't want to lose such a wealthy customer and asks you to deliver it to his new hunting camp.",
@@ -8563,6 +8840,53 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Summoning the Princess",
             ["zone"] = "the Arathi Highlands",
         },
+        [6561] = {
+            ["narrative"] = "In Blackfathom Deeps, the Twilight's Hammer has seized an ancient temple of Elune. Led by Twilight Lord Kelris, the cultists have allied with the naga and sacrifice innocents to Aku'Mai. Argent Guard Thaelrid of the Argent Dawn no longer has the strength to stop them. Kill Kelris and take his head to Bashana Runetotem in Thunder Bluff as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Blackfathom Villainy",
+            ["zone"] = "Blackfathom Deeps",
+        },
+        [6562] = {
+            ["chain"] = {
+                ["next"] = 6563,
+            },
+            ["narrative"] = "Je'neu Sancrea needs help at Zoram'gar Outpost on the western coast of Ashenvale. Tsunaman sends you to him, but warns you: the road crosses lands where you will be met with hostility.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Trouble in the Deeps",
+            ["zone"] = "Blackfathom Deeps",
+        },
+        [6563] = {
+            ["chain"] = {
+                ["prev"] = 6562,
+            },
+            ["narrative"] = "At Zoram'gar, Je'neu Sancrea explains why he needs help: the naga are harvesting crystals rich in elemental power in Blackfathom Deeps. He fears they could become dangerous arcane components. Until their plans are understood, the naga must not use them. Bring him 20 Sapphires of Aku'Mai.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Essence of Aku'Mai",
+            ["zone"] = "Blackfathom Deeps",
+        },
+        [6564] = {
+            ["chain"] = {
+                ["next"] = 6565,
+            },
+            ["narrative"] = "In Blackfathom Deeps you find a damp note. Its author orders crystals gathered to strengthen the aquamancers' summonings, and means to use that power to appease Aku'Mai and return the world to the rule of the Old Gods. Je'neu Sancrea in Ashenvale should hear of this.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Allegiance to the Old Gods",
+            ["zone"] = "Blackfathom Deeps",
+        },
+        [6565] = {
+            ["chain"] = {
+                ["prev"] = 6564,
+            },
+            ["narrative"] = "Je'neu Sancrea has read the note: behind the scheme stands Lorgus Jett, who would bend nature's spirits to serve a cult devoted to chaos. Je'neu is too weak to stop him himself. Descend into Blackfathom Deeps and kill Lorgus Jett before his plan advances any further.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Allegiance to the Old Gods",
+            ["zone"] = "Blackfathom Deeps",
+        },
         [6568] = {
             ["chain"] = {
                 ["next"] = 6569,
@@ -9016,6 +9340,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Lost Fragments",
             ["zone"] = "the Badlands",
         },
+        [6921] = {
+            ["narrative"] = "The Twilight's Hammer has taken hold of the ruins of Blackfathom Deeps and may be forcing the region's elements to its will. Je'neu Sancrea tells of a core that records the elemental activity there. With it, he and the Earthen Ring might find a way to end that influence. Bring him the Fathom Core.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Amongst the Ruins",
+            ["zone"] = "Blackfathom Deeps",
+        },
         [6922] = {
             ["narrative"] = "The defeated Baron Aquanis leaves behind a globe that seems to have given him his power. Its water looks foul, and its shell resists all force. Je'neu Sancrea may be able to explain what you have found.",
             ["review"] = "checked",
@@ -9032,6 +9363,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Lack of Surplus",
             ["zone"] = "the Swamp of Sorrows",
+        },
+        [6981] = {
+            ["chain"] = {
+                ["next"] = 3369,
+            },
+            ["narrative"] = "Deep in the Wailing Caverns you found a brilliant green shard. It is solid, yet something like smoke swirls beneath its surface, an unsettling sight. Someone in Ratchet may know more. There, Sputtervalve sends you on to Falla Sagewind, who camps on the hill above the caverns.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Glowing Shard",
+            ["zone"] = "Wailing Caverns",
         },
         [699] = {
             ["chain"] = {
@@ -11569,6 +11910,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Cry of the Thunderhawk",
             ["zone"] = "the Barrens",
         },
+        [914] = {
+            ["chain"] = {
+                ["prev"] = 1490,
+            },
+            ["narrative"] = "Nara Wildmane has seen their faces: the Druids of the Fang once meant to heal the Barrens, but now they want to reshape it after their twisted dreams. Four leaders command them, and each carries a dream gem. Descend into the Wailing Caverns, defeat Cobrahn, Anacondra, Pythas and Serpentis, and bring their gems to Nara in Thunder Bluff.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Leaders of the Fang",
+            ["zone"] = "Wailing Caverns",
+        },
         [9165] = {
             ["narrative"] = "With your help the caravan fought its way through the Scourge attacks, and Guard Didier is relieved. Now Field Marshal Chambers only has to sign your writ of safe passage, and he warns you to mind your words around the field marshal. Take the signed writ to Dispatch Commander Metz.",
             ["review"] = "checked",
@@ -11626,6 +11977,20 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Scouring the Desert",
             ["zone"] = "Silithus",
+        },
+        [959] = {
+            ["narrative"] = "While unloading a shipment from Booty Bay, Crane Operator Bigglefuzz lifted too much at once and sent the crates crashing down. In the chaos, Mad Magglish grabbed a bottle of 99-year-old port and fled into the Wailing Caverns. The wine was a gift from Baron Revilgaz to Gazlowe, and the dockmaster is breathing down the crane operator's neck. Get the bottle back.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Trouble at the Docks",
+            ["zone"] = "Wailing Caverns",
+        },
+        [962] = {
+            ["narrative"] = "The Royal Apothecary Society sent Apothecary Zamah to Thunder Bluff. She has studied a specimen of serpentbloom, a rare herb that grows only in the deepest reaches of the Wailing Caverns, and believes a larger supply could serve the Forsaken cause well. She has sent gatherers before; none came back. Bring her ten blooms.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Serpentbloom",
+            ["zone"] = "Wailing Caverns",
         },
         [964] = {
             ["chain"] = {
