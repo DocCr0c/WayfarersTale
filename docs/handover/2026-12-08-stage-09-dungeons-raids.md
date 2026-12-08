@@ -42,7 +42,6 @@ Date: 2026-12-08
 ## Follow-up
 
 - Existing western-plaguelands/5462 writes "Hoffnung des Lichts" for Light's Hope Chapel; check the client name.
-- Earlier zone texts may use "Eisenschmiede"; this client says "Ironforge".
 - Chain steps without stories still break some chains: Valthalak amulet lead-ins (8962–8965, 8985–8988, 8994),
   5727 (Thrall/Neeru), 3906 (Pyron), 4941, 1109's Kraul lead-in, 7508's earlier Quel'Serrar steps are written to
   stand alone.
