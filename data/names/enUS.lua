@@ -37,5 +37,11 @@ return {
     ["zone:139"] = "the Eastern Plaguelands",
     ["zone:618"] = "Winterspring",
     ["zone:1377"] = "Silithus",
+    ["zone:85"] = "Tirisfal Glades",
+    ["zone:154"] = "Deathknell",
+    ["zone:130"] = "Silverpine Forest",
+    ["zone:215"] = "Mulgore",
+    ["zone:220"] = "Red Cloud Mesa",
+    ["zone:221"] = "Camp Narache",
     ["npc:8479"] = "Velarok Windblade",
 }
