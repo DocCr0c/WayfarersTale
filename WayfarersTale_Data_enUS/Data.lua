@@ -51,6 +51,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:11829"] = "Un'Goro Ash",
         ["item:11835"] = "Gorishi Queen Brain",
         ["item:11837"] = "Gorishi Scent Gland",
+        ["item:1206"] = "Moss Agate",
         ["item:12219"] = "Unadorned Seal of Ascension",
         ["item:12283"] = "Broodling Essence",
         ["item:12334"] = "Frostmaul Shards",
@@ -131,6 +132,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:21982"] = "Ogre Warbeads",
         ["item:21984"] = "Left Piece of Lord Valthalak's Amulet",
         ["item:22224"] = "Jeering Spectre's Essence",
+        ["item:2842"] = "Silver Bar",
         ["item:2868"] = "Patterned Bronze Bracers",
         ["item:3155"] = "Remedy of Arugal",
         ["item:3388"] = "Strong Troll's Blood Potion",
@@ -425,6 +427,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:15181"] = "Commander Mar'alith",
         ["npc:15182"] = "Vish Kozus",
         ["npc:15183"] = "Geologist Larksbane",
+        ["npc:15188"] = "Cenarion Emissary Blackhoof",
         ["npc:15189"] = "Beetix Ficklespragg",
         ["npc:1519"] = "Deathguard Simmer",
         ["npc:15190"] = "Noggle Ficklespragg",
@@ -593,6 +596,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3292"] = "Brewmaster Drohn",
         ["npc:3293"] = "Rezlak",
         ["npc:3304"] = "Master Vornal",
+        ["npc:3309"] = "Karus",
         ["npc:3310"] = "Doras",
         ["npc:3336"] = "Takrin Pathseeker",
         ["npc:3337"] = "Kargal Battlescar",
@@ -724,6 +728,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:6928"] = "Innkeeper Grosk",
         ["npc:6929"] = "Innkeeper Gryshka",
         ["npc:6986"] = "Dran Droffers",
+        ["npc:6987"] = "Malton Droffers",
         ["npc:7010"] = "Zilzibin Drumlore",
         ["npc:715"] = "Hemet Nesingwary",
         ["npc:716"] = "Barnil Stonepot",
@@ -913,6 +918,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:46"] = "the Burning Steppes",
         ["zone:47"] = "the Hinterlands",
         ["zone:490"] = "Un'Goro Crater",
+        ["zone:493"] = "Moonglade",
         ["zone:51"] = "the Searing Gorge",
         ["zone:618"] = "Winterspring",
         ["zone:718"] = "Wailing Caverns",
@@ -968,6 +974,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Arugal Must Die",
             ["zone"] = "Shadowfang Keep",
+        },
+        [1018] = {
+            ["chain"] = {
+                ["next"] = 1123,
+            },
+            ["narrative"] = "Beyond Tanaris and Gadgetzan, deep in the west, stretches a hostile wasteland that few know anything about. The Cenarion Circle needs capable volunteers it can trust to explore it on its behalf. Warcaller Gorlach is spreading the call in Orgrimmar. If it speaks to you, seek out Arch Druid Hamuul Runetotem on the Elder Rise in Thunder Bluff.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The New Frontier",
+            ["zone"] = "Orgrimmar",
         },
         [1036] = {
             ["chain"] = {
@@ -1429,6 +1445,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Rabine Saturna",
             ["zone"] = "Thunder Bluff",
         },
+        [1124] = {
+            ["chain"] = {
+                ["next"] = 1125,
+                ["prev"] = 1123,
+            },
+            ["narrative"] = "Rabine Saturna tells you of Silithus, a wasteland west of Un'Goro Crater. Long ago the night elves fought an ancient war there against an alien evil and sealed it away. Now the signs are growing that it is stirring again. Layo Starstrike works for the Circle in those wastes. Take Rabine's letter to him; you'll find him near the Valor's Rest graveyard.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Wasteland",
+            ["zone"] = "Moonglade",
+        },
         [1125] = {
             ["chain"] = {
                 ["next"] = 1126,
@@ -1527,6 +1554,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Swarm Grows",
             ["zone"] = "the Barrens",
+        },
+        [1146] = {
+            ["chain"] = {
+                ["next"] = 1147,
+                ["prev"] = 1145,
+            },
+            ["narrative"] = "The insects are more dangerous than anyone thought. A war party was sent to drive dwarves from their dig site in Thousand Needles, but insects poured out of a cave and nearly wiped it out. One hunter made it back badly wounded; the survivors are holding out at the edge of the Shimmering Flats. Belgrom Rockmaul will not let this threat stand. Take his sealed note to Moktar Krin.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Swarm Grows",
+            ["zone"] = "Orgrimmar",
         },
         [1147] = {
             ["chain"] = {
@@ -1796,6 +1834,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Parts of the Swarm",
             ["zone"] = "Thousand Needles",
         },
+        [1185] = {
+            ["chain"] = {
+                ["prev"] = 6845,
+            },
+            ["narrative"] = "Umber has done it: beneath the chitin there really was a journal, written in an old dialect related to Darnassian. For the Cenarion Circle the find is of great value, and Rabine Saturna is thrilled as well. The archivist means to study every page thoroughly, even if that takes a while. Let Umber explain why this book matters so much.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "Under the Chitin Was...",
+            ["zone"] = "Moonglade",
+        },
         [1186] = {
             ["chain"] = {
                 ["next"] = 1187,
@@ -1848,6 +1896,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Keeping Pace",
+            ["zone"] = "Thousand Needles",
+        },
+        [1191] = {
+            ["narrative"] = "Zamek is ready. He will stir up a commotion over at the Brassbolts' camp and lure Rizzle away from his plans. Then every second counts: grab the plans before the gnome returns, so Pozzik can finally learn what the competition is using to make their cars so fast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Zamek's Distraction",
             ["zone"] = "Thousand Needles",
         },
         [1192] = {
@@ -2928,6 +2983,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Reclaimed Treasures",
             ["zone"] = "Uldaman",
         },
+        [235] = {
+            ["narrative"] = "The Horde is strengthening its outposts in Ashenvale, north of the Barrens, and is looking for adventurers eager to make a name for themselves there. Warcaller Gorlach calls you to a great hunt: Senani Thunderheart is organizing it from Splintertree Post. Head north and report to her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Ashenvale Hunt",
+            ["zone"] = "Orgrimmar",
+        },
         [238] = {
             ["chain"] = {
                 ["next"] = 243,
@@ -3536,6 +3598,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Return of the Ring",
             ["zone"] = "Gnomeregan",
+        },
+        [2950] = {
+            ["chain"] = {
+                ["prev"] = 2949,
+            },
+            ["narrative"] = "The engraving led you to Nogg. He has no wish to take the ring from you; if anything, he is grateful for your news about the Dark Iron dwarves. So he offers to improve the piece: a lattice of silver and agate would strengthen its magic. For that he needs a Silver Bar, a Moss Agate and 30 silver coins for his trouble.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Nogg's Ring Redo",
+            ["zone"] = "Orgrimmar",
         },
         [2951] = {
             ["narrative"] = "Among the gnomes holding out in this room against the madness outside stands the Sparklematic 5200. Its plaque promises to restore the shine to grimy valuables. Put a grime-encrusted object inside and drop in three silver coins, and the machine will get to work.",
@@ -4696,6 +4768,12 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "At War With The Scarlet Crusade",
             ["zone"] = "Tirisfal Glades",
+        },
+        [3721] = {
+            ["narrative"] = "Thanks to you, all three OOX robots are safely back, and Oglethorpe Obnoticus wants to show his gratitude. He has built you an OOX of your own, a little mechanical chicken modeled on the big ones, though he has switched off its combat and homing systems. It is meant to remind you of your rescues in Tanaris, the Hinterlands and Feralas.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Booty Bay",
         },
         [374] = {
             ["chain"] = {
@@ -5923,6 +6001,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Lost!",
             ["zone"] = "Un'Goro Crater",
         },
+        [4494] = {
+            ["chain"] = {
+                ["next"] = 4496,
+            },
+            ["narrative"] = "Zilzibin Drumlore has studied the silithid and considers them a danger to all life, since they seem bent on devouring everything that does not belong to their own world. He suspects their strength comes from Un'Goro Crater. Alchemist Pestlezugg in Gadgetzan is trying to trace the infestation and could use this theory. Travel to Tanaris and deliver it to him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "March of the Silithid",
+            ["zone"] = "Orgrimmar",
+        },
         [4496] = {
             ["chain"] = {
                 ["prev"] = 4494,
@@ -6022,6 +6110,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Recipe For Death",
             ["zone"] = "Silverpine Forest",
+        },
+        [4511] = {
+            ["chain"] = {
+                ["prev"] = 4509,
+            },
+            ["narrative"] = "Zilzibin Drumlore has read Alchemist Pestlezugg's report and thanks you for your efforts in Un'Goro Crater. Yet he doubts the silithid truly come from there and fears an even mightier presence lurks somewhere else. While he mulls it over, he hands you a bank voucher. Take it to Karus in the bank of Orgrimmar, where a gift from Zilzibin's vault awaits.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Calm Before the Storm",
+            ["zone"] = "Orgrimmar",
         },
         [452] = {
             ["narrative"] = "Deathstalker Faerleia says you have arrived just in time: the Pyrewood Council is about to return. Arugal is busy in Shadowfang Keep and uses the Council as puppets to control the mindless villagers. Without that guidance, Faerleia believes, Arugal's sons will turn against him. She cannot face the Council alone. Help her destroy it in the Dark Lady's name.",
@@ -8449,6 +8547,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Power to Destroy...",
             ["zone"] = "Ragefire Chasm",
         },
+        [5726] = {
+            ["chain"] = {
+                ["next"] = 5727,
+            },
+            ["narrative"] = "Thrall suspects that traitors hide within the Horde, a conspiracy driven by greed and hunger for power. He cannot move against them openly without warning the whole network. Someone like you, on the other hand, hardly draws notice. Go to the cave east of Orgrimmar where the Burning Blade has dug in, and get hold of a lieutenant's insignia there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Hidden Enemies",
+            ["zone"] = "Orgrimmar",
+        },
+        [5727] = {
+            ["chain"] = {
+                ["next"] = 5728,
+                ["prev"] = 5726,
+            },
+            ["narrative"] = "Thrall has long known that Neeru Fireblade works for the Burning Blade inside Orgrimmar. Rather than seize the warlock, he means to use him: through Neeru there may be a way into the Shadow Council. Take him the insignia and speak to him as if you were one of his own. Watch whether he believes you, then report back to Thrall.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Hidden Enemies",
+            ["zone"] = "Orgrimmar",
+        },
         [5728] = {
             ["chain"] = {
                 ["next"] = 5729,
@@ -8460,6 +8579,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Hidden Enemies",
             ["zone"] = "Ragefire Chasm",
         },
+        [5729] = {
+            ["chain"] = {
+                ["next"] = 5730,
+                ["prev"] = 5728,
+            },
+            ["narrative"] = "The death of his leaders in Ragefire Chasm has sent Neeru Fireblade into a rage. To Thrall that is an opportunity: an agitated man confides more easily, and there is now a gap in Neeru's ranks. Go back to him, but don't be too obvious. You may learn more about the Burning Blade, perhaps even about the Shadow Council itself.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Hidden Enemies",
+            ["zone"] = "Orgrimmar",
+        },
         [573] = {
             ["chain"] = {
                 ["prev"] = 571,
@@ -8469,6 +8599,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Mok'thardin's Enchantment",
             ["zone"] = "Stranglethorn Vale",
+        },
+        [5730] = {
+            ["chain"] = {
+                ["prev"] = 5729,
+            },
+            ["narrative"] = "Neeru Fireblade takes you for a lieutenant of the Burning Blade and speaks to you openly. His work with the Searing Blade has failed. Now he means to contain the Shadow Council's losses in Ragefire Chasm and is sending agents into the Barrens and Ashenvale. He has no idea whom you really serve. Go to Thrall and tell him everything you have learned.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Hidden Enemies",
+            ["zone"] = "Orgrimmar",
         },
         [5741] = {
             ["chain"] = {
@@ -9457,6 +9597,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Return to Podrig",
             ["zone"] = "Silverpine Forest",
         },
+        [635] = {
+            ["narrative"] = "The moment the pendant rests in your hand, you sense a silent plea, as if someone badly needs help. In your mind's eye a radiant crystal appears, high in the mountains of northern the Arathi Highlands. Whatever is calling to you through the stone seems to be waiting there. Follow the image and seek out the crystal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Crystal in the Mountains",
+            ["zone"] = "the Arathi Highlands",
+        },
         [6361] = {
             ["chain"] = {
                 ["next"] = 6362,
@@ -9772,6 +9919,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Freedom to Ruul",
             ["zone"] = "Ashenvale",
         },
+        [649] = {
+            ["chain"] = {
+                ["next"] = 650,
+            },
+            ["narrative"] = "Dran Droffers has heard of a stash of honey ripple, a rare liquor stored at an abandoned Horde outpost in the Hinterlands. The tavern in Orgrimmar pays well for it, and better still if the bottles arrive in their original packaging. Dran means to keep a few for his own collection anyway. His son Malton Droffers knows who can package the goods. Go and talk to him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ripple Recovery",
+            ["zone"] = "Orgrimmar",
+        },
+        [650] = {
+            ["chain"] = {
+                ["next"] = 77,
+                ["prev"] = 649,
+            },
+            ["narrative"] = "Malton Droffers knows just the man for the ripple: Gilveradin Sunchaser, a high elf with a nose so keen he knows every wine by its bouquet. He also knows how to package bottles properly. His camp lies in the Hinterlands. Malton expects the elf to ask for a few bottles as his fee and has already allowed for that. What matters is that his father ends up with two bottles for his collection.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ripple Recovery",
+            ["zone"] = "Orgrimmar",
+        },
         [6503] = {
             ["narrative"] = "Alliance outrunners have left Silverwing Outpost and are hiding near Horde territory. Kuray'bin wants them stopped before they learn more about the Horde's defenses.",
             ["review"] = "checked",
@@ -9979,6 +10147,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Allegiance to the Old Gods",
             ["zone"] = "Blackfathom Deeps",
+        },
+        [6567] = {
+            ["chain"] = {
+                ["next"] = 6568,
+                ["prev"] = 6566,
+            },
+            ["narrative"] = "Rend Blackhand is dead, but the Black Dragonflight that shielded him is not. Thrall has learned from one of his champions that there may be a way into Onyxia's Lair. Rexxar knows more about it. The loner roams Desolace between the Stonetalon Mountains and Feralas. Search the roads there until you find him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Champion of the Horde",
+            ["zone"] = "Orgrimmar",
         },
         [6568] = {
             ["chain"] = {
@@ -10428,6 +10607,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Umber, Archivist",
             ["zone"] = "Silithus",
+        },
+        [6845] = {
+            ["chain"] = {
+                ["prev"] = 6844,
+            },
+            ["narrative"] = "Umber hasn't gotten far with the chitin crust yet. Whether there really is a book inside, and how much of it can be saved, will take time. Meanwhile Rabine Saturna should hear what you accomplished in Silithus, and the Cenarion Circle wishes to thank you. Go to Rabine in the village of Nighthaven and report.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Uncovering Past Secrets",
+            ["zone"] = "Moonglade",
         },
         [687] = {
             ["chain"] = {
@@ -11655,6 +11844,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Ak'Zeloth",
             ["zone"] = "Durotar",
         },
+        [81] = {
+            ["chain"] = {
+                ["prev"] = 77,
+            },
+            ["narrative"] = "The ripple is packed: Gilveradin Sunchaser has bedded the bottles in a barrel so carefully that even a long journey won't harm them. It hasn't escaped the elf that Dran Droffers is skimming a few extra bottles for himself. Still, he sends you to Orgrimmar with the barrel. And give Malton Droffers greetings from his old drinking companions: it's high time he dropped by again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ripple Delivery",
+            ["zone"] = "Orgrimmar",
+        },
         [812] = {
             ["narrative"] = "A scorpid sting has poisoned Rhinag, and he grows weaker by the hour. He fears little time is left. Kor'ghan knows of an antidote, but someone must fetch it and bring it back in time.",
             ["review"] = "checked",
@@ -11839,6 +12038,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Oran's Gratitude",
             ["zone"] = "the Hinterlands",
+        },
+        [8276] = {
+            ["chain"] = {
+                ["next"] = 8280,
+            },
+            ["narrative"] = "Near silithid hives all across Azeroth, the ground is trembling. To the Cenarion Circle it is a sign that the insects are massing for an advance. Cenarion Emissary Blackhoof calls the champions of the Horde to Silithus to strike before the swarms do. Report to Windcaller Proudhorn at Cenarion Hold.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Taking Back Silithus",
+            ["zone"] = "Orgrimmar",
         },
         [8277] = {
             ["narrative"] = "Noggle Ficklespragg came back from gathering herbs with a poison that Beetix Ficklespragg has only managed to slow. To brew an antidote, she needs samples from the creatures that may have attacked him: stingers from Stonelash scorpids and fangs from sand skitterers in the northern desert.",
@@ -12295,6 +12504,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Conscript of the Horde",
             ["zone"] = "Durotar",
+        },
+        [841] = {
+            ["chain"] = {
+                ["prev"] = 379,
+            },
+            ["narrative"] = "You need another power source for the testing kit? Chief Engineer Bilgewhizzle doesn't even ask whether the old one gave out or got lost in the sand. He just grins and is happy to sell you a new one. This time, though, his thirst is greater: bring him ten water pouches from the Wastewander nomads, and you can get back to work.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Another Power Source?",
+            ["zone"] = "Tanaris",
         },
         [842] = {
             ["chain"] = {
@@ -13308,6 +13527,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Harvester",
             ["zone"] = "the Barrens",
         },
+        [8978] = {
+            ["chain"] = {
+                ["prev"] = 8928,
+            },
+            ["narrative"] = "The device is done: Mux Manascrambler has finished assembling the Extra-Dimensional Ghost Revealer. With it, Mokvar hopes to make contact with Anthion. Take it to him in Orgrimmar. And if anyone asks you about an engineer for supernatural jobs, Mux would very much like you to recommend him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Mokvar",
+            ["zone"] = "Orgrimmar",
+        },
         [898] = {
             ["narrative"] = "Gilthares Firebough survived the sinking of his ship but was imprisoned in Northwatch Hold as an enemy of the Alliance. He needs protection to escape and make his way back to Ratchet.",
             ["review"] = "checked",
@@ -13520,6 +13749,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Dressing the Part",
             ["zone"] = "Stranglethorn Vale",
+        },
+        [936] = {
+            ["chain"] = {
+                ["next"] = 3761,
+            },
+            ["narrative"] = "The Cenarion Circle is looking for seasoned adventurers for an important research project. Innkeeper Gryshka doesn't know the details; she is only passing the word along. The work is led by Arch Druid Hamuul Runetotem. Travel to Thunder Bluff and ask him on the Elder Rise how you can help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Assisting Arch Druid Runetotem",
+            ["zone"] = "Orgrimmar",
         },
         [9416] = {
             ["chain"] = {

@@ -31,6 +31,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:11829"] = "Un'Goro-Asche",
         ["item:11835"] = "Gehirn der Gorishischwarmkönigin",
         ["item:11837"] = "Gorishiduftdrüse",
+        ["item:1206"] = "Moosachat",
         ["item:12334"] = "Frosthagelsplitter",
         ["item:12360"] = "Arkanitbarren",
         ["item:12738"] = "Dalsons Plumpskloschlüssel",
@@ -79,6 +80,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:21938"] = "Magmakern",
         ["item:21982"] = "Ogerkriegsperlen",
         ["item:22224"] = "Essenz eines spöttischen Geisterwesens",
+        ["item:2842"] = "Silberbarren",
         ["item:3388"] = "Starker Trollbluttrank",
         ["item:3477"] = "Krabblersekret",
         ["item:3496"] = "Berglöwenblut",
@@ -353,6 +355,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:15181"] = "Kommandant Mar'alith",
         ["npc:15182"] = "Vish Kozus",
         ["npc:15183"] = "Geologin Larksbane",
+        ["npc:15188"] = "Abgesandter Blackhoof",
         ["npc:15189"] = "Beetix Ficklespragg",
         ["npc:1519"] = "Todeswache Simmer",
         ["npc:15190"] = "Noggle Ficklespragg",
@@ -523,6 +526,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3292"] = "Braumeister Drohn",
         ["npc:3293"] = "Rezlak",
         ["npc:3304"] = "Meister Vornal",
+        ["npc:3309"] = "Karus",
         ["npc:3310"] = "Doras",
         ["npc:3336"] = "Takrin Pathseeker",
         ["npc:3337"] = "Kargal Battlescar",
@@ -653,6 +657,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:6928"] = "Gastwirt Grosk",
         ["npc:6929"] = "Gastwirtin Gryshka",
         ["npc:6986"] = "Dran Droffers",
+        ["npc:6987"] = "Malton Droffers",
         ["npc:7010"] = "Zilzibin Drumlore",
         ["npc:715"] = "Hemet Nesingwary",
         ["npc:716"] = "Barnil Stonepot",
@@ -840,6 +845,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:46"] = "Brennende Steppe",
         ["zone:47"] = "Hinterland",
         ["zone:490"] = "Un'Goro Krater",
+        ["zone:493"] = "Moonglade",
         ["zone:51"] = "Sengende Schlucht",
         ["zone:618"] = "Winterspring",
         ["zone:718"] = "Höhlen des Wehklagens",
@@ -900,6 +906,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Herr der Burg muss fallen.",
             ["title"] = "Arugal muss sterben",
             ["zone"] = "Burg Schattenfang",
+        },
+        [1018] = {
+            ["chain"] = {
+                ["next"] = 1123,
+            },
+            ["narrative"] = "Jenseits von Tanaris und Gadgetzan, tief im Westen, erstreckt sich ein lebensfeindliches Ödland, über das kaum jemand etwas weiß. Der Zirkel des Cenarius braucht fähige Freiwillige, denen er vertrauen kann und die es in seinem Auftrag erkunden. Kriegsrufer Gorlach verbreitet den Aufruf in Orgrimmar. Wenn du dich angesprochen fühlst, such Erzdruide Hamuul Runetotem auf der Anhöhe der Ältesten in Thunder Bluff auf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Zirkel ruft Freiwillige an die Grenzen Kalimdors.",
+            ["title"] = "Die neue Grenze",
+            ["zone"] = "Orgrimmar",
         },
         [1036] = {
             ["chain"] = {
@@ -1410,6 +1427,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Rabine Saturna",
             ["zone"] = "Thunder Bluff",
         },
+        [1124] = {
+            ["chain"] = {
+                ["next"] = 1125,
+                ["prev"] = 1123,
+            },
+            ["narrative"] = "Rabine Saturna erzählt dir von Silithus, einer Einöde westlich des Un'Goro Kraters. Dort führten die Nachtelfen einst einen uralten Krieg gegen ein fremdartiges Böses und versiegelten es. Nun mehren sich die Zeichen, dass es sich wieder regt. Layo Starstrike arbeitet für den Zirkel in dieser Wüste. Bring ihm Rabines Brief; du findest ihn beim Friedhof Heldenwacht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein altes Böses regt sich in der Wüste.",
+            ["title"] = "Einöde",
+            ["zone"] = "Moonglade",
+        },
         [1125] = {
             ["chain"] = {
                 ["next"] = 1126,
@@ -1518,6 +1547,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Warnung für Orgrimmar.",
             ["title"] = "Der Schwarm wächst",
             ["zone"] = "Brachland",
+        },
+        [1146] = {
+            ["chain"] = {
+                ["next"] = 1147,
+                ["prev"] = 1145,
+            },
+            ["narrative"] = "Die Insekten sind gefährlicher als gedacht. Ein Kriegstrupp sollte Zwerge von ihrer Grabungsstätte in Tausend Nadeln vertreiben, doch dann quollen Insekten aus einer Höhle und rieben ihn fast auf. Ein Jäger kam schwer verletzt zurück, die Überlebenden harren am Rand der schimmernden Ebene aus. Belgrom Rockmaul will diese Bedrohung nicht dulden. Bring seine versiegelte Notiz zu Moktar Krin.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Neue Befehle für einen angeschlagenen Kriegstrupp.",
+            ["title"] = "Der Schwarm wächst",
+            ["zone"] = "Orgrimmar",
         },
         [1147] = {
             ["chain"] = {
@@ -1814,6 +1855,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Teile des Schwarms",
             ["zone"] = "Tausend Nadeln",
         },
+        [1185] = {
+            ["chain"] = {
+                ["prev"] = 6845,
+            },
+            ["narrative"] = "Umber hat es geschafft: Unter dem Chitin kam tatsächlich ein Tagebuch zum Vorschein, verfasst in einer alten Mundart, die mit der Sprache der Nachtelfen verwandt ist. Für den Zirkel des Cenarius ist der Fund von großem Wert, und auch Rabine Saturna ist begeistert. Der Archivar will jede Seite gründlich studieren, auch wenn das dauert. Lass dir erklären, warum dieses Buch so viel bedeutet.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Was verbarg sich unter dem Chitin?",
+            ["title"] = "Unter dem Chitin war...",
+            ["zone"] = "Moonglade",
+        },
         [1186] = {
             ["chain"] = {
                 ["next"] = 1187,
@@ -1871,6 +1923,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Blick in die Pläne der Konkurrenz.",
             ["title"] = "Tempo halten",
+            ["zone"] = "Tausend Nadeln",
+        },
+        [1191] = {
+            ["narrative"] = "Zamek ist bereit. Er wird drüben bei den Brassbolts für ordentlich Wirbel sorgen und Rizzle von seinen Plänen weglocken. Dann zählt jede Sekunde: Schnapp dir die Pläne, bevor der Gnom zurückkommt, damit Pozzik endlich erfährt, womit die Konkurrenz ihre Wagen so schnell macht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zeit für ein Ablenkungsmanöver.",
+            ["title"] = "Zameks Ablenkungsmanöver",
             ["zone"] = "Tausend Nadeln",
         },
         [1192] = {
@@ -3064,6 +3124,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Wiederbeschaffte Schätze",
             ["zone"] = "Uldaman",
         },
+        [235] = {
+            ["narrative"] = "Die Horde stärkt ihre Außenposten in Ashenvale, nördlich des Brachlands, und sucht Abenteurer, die sich dort einen Namen machen wollen. Kriegsrufer Gorlach ruft dich zu einer großen Jagd: Senani Thunderheart plant sie vom Splintertreeposten aus. Zieh nach Norden und melde dich bei ihr.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Kriegsrufer sucht Jäger für den Norden.",
+            ["title"] = "Die Jagd in Ashenvale",
+            ["zone"] = "Orgrimmar",
+        },
         [238] = {
             ["chain"] = {
                 ["next"] = 243,
@@ -3737,6 +3805,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Gravur führt nach Orgrimmar.",
             ["title"] = "Die Rückkehr des Rings",
             ["zone"] = "Gnomeregan",
+        },
+        [2950] = {
+            ["chain"] = {
+                ["prev"] = 2949,
+            },
+            ["narrative"] = "Die Gravur hat dich zu Nogg geführt. Er will dir den Ring nicht abnehmen, im Gegenteil: Für deine Neuigkeiten über die Dunkeleisenzwerge ist er dir dankbar. Deshalb bietet er an, das Schmuckstück zu verbessern. Ein Gitter aus Silber und Achat würde seine Magie verstärken. Dafür braucht er einen Silberbarren, einen Moosachat und 30 Silbermünzen für seine Mühe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ring, der noch mehr kann.",
+            ["title"] = "Noggs Ringerneuerung",
+            ["zone"] = "Orgrimmar",
         },
         [2951] = {
             ["narrative"] = "Inmitten der Gnome, die sich in diesem Raum gegen den Wahnsinn draußen behaupten, steht der Funkelmat 5200. Seine Plakette verspricht, verdreckten Wertsachen ihren Glanz zurückzugeben. Leg einen schmutzverkrusteten Gegenstand hinein und wirf drei Silbermünzen ein, dann legt die Maschine los.",
@@ -5018,6 +5097,13 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Anschlag auf einen gut bewachten Captain.",
             ["title"] = "Krieg mit dem Scharlachroten Kreuzzug",
             ["zone"] = "Tirisfal",
+        },
+        [3721] = {
+            ["narrative"] = "Dank dir sind alle drei OOX-Roboter heil zurück, und Oglethorpe Obnoticus möchte sich bedanken. Er hat dir einen eigenen OOX gebaut, ein kleines mechanisches Huhn nach dem Vorbild der großen. Kampf- und Heimkehrsysteme hat er allerdings abgeschaltet. Es soll dich an deine Rettungen in Tanaris, im Hinterland und in Feralas erinnern.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Oglethorpe Obnoticus will sich für deine Hilfe erkenntlich zeigen.",
+            ["zone"] = "Booty Bay",
         },
         [374] = {
             ["chain"] = {
@@ -6371,6 +6457,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Verloren!",
             ["zone"] = "Un'Goro Krater",
         },
+        [4494] = {
+            ["chain"] = {
+                ["next"] = 4496,
+            },
+            ["narrative"] = "Zilzibin Drumlore hat die Silithiden studiert und hält sie für eine Gefahr für alles Leben, denn sie scheinen alles verschlingen zu wollen, was nicht zu ihrer eigenen Welt gehört. Er vermutet, dass ihre Stärke aus dem Un'Goro Krater stammt. Alchimist Pestlezugg in Gadgetzan versucht, dem Befall auf die Spur zu kommen, und kann diese Theorie gut gebrauchen. Reise nach Tanaris und überbring sie ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Theorie über die Herkunft der Silithiden.",
+            ["title"] = "Der Marsch der Silithiden",
+            ["zone"] = "Orgrimmar",
+        },
         [4496] = {
             ["chain"] = {
                 ["prev"] = 4494,
@@ -6481,6 +6578,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Moos und ein Tumor für die neue Seuche.",
             ["title"] = "Rezept für den Tod",
             ["zone"] = "Silberwald",
+        },
+        [4511] = {
+            ["chain"] = {
+                ["prev"] = 4509,
+            },
+            ["narrative"] = "Zilzibin Drumlore hat den Bericht von Alchimist Pestlezugg gelesen und dankt dir für deinen Einsatz im Un'Goro Krater. Doch er zweifelt, ob die Silithiden wirklich von dort stammen, und fürchtet, dass anderswo eine noch mächtigere Brut lauert. Während er darüber nachdenkt, gibt er dir einen Bankgutschein. Bring ihn zu Karus in der Bank von Orgrimmar; dort wartet ein Geschenk aus Zilzibins Schließfach.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Dankeschön, das in der Bank wartet.",
+            ["title"] = "Die Ruhe vor dem Sturm",
+            ["zone"] = "Orgrimmar",
         },
         [452] = {
             ["narrative"] = "Todespirscherin Faerleia sagt, du kommst gerade rechtzeitig: Der Rat von Pyrewood kehrt gleich zurück. Arugal ist anderweitig in seiner Burg beschäftigt und lenkt die willenlosen Dorfbewohner über den Rat, seine Marionetten. Ohne diese Führung, glaubt Faerleia, wenden sich Arugals Söhne gegen ihn. Allein schafft sie es nicht. Hilf ihr, den Rat im Namen der Dunklen Fürstin zu vernichten.",
@@ -9159,6 +9267,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Macht der Zerstörung...",
             ["zone"] = "Ragefireabgrund",
         },
+        [5726] = {
+            ["chain"] = {
+                ["next"] = 5727,
+            },
+            ["narrative"] = "Thrall ahnt, dass sich Verräter in der Horde verbergen, eine Verschwörung aus Gier und Machthunger. Offen kann er nicht gegen sie vorgehen, ohne das ganze Netz zu warnen. Jemand wie du fällt dagegen kaum auf. Geh in die Höhle östlich von Orgrimmar, in der sich die Burning Blade eingenistet hat, und beschaffe dir dort die Insignie eines Offiziers.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Kriegshäuptling braucht jemanden, der unauffällig ermittelt.",
+            ["title"] = "Verborgene Feinde",
+            ["zone"] = "Orgrimmar",
+        },
+        [5727] = {
+            ["chain"] = {
+                ["next"] = 5728,
+                ["prev"] = 5726,
+            },
+            ["narrative"] = "Thrall weiß längst, dass Neeru Fireblade in Orgrimmar für die Burning Blade arbeitet. Doch statt den Hexenmeister festzunehmen, will er ihn benutzen: Über ihn führt vielleicht ein Weg zum Schattenrat. Bring Neeru die Insignie und sprich mit ihm, als wärst du einer der Seinen. Achte darauf, ob er dir glaubt, und berichte dann Thrall.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gefährliches Spiel mit falscher Identität.",
+            ["title"] = "Verborgene Feinde",
+            ["zone"] = "Orgrimmar",
+        },
         [5728] = {
             ["chain"] = {
                 ["next"] = 5729,
@@ -9171,6 +9302,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Verborgene Feinde",
             ["zone"] = "Ragefireabgrund",
         },
+        [5729] = {
+            ["chain"] = {
+                ["next"] = 5730,
+                ["prev"] = 5728,
+            },
+            ["narrative"] = "Der Tod seiner Anführer im Ragefireabgrund hat Neeru Fireblade in Rage versetzt. Für Thrall ist das eine Gelegenheit: Wer aufgewühlt ist, vertraut sich leichter jemandem an, und in Neerus Reihen klafft nun eine Lücke. Geh zurück zu ihm, aber sei nicht zu auffällig. Vielleicht erfährst du mehr über die Burning Blade oder sogar über den Schattenrat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein aufgebrachter Hexenmeister könnte gesprächig werden.",
+            ["title"] = "Verborgene Feinde",
+            ["zone"] = "Orgrimmar",
+        },
         [573] = {
             ["chain"] = {
                 ["prev"] = 571,
@@ -9181,6 +9324,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Heiliges Wasser, bewacht von Naga.",
             ["title"] = "Mok'Thardins Verzauberung",
             ["zone"] = "Schlingendorntal",
+        },
+        [5730] = {
+            ["chain"] = {
+                ["prev"] = 5729,
+            },
+            ["narrative"] = "Neeru Fireblade hält dich für einen Offizier der Burning Blade und spricht offen mit dir. Mit dem Searingblade-Kult ist er gescheitert. Nun will er den Schaden für den Schattenrat im Ragefireabgrund begrenzen und schickt seine Agenten ins Brachland und nach Ashenvale. Er ahnt nicht, wem du wirklich dienst. Geh zu Thrall und berichte ihm alles, was du erfahren hast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Neeru vertraut dir mehr, als gut für ihn ist.",
+            ["title"] = "Verborgene Feinde",
+            ["zone"] = "Orgrimmar",
         },
         [5741] = {
             ["chain"] = {
@@ -10277,6 +10431,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Rückkehr zu Podrig",
             ["zone"] = "Silberwald",
         },
+        [635] = {
+            ["narrative"] = "Kaum liegt der Anhänger in deiner Hand, spürst du ein stummes Flehen, als bräuchte jemand dringend Hilfe. Vor deinem inneren Auge taucht ein strahlender Kristall auf, hoch oben in den Bergen im nördlichen Arathihochland. Was auch immer dich durch den Stein ruft, scheint dort auf dich zu warten. Folge dem Bild und such den Kristall.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Anhänger, der um Hilfe zu flehen scheint.",
+            ["title"] = "Kristall in den Bergen",
+            ["zone"] = "Arathihochland",
+        },
         [6361] = {
             ["chain"] = {
                 ["next"] = 6362,
@@ -10625,6 +10787,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Freiheit für Ruul",
             ["zone"] = "Ashenvale",
         },
+        [649] = {
+            ["chain"] = {
+                ["next"] = 650,
+            },
+            ["narrative"] = "Dran Droffers hat von einem Vorrat Honigwelle gehört, einem seltenen Schnaps, der in einem verlassenen Außenposten der Horde im Hinterland lagert. Die Taverne in Orgrimmar zahlt gut dafür, und noch besser, wenn die Flaschen in ihrer Originalverpackung ankommen. Ein paar will Dran ohnehin für seine eigene Sammlung behalten. Wer die Ware verpacken kann, weiß sein Sohn Malton Droffers. Sprich mit ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein seltener Tropfen wartet im Hinterland.",
+            ["title"] = "Bergung der Welle",
+            ["zone"] = "Orgrimmar",
+        },
+        [650] = {
+            ["chain"] = {
+                ["next"] = 77,
+                ["prev"] = 649,
+            },
+            ["narrative"] = "Malton Droffers kennt den Richtigen für die Honigwelle: Gilveradin Sunchaser, einen Hochelfen mit so feiner Nase, dass er jeden Wein am Duft erkennt. Er weiß auch, wie man die Flaschen fachgerecht verpackt. Sein Lager liegt im Hinterland. Malton rechnet damit, dass der Elf ein paar Flaschen als Lohn verlangt, und hat das schon eingeplant. Hauptsache, sein Vater bekommt am Ende seine zwei Flaschen für die Sammlung.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Weinkenner mit feiner Nase.",
+            ["title"] = "Bergung der Welle",
+            ["zone"] = "Orgrimmar",
+        },
         [6503] = {
             ["narrative"] = "Kundschafter der Allianz haben den Außenposten der Silverwing verlassen und verstecken sich nahe dem Gebiet der Horde. Kuray'bin will sie aufhalten, bevor sie mehr über die Verteidigung der Horde herausfinden.",
             ["review"] = "checked",
@@ -10855,6 +11040,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Verfasser der Notiz hat einen Namen.",
             ["title"] = "Treue zu den Alten Göttern",
             ["zone"] = "Blackfathom-Tiefe",
+        },
+        [6567] = {
+            ["chain"] = {
+                ["next"] = 6568,
+                ["prev"] = 6566,
+            },
+            ["narrative"] = "Rend Blackhand ist tot, doch der schwarze Drachenschwarm, der ihn beschützte, ist es nicht. Thrall hat von einem seiner Champions erfahren, dass es einen Weg in Onyxias Hort geben könnte. Mehr darüber weiß Rexxar. Der Einzelgänger durchstreift Desolace zwischen dem Steinkrallengebirge und Feralas. Such die Wege dort ab, bis du ihn findest.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Kriegshäuptling schickt dich zu einem Einzelgänger in der Wildnis.",
+            ["title"] = "Der Champion der Horde",
+            ["zone"] = "Orgrimmar",
         },
         [6568] = {
             ["chain"] = {
@@ -11350,6 +11547,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein verkrustetes Fundstück für den Archivar in Moonglade.",
             ["title"] = "Umber, Archivar",
             ["zone"] = "Silithus",
+        },
+        [6845] = {
+            ["chain"] = {
+                ["prev"] = 6844,
+            },
+            ["narrative"] = "Umber ist mit der Chitinkruste noch nicht weit gekommen. Ob darunter wirklich ein Buch steckt und was sich davon retten lässt, braucht Zeit. Bis dahin soll Rabine Saturna erfahren, was du in Silithus geleistet hast, und der Zirkel des Cenarius will sich bei dir bedanken. Geh zu Rabine im Dorf Nighthaven und erstatte Bericht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Während der Archivar forscht, wartet Nighthaven auf deinen Bericht.",
+            ["title"] = "Enthüllung von Geheimnissen der Vergangenheit",
+            ["zone"] = "Moonglade",
         },
         [687] = {
             ["chain"] = {
@@ -12714,6 +12922,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ak'Zeloth",
             ["zone"] = "Durotar",
         },
+        [81] = {
+            ["chain"] = {
+                ["prev"] = 77,
+            },
+            ["narrative"] = "Die Honigwelle ist verpackt: Gilveradin Sunchaser hat die Flaschen so sorgfältig in ein Fass gebettet, dass ihnen auch eine lange Reise nichts anhaben kann. Dass Dran Droffers nebenbei noch ein paar Flaschen extra für sich abzweigt, ist dem Elfen nicht entgangen. Trotzdem schickt er dich mit dem Fass nach Orgrimmar. Und richte Malton Droffers Grüße von seinen alten Zechkumpanen aus: Er soll endlich mal wieder vorbeischauen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gut gepolstertes Fass für Orgrimmar.",
+            ["title"] = "Wellenlieferung",
+            ["zone"] = "Orgrimmar",
+        },
         [812] = {
             ["narrative"] = "Ein Skorpidstich hat Rhinag vergiftet, und er wird immer schwächer. Er glaubt, dass ihm nicht mehr viel Zeit bleibt. Kor'ghan kennt ein Gegengift, doch jemand muss es bei ihm holen und rechtzeitig zurückbringen.",
             ["review"] = "checked",
@@ -12920,6 +13139,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Gelehrte zeigt sich dankbar.",
             ["title"] = "Orans Dankbarkeit",
             ["zone"] = "Hinterland",
+        },
+        [8276] = {
+            ["chain"] = {
+                ["next"] = 8280,
+            },
+            ["narrative"] = "In der Nähe der Silithidenstöcke überall in Azeroth bebt die Erde. Für den Zirkel des Cenarius ist das ein Zeichen, dass sich die Insekten zu einem Vorstoß sammeln. Abgesandter Blackhoof ruft die Champions der Horde nach Silithus, um den Schwärmen zuvorzukommen. Melde dich auf Burg Cenarius bei Windruferin Proudhorn.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Erde bebt, und der Zirkel ruft zu den Waffen.",
+            ["title"] = "Die Rückeroberung von Silithus",
+            ["zone"] = "Orgrimmar",
         },
         [8277] = {
             ["narrative"] = "Noggle Ficklespragg kam vom Kräutersammeln mit einer Vergiftung zurück, deren Wirkung Beetix Ficklespragg bisher nur verlangsamen konnte. Für ein Gegengift braucht sie Proben der Tiere, die ihn angegriffen haben könnten: Stachel von Steinpanzerskorpiden und Giftzähne von Sandhuschern aus der nördlichen Wüste.",
@@ -13425,6 +13655,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Weg aus Durotar hinaus.",
             ["title"] = "Freiwilliger der Horde",
             ["zone"] = "Durotar",
+        },
+        [841] = {
+            ["chain"] = {
+                ["prev"] = 379,
+            },
+            ["narrative"] = "Du brauchst noch eine Kraftquelle für das Testset? Chefingenieur Bilgewhizzle fragt gar nicht erst, ob die alte versagt hat oder im Sand verloren ging. Er grinst nur und verkauft dir gern eine neue. Diesmal ist sein Durst allerdings größer: Bring ihm zehn Wasserbeutel der Wüstenläufer, dann kannst du deine Arbeit fortsetzen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ersatz gibt es, aber nicht umsonst.",
+            ["title"] = "Eine weitere Kraftquelle?",
+            ["zone"] = "Tanaris",
         },
         [842] = {
             ["chain"] = {
@@ -14547,6 +14788,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Ernter",
             ["zone"] = "Brachland",
         },
+        [8978] = {
+            ["chain"] = {
+                ["prev"] = 8928,
+            },
+            ["narrative"] = "Das Gerät ist fertig: Mux Manascrambler hat den extradimensionalen Geisterdetektor zusammengebaut. Damit will Mokvar versuchen, Kontakt zu Anthion aufzunehmen. Bring es ihm nach Orgrimmar. Und falls dich jemand nach einem Ingenieur für übernatürliche Aufträge fragt, sollst du Mux unbedingt weiterempfehlen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine fertige Erfindung für Mokvar.",
+            ["title"] = "Rückkehr zu Mokvar",
+            ["zone"] = "Orgrimmar",
+        },
         [898] = {
             ["narrative"] = "Gilthares Firebough hat den Untergang seines Schiffes überlebt, wurde aber als Feind der Allianz in Feste Northwatch gefangen gesetzt. Er braucht Schutz, um zu fliehen und nach Ratchet zurückzukehren.",
             ["review"] = "checked",
@@ -14781,6 +15033,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Kleider machen Seebären.",
             ["title"] = "Kleider machen Seebären",
             ["zone"] = "Schlingendorntal",
+        },
+        [936] = {
+            ["chain"] = {
+                ["next"] = 3761,
+            },
+            ["narrative"] = "Der Zirkel des Cenarius sucht erfahrene Abenteurer für ein wichtiges Forschungsvorhaben. Was genau dahintersteckt, weiß Gastwirtin Gryshka nicht, sie gibt die Nachricht nur weiter. Die Arbeit leitet Erzdruide Hamuul Runetotem. Reise nach Thunder Bluff und frag ihn auf der Anhöhe der Ältesten, wie du helfen kannst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Zirkel des Cenarius braucht erfahrene Hilfe.",
+            ["title"] = "Erzdruide Runetotem helfen",
+            ["zone"] = "Orgrimmar",
         },
         [9416] = {
             ["chain"] = {
