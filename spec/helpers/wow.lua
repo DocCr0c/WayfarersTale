@@ -22,7 +22,8 @@ local function noop() end
 for _, method in ipairs({ "SetSize", "SetWidth", "SetFrameStrata", "SetToplevel", "SetClampedToScreen",
     "SetMovable", "EnableMouse", "RegisterForDrag", "StartMoving", "StopMovingOrSizing", "SetAllPoints",
     "SetColorTexture", "SetBackdrop", "SetBackdropBorderColor", "SetTextColor", "SetJustifyH", "SetJustifyV",
-    "SetScrollChild", "SetFontObject", "SetFontString", "SetVertexColor" }) do
+    "SetScrollChild", "SetFontObject", "SetFontString", "SetVertexColor", "SetWordWrap", "SetOrientation",
+    "SetThumbTexture", "SetValueStep", "EnableMouseWheel" }) do
     widget[method] = noop
 end
 function widget:RegisterEvent(event)
@@ -67,6 +68,18 @@ function widget:GetText() return self.text end
 function widget:SetFont(font, size) self.font, self.fontSize = font, size end
 function widget:GetFont() return self.font, self.fontSize, "" end
 function widget:GetStringHeight() return 14 end
+function widget:SetShadowOffset(x, y) self.shadow = { x, y } end
+-- Sliders clamp their value like the client; scroll frames report a range a spec can set (scrollRange).
+function widget:SetMinMaxValues(low, high) self.low, self.high = low, high end
+function widget:SetValue(value)
+    value = math.max(self.low or value, math.min(self.high or value, value))
+    if value == self.value then return end
+    self.value = value
+    self:RunScript("OnValueChanged", value)
+end
+function widget:GetValue() return self.value or 0 end
+function widget:SetVerticalScroll(offset) self.verticalScroll = offset end
+function widget:GetVerticalScrollRange() return self.scrollRange or 0 end
 function widget:Enable() self.enabled = true end
 function widget:Disable() self.enabled = false end
 function widget:IsEnabled() return self.enabled end
