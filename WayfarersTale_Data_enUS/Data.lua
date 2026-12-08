@@ -163,12 +163,15 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:255875"] = "Necromantic Garb",
         ["item:255945"] = "Accursed Skull",
         ["item:256892"] = "Stolen Supplies",
+        ["item:257941"] = "Windsong Crawler Meat",
+        ["item:257942"] = "Vulgara's Head",
         ["item:259226"] = "Spectral Iron Ore",
         ["item:259461"] = "Partially Digested Collar",
         ["item:259893"] = "Corpsefeeder's Carapace",
         ["item:260347"] = "Tattered Journal",
         ["item:262802"] = "Moonveil Moss",
         ["item:262818"] = "Bear Berries",
+        ["item:263418"] = "Shadowsong Family Signet",
         ["item:265358"] = "Stolen Ore",
         ["item:266888"] = "Prized Lion Hide",
         ["item:267073"] = "Twilight Finger Bone",
@@ -617,11 +620,27 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2500"] = "Captain Hecklebury Smotts",
         ["npc:2501"] = "\"Sea Wolf\" MacKinley",
         ["npc:2502"] = "\"Shaky\" Phillipe",
+        ["npc:251361"] = "Rorian the Dayseeker",
         ["npc:251488"] = "Ghansurok",
+        ["npc:251523"] = "Constable Aonda",
         ["npc:2519"] = "Kin'weelay",
+        ["npc:251902"] = "Illaya Amberwind",
+        ["npc:251904"] = "Sania Silverstream",
+        ["npc:251905"] = "Zerril Softbreeze",
+        ["npc:251906"] = "Teeri Wellwind",
+        ["npc:251968"] = "Ayessa Dawnsinger",
+        ["npc:251991"] = "Taleen Shimmerthread",
+        ["npc:251993"] = "Indari Sunseam",
         ["npc:252096"] = "Deadwood Fel-Tender",
         ["npc:252116"] = "Deadwood Totemic",
+        ["npc:252155"] = "Peacekeeper Vaaniel",
+        ["npc:252172"] = "Danarii Bellowveil",
+        ["npc:252378"] = "Yorana Windyreed",
+        ["npc:252383"] = "Valennia Stormfist",
         ["npc:252457"] = "Mazzogore",
+        ["npc:252475"] = "Elaadrin Evengale",
+        ["npc:252476"] = "Talaanis Shadowsong",
+        ["npc:252666"] = "Commander Belguilos",
         ["npc:2530"] = "Yenniku",
         ["npc:253136"] = "Orgrul",
         ["npc:253177"] = "Nerlokh",
@@ -629,11 +648,16 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:253446"] = "Haggard Bones",
         ["npc:253471"] = "Mordent Evenshade",
         ["npc:253527"] = "Kog'thug the Brave",
+        ["npc:253576"] = "Hyusaa Quickbreeze",
+        ["npc:253590"] = "Valennia Stormfist",
+        ["npc:253844"] = "Valennia Stormfist",
         ["npc:253851"] = "Hagiak",
         ["npc:254040"] = "Rokren",
+        ["npc:254089"] = "Coriella Calmbreeze",
         ["npc:254131"] = "Skylord Omnuron",
         ["npc:254283"] = "Outcast Scout",
         ["npc:254284"] = "Outcast Marauder",
+        ["npc:254344"] = "Endaria Mistgaze",
         ["npc:2545"] = "\"Pretty Boy\" Duncan",
         ["npc:254566"] = "Rowdy Rose",
         ["npc:254567"] = "Terrible Tulip",
@@ -651,6 +675,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:255191"] = "Veteran of the Third War",
         ["npc:255305"] = "Veteran of the Third War",
         ["npc:255486"] = "Historian Biraxas",
+        ["npc:255534"] = "\"Badwind\" Bennic",
         ["npc:255678"] = "Quolga the Wise",
         ["npc:255683"] = "Shalla'kal",
         ["npc:255685"] = "Solstice",
@@ -660,7 +685,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:255829"] = "Clugfist",
         ["npc:255892"] = "Bonegnaw",
         ["npc:255897"] = "Friz Frazzlespark",
+        ["npc:256083"] = "Riaani Nightwind",
         ["npc:256222"] = "Ketharas",
+        ["npc:256247"] = "Belathaan Brightwish",
         ["npc:256418"] = "Krom'rosh",
         ["npc:256626"] = "Fennar Mossmane",
         ["npc:256627"] = "Elder Mistpaw",
@@ -672,11 +699,14 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:256660"] = "Thobon Sapclaw",
         ["npc:256710"] = "Tran'gul",
         ["npc:256728"] = "Na'zok",
+        ["npc:256966"] = "Skypriest Aanders",
         ["npc:256978"] = "Brerufa",
+        ["npc:257006"] = "Nyalah Brightfire",
         ["npc:257056"] = "Buzzbeak",
         ["npc:257058"] = "Gobam",
         ["npc:257059"] = "Chub'chob",
         ["npc:257062"] = "Jezap Jinglesprocket",
+        ["npc:257065"] = "Missionary Jasaan",
         ["npc:257753"] = "Curious Crow",
         ["npc:257861"] = "Admiral Lamora",
         ["npc:257915"] = "Eastsea Raider",
@@ -688,6 +718,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:258595"] = "Snufflesnout",
         ["npc:258626"] = "Mog'thar",
         ["npc:259046"] = "Freshwater Crocolisk",
+        ["npc:259119"] = "Alaana Stormwalker",
         ["npc:259158"] = "Fuzzle",
         ["npc:2594"] = "Sprogger",
         ["npc:259695"] = "Renalard",
@@ -710,6 +741,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:262399"] = "Gelinda Coppergleam",
         ["npc:262473"] = "Cinderscale Whelp",
         ["npc:262477"] = "Cinderscale Warrior",
+        ["npc:263113"] = "Myriaal Mistwake",
         ["npc:263190"] = "Tan'jani",
         ["npc:263316"] = "Picked Carcass",
         ["npc:263367"] = "Sleebo Fizzlespout",
@@ -725,6 +757,10 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:264867"] = "Ghansurok",
         ["npc:265375"] = "Veteran of the Third War",
         ["npc:265586"] = "Thylaen",
+        ["npc:265756"] = "Genn Fairweather",
+        ["npc:265760"] = "Swift Umber Galestrider",
+        ["npc:265761"] = "Swift Stormy Galestrider",
+        ["npc:265762"] = "Swift Empyrean Galestrider",
         ["npc:265788"] = "Kal'tinzan",
         ["npc:265862"] = "Enho Runehoof",
         ["npc:265895"] = "Maruke",
@@ -1091,6 +1127,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:1637"] = "Orgrimmar",
         ["zone:1638"] = "Thunder Bluff",
         ["zone:16591"] = "Riverglades",
+        ["zone:16593"] = "Zephras Isle",
         ["zone:16606"] = "the Darkspear Islands",
         ["zone:16651"] = "Shen'dralas",
         ["zone:16842"] = "Krol'dok Stronghold",
@@ -14509,6 +14546,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Head Scratcher",
             ["zone"] = "Mount Hyjal",
         },
+        [92474] = {
+            ["narrative"] = "Myriaal Mistwake has a game for young skyborne in Thendal Grove: climb the watchtower, leap from its very top and let your gift of Walk on Air carry you down gently. The real prize is to land right in front of Rorian the Dayseeker and give him a good fright. Somewhere between the wind in your face and the ground rushing up, you also learn how to slow a fall when it truly counts.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Falling With Style",
+            ["zone"] = "Zephras Isle",
+        },
         [9248] = {
             ["narrative"] = "Anyone who defeats a lord of the Abyssal Council deserves recognition. Bring Aurel Goldleaf an Abyssal Scepter as proof, and she will have a gift ready to aid you against the qiraji, provided the Cenarion Circle already holds you in honor.",
             ["review"] = "checked",
@@ -14526,12 +14570,112 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Bit of the Sky",
             ["zone"] = "Mount Hyjal",
         },
+        [92514] = {
+            ["narrative"] = "Constable Aonda keeps the peace in Shen'dar Village, and she senses something about you at once: the faint static that clings to those touched by the spirits, the mark of a Windshaper. Before she trusts you with any work, you should meet Illaya Amberwind, the Windshaper elder near the heart of the village. Coriella Calmbreeze runs the inn and can offer you a bed and supplies while you stay.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Welcome to Shen'dar Village",
+            ["zone"] = "Zephras Isle",
+        },
+        [92515] = {
+            ["chain"] = {
+                ["prev"] = 92514,
+            },
+            ["narrative"] = "Prideclaws are creeping closer to the village, prowling the hills right up to its edge. Indari Sunseam fears it is only a matter of time before one of them carries off a pet or even a child. He wants their numbers thinned before tragedy strikes, and as a leatherworker he knows the value of what is left behind: their pelts can be worked into goods the villagers sorely need.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Problem With Prideclaws",
+            ["zone"] = "Zephras Isle",
+        },
+        [92516] = {
+            ["chain"] = {
+                ["prev"] = 92514,
+            },
+            ["narrative"] = "A flock of hippogryphs has built its nests southeast of Shen'dar and taken to diving at anyone using the road. Proud creatures, they seem to take the rattle of the wagon trains as a challenge, and caravaneers have already died. Teeri Wellwind cannot let that stand. You are asked to thin out the flock: the youths, their protectors and the matriarch who leads them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Hippogryph Harassment",
+            ["zone"] = "Zephras Isle",
+        },
+        [92517] = {
+            ["chain"] = {
+                ["next"] = 93036,
+                ["prev"] = 92514,
+            },
+            ["narrative"] = "Behind a waterfall north of Shen'dar lies a cave, and in it a gang of bandits who were trouble long before the cult arrived. Since then they have grown bolder and more dangerous. Constable Aonda cannot spare a single peacekeeper from the village, so she turns to you: drive the highland bandits out of their hideout and bring down their leader, \"Badwind\" Bennic.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Criminal Element",
+            ["zone"] = "Zephras Isle",
+        },
+        [92528] = {
+            ["chain"] = {
+                ["next"] = 92550,
+                ["prev"] = 92529,
+            },
+            ["narrative"] = "Missionary Jasaan welcomes you to Falaath as a new acolyte and cannot stop boasting of the Al'Aketh's growing strength. Yet when it comes to the inn on the north side of the village, he turns sharp: Skypriest Aanders is entertaining an important guest there, and no recruit is to go near. Play along, look around the village and learn what the cult intends, without making anyone suspicious.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Among the Faithful",
+            ["zone"] = "Zephras Isle",
+        },
+        [92529] = {
+            ["chain"] = {
+                ["next"] = 92528,
+                ["prev"] = 93036,
+            },
+            ["narrative"] = "Sania Silverstream speaks gently, but her words cut: the wind spirits left because the shen'dorei grew proud and complacent, and only contrition will call them back. Believing you a willing convert, she places the Mark of Akir on you, the sign of a new recruit, and sends you south to Falaath Village. There Missionary Jasaan waits at the entrance to receive the faithful of the Windlord Al'Akir.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Falaath Village",
+            ["zone"] = "Zephras Isle",
+        },
         [92533] = {
             ["narrative"] = "Toron Rockhoof can feel it when a weapon has gone wrong. The Blackthorne cultists forge tools that wound the land as surely as any body they strike. Toron asks you to cut down cultists and bring back one of their ritual daggers and one of their gnarled staves. Only once the corruption has been studied might it, with the Earthmother's blessing, be undone. Just do not carry those weapons any longer than you must.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Twisted Tools",
             ["zone"] = "Mount Hyjal",
+        },
+        [92550] = {
+            ["chain"] = {
+                ["prev"] = 92528,
+            },
+            ["narrative"] = "What you learned in Falaath leaves Constable Aonda in no doubt: the cult means to strike Shen'dar Village and its western watchtower. She would rather hit first. While she rallies villagers and peacekeepers for a defense, you are to return to Falaath and cut down as many stormcallers and as much living lightning as you can. If you get close enough, she wants the head of Commander Cyclas.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Havoc in the Highlands",
+            ["zone"] = "Zephras Isle",
+        },
+        [92551] = {
+            ["chain"] = {
+                ["prev"] = 92528,
+            },
+            ["narrative"] = "For months caravans bound for Shen'dar have been raided: food, windstones, everything the village depends on. The Al'Aketh blame bandits, but Danarii Bellowveil suspects the stolen goods all end up with the cult itself, in Falaath. If you find supply caches in the cult's village, he wants them back. Many skyborne in Shen'dar are hungry, and every recovered pack helps.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stolen Supplies",
+            ["zone"] = "Zephras Isle",
+        },
+        [92553] = {
+            ["chain"] = {
+                ["prev"] = 92514,
+            },
+            ["narrative"] = "With danger growing in the highlands, hardly anyone in Shen'dar has time to hunt or forage anymore, and the larders are running low. Zerril Softbreeze, the village cook, asks you to bring back fresh eggs and strider meat from the creatures roaming the hills. Whatever changes on Zephras Isle, he insists, a full belly is still a comfort, and he might share a recipe or two in return.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Restocking the Larders",
+            ["zone"] = "Zephras Isle",
+        },
+        [92579] = {
+            ["chain"] = {
+                ["next"] = 92700,
+            },
+            ["narrative"] = "Shen'dar and its pylon are safe for the moment, but Constable Aonda knows this is only a pause. The Al'Aketh keep growing, and the next blow may fall elsewhere. She has written everything down in a report for Valennia Stormfist, who leads the peacekeepers in Valanaar on the island's southeastern edge. Valanaar must prepare for a fight, and you are to carry the warning.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "To Valanaar",
+            ["zone"] = "Zephras Isle",
         },
         [9259] = {
             ["narrative"] = "Baron Revilgaz pardons former Bloodsail Buccaneers like you who turn on their captain and bring the bandannas of fallen crewmates as proof. But the Bloodsail Traitor won't ask anyone to murder their own crew. Bring silk cloth and red dye instead for replica bandannas. The pirates still won't take it kindly.",
@@ -14567,6 +14711,90 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Feathers in Flight",
             ["zone"] = "Mount Hyjal",
+        },
+        [92640] = {
+            ["chain"] = {
+                ["next"] = 93065,
+                ["prev"] = 94568,
+            },
+            ["narrative"] = "Meeting the cult in open battle would fail; the Al'Aketh are too many. The only chance is to strike at the Shrine of Akir itself and stop High Priestess Lorthuna before her scheme is complete. Valennia Stormfist has been preparing such an assault for some time, but it needs both the Windshapers and the High Order. Speak with her and help win over both factions, despite the bad blood between them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Desperate Times",
+            ["zone"] = "Zephras Isle",
+        },
+        [92642] = {
+            ["chain"] = {
+                ["prev"] = 93320,
+            },
+            ["narrative"] = "The defenders of the eastern watchtower are close to breaking. Yorana Windyreed asked Valanaar for reinforcements and got a single fighter: you. The Al'Aketh healers keep the assault going, patching up every brawler who falls back. Go down the hill and take out the healers, and cut down the brawlers while you are at it. Every one of them gives the defenders a little more room to rally.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Disrupting Logistics",
+            ["zone"] = "Zephras Isle",
+        },
+        [92643] = {
+            ["chain"] = {
+                ["next"] = 92644,
+                ["prev"] = 92881,
+            },
+            ["narrative"] = "Some members of the Al'Aketh have begun to doubt, and one of them claims to know the cult's true plans for the island. He will only come in under protection. Talaanis Shadowsong has learned that the turncoat is hiding in a secluded house just inside the highlands northwest of Valanaar. Find him quietly and bring him back safely, but stay alert: the offer could just as well be a trap.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Turncoat",
+            ["zone"] = "Zephras Isle",
+        },
+        [92644] = {
+            ["chain"] = {
+                ["next"] = 94568,
+                ["prev"] = 92643,
+            },
+            ["narrative"] = "The turncoat lies dead in the house, struck down by the assassins you fought outside. Whatever he knew, he can no longer tell. But as you search the body, you find a small blue crystal beneath him, damaged yet still faintly glowing. Perhaps this is what he meant to bring to Valanaar. Talaanis Shadowsong will want to see it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Unfortunate News",
+            ["zone"] = "Zephras Isle",
+        },
+        [92645] = {
+            ["chain"] = {
+                ["prev"] = 93320,
+            },
+            ["narrative"] = "As long as Commander Belguilos leads the assault, the watchtower cannot be held. They call her the Breaker. She was once a peacekeeper herself, and even then something about her was off. Yorana Windyreed tells you where to find her: at the villa at the foot of the hill. Bring her down, and the defenders may yet see the end of this attack.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Breaking the Breaker",
+            ["zone"] = "Zephras Isle",
+        },
+        [92646] = {
+            ["chain"] = {
+                ["next"] = 93836,
+                ["prev"] = 93958,
+            },
+            ["narrative"] = "High Priestess Lorthuna has fled through a portal to the Rohashi Spires above the shrine, with Ayessa Dawnsinger and Elaadrin Evengale close behind her. Valennia Stormfist is too badly wounded to follow. She urges you through the portal: find Ayessa and help stop Lorthuna. Reinforcements may come, but you cannot count on them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Confront Lorthuna",
+            ["zone"] = "Zephras Isle",
+        },
+        [92700] = {
+            ["chain"] = {
+                ["prev"] = 92579,
+            },
+            ["narrative"] = "Valennia Stormfist wants you to present yourself to the Windshapers of Valanaar. Their leader, the Grand Skyseer Ayessa Dawnsinger, works from the lodge near the city center. Valennia adds a warning: the Windshapers and the High Order are at odds, and she will not tolerate their feud spilling into Valanaar's streets. Keep clear of the High Order, and do nothing to make matters worse while the cult threatens the city.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Grand Skyseer",
+            ["zone"] = "Zephras Isle",
+        },
+        [92708] = {
+            ["chain"] = {
+                ["prev"] = 92700,
+            },
+            ["narrative"] = "The Windshapers have been searching for the missing wind spirits, and the search has turned up more than anyone expected. Ayessa Dawnsinger believes she sees a way to save Zephras Isle, one that will need strong young adventurers willing to go far from home. She asks you to hear her plan, and to consider whether you will have the courage to join when the time comes.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Grand Adventure",
+            ["zone"] = "Zephras Isle",
         },
         [9272] = {
             ["narrative"] = "If you want to sail with old sea dogs like Fleet Master Firallon, you had better not dress like a landlubber. Firallon has proper clothes for you that once belonged to another member of his crew. Wear them with pride.",
@@ -14627,6 +14855,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Corrupting Tears",
             ["zone"] = "Shen'dralas",
         },
+        [92871] = {
+            ["chain"] = {
+                ["next"] = 93320,
+                ["prev"] = 93746,
+            },
+            ["narrative"] = "Rumors of large cult movements across the island trouble the Windshapers. For years Valennia Stormfist and her peacekeepers have guarded Zephras Isle, and the Windshapers have helped where they could. Ayessa Dawnsinger wants that support made plain before the Al'Aketh can launch another offensive. Go to Valennia and tell her that, if it comes to war, the Windshapers stand fully with Valanaar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "In Service of Zephras",
+            ["zone"] = "Zephras Isle",
+        },
         [92873] = {
             ["chain"] = {
                 ["next"] = 92894,
@@ -14637,6 +14876,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Proof of Concept",
             ["zone"] = "Shen'dralas",
+        },
+        [92880] = {
+            ["chain"] = {
+                ["next"] = 92881,
+            },
+            ["narrative"] = "The attackers are not all gone, but the tide has turned. The defenders of the eastern watchtower can handle the rest with far better odds than before. Yorana Windyreed asked for reinforcements and, as she puts it, got a budding hero instead. Now Valanaar needs to hear that the situation is stable. Carry her report back to Valennia Stormfist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Valanaar",
+            ["zone"] = "Zephras Isle",
+        },
+        [92881] = {
+            ["chain"] = {
+                ["next"] = 92643,
+                ["prev"] = 92880,
+            },
+            ["narrative"] = "Two watchtowers attacked, west and east, and hardly by chance. Valennia Stormfist sees a pattern: the encounter with a skypriest at the western tower suggests the cult is after the island's anchor pylons. High Elder Talaanis Shadowsong has a promising lead on what the cult intends. Go to him in Valanaar and hear what he has to say.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The High Elder's Request",
+            ["zone"] = "Zephras Isle",
         },
         [92893] = {
             ["chain"] = {
@@ -14667,6 +14927,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Strange Pylons",
             ["zone"] = "Shen'dralas",
+        },
+        [92947] = {
+            ["chain"] = {
+                ["next"] = 93958,
+                ["prev"] = 93065,
+            },
+            ["narrative"] = "Everyone is in position. Some of the best fighters will hit the shrine's front to sow confusion, while Valennia Stormfist leads the main force in from the flank. The plan is to punch through quickly and reach the high priestess before she can react. Fight your way through the guardians, spiritcallers and blademasters of the Al'Aketh, then join Hyusaa Quickbreeze, Valennia's second, at the shrine steps.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Making Our Move",
+            ["zone"] = "Zephras Isle",
         },
         [92959] = {
             ["chain"] = {
@@ -14720,6 +14991,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Ravaging Ravagers",
             ["zone"] = "Shen'dralas",
         },
+        [93036] = {
+            ["chain"] = {
+                ["next"] = 92529,
+                ["prev"] = 92517,
+            },
+            ["narrative"] = "Constable Aonda fears the uneasy peace with the Al'Aketh is about to break. The cult presents itself as a pious order, but she trusts none of it. Because you are new to Shen'dar and nobody knows your face yet, you are the ideal spy. She wants you to approach Sania Silverstream, the cult's missionary in the village, play the eager convert and find out what the Al'Aketh have planned for Shen'dar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Infiltrating the Cult",
+            ["zone"] = "Zephras Isle",
+        },
         [93037] = {
             ["chain"] = {
                 ["prev"] = 93034,
@@ -14760,6 +15042,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Bone Burying",
             ["zone"] = "Shen'dralas",
         },
+        [93065] = {
+            ["chain"] = {
+                ["next"] = 92947,
+                ["prev"] = 92640,
+            },
+            ["narrative"] = "The peacekeepers are mobilizing. Windshapers and the High Order will fight side by side, at least for now, and the march on the Shrine of Akir is about to begin. Valennia Stormfist wants you ready: see to your gear and supplies, then meet her on the eastern road leading north out of Valanaar for a final check before the force moves out.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Prepare for Battle",
+            ["zone"] = "Zephras Isle",
+        },
         [93066] = {
             ["chain"] = {
                 ["next"] = 93072,
@@ -14779,6 +15072,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Long-Term Solutions",
             ["zone"] = "Shen'dralas",
+        },
+        [93090] = {
+            ["chain"] = {
+                ["next"] = 95349,
+                ["prev"] = 93836,
+            },
+            ["narrative"] = "Talaanis Shadowsong has given his blessing: the Windshapers' shamans may leave Zephras Isle in search of a lasting answer to the isle's peril, with the Earthen Ring at their side. With the cult broken, there is little reason to wait. When you have settled your affairs on the island, go to Ayessa Dawnsinger; she will tell you how the journey begins.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "What Comes Next",
+            ["zone"] = "Zephras Isle",
         },
         [93122] = {
             ["chain"] = {
@@ -14846,6 +15150,43 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Top of the Post",
             ["zone"] = "Mount Hyjal",
+        },
+        [93317] = {
+            ["narrative"] = "The crabs of the lake can only be harvested for a few weeks each year, and this year the cult has kept the usual gatherers away from the water. Now the season is nearly over. Nyalah Brightfire asks for your help before it closes for good: bring her Windsong Crawler Meat from the crabs along the shore, so that this year's catch is not lost entirely.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Crab Season",
+            ["zone"] = "Zephras Isle",
+        },
+        [93318] = {
+            ["chain"] = {
+                ["prev"] = 92514,
+            },
+            ["narrative"] = "A notice announces a bounty from Constable Aonda: Vulgara the Insatiable, a giant winged vuldren, has been terrorizing the highlands and was last seen on a hilltop southwest of Shen'dar. The village already has a cult and bandits to worry about; a monster preying on its people is one threat too many. Bring Vulgara's Head to Danarii Bellowveil as proof and claim the reward.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "WANTED: Vulgara the Insatiable",
+            ["zone"] = "Zephras Isle",
+        },
+        [93319] = {
+            ["chain"] = {
+                ["prev"] = 92514,
+            },
+            ["narrative"] = "Shen'dar runs on windstones, and the village keeps a reserve for emergencies. Lately that reserve has been shrinking, and the stones found on captured bandits leave little doubt about where they went. Teeri Wellwind has pressed Constable Aonda for a raid on the bandit cave to the north, but the constable will not pull her few peacekeepers away while the cult grows at Falaath. So the task falls to you: win back the stolen windstones.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Pilfered Windstones",
+            ["zone"] = "Zephras Isle",
+        },
+        [93320] = {
+            ["chain"] = {
+                ["prev"] = 92860,
+            },
+            ["narrative"] = "The cult is attacking the watchtower that guards the eastern pylon, and Valanaar has few reinforcements left. Valennia Stormfist already sent a relief force under Yorana Windyreed, but no word has come back. She asks you to hurry to the eastern watchtower in the Gustberry Lowlands and give whatever help you can. If Yorana is still alive, she will know where you are needed most.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Tower Defense",
+            ["zone"] = "Zephras Isle",
         },
         [93341] = {
             ["chain"] = {
@@ -15076,6 +15417,69 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Tattered Journal",
             ["zone"] = "Shen'dralas",
         },
+        [93735] = {
+            ["chain"] = {
+                ["next"] = 93737,
+                ["prev"] = 92700,
+            },
+            ["narrative"] = "The Windshapers tend the constructs the wind spirits left behind, though only a handful still work. Now one of the last functioning ones in Valanaar has broken down. Ayessa Dawnsinger has sent the artisan Riaani Nightwind to repair it, but she suspects he could use a hand. Head to the west side of the city and offer him your help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Broken Construct",
+            ["zone"] = "Zephras Isle",
+        },
+        [93736] = {
+            ["chain"] = {
+                ["prev"] = 92700,
+            },
+            ["narrative"] = "Why did the wind spirits leave, and how can they be called back? The Windshapers are searching for answers. Since the spirits departed, curious wind beings known as hollows have appeared in Shadowgale Forest to the north. Endaria Mistgaze wants them dispersed and their essences brought back for study. Some call the forest haunted; that may be superstition, but it is no place for the unprepared.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Unwelcome Spirits",
+            ["zone"] = "Zephras Isle",
+        },
+        [93737] = {
+            ["chain"] = {
+                ["next"] = 93738,
+                ["prev"] = 93735,
+            },
+            ["narrative"] = "Riaani Nightwind is half buried beneath the armor plates of the broken construct, muttering to himself. Someone has stripped out parts that should never have been touched, the core and the gyrozephyr among them, and he cannot understand who would do such a thing. He doubts a novice can do much, but once he has finished examining the mechanism he will tell you how you can help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Broken Construct",
+            ["zone"] = "Zephras Isle",
+        },
+        [93738] = {
+            ["chain"] = {
+                ["next"] = 93746,
+                ["prev"] = 93737,
+            },
+            ["narrative"] = "The removed components point in one direction: the High Order. Riaani Nightwind reminds you that its mages have meddled with wind spirit magic before, breaking the rules the Windshapers set for that knowledge. This construct is the Windshapers' responsibility, and such an intrusion cannot simply be ignored. Take the findings to Ayessa Dawnsinger; she will decide how to answer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Broken Construct",
+            ["zone"] = "Zephras Isle",
+        },
+        [93740] = {
+            ["chain"] = {
+                ["prev"] = 93746,
+            },
+            ["narrative"] = "Several Windshaper novices have been found dead in the highlands, and everything points to the Al'Aketh. Ayessa Dawnsinger will not let their deaths go unanswered. The cult has long indulged in bloody zealotry; now it is time for a reckoning. Head north into the Gustberry Lowlands, strike at the cultists there and bring back their windstone charms as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Blood for Blood",
+            ["zone"] = "Zephras Isle",
+        },
+        [93746] = {
+            ["chain"] = {
+                ["prev"] = 93738,
+            },
+            ["narrative"] = "The High Order has been warned before. Now, Ayessa Dawnsinger says, it is time for a firmer answer. Belathaan Brightwish, a magister of the order, was seen heading north on the road to the Shrine of Akir. Catch him alone on the road and teach him a lesson, then send him back to his masters bruised, as a message that the Windshapers will not tolerate further interference.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Firm Response",
+            ["zone"] = "Zephras Isle",
+        },
         [93773] = {
             ["chain"] = {
                 ["next"] = 96930,
@@ -15183,6 +15587,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Burrow Beetles",
             ["zone"] = "Mount Hyjal",
         },
+        [93836] = {
+            ["chain"] = {
+                ["next"] = 93090,
+                ["prev"] = 92646,
+            },
+            ["narrative"] = "The battle above the Shrine of Akir is over, but it came at a cost. Ayessa Dawnsinger has learned from Muln Earthfury of the Earthen Ring that the wards which hid Zephras Isle have fallen. The isle now lies exposed to Al'Akir, deep within his own domain. High Elder Talaanis Shadowsong must hear of this danger, and of the Windshapers' plan to seek help in Azeroth. Carry the news to him in Valanaar.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "The Fate of Zephras",
+            ["zone"] = "Zephras Isle",
+        },
         [93848] = {
             ["chain"] = {
                 ["prev"] = 92833,
@@ -15193,12 +15608,73 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Work Well Done",
             ["zone"] = "Mount Hyjal",
         },
+        [93926] = {
+            ["chain"] = {
+                ["next"] = 93927,
+                ["prev"] = 92528,
+            },
+            ["narrative"] = "If the cult marches on the western watchtower, its few defenders will not hold. Constable Aonda has decided the tower is not worth their lives. She sends you southwest to find Peacekeeper Vaaniel, who commands the post, with orders for him and his peacekeepers to abandon the tower and fall back to the village, where they can protect its people. The sooner they move, the better.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Western Watch",
+            ["zone"] = "Zephras Isle",
+        },
+        [93927] = {
+            ["chain"] = {
+                ["prev"] = 93926,
+            },
+            ["narrative"] = "You arrive too late. Peacekeeper Vaaniel lies dead at the western watchtower, his body scorched by storm magic. As you kneel beside him, a bloodied note slips from his fingers. Whatever he wrote in his final moments may explain what happened here, and perhaps what he still wanted done. Read it, then decide on your next steps.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Last Request",
+            ["zone"] = "Zephras Isle",
+        },
+        [93948] = {
+            ["chain"] = {
+                ["next"] = 93949,
+            },
+            ["narrative"] = "Among the things recovered at the western watchtower is the Shadowsong Family Signet. Constable Aonda knows at once whose it is: Talaanis Shadowsong, High Elder of Zephras Isle, a man much loved in Valanaar. His nephew served at the tower. She asks you to take the signet to him in Valanaar, tell him how his nephew fell, and pass on her condolences.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Deliver the Signet",
+            ["zone"] = "Zephras Isle",
+        },
+        [93949] = {
+            ["chain"] = {
+                ["prev"] = 93948,
+            },
+            ["narrative"] = "Skyhoppers swarm around Valanaar every season, usually nothing more than a nuisance. But a mage of the High Order recently caught one carrying a listening enchantment, and Valennia Stormfist suspects the cult is using the insects as spies. Since no one can tell an enchanted skyhopper from an ordinary one by sight, there is only one sure answer: thin out the swarm and catch the spies along with it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bugged",
+            ["zone"] = "Zephras Isle",
+        },
+        [93951] = {
+            ["chain"] = {
+                ["prev"] = 92514,
+            },
+            ["narrative"] = "Taleen Shimmerthread has an eye for beautiful things, and few are lovelier than hippogryph down: soft as silk and bright with color, prized by the skyborne as adornment. The nesting grounds of the hippogryphs near the village are littered with fallen plumes, she says, if you are bold enough to gather them under the eyes of their aggressive owners. In hard times, small joys matter all the more.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Little Beauty",
+            ["zone"] = "Zephras Isle",
+        },
         [93952] = {
             ["narrative"] = "The roots of the Barkskin furbolgs grow weaker as the Deadwood rot spreads. Most dangerous of all are their den guardians. Brerufa believes that if they fall, the rest of the Deadwood will falter and the balance of Mount Hyjal can be kept. You are to defeat the guardians and come back.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Balance Through Strength",
             ["zone"] = "Mount Hyjal",
+        },
+        [93958] = {
+            ["chain"] = {
+                ["prev"] = 92947,
+            },
+            ["narrative"] = "Valennia's forces have broken into the inner sanctum of the Shrine of Akir. At first the clash of battle echoed out through the doors; now there is only an unsettling silence. Hyusaa Quickbreeze will hold the entrance and watch your back. Go inside, find Valennia Stormfist and whoever of her people is still standing, and see whether anyone can still be helped.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Inner Sanctum",
+            ["zone"] = "Zephras Isle",
         },
         [93971] = {
             ["narrative"] = "A sealed report has fallen into your hands, stamped with the sigil of Farholde, the human keep on the coast. You cannot tell what it says, but anything about the humans' orders and patrols is exactly what Krom'rosh wants to know. Carry it to Rog'mar unopened and let Krom'rosh judge what it is worth to the Horde.",
@@ -15312,6 +15788,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Jom-jom's Escape",
             ["zone"] = "Riverglades",
+        },
+        [94568] = {
+            ["chain"] = {
+                ["next"] = 92640,
+                ["prev"] = 92644,
+            },
+            ["narrative"] = "The turncoat feared the cult's plans enough to risk everything and come to you, and now he has taken his secrets to the grave. All that is left is the glowing crystal. Talaanis Shadowsong wants to discuss what this means and how the investigation can go on. Stay with him and listen; the next step must be chosen carefully.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Cult's True Plans",
+            ["zone"] = "Zephras Isle",
         },
         [94668] = {
             ["chain"] = {
@@ -15917,6 +16404,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "All's Well That Ends Well",
             ["zone"] = "Riverglades",
+        },
+        [95349] = {
+            ["chain"] = {
+                ["prev"] = 93090,
+            },
+            ["narrative"] = "The aftermath of the cult crisis keeps Ayessa Dawnsinger in Valanaar for now, but the expedition will not wait for her. You and other Windshapers will go ahead as the vanguard. A skycutter ship lies ready at the dock outside the lodge, bound for Mulgore, home of the Earthen Ring. There Alaana Stormwalker waits to receive the Windshapers. A whole new world lies below.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Earthen Ring",
+            ["zone"] = "Zephras Isle",
         },
         [95378] = {
             ["chain"] = {
@@ -16876,6 +17373,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Gadgetzan Water Survey",
             ["zone"] = "Tanaris",
+        },
+        [99216] = {
+            ["narrative"] = "Genn Fairweather has watched you ride for a long time, and he says you have mastered the galestrider. You are ready for an armored mount fit for the long roads of Azeroth. Three swift striders stand waiting: the Swift Empyrean Galestrider, the Swift Stormy Galestrider and the Swift Umber Galestrider. Look each of them over, take your time, and come back to him once you have chosen the one that will carry a piece of Zephras with you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "An Epic Ride",
+            ["zone"] = "Zephras Isle",
         },
         [99257] = {
             ["chain"] = {
