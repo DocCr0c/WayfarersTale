@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Stories for Blackrock Depths and Blackrock Spire (47 quests, German and English). Not tested in game.
+
 - Stories for the mid-level dungeons: Scarlet Monastery, Razorfen Downs, Uldaman, Zul'Farrak, Maraudon and the Temple of Atal'Hakkar (47 quests, German and English). Not tested in game.
 
 - Stories for the low-level dungeons: Ragefire Chasm, Wailing Caverns, Shadowfang Keep, Blackfathom Deeps, Razorfen Kraul and Gnomeregan (40 quests, German and English). Not tested in game.

@@ -18,10 +18,12 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:10717"] = "Kim'Jael's Compass",
         ["item:10718"] = "Kim'Jael's Wizzlegoober",
         ["item:10722"] = "Kim'Jael's Stuffed Chicken",
+        ["item:10999"] = "Ironfel",
         ["item:11018"] = "Un'Goro Soil",
         ["item:11058"] = "Sha'ni's Nose-Ring",
         ["item:11112"] = "Research Equipment",
         ["item:11113"] = "Crate of Foodstuffs",
+        ["item:11129"] = "Essence of the Elements",
         ["item:11131"] = "Hive Wall Sample",
         ["item:11172"] = "Silvery Claws",
         ["item:11173"] = "Irontree Heart",
@@ -30,8 +32,12 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:11242"] = "Evoroot",
         ["item:11243"] = "Videre Elixir",
         ["item:11266"] = "Fractured Elemental Shard",
+        ["item:11269"] = "Intact Elemental Core",
+        ["item:11312"] = "Lost Thunderbrew Recipe",
         ["item:11315"] = "Bloodpetal Sprout",
         ["item:11318"] = "Atal'ai Haze",
+        ["item:11405"] = "Giant Silver Vein",
+        ["item:11413"] = "Nagmara's Filled Vial",
         ["item:11476"] = "U'cha's Pelt",
         ["item:11503"] = "Blood Amber",
         ["item:11504"] = "Piece of Threshadon Carcass",
@@ -45,16 +51,21 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:11829"] = "Un'Goro Ash",
         ["item:11835"] = "Gorishi Queen Brain",
         ["item:11837"] = "Gorishi Scent Gland",
+        ["item:12219"] = "Unadorned Seal of Ascension",
         ["item:12283"] = "Broodling Essence",
         ["item:12334"] = "Frostmaul Shards",
+        ["item:12345"] = "Bijou's Belongings",
+        ["item:12358"] = "Darkstone Tablet",
         ["item:12360"] = "Arcanite Bar",
         ["item:12361"] = "Blue Sapphire",
         ["item:12366"] = "Thick Yeti Fur",
         ["item:12402"] = "Ancient Egg",
+        ["item:12530"] = "Spire Spider Egg",
         ["item:12731"] = "Pristine Hide of the Beast",
         ["item:12738"] = "Dalson Outhouse Key",
         ["item:12739"] = "Dalson Cabinet Key",
         ["item:12800"] = "Azerothian Diamond",
+        ["item:12806"] = "Unforged Rune Covered Breastplate",
         ["item:12812"] = "Unfired Plate Gauntlets",
         ["item:12829"] = "Winterfall Crate",
         ["item:12894"] = "Joseph's Wedding Ring",
@@ -82,6 +93,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:15868"] = "The Grand Crusader's Command",
         ["item:15924"] = "Soft-shelled Clam Meat",
         ["item:16006"] = "Delicate Arcanite Converter",
+        ["item:16786"] = "Black Dragonspawn Eye",
         ["item:17009"] = "Ambassador Malcin's Head",
         ["item:17114"] = "Araj's Phylactery Shard",
         ["item:17309"] = "Discordant Bracers",
@@ -174,6 +186,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:8593"] = "Scrimshank's Surveying Gear",
         ["item:8684"] = "Hinterlands Honey Ripple",
         ["item:8707"] = "Gahz'rilla's Electrified Scale",
+        ["item:8846"] = "Gromsblood",
         ["item:9061"] = "Goblin Rocket Fuel",
         ["item:9234"] = "Tiara of the Deep",
         ["item:9238"] = "Uncracked Scarab Shell",
@@ -187,7 +200,11 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10136"] = "Chemist Fuely",
         ["npc:10181"] = "Lady Sylvanas Windrunner",
         ["npc:10182"] = "Rexxar",
+        ["npc:10220"] = "Halycon",
+        ["npc:10257"] = "Bijou",
+        ["npc:10260"] = "Kibler",
         ["npc:10267"] = "Tinkee Steamboil",
+        ["npc:10296"] = "Vaelan",
         ["npc:10302"] = "Krakle",
         ["npc:10303"] = "Storm Shadowhoof",
         ["npc:10305"] = "Umi Rumplesnicker",
@@ -213,8 +230,11 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10737"] = "Shy-Rotam",
         ["npc:10738"] = "High Chief Winterfall",
         ["npc:10739"] = "Mulgris Deepriver",
+        ["npc:10740"] = "Awbee",
+        ["npc:10776"] = "Finkle Einhorn",
         ["npc:10778"] = "Janice Felstone",
         ["npc:10781"] = "Royal Overseer Bauhaus",
+        ["npc:10799"] = "Warosh",
         ["npc:10806"] = "Ursius",
         ["npc:10807"] = "Brumeran",
         ["npc:10837"] = "High Executor Derrington",
@@ -389,6 +409,10 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:16014"] = "Mux Manascrambler",
         ["npc:16016"] = "Anthion Harmon",
         ["npc:16031"] = "Ysida Harmon",
+        ["npc:16032"] = "Falrin Treeshaper",
+        ["npc:16033"] = "Bodley",
+        ["npc:16073"] = "Spirit of Lord Valthalak",
+        ["npc:16080"] = "Mor Grayhoof",
         ["npc:16212"] = "Dispatch Commander Metz",
         ["npc:16226"] = "Guard Didier",
         ["npc:16254"] = "Field Marshal Chambers",
@@ -726,15 +750,28 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:8588"] = "Umbranse the Spiritspeaker",
         ["npc:8659"] = "Jes'rimon",
         ["npc:8737"] = "Linken",
+        ["npc:8888"] = "Franclorn Forgewright",
+        ["npc:8929"] = "Princess Moira Bronzebeard",
+        ["npc:9017"] = "Lord Incendius",
+        ["npc:9019"] = "Emperor Dagran Thaurissan",
+        ["npc:9020"] = "Commander Gor'shak",
+        ["npc:9033"] = "General Angerforge",
         ["npc:9076"] = "Ghede",
+        ["npc:9077"] = "Warlord Goretooth",
+        ["npc:9078"] = "Shadowmage Vivian Lagrave",
         ["npc:9079"] = "Hierophant Theodora Mulvadania",
+        ["npc:9080"] = "Lexlort",
+        ["npc:9081"] = "Galamav the Marksman",
         ["npc:9082"] = "Thal'trak Proudtusk",
+        ["npc:9084"] = "Thunderheart",
         ["npc:9087"] = "Bashana Runetotem",
         ["npc:9116"] = "Eridan Bluewind",
         ["npc:9117"] = "J.D. Collie",
         ["npc:9118"] = "Larion",
         ["npc:9119"] = "Muigin",
         ["npc:9136"] = "Sha'ni Proudtusk",
+        ["npc:9196"] = "Highlord Omokk",
+        ["npc:9237"] = "War Master Voone",
         ["npc:9270"] = "Williden Marshal",
         ["npc:9271"] = "Hol'anyee Marshal",
         ["npc:9272"] = "Spark Nilminer",
@@ -744,13 +781,19 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:9317"] = "Rilli Greasygob",
         ["npc:9376"] = "Blazerunner",
         ["npc:9459"] = "Cyrus Therepentous",
+        ["npc:9500"] = "Mistress Nagmara",
+        ["npc:9503"] = "Private Rocknot",
         ["npc:9518"] = "Rakaiah",
         ["npc:9529"] = "Maybess Riverbreeze",
         ["npc:9536"] = "Maxwort Uberglint",
+        ["npc:9544"] = "Yuka Screwspigot",
+        ["npc:9563"] = "Ragged John",
+        ["npc:9568"] = "Overlord Wyrmthalak",
         ["npc:9618"] = "Karna Remtravel",
         ["npc:9619"] = "Torwa Pathfinder",
         ["npc:9620"] = "Dreka'Sur",
         ["npc:9623"] = "A-Me 01",
+        ["npc:9706"] = "Yorba Screwspigot",
         ["npc:9860"] = "Salia",
         ["npc:9861"] = "Moora",
         ["npc:9996"] = "Winna Hazzard",
@@ -780,6 +823,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:15"] = "Dustwallow Marsh",
         ["zone:1517"] = "Uldaman",
         ["zone:154"] = "Deathknell",
+        ["zone:1583"] = "Blackrock Spire",
+        ["zone:1584"] = "Blackrock Depths",
         ["zone:16"] = "Azshara",
         ["zone:1637"] = "Orgrimmar",
         ["zone:1638"] = "Thunder Bluff",
@@ -788,10 +833,12 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:209"] = "Shadowfang Keep",
         ["zone:2100"] = "Maraudon",
         ["zone:215"] = "Mulgore",
+        ["zone:2159"] = "Onyxia's Lair",
         ["zone:220"] = "Red Cloud Mesa",
         ["zone:221"] = "Camp Narache",
         ["zone:2437"] = "Ragefire Chasm",
         ["zone:267"] = "Hillsbrad Foothills",
+        ["zone:2677"] = "Blackwing Lair",
         ["zone:28"] = "the Western Plaguelands",
         ["zone:3"] = "the Badlands",
         ["zone:33"] = "Stranglethorn Vale",
@@ -4672,6 +4719,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Night Web's Hollow",
             ["zone"] = "Deathknell",
         },
+        [3801] = {
+            ["chain"] = {
+                ["next"] = 3802,
+            },
+            ["narrative"] = "In Blackrock Mountain you meet the spirit of Franclorn Forgewright, who once raised the great stone works of the Dark Iron dwarves. Now a curse lies on his city. He needs help, and as a reward he offers you a key to its depths. Hear what he asks of you in return.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Dark Iron Legacy",
+            ["zone"] = "Blackrock Depths",
+        },
+        [3802] = {
+            ["chain"] = {
+                ["prev"] = 3801,
+            },
+            ["narrative"] = "The great hammer Ironfel belongs to Franclorn Forgewright, but Fineous Darkvire has taken it and hides beyond the Ring of the Law in Blackrock Depths. Slay him and place the hammer on the statue raised to Franclorn in the Shrine of Thaurissan. A compartment holding the key will open, and anyone who ever tries to take the hammer again will shatter both statue and weapon.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Dark Iron Legacy",
+            ["zone"] = "Blackrock Depths",
+        },
         [381] = {
             ["chain"] = {
                 ["next"] = 382,
@@ -4792,6 +4859,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Scavenging Deathknell",
             ["zone"] = "Deathknell",
+        },
+        [3907] = {
+            ["chain"] = {
+                ["prev"] = 3906,
+            },
+            ["narrative"] = "The fire spirit in the quarry of Blackrock Mountain is destroyed, but the disturbance of the elements runs deeper into the mountain. The elements cry a name to Thunderheart in Kargath: Lord Incendius. Yet Incendius is merely the envoy of another power. Track him down in Blackrock Depths, slay him and bring Thunderheart anything that reveals where his master is hiding.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Disharmony of Fire",
+            ["zone"] = "Blackrock Depths",
         },
         [3908] = {
             ["chain"] = {
@@ -4940,6 +5017,71 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Wanted: Maggot Eye",
             ["zone"] = "Tirisfal Glades",
         },
+        [3981] = {
+            ["chain"] = {
+                ["next"] = 3982,
+                ["prev"] = 3906,
+            },
+            ["narrative"] = "In Kargath an arrow struck Gargal square on the head, and a rolled-up note was tied to its shaft: a crude drawing of an orc behind bars, signed by Commander Gor'shak. It may well be a trap, Galamav the Marksman knows, and that is exactly why he is sending you: he has to know whether the commander is still alive. Search Blackrock Depths for some kind of prison where he might be held.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Commander Gor'shak",
+            ["zone"] = "Blackrock Depths",
+        },
+        [3982] = {
+            ["chain"] = {
+                ["next"] = 4001,
+                ["prev"] = 3981,
+            },
+            ["narrative"] = "You have found Commander Gor'shak, and he let himself be captured on purpose to spy on the enemy. What he learned is explosive: the princess of Ironforge is here in the city of the Dark Iron dwarves. But before he can tell you more, guards come charging in. Defend the commander.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "What Is Going On?",
+            ["zone"] = "Blackrock Depths",
+        },
+        [4001] = {
+            ["chain"] = {
+                ["next"] = 4002,
+                ["prev"] = 3982,
+            },
+            ["narrative"] = "The guards are beaten, and Commander Gor'shak sends you to the cell across the hall, where the dwarf Kharan Mighthammer is held. Gor'shak has already convinced him that you both mean him no harm, so learn all you can about the kidnapping of Princess Moira Bronzebeard and her captors. Take that information to Thrall in Orgrimmar. The Warchief wants the princess returned safely to Ironforge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "What Is Going On?",
+            ["zone"] = "Blackrock Depths",
+        },
+        [4002] = {
+            ["chain"] = {
+                ["next"] = 4003,
+                ["prev"] = 4001,
+            },
+            ["narrative"] = "Thrall has heard your report and sees an opportunity: if the Horde helps the dwarves, relations between the peoples could change for generations. He already has a plan, and failure is not an option. Tell him whether you are ready to take on the mission. There is no going back after this.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Eastern Kingdom",
+            ["zone"] = "Blackrock Depths",
+        },
+        [4003] = {
+            ["chain"] = {
+                ["next"] = 4004,
+                ["prev"] = 4002,
+            },
+            ["narrative"] = "Thrall believes that Emperor Dagran Thaurissan has bound the princess with a spell, and only the emperor's death can break it. Fight your way to him in Blackrock Depths and slay him. Thrall warns you: the princess will turn against you in the fight, but she must not be harmed.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Royal Rescue",
+            ["zone"] = "Blackrock Depths",
+        },
+        [4004] = {
+            ["chain"] = {
+                ["prev"] = 4003,
+            },
+            ["narrative"] = "The emperor is dead, but Princess Moira Bronzebeard does not thank you. She accuses you of murdering her husband. Her unborn child will grow up without a father, she says, one day rule Ironforge, and your people will be hunted for this. Is the spell still at work? She sends you away. Return to Thrall and tell him what happened.",
+            ["review"] = "checked",
+            ["spoiler"] = 2,
+            ["title"] = "The Princess Saved?",
+            ["zone"] = "Blackrock Depths",
+        },
         [4005] = {
             ["chain"] = {
                 ["next"] = 3961,
@@ -4981,6 +5123,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Taste of Flame",
             ["zone"] = "the Burning Steppes",
+        },
+        [4024] = {
+            ["chain"] = {
+                ["prev"] = 4022,
+            },
+            ["narrative"] = "The molt has convinced Cyrus Therepentous. Now he reveals what he truly wants: he craves the heat of Blackrock and demands a share of Bael'Gar's inner fire. Slay the giant somewhere in Blackrock Depths and use the altered Black Dragonflight molt on his remains to capture the fiery essence. Bring it to Cyrus.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Taste of Flame",
+            ["zone"] = "Blackrock Depths",
         },
         [404] = {
             ["narrative"] = "The Scourge has pushed into the land west of Brill, around the old bridge. Deathguard Dillinger sends you there: smash the rotting dead and ravaged corpses, and bring seven putrid claws back to Brill as proof of your work.",
@@ -5028,6 +5180,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Rise of the Machines",
             ["zone"] = "the Badlands",
         },
+        [4063] = {
+            ["chain"] = {
+                ["prev"] = 4062,
+            },
+            ["narrative"] = "One look at the sample is enough for Lotwil Veriatus: Golem Lord Argelmach, his old enemy, has survived and goes on twisting his research. Lotwil wants it stopped. Slay Argelmach in Blackrock Depths and bring Lotwil his head, along with ten Intact Elemental Cores from the Ragereaver Golems and Warbringer Constructs that protect him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Rise of the Machines",
+            ["zone"] = "Blackrock Depths",
+        },
         [407] = {
             ["chain"] = {
                 ["prev"] = 365,
@@ -5047,6 +5209,23 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Family Crypt",
             ["zone"] = "Tirisfal Glades",
+        },
+        [4081] = {
+            ["narrative"] = "A notice in Kargath spells it out: the troops of General Angerforge have slaughtered a division of the expeditionary force. Warlord Goretooth offers a reward to anyone who smashes their front line in Blackrock Depths. Kill 15 Anvilrage Guardsmen, 10 Anvilrage Wardens and 5 Anvilrage Footmen, and do not underestimate their brutality.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "KILL ON SIGHT: Dark Iron Dwarves",
+            ["zone"] = "Blackrock Depths",
+        },
+        [4082] = {
+            ["chain"] = {
+                ["prev"] = 4081,
+            },
+            ["narrative"] = "Scouts have found the high-ranking Dark Iron dwarves who train troops against Kargath deep in Blackrock Depths. Warlord Goretooth wants to strike the specialists who keep the enemy army running. Kill ten each of the Anvilrage Medics, Soldiers and Officers, then collect your reward in Kargath.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "KILL ON SIGHT: High Ranking Dark Iron Officials",
+            ["zone"] = "Blackrock Depths",
         },
         [4084] = {
             ["chain"] = {
@@ -5111,6 +5290,53 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Grark Lorkrub",
             ["zone"] = "the Burning Steppes",
         },
+        [4123] = {
+            ["narrative"] = "For years Maxwort Uberglint in the Burning Steppes has tried to buy a certain gem from the Dark Iron dwarves, but they refuse to sell. Now his patience has run out, and he turns to harsher means: break into the well-guarded vault in Blackrock Depths and bring him the Heart of the Mountain.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Heart of the Mountain",
+            ["zone"] = "Blackrock Depths",
+        },
+        [4132] = {
+            ["chain"] = {
+                ["prev"] = 4121,
+            },
+            ["narrative"] = "The traitor Grark Lorkrub is in custody; now it is the turn of the general who ordered the attacks on the expeditionary force. Warlord Goretooth sends you into Blackrock Depths against General Angerforge. It will be the hardest mission of this campaign, but the reward for avenging the slaughtered troops is great.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Operation: Death to Angerforge",
+            ["zone"] = "Blackrock Depths",
+        },
+        [4133] = {
+            ["chain"] = {
+                ["next"] = 4134,
+            },
+            ["narrative"] = "Apothecary Zinge sends you to Kargath in the Badlands. There Shadowmage Vivian Lagrave is following rumors of a brew made by the Dark Iron dwarves and needs help. Seek out the shadowmage and ask her what this drink is about and what services she expects from you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Vivian Lagrave",
+            ["zone"] = "Blackrock Depths",
+        },
+        [4134] = {
+            ["chain"] = {
+                ["prev"] = 4133,
+            },
+            ["narrative"] = "Shadowmage Vivian Lagrave wants to study a beer said to grant strength and courage. It might serve the goals of the Forsaken. Rumor has it that the Dark Iron dwarf Hurley Blackbreath stole the recipe. Find him in Blackrock Depths and bring her the Lost Thunderbrew Recipe. If Hurley will not show himself, draw him out by threatening his precious ale.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Lost Thunderbrew Recipe",
+            ["zone"] = "Blackrock Depths",
+        },
+        [4136] = {
+            ["chain"] = {
+                ["prev"] = 4324,
+            },
+            ["narrative"] = "Yuka Screwspigot has tracked her brother Ribbly into Blackrock Depths. His debts and failed schemes have put a bounty on him, and the family means to collect. Find Ribbly and bring him to Yuka in the Burning Steppes alive. If he will not come, his head is enough to claim the bounty.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ribbly Screwspigot",
+            ["zone"] = "Blackrock Depths",
+        },
         [4145] = {
             ["chain"] = {
                 ["next"] = 4147,
@@ -5151,6 +5377,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Bloodpetal Zapper",
             ["zone"] = "Un'Goro Crater",
+        },
+        [4201] = {
+            ["narrative"] = "Mistress Nagmara pines for Private Rocknot, but he pays her no attention. A love potion is meant to change that. Its ingredients, however, can only be found far from here: bring her four Gromsblood, ten Giant Silver Veins and Nagmara's Filled Vial, and she can brew the potion.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Love Potion",
+            ["zone"] = "Blackrock Depths",
         },
         [421] = {
             ["chain"] = {
@@ -5399,6 +5632,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Making Sense of It",
             ["zone"] = "Un'Goro Crater",
+        },
+        [4324] = {
+            ["chain"] = {
+                ["next"] = 4136,
+            },
+            ["narrative"] = "At long last, Ribbly, the little brother of Yorba Screwspigot, is worth something: there is a bounty on his head. Their sister Yuka Screwspigot has been hunting him for weeks and followed him to the Burning Steppes, but she needs hired help. Find her in her hideout at Flame Crest.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Yuka Screwspigot",
+            ["zone"] = "Blackrock Depths",
         },
         [435] = {
             ["chain"] = {
@@ -5815,6 +6058,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Wild Guardians",
             ["zone"] = "Felwood",
         },
+        [4724] = {
+            ["narrative"] = "The many Bloodaxe worgs do not come from demons but from Halycon and her mate. Galamav the Marksman wants to strike their breeding at its heart. Slay the enormous pack mistress in Blackrock Spire, and beware of her mate, about whom little is known.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Pack Mistress",
+            ["zone"] = "Blackrock Spire",
+        },
         [4726] = {
             ["chain"] = {
                 ["next"] = 4808,
@@ -5824,6 +6074,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Broodling Essence",
             ["zone"] = "the Burning Steppes",
+        },
+        [4729] = {
+            ["narrative"] = "Kibler deals in exotic animals that he trains for wealthy clients. Now he wants a Bloodaxe worg pup from Blackrock Spire. Catch one of the ferocious little beasts with his cage and bring it back alive. In return, Kibler will tame a pup for you as well.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Kibler's Exotic Pets",
+            ["zone"] = "Blackrock Spire",
         },
         [4734] = {
             ["chain"] = {
@@ -5856,12 +6113,52 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Wild Guardians",
             ["zone"] = "Felwood",
         },
+        [4742] = {
+            ["chain"] = {
+                ["next"] = 4743,
+            },
+            ["narrative"] = "Vaelan explains what the Unadorned Seal of Ascension needs: each of its three empty sockets holds a gemstone of command. The spire's generals carry them: War Master Voone of the Smolderthorn, Highlord Omokk of the Spirestone and Overlord Wyrmthalak of the Bloodaxe. But a general rarely carries his gemstone, so be persistent. Bring all three with the seal to Vaelan.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Seal of Ascension",
+            ["zone"] = "Blackrock Spire",
+        },
+        [4743] = {
+            ["chain"] = {
+                ["prev"] = 4742,
+            },
+            ["narrative"] = "The gemstones sit in their sockets, but the seal must still be forged in the flames of the Black Dragonflight. Overlord Wyrmthalak cannot be made to do it, so Vaelan has another target: Emberstrife, an ancient drake in the Wyrmbog of Dustwallow Marsh. Break his will in battle, place the seal before him and seize his mind with the Orb of Draconic Energy. Then force his flames upon the seal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Seal of Ascension",
+            ["zone"] = "Blackrock Spire",
+        },
         [4767] = {
             ["narrative"] = "The wind rider masters need more wyverns than can be trained. So Elu wants eggs brought in from Highperch. Be careful: the grown wyverns fiercely defend their nests.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Wind Rider",
             ["zone"] = "Thousand Needles",
+        },
+        [4768] = {
+            ["chain"] = {
+                ["prev"] = 4769,
+            },
+            ["narrative"] = "The text Shadowmage Vivian Lagrave seeks comes from Urheld Darkstone, a long-dead dwarven alchemist. His peers thought him mad, so he shared his research with no one and etched it onto tablets instead. One of them is believed to lie in Blackrock Spire, in a chamber once called the Hall of Fortune. Bring her the Darkstone Tablet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Darkstone Tablet",
+            ["zone"] = "Blackrock Spire",
+        },
+        [4769] = {
+            ["chain"] = {
+                ["next"] = 4768,
+            },
+            ["narrative"] = "Apothecary Zinge has heard from Shadowmage Vivian Lagrave: an ancient text said to lie in Blackrock Spire could help the apothecaries' research. The shadowmage needs someone to retrieve it and see whether it is worth anything. Speak with her in Kargath before you set out on the dangerous search.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Vivian Lagrave and the Darkstone Tablet",
+            ["zone"] = "Blackrock Spire",
         },
         [477] = {
             ["chain"] = {
@@ -5901,6 +6198,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Ancient Egg",
             ["zone"] = "the Hinterlands",
+        },
+        [4788] = {
+            ["chain"] = {
+                ["prev"] = 5065,
+            },
+            ["narrative"] = "While Prospector Ironboot studies the tablets he has, the last two of the prophecy of Mosh'aru are still missing. The trolls of Blackrock Spire hold the fifth and sixth tablets, and the way there is especially dangerous. Get both tablets and bring them to him in Tanaris.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Final Tablets",
+            ["zone"] = "Blackrock Spire",
         },
         [479] = {
             ["chain"] = {
@@ -6015,6 +6322,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Find OOX-09/HL!",
             ["zone"] = "the Hinterlands",
         },
+        [4862] = {
+            ["narrative"] = "Kibler has customers who are keen on exotic spiders. Bijou was supposed to get him the eggs, but she has not come back from the spire. Collect fifteen Spire Spider Eggs in Blackrock Spire, preferably wherever the spiders are. Kibler pays well and adds a tamed creature on top.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "En-Ay-Es-Tee-Why",
+            ["zone"] = "Blackrock Spire",
+        },
         [4865] = {
             ["chain"] = {
                 ["next"] = 5062,
@@ -6025,6 +6339,20 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Serpent Wild",
             ["zone"] = "Thousand Needles",
+        },
+        [4866] = {
+            ["narrative"] = "Ragged John wants a spider venom he considers unusually potent: that of Mother Smolderweb in the heart of Blackrock Spire. A venom gland will not do; he wants the poison fresh in your blood. Let the spider poison you, you will probably have to kill her as well, then return to him so he can milk you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Mother's Milk",
+            ["zone"] = "Blackrock Spire",
+        },
+        [4867] = {
+            ["narrative"] = "Warosh can barely get a word out. A curse from Urok seems to torment his mind, and without his mojo he cannot regain his strength. He presses a note into your hand. Read Warosh's Scroll, follow its instructions and bring him back his mojo.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Urok Doomhowl",
+            ["zone"] = "Blackrock Spire",
         },
         [4881] = {
             ["chain"] = {
@@ -6056,12 +6384,33 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Guarding Secrets",
             ["zone"] = "Winterspring",
         },
+        [4903] = {
+            ["chain"] = {
+                ["next"] = 4941,
+            },
+            ["narrative"] = "Warlord Goretooth has new orders, and this time they target the enemy's leaders. In Blackrock Spire you are to kill three of them: Highlord Omokk, the cruel troll War Master Voone and Overlord Wyrmthalak, taskmaster of the lesser city. Also bring back any important documents you find. Success brings honor; failure, oblivion.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Warlord's Command",
+            ["zone"] = "Blackrock Spire",
+        },
         [4904] = {
             ["narrative"] = "Arnak Grimtotem wanted to marry Lakota Windsong. When she refused, he kidnapped her and killed her brother, who tried to stop him. Now she is trapped at Darkcloud Pinnacle and wants to get back to Thalia Amberhide at Freewind Post, who must be worried sick.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Free at Last",
             ["zone"] = "Thousand Needles",
+        },
+        [4907] = {
+            ["chain"] = {
+                ["next"] = 4734,
+                ["prev"] = 4810,
+            },
+            ["narrative"] = "Felnok Steelspring has a message for you: Tinkee Steamboil remembers you well and needs your help again, probably for her dragon studies. Visit her at Flame Crest in the Burning Steppes and find out what she has in mind this time.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Tinkee Steamboil",
+            ["zone"] = "Blackrock Spire",
         },
         [491] = {
             ["chain"] = {
@@ -6151,6 +6500,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Counting Out Time",
             ["zone"] = "the Western Plaguelands",
         },
+        [4974] = {
+            ["chain"] = {
+                ["prev"] = 4941,
+            },
+            ["narrative"] = "Thrall is convinced that Rend Blackhand can make his grand claims only under the protection of the Black Dragonflight. Now Thrall means to put an end to the self-styled warchief of the Blackrock. Fight your way through Blackrock Spire, slay Rend and bring his head to Orgrimmar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "For The Horde!",
+            ["zone"] = "Blackrock Spire",
+        },
         [498] = {
             ["chain"] = {
                 ["next"] = 533,
@@ -6160,6 +6519,37 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Rescue",
             ["zone"] = "Hillsbrad Foothills",
+        },
+        [4981] = {
+            ["chain"] = {
+                ["next"] = 4982,
+            },
+            ["narrative"] = "Lexlort is furious: Operative Bijou was last seen entering Blackrock Spire, and she is said to have used Horde funds while working on the side for Kibler, a shady exotic pet dealer. Lexlort wants her back alive. Find out what became of her, and do not let her slippery excuses win you over.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Operative Bijou",
+            ["zone"] = "Blackrock Spire",
+        },
+        [4982] = {
+            ["chain"] = {
+                ["next"] = 4983,
+                ["prev"] = 4981,
+            },
+            ["narrative"] = "Bijou is alive. She set off an alarm and had to flee, hiding her equipment and reconnaissance papers on the bottom floor of the city. With the patrols stepped up, she cannot get back to them. Fetch Bijou's Belongings for her and she will come back quietly. Or so she says.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bijou's Belongings",
+            ["zone"] = "Blackrock Spire",
+        },
+        [4983] = {
+            ["chain"] = {
+                ["prev"] = 4982,
+            },
+            ["narrative"] = "With her things back, Bijou hands you her reconnaissance report. She will not come with you, though; she still has work to do here. Take the report to Grandmaster Lexlort in Kargath. It should restore her good name and give the Horde an edge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bijou's Reconnaissance Report",
+            ["zone"] = "Blackrock Spire",
         },
         [4984] = {
             ["chain"] = {
@@ -6309,6 +6699,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Razorhide",
             ["zone"] = "the Barrens",
+        },
+        [5047] = {
+            ["narrative"] = "Finkle Einhorn has survived his vacation inside the Beast and is in excellent spirits. Tell Malyfous Darkhammer in Everlook that he is A-OK and the suit worked perfectly. He also gives you a glowing hunk of flesh from the Beast's innards: Malyfous should judge what could be made from parts of such a monster.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Finkle Einhorn, At Your Service!",
+            ["zone"] = "Blackrock Spire",
         },
         [5049] = {
             ["chain"] = {
@@ -6678,6 +7075,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Lorax's Tale",
             ["zone"] = "Winterspring",
         },
+        [5127] = {
+            ["chain"] = {
+                ["prev"] = 5126,
+            },
+            ["narrative"] = "Lorax makes deals, but only on his terms. Goraluk Anvilcrack sold him his soul, and now the satyr means to collect it. Slay the smith in Blackrock Spire and use the Blood Stained Pike on his corpse until it has drawn in his soul. Also find the Unforged Rune Covered Breastplate he stole. Bring both to Lorax in Winterspring, and he will teach you what Goraluk was meant to learn.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Demon Forge",
+            ["zone"] = "Blackrock Spire",
+        },
         [5128] = {
             ["chain"] = {
                 ["prev"] = 5123,
@@ -6831,6 +7238,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Beren's Peril",
             ["zone"] = "Silverpine Forest",
+        },
+        [5160] = {
+            ["chain"] = {
+                ["next"] = 5161,
+            },
+            ["narrative"] = "Awbee wants Haleh, the matron protectorate of the blue dragonflight, to see what Awbee has seen and felt in this doomed place. A scale makes it possible: through it, Haleh can scry those memories. Travel to Winterspring, find Haleh in the icy caves and give her Awbee's scale.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Matron Protectorate",
+            ["zone"] = "Blackrock Spire",
         },
         [5161] = {
             ["chain"] = {
@@ -9279,6 +9696,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Testament of Rexxar",
             ["zone"] = "Desolace",
         },
+        [6569] = {
+            ["chain"] = {
+                ["next"] = 6570,
+                ["prev"] = 6568,
+            },
+            ["narrative"] = "Myranda the Hag has read the message from Rexxar. She can make you appear to be one of the Black Dragonflight, but the deception calls for reagents that are hard to come by. Bring her twenty Black Dragonspawn Eyes from Blackrock Spire.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Oculus Illusions",
+            ["zone"] = "Blackrock Spire",
+        },
         [6570] = {
             ["chain"] = {
                 ["prev"] = 6569,
@@ -9353,6 +9781,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Ascension...",
             ["zone"] = "Dustwallow Marsh",
+        },
+        [6602] = {
+            ["chain"] = {
+                ["prev"] = 6601,
+            },
+            ["narrative"] = "Rexxar knows a way around it: you no longer need a disguise at all. All the medallion lacks is the blood of General Drakkisath to awaken it. Face the general in Blackrock Spire, slay him and bring Rexxar his blood. With it, the way to Onyxia's Lair opens for you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Blood of the Black Dragon Champion",
+            ["zone"] = "Blackrock Spire",
         },
         [6603] = {
             ["chain"] = {
@@ -9952,6 +10390,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Stone Is Better than Cloth",
             ["zone"] = "the Badlands",
         },
+        [7201] = {
+            ["narrative"] = "Shadowmage Vivian Lagrave has learned where the golems of the Dark Iron dwarves get their great power: from the Essence of the Elements. She wants to study this source of energy for use in Forsaken abominations. Bring her ten Essence of the Elementss from Blackrock Depths. Search the golems and their makers, and the elementals too.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Last Element",
+            ["zone"] = "Blackrock Depths",
+        },
         [728] = {
             ["chain"] = {
                 ["next"] = 736,
@@ -10447,6 +10892,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Rites of the Earthmother",
             ["zone"] = "Mulgore",
+        },
+        [7761] = {
+            ["narrative"] = "In a letter that has fallen into your hands, Rend Blackhand scolds his quartermaster for lax security. Of all things, it reveals that the Orb of Command carries anyone straight into Blackwing Lair who bears the Mark of Drakkisath branded on their hand, and that General Drakkisath himself guards the brand. How foolish to put that in writing. Investigate in Blackrock Spire.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Blackhand's Command",
+            ["zone"] = "Blackrock Spire",
         },
         [777] = {
             ["chain"] = {
@@ -12267,6 +12719,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Miner's Fortune",
             ["zone"] = "the Barrens",
         },
+        [8966] = {
+            ["chain"] = {
+                ["next"] = 8970,
+                ["prev"] = 8962,
+            },
+            ["narrative"] = "Mor Grayhoof was the first to fall under the spell of a piece of Lord Valthalak's amulet. Together with Bodley he stole Valthalak's spellbook and amulet and fled upper Blackrock Spire, but fell into the lower part. There War Master Voone captured and tortured him until spectral assassins killed him. Summon his spirit with the Brazier of Beckoning, destroy it and bring Bodley the left piece and the brazier.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Left Piece of Lord Valthalak's Amulet",
+            ["zone"] = "Blackrock Spire",
+        },
         [897] = {
             ["narrative"] = "The insect-like creature known as the Harvester does not belong to the natural order of the Barrens. Its head is a piece of evidence that Jorn Skyseer in Camp Taurajo should see.",
             ["review"] = "checked",
@@ -12281,12 +12744,34 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Free From the Hold",
             ["zone"] = "the Barrens",
         },
+        [8989] = {
+            ["chain"] = {
+                ["next"] = 8994,
+                ["prev"] = 8986,
+            },
+            ["narrative"] = "The last missing piece of Lord Valthalak's amulet was carried by Mor Grayhoof. After the theft of the spellbook and amulet, he fled upper Blackrock Spire but fell into the lower part, where War Master Voone captured and tortured him until spectral assassins killed him. Summon his spirit with the Brazier of Beckoning and destroy it. Bring Bodley the reassembled amulet and the brazier.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Right Piece of Lord Valthalak's Amulet",
+            ["zone"] = "Blackrock Spire",
+        },
         [899] = {
             ["narrative"] = "Mankrik is consumed by hatred for the Bristleback quilboar. He wants you to join his fight and bring him their tusks, though nothing suggests his thirst for revenge will ever be satisfied.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Consumed by Hatred",
             ["zone"] = "the Barrens",
+        },
+        [8995] = {
+            ["chain"] = {
+                ["next"] = 8996,
+                ["prev"] = 8994,
+            },
+            ["narrative"] = "Everything is ready. Go to the Beast's chamber in upper Blackrock Spire, where Lord Valthalak once lived, and summon him with the brazier. He will take on flesh again and must die once more. Deal with the Beast first and bring enough allies. Then use the amulet on his corpse so his spirit becomes whole. Afterward, the Spirit of Lord Valthalak will demand his amulet back.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Mea Culpa, Lord Valthalak",
+            ["zone"] = "Blackrock Spire",
         },
         [900] = {
             ["chain"] = {
@@ -12309,6 +12794,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Samophlange",
             ["zone"] = "the Barrens",
+        },
+        [9015] = {
+            ["chain"] = {
+                ["prev"] = 8950,
+            },
+            ["narrative"] = "Falrin Treeshaper has enchanted your banner: Theldren, the dwarf who holds the first piece of Lord Valthalak's amulet, can no longer refuse your challenge. He fights as a gladiator for the Dark Iron dwarves. Get yourself sentenced by High Justice Grimstone in the Ring of the Law in Blackrock Depths and plant the Banner of Provocation in its center. Defeat Theldren and his gladiators and take the piece to Anthion Harmon in the Eastern Plaguelands.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Challenge",
+            ["zone"] = "Blackrock Depths",
         },
         [902] = {
             ["chain"] = {
