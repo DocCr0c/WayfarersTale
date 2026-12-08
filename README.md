@@ -1,3 +1,5 @@
+<img src="docs/media/logo.png" alt="Wayfarer's Tale logo: a red wax seal with an open book" width="160" align="right">
+
 # Wayfarer's Tale
 
 [![CI](https://github.com/DocCr0c/WayfarersTale/actions/workflows/ci.yml/badge.svg)](https://github.com/DocCr0c/WayfarersTale/actions/workflows/ci.yml)
