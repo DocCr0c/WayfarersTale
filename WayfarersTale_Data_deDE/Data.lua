@@ -4855,10 +4855,15 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["zone"] = "Brachland",
         },
         [5049] = {
+            ["chain"] = {
+                ["next"] = 5050,
+                ["prev"] = 5023,
+            },
             ["narrative"] = "Königlicher Vorarbeiter Bauhaus glaubt, dass das Paket von Janice Felstone für Jeremiah Payson bestimmt ist, den Kakerlakenverkäufer von Undercity. Er hält sich in der Nähe der Bank unter einem der Stege auf. Finde heraus, ob er tatsächlich Jeremiah Felstone ist.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ist der Kakerlakenverkäufer der richtige Empfänger?",
+            ["title"] = "Der Jammer des Jeremiah",
             ["zone"] = "Westliche Pestländer",
         },
         [5050] = {
@@ -6716,17 +6721,26 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["zone"] = "Schlingendorntal",
         },
         [5901] = {
+            ["chain"] = {
+                ["next"] = 5902,
+            },
             ["narrative"] = "Mickey Levine will den Scharlachroten Kreuzzug dort treffen, wo es wehtut: an seinem Sägewerk, ohne dessen Holz der Kreuzzug seine Stadt kaum verteidigen oder wieder aufbauen kann. Dafür braucht er Termiten. Füll einen leeren Termitenkrug an den Termitenhügeln im Pestwald in den Östlichen Pestländern.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Termiten aus dem Pestwald.",
+            ["title"] = "Eine Plage komme über Euch",
             ["zone"] = "Westliche Pestländer",
         },
         [5902] = {
+            ["chain"] = {
+                ["next"] = 6390,
+                ["prev"] = 5901,
+            },
             ["narrative"] = "Jetzt hat Mickey Levine Termiten genug. Bring das verstärkte Fass zum Sägewerk von Northridge südlich von Hearthglen und stell es in der Mitte des Sägewerks an eine erhöhte Stelle, etwa auf eine Kiste. Sobald das Fass offen ist, erledigen die Termiten den Rest.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Fass voller Termiten für das Sägewerk.",
+            ["title"] = "Eine Plage komme über Euch",
             ["zone"] = "Westliche Pestländer",
         },
         [591] = {

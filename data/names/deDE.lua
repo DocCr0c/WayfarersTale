@@ -37,4 +37,10 @@ return {
     ["zone:139"] = "Östliche Pestländer",
     ["zone:618"] = "Winterspring",
     ["zone:1377"] = "Silithus",
+    ["zone:85"] = "Tirisfal",
+    ["zone:154"] = "Deathknell",
+    ["zone:130"] = "Silberwald",
+    ["zone:215"] = "Mulgore",
+    ["zone:220"] = "Red Cloud Mesa",
+    ["zone:221"] = "Camp Narache",
 }

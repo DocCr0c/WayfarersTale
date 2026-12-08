@@ -28,5 +28,13 @@ return {
         { key = "eastern-plaguelands", zone = 139 }, -- Eastern Plaguelands, around Light's Hope Chapel
         { key = "winterspring", zone = 618 }, -- Winterspring, around Everlook
         { key = "silithus", zone = 1377 }, -- Silithus, around Cenarion Hold
+        { key = "deathknell", zone = 154 }, -- Undead starting area
+        { key = "tirisfal-glades", zone = 85 }, -- Tirisfal Glades, around Brill
+        { key = "silverpine-forest", zone = 130 }, -- Silverpine Forest, around the Sepulcher
+        { key = "red-cloud-mesa", zone = 220 }, -- Tauren starting area around Camp Narache
+        { key = "red-cloud-mesa", zone = 221 }, -- Camp Narache itself (one quest)
+        { key = "mulgore", zone = 215 }, -- Mulgore, around Bloodhoof Village
+        { key = "undercity", zone = 1497 }, -- Undercity, the Forsaken capital
+        { key = "thunder-bluff", zone = 1638 }, -- Thunder Bluff, the tauren capital
     },
 }

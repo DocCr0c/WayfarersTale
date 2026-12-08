@@ -4495,9 +4495,14 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["zone"] = "the Barrens",
         },
         [5049] = {
+            ["chain"] = {
+                ["next"] = 5050,
+                ["prev"] = 5023,
+            },
             ["narrative"] = "Royal Overseer Bauhaus believes Janice Felstone's package is meant for Jeremiah Payson, the cockroach vendor of Undercity. He keeps near the bank, tucked beneath one of the walkways. Find out whether he really is Jeremiah Felstone.",
             ["review"] = "checked",
             ["spoiler"] = 0,
+            ["title"] = "The Jeremiah Blues",
             ["zone"] = "the Western Plaguelands",
         },
         [5050] = {
@@ -6183,15 +6188,24 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["zone"] = "Stranglethorn Vale",
         },
         [5901] = {
+            ["chain"] = {
+                ["next"] = 5902,
+            },
             ["narrative"] = "Mickey Levine wants to hit the Scarlet Crusade where it hurts: its lumber mill, without whose timber the Crusade can hardly defend or rebuild its town. For that he needs termites. Fill an empty termite jar at the termite mounds in the Plaguewood, in the Eastern Plaguelands.",
             ["review"] = "checked",
             ["spoiler"] = 0,
+            ["title"] = "A Plague Upon Thee",
             ["zone"] = "the Western Plaguelands",
         },
         [5902] = {
+            ["chain"] = {
+                ["next"] = 6390,
+                ["prev"] = 5901,
+            },
             ["narrative"] = "Mickey Levine now has termites aplenty. Take the reinforced barrel to the Northridge Lumber Mill south of Hearthglen and set it somewhere raised in the middle of the mill, a crate perhaps. Once the barrel is open, the termites will do the rest.",
             ["review"] = "checked",
             ["spoiler"] = 0,
+            ["title"] = "A Plague Upon Thee",
             ["zone"] = "the Western Plaguelands",
         },
         [591] = {
