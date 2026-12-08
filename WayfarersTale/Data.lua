@@ -13,6 +13,7 @@
 --     source    = "...",           -- where the text comes from
 --   }
 --   entities[id] = "Name"          -- localized names (NPCs, places, items)
+--   zones["Zone name"] = "..."     -- optional zone introduction, keyed by the zone's name in this language
 local _, ns = ...
 local Data = { packs = {}, attempted = {} }
 ns.Data = Data
@@ -43,6 +44,7 @@ function Data:RegisterPack(locale, pack)
     locale = ns.NormalizeLocale(locale)
     if type(locale) ~= "string" or type(pack) ~= "table" or type(pack.quests) ~= "table" then return false end
     pack.entities = type(pack.entities) == "table" and pack.entities or {}
+    pack.zones = type(pack.zones) == "table" and pack.zones or {}
     self.packs[locale] = pack
     ns.Fire(ns.Events.DATA_LOADED, locale)
     return true
@@ -94,6 +96,29 @@ function Data:GetEntity(id)
     for _, locale in ipairs(self:Locales()) do
         local name = self:Load(locale) and self.packs[locale].entities[id]
         if name then return name, locale end
+    end
+    return nil
+end
+
+-- Zone names compared without case, a leading article and punctuation, so "The Barrens" (client) finds
+-- "the Barrens" (name list) and "Un'Goro-Krater" finds "Un'Goro Krater".
+local function zoneKey(name)
+    return (name:lower():gsub("^the ", ""):gsub("[%s%p]", ""))
+end
+
+-- The introduction of a zone by its name as the client shows it; nil if there is none.
+function Data:GetZoneIntro(name)
+    if type(name) ~= "string" or name == "" then return nil end
+    local key = zoneKey(name)
+    for _, locale in ipairs(self:Locales()) do
+        local pack = self:Load(locale) and self.packs[locale]
+        if pack then
+            if not pack.zoneIndex then
+                pack.zoneIndex = {}
+                for zone, intro in pairs(pack.zones) do pack.zoneIndex[zoneKey(zone)] = intro end
+            end
+            if pack.zoneIndex[key] then return pack.zoneIndex[key], locale end
+        end
     end
     return nil
 end

@@ -125,6 +125,54 @@ describe("build script", function()
         end
     end)
 
+    local ZONE = [[return {
+    zone = 363, source = "test",
+    text = {
+        deDE = { intro = "Hier beginnt dein Weg bei {npc:3143}.", review = "checked", by = "Ana" },
+        enUS = { intro = "Your road starts with {npc:3143}.", review = "draft", by = "Ana" },
+    },
+}]]
+
+    local function withZones(...)
+        local dir = setup()
+        os.execute('mkdir -p "' .. dir .. 'zones"')
+        for position, content in ipairs({ ... }) do write(dir .. "zones/z" .. position .. ".lua", content) end
+        return dir
+    end
+
+    it("builds zone introductions keyed by the zone name in each language", function()
+        local files, problems = Build.Run("./", withZones(ZONE))
+        assert.same({}, problems)
+        assert.matches('%["zones"%] = {\n%s+%["Tal der Prüfungen"%] = "Hier beginnt dein Weg bei Gornek%."',
+            files["WayfarersTale_Data_deDE/Data.lua"])
+        assert.matches('%["Valley of Trials"%] = "Your road starts with Gornek%."',
+            files["WayfarersTale_Data_enUS/Data.lua"])
+        assert.matches("%- Ana %(1 story, 1 zone introduction%)", files["CREDITS.md"])
+        assert.is_nil(Build.Run("./", setup())["WayfarersTale_Data_deDE/Data.lua"]:find("zones", 1, true))
+    end)
+
+    it("reports broken zone introductions", function()
+        local cases = {
+            { ZONE:gsub("zone = 363", "zone = 999"), "deDE: not a table or zone has no name zone:999" },
+            { ZONE:gsub('source = "test",', ""), "source missing" },
+            { ZONE:gsub("zone = 363,", ""), "zone missing" },
+            { ZONE:gsub("dein Weg", "Euer Weg"), 'deDE: intro uses formal "Euer"' },
+            { ZONE:gsub('review = "draft"', 'review = "ok"'), "enUS: review invalid" },
+            { ZONE:gsub(', by = "Ana" },\n    },', " },\n    },"), "enUS: by %(author%) missing" },
+            { ZONE:gsub("intro =", "intr ="), 'unknown field "intr"' },
+            { ZONE:gsub("Your road", string.rep("word ", 81)), "enUS: intro has 8%d words %(max%. 80%)" },
+            { ZONE:gsub("{npc:3143}%.\", review = \"checked", "{npc:1}.\", review = \"checked"),
+                "unresolved name npc:1" },
+            { "return 5", "does not return a table" },
+        }
+        for _, case in ipairs(cases) do
+            local _, problems = Build.Run("./", withZones(case[1]))
+            assert.matches(case[2], table.concat(problems, "\n"))
+        end
+        local _, problems = Build.Run("./", withZones(ZONE, ZONE))
+        assert.matches("duplicate zone", table.concat(problems, "\n"))
+    end)
+
     it("writes packs, then reports them as up to date or stale", function()
         local root = os.tmpname()
         os.remove(root)

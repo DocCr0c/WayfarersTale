@@ -65,4 +65,19 @@ describe("story data", function()
         assert.equals("chain.prev invalid", validate({ narrative = "x", chain = { prev = -1 } }))
         assert.equals("not a table", validate("x"))
     end)
+
+    it("finds zone introductions by the name the client shows", function()
+        local world = wow.new({ locale = "enUS", packs = {
+            WayfarersTale_Data_enUS = function(api)
+                api.RegisterDataPack("enUS", { quests = {}, zones = { ["the Barrens"] = "Dry plains.",
+                    ["Un'Goro Krater"] = "A crater." } })
+            end,
+        } })
+        local Data = world.ns.Data
+        assert.same({ "Dry plains.", "enUS" }, { Data:GetZoneIntro("The Barrens") })
+        assert.equals("A crater.", (Data:GetZoneIntro("Un'Goro-Krater")))
+        assert.is_nil(Data:GetZoneIntro("Durotar"))
+        assert.is_nil(Data:GetZoneIntro(nil))
+        assert.is_nil(Data:GetZoneIntro(""))
+    end)
 end)

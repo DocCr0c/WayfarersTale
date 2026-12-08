@@ -18,6 +18,9 @@
 -- {object:12}, {zone:363}; data/names/<locale>.lua maps them to names, on top of
 -- the official names imported from QuestieDB (data/generated/questiedb.lua).
 -- Without a chain in the source, the build takes previous/next from the import.
+-- Zone introductions (one per zone, data/zones/<area>.lua), shown when a character first enters the zone:
+--   return { zone = 17, source = "...", text = { deDE = { intro = "...", review = "checked", by = "Author" } } }
+-- The packs key them by the zone's name in each language, since the game knows zones by name.
 -- "by" names the author or translator of a text. It never goes into the packs
 -- (nothing about authors is shown in the game); the build lists them in CREDITS.md.
 local Build = { log = io.stderr, out = io.stdout }
@@ -25,8 +28,11 @@ local Build = { log = io.stderr, out = io.stdout }
 Build.LOCALES = { "deDE", "enUS" }
 Build.MAX_WORDS = 100
 Build.MAX_TEASER_WORDS = 30
+Build.MAX_INTRO_WORDS = 80
 local TOP_KEYS = { id = true, zone = true, spoiler = true, chain = true, source = true, text = true }
 local TEXT_KEYS = { narrative = true, teaser = true, review = true, by = true }
+local ZONE_KEYS = { zone = true, source = true, text = true }
+local ZONE_TEXT_KEYS = { intro = true, review = true, by = true }
 local PLACEHOLDER = "{(%a+):([%w_]+)}"
 local KINDS = { npc = true, quest = true, item = true, object = true, zone = true }
 
@@ -101,6 +107,20 @@ function Build.Resolve(text, names, used)
     return result, missing
 end
 
+-- Word limit, names, stray braces and the "du" form of one text field (skipped when not a string).
+local function checkText(add, locale, field, value, limit, names)
+    if type(value) ~= "string" then return end
+    local text, missing = Build.Resolve(value, names[locale] or {})
+    if words(text) > limit then add("%s: %s has %d words (max. %d)", locale, field, words(text), limit) end
+    for _, key in ipairs(missing) do add("%s: %s has unresolved name %s", locale, field, key) end
+    if text:find("[{}]") then add("%s: %s has a stray brace", locale, field) end
+    if locale == "deDE" then
+        for _, word in ipairs(Build.FormalWords(value)) do
+            add("deDE: %s uses formal %q, write \"du\"", field, word)
+        end
+    end
+end
+
 -- Checks one source record; returns a list of problems.
 function Build.Check(record, path, names, validate)
     local problems = {}
@@ -134,22 +154,37 @@ function Build.Check(record, path, names, validate)
             if type(record.zone) == "number" and not (names[locale] or {})["zone:" .. record.zone] then
                 add("%s: zone has no name zone:%d", locale, record.zone)
             end
-            for _, field in ipairs({ "narrative", "teaser" }) do
-                if type(entry[field]) == "string" then
-                    local limit = field == "narrative" and Build.MAX_WORDS or Build.MAX_TEASER_WORDS
-                    local text, missing = Build.Resolve(entry[field], names[locale] or {})
-                    if words(text) > limit then
-                        add("%s: %s has %d words (max. %d)", locale, field, words(text), limit)
-                    end
-                    for _, key in ipairs(missing) do add("%s: %s has unresolved name %s", locale, field, key) end
-                    if text:find("[{}]") then add("%s: %s has a stray brace", locale, field) end
-                    if locale == "deDE" then
-                        for _, word in ipairs(Build.FormalWords(entry[field])) do
-                            add("deDE: %s uses formal %q, write \"du\"", field, word)
-                        end
-                    end
-                end
+            checkText(add, locale, "narrative", entry.narrative, Build.MAX_WORDS, names)
+            checkText(add, locale, "teaser", entry.teaser, Build.MAX_TEASER_WORDS, names)
+        end
+    end
+    return problems
+end
+
+-- Checks one zone introduction source (data/zones/<area>.lua); returns a list of problems.
+function Build.CheckZone(record, path, names)
+    local problems = {}
+    local function add(text, ...) problems[#problems + 1] = path .. ": " .. text:format(...) end
+    for key in pairs(record) do
+        if not ZONE_KEYS[key] then add("unknown field %q", tostring(key)) end
+    end
+    if type(record.source) ~= "string" or record.source == "" then add("source missing") end
+    if type(record.zone) ~= "number" then add("zone missing") end
+    if type(record.text) ~= "table" or next(record.text) == nil then
+        add("text missing")
+        return problems
+    end
+    for locale, entry in pairs(record.text) do
+        if type(entry) ~= "table" or not (names[locale] or {})["zone:" .. tostring(record.zone)] then
+            add("%s: not a table or zone has no name zone:%s", tostring(locale), tostring(record.zone))
+        else
+            for key in pairs(entry) do
+                if not ZONE_TEXT_KEYS[key] then add("%s: unknown field %q", locale, tostring(key)) end
             end
+            if type(entry.intro) ~= "string" or entry.intro == "" then add("%s: intro missing", locale) end
+            if entry.review ~= "draft" and entry.review ~= "checked" then add("%s: review invalid", locale) end
+            if type(entry.by) ~= "string" or entry.by == "" then add("%s: by (author) missing", locale) end
+            checkText(add, locale, "intro", entry.intro, Build.MAX_INTRO_WORDS, names)
         end
     end
     return problems
@@ -186,6 +221,16 @@ function Build.Run(root, dataDir)
         for key, name in pairs(list or {}) do names[locale][key] = name end
     end
     local seen, credits = {}, {}
+    local function packFor(locale)
+        packs[locale] = packs[locale] or { quests = {}, entities = {} }
+        return packs[locale]
+    end
+    local function credit(locale, by, kind)
+        credits[locale] = credits[locale] or {}
+        local counts = credits[locale][by] or { story = 0, intro = 0 }
+        credits[locale][by] = counts
+        counts[kind] = counts[kind] + 1
+    end
     for _, path in ipairs(listFiles(dataDir .. "quests")) do
         local short = path:sub(#dataDir + 1)
         local record, err = loadTable(path)
@@ -202,8 +247,7 @@ function Build.Run(root, dataDir)
             seen[record.id] = short
             if #found == 0 then
                 for locale, entry in pairs(record.text) do
-                    local pack = packs[locale] or { quests = {}, entities = {} }
-                    packs[locale] = pack
+                    local pack = packFor(locale)
                     pack.quests[record.id] = {
                         title = names[locale]["quest:" .. record.id],
                         narrative = (Build.Resolve(entry.narrative, names[locale], pack.entities)),
@@ -213,9 +257,28 @@ function Build.Run(root, dataDir)
                             and (Build.Resolve("{zone:" .. record.zone .. "}", names[locale], pack.entities))
                             or record.zone,
                     }
-                    credits[locale] = credits[locale] or {}
-                    credits[locale][entry.by] = (credits[locale][entry.by] or 0) + 1
+                    credit(locale, entry.by, "story")
                 end
+            end
+        end
+    end
+    -- Zone introductions, keyed by the zone's name in each language (the game looks them up by name).
+    local zonesSeen = {}
+    for _, path in ipairs(listFiles(dataDir .. "zones")) do
+        local short = path:sub(#dataDir + 1)
+        local record, err = loadTable(path)
+        local found = record and Build.CheckZone(record, short, names) or { short .. ": " .. tostring(err) }
+        for _, problem in ipairs(found) do problems[#problems + 1] = problem end
+        if record and zonesSeen[record.zone] then
+            problems[#problems + 1] = short .. ": duplicate zone, also in " .. zonesSeen[record.zone]
+        elseif #found == 0 then
+            zonesSeen[record.zone] = short
+            for locale, entry in pairs(record.text) do
+                local pack = packFor(locale)
+                pack.zones = pack.zones or {}
+                pack.zones[names[locale]["zone:" .. record.zone]] = (Build.Resolve(entry.intro, names[locale],
+                    pack.entities))
+                credit(locale, entry.by, "intro")
             end
         end
     end
@@ -238,15 +301,20 @@ function Build.Run(root, dataDir)
             .. "WayfarersTale.RegisterDataPack(\"" .. locale .. "\", " .. render(pack, "") .. ")\n"
     end
     local lines = { "# Credits", "",
-        "Authors and translators of the quest stories, generated by tools/build.lua from the",
-        "`by` field of the sources in data/quests/. Not shown in the game.", "" }
+        "Authors and translators of the quest stories and zone introductions, generated by tools/build.lua",
+        "from the `by` field of the sources in data/quests/ and data/zones/. Not shown in the game.", "" }
+    local function count(number, one, many)
+        return number > 0 and ("%d %s"):format(number, number == 1 and one or many) or nil
+    end
     for _, locale in ipairs(Build.LOCALES) do
         if credits[locale] then
             lines[#lines + 1] = "## " .. TITLES[locale]
             lines[#lines + 1] = ""
             for _, name in ipairs(sorted(credits[locale])) do
-                lines[#lines + 1] = ("- %s (%d %s)"):format(name, credits[locale][name],
-                    credits[locale][name] == 1 and "story" or "stories")
+                local counts, parts = credits[locale][name], {}
+                parts[#parts + 1] = count(counts.story, "story", "stories")
+                parts[#parts + 1] = count(counts.intro, "zone introduction", "zone introductions")
+                lines[#lines + 1] = ("- %s (%s)"):format(name, table.concat(parts, ", "))
             end
             lines[#lines + 1] = ""
         end
