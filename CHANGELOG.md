@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.4.0-beta.1 – 2026-12-08
+
+Fourth beta, now with stories for 1809 quests, including the new WoW: Forever areas. **Still not tested in game:**
+lint, unit tests with WoW API stand-ins and the data checks pass, but nobody has played with this version yet.
+Expect errors and please report them as issues. First release that is uploaded to CurseForge automatically.
+
 - Stories for the new WoW: Forever areas: Mount Hyjal (121 quests), Riverglades (96), Zephras Isle for Horde
   Skyborne (91), Shen'dralas (38), the Darkspear Islands (8) and the new dungeons Dalaran, the Drowned City, Blackmaw
   Hold, Ruins of Lordaeron, Alcaz Prison, the Shaper's Terrace, the Excavation Site, Krol'dok Stronghold and the Hall
