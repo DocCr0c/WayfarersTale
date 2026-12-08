@@ -15,6 +15,9 @@ local FADED = { 0.47, 0.36, 0.22 }
 local HISTORY_LIMIT = 100                        -- rows in the history list
 local ROW_HEIGHT = 18
 local WHEEL_STEP = 3 * ROW_HEIGHT                -- scroll distance per mouse wheel notch
+local TEXT_WIDTH = WIDTH - 2 * PAD - 26          -- text column beside the scroll bar
+local CHAPTER_GAP = 14                           -- space after an earlier chapter of a chain
+local PEEK = 40                                  -- end of the previous chapter kept in view above the current one
 local TABS = { "story", "history", "settings" }
 
 local L = ns.L
@@ -79,6 +82,7 @@ end
 
 -- A vertical scroll area filling the page (below a region, if given), with a slim ink scroll bar
 -- that only shows when there is something to scroll. Returns the scroll child and the bar.
+-- bar.pending: an offset to scroll to once the client knows the new scroll range.
 local function scrollArea(page, below)
     local scroll = CreateFrame("ScrollFrame", nil, page)
     if below then
@@ -88,7 +92,7 @@ local function scrollArea(page, below)
     end
     scroll:SetPoint("BOTTOMRIGHT", page, "BOTTOMRIGHT", -24, 0)
     local child = CreateFrame("Frame", nil, scroll)
-    child:SetSize(WIDTH - 2 * PAD - 26, 1)
+    child:SetSize(TEXT_WIDTH, 1)
     scroll:SetScrollChild(child)
 
     local bar = CreateFrame("Slider", nil, scroll)
@@ -118,7 +122,12 @@ local function scrollArea(page, below)
         local range = math.max(0, scroll:GetVerticalScrollRange() or 0)
         bar:SetMinMaxValues(0, range)
         bar:SetShown(range > 0)
-        if bar:GetValue() > range then bar:SetValue(range) end
+        if bar.pending then
+            bar:SetValue(math.min(bar.pending, range))
+            bar.pending = nil
+        elseif bar:GetValue() > range then
+            bar:SetValue(range)
+        end
     end)
     return child, bar
 end
@@ -133,11 +142,40 @@ local function outerFrame(frame)
     return frame
 end
 
+-- From the quest log while the quest is in it, else the official title from the pack or the history.
 local function questTitle(questID)
     local title = ns.Quest.Title(questID)
+    if title ~= "#" .. questID then return title end
+    local record, entry = ns.Data:Quest(questID), ns.History:Get(questID)
+    return record and record.title or entry and entry.title or title
+end
+
+-- An earlier chapter counts as read when the history or the client says it was turned in, or when
+-- the client cannot tell: it came before the current quest, so the player most likely did it.
+local function finished(questID)
     local entry = ns.History:Get(questID)
-    if title == "#" .. questID and entry and entry.title then return entry.title end
-    return title
+    return entry and entry.state == "done" or ns.Quest.IsCompleted(questID) ~= false
+end
+
+-- The quest's place in its chain: the earlier chapters the player finished ({ id, number }, oldest
+-- first), its own chapter number (nil outside a chain) and whether a later chapter exists.
+-- Later chapters are never read, so nothing is spoiled.
+local function chapters(questID)
+    local chain = ns.Data:GetChain(questID)
+    local more = chain and chain.next and ns.Data:Quest(chain.next) ~= nil or false
+    local before, seen = {}, { [questID] = true }
+    local prev = chain and chain.prev
+    while prev and not seen[prev] and ns.Data:Quest(prev) do
+        seen[prev] = true
+        table.insert(before, 1, prev)
+        chain = ns.Data:GetChain(prev)
+        prev = chain and chain.prev
+    end
+    local earlier = {}
+    for number, id in ipairs(before) do
+        if finished(id) then earlier[#earlier + 1] = { id = id, number = number } end
+    end
+    return earlier, (#before > 0 or more) and #before + 1 or nil, more
 end
 
 function Window:Init(settings)
@@ -157,10 +195,33 @@ function Window:BuildStory(page)
     self.zone = label(page, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED)
     self.zone:SetPoint("TOPLEFT", self.heading, "BOTTOMLEFT", 0, -4)
     self.storyChild, self.storyBar = scrollArea(page, self.zone)
-    self.body = label(self.storyChild, fontObject("QuestFont", "GameFontHighlight"), INK)
-    self.body:SetJustifyV("TOP")
-    self.body:SetPoint("TOPLEFT", self.storyChild, "TOPLEFT", 0, 0)
-    self.body:SetWidth(WIDTH - 2 * PAD - 26)
+    self.chapters = {}
+    self.storyDivider = self.storyChild:CreateTexture(nil, "ARTWORK")
+    self.storyDivider:SetSize(180, 16)
+    self.storyDivider.loaded = self.storyDivider:SetTexture(MEDIA .. "Divider") and true or false
+    self.storyDivider:SetVertexColor(EDGE[1], EDGE[2], EDGE[3], 0.7)
+    self.body = self:StoryText(INK)
+    self.storyMore = label(self.storyChild, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED)
+    self.storyMore:SetText(L("CHAIN_MORE"))
+end
+
+function Window:StoryText(color)
+    local text = label(self.storyChild, fontObject("QuestFont", "GameFontHighlight"), color)
+    text:SetJustifyV("TOP")
+    text:SetWidth(TEXT_WIDTH)
+    return text
+end
+
+-- Title and text of an earlier chapter, faded, so the current chapter stands out below them.
+function Window:Chapter(position)
+    local chapter = self.chapters[position]
+    if not chapter then
+        chapter = { title = label(self.storyChild, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED),
+            body = self:StoryText(FADED) }
+        chapter.title:SetWidth(TEXT_WIDTH)
+        self.chapters[position] = chapter
+    end
+    return chapter
 end
 
 function Window:BuildHistory(page)
@@ -261,15 +322,61 @@ function Window:Ensure()
     return true
 end
 
+-- A chained quest reads as one story: the earlier chapters the player finished stand above the
+-- current one, which is scrolled into view when the quest changes, with the end of the previous chapter
+-- still showing above it.
 function Window:UpdateStory()
     local questID = self.pinned or ns.Focus.questID
     local record = questID and ns.Data:Quest(questID)
+    local earlier, number, more = {}, nil, false
+    if record then earlier, number, more = chapters(questID) end
     self.heading:SetText(questID and questTitle(questID) or "")
-    self.zone:SetText(record and record.zone or "")
-    self.body:SetText(not questID and L("FOCUS_NONE") or record and record.narrative or L("STORY_MISSING"))
-    local font, _, flags = self.body:GetFont()
-    if font then self.body:SetFont(font, SIZES[self.settings.size], flags) end
-    self.storyChild:SetHeight(self.body:GetStringHeight() + 4)
+    local where = record and record.zone
+    if number then where = (where and where .. " · " or "") .. L("CHAPTER"):format(number) end
+    self.zone:SetText(where or "")
+
+    local size, y = SIZES[self.settings.size], 0
+    local function place(region, height, gap, x)
+        region:ClearAllPoints()
+        region:SetPoint("TOPLEFT", self.storyChild, "TOPLEFT", x or 0, -y)
+        region:Show()
+        y = y + height + gap
+    end
+    local function write(text, value)
+        text:SetText(value)
+        local font, _, flags = text:GetFont()
+        if font then text:SetFont(font, size, flags) end
+        return text:GetStringHeight()
+    end
+    for position, chapter in ipairs(earlier) do
+        local row = self:Chapter(position)
+        row.title:SetText(L("CHAPTER"):format(chapter.number) .. " · " .. questTitle(chapter.id))
+        place(row.title, row.title:GetStringHeight(), 3)
+        place(row.body, write(row.body, ns.Data:GetNarrative(chapter.id)), CHAPTER_GAP)
+    end
+    for position = #earlier + 1, #self.chapters do
+        self.chapters[position].title:Hide()
+        self.chapters[position].body:Hide()
+    end
+    local current = 0
+    if #earlier > 0 then
+        current = math.max(0, y - PEEK)
+        place(self.storyDivider, 16, 10, (TEXT_WIDTH - 180) / 2)
+        self.storyDivider:SetShown(self.storyDivider.loaded) -- without the texture the space alone divides
+    else
+        self.storyDivider:Hide()
+    end
+    local narrative = not questID and L("FOCUS_NONE") or record and record.narrative or L("STORY_MISSING")
+    place(self.body, write(self.body, narrative), 10)
+    if more then place(self.storyMore, self.storyMore:GetStringHeight(), 0) else self.storyMore:Hide() end
+    self.storyChild:SetHeight(y + 4)
+
+    local layout = tostring(questID) .. ":" .. #earlier .. ":" .. size
+    if layout ~= self.storyLayout then
+        self.storyLayout = layout
+        self.storyBar.pending = current
+        self.storyBar:SetValue(current)
+    end
 end
 
 function Window:UpdateHistory()

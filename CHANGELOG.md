@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Reading window: quest chains read as one story. The finished earlier chapters stand faded above the current
+  one (scrolled into view), the zone line names the chapter, and "To be continued …" marks a chain that goes on;
+  later chapters are never shown. Quests no longer in the log are named by their official title. Not tested in game.
 - Reading window: ink text without the dark game-font shadow, history rows with the state on the right (long
   titles end in "..."), a framed text size button and a slim ink scroll bar that only shows when needed.
   Not tested in game.

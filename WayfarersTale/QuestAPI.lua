@@ -54,6 +54,13 @@ function Quest.Active()
     return result
 end
 
+-- true or false when the client knows whether the quest was turned in; nil when it cannot tell.
+function Quest.IsCompleted(questID)
+    local done = call(log.IsQuestFlaggedCompleted, questID)
+    if type(done) == "boolean" then return done end
+    return nil
+end
+
 function Quest.Title(questID)
     local title = call(log.GetTitleForQuestID, questID)
     if type(title) == "string" and title ~= "" then return title end
