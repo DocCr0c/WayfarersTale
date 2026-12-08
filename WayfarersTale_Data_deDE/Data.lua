@@ -319,11 +319,20 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:1842"] = "Hochlord Taelan Fordring",
         ["npc:1855"] = "Tirion Fordring",
         ["npc:1937"] = "Apotheker Renferrel",
+        ["npc:1938"] = "Dalar Dawnweaver",
         ["npc:1946"] = "Lillith Nefara",
+        ["npc:1950"] = "Rane Yorick",
+        ["npc:1951"] = "Quinn Yorick",
+        ["npc:1952"] = "Hochexekutor Hadrec",
+        ["npc:1978"] = "Todespirscher Erland",
+        ["npc:2050"] = "Raleigh Andrean",
         ["npc:2055"] = "Apothekermeister Faranell",
+        ["npc:2058"] = "Todespirscherin Faerleia",
+        ["npc:2121"] = "Schattenpriester Allister",
         ["npc:2214"] = "Todespirscherin Lesh",
         ["npc:2215"] = "Hochexekutorin Darthalia",
         ["npc:2216"] = "Apotheker Lydon",
+        ["npc:2226"] = "Karos Razok",
         ["npc:2227"] = "Sharlindra",
         ["npc:2229"] = "Krusk",
         ["npc:2230"] = "Umpi",
@@ -467,6 +476,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4502"] = "Tharg",
         ["npc:4503"] = "Mudcrush Durtfeet",
         ["npc:4544"] = "Krueg Skullsplitter",
+        ["npc:4551"] = "Michael Garrett",
+        ["npc:4556"] = "Gordon Wendham",
         ["npc:4618"] = "Martek der Verbannte",
         ["npc:4629"] = "Rennstreckenleiter Zherin",
         ["npc:4630"] = "Pozzik",
@@ -505,6 +516,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:6015"] = "Torta",
         ["npc:6019"] = "Hornizz Brimbuzzle",
         ["npc:6134"] = "Lord Arkkoroc",
+        ["npc:6389"] = "Todeswache Podrig",
         ["npc:6522"] = "Andron Gant",
         ["npc:6784"] = "Calvin Montague",
         ["npc:6786"] = "Ukor",
@@ -3124,6 +3136,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Aufstieg der Silithid",
             ["zone"] = "Tanaris",
         },
+        [3221] = {
+            ["chain"] = {
+                ["next"] = 1359,
+                ["prev"] = 449,
+            },
+            ["narrative"] = "Hochexekutor Hadrec nimmt den Bericht entgegen und hat eine Nachricht für dich: Während du den Todespirschern geholfen hast, hat Apotheker Renferrel nach dir gefragt. Einzelheiten nannte er nicht, nur dass es um die Worgherzen geht, die du ihm gebracht hast. Sprich mit ihm im Grabmal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Apotheker will dich sprechen.",
+            ["title"] = "Sprecht mit Renferrel",
+            ["zone"] = "Silberwald",
+        },
         [3261] = {
             ["chain"] = {
                 ["next"] = 882,
@@ -4473,6 +4497,53 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Blutblütenschrumpfer",
             ["zone"] = "Un'Goro Krater",
         },
+        [421] = {
+            ["chain"] = {
+                ["next"] = 422,
+            },
+            ["narrative"] = "Der Silberwald ist für die Verlassenen wichtig, doch Arugals Magie hat ihn ins Chaos gestürzt. Dalar Dawnweaver braucht Kämpfer, die es mit den Kreaturen des Magiers aufnehmen können. Ehe er dir mehr anvertraut, sollst du dich bewähren: Töte fünf Moonrage-Weißskalps, die nahe der Straße umherstreifen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Magier sucht Kämpfer, die Worgen gewachsen sind.",
+            ["title"] = "Wertbeweis",
+            ["zone"] = "Silberwald",
+        },
+        [422] = {
+            ["chain"] = {
+                ["next"] = 423,
+                ["prev"] = 421,
+            },
+            ["narrative"] = "Du hast dich bewährt. Nun will Dalar Dawnweaver Arugals Magie verstehen, um sie gegen ihn selbst zu wenden; ihn wundert ohnehin, wie die Kirin Tor so einen Magier aufnehmen konnten. Arugal wohnte zuerst auf dem Weizenhof gleich nördlich der Brücke, und ein Todespirscher hat dort Zauberbücher gesehen. Hol daraus den Zauber, den man die Arznei des Arugal nennt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Auf einem Hof liegen noch die Zauberbücher eines Magiers.",
+            ["title"] = "Arugals Torheit",
+            ["zone"] = "Silberwald",
+        },
+        [423] = {
+            ["chain"] = {
+                ["next"] = 424,
+                ["prev"] = 422,
+            },
+            ["narrative"] = "Die Arznei bestätigt, was Dalar Dawnweaver vermutet hat: Arugal hat seine schwache Magie mit verzauberten Gegenständen verstärkt. Solche Stücke will Dalar nun selbst untersuchen. Die Worgen im Norden und Osten tragen verzauberte Fesseln. Bring ihm sechs Nimmersattfesseln und drei Dunkelseelenfesseln.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Verzauberte Fesseln verraten vielleicht Arugals Geheimnis.",
+            ["title"] = "Arugals Torheit",
+            ["zone"] = "Silberwald",
+        },
+        [424] = {
+            ["chain"] = {
+                ["next"] = 99,
+                ["prev"] = 423,
+            },
+            ["narrative"] = "Während Dalar Dawnweaver die Fesseln untersucht, hat Arugals Verderbnis eine Mine in den Hügeln im Südosten erreicht, und der Vorarbeiter der Mine, Grimson der Blasse, ist ihr erlegen. Für den Vormarsch der Verlassenen wäre die Mine wertvoll. Töte Grimson und bring Dalar seinen Kopf, damit die Mine eingenommen werden kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine verseuchte Mine und ihr blasser Vorarbeiter.",
+            ["title"] = "Arugals Torheit",
+            ["zone"] = "Silberwald",
+        },
         [4243] = {
             ["chain"] = {
                 ["next"] = 4244,
@@ -4506,6 +4577,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Chasing A-Me 01",
             ["zone"] = "Un'Goro Krater",
         },
+        [425] = {
+            ["chain"] = {
+                ["prev"] = 430,
+            },
+            ["narrative"] = "Der Trank wirkt, und Quinn erholt sich langsam. Doch Ivar der Verfaulte könnte jederzeit zurückkehren. Rane Yorick weiß, dass der Ghul meist in der nahen Scheune lauert. Töte Ivar und bring ihr seinen Kopf, damit ihr Bruder in Ruhe genesen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ghul lauert in der Scheune.",
+            ["title"] = "Ivar der Verfaulte",
+            ["zone"] = "Silberwald",
+        },
         [426] = {
             ["chain"] = {
                 ["prev"] = 404,
@@ -4528,6 +4610,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Krieg gegen den Kreuzzug beginnt.",
             ["title"] = "Im Krieg mit dem Scharlachroten Kreuzzug",
             ["zone"] = "Tirisfal",
+        },
+        [428] = {
+            ["chain"] = {
+                ["next"] = 429,
+            },
+            ["narrative"] = "Hochexekutor Hadrec hat zwei Todespirscher, Rane Yorick und ihren Bruder Quinn, zur Aufklärung in den Norden des Silberwalds geschickt. Seitdem hat er nichts mehr von ihnen gehört. Er will wissen, ob die beiden noch auf den Beinen sind und was sie herausgefunden haben. Mach dich auf die Suche nach ihnen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zwei Kundschafter melden sich nicht mehr.",
+            ["title"] = "Die verlorenen Todespirscher",
+            ["zone"] = "Silberwald",
         },
         [4284] = {
             ["narrative"] = "J.D. Collie vermutet, dass in den Kristallen, die überall im Krater liegen, Macht steckt, auch wenn ihre Versuche das noch nicht beweisen. Für weitere Tests braucht sie mehr Proben: rote, blaue, gelbe und grüne Machtkristalle.",
@@ -4578,6 +4671,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Affen von Un'Goro",
             ["zone"] = "Un'Goro Krater",
         },
+        [429] = {
+            ["chain"] = {
+                ["next"] = 430,
+                ["prev"] = 428,
+            },
+            ["narrative"] = "Du findest Rane Yorick auf dem Ivar-Feld nördlich des Grabmals. Ihr Bruder Quinn wurde vom Ghul Ivar dem Verfaulten schwer verwundet und wird ohne Alchemie wohl nicht genesen. Aus verfärbten Worgherzen kann ein Apotheker einen Heiltrank brauen. Sammle solche Herzen bei den Worgs in der Umgebung und bring sie zu Apotheker Renferrel am Grabmal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verwundeter Bruder braucht einen Heiltrank.",
+            ["title"] = "Wilde Herzen",
+            ["zone"] = "Silberwald",
+        },
         [4290] = {
             ["chain"] = {
                 ["next"] = 4291,
@@ -4620,6 +4725,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Schrifttafel der Sieben",
             ["zone"] = "Brennende Steppe",
         },
+        [430] = {
+            ["chain"] = {
+                ["prev"] = 429,
+            },
+            ["narrative"] = "Apotheker Renferrel ist wenig erfreut, dass die Todespirscher ihren Auftrag nicht erfüllt haben, braut aber aus den Worgherzen den Trank. Quinn liegt noch immer verwundet auf dem Ivar-Feld nördlich des Grabmals. Bring Quinn Yorick den Trank, so schnell du kannst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Heiltrank für einen verwundeten Todespirscher.",
+            ["title"] = "Rückkehr zu Quinn",
+            ["zone"] = "Silberwald",
+        },
         [4301] = {
             ["chain"] = {
                 ["prev"] = 4289,
@@ -4639,6 +4755,64 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Sache verstehen",
             ["zone"] = "Un'Goro Krater",
         },
+        [435] = {
+            ["chain"] = {
+                ["next"] = 449,
+            },
+            ["narrative"] = "Todespirscher Erland sitzt in einem Gebäude fest, denn vor der Tür lauern hungrige Wölfe und lassen ihn nicht aus den Augen. Dabei muss er seiner Gefährtin Rane Yorick Bericht erstatten. Begleite ihn durch die Wölfe zu ihr; bei so vielen Tieren sind weitere Verbündete willkommen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Todespirscher kommt nicht an den Wölfen vorbei.",
+            ["title"] = "Eskorte für Erland",
+            ["zone"] = "Silberwald",
+        },
+        [437] = {
+            ["chain"] = {
+                ["next"] = 438,
+            },
+            ["narrative"] = "Die Moderfelle, untote Gnolle der Geißel, haben sich auf dem Todesfeld festgesetzt, einem alten Hof im Norden. Kleinere Angriffe der Verlassenen sind gescheitert, weil die Banshee Nachtseele die Gnolle mit ihrer Magie stärkt. Hochexekutor Hadrec schickt dich gegen die Moderfelle, bis Nachtseele selbst erscheint. Vernichte sie und bring ihm ihre Essenz als Beweis.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Banshee schützt die Gnolle auf dem Todesfeld.",
+            ["title"] = "Das Todesfeld",
+            ["zone"] = "Silberwald",
+        },
+        [438] = {
+            ["chain"] = {
+                ["next"] = 439,
+                ["prev"] = 437,
+            },
+            ["narrative"] = "Nachtseele ist vernichtet, doch die Geißel hat ein neues Nest an der verfallenen Fähre östlich des Grabmals errichtet. Moderfelle und andere Untote bewachen den Ort streng. Hochexekutor Hadrec will wissen, warum. Geh zur Fähre und finde heraus, was die Geißel dort treibt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Was sucht die Geißel an der alten Fähre?",
+            ["title"] = "Die verfallene Fähre",
+            ["zone"] = "Silberwald",
+        },
+        [439] = {
+            ["chain"] = {
+                ["next"] = 443,
+                ["prev"] = 438,
+            },
+            ["narrative"] = "An der Fähre stößt du auf einen Haufen eingewickelter Leichen, und jenseits des Sees erkennst du einen zweiten Anleger auf der Insel Fenris. Zwischen den Toten ragt eine Frauenhand hervor, von der Seuche gezeichnet, aber noch recht frisch. An ihrem Finger steckt ein Ring mit der Gravur „Für Deliah“. Bring ihn zu Hochexekutor Hadrec.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ring zwischen den Toten.",
+            ["title"] = "Auf den Spuren der Moderfelle",
+            ["zone"] = "Silberwald",
+        },
+        [440] = {
+            ["chain"] = {
+                ["next"] = 441,
+                ["prev"] = 439,
+            },
+            ["narrative"] = "Wer Deliah den Ring geschenkt hat, weiß vielleicht Magistrat Sevren in Brill, denn er führt Buch über die jüngsten Todesfälle. Hochexekutor Hadrec macht dir wenig Hoffnung: Der Schenkende ist wohl selbst tot, und falls er nun zu den Untoten gehört, kümmert ihn Deliah vermutlich nicht mehr. Bring den Ring trotzdem zum Magistrat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Wem gehörte der gravierte Ring?",
+            ["title"] = "Der gravierte Ring",
+            ["zone"] = "Silberwald",
+        },
         [4402] = {
             ["chain"] = {
                 ["prev"] = 788,
@@ -4649,6 +4823,52 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Koch, der sich nach etwas Frischem sehnt.",
             ["title"] = "Galgars Kaktusapfel Surprise",
             ["zone"] = "Tal der Prüfungen",
+        },
+        [441] = {
+            ["chain"] = {
+                ["next"] = 530,
+                ["prev"] = 440,
+            },
+            ["narrative"] = "Laut den Unterlagen von Magistrat Sevren lebte Deliah bis vor Kurzem in Brill und wurde im Massengrab bestattet; die Moderfelle müssen ihren Leichnam gestohlen haben. Ihr Mann Raleigh lebt heute in Undercity. Gehörte der Ring wirklich dieser Deliah, wird Raleigh Andrean ihn erkennen. Bring ihn zu ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Name in den Büchern von Brill.",
+            ["title"] = "Raleigh und Undercity",
+            ["zone"] = "Silberwald",
+        },
+        [442] = {
+            ["chain"] = {
+                ["prev"] = 448,
+            },
+            ["narrative"] = "Nun ist es so weit: Die Geißel hält eine Festung auf der Insel Fenris, und Hochexekutor Hadrec will zuschlagen. Kehre auf die Insel zurück, töte Thule Rabenklaue und bring seinen Kopf als Beweis. Der Hochexekutor macht keinen Hehl daraus, wie gefährlich dieser Auftrag ist, und auch nicht daraus, dass du nicht scheitern darfst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Schlag gegen die Festung der Geißel.",
+            ["title"] = "Sturm auf die Insel Fenris",
+            ["zone"] = "Silberwald",
+        },
+        [443] = {
+            ["chain"] = {
+                ["next"] = 444,
+                ["prev"] = 439,
+            },
+            ["narrative"] = "Der Ring hat Hochexekutor Hadrec überzeugt: Die Moderfelle schaffen Leichen aus den Massengräbern von Tirisfal auf die Insel Fenris. Bevor er dort zuschlägt, will er wissen, wer die Gnolle erschafft oder lenkt, und die Apotheker vermuten die Antwort im Körpersaft der Gnolle. Bring acht Flaschen Moderfellsekret von der Insel zu Apotheker Renferrel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Was hält die untoten Gnolle zusammen?",
+            ["title"] = "Moderfellsekret",
+            ["zone"] = "Silberwald",
+        },
+        [444] = {
+            ["chain"] = {
+                ["prev"] = 443,
+            },
+            ["narrative"] = "Apotheker Renferrel hat das Sekret zerlegt und darin Spuren von Hexenmeister- und Totenbeschwörermagie gefunden, eindeutig ist das Ergebnis aber nicht. Bethor Iceshard ist kein Apotheker, doch sein Wissen über Magie könnte das Rätsel der Moderfelle lösen. Bring ihm die Sekretprobe ins Magieviertel von Undercity.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Probe für einen Kenner der Magie.",
+            ["title"] = "Die Ursprünge der Moderfelle",
+            ["zone"] = "Silberwald",
         },
         [4449] = {
             ["chain"] = {
@@ -4688,6 +4908,53 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Schlüssel zur Freiheit",
             ["zone"] = "Sengende Schlucht",
         },
+        [446] = {
+            ["chain"] = {
+                ["next"] = 448,
+                ["prev"] = 444,
+            },
+            ["narrative"] = "Bethor Iceshard erkennt die Zauber im Sekret. Sie stammen von Thule Rabenklaue, einst ein vielversprechender junger Magier und sein Kollege, der sich beim Aufstieg des Lichkönigs gegen seine Mitmagier wandte und der Geißel anschloss. Dass Thule noch existiert und die Moderfelle anführt, wusste Bethor nicht. Mit seiner Spruchrolle kann Apotheker Renferrel einen Gegentrank brauen. Bring sie zu ihm auf das Grabmal.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Bethor erkennt eine vertraute Handschrift in der Magie.",
+            ["title"] = "Thule Rabenklaue",
+            ["zone"] = "Silberwald",
+        },
+        [447] = {
+            ["chain"] = {
+                ["next"] = 450,
+            },
+            ["narrative"] = "Die Streitmacht des Lichkönigs ist übermächtig. Deshalb arbeitet Apotheker Renferrel an einer neuen Seuche, die der Geißel und den Menschen gleichermaßen schaden soll. Ein Elixier aus Spinnenblut und dem Gift aus Bärenherzen scheint vielversprechend. Sammle sechs Herzen von ergrauten Bären und sechs Proben Huschendes Blut von den Spinnen im Nordwesten und bring sie zu Apothekermeister Faranell nach Undercity.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Rezept für eine neue Seuche.",
+            ["title"] = "Rezept für den Tod",
+            ["zone"] = "Silberwald",
+        },
+        [448] = {
+            ["chain"] = {
+                ["next"] = 442,
+                ["prev"] = 446,
+            },
+            ["narrative"] = "Mit Bethors Zaubern braut Apotheker Renferrel einen Trank, der dir gegen Thule beistehen soll. Vor dem Angriff auf die Insel Fenris will Hochexekutor Hadrec dich aber noch sehen. Melde dich bei ihm auf dem Grabmal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Vor dem Sturm ruft der Hochexekutor.",
+            ["title"] = "Meldung bei Hadrec",
+            ["zone"] = "Silberwald",
+        },
+        [449] = {
+            ["chain"] = {
+                ["next"] = 3221,
+                ["prev"] = 435,
+            },
+            ["narrative"] = "Erland ist sicher angekommen, und Quinn erholt sich. Die Erkenntnisse der Todespirscher können aber nicht warten, bis er wieder bei Kräften ist. Rane Yorick gibt dir ihre Aufzeichnungen mit: Bring den Todespirscherbericht zu Hochexekutor Hadrec auf das Grabmal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bericht, der nicht warten kann.",
+            ["title"] = "Der Bericht der Todespirscher",
+            ["zone"] = "Silberwald",
+        },
         [4491] = {
             ["chain"] = {
                 ["prev"] = 4492,
@@ -4714,6 +4981,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Köder für eine Königin.",
             ["title"] = "Dschungelei",
             ["zone"] = "Tanaris",
+        },
+        [450] = {
+            ["chain"] = {
+                ["next"] = 451,
+                ["prev"] = 447,
+            },
+            ["narrative"] = "Apothekermeister Faranell hat die Proben und braucht dich gleich wieder. Arugals Fluch hat Apotheker Berard, einen vielversprechenden Kollegen, zu einem willenlosen Diener gemacht. Seine Forschung aber ist wertvoll: Er untersuchte eine alte Seuche, die einst die Wasserbewohner eines Sees auslöschte. Hol sein Tagebuch aus seiner Stube im Gasthaus von Pyrewood und bring es zu Apotheker Renferrel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das Wissen eines verfluchten Apothekers.",
+            ["title"] = "Rezept für den Tod",
+            ["zone"] = "Silberwald",
         },
         [4501] = {
             ["narrative"] = "Ein Aushang in Marshals Zuflucht warnt: Die Pterrordax werden immer mehr und bedrohen jeden, der durch den Krater reist. Gesucht wird jemand, der ihre Zahl verringert; die Belohnung gibt es bei Spraggle Frock.",
@@ -4792,6 +5071,25 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Ruhe vor dem Sturm",
             ["zone"] = "Tanaris",
         },
+        [451] = {
+            ["chain"] = {
+                ["prev"] = 450,
+            },
+            ["narrative"] = "Aus Berards Tagebuch erfährt Apotheker Renferrel, woran der Apotheker forschte: an Moos von den Seeschleichern und Seekrabblern des Sees und an einem seltenen verhärteten Tumor, den ein Murloc trägt. Apothekermeister Faranell soll prüfen, ob sie der neuen Seuche dienen. Bring ihm je sechs Proben Seeschleichermoos und Seekrabblermoos sowie einen verhärteten Tumor nach Undercity.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Moos und ein Tumor für die neue Seuche.",
+            ["title"] = "Rezept für den Tod",
+            ["zone"] = "Silberwald",
+        },
+        [452] = {
+            ["narrative"] = "Todespirscherin Faerleia sagt, du kommst gerade rechtzeitig: Der Rat von Pyrewood kehrt gleich zurück. Arugal ist anderweitig in seiner Burg beschäftigt und lenkt die willenlosen Dorfbewohner über den Rat, seine Marionetten. Ohne diese Führung, glaubt Faerleia, wenden sich Arugals Söhne gegen ihn. Allein schafft sie es nicht. Hilf ihr, den Rat im Namen der Dunklen Fürstin zu vernichten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Hinterhalt für die Herren von Pyrewood.",
+            ["title"] = "Der Pyrewood-Überfall",
+            ["zone"] = "Silberwald",
+        },
         [4521] = {
             ["chain"] = {
                 ["next"] = 4741,
@@ -4813,6 +5111,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine dringende Warnung für den Freiwindposten.",
             ["title"] = "Nachricht zum Freiwindposten",
             ["zone"] = "Tausend Nadeln",
+        },
+        [460] = {
+            ["chain"] = {
+                ["next"] = 461,
+            },
+            ["narrative"] = "Auf der Insel Fenris gerät dir ein abgeschlagener Kopf in die Hände, und er spricht. Er gehört Alaric, einst Diener und Leibwächter von Thule Rabenklaue. Thules Magie hat ihn vor der Seuche „beschützt“ und in einem Unleben gefangen. Später schlug Thule ihm den Kopf ab und überließ ihn den Gnollen als Spielzeug. Alaric bittet dich, ihn zu seinem Körper zu bringen, der wohl in einem namenlosen Grab beim Stall der Feste liegt.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Ein Kopf, der noch etwas zu sagen hat.",
+            ["title"] = "In Stücken begraben",
+            ["zone"] = "Silberwald",
+        },
+        [461] = {
+            ["chain"] = {
+                ["next"] = 491,
+                ["prev"] = 460,
+            },
+            ["narrative"] = "Alaric ist erleichtert, dass die Gnolle seinen Körper nicht zerstört haben. Nun verrät er dir ein Versteck: Im Südwestturm der Feste liegt hinter einem staubigen Regal eine Nische. Darin wartet etwas, das Thule und seinen alten Gefährten viel bedeutet hat, und etwas, das dir nützen kann. Trag Alarics Überreste dorthin.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Hinter einem staubigen Regal wartet ein Geheimnis.",
+            ["title"] = "Die versteckte Nische",
+            ["zone"] = "Silberwald",
         },
         [4621] = {
             ["chain"] = {
@@ -4892,6 +5213,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Windreiter",
             ["zone"] = "Tausend Nadeln",
         },
+        [477] = {
+            ["chain"] = {
+                ["next"] = 478,
+            },
+            ["narrative"] = "Ambermill leistet noch immer Widerstand, vor allem weil die Zauberer aus Dalaran das Dorf unterstützen. Schattenpriester Allister weiß nicht, was sie vorhaben, doch ihr Interesse an einem so unbedeutenden Ort macht ihn stutzig. Ihre Kisten kommen per Wagen aus Hillsbrad, und viele landen in einem kleinen Lager nördlich von Pyrewood. Hol ihm den Inhalt einer dieser Kisten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Was schicken die Magier aus Dalaran nach Ambermill?",
+            ["title"] = "Grenzübergänge",
+            ["zone"] = "Silberwald",
+        },
         [4770] = {
             ["narrative"] = "Pao'ka Swiftmountain wollte im Steilhang die Flügeldrachen erforschen, kam einem Nest zu nahe und musste fliehen. Seit Tagen versteckt sich der junge Forscher nun und findet nicht mehr hinaus. Bring ihn sicher zu Motega Firemane am Weißgipfelposten, der von dem Ausflug nichts weiß.",
             ["review"] = "checked",
@@ -4899,6 +5231,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein verirrter Forscher im Steilhang.",
             ["title"] = "Auf der Heimreise",
             ["zone"] = "Tausend Nadeln",
+        },
+        [478] = {
+            ["chain"] = {
+                ["next"] = 481,
+                ["prev"] = 477,
+            },
+            ["narrative"] = "Du öffnest eine der Kisten aus Dalaran. Obenauf liegen vergilbte Karten vom Silberwald und anderen Teilen des westlichen Lordaeron, und unter den Karten ein seltsamer Anhänger mit Runen. Du nimmst alles rasch an dich und schließt den Deckel wieder. Bring den Fund zu Schattenpriester Allister ins Grabmal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Karten, Runen und ein seltsamer Anhänger.",
+            ["title"] = "Karten und Runen",
+            ["zone"] = "Silberwald",
         },
         [4787] = {
             ["chain"] = {
@@ -4911,6 +5255,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Ei, das einen Gott halten kann.",
             ["title"] = "Das uralte Ei",
             ["zone"] = "Hinterland",
+        },
+        [479] = {
+            ["chain"] = {
+                ["next"] = 480,
+                ["prev"] = 482,
+            },
+            ["narrative"] = "Schattenpriester Allister will den Magiern Zeit abringen. Ohne ihre Anhänger gerät die Arbeit am Leyknoten ins Stocken, und den Verlassenen bleibt Zeit, eine Antwort vorzubereiten. Nimm den Magiern aus Dalaran rund um Ambermill acht Anhänger ab und bring sie ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Jeder Anhänger bremst die Magier.",
+            ["title"] = "Ambermill-Nachforschungen",
+            ["zone"] = "Silberwald",
+        },
+        [480] = {
+            ["chain"] = {
+                ["prev"] = 479,
+            },
+            ["narrative"] = "Die Anhänger allein halten die Magier nicht auf. Ein Erzmagier aus Dalaran leitet die Erweckung des Leyknotens, und Schattenpriester Allister sieht keinen anderen Weg mehr, als ihn zu töten. Andere Magier und Wächter beschützen ihn. Schlag schnell zu, töte den Erzmagier und bring dem Schattenpriester seinen Stab.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Mann hinter der Erweckung des Leyknotens.",
+            ["title"] = "Der Wirker",
+            ["zone"] = "Silberwald",
         },
         [4808] = {
             ["chain"] = {
@@ -4936,6 +5303,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Hörner der Eiswindschimären",
             ["zone"] = "Winterspring",
         },
+        [481] = {
+            ["chain"] = {
+                ["next"] = 482,
+                ["prev"] = 478,
+            },
+            ["narrative"] = "Karten und Anhänger beweisen Schattenpriester Allister, dass Dalaran ein Auge auf Ambermill geworfen hat, doch wozu, bleibt ihm ein Rätsel. Die Runen auf dem Anhänger verlangen nach einem Kenner der Magie. Bring das Schmuckstück zu Dalar Dawnweaver; vielleicht weiß er, wofür es dient.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Runen, die nur ein Magier lesen kann.",
+            ["title"] = "Dalars Analyse",
+            ["zone"] = "Silberwald",
+        },
         [4810] = {
             ["chain"] = {
                 ["prev"] = 4809,
@@ -4946,6 +5325,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Paket für Tinkee.",
             ["title"] = "Rückkehr zu Tinkee",
             ["zone"] = "Winterspring",
+        },
+        [482] = {
+            ["chain"] = {
+                ["next"] = 479,
+                ["prev"] = 481,
+            },
+            ["narrative"] = "Dalar Dawnweaver hat die Runen gedeutet: Unter Ambermill schlummert ein Knoten aus Leyenergie, und die Magier aus Dalaran wollen ihn offenbar wieder erwecken. Die Anhänger gehören zu ihrem Vorhaben. Sprich mit Schattenpriester Allister, damit er überlegen kann, wie es sich aufhalten lässt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Dalar hat die Runen gedeutet.",
+            ["title"] = "Dalaran Absichten",
+            ["zone"] = "Silberwald",
         },
         [4821] = {
             ["narrative"] = "Gerüchten zufolge liegt in einer Schlangenhöhle in Tausend Nadeln ein seltsames Ei, das die Schlangen bewachen, als wäre es ihr eigenes. Bisher ist niemand nah genug herangekommen, um es genauer anzusehen. Hagar Lightninghoof am Freiwindposten will es untersuchen, und du sollst es finden.",
@@ -5042,6 +5433,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Endlich frei",
             ["zone"] = "Tausend Nadeln",
         },
+        [491] = {
+            ["chain"] = {
+                ["prev"] = 461,
+            },
+            ["narrative"] = "In der Nische liegt ein gewebter Zauberstab. Vor langer Zeit haben Thule und zwei andere Magier ihre Lehrlingsstäbe zu diesem einen verwoben, als Zeichen ihrer Freundschaft. Später grollte Thule dem Stab, konnte sich aber nicht von ihm trennen und stahl ihn, damit die anderen ihn nicht bekamen. Bring ihn zu Bethor Iceshard, einem dieser alten Freunde, ins Magieviertel von Undercity.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Ein Zeichen alter Freundschaft, lange versteckt.",
+            ["title"] = "Zauberstab an Bethor",
+            ["zone"] = "Silberwald",
+        },
         [492] = {
             ["chain"] = {
                 ["prev"] = 369,
@@ -5060,6 +5462,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Krieger sucht seine Frau.",
             ["title"] = "In der Schlacht vermisst",
             ["zone"] = "Brachland",
+        },
+        [493] = {
+            ["narrative"] = "Die Dunkle Fürstin drängt ihre Apotheker, die neue Seuche voranzutreiben, und wer seine Ergebnisse teilt, kommt schneller ans Ziel. Deshalb schickt Apotheker Renferrel seine Funde aus dem Silberwald an einen Kollegen. Bring sie zu Apotheker Lydon nach Tarrens Mühle im Vorgebirge von Hillsbrad.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Forschungsergebnisse für einen Kollegen in Tarrens Mühle.",
+            ["title"] = "Reise in das Vorgebirge von Hillsbrad",
+            ["zone"] = "Silberwald",
         },
         [494] = {
             ["narrative"] = "Todespirscherin Lesh wurde ausgeschickt, um die Stadt Hillsbrad auszukundschaften. Ihre Nachricht an Hochexekutorin Darthalia in Tarrens Mühle duldet keinen Aufschub, und du sollst sie ohne Umweg dorthin bringen.",
@@ -5852,6 +6262,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Gesäubertes Wasser wird zum Teufelswald gebracht",
             ["zone"] = "Teufelswald",
         },
+        [516] = {
+            ["narrative"] = "Ein Informant berichtet von Untoten, die sich in einer Höhle namens Beren's Peril für einen Angriff sammeln. Schattenpriester Allister will ihnen zuvorkommen. Wo genau die Höhle liegt, weiß niemand; man vermutet sie in den Hügeln nahe den Magiern aus Dalaran. Finde sie und töte je sechs Zwangsarbeiter und Wächter von Rabenklaue.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "In einer Höhle sammeln sich Untote.",
+            ["title"] = "Beren's Peril",
+            ["zone"] = "Silberwald",
+        },
         [5161] = {
             ["chain"] = {
                 ["next"] = 5162,
@@ -6298,6 +6716,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Schmiede von Hillsbrad soll verstummen.",
             ["title"] = "Kampf um Hillsbrad",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [530] = {
+            ["chain"] = {
+                ["prev"] = 441,
+            },
+            ["narrative"] = "Raleigh Andrean erkennt den Ring seiner Frau, doch Trauer empfindet er keine mehr. Was bleibt, ist der Wunsch nach Rache: Sein einstiger Freund Valdred Moray hat Deliah ermordet. Zuletzt hörte man von Valdred an der großen Mauer im Süden des Silberwalds, hinter der Gilneas liegt; dorthin will er wohl fliehen. Töte ihn und bring Raleigh seine verfluchten Hände.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Ein Witwer ohne Trauer, aber voller Rachedurst.",
+            ["title"] = "Rache eines Ehemanns",
+            ["zone"] = "Silberwald",
         },
         [532] = {
             ["chain"] = {
@@ -7831,6 +8260,52 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Samen für ein verwundetes Land.",
             ["title"] = "Zyklus der Wiedergeburt",
             ["zone"] = "Steinkrallengebirge",
+        },
+        [6321] = {
+            ["chain"] = {
+                ["next"] = 6323,
+            },
+            ["narrative"] = "Die Todeswachen im Grabmal sollen gegen die Geißel und Schlimmeres in den Wäldern gut gerüstet sein, doch es fehlen Waffen als Ersatz für die im Feld verlorenen. Todeswache Podrig hat eine Anforderung an den Waffenhändler Gordon Wendham in Undercity aufgesetzt. Bring seine Liste zuerst zum Fledermausmeister Karos Razok, der die Flüge dorthin regelt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Dem Grabmal gehen die Waffen aus.",
+            ["title"] = "Nachschub für das Grabmal",
+            ["zone"] = "Silberwald",
+        },
+        [6322] = {
+            ["chain"] = {
+                ["next"] = 6324,
+                ["prev"] = 6323,
+            },
+            ["narrative"] = "Gordon Wendham hat die Waffen für das Grabmal in eine Kiste gepackt, und auch sie reisen per Fledermaus. Bring Gordons Kiste zu Michael Garrett, dem Fledermausmeister von Undercity.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Waffen sind verpackt.",
+            ["title"] = "Michael Garrett",
+            ["zone"] = "Silberwald",
+        },
+        [6323] = {
+            ["chain"] = {
+                ["next"] = 6322,
+                ["prev"] = 6321,
+            },
+            ["narrative"] = "Karos Razok erkennt die Anforderung und drängt zur Eile, denn das Grabmal darf nicht ohne Nachschub bleiben. Kauf bei ihm einen Fledermausflug nach Undercity und bring Podrigs Liste zu Gordon Wendham.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Auf Fledermausschwingen in die Hauptstadt.",
+            ["title"] = "Flug nach Undercity",
+            ["zone"] = "Silberwald",
+        },
+        [6324] = {
+            ["chain"] = {
+                ["prev"] = 6322,
+            },
+            ["narrative"] = "Mit Michael Garrett ist der Rückweg schnell gefunden. Kauf bei ihm einen Fledermausflug zum Grabmal und bring Gordons Kiste zu Todeswache Podrig, damit seine Todeswachen endlich neue Waffen bekommen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Nachschub fliegt zum Grabmal.",
+            ["title"] = "Rückkehr zu Podrig",
+            ["zone"] = "Silberwald",
         },
         [6361] = {
             ["chain"] = {
@@ -11394,6 +11869,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Heiße Quellen ganz ohne Vulkan?",
             ["title"] = "Die neuen Quellen",
             ["zone"] = "Un'Goro Krater",
+        },
+        [99] = {
+            ["chain"] = {
+                ["prev"] = 424,
+            },
+            ["narrative"] = "Die Mine ist frei, und Dalar Dawnweaver wendet sich wieder Arugals sogenannter Arznei zu. In Pyrewood wirken die Bewohner bei Tag wie Menschen, doch nachts werden sie zu Moonrage-Worgen. Um die Verzauberung dahinter zu ergründen, will Dalar Kraft aus ihren Fesseln ziehen. Bring ihm sechs Pyrewood-Fesseln; mit diesem Wissen soll Arugals leichtsinniger Magie endlich ein Ende gesetzt werden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Bei Tag Menschen, bei Nacht Worgen.",
+            ["title"] = "Arugals Torheit",
+            ["zone"] = "Silberwald",
         },
         [992] = {
             ["chain"] = {
