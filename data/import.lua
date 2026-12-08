@@ -63,5 +63,21 @@ return {
         { key = "orgrimmar", zone = 1637 }, -- Orgrimmar, links of chains told in other zones
         { key = "moonglade", zone = 493 }, -- Moonglade, links of the Nightmare and Silithus chains
         { key = "blackrock-mountain", zone = 25 }, -- Blackrock Mountain, links of dungeon chains
+        -- New areas of WoW: Forever (QuestieDB adds their quests through its Forever corrections)
+        { key = "mount-hyjal", zone = 616 }, -- Mount Hyjal, unsealed in Forever
+        { key = "mount-hyjal", zone = 16848 }, -- Elderwild, a Mount Hyjal subarea (one quest)
+        { key = "riverglades", zone = 16591 }, -- Riverglades
+        { key = "zephras-isle", zone = 16593 }, -- Zephras Isle, Skyborne starting area
+        { key = "shen-dralas", zone = 16651 }, -- Shen'dralas, between Desolace and Feralas
+        { key = "darkspear-islands", zone = 16606 }, -- Darkspear Islands, world PvP area
+        { key = "city-of-dalaran", zone = 16544 }, -- City of Dalaran, dungeon
+        { key = "the-drowned-city", zone = 16550 }, -- The Drowned City, dungeon
+        { key = "blackmaw-hold", zone = 16554 }, -- Blackmaw Hold, dungeon
+        { key = "ruins-of-lordaeron", zone = 16611 }, -- Ruins of Lordaeron, dungeon
+        { key = "alcaz-prison", zone = 16620 }, -- Alcaz Prison, dungeon
+        { key = "the-shapers-terrace", zone = 16667 }, -- The Shaper's Terrace, dungeon
+        { key = "excavation-site", zone = 16732 }, -- Excavation Site, Wetlands dungeon
+        { key = "kroldok-stronghold", zone = 16842 }, -- Krol'dok Stronghold, dungeon
+        { key = "hall-of-thanes", zone = 16919 }, -- The Hall of Thanes, dungeon
     },
 }
