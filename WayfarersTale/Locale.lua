@@ -28,6 +28,7 @@ local texts = {
         SOURCE_selection = "Auswahl im Questlog", SOURCE_restedxp = "RestedXP",
         SOURCE_questie = "Questie", SOURCE_polestar = "Polestar",
         SOURCE_watch = "Questverfolgung", SOURCE_recent = "zuletzt angenommen",
+        CHAPTER = "Kapitel %d", CHAIN_MORE = "Fortsetzung folgt …",
     },
     enUS = {
         FOCUS = "In focus: %s (source: %s)",
@@ -54,6 +55,7 @@ local texts = {
         SOURCE_selection = "quest log selection", SOURCE_restedxp = "RestedXP",
         SOURCE_questie = "Questie", SOURCE_polestar = "Polestar",
         SOURCE_watch = "quest tracker", SOURCE_recent = "last accepted",
+        CHAPTER = "Chapter %d", CHAIN_MORE = "To be continued …",
     },
 }
 

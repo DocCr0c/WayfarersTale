@@ -42,6 +42,59 @@ describe("reading window", function()
         assert.matches("noch keine Geschichte", Window.body:GetText())
     end)
 
+    local CHAIN = pack({
+        [10] = { narrative = "Erstes.", title = "Der Anfang", chain = { next = 11 } },
+        [11] = { narrative = "Zweites.", zone = "Durotar", chain = { prev = 10, next = 12 } },
+        [12] = { narrative = "Drittes.", chain = { prev = 11 } },
+        [2] = { narrative = "Skorpide im Süden." },
+    })
+
+    it("reads a chain as one story: finished chapters above, the current one in view, nothing later", function()
+        local world, Window = window({ packs = { WayfarersTale_Data_deDE = CHAIN } })
+        world.accept(10, "Der Anfang")
+        world.turnIn(10)
+        world.accept(11, "Die Mitte")
+        world.slash("")
+        assert.equals("Die Mitte", Window.heading:GetText())
+        assert.equals("Durotar · Kapitel 2", Window.zone:GetText())
+        local first = Window.chapters[1]
+        assert.equals("Kapitel 1 · Der Anfang", first.title:GetText()) -- title from the pack, quest left the log
+        assert.same({ "Erstes.", true }, { first.body:GetText(), first.body:IsShown() })
+        assert.is_true(Window.storyDivider:IsShown())
+        assert.equals("Zweites.", Window.body:GetText())
+        assert.same({ "Fortsetzung folgt …", true }, { Window.storyMore:GetText(), Window.storyMore:IsShown() })
+        assert.is_nil(Window.chapters[2])
+
+        local scroll = Window.storyBar:GetParent()
+        scroll.scrollRange = 200
+        scroll:RunScript("OnScrollRangeChanged")
+        assert.equals(14 + 3 + 14 + 14 - 40, scroll.verticalScroll) -- current chapter in view, end of the last above
+
+        world.turnIn(11)
+        world.accept(12, "Das Ende")
+        assert.equals("Kapitel 3", Window.zone:GetText())
+        assert.equals("Kapitel 2 · Die Mitte", Window.chapters[2].title:GetText()) -- title from the history
+        assert.equals("Drittes.", Window.body:GetText())
+        assert.is_false(Window.storyMore:IsShown())
+
+        world.accept(2, "Skorpide")
+        assert.equals("", Window.zone:GetText())
+        assert.is_false(Window.chapters[1].body:IsShown())
+        assert.is_false(Window.storyDivider:IsShown())
+        assert.equals("Skorpide im Süden.", Window.body:GetText())
+    end)
+
+    it("leaves out earlier chapters the client says were not done", function()
+        local world, Window = window({ packs = { WayfarersTale_Data_deDE = CHAIN } })
+        world.env.C_QuestLog.IsQuestFlaggedCompleted = function(questID) return questID ~= 10 end
+        world.accept(11, "Die Mitte")
+        world.slash("")
+        assert.equals("Durotar · Kapitel 2", Window.zone:GetText())
+        assert.is_nil(Window.chapters[1])
+        assert.is_false(Window.storyDivider:IsShown())
+        assert.equals("Zweites.", Window.body:GetText())
+    end)
+
     it("lists the history and opens a story from it until the focus changes", function()
         local world, Window = window()
         world.accept(1, "Eberjagd")
