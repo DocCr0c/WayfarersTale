@@ -60,5 +60,8 @@ return {
         { key = "blackwing-lair", zone = 2677 }, -- Blackwing Lair
         { key = "ruins-of-ahnqiraj", zone = 3429 }, -- Ruins of Ahn'Qiraj
         { key = "temple-of-ahnqiraj", zone = 3428 }, -- Temple of Ahn'Qiraj
+        { key = "orgrimmar", zone = 1637 }, -- Orgrimmar, links of chains told in other zones
+        { key = "moonglade", zone = 493 }, -- Moonglade, links of the Nightmare and Silithus chains
+        { key = "blackrock-mountain", zone = 25 }, -- Blackrock Mountain, links of dungeon chains
     },
 }

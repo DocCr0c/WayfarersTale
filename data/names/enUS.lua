@@ -67,5 +67,7 @@ return {
     ["zone:2677"] = "Blackwing Lair",
     ["zone:3429"] = "the Ruins of Ahn'Qiraj",
     ["zone:3428"] = "the Temple of Ahn'Qiraj",
+    ["zone:493"] = "Moonglade",
+    ["zone:25"] = "Blackrock Mountain",
     ["npc:8479"] = "Velarok Windblade",
 }
