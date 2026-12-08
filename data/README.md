@@ -37,6 +37,25 @@ spoilers and grammar was done; `draft` means it was not.
 `by` and `source` never go into the packs: nothing about authors is shown in the game. The build lists the
 authors per language in `CREDITS.md` (for release notes and a later "What's new" window).
 
+## Zone introductions: `zones/<area>.lua`
+
+A short, spoiler-free text about what a zone is about, shown once per character on first entering it:
+
+```lua
+return {
+    zone = 17,                      -- AreaTable ID; the zone needs a name {zone:17} in each language
+    source = "where the text comes from",
+    text = {
+        deDE = { intro = "…", review = "checked", by = "Author" },
+        enUS = { intro = "…", review = "checked", by = "Author" },
+    },
+}
+```
+
+Same rules as stories (placeholders, `review`, `by`, "du" in German), at most 80 words. The packs key an
+introduction by the zone's name in that language; the game compares names without case, a leading "the" and
+punctuation, so "the Barrens" in the name list matches the client's "The Barrens".
+
 ## Names: `names/<locale>.lua`
 
 Texts write names as placeholders, `{npc:3143}`, `{quest:788}`, `{item:4905}`, `{object:12}`, `{zone:363}`,

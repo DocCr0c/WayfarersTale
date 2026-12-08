@@ -64,7 +64,8 @@ whether the foreign API still looks as expected. Adapters only read and never pa
 ## Language packs
 
 A pack is its own addon `WayfarersTale_Data_<locale>` (load on demand) and registers with
-`WayfarersTale.RegisterDataPack(locale, { quests = {...}, entities = {...} })`.
+`WayfarersTale.RegisterDataPack(locale, { quests = {...}, entities = {...}, zones = {...} })`; `zones` maps a zone
+name to its introduction (`Data:GetZoneIntro(name)`).
 Fields per quest: `narrative` (required), `teaser`, `chain` (`prev`, `next`, `part`, `total`), `zone`,
 `spoiler` (0–2), `review` (`draft`/`checked`). Checked by `Data.ValidateQuest`, both in the self-test and in the
 build script, so both agree on the format.
