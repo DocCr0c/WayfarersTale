@@ -196,6 +196,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:270333"] = "Voodoo-Infused Artifact",
         ["item:270866"] = "Titan Relic",
         ["item:271100"] = "Thicket Raptor Meat",
+        ["item:271343"] = "Note Scrap",
+        ["item:271350"] = "Tortured Soul",
         ["item:271611"] = "Cubic Draconia",
         ["item:271613"] = "Head of Scaldaron",
         ["item:271771"] = "Drained Crystal Fragment",
@@ -211,6 +213,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:272974"] = "The Jewel of the Horizon",
         ["item:273008"] = "Fel-Slime Ooze",
         ["item:273050"] = "Blackmaw Pouch",
+        ["item:273181"] = "Crystalline Silk",
         ["item:274028"] = "Blood Red Bandana",
         ["item:274029"] = "Ornate Shackle Key",
         ["item:274396"] = "Fel Ash Experimentation Notes",
@@ -221,6 +224,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:276235"] = "Seeping Slime Essence",
         ["item:276893"] = "Blackmaw Ritual Totem",
         ["item:276894"] = "Ancient Gurubashi Idol",
+        ["item:278201"] = "Mirkweed Pods",
+        ["item:280375"] = "Worgen Bits",
+        ["item:281048"] = "Clearcutter Key",
         ["item:281300"] = "Blisterweed",
         ["item:2842"] = "Silver Bar",
         ["item:284844"] = "Dragonmaw Dispatch",
@@ -272,6 +278,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:4458"] = "Sigil of Arathor",
         ["item:4466"] = "Sigil of Trollbane",
         ["item:4469"] = "Rod of Order",
+        ["item:4470"] = "Simple Wood",
+        ["item:4471"] = "Flint and Tinder",
         ["item:4473"] = "Eldritch Shackles",
         ["item:4628"] = "Bracers of Rock Binding",
         ["item:4631"] = "Tablet of Ryun'eh",
@@ -820,7 +828,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:263440"] = "Hamur",
         ["npc:263445"] = "Mayena Earthseeker",
         ["npc:263757"] = "Felflick",
+        ["npc:264072"] = "Yorn Grimtotem",
         ["npc:264074"] = "Mazu'kon",
+        ["npc:264082"] = "Broodmother Valraxx",
         ["npc:264089"] = "Eluneth",
         ["npc:264306"] = "Awakened Fel Ash Slime",
         ["npc:264795"] = "Marn Euhorn",
@@ -845,19 +855,27 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:267121"] = "Yashiro",
         ["npc:267158"] = "Jereman",
         ["npc:267182"] = "Ve'han Talongrasp",
+        ["npc:267214"] = "Va'xug Firefure",
         ["npc:267310"] = "Gur'ak",
         ["npc:268168"] = "Lisbael Highfeather",
         ["npc:268682"] = "Migi",
         ["npc:268684"] = "Thra",
         ["npc:268701"] = "Thatog",
         ["npc:268831"] = "Plains Prowler",
+        ["npc:269068"] = "Eylah Sunhorn",
         ["npc:269127"] = "Image of Archmage Modera",
+        ["npc:269152"] = "Tylana Clawhoof",
+        ["npc:270038"] = "Calder Gray",
         ["npc:2703"] = "Zengu",
+        ["npc:270438"] = "Deathstalker Masoj",
         ["npc:2706"] = "Tor'gan",
         ["npc:271613"] = "Unfinished Abomination",
+        ["npc:272203"] = "Perith Stormhoof",
+        ["npc:272633"] = "Nuara Tremorhoof",
         ["npc:273017"] = "Fendaal Windstone",
         ["npc:275276"] = "Nizook Boof",
         ["npc:275657"] = "Heglan Shadeeye",
+        ["npc:275789"] = "Malah Longwind",
         ["npc:275811"] = "Pal'juh",
         ["npc:2766"] = "Lolo the Lookout",
         ["npc:2767"] = "First Mate Nilzlix",
@@ -865,6 +883,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2769"] = "Captain Steelgut",
         ["npc:2770"] = "Tallow",
         ["npc:2771"] = "Drum Fel",
+        ["npc:277154"] = "Kyle the Frenzied",
+        ["npc:277182"] = "Ahab Wheathoof",
         ["npc:2772"] = "Korin Fel",
         ["npc:2774"] = "Doctor Draxlegauge",
         ["npc:278305"] = "Velician",
@@ -890,11 +910,14 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2994"] = "Ancestral Spirit",
         ["npc:2995"] = "Tal",
         ["npc:3009"] = "Bena Winterhoof",
+        ["npc:3024"] = "Tah Winterhoof",
         ["npc:3050"] = "Veren Tallstrider",
         ["npc:3052"] = "Skorn Whitecloud",
         ["npc:3054"] = "Zarlman Two-Moons",
         ["npc:3055"] = "Maur Raincaller",
         ["npc:3057"] = "Cairne Bloodhoof",
+        ["npc:3063"] = "Krang Stonehoof",
+        ["npc:3065"] = "Yaw Sharpmane",
         ["npc:3139"] = "Gar'Thok",
         ["npc:3140"] = "Lar Prowltusk",
         ["npc:3142"] = "Orgnil Soulscar",
@@ -911,6 +934,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3208"] = "Margoz",
         ["npc:3209"] = "Brave Windfeather",
         ["npc:3216"] = "Neeru Fireblade",
+        ["npc:3222"] = "Brave Wildrunner",
         ["npc:3230"] = "Nazgrel",
         ["npc:3233"] = "Lorekeeper Raintotem",
         ["npc:3292"] = "Brewmaster Drohn",
@@ -956,6 +980,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3615"] = "Devrak",
         ["npc:3665"] = "Crane Operator Bigglefuzz",
         ["npc:3682"] = "Vrang Wildgore",
+        ["npc:3685"] = "Harb Clawhoof",
+        ["npc:3690"] = "Kar Stormsinger",
         ["npc:3945"] = "Caravaneer Ruzzgot",
         ["npc:3974"] = "Houndmaster Loksey",
         ["npc:3975"] = "Herod",
@@ -1010,6 +1036,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4787"] = "Argent Guard Thaelrid",
         ["npc:4791"] = "Nazeer Bloodpike",
         ["npc:4792"] = "\"Swamp Eye\" Jarl",
+        ["npc:4877"] = "Jandia",
         ["npc:4880"] = "\"Stinky\" Ignatz",
         ["npc:4926"] = "Krog",
         ["npc:4943"] = "Mosarn",
@@ -1207,6 +1234,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["object:613848"] = "Battle Cache",
         ["object:629761"] = "Painted Hide",
         ["object:630887"] = "Venture Co. Ledger",
+        ["object:645153"] = "Offering Stone",
         ["object:654121"] = "Embroidered Scabbard",
         ["object:676059"] = "Ancient Hilt",
         ["zone:130"] = "Silverpine Forest",
@@ -12241,6 +12269,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Rogue's Deal",
             ["zone"] = "Deathknell",
         },
+        [80001] = {
+            ["narrative"] = "On your way through the Stonetalon Mountains you come upon a firepit that has gone cold. The wood in it is still dry enough to catch a flame. A scout does not pass up such a chance: with some Simple Wood and Flint and Tinder you can bring the fire back to life and make yourself a warm spot at the edge of the wilds.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rekindle",
+            ["zone"] = "the Stonetalon Mountains",
+        },
         [804] = {
             ["chain"] = {
                 ["prev"] = 790,
@@ -13455,6 +13490,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Raptor Horns",
             ["zone"] = "the Barrens",
         },
+        [86576] = {
+            ["narrative"] = "The Bloodfury harpies of the Charred Vale hoard anything that glitters, golden sunstones among them. Maggran Earthbinder knows that Mor'rogal, who keeps watch from the hills above, has found use for such stones before. While you fight the harpies, gather whatever sunstones you find and bring fifteen of them to Mor'rogal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bloodfury Trinkets",
+            ["zone"] = "the Stonetalon Mountains",
+        },
         [867] = {
             ["chain"] = {
                 ["next"] = 875,
@@ -14521,6 +14563,28 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Spear of the Skylord",
             ["zone"] = "Mount Hyjal",
+        },
+        [91920] = {
+            ["chain"] = {
+                ["next"] = 91921,
+                ["prev"] = 430,
+            },
+            ["narrative"] = "Quinn Yorick drank the apothecary's potion, but he feels no better and fears dying a second time. He suspects Apothecary Renferrel is so fixed on hearts that he no longer tries anything new. The murlocs along Lake Lordamere have eyes, after all. Gather three murloc eyes and bring them to Renferrel at the Sepulcher, even if the apothecary might take offense.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Wild Eyes",
+            ["zone"] = "Silverpine Forest",
+        },
+        [91921] = {
+            ["chain"] = {
+                ["next"] = 425,
+                ["prev"] = 91920,
+            },
+            ["narrative"] = "Apothecary Renferrel has taken the murloc eyes, but he insists the first potion only failed because it was three hearts short. This time he has given up some of his own hearts, and the new brew should restore Quinn's strength. Now the apothecary wants to return to other business, not fill out more paperwork on your account. Take the potion to Quinn Yorick at the Ivar Patch, north of the Sepulcher.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Quinn (Again)",
+            ["zone"] = "Silverpine Forest",
         },
         [91923] = {
             ["narrative"] = "The mountain is choked with wild growth twisted by fel energy from ages past, and the worst of it lurks on the eastern slopes. Celastrus the Bitter is no ordinary hedge but a monstrous thorn bush that strangles other plants, kills animals and feeds on the dead. Thylaen wants it destroyed so that Hyjal's undergrowth can heal and grow again. Track the brute down, hack it apart and bring back a broken frond as proof.",
@@ -16543,6 +16607,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Fate of a Loved One",
             ["zone"] = "Zephras Isle",
         },
+        [94930] = {
+            ["narrative"] = "You come across a lost crate with a handwritten label: property of Friz Frazzlespark of Powderfuse Port, not to be opened without supervision. A rough map on it marks a stretch of southeastern coast, north of a temple surrounded by water and winged creatures. Whoever finds the crate is to return it to Friz in Riverglades. A long way to carry it, but someone there is surely missing it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Lost Shipping Crate",
+            ["zone"] = "Thousand Needles",
+        },
         [94961] = {
             ["chain"] = {
                 ["next"] = 94963,
@@ -17399,12 +17470,53 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Clear 'em Out",
             ["zone"] = "Riverglades",
         },
+        [95805] = {
+            ["chain"] = {
+                ["prev"] = 755,
+            },
+            ["narrative"] = "Seer Graytongue teaches you that An'she and Mu'sha, the sun and the moon, are the eyes of the Earth Mother and give life and hope through their light. They are not part of the world as the elements are, yet they light the way. The seer hands you a pouch of smoldering incense: carry it to their shrine in the southeastern hills, above the mesa and south of the quilboar, before it burns to ash. And keep it dry on the way.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Grace of An'she and Mu'sha",
+            ["zone"] = "Mulgore",
+        },
         [95882] = {
             ["narrative"] = "On a small island northeast of Rog'mar, an Alliance scouting party has dug in. It is led by Scoutmaster Vargas, and while he is there, the Horde can barely track the enemy's movements. Neza Bloodsnout already took one of his eyes before he fled, and he named his pet after her to mock her. Bring her the other eye.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "WANTED: Scoutmaster Vargas",
             ["zone"] = "Riverglades",
+        },
+        [95883] = {
+            ["chain"] = {
+                ["next"] = 95885,
+                ["prev"] = 95884,
+            },
+            ["narrative"] = "The rough surface of the Offering Stone is covered in strange implements, gathered in haste for a ritual. Two things are still missing: an offering of blood and a tortured soul. The undead that roam Beren's Peril look tormented enough to give one up. Take a Tortured Soul from one of them and bring it back to the stone.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Tortured Soul",
+            ["zone"] = "Silverpine Forest",
+        },
+        [95884] = {
+            ["chain"] = {
+                ["next"] = 95883,
+            },
+            ["narrative"] = "In Beren's Peril you pick up a Note Scrap, smeared and barely legible. A few words have survived: preparations for an offering, a ritual, and an offering stone where it all is meant to happen. Whoever wrote it was in a great hurry. The stone the note speaks of must lie somewhere nearby. Find the Offering Stone and see what was being prepared there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Offering Stone",
+            ["zone"] = "Silverpine Forest",
+        },
+        [95885] = {
+            ["chain"] = {
+                ["prev"] = 95883,
+            },
+            ["narrative"] = "The Tortured Soul gives off a foul energy beside the stone, and the ritual is nearly complete. Only the offering of blood remains. The note spoke of a willing sacrifice, and as you read the words again, a cold dread settles over you. Still, you have come this far. Use the soul at the Offering Stone and give the ritual the blood it demands.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Offering of Blood",
+            ["zone"] = "Silverpine Forest",
         },
         [959] = {
             ["narrative"] = "While unloading a shipment from Booty Bay, Crane Operator Bigglefuzz lifted too much at once and sent the crates crashing down. In the chaos, Mad Magglish grabbed a bottle of 99-year-old port and fled into the Wailing Caverns. The wine was a gift from Baron Revilgaz to Gazlowe, and the dockmaster is breathing down the crane operator's neck. Get the bottle back.",
@@ -17460,6 +17572,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Stick 'Em",
             ["zone"] = "Riverglades",
+        },
+        [95981] = {
+            ["chain"] = {
+                ["prev"] = 482,
+            },
+            ["narrative"] = "Seizing the pendants one at a time will never be enough, Shadow Priest Allister decides. He wants Dalaran's supply cut off at the source. Wizards and watchers of Dalaran guard the roads around Ambermill, and along those roads the relics keep reaching Silverpine Forest. Hunt them along the roads, eight of each, so fewer pendants find their way into the forest.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Watching the Roads",
+            ["zone"] = "Silverpine Forest",
         },
         [95982] = {
             ["narrative"] = "Everyone leaves their pets and mounts with Jasper Geartoggle at Powderfuse Port, and when one of them dies or runs off, it is his fault, of course. Right now the wolves are getting hungry and the stable is on edge. Only a good Briny Seafood Stew will keep the pack in line, ten servings of it. Cook it yourself or buy it somewhere, but hurry before there is a stampede.",
@@ -17634,6 +17756,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Hunter's Quiver",
             ["zone"] = "Riverglades",
         },
+        [96130] = {
+            ["chain"] = {
+                ["prev"] = 757,
+            },
+            ["narrative"] = "Yaw Sharpmane warns of Chakuyak, a prairie wolf far more aggressive than her kin. She stalks the trees west of Stonebull Lake and attacks travelers. She has to be stopped before someone gets hurt. Bring back her pelt as proof, and Yaw will tell the chief of your deed. She is dangerous, and other hunters are after her too; you may fare better together.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Chakuyak",
+            ["zone"] = "Mulgore",
+        },
         [96131] = {
             ["chain"] = {
                 ["next"] = 92612,
@@ -17658,6 +17790,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Serpentbloom",
             ["zone"] = "Wailing Caverns",
+        },
+        [96241] = {
+            ["narrative"] = "Word has reached Mazu'kon of new venomous creatures at Gloomrise, and rumor says their toxin is extraordinary. That is something Mazu'kon wants to study. With his Toxin Extractor you are to draw samples of the venom from the gnawed corpses the spiders leave behind there. Bring Mazu'kon five of them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Talkin' bout Toxins, Mon",
+            ["zone"] = "Mulgore",
         },
         [96246] = {
             ["chain"] = {
@@ -17687,6 +17826,33 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Amalgamated Marrow",
             ["zone"] = "Mount Hyjal",
         },
+        [96259] = {
+            ["chain"] = {
+                ["next"] = 96261,
+            },
+            ["narrative"] = "Giant spiders have infested Gloomrise, an ancient tauren burial ground just northwest of Muln Earthfury's camp. The Earthen Ring shaman fears for Mulgore and for the ancestors who rest there. The infestation must be driven back so their spirits can rest easy again. Travel to Gloomrise and kill ten hatchlings and five soldiers of the brood.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Defending the Dead",
+            ["zone"] = "Mulgore",
+        },
+        [96260] = {
+            ["narrative"] = "Giant spiders have spread from the burial ground at Gloomrise. A scout came back wounded and wrapped in crystalline silk, more resilient than anything Yorn Grimtotem has seen. Woven, it could make a cloth both light and strong. The few threads the scout brought back are not enough. Gather three strands of Crystalline Silk from the Gloomrise spinners.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stronger than Steel",
+            ["zone"] = "Mulgore",
+        },
+        [96261] = {
+            ["chain"] = {
+                ["prev"] = 96259,
+            },
+            ["narrative"] = "The spiders are spreading far too quickly, and Muln Earthfury is convinced a powerful matriarch is driving them. To end the infestation at Gloomrise for good, you must find and kill Broodmother Valraxx. Take allies with you: these creatures do not behave like ordinary spiders.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Broodmother",
+            ["zone"] = "Mulgore",
+        },
         [96262] = {
             ["chain"] = {
                 ["prev"] = 95317,
@@ -17696,6 +17862,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Prickly Pinecones",
             ["zone"] = "Mount Hyjal",
+        },
+        [96294] = {
+            ["narrative"] = "Broodmother Valraxx is dead, and in death her twisted shape gives way: she was a night elf druid, warped into the form of a beast. Among the tatters of her robes you find a bloody parchment, a letter that may explain why the spiders came to Gloomrise. Bring it to Muln Earthfury at Skywatcher Plateau.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "A Darker Truth",
+            ["zone"] = "Mulgore",
         },
         [96296] = {
             ["narrative"] = "As you pass, a swollen knot drops from a tree and exposes sick green sap. The rot runs deep in the bark, but the tree still lives. Around the Shrine of Aviana, some trees are infected and others are still healthy. Every corrupted knot you remove gives one of them a chance. Clear six of them, and the Highfeathers will be grateful.",
@@ -18092,6 +18265,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Sacred Refreshment",
             ["zone"] = "Mount Hyjal",
         },
+        [96982] = {
+            ["narrative"] = "Harb Clawhoof greets you as one the winds have carried here. For generations, kodos have borne the tauren across the plains: noble beasts, slow to anger and steadfast as the earth. Now one of them is to carry you. Look over the grey, brown and white riding kodos in Harb's care and choose the one you wish to travel with.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Your First Riding Kodo",
+            ["zone"] = "Mulgore",
+        },
         [96983] = {
             ["chain"] = {
                 ["prev"] = 96959,
@@ -18297,6 +18477,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Learning to Ride",
             ["zone"] = "Orgrimmar",
         },
+        [97204] = {
+            ["narrative"] = "Kar Stormsinger teaches the riding of kodos, and few have his way with the great beasts. Once you are experienced enough and have the coin for his lessons, he will show you how to stay on a kodo when the roads grow long. After your training, a mount of your own awaits you with Harb Clawhoof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Learning to Ride",
+            ["zone"] = "Mulgore",
+        },
         [97205] = {
             ["narrative"] = "Genn Fairweather, stable master and riding trainer, reckons you have seen enough of the world to stop covering every road on foot. For a fee he will teach you to ride a galestrider, and he even has a mount ready for you once you have learned. Riding takes patience, he warns, and every kind of beast needs its own skill and its own teacher. But once you can ride, the world will open up far faster than your feet could ever carry you.",
             ["review"] = "checked",
@@ -18421,6 +18608,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Unending Torment",
             ["zone"] = "the Ruins of Lordaeron",
         },
+        [97290] = {
+            ["chain"] = {
+                ["next"] = 97291,
+                ["prev"] = 97289,
+            },
+            ["narrative"] = "Beside the head, the Unfinished Abomination stirs, and broken words rasp out of the stitched body: the captive calls you an abomination, refuses all help and demands that you leave. Whatever Othmar knows, he will not give it up freely. Report this answer to Master Apothecary Faranell; the master apothecary will want to know how his prisoner behaves.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Unending Torment",
+            ["zone"] = "Undercity",
+        },
         [97291] = {
             ["chain"] = {
                 ["next"] = 97292,
@@ -18469,6 +18667,20 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Finding the Source",
             ["zone"] = "Un'Goro Crater",
         },
+        [97446] = {
+            ["narrative"] = "Tylana Clawhoof greets you as one the winds have carried here. For generations, kodos have borne the tauren across the plains: slow to anger, loyal and dependable. Now one of them is to carry you. Four riding kodos wait in Tylana's care, grey, brown, white and lavender. Look them over and choose the one that speaks to you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Your First Riding Kodo",
+            ["zone"] = "the Stonetalon Mountains",
+        },
+        [97485] = {
+            ["narrative"] = "Eylah Sunhorn invites you to share an old tauren custom: scattering incense to the winds. It may ask the Earth Mother to watch over someone, bless a hunt or seek the guidance of the ancestors. Buy the ingredients from the city's merchants: herbs from Nida, cedar twigs from Nata, sinew thread from Mahu, and flint and tinder from Naal. Bind them together and offer the incense from the southern cliff of Hunter's Rise.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Traditions of the Bluff",
+            ["zone"] = "Thunder Bluff",
+        },
         [97490] = {
             ["narrative"] = "Umaron Stragarelm breaks junk down for parts, but the machines are not cooperating: the crusher overheats and the rest sputters. What is needed is something cold that will not melt, slide off or burn away, and Umaron already knows where to find it. In the southern hills of Winterspring roams a giant called Hailspite, and frost moss grows on his craggy body. Bring the giant down and carry the moss back to Umaron.",
             ["review"] = "checked",
@@ -18485,6 +18697,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Cache of Mau'ari",
             ["zone"] = "Winterspring",
+        },
+        [97538] = {
+            ["narrative"] = "Old Tah Winterhoof has run out of red pigment for his paints, and he needs help with the journey to the Stonetalon Mountains. Mirkweed grows at Mirkfallon Lake, and its pods turn a deep red once dried; he knows of no richer red. Gather thirty Mirkweed Pods there and bring them back to him in Thunder Bluff.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Pigments for Paints",
+            ["zone"] = "the Stonetalon Mountains",
         },
         [977] = {
             ["chain"] = {
@@ -18504,6 +18723,20 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Armory of Sunnyglade",
             ["zone"] = "Riverglades",
         },
+        [97891] = {
+            ["narrative"] = "Alessandro Luca has brewed an unstable potion with a very short shelf life. It must reach Doctor Martin Felben in the Apothecarium before it turns. Alessandro would run there himself, but his knees give out, one of the less charming side effects of undeath. Carry the potion across the slime canal and get it to the doctor as fast as you can.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Prompt Potion Runner",
+            ["zone"] = "Undercity",
+        },
+        [97985] = {
+            ["narrative"] = "Calder Gray has been studying notes on the making of abominations, and they call for an enormous heart. The best candidate is Stormheart, a huge thunder lizard that patrols the canyon edge in Thousand Needles. The beast is anything but docile, so bring friends. Return with its heart, ideally still beating.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Thundering Hearts",
+            ["zone"] = "Undercity",
+        },
         [980] = {
             ["chain"] = {
                 ["next"] = 4842,
@@ -18515,6 +18748,20 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The New Springs",
             ["zone"] = "Un'Goro Crater",
         },
+        [98069] = {
+            ["narrative"] = "Harpies attacked the last caravan bound for Freewind Post and carried off its cargo. Jandia says the stores will last for now, but shortages will follow unless the stolen bundles come back. The harpies' lair lies to the west, at the foot of a cliff and in a cave at its top. Recover eight bundles of the stolen supplies.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stolen Freewind Supplies",
+            ["zone"] = "Thousand Needles",
+        },
+        [98070] = {
+            ["narrative"] = "Harpies keep ambushing the caravans from Screeching Canyon. Jandia fears that soon no trader will dare the road to Freewind Post and the settlement will be left without supplies. Thin their ranks: slay five each of the screeching harpies, roguefeathers and windcallers, so the roads can be safe again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stop the Screeching",
+            ["zone"] = "Thousand Needles",
+        },
         [98093] = {
             ["narrative"] = "Sulhasa only meant to take a walk from Camp Taurajo, but hyenas and Stormhide lizards cut off her way home, and she had to climb a tree to escape them. Now she sits in the branches with far too many beasts prowling below to risk a run for it. Clear out the Hecklefang stalkers and the lizards around the tree, so she can climb down and get home safely.",
             ["review"] = "checked",
@@ -18522,12 +18769,110 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Field to Clear",
             ["zone"] = "the Barrens",
         },
+        [98094] = {
+            ["chain"] = {
+                ["next"] = 98095,
+                ["prev"] = 528,
+            },
+            ["narrative"] = "You have proven a reliable courier, and High Executor Darthalia has another delivery for you. Her updated orders must reach Deathstalker Masoj, who holds a position on high ground south of Tarren Mill, outside Dun Garok. The Forsaken plan to take these lands depends on such spies, and timing is everything. Once Masoj has read the orders, he will have work for you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Scout Support",
+            ["zone"] = "Hillsbrad Foothills",
+        },
+        [98095] = {
+            ["chain"] = {
+                ["prev"] = 98094,
+            },
+            ["narrative"] = "Deathstalker Masoj explains how the bat riders find their drop points: vials of Apothecarium vapor placed on high peaks, invisible to the enemy but plain to the bats. The old marks have been crushed and emptied, and the riders have lost their way. Place three fresh Apothecary Vials on peaks around Hillsbrad Foothills: near Dun Garok, above Durnholde Keep and on the ridge of the headland above the town of Hillsbrad.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Valuable Vantages",
+            ["zone"] = "Hillsbrad Foothills",
+        },
         [98248] = {
             ["narrative"] = "Stuck to a fully stocked crate is a torn shipping label. The important part is still legible: damaged shipments and empty crates are to go back to a trade post west of the Crossroads, run by Durotar Supply and Logistics. The company offers something for the trouble to anyone who handles such returns. Bring the label to someone at the post and hear what they make of it.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Shipping Label",
             ["zone"] = "the Barrens",
+        },
+        [98251] = {
+            ["chain"] = {
+                ["next"] = 98252,
+            },
+            ["narrative"] = "Va'xug Firefure is in a foul temper. Crossing Ashenvale was supposed to be easy, but after stopping for a single herb Va'xug ended up stuck in a ravine and now has to circle half the forest to get out. Worse, Va'xug's spells turn volatile when frustrated. The constant hoofbeats of the local wildlife are not helping. Thin out the shadowhorn stags and Ashenvale bears near Fallen Sky Lake.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Never Coming Back",
+            ["zone"] = "Thunder Bluff",
+        },
+        [98298] = {
+            ["chain"] = {
+                ["prev"] = 99,
+            },
+            ["narrative"] = "The Pyrewood Shackles show that Arugal's magic can bind beasts, but Dalar Dawnweaver doubts he ever created the worgen. Their curse must spread some other way, and Dalar means to find out how. Travel south to the Greymane Wall, where worgen prowl near the human refugees, and slay them. Bring him six Worgen Bits: fangs, claws, gizzards, whatever their bodies can reveal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Arugal's Folly",
+            ["zone"] = "Silverpine Forest",
+        },
+        [98299] = {
+            ["chain"] = {
+                ["prev"] = 99,
+            },
+            ["narrative"] = "Arugal is behind the worgen of Silverpine Forest, but no one yet knows how their curse spreads. Human refugees have gathered at the Greymane Wall, and Dalar Dawnweaver will not wait for them to become Arugal's next servants. Go south and slay five sickly and five haggard refugees there. And take care not to be bitten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stop the Spread",
+            ["zone"] = "Silverpine Forest",
+        },
+        [98424] = {
+            ["chain"] = {
+                ["next"] = 98427,
+            },
+            ["narrative"] = "In Supervisor Fizsprocket's inner breast pocket you find a few worn, folded pages: the Mulgore Expansion Plans. What you can read hints at much more, knowledge that could be turned against the Venture Co. and its operations across the region. The rest of his notes must still be somewhere in the Venture Co. Mine. Search the tunnels for the missing pages, then bring everything to Morin Cloudstalker near Bloodhoof Village.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Fizsprocket's Notes",
+            ["zone"] = "Mulgore",
+        },
+        [98427] = {
+            ["chain"] = {
+                ["prev"] = 98424,
+            },
+            ["narrative"] = "Morin Cloudstalker has read the notes, and his next move is clear: a shredder is tearing through a forest near the mine to the northeast. Such a machine could strip bare, within days, the woods that shelter the Earth Mother's children. Gather allies, return to the mine and make sure the shredder fells no more trees. Bring Morin the Clearcutter Key as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ceasing Operations",
+            ["zone"] = "Mulgore",
+        },
+        [98430] = {
+            ["narrative"] = "Perith Stormhoof is one of the Longwalkers, the scouts of Cairne Bloodhoof. The High Chieftain sent him to Palemane Rock to speak with the gnolls, but they answered with violence instead of words. Now Perith fears he will end up in their cooking pots. Help him fight his way out of the gnoll camp, then tell Cairne in Thunder Bluff that his scout is safe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Longwalkers",
+            ["zone"] = "Mulgore",
+        },
+        [98435] = {
+            ["chain"] = {
+                ["prev"] = 760,
+            },
+            ["narrative"] = "All three wells of Mulgore run clean again, and Mull Thunderhorn wants the elders of Thunder Bluff to learn what was achieved with your help. He gives you his report for Arch Druid Hamuul Runetotem, so the news reaches the leaders of his people. The lifts carry you up into the city, and the bridges lead across to the Elder Rise.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Thunderhorn's Report",
+            ["zone"] = "Mulgore",
+        },
+        [98477] = {
+            ["chain"] = {
+                ["next"] = 98476,
+            },
+            ["narrative"] = "Scrying the elemental planes, the shamans of the Earthen Ring have felt a distortion whenever they cross into other realms. The elders are worried, for no one knows what else it may touch. Nuara Tremorhoof asks for help studying it. With an Elemental Attractor you can draw motes of unstable magic from powerful spellcasters and other mighty beings. Bring Nuara Tremorhoof ten of them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Unstable Magic",
+            ["zone"] = "Mulgore",
         },
         [98512] = {
             ["narrative"] = "A border patrol has spotted Al'Aketh skulking around a house on the hill to the north, in the Shen'dar Highlands. No one knows what they are after, but these are no clumsy converts; they move like trained killers. Fendaal Windstone wants them stopped before they can strike. Climb the hill and cut them down. Fendaal will stay close and watch your back.",
@@ -18654,6 +18999,66 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Threat from Below",
             ["zone"] = "Durotar",
         },
+        [99079] = {
+            ["chain"] = {
+                ["next"] = 99081,
+            },
+            ["narrative"] = "The Longwalkers are the most trusted scouts of the tauren. One of them, Malah Longwind, was sent to watch Mulgore's eastern border, and after three days she has still not returned. Brave Wildrunner fears the worst and asks you to look for her east of Bloodhoof Village, at the edge of the plains. You will know her by her headband and her feathered staff.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Longwalker Malah",
+            ["zone"] = "Mulgore",
+        },
+        [99080] = {
+            ["chain"] = {
+                ["next"] = 99082,
+                ["prev"] = 99101,
+            },
+            ["narrative"] = "Baine Bloodhoof has read Malah's report, and he will not tolerate this incursion. The centaur must be struck before they can rest, ride on the village or call for reinforcements. Go to their camp, kill the Galak centaurs and outrunners, and let none escape to the Barrens. Bring back the head of their leader, Herak the Pillager, as a warning to all who covet these ancestral lands.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Drive Them Out",
+            ["zone"] = "Mulgore",
+        },
+        [99081] = {
+            ["chain"] = {
+                ["next"] = 99101,
+                ["prev"] = 99079,
+            },
+            ["narrative"] = "You find Malah Longwind lying in the grass, her back full of arrows, with more shafts stuck in the ground around her. No sickness took this Longwalker. The arrows point to a new centaur camp, likely a small raiding party that has slipped into Mulgore. In her clenched hand she still holds her report. Bring it to Brave Wildrunner in Bloodhoof Village, so he learns of her fate and of her killers.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Grim Tidings",
+            ["zone"] = "Mulgore",
+        },
+        [99082] = {
+            ["chain"] = {
+                ["prev"] = 99080,
+            },
+            ["narrative"] = "The centaur camp has fallen silent, and Baine Bloodhoof says your courage in defending his people deserves recognition. He sends you to Thunder Bluff to seek an audience with his father, High Chieftain Cairne Bloodhoof, who sits on the city's central rise; the lifts will carry you up. Long ago Cairne fought beside Thrall to drive the centaur from Mulgore. He will want to hear of your deed.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The High Chieftain",
+            ["zone"] = "Mulgore",
+        },
+        [99101] = {
+            ["chain"] = {
+                ["next"] = 99080,
+                ["prev"] = 99081,
+            },
+            ["narrative"] = "Brave Wildrunner reads the report, and his face darkens: Baine must hear of this at once. Baine Bloodhoof leads Bloodhoof Village, and every hour the centaur spend unchallenged in Mulgore puts his people at risk. Take Longwalker Malah's report straight to Baine at the center of the village, without delay.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Our Ancient Enemy",
+            ["zone"] = "Mulgore",
+        },
+        [99108] = {
+            ["narrative"] = "Not everyone walks the warrior's path, but Krang Stonehoof believes that direct combat teaches everyone something. In his arena all stand on equal footing, and no teacher is quite like an opponent's blade. He invites you to prove yourself: defeat three opponents, whether novices from his training or other adventurers willing to face you in a duel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Sparring Match",
+            ["zone"] = "Mulgore",
+        },
         [99123] = {
             ["narrative"] = "Pal'juh, an apprentice shadow hunter from Sen'jin Village, went scouting in Kolkar Crag on her own. At the worst possible moment her magic failed her, and ever since she has been hiding among the centaurs, unable to slip out. Now she has spotted you. Get her safely out of the crag, past the Kolkar who would gladly finish her, then report to Master Vornal in Sen'jin Village.",
             ["review"] = "checked",
@@ -18677,6 +19082,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Swift as the Wind",
             ["zone"] = "Orgrimmar",
+        },
+        [99202] = {
+            ["narrative"] = "For Kar Stormsinger, the time has come to teach you to ride the armored kodo, faster and stronger than anything you have ridden before. The training is costly; come back once you have gathered enough coin. Afterwards, Harb Clawhoof will have a mount waiting that suits your new skill.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Swift as the Wind",
+            ["zone"] = "Mulgore",
         },
         [99203] = {
             ["narrative"] = "Your galestrider has carried you far, across Zephras Isle and beyond. Now you have returned to Genn Fairweather, and the stable master thinks you are ready to ride an armoured galestrider. He will teach you a firmer seat and a surer hand, enough to master a heavier beast at full gallop, and those who finish his training receive a fitting mount from him. Learn to cross the land as swift as the wind itself.",
@@ -18706,6 +19118,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "An Epic Ride",
             ["zone"] = "Zephras Isle",
         },
+        [99217] = {
+            ["narrative"] = "Harb Clawhoof is glad the winds have brought you back. The armored kodos in his care are the fastest and strongest he knows, and each has grown since you last met. For generations such beasts have carried his people across the plains. Look over the great gray, brown and white kodos and choose your mount.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "An Epic Ride",
+            ["zone"] = "Mulgore",
+        },
         [99218] = {
             ["narrative"] = "It is a big day. Zjolnir has seen how far you have come since you first chose a raptor, and now the armored raptors, the swiftest and fiercest the Darkspear raise, are open to you. Inspect the blue, olive and orange raptors in their armor, and return once you know which of them will carry you from now on.",
             ["review"] = "checked",
@@ -18733,6 +19152,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Mana Mania",
             ["zone"] = "Shen'dralas",
+        },
+        [99411] = {
+            ["narrative"] = "Ahab Wheathoof is beside himself: his prized puppy, Kyle the Frenzied, has run off and is surely wandering Bloodhoof Village lost and hungry. Nothing calms the little one like his favorite food, tender strider meat. Hunt the plainstriders east of the village for some, then set the meat down once Kyle is nearby. The smell should draw him in.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Kyle's Gone Missing!",
+            ["zone"] = "Mulgore",
         },
         [99670] = {
             ["chain"] = {
