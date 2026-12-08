@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Stories for the Undead starting zone: Deathknell and Tirisfal Glades (44 quests, German and English). Not tested in game.
+
 ## 0.2.0-beta.1 – 2026-12-08
 
 Second beta. **Still not tested in game:** lint, unit tests with WoW API stand-ins and the data checks pass, but
