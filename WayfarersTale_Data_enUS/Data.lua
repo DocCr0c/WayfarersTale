@@ -123,6 +123,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:18706"] = "Arena Master",
         ["item:19023"] = "Katoom's Best Lure",
         ["item:19034"] = "Lard's Lunch",
+        ["item:2007"] = "The Third Troll Legend",
         ["item:20384"] = "Silithid Carapace Fragment",
         ["item:20407"] = "Twilight Cultist Robe",
         ["item:20452"] = "Smoked Desert Dumplings",
@@ -136,6 +137,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:21147"] = "Fragment of the Nightmare's Corruption",
         ["item:21175"] = "The Scepter of the Shifting Sands",
         ["item:21229"] = "Qiraji Lord's Insignia",
+        ["item:213526"] = "Hybrid Haunch",
+        ["item:213527"] = "Smuggler's Spice Blend",
         ["item:21938"] = "Magma Core",
         ["item:21939"] = "Fel Elemental Rod",
         ["item:21982"] = "Ogre Warbeads",
@@ -162,6 +165,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:251961"] = "Arcane Mote",
         ["item:253239"] = "Azgalor's Ashes",
         ["item:253249"] = "Horde Flag",
+        ["item:253711"] = "Goliath's Wristguards",
         ["item:254663"] = "Gently Cursed Bone",
         ["item:254841"] = "Petrified Bark",
         ["item:254842"] = "Well Cursed Bone",
@@ -191,6 +195,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:268586"] = "Trapclaw's Pincer",
         ["item:268632"] = "Beast Entrails",
         ["item:268664"] = "Rotflesh Mushroom",
+        ["item:268812"] = "Whispering Horror Residue",
         ["item:268998"] = "Omnuron's Spear",
         ["item:269257"] = "Skullbasher",
         ["item:270333"] = "Voodoo-Infused Artifact",
@@ -404,6 +409,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11286"] = "Magistrate Marduke",
         ["npc:11317"] = "Jinar'Zillen",
         ["npc:11438"] = "Bibbly F'utzbuckle",
+        ["npc:1148"] = "Nerrist",
         ["npc:11486"] = "Prince Tortheldrin",
         ["npc:11496"] = "Immol'thar",
         ["npc:11518"] = "Jergosh the Invoker",
@@ -483,6 +489,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:12867"] = "Kuray'bin",
         ["npc:12902"] = "Lorgus Jett",
         ["npc:12919"] = "Nat Pagle",
+        ["npc:12920"] = "Doctor Gregory Victor",
         ["npc:13020"] = "Vaelastrasz the Corrupt",
         ["npc:13220"] = "Layo Starstrike",
         ["npc:13278"] = "Duke Hydraxis",
@@ -593,7 +600,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:17072"] = "Emmisary Gormok",
         ["npc:17079"] = "General Kirika",
         ["npc:17081"] = "Scout Bloodfist",
+        ["npc:1738"] = "Deathguard Terrence",
         ["npc:1740"] = "Deathguard Saltain",
+        ["npc:1742"] = "Deathguard Bartholomew",
         ["npc:1776"] = "Magtoor",
         ["npc:1842"] = "Highlord Taelan Fordring",
         ["npc:1855"] = "Tirion Fordring",
@@ -608,7 +617,11 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2055"] = "Master Apothecary Faranell",
         ["npc:2058"] = "Deathstalker Faerleia",
         ["npc:2121"] = "Shadow Priest Allister",
+        ["npc:2132"] = "Carolai Anise",
         ["npc:214954"] = "Rix Xizzix",
+        ["npc:217300"] = "Skonk",
+        ["npc:218229"] = "Captain Aransas",
+        ["npc:218230"] = "Wendel Mathers",
         ["npc:220984"] = "Fizbuz Mithril",
         ["npc:2214"] = "Deathstalker Lesh",
         ["npc:2215"] = "High Executor Darthalia",
@@ -644,9 +657,12 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:244511"] = "Zet'gan",
         ["npc:244512"] = "Ortak Lomgok",
         ["npc:2448"] = "Clerk Horrace Whitesteed",
+        ["npc:244808"] = "Aramis Hammerhand",
         ["npc:2449"] = "Citizen Wilkes",
         ["npc:2450"] = "Miner Hackett",
         ["npc:2451"] = "Farmer Kalaba",
+        ["npc:246152"] = "Shari Stilwell",
+        ["npc:246389"] = "Hilda the Breaker",
         ["npc:2464"] = "Commander Aggro'gosh",
         ["npc:2465"] = "Far Seer Mok'thardin",
         ["npc:248366"] = "Fraxinus",
@@ -793,6 +809,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:259118"] = "Muln Earthfury",
         ["npc:259119"] = "Alaana Stormwalker",
         ["npc:259158"] = "Fuzzle",
+        ["npc:259190"] = "Ephram Barbaro",
         ["npc:2594"] = "Sprogger",
         ["npc:259695"] = "Renalard",
         ["npc:259875"] = "Chieftain Deeproar",
@@ -809,6 +826,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:260661"] = "Suma Mossmane",
         ["npc:260825"] = "Phoebe Highfeather",
         ["npc:260857"] = "Tazzik",
+        ["npc:260873"] = "Dudd Fizzlescroll",
         ["npc:260931"] = "Clubtoe",
         ["npc:260993"] = "Crag'rog",
         ["npc:2610"] = "Shakes O'Breen",
@@ -843,12 +861,15 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:265761"] = "Swift Stormy Galestrider",
         ["npc:265762"] = "Swift Empyrean Galestrider",
         ["npc:265788"] = "Kal'tinzan",
+        ["npc:265812"] = "Eleanor Shackleton",
         ["npc:265862"] = "Enho Runehoof",
         ["npc:265895"] = "Maruke",
         ["npc:266484"] = "Morbin Lightbane",
         ["npc:266802"] = "Thark Gorax",
         ["npc:266881"] = "Pa'zula",
         ["npc:266940"] = "Turroc",
+        ["npc:267008"] = "Leonid Barthalomew the Revered",
+        ["npc:267009"] = "Hadric Harlson",
         ["npc:267097"] = "Maerion Thaelemaches",
         ["npc:267109"] = "Galvinquam Leafsyre",
         ["npc:267113"] = "Marrosis",
@@ -857,28 +878,39 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:267182"] = "Ve'han Talongrasp",
         ["npc:267214"] = "Va'xug Firefure",
         ["npc:267310"] = "Gur'ak",
+        ["npc:267354"] = "Black Skeletal Horse",
+        ["npc:267357"] = "Red Skeletal Horse",
+        ["npc:267358"] = "Blue Skeletal Horse",
+        ["npc:267364"] = "Brown Skeletal Horse",
         ["npc:268168"] = "Lisbael Highfeather",
         ["npc:268682"] = "Migi",
         ["npc:268684"] = "Thra",
         ["npc:268701"] = "Thatog",
         ["npc:268831"] = "Plains Prowler",
+        ["npc:268992"] = "Zimmix Sputterspark",
         ["npc:269068"] = "Eylah Sunhorn",
         ["npc:269127"] = "Image of Archmage Modera",
         ["npc:269152"] = "Tylana Clawhoof",
+        ["npc:269166"] = "Gemmil",
         ["npc:270038"] = "Calder Gray",
         ["npc:2703"] = "Zengu",
         ["npc:270438"] = "Deathstalker Masoj",
         ["npc:2706"] = "Tor'gan",
         ["npc:271613"] = "Unfinished Abomination",
         ["npc:272203"] = "Perith Stormhoof",
+        ["npc:272526"] = "Glix Xizzix",
         ["npc:272633"] = "Nuara Tremorhoof",
         ["npc:273017"] = "Fendaal Windstone",
         ["npc:275276"] = "Nizook Boof",
         ["npc:275657"] = "Heglan Shadeeye",
         ["npc:275789"] = "Malah Longwind",
         ["npc:275811"] = "Pal'juh",
+        ["npc:275954"] = "Bareth Dawnstone",
         ["npc:2766"] = "Lolo the Lookout",
         ["npc:2767"] = "First Mate Nilzlix",
+        ["npc:276793"] = "Ochre Skeletal Warhorse",
+        ["npc:276796"] = "Green Skeletal Warhorse",
+        ["npc:276797"] = "Purple Skeletal Warhorse",
         ["npc:2768"] = "Professor Phizzlethorpe",
         ["npc:2769"] = "Captain Steelgut",
         ["npc:2770"] = "Tallow",
@@ -977,6 +1009,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3483"] = "Jahan Hawkwing",
         ["npc:3489"] = "Zargh",
         ["npc:3521"] = "Ak'Zeloth",
+        ["npc:3549"] = "Shelene Rhobart",
         ["npc:3615"] = "Devrak",
         ["npc:3665"] = "Crane Operator Bigglefuzz",
         ["npc:3682"] = "Vrang Wildgore",
@@ -1023,6 +1056,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4551"] = "Michael Garrett",
         ["npc:4556"] = "Gordon Wendham",
         ["npc:4604"] = "Abigail Sawyer",
+        ["npc:4607"] = "Father Lankester",
         ["npc:4618"] = "Martek the Exiled",
         ["npc:4629"] = "Trackmaster Zherin",
         ["npc:4630"] = "Pozzik",
@@ -1032,7 +1066,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4709"] = "Zamek",
         ["npc:4721"] = "Zangen Stonehoof",
         ["npc:4722"] = "Rau Cliffrunner",
+        ["npc:4731"] = "Zachariah Post",
         ["npc:4752"] = "Kildar",
+        ["npc:4773"] = "Velma Warnam",
         ["npc:4787"] = "Argent Guard Thaelrid",
         ["npc:4791"] = "Nazeer Bloodpike",
         ["npc:4792"] = "\"Swamp Eye\" Jarl",
@@ -12240,6 +12276,37 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Burning Blade Medallion",
             ["zone"] = "Valley of Trials",
         },
+        [79624] = {
+            ["chain"] = {
+                ["next"] = 79677,
+            },
+            ["narrative"] = "The recipe that has fallen into your hands seems to describe a meat dish, but you cannot read the script. Everything points to the ogre tongue. Ogres are hardly known for their cooking, yet perhaps somewhere in the Arathi Highlands there is one who loves it. Find an ogre who can decipher the recipe and explain what it says.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Anyone Can Cook",
+            ["zone"] = "the Arathi Highlands",
+        },
+        [79677] = {
+            ["chain"] = {
+                ["next"] = 79678,
+                ["prev"] = 79624,
+            },
+            ["narrative"] = "Skonk is rather small for an ogre, and the other ogres mocked him for it. So he left to follow his true passion: cooking. He can read the recipe now and feels up to the dish, but he lacks the ingredients. His list reads: Hybrid Haunch and Smuggler's Spice Blend. Find them and bring them to him before the fire burns low.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Quick Grocery Run",
+            ["zone"] = "the Arathi Highlands",
+        },
+        [79678] = {
+            ["chain"] = {
+                ["prev"] = 79677,
+            },
+            ["narrative"] = "The ingredients are gathered, the fire is burning, and Skonk can hardly wait. You helped him, so you shall be the first to taste the new dish with him. An ogre who cooks and a guest who eats with him: for Skonk this is a big moment, even if he would never admit it. Tell him when you are ready and join him at the fire.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Taste Testing",
+            ["zone"] = "the Arathi Highlands",
+        },
         [79974] = {
             ["chain"] = {
                 ["next"] = 79975,
@@ -13506,6 +13573,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Harpy Raiders",
             ["zone"] = "the Barrens",
+        },
+        [86784] = {
+            ["narrative"] = "Deathguard Bartholomew has an acquaintance who lives far from any settlement: Eleanor Shackleton is camped in the hills to the west. Nights in Tirisfal Glades are cold, and her fire needs wood. Take the basket he gives you, gather six dry branches and carry them to her camp. Eleanor has travelled widely and knows how to survive in the wild. She may share a trick or two with you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Sticks and Bones",
+            ["zone"] = "Tirisfal Glades",
         },
         [868] = {
             ["narrative"] = "Korran studies insect-like creatures that seem surprisingly intelligent. Their eggs could reveal more about them, but taking them from the mounds risks being noticed and attacked by the creatures.",
@@ -14996,6 +15070,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Criminal Element",
             ["zone"] = "Zephras Isle",
         },
+        [92519] = {
+            ["chain"] = {
+                ["prev"] = 97539,
+            },
+            ["narrative"] = "Apothecary Jorell should have delivered antidotes and elixirs to the ward days ago, but he is long overdue. Doctor Gregory Victor has little faith in his reliability and suspects the apothecary has poisoned himself in his poorly aired lab. The shipment should be ready all the same. Go to Jorell's lab at Go'shek Farm and fetch the case of packaged tonics. The patients are waiting for relief.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ward Restocking",
+            ["zone"] = "the Arathi Highlands",
+        },
         [92528] = {
             ["chain"] = {
                 ["next"] = 92550,
@@ -15275,6 +15359,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "WANTED: Bruuz",
             ["zone"] = "the Barrens",
+        },
+        [92707] = {
+            ["narrative"] = "The goliath's bracers are so huge that a whole arm fits inside one. A creature of that size threatens all of the Arathi Highlands, and Hammerfall should hear of it. Take the Goliath's Wristguards to Drum Fel. The find will show him better than any description what strength he is facing.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Giant in the Den",
+            ["zone"] = "the Arathi Highlands",
         },
         [92708] = {
             ["chain"] = {
@@ -16820,6 +16911,20 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Admiral Lamora",
             ["zone"] = "Riverglades",
         },
+        [95141] = {
+            ["narrative"] = "Far northeast of Stonard, on the eastern coast, lie the Riverglades, a contested land. There the small outpost of Rog'mar holds out against every attack, largely thanks to Krom'rosh, whose battle experience built it. Commander Aggro'gosh knows Krom'rosh can use every strong arm. If you are looking for a fight, travel to him and report at Rog'mar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Report to Rog'mar",
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [95143] = {
+            ["narrative"] = "Tor'gan is worried about his brother Tan'jani, who left in search of something and has not been heard from since. He has two leads: a traveller saw Tan'jani south of Loch Modan, and a bloodstained letter mentions the Riverglades and Rog'mar, though the rest is barely legible. Follow the trail to Rog'mar and find his brother.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Finding Tan'jani",
+            ["zone"] = "the Arathi Highlands",
+        },
         [95162] = {
             ["narrative"] = "The ranch of Na'zok near Bolder'ok is one of the few food sources for miles. The ogres tolerate it as long as the meat keeps coming, and since the war has more mouths to feed, supplies are running low. Rog'mar needs stores, and the ogres are hungry. Hunt the Paletusk boars nearby and bring back ten chunks of boar meat. Leave the young ones; there is nothing on them yet.",
             ["review"] = "checked",
@@ -17021,6 +17126,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Coming to Collect",
             ["zone"] = "Riverglades",
         },
+        [95314] = {
+            ["narrative"] = "Shadowvale was once a secluded village in the forest west of Brill, known for a whispering elixir brewed from rare herbs. It was banned long ago, yet buyers still ask for it, and Carolai Anise knows a few of them. The village lies in ruins, but bottles may still be found there. Go and recover eight of them. Carolai will make it worth your while.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "That Shadowvale Green Elixir",
+            ["zone"] = "Tirisfal Glades",
+        },
         [95316] = {
             ["narrative"] = "Now the plan of the Curious Crow comes together: the pinecones, soaked in fel slime, make a dangerous mixture. You are to carry them into the nearby warlock camp and use them to destroy the workstations of the Ashen Reign, where vessels, disease, alchemy and slime are studied. The crow mockingly calls you a dirtwalker, but she is counting on you.",
             ["review"] = "checked",
@@ -17117,6 +17229,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "All's Well That Ends Well",
             ["zone"] = "Riverglades",
         },
+        [95328] = {
+            ["narrative"] = "Against your better judgement, you have scraped up the squirming remains of the creature from the depths beneath Shadowvale. Even now they are unsettling, and you would rather not carry them longer than you must. Perhaps someone in Undercity has a use for them. Father Lankester in the War Quarter studies such things. Bring him the Whispering Horror Residue and hear what he makes of it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Whispering Horror Residue",
+            ["zone"] = "Tirisfal Glades",
+        },
         [95349] = {
             ["chain"] = {
                 ["prev"] = 93090,
@@ -17167,6 +17286,20 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Shipping and Handling",
             ["zone"] = "Riverglades",
+        },
+        [95384] = {
+            ["narrative"] = "The scroll you found is only part of something larger and bears symbols you cannot interpret. It does not seem dangerous; no restless forces stir within it. To you it is useless, but a collector of unusual magic might find a use for it. In Booty Bay, Dudd Fizzlescroll is said to be looking for exactly such things. Bring him the notes.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Partial Mystical Notes",
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [95385] = {
+            ["narrative"] = "A torn scrap of parchment, barely bigger than your hand, yet a faint breath of magic clings to it. Its runes belong to a language you do not know. Most people would toss it away without a thought. Dudd Fizzlescroll in Booty Bay, however, collects exactly such oddities and might find a use for it. Bring him the torn scroll.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Torn Mystical Scroll",
+            ["zone"] = "Stranglethorn Vale",
         },
         [95417] = {
             ["chain"] = {
@@ -17405,6 +17538,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Changing Tastes",
             ["zone"] = "the Excavation Site",
         },
+        [95748] = {
+            ["chain"] = {
+                ["prev"] = 629,
+            },
+            ["narrative"] = "The tablet fragment gives Kin'weelay no peace. It describes I'lalai as a vast city, yet the ruins in the Vile Reef are far too small for that. Another telling of the legend might help: an old troll ruin on the coastal hills north of the reef holds a further tablet. Take hide and charcoal, make a rubbing of The Third Troll Legend, and watch out for the Bloodscalp.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Gurubashi Legends of Old",
+            ["zone"] = "Stranglethorn Vale",
+        },
         [95766] = {
             ["chain"] = {
                 ["prev"] = 91770,
@@ -17421,6 +17564,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Threading a Solution",
             ["zone"] = "Mount Hyjal",
+        },
+        [95770] = {
+            ["chain"] = {
+                ["prev"] = 95748,
+            },
+            ["narrative"] = "The legends point to the right area, Kin'weelay believes, but something may have been overlooked. He remembers a cavern in the ruins of the Vile Reef where murlocs have since settled, and now naga are gathering close by as well. Explore just west of the reef, find the cavern entrance and learn what draws the naga there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Locating the Lost City",
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [95773] = {
+            ["chain"] = {
+                ["prev"] = 95748,
+            },
+            ["narrative"] = "Naga are gathering off the coast near old, sunken troll ruins, and Commander Aggro'gosh does not like it one bit. The Bloodscalp and the ogres already harry the caravans on land, and the Horde is stretched thin enough. Grom'gol cannot afford an attack from the sea as well. Thin out the Brinescale skirmishers and bring back their tridents as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Enemies in the Water",
+            ["zone"] = "Stranglethorn Vale",
         },
         [95774] = {
             ["chain"] = {
@@ -17693,6 +17856,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Rock 'em and Sock 'em",
             ["zone"] = "Riverglades",
+        },
+        [96078] = {
+            ["chain"] = {
+                ["prev"] = 95775,
+            },
+            ["narrative"] = "The Darkspear pass their legends down by word of mouth, told around the fire as lessons and warnings for the next generation. The tablets of the Drowned City have given up their tales, and those tales belong with this people. Kin'weelay asks you to carry the rubbings to Master Gadrin, the spiritual leader of the Darkspear, in Sen'jin Village in Durotar. With him the old legends are in the best hands.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Tale Spun Around the Fire",
+            ["zone"] = "Stranglethorn Vale",
         },
         [96103] = {
             ["chain"] = {
@@ -18172,6 +18345,54 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Halikor's Hoof",
             ["zone"] = "Durotar",
         },
+        [96895] = {
+            ["narrative"] = "Two Argent Dawn emissaries, both Forsaken, recently passed through Tirisfal Glades, and Deathguard Terrence is not entirely at ease about it. One of them headed southeast, toward the outskirts of Undercity, where Scourge cultists have been lurking. Find the emissary near the city's entrance and learn what brought him there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Argent Emissary",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [96896] = {
+            ["chain"] = {
+                ["next"] = 98545,
+                ["prev"] = 96899,
+            },
+            ["narrative"] = "Leonid Barthalomew the Revered fought beside Danitha Morr when Naxxramas fell upon Undercity. Many comrades died then, among them Garek Bandarion, after whom the keep is named. He may have been the first Forsaken to learn to wield the Light again. Now Leonid and Danitha are speaking together. Listen to them, and you will understand why the cause of her paladins means so much to their old allies.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Righteous Cause",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [96897] = {
+            ["chain"] = {
+                ["prev"] = 96895,
+            },
+            ["narrative"] = "The Scourge ravage the land, but what Hadric Harlson loathes most are their living servants. They could walk away at any time, yet promises of power and immortality have robbed them of reason and conscience. The people of Tirisfal Glades already fight the mindless dead and the Scarlet Crusade; they cannot afford a third danger. Help Hadric break the cult by slaying eight Dark Neophytes and eight Dark Enforcers.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Cult of the Damned",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [96898] = {
+            ["chain"] = {
+                ["prev"] = 96895,
+            },
+            ["narrative"] = "When Naxxramas attacked the city, a necrotic focusing crystal shattered, and its fragments have lain scattered across the land ever since. Hadric Harlson fears the cultists are searching for them. Get there first and gather twelve of the fragments. Handle them as little as you can, he warns, for the magic still lingering in them is dangerous.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Remnants of War",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [96899] = {
+            ["chain"] = {
+                ["next"] = 96896,
+            },
+            ["narrative"] = "Your help against the cult has not gone unnoticed. Hadric Harlson and his commander were on their way to Bandarion Keep to meet its paladins when they ran into the cultists. Hadric stays behind to drive off the last of them and sends you ahead. Meet his commander, Leonid Barthalomew the Revered, at the keep northwest of here and learn more about the Argent Dawn's work.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bandarion Keep",
+            ["zone"] = "Tirisfal Glades",
+        },
         [969] = {
             ["chain"] = {
                 ["next"] = 975,
@@ -18345,6 +18566,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Your First Riding Galestrider",
             ["zone"] = "Zephras Isle",
         },
+        [96997] = {
+            ["narrative"] = "You have learned to ride, and now Zachariah Post lets you choose your first mount. Four skeletal horses stand in the stable, once proud steeds of Lordaeron, now undead like their riders. They know neither hunger nor weariness and stay loyal to their rider. Look at each one: the Red Skeletal Horse, the Brown Skeletal Horse, the Blue Skeletal Horse and the Black Skeletal Horse. Then tell Zachariah which one will ride with you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Steed in Death as They Were in Life",
+            ["zone"] = "Tirisfal Glades",
+        },
         [96998] = {
             ["chain"] = {
                 ["next"] = 96999,
@@ -18442,6 +18670,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Eluvi'ana",
             ["zone"] = "Zephras Isle",
         },
+        [97047] = {
+            ["chain"] = {
+                ["next"] = 97048,
+            },
+            ["narrative"] = "Wendel Mathers cowers in a cage inside the Kurzen compound. He was ambushed on a journey through the jungle and locked up, and the talk of tigers and headshrinkers he overhears from his guards has stripped him of what courage he had left. Find a key to his cage and a Kurzen fighter's uniform so he can sneak out unrecognised, before he learns what his captors intend.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Cook in the Cage",
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [97048] = {
+            ["chain"] = {
+                ["prev"] = 97047,
+            },
+            ["narrative"] = "Wendel Mathers is free, but he cannot pay you. He cooks aboard the ship of Captain Aransas, and the captain will be glad to have him back. Go to Booty Bay and speak with her. Wendel promises to put in a good word for you with her, and perhaps the captain will show her thanks for your help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Returning to Port",
+            ["zone"] = "Stranglethorn Vale",
+        },
         [97049] = {
             ["narrative"] = "Chemist Fuely in Undercity is always looking for new ingredients, and the slimes that seep through the pools around the colorless Achromatic Crystal on the Shaper's Terrace have caught his interest. Whatever the crystal does to the water, it may have left its mark on the creatures in it. Gather eight portions of Seeping Slime Essence for his experiments; he will pay for your trouble.",
             ["review"] = "checked",
@@ -18476,6 +18724,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Learning to Ride",
             ["zone"] = "Orgrimmar",
+        },
+        [97203] = {
+            ["narrative"] = "You have seen enough of the world to stop covering every road on foot, Velma Warnam reckons. For a fee she will teach you to ride a skeletal horse, the mount of the Forsaken. Once you are trained, Zachariah Post will have a horse ready for you at the stables in Brill. Other beasts need other teachers, but for the Forsaken every ride begins on a steed that has already left death behind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Learning to Ride",
+            ["zone"] = "Tirisfal Glades",
         },
         [97204] = {
             ["narrative"] = "Kar Stormsinger teaches the riding of kodos, and few have his way with the great beasts. Once you are experienced enough and have the coin for his lessons, he will show you how to stay on a kodo when the roads grow long. After your training, a mount of your own awaits you with Harb Clawhoof.",
@@ -18657,6 +18912,50 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Blackmaw Pouches",
             ["zone"] = "Blackmaw Hold",
         },
+        [97328] = {
+            ["narrative"] = "Among the wreckage of a crashed zeppelin you find a plundered shipment. Only Booty Bay can still be read on the torn labels. Two-toed footprints and churned earth lead northwest toward the Ruins of Zul'Kunda. Whoever took the goods did not carry them far. Recover what you can and bring it to Booty Bay.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Anything of Value",
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [97329] = {
+            ["chain"] = {
+                ["next"] = 97331,
+            },
+            ["narrative"] = "Zimmix Sputterspark sits in a troll cage. The goblin was flying zeppelin deliveries for Booty Bay until he was shot down east of here. He survived the crash only to end up with the trolls of the Ruins of Zul'Kunda. He can get out on his own, he insists; all he needs is the key. Take it from the trolls and bring it to Zimmix, and be quick about it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Where's the Key?",
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [97331] = {
+            ["chain"] = {
+                ["prev"] = 97329,
+            },
+            ["narrative"] = "The cage is open, but Zimmix Sputterspark is suddenly far less sure of himself. The trolls caught him once already, and the Ruins of Zul'Kunda are still crawling with them. He will not make it out alone. Stay at his side until he is well away, then tell Wharfmaster Lozgil in Booty Bay that you rescued him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Zimmix's Great Escape",
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [97332] = {
+            ["narrative"] = "Wharfmaster Lozgil has owed Wharfmaster Whizzbuzz of Powderfuse Port a shipment for weeks, and the letters from the Riverglades grow sharper each time. Trusting Zimmix with it again is out of the question. You, on the other hand, have recovered lost cargo and pulled a goblin out of a cage, and that makes you trustworthy. Carry the twice reordered package to Whizzbuzz.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Twice Misplaced Trust",
+            ["zone"] = "Stranglethorn Vale",
+        },
+        [97386] = {
+            ["chain"] = {
+                ["prev"] = 569,
+            },
+            ["narrative"] = "Commander Aggro'gosh thanks you for helping to defend Grom'gol. After the latest push against the ogres, a scout found a cave to the east that the Mosh'Ogg have claimed: the Mosh'Ogg Ogre Mount. The commander will not risk another attack. Bring a friend or two and show the ogres that Grom'gol will tolerate no new threat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Offense of Grom'gol",
+            ["zone"] = "Stranglethorn Vale",
+        },
         [974] = {
             ["chain"] = {
                 ["next"] = 980,
@@ -18673,6 +18972,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Your First Riding Kodo",
             ["zone"] = "the Stonetalon Mountains",
+        },
+        [97453] = {
+            ["narrative"] = "Gemmil is only a child; he came to the jungle with his parents to learn herbalism. While gathering outside the gates of Grom'gol he barely escaped some carnivorous weeds, and ever since he has not been allowed to leave camp. He asks you to destroy six of the plants south of the camp and then tell his mother, Nerrist. Perhaps then she will let him out again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Weed Whacked",
+            ["zone"] = "Stranglethorn Vale",
         },
         [97485] = {
             ["narrative"] = "Eylah Sunhorn invites you to share an old tauren custom: scattering incense to the winds. It may ask the Earth Mother to watch over someone, bless a hunt or seek the guidance of the ancestors. Buy the ingredients from the city's merchants: herbs from Nida, cedar twigs from Nata, sinew thread from Mahu, and flint and tinder from Naal. Bind them together and offer the incense from the southern cliff of Hunter's Rise.",
@@ -18704,6 +19010,23 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Pigments for Paints",
             ["zone"] = "the Stonetalon Mountains",
+        },
+        [97539] = {
+            ["chain"] = {
+                ["next"] = 92519,
+            },
+            ["narrative"] = "Hammerfall is being left to itself, its siege damage still unrepaired. Yet Doctor Gregory Victor will not let that decay reach his infirmary. Now the sutures are running out. The spiders of the highlands spin silk that can be made into field sutures for workers and guards. Gather twelve lengths of it and bring them to the doctor before the last reserves are gone.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Silky Sutures",
+            ["zone"] = "the Arathi Highlands",
+        },
+        [97558] = {
+            ["narrative"] = "Forsaken skin does not heal. What tears must be replaced, and Shelene Rhobart patches the bodies of those who need it. Each part calls for its own material: delicate duskbat wing membranes for faces and fingers, darkhound hides for coarser patches, and murloc skin for mouths and cheeks. Her supplies are running low. Bring her what she needs. One day you will be glad of it yourself.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Hides for the Forsaken",
+            ["zone"] = "Tirisfal Glades",
         },
         [977] = {
             ["chain"] = {
@@ -18827,6 +19150,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Stop the Spread",
             ["zone"] = "Silverpine Forest",
         },
+        [98389] = {
+            ["chain"] = {
+                ["prev"] = 376,
+            },
+            ["narrative"] = "Aramis Hammerhand is a Forsaken paladin, and he knows that many in Deathknell distrust his order. Trust, he says, is earned only by protecting others. In Night's Web Hollow, northwest of the settlement, spiders have cocooned the newly risen, who now hang helpless in their webs. Enter the cave and free six of the captives. Every one you save shows that the Light can serve the Forsaken too.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Light in the Darkness",
+            ["zone"] = "Tirisfal Glades",
+        },
         [98424] = {
             ["chain"] = {
                 ["next"] = 98427,
@@ -18880,6 +19213,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Al'Aketh Assassins",
             ["zone"] = "Zephras Isle",
+        },
+        [98545] = {
+            ["chain"] = {
+                ["prev"] = 96896,
+            },
+            ["narrative"] = "Leonid Barthalomew the Revered has a sealed letter for an old friend in Undercity, the goblin Glix Xizzix. He cannot deliver it himself: he fell out with the Dark Lady long ago and would rather avoid the city's masters. A messenger without such a history will find the way in easier. Take the letter to Glix. Leonid expects the goblin to reward you for your trouble.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Leonid's Letter",
+            ["zone"] = "Tirisfal Glades",
         },
         [98823] = {
             ["chain"] = {
@@ -19066,6 +19409,68 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Lost in the Shadows",
             ["zone"] = "Durotar",
         },
+        [99134] = {
+            ["narrative"] = "Some deathguards are, in Executor Zygand's eyes, too incompetent to bear any longer. He keeps a ledger of everyone who disappoints him, and your name is not in it yet. That is why the task falls to you: punish five of them. Do not dawdle, he warns, or he will write your name into that ledger himself.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Discipline",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [99141] = {
+            ["narrative"] = "The Dark Lady demands perfect obedience, and Executor Zygand has run out of patience: several deathguards owe him reports that are long overdue. Go and collect them. Deathguard Dillinger stands by the graveyard to the west, Deathguard Kristof at the waystation to the east, and the abomination Gordo wanders westward near Stillwater Pond. Bring all three reports back before the executor decides that you, too, are keeping him waiting.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Patience",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [99142] = {
+            ["chain"] = {
+                ["prev"] = 5482,
+            },
+            ["narrative"] = "The doom weed was only the beginning. Junior Apothecary Holland has altered it and replanted it at the Balnir Farmstead to the east. He calls his new strain tomb weed, and he has grand plans for it. Only one thing puzzles him: the Scourge seem drawn to the plants. Go there, harvest five samples and bring them to him. Expect company while you work.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Tomb Weed",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [99144] = {
+            ["narrative"] = "A prisoner sits in Crusader's Outpost: Bareth Dawnstone. He was carrying a message from Bandarion Keep to Brill when the zealots caught him. He rejects the hatred with which they wield the Light. Help him escape the camp so he can continue his journey, then let Shari Stilwell in Brill know that he is safe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Seeking Refuge",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [99152] = {
+            ["chain"] = {
+                ["prev"] = 96896,
+            },
+            ["narrative"] = "Cellars lie beneath Shadowvale, and Hilda the Breaker fears a Scourge attack on Bandarion Keep could begin down there. She wants to understand what she is up against and prepare her recruits for it. For that she needs bones from the undead below, but only those that still glow faintly, for they hold traces of the magic that raised them. Descend and bring her six.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "As Above, So Below",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [99153] = {
+            ["chain"] = {
+                ["prev"] = 96896,
+            },
+            ["narrative"] = "After the battle against Naxxramas, a cultist escaped with a fragment of the focusing crystal, and that piece may still hold its power. Ephram Barbaro suspects it lies somewhere beneath Shadowvale, where it could be raising or strengthening the undead. Find the hidden fragment in the depths before it becomes a new threat, and bring it to Ephram.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The One That Got Away",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [99156] = {
+            ["chain"] = {
+                ["next"] = 92422,
+                ["prev"] = 356,
+            },
+            ["narrative"] = "After your patrol, Deathguard Linnea has troubling news: an abomination called Riptear is roaming eastern Tirisfal Glades. Nothing like it should ever get past the Bulwark, and that is exactly why no one may hear of it until the gap is found. The creature is dangerous, so bring allies. Destroy it quietly and bring Linnea its heart as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rear Guard Patrol",
+            ["zone"] = "Tirisfal Glades",
+        },
         [992] = {
             ["chain"] = {
                 ["next"] = 82,
@@ -19103,6 +19508,20 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Swift as the Wind",
             ["zone"] = "Orgrimmar",
+        },
+        [99208] = {
+            ["narrative"] = "Your skeletal horse has carried you far, but Velma Warnam thinks you are now ready for more: the warhorse of the Forsaken. For a fee she will teach you to handle a faster, heavier beast with a steady hand. After the final round of training, Zachariah Post will have a mount ready for you in Brill. Learn to ride across the land as swift as the wind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Swift as the Wind",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [99211] = {
+            ["narrative"] = "Zachariah Post welcomes you back and judges you strong enough for the fiercest warhorses of the Forsaken. Once they were fine steeds of Lordaeron, but the ritual that raised them made them stronger and grimmer than they ever were in life. Three armoured warhorses wait: the Ochre Skeletal Warhorse, the Purple Skeletal Warhorse and the Green Skeletal Warhorse. Look them over and tell him which you choose.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "An Epic Ride",
+            ["zone"] = "Tirisfal Glades",
         },
         [99215] = {
             ["narrative"] = "Ogunaro Wolfrunner judges you experienced enough now to ride the fiercest wolves the orcs raise: armored beasts built for battle as much as for the road. Walk among the brown, gray and timber wolves in their armor, and come back with your choice once one of them speaks to you.",
