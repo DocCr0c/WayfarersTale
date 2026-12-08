@@ -36,17 +36,22 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:12738"] = "Dalsons Plumpskloschlüssel",
         ["item:12739"] = "Dalsons Schrankschlüssel",
         ["item:12822"] = "Toxinschrecken-Tröpfchen",
+        ["item:12845"] = "Medaillon des Glaubens",
         ["item:12894"] = "Josephs Ehering",
         ["item:12900"] = "Annalen von Darrowshire",
         ["item:12954"] = "Davils Buchband",
         ["item:12955"] = "Redpaths Schild",
+        ["item:13176"] = "Geißeldaten",
+        ["item:13180"] = "Weihwasser von Stratholme",
         ["item:13542"] = "Dämonenkasten",
         ["item:13546"] = "Blutbauchfisch",
+        ["item:13725"] = "Krastinovs Tasche der Schrecken",
         ["item:14047"] = "Runenstoff",
         ["item:14610"] = "Arajs Skarabäus",
         ["item:14613"] = "Taelans Hammer",
         ["item:14619"] = "Skelettfragmente",
         ["item:14625"] = "Symbol der verlorenen Ehre",
+        ["item:14679"] = "Von Liebe und Familie",
         ["item:15750"] = "Szepter des Lichts",
         ["item:15803"] = "Buch der Uralten",
         ["item:15847"] = "Quel'Thalas-Registratur",
@@ -54,10 +59,14 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:15850"] = "Fellflicken von Dämmerschwinge",
         ["item:15868"] = "Befehl des obersten Kreuzzüglers",
         ["item:15924"] = "Weichschaliges Muschelfleisch",
+        ["item:15994"] = "Thoriumapparat",
         ["item:17114"] = "Arajs Phylakterium-Splitter",
         ["item:17322"] = "Auge des Glutsehers",
         ["item:17702"] = "Celebriangriff",
         ["item:17758"] = "Amulett der Vereinigung",
+        ["item:18250"] = "Gordokfesselschlüssel",
+        ["item:18261"] = "Buch der Zauberformeln",
+        ["item:18336"] = "Stulpen der Gordokmacht",
         ["item:18562"] = "Elementiumerz",
         ["item:18706"] = "Meister der Arena",
         ["item:18962"] = "Zornstachels Drüsen",
@@ -66,6 +75,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:20466"] = "Vyrals Siegelring",
         ["item:21027"] = "Lakmaerans Kadaver",
         ["item:21938"] = "Magmakern",
+        ["item:21982"] = "Ogerkriegsperlen",
+        ["item:22224"] = "Essenz eines spöttischen Geisterwesens",
         ["item:3388"] = "Starker Trollbluttrank",
         ["item:3477"] = "Krabblersekret",
         ["item:3496"] = "Berglöwenblut",
@@ -154,8 +165,10 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10427"] = "Pao'ka Swiftmountain",
         ["npc:10428"] = "Motega Firemane",
         ["npc:10431"] = "Gregor Greystone",
+        ["npc:10432"] = "Vectus",
         ["npc:10460"] = "Ausgrabungsleiter Ironboot",
         ["npc:10468"] = "Felnok Steelspring",
+        ["npc:10506"] = "Kirtonos der Herold",
         ["npc:10537"] = "Klippenbehüter Longhorn",
         ["npc:10539"] = "Hagar Lightninghoof",
         ["npc:10637"] = "Malyfous Darkhammer",
@@ -174,11 +187,13 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10799"] = "Warosh",
         ["npc:10806"] = "Ursius",
         ["npc:10807"] = "Brumeran",
+        ["npc:10811"] = "Archivar Galford",
         ["npc:10837"] = "Hochexekutor Derrington",
         ["npc:10839"] = "Argentumoffizier Garush",
         ["npc:10879"] = "Künder Balthazad",
         ["npc:10880"] = "Kriegsrufer Gorlach",
         ["npc:10881"] = "Kliffläufer Windstrider",
+        ["npc:10917"] = "Aurius",
         ["npc:10918"] = "Lorax",
         ["npc:10920"] = "Kelek Skykeeper",
         ["npc:10921"] = "Taronn Redfeather",
@@ -194,6 +209,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11022"] = "Alexi Barov",
         ["npc:11033"] = "Smokey LaRue",
         ["npc:11034"] = "Lord Maxwell Tyrosus",
+        ["npc:11035"] = "Betina Bigglezink",
         ["npc:11036"] = "Leonid Barthalomew der Geachtete",
         ["npc:11038"] = "Verwalter Alen",
         ["npc:11039"] = "Fürst Nicholas Zverenhoff",
@@ -201,11 +217,15 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11057"] = "Apotheker Dithers",
         ["npc:11063"] = "Carlin Redpath",
         ["npc:11140"] = "Egan",
+        ["npc:11216"] = "Eva Sarkhoff",
         ["npc:11259"] = "Nataka Longhorn",
+        ["npc:11261"] = "Doktor Theolen Krastinov",
         ["npc:11286"] = "Magistrat Marduke",
         ["npc:11317"] = "Jinar'Zillen",
         ["npc:11378"] = "Großknecht Thazz'ril",
         ["npc:11438"] = "Bibbly F'utzbuckle",
+        ["npc:11486"] = "Prinz Tortheldrin",
+        ["npc:11496"] = "Immol'thar",
         ["npc:11518"] = "Jergosh der Herbeirufer",
         ["npc:11519"] = "Bazzalan",
         ["npc:11548"] = "Loh'atu",
@@ -283,6 +303,13 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:13697"] = "Cavindra",
         ["npc:13699"] = "Selendra",
         ["npc:13716"] = "Celebras der Erlöste",
+        ["npc:14322"] = "Stampfer Kreeg",
+        ["npc:14325"] = "Captain Kromcrush",
+        ["npc:14338"] = "Knot Thimblejack",
+        ["npc:14355"] = "Azj'Tordin",
+        ["npc:14358"] = "Uralte Shen'dralar",
+        ["npc:14368"] = "Hüter des Wissens Lydros",
+        ["npc:14373"] = "Sage Korolusk",
         ["npc:1442"] = "Helgrum der Hurtige",
         ["npc:1443"] = "Fel'zerul",
         ["npc:1449"] = "Hexendoktor Unbagwa",
@@ -764,6 +791,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:1638"] = "Thunder Bluff",
         ["zone:17"] = "Brachland",
         ["zone:1717"] = "Kral von Razorfen",
+        ["zone:2017"] = "Stratholme",
+        ["zone:2057"] = "Scholomance",
         ["zone:209"] = "Burg Schattenfang",
         ["zone:2100"] = "Maraudon",
         ["zone:215"] = "Mulgore",
@@ -771,6 +800,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:220"] = "Red Cloud Mesa",
         ["zone:221"] = "Camp Narache",
         ["zone:2437"] = "Ragefireabgrund",
+        ["zone:2557"] = "Düsterbruch",
         ["zone:267"] = "Vorgebirge von Hillsbrad",
         ["zone:2677"] = "Pechschwingenhort",
         ["zone:28"] = "Westliche Pestländer",
@@ -1839,6 +1869,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Erz aus Uldaman.",
             ["title"] = "Induriumerz",
             ["zone"] = "Tausend Nadeln",
+        },
+        [1193] = {
+            ["narrative"] = "In Düsterbruch stößt du auf eine kaputte Falle. Die Oger haben offenbar vergeblich versucht, sie zu reparieren. Daneben liegt ein hastig gekritzelter Zettel, auf dem genau steht, was fehlt. Mit einem Thoriumapparat und etwas Frostöl schnappt sie wieder zu, und ein Oger in der Nähe säße darin fest, statt dir im Weg zu stehen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Falle, der nur zwei Teile fehlen.",
+            ["title"] = "Die beschädigte Falle",
+            ["zone"] = "Düsterbruch",
         },
         [1194] = {
             ["chain"] = {
@@ -6668,6 +6706,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Auf der Heimreise",
             ["zone"] = "Tausend Nadeln",
         },
+        [4771] = {
+            ["chain"] = {
+                ["prev"] = 5531,
+            },
+            ["narrative"] = "Betina Bigglezink hat ihre Erfindung in den Behälter gepackt, in dem die Dracheneier lagen: die Dämmerungstrickfalle. Bring sie tief in die Scholomance, in den Vorführraum, wo der untote Magier Vectus mit seinen Gelehrten der Geißel forscht. Mit etwas Glück reagiert die Vorrichtung mit den Untoten und vernichtet sie. Danach sollte Vectus leichte Beute sein. Ob es klappt, weiß Betina allerdings selbst nicht genau.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ob Betinas Erfindung wirklich funktioniert?",
+            ["title"] = "Dämmerungstrickfalle",
+            ["zone"] = "Scholomance",
+        },
         [478] = {
             ["chain"] = {
                 ["next"] = 481,
@@ -7628,6 +7677,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Oberhäuptling der Winterfelle",
             ["zone"] = "Winterspring",
         },
+        [5122] = {
+            ["narrative"] = "In einer Kapelle in Stratholme hält sich Aurius versteckt. Nur die Macht des geweihten Ortes bewahrt ihn davor, zu einem Todesritter zu werden. Mit dem Medaillon des Glaubens hätte er die Kraft, die Kapelle zu verlassen und Baron Rivendare zu stellen, der ihn und viele andere verdorben hat. Ein Eiferer des Scharlachroten Kreuzzugs namens Malor bewacht das Medaillon tief in der Scharlachroten Bastion.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Medaillon für einen Mann, der nicht fliehen kann.",
+            ["title"] = "Das Medaillon des Glaubens",
+            ["zone"] = "Stratholme",
+        },
         [5123] = {
             ["chain"] = {
                 ["prev"] = 5087,
@@ -7649,6 +7706,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Malyfous will hinter das Geheimnis der Stulpen kommen.",
             ["title"] = "Feurige Plattenstulpen",
             ["zone"] = "Winterspring",
+        },
+        [5125] = {
+            ["chain"] = {
+                ["prev"] = 5122,
+            },
+            ["narrative"] = "Mit dem Medaillon konnte Aurius die Kapelle verlassen und gegen Baron Rivendare antreten. Nun liegt er im Sterben, doch seine Seele ist gerettet. Für deine Hilfe findet er kaum Worte. Stattdessen gibt er dir etwas mit, damit du den Kampf fortsetzen kannst, wenn sein eigener Weg endet.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Ein Dank, für den Worte kaum reichen.",
+            ["title"] = "Aurius' Abrechnung",
+            ["zone"] = "Stratholme",
         },
         [5126] = {
             ["narrative"] = "Ein Satyr namens Lorax läuft unruhig auf und ab und führt Selbstgespräche. Er scheint bereit, dir Rede und Antwort zu stehen. Hör dir an, was er zu sagen hat, bevor du entscheidest, was du von ihm hältst.",
@@ -8076,6 +8144,36 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Verteidiger von Darrowshire",
             ["zone"] = "Östliche Pestländer",
         },
+        [5212] = {
+            ["chain"] = {
+                ["next"] = 5213,
+            },
+            ["narrative"] = "Betina Bigglezink von der Argentumdämmerung erforscht die Seuche seit Jahren, und nun beunruhigt sie etwas: Die Krankheit scheint stärker zu werden, statt abzuklingen. Um sicherzugehen, braucht sie Fleisch der zuletzt Infizierten. Sammle in Stratholme verseuchte Fleischproben, jede Kreatur der Stadt dürfte welche liefern, und bring sie ihr in die Kapelle des Hoffnungsvollen Lichts.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Wird die Seuche stärker?",
+            ["title"] = "Das Fleisch lügt nicht",
+            ["zone"] = "Stratholme",
+        },
+        [5213] = {
+            ["chain"] = {
+                ["prev"] = 5212,
+            },
+            ["narrative"] = "Die Fleischproben geben dem Verdacht von Betina Bigglezink neue Nahrung. Nun will sie wissen, woraus die Geißel ihre Kraft schöpft. Die Ziggurats in Stratholme sind Quellen großer Macht für die Untoten. Durchsuche sie und bring Betina die neuen Geißeldaten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Was verbergen die Ziggurats?",
+            ["title"] = "Der aktive Wirkstoff",
+            ["zone"] = "Stratholme",
+        },
+        [5214] = {
+            ["narrative"] = "Smokey LaRue in der Kapelle des Hoffnungsvollen Lichts trauert dem besten Tabak der Welt nach. Als Stratholme fiel, weigerte sich der Tabakhändler Ezra Grimm, seinen Laden aufzugeben, und schwor, lieber jedes Blatt zu verbrennen, als es dem Feind zu überlassen. Ezra ist wohl in den Flammen umgekommen, doch vielleicht hat ein Kasten seines berühmten Tabaks überdauert. Sieh in seinem Raucherladen in Stratholme nach.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Raucher in großer Not.",
+            ["title"] = "Der große Ezra Grimm",
+            ["zone"] = "Stratholme",
+        },
         [5228] = {
             ["chain"] = {
                 ["next"] = 5229,
@@ -8228,6 +8326,45 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der endgültige Schlag",
             ["zone"] = "Teufelswald",
         },
+        [5243] = {
+            ["narrative"] = "Leonid Barthalomew der Geachtete ist selbst ein Untoter, doch er nutzt seinen Zustand im Dienst der Argentumdämmerung gegen die Geißel. In Stratholme lagern noch Vorräte der Argentumdämmerung an Weihwasser, verteilt auf Kisten in der ganzen Stadt, und die Geißel wagt nicht, sie anzurühren. Durchsuche die Vorratskisten und bring Leonid fünf Einheiten Weihwasser von Stratholme.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Geweihte Vorräte in einer verfluchten Stadt.",
+            ["title"] = "Häuser der Heiligen",
+            ["zone"] = "Stratholme",
+        },
+        [5251] = {
+            ["narrative"] = "Für Fürst Nicholas Zverenhoff ist Eifer ohne Maß gefährlich, und der Scharlachrote Kreuzzug hat im Namen des Lichts unzählige Unschuldige getötet. In Stratholme hütet Archivar Galford die wertvollsten Dokumente des Kreuzzugs. Vernichte ihn und verbrenne das Scharlachrote Archiv, damit dem Kreuzzug das Wissen vieler Jahre verloren geht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Archiv soll brennen.",
+            ["title"] = "Der Archivar",
+            ["zone"] = "Stratholme",
+        },
+        [5262] = {
+            ["chain"] = {
+                ["next"] = 5263,
+                ["prev"] = 5251,
+            },
+            ["narrative"] = "Als sich der Staub legt, kannst du kaum fassen, was gerade geschehen ist: Der Anführer des Scharlachroten Kreuzzugs in Stratholme war in Wahrheit Balnazzar, ein Schreckenslord, womöglich ein Bruder von Varimathras, der in Undercity dient. Ohne Beweis würde dir das niemand glauben, also nimmst du den Kopf des Dämons mit. Bring ihn sofort zu Fürst Nicholas Zverenhoff in die Kapelle des Hoffnungsvollen Lichts.",
+            ["review"] = "checked",
+            ["spoiler"] = 2,
+            ["teaser"] = "Eine Wahrheit, die dir niemand glauben wird.",
+            ["title"] = "Die Wahrheit zeigt sich mit Macht",
+            ["zone"] = "Stratholme",
+        },
+        [5263] = {
+            ["chain"] = {
+                ["prev"] = 5262,
+            },
+            ["narrative"] = "Fürst Nicholas Zverenhoff hat gesehen, wozu du fähig bist, und hält dich für ein ausgezeichnetes Werkzeug göttlicher Gerechtigkeit. Nun sollst du dich als sein Streiter beweisen: In Stratholme herrscht Baron Rivendare als Handlanger von Kel'Thuzad. Vernichte den Baron und bring Zverenhoff seinen Kopf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Kopf als Beweis deines Werts.",
+            ["title"] = "Übertroffen",
+            ["zone"] = "Stratholme",
+        },
         [5264] = {
             ["chain"] = {
                 ["next"] = 5265,
@@ -8284,6 +8421,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Toten von Stratholme brauchen Hilfe.",
             ["title"] = "Die ruhelosen Seelen",
             ["zone"] = "Östliche Pestländer",
+        },
+        [5282] = {
+            ["chain"] = {
+                ["prev"] = 5281,
+            },
+            ["narrative"] = "Du hast Egan vor Stratholme gefunden. Er hasst die Geißel, doch zwischen ihren Kreaturen und den unschuldigen Seelen der Stadt macht er einen Unterschied. Für die Geister der Bürger hat er einen Blaster gebaut: Triff einen von ihnen damit, und wenn sich die ruhelose Seele aus ihrer geisterhaften Hülle löst, schieß ein zweites Mal, dann ist sie frei. Befreie fünfzehn Seelen und kehr zu Egan zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Blaster für verlorene Seelen.",
+            ["title"] = "Die ruhelosen Seelen",
+            ["zone"] = "Stratholme",
         },
         [529] = {
             ["chain"] = {
@@ -8372,6 +8520,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Kasten, der Dämonenportale öffnet.",
             ["title"] = "Hand von Iruxos",
             ["zone"] = "Desolace",
+        },
+        [5382] = {
+            ["chain"] = {
+                ["next"] = 5515,
+            },
+            ["narrative"] = "Eva Sarkhoff, ein Geist auf Caer Darrow, gibt Doktor Theolen Krastinov die Schuld am Tod Tausender. Der Schlächter soll für das büßen, was er Unschuldigen angetan hat. Such ihn in der Scholomance und vernichte ihn. Danach verbrenne die Überreste von Eva und ihrem Mann Lucien zu Asche und kehr zu ihr zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gerechtigkeit für die Opfer des Schlächters.",
+            ["title"] = "Doktor Theolen Krastinov, der Schlächter",
+            ["zone"] = "Scholomance",
+        },
+        [5384] = {
+            ["chain"] = {
+                ["prev"] = 5515,
+            },
+            ["narrative"] = "In Krastinovs Tasche fand Eva Sarkhoff eine Phiole mit dem Blut Unschuldiger, mit dem Krastinovs Meister besänftigt wurde. Genau dieses Blut soll ihm nun zum Verhängnis werden. Leg es auf der Veranda der Scholomance in die Kohlenpfanne. Kirtonos der Herold wird kommen, um sich an deiner Seele zu laben. Weich keinen Schritt zurück, vernichte ihn und kehr zu Eva zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Köder für den Herold.",
+            ["title"] = "Kirtonos der Herold",
+            ["zone"] = "Scholomance",
         },
         [5385] = {
             ["chain"] = {
@@ -8492,6 +8662,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Sterbende Ras Frostraunen",
             ["zone"] = "Westliche Pestländer",
         },
+        [5463] = {
+            ["chain"] = {
+                ["next"] = 5464,
+                ["prev"] = 5462,
+            },
+            ["narrative"] = "Leonid Barthalomew der Geachtete war dabei, als Ras Frostraunen sein Leben dem Lichkönig übergab, und kennt den Ort: Menethils Geschenk, unheiliger Boden in Stratholme, der dem Lichkönig geweiht ist. Geh dorthin und leg das Andenken der Erinnerung auf diesen Boden, damit es sich auf den Lich einstimmen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Unheiliger Boden in Stratholme.",
+            ["title"] = "Menethils Geschenk",
+            ["zone"] = "Stratholme",
+        },
         [5464] = {
             ["chain"] = {
                 ["next"] = 5465,
@@ -8515,6 +8697,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Zurück nach Caer Darrow.",
             ["title"] = "Seelengebundenes Andenken",
             ["zone"] = "Westliche Pestländer",
+        },
+        [5466] = {
+            ["chain"] = {
+                ["prev"] = 5465,
+            },
+            ["narrative"] = "Zurück auf Caer Darrow erklärt dir Magistrat Marduke, wie das seelengebundene Andenken wirkt. Such Ras Frostraunen in der Scholomance und halte ihm das Andenken vor sein untotes Antlitz. Hältst du seinen Angriffen lange genug stand, wird der Lich wieder sterblich. Dann schlag ihn nieder und bring Marduke seinen menschlichen Kopf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Lich soll wieder sterblich werden.",
+            ["title"] = "Der Lich Ras Frostraunen",
+            ["zone"] = "Scholomance",
         },
         [547] = {
             ["narrative"] = "Todeswache Humbert sollte Dun Garok im Auftrag von Hochexekutorin Darthalia aus der Ferne beobachten. Während er Feuerholz sammelte, stahlen Späher der Zwerge seine Ausrüstung, darunter Humberts Schwert. Unter den vielen Zwergen ist der Dieb schwer zu finden, und Todeswache Humbert fürchtet, was die Hochexekutorin tun wird, wenn sie davon erfährt.",
@@ -8604,6 +8797,26 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Sold reimt sich auf...",
             ["zone"] = "Westliche Pestländer",
         },
+        [5515] = {
+            ["chain"] = {
+                ["next"] = 5384,
+                ["prev"] = 5382,
+            },
+            ["narrative"] = "Evas Geist beginnt zu heilen, doch es bleibt noch mehr zu tun: Kirtonos der Herold, Krastinovs Meister, ist noch nicht vernichtet. Um ihn herbeizurufen, braucht es das Blut Unschuldiger, und das soll Jandice Barov ihrem Meister bringen. Vernichte Jandice in der Scholomance, nimm Krastinovs Tasche der Schrecken von ihrer Leiche und bring die Tasche zu Eva Sarkhoff.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Was trägt Jandice Barov bei sich?",
+            ["title"] = "Krastinovs Tasche der Schrecken",
+            ["zone"] = "Scholomance",
+        },
+        [5518] = {
+            ["narrative"] = "Knot Thimblejack hängt im Gordokflügel von Düsterbruch in Ketten. Er verrät dir, dass der Weg zum König der Oger an Captain Kromcrush vorbeiführt. Du könntest den Captain töten, oder du täuschst ihn: Knot will dir einen Ogeranzug nähen, wenn du ihm Runenstoffballen, unverwüstliches Leder, Runenfaden und Ogergerbemittel bringst. Das Gerbemittel ist am schwersten zu finden, vielleicht liegt oben etwas davon. Lange hält der Anzug allerdings nicht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Oger sein, wenigstens für ein paar Minuten.",
+            ["title"] = "Der Ogeranzug der Gordok",
+            ["zone"] = "Düsterbruch",
+        },
         [552] = {
             ["chain"] = {
                 ["next"] = 553,
@@ -8627,6 +8840,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Leonid Barthalomew",
             ["zone"] = "Brennende Steppe",
         },
+        [5525] = {
+            ["narrative"] = "Knot Thimblejack hat keine Lust, als Mahlzeit der Gordok zu enden. Seine Fesseln öffnet nur ein Gordokfesselschlüssel, wie die Oger ihn nennen. Jeder von ihnen könnte einen bei sich tragen, am ehesten wohl die Wachen. Besorg Knot den Schlüssel, damit er seine Ketten loswird.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gefangener hofft auf einen Schlüssel.",
+            ["title"] = "Befreit Knot!",
+            ["zone"] = "Düsterbruch",
+        },
+        [5528] = {
+            ["narrative"] = "König Gordok ist gefallen, und für die Oger von Düsterbruch bist du jetzt der neue Boss. Stampfer Kreeg, der den Gordok ihr Gebräu ausschenkt, will sich gut mit dir stellen und bietet dir kostenlose Kostproben seiner besten Getränke an. Sie sollen stark machen und obendrein für einen ordentlichen Rausch sorgen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Freibier für den neuen Boss.",
+            ["title"] = "Der Gordokgeschmackstest",
+            ["zone"] = "Düsterbruch",
+        },
+        [5529] = {
+            ["narrative"] = "Die Argentumdämmerung hat erfahren, dass die Geißel einen eigenen verseuchten Drachenschwarm erschafft. Die Nekromanten züchten die Drachen in der Scholomance auf der Insel Caer Darrow, und Betina Bigglezink fürchtet, dass sie eines Tages über ganz Azeroth herfallen. Töte zwanzig verseuchte Jungtiere, bevor sie heranwachsen, und kehr dann zu Betina in die Kapelle des Hoffnungsvollen Lichts zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Drachen im Dienst der Geißel.",
+            ["title"] = "Verseuchte Jungtiere",
+            ["zone"] = "Scholomance",
+        },
         [553] = {
             ["chain"] = {
                 ["prev"] = 552,
@@ -8637,6 +8874,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Drei Flammen und ein Grab in Southshore.",
             ["title"] = "Helculars Rache",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [5531] = {
+            ["chain"] = {
+                ["next"] = 4771,
+                ["prev"] = 5522,
+            },
+            ["narrative"] = "Bei Leonid Barthalomew der Geachtete erfährst du, warum die gefrorenen Eier so wichtig sind: Die Geißel experimentiert mit Eiern schwarzer Drachen, um einen eigenen verseuchten Drachenschwarm zu züchten, und diese Eier hätten ihre Forschung weit vorangebracht. Damit soll nun Schluss sein. Bring die Eier zu Betina Bigglezink vor der Kapelle. Sie ist Gelehrte und Alchemistin und hat eine Waffe gegen die Geißel entwickelt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Gelehrte mit einer Waffe gegen die Geißel.",
+            ["title"] = "Betina Bigglezink",
+            ["zone"] = "Scholomance",
         },
         [5534] = {
             ["chain"] = {
@@ -9109,6 +9358,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein kleines Willkommensgeschenk.",
             ["title"] = "Willkommen!",
             ["zone"] = "Deathknell",
+        },
+        [5848] = {
+            ["chain"] = {
+                ["next"] = 5861,
+                ["prev"] = 5846,
+            },
+            ["narrative"] = "Auf Caer Darrow hast du Grafiker Renfray gefunden. Das Gemälde „Von Liebe und Familie“ hing jahrelang in Renfrays Werkstatt in der Kaserne des Ordens. Nach Tirions Prozess wurde es dort versteckt, wo niemand suchen würde: unter einem Bild der Zwillingsmonde. Die alte Werkstatt liegt heute in der Scharlachroten Bastion von Stratholme. Kratz dort die obere Farbe ab und bring das Gemälde zu Tirion Fordring.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bild unter einem anderen Bild.",
+            ["title"] = "Von Liebe und Familie",
+            ["zone"] = "Stratholme",
         },
         [585] = {
             ["chain"] = {
@@ -9784,6 +10045,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Witwe will Rache für ihren Mann.",
             ["title"] = "Eines Ehemanns letzter Kampf",
             ["zone"] = "Teufelswald",
+        },
+        [6163] = {
+            ["chain"] = {
+                ["prev"] = 6135,
+            },
+            ["narrative"] = "Nach der Jagd auf Dämmerschwinge vertraut dir Nathanos Blightcaller eine persönliche Rache an. Als die Geißel seinen Hof überrannte, fiel er im Kampf und erwachte als ihr Diener, bis Sylvanas ihn befreite. Monatelang jagte er die Bestie, die ihm das Leben nahm, bis sie nach Stratholme floh: Ramstein den Verschlinger. Töte ihn und bring Nathanos seinen Kopf als Andenken.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Rache für ein genommenes Leben.",
+            ["title"] = "Ramstein",
+            ["zone"] = "Stratholme",
         },
         [6164] = {
             ["narrative"] = "Augustus der Meschuggene will endlich seinen Laden eröffnen, doch ohne sein Quittungsbuch kann er nicht Buch führen. Er hatte ein Zimmer im Gasthaus im Ort und meint, das Buch müsse noch dort liegen. Bring es ihm zurück, und er verspricht dir wahnsinnige Preise.",
@@ -11402,6 +11674,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Vorbereitungen auf die Zeremonie",
             ["zone"] = "Thunder Bluff",
         },
+        [7441] = {
+            ["narrative"] = "Azj'Tordin hat seine Unsterblichkeit gegen die Freiheit eingetauscht und ist dem gefallenen Prinzen von Eldre'Thalas entkommen. Auf der Flucht stahl ihm der Wichtel Pusillin sein Zauberbuch und den Schlüssel zu den Hallen der Stadt. Den Schlüssel braucht er nicht mehr, das Buch der Zauberformeln aber schon. Spür Pusillin in Düsterbruch auf und hol es zurück, mit welchen Mitteln auch immer. Azj'Tordin wartet an Lariss' Pavillon in Feralas.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Wichtel mit einem gestohlenen Buch.",
+            ["title"] = "Pusillin und der Älteste Azj'Tordin",
+            ["zone"] = "Düsterbruch",
+        },
         [745] = {
             ["narrative"] = "Die Gnolle der Bleichmähnen jagen in Mulgore ohne jedes Maß und weisen jeden Versuch einer Verständigung zurück. Baine Bloodhoof sieht, wie sie dem Land schaden, und will sie aufhalten, bevor die Gefahr weiter wächst. Töte zehn Gerber, acht Kürschner und fünf Wilderer der Bleichmähnen.",
             ["review"] = "checked",
@@ -11417,6 +11697,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Fremde wühlen in heiliger Erde.",
             ["title"] = "Zwergen-Buddelei",
             ["zone"] = "Mulgore",
+        },
+        [7461] = {
+            ["chain"] = {
+                ["next"] = 7877,
+            },
+            ["narrative"] = "Die Uralte Shen'dralar im Hof von Düsterbruch will den Wahnsinn beenden, der das alte Eldre'Thalas gefangen hält. Fünf Pylone, von Wächtern geschützt, speisen das Kraftfeld um das Gefängnis des Dämons Immol'thar. Vernichte die Wächter, töte den Dämon und stell dich danach im Athenaeum Prinz Tortheldrin. Erst dann finden die Geister der Stadt Ruhe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gefangener Dämon und ein Prinz, der nicht loslässt.",
+            ["title"] = "Der innere Wahnsinn",
+            ["zone"] = "Düsterbruch",
         },
         [747] = {
             ["chain"] = {
@@ -11440,6 +11731,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Vergiftetes Wasser",
             ["zone"] = "Mulgore",
         },
+        [7481] = {
+            ["narrative"] = "Sage Korolusk im Camp Mojache folgt der Spur eines elfischen Meisters, der mit uralten Artefakten aus seiner zerstörten Heimat floh. Die Spur führt bis nach Feralas, und vermutlich suchte er Zuflucht im alten Eldre'Thalas, dem heutigen Düsterbruch. Such ihn dort, tot oder lebendig, und berichte dem Gelehrten, was du herausfindest.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Wo blieb der elfische Meister?",
+            ["title"] = "Elfische Legenden",
+            ["zone"] = "Düsterbruch",
+        },
         [7486] = {
             ["chain"] = {
                 ["prev"] = 6824,
@@ -11450,6 +11749,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Geschenk der Wasserlords.",
             ["title"] = "Die Belohnung eines Helden",
             ["zone"] = "Azshara",
+        },
+        [7489] = {
+            ["chain"] = {
+                ["prev"] = 7492,
+            },
+            ["narrative"] = "Talo erklärt dir, worum es geht: Die Blutelfe Lethtendris hat sich von ihrem Volk abgewandt und eine Vorrichtung gebaut, die die verdorbene Magie von Düsterbruch in sich aufsaugt. Mit dieser Kraft will sie über ihre Feinde herfallen. Halte sie auf und bring Talo Thornhoof ihr Netz, damit besonnenere Blutelfen es untersuchen können.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Blutelfe sammelt verdorbene Magie.",
+            ["title"] = "Lethtendris' Netz",
+            ["zone"] = "Düsterbruch",
         },
         [749] = {
             ["chain"] = {
@@ -11462,6 +11772,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die überfallene Karawane",
             ["zone"] = "Mulgore",
         },
+        [7492] = {
+            ["chain"] = {
+                ["next"] = 7489,
+            },
+            ["narrative"] = "Talo Thornhoof, ein Ältester der Tauren in Feralas, bittet die Horde um Hilfe in einer heiklen und ernsten Angelegenheit, verrät aber kaum Einzelheiten. Kriegsrufer Gorlach in Orgrimmar schickt dich zu ihm ins Camp Mojache.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ältester der Tauren braucht Hilfe.",
+            ["title"] = "Camp Mojache",
+            ["zone"] = "Düsterbruch",
+        },
         [750] = {
             ["chain"] = {
                 ["next"] = 780,
@@ -11473,6 +11794,26 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Pelze für Kinder und Zelte.",
             ["title"] = "Die Jagd geht weiter",
             ["zone"] = "Red Cloud Mesa",
+        },
+        [7507] = {
+            ["narrative"] = "In Düsterbruch fällt dir ein Buch in die Hände, wie du noch keines gesehen hast: Nostros Kompendium des Drachentötens. Jemand hat das Siegel des Athenaeums gebrochen, und der Text ist kaum noch lesbar. Ein so bedeutendes Werk gehört zurück in die Bibliothek, zu Hüter des Wissens Lydros.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verschollenes Buch über das Drachentöten.",
+            ["title"] = "Nostros Kompendium",
+            ["zone"] = "Düsterbruch",
+        },
+        [7508] = {
+            ["chain"] = {
+                ["next"] = 7509,
+                ["prev"] = 7507,
+            },
+            ["narrative"] = "Hüter des Wissens Lydros ist froh, das Kompendium zurückzuhaben, und bietet dir eine Aufgabe an, die viel Mühe kosten wird: das Schmieden von Quel'Serrar. Die stumpfe und glanzlose Elfenklinge muss in Onyxias Hort im Feueratem der Drachin erhitzt und in ihrem Blut gehärtet werden. Willst du dich darauf einlassen, dann gib Lydros die Klinge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine stumpfe Klinge mit großer Zukunft.",
+            ["title"] = "Das Schmieden von Quel'Serrar",
+            ["zone"] = "Düsterbruch",
         },
         [751] = {
             ["chain"] = {
@@ -11709,6 +12050,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Kopfgeld auf einen Verräter.",
             ["title"] = "GESUCHT: Vorarbeiter Maltorius",
             ["zone"] = "Sengende Schlucht",
+        },
+        [7703] = {
+            ["narrative"] = "Als neuer König der Gordok hast du in den Augen von Captain Kromcrush eine alte Pflicht geerbt. Eine Geschichte aus alten Zeiten erzählt, wie ein gruseliger Elf, der sich Prinz nannte, einem Gordokkönig die Stulpen der Gordokmacht stahl. Keiner der Könige danach hat sie zurückgeholt, denn das soll nur dem wahren König gelingen. Finde Prinz Tortheldrin und bring Kromcrush die Stulpen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gestohlenes Erbstück der Gordok.",
+            ["title"] = "Die offene Rechnung der Gordok",
+            ["zone"] = "Düsterbruch",
         },
         [7704] = {
             ["narrative"] = "Das Zimmermädchen Kissenquetscher besaß ein riesiges, prunkvolles Kissen, und jetzt gehört es dir. Evonice Sootsmoker wird sicher ganz wild darauf sein. Bring es ihr und sieh, ob sie dir etwas dafür gibt.",
@@ -12158,6 +12507,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein alter Krieger erzählt, warum er zurückkam.",
             ["title"] = "Die neue Horde",
             ["zone"] = "Tal der Prüfungen",
+        },
+        [7877] = {
+            ["chain"] = {
+                ["prev"] = 7461,
+            },
+            ["narrative"] = "Der Wahnsinn ist gebrochen, und die Uralte Shen'dralar hält Wort: Unter der Treppe im Athenaeum steht eine uralte Truhe, der Schatz der Shen'dralar. Geh zurück in die Bibliothek und nimm dir daraus, was du begehrst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Truhe unter der Treppe.",
+            ["title"] = "Der Schatz der Shen'dralar",
+            ["zone"] = "Düsterbruch",
         },
         [788] = {
             ["chain"] = {
@@ -13869,6 +14229,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Samophlang",
             ["zone"] = "Brachland",
         },
+        [8945] = {
+            ["chain"] = {
+                ["next"] = 8946,
+                ["prev"] = 8930,
+            },
+            ["narrative"] = "Am Tor von Stratholme hast du mit dem Geist von Anthion Harmon gesprochen. Er weiß Dinge, die dir helfen können, doch etwas anderes ist dringender: Seine Frau Ysida Harmon ist eine Gefangene der Untoten von Baron Rivendare. Anthion war dagegen, dass sie mit der Argentumdämmerung in den Kampf zog, aber das spielt jetzt keine Rolle mehr. Dring in Stratholme vor und rette Ysida vor dem Baron.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Geist bittet um Rettung für seine Frau.",
+            ["title"] = "Die letzte Bitte eines toten Mannes",
+            ["zone"] = "Stratholme",
+        },
         [8946] = {
             ["chain"] = {
                 ["next"] = 8947,
@@ -13893,6 +14265,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Anthions merkwürdige Anforderung",
             ["zone"] = "Östliche Pestländer",
         },
+        [8948] = {
+            ["chain"] = {
+                ["next"] = 8949,
+                ["prev"] = 8947,
+            },
+            ["narrative"] = "Aus den Materialien hat Anthion Harmon ein Banner in den Farben von Theldrens Familie gefertigt. Damit es den Gladiator unwiderstehlich zum Kampf reizt, fehlt noch ein Zauber. Den kennt Anthions alter Bekannter Falrin Treeshaper, der in der Bibliothek von Düsterbruch zu finden ist. Bring ihm das unfertige Banner der Provokation.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein unfertiges Banner sucht seinen Zauber.",
+            ["title"] = "Anthions alter Freund",
+            ["zone"] = "Düsterbruch",
+        },
+        [8949] = {
+            ["chain"] = {
+                ["next"] = 8950,
+                ["prev"] = 8948,
+            },
+            ["narrative"] = "Falrin Treeshaper staunt, von Anthion zu hören, den er für tot hielt, und er kennt den Zauber tatsächlich. Umsonst hilft er aber niemandem. Er hasst die Oger, ob sie König Gordok oder Omokk folgen, und will Beweise sehen: Bring ihm 25 Ogerkriegsperlen, wie sie die Oger in Düsterbruch und in der Blackrockspitze um den Hals tragen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein alter Groll gegen die Oger.",
+            ["title"] = "Falrins Rachefeldzug",
+            ["zone"] = "Düsterbruch",
+        },
         [895] = {
             ["narrative"] = "Gazlowe hat ein Kopfgeld auf Baron Küstenschipper ausgesetzt, der die Piratenschiffe anführen soll. Wer die Belohnung will, muss eindeutig beweisen, dass der Gesuchte erledigt ist.",
             ["review"] = "checked",
@@ -13900,6 +14296,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Steckbrief am Hafen.",
             ["title"] = "GESUCHT: Baron Küstenschipper",
             ["zone"] = "Brachland",
+        },
+        [8950] = {
+            ["chain"] = {
+                ["prev"] = 8949,
+            },
+            ["narrative"] = "Die Kriegsperlen haben Falrins Groll über den Tod seines Bruders durch die Oger nicht gelindert, doch er hält sein Wort. Für den Zauber auf dem Banner fehlen ihm nur die Zutaten, denn danach fragt kaum jemand. Bring ihm eine Essenz eines spöttischen Geisterwesens aus Düsterbruch, vier Dunkelrunen aus der Scholomance und acht große glänzende Splitter.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Seltene Zutaten für einen gemeinen Zauber.",
+            ["title"] = "Die Verzauberung des Aufhetzers",
+            ["zone"] = "Düsterbruch",
         },
         [896] = {
             ["narrative"] = "Werftmeister Dizzywig hat von einem außergewöhnlichen Smaragd gehört, der in einer Mine der Venture Company gefunden wurde. Er kennt Käufer und will den Gewinn mit dir teilen, wenn du ihm den Stein besorgst.",
@@ -13920,6 +14327,42 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein ruheloser Geist trägt ein Amulettstück.",
             ["title"] = "Das linke Stück von Lord Valthalaks Amulett",
             ["zone"] = "Blackrockspitze",
+        },
+        [8967] = {
+            ["chain"] = {
+                ["next"] = 8970,
+                ["prev"] = 8963,
+            },
+            ["narrative"] = "Bodley, der Geist eines einstigen Söldners im Blackrock, will die linke Hälfte von Lord Valthalaks Amulett zurück. Isalien, eine Priesterin der Nachtelfen aus seiner alten Truppe, nahm sie mit nach Düsterbruch, um ihre Geheimnisse zu ergründen, und geriet dort in einen tödlichen Hinterhalt. Ruf ihren Geist mit dem Räuchergefäß der Beschwörung herbei, besiege ihn und bring Bodley das Amulettstück und das Räuchergefäß.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine tote Priesterin hütet ein Amulettstück.",
+            ["title"] = "Das linke Stück von Lord Valthalaks Amulett",
+            ["zone"] = "Düsterbruch",
+        },
+        [8968] = {
+            ["chain"] = {
+                ["next"] = 8970,
+                ["prev"] = 8964,
+            },
+            ["narrative"] = "Bodley, der Geist eines einstigen Söldners im Blackrock, will die linke Hälfte von Lord Valthalaks Amulett zurück. Jarien und Sothos nahmen sie mit, als seine Truppe zerfiel, und schlossen sich dem Scharlachroten Kreuzzug an. Angeblich scheiterten beide an ihrer Aufnahme in der Scharlachroten Bastion von Stratholme und wurden getötet. Ruf sie dort mit dem Räuchergefäß der Beschwörung herbei, besiege sie und bring Bodley das Amulettstück und das Räuchergefäß.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zwei Abtrünnige und ein Amulettstück.",
+            ["title"] = "Das linke Stück von Lord Valthalaks Amulett",
+            ["zone"] = "Stratholme",
+        },
+        [8969] = {
+            ["chain"] = {
+                ["next"] = 8970,
+                ["prev"] = 8965,
+            },
+            ["narrative"] = "Bodley, der Geist eines einstigen Söldners im Blackrock, will die linke Hälfte von Lord Valthalaks Amulett zurück. Kormok, ein Oger aus seiner alten Truppe, wandte sich der Nekromantie zu und nahm sein Amulettstück mit in die Scholomance. Dort töteten ihn geisterhafte Meuchler vor den Augen seines Meisters Ras Frostraunen. Ruf Kormoks Geist mit dem Räuchergefäß der Beschwörung herbei, besiege ihn und bring Bodley das Amulettstück und das Räuchergefäß.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Nekromant, der keine Ruhe fand.",
+            ["title"] = "Das linke Stück von Lord Valthalaks Amulett",
+            ["zone"] = "Scholomance",
         },
         [897] = {
             ["narrative"] = "Das insektenhafte Wesen, das man den Ernter nennt, gehört nicht zur natürlichen Ordnung im Brachland. Sein Kopf ist ein Beweisstück, das Jorn Skyseer in Camp Taurajo sehen sollte.",
@@ -13956,6 +14399,42 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Krieger, den nur Rache antreibt.",
             ["title"] = "Von Hass zerfressen",
             ["zone"] = "Brachland",
+        },
+        [8990] = {
+            ["chain"] = {
+                ["next"] = 8994,
+                ["prev"] = 8985,
+            },
+            ["narrative"] = "Bodley hat die linke Hälfte von Lord Valthalaks Amulett, und seine Wahrsagerei verrät nun, wer die rechte trug: Isalien, eine Priesterin der Nachtelfen aus seiner alten Söldnertruppe. Sie wollte in Düsterbruch die Geheimnisse ihres Amulettstücks ergründen und geriet dort in einen tödlichen Hinterhalt. Ruf ihren Geist mit dem Räuchergefäß der Beschwörung herbei, besiege ihn, füge die beiden Hälften zusammen und bring Bodley im Blackrock das ganze Amulett samt Räuchergefäß.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die rechte Hälfte liegt bei einer toten Priesterin.",
+            ["title"] = "Das rechte Stück von Lord Valthalaks Amulett",
+            ["zone"] = "Düsterbruch",
+        },
+        [8991] = {
+            ["chain"] = {
+                ["next"] = 8994,
+                ["prev"] = 8987,
+            },
+            ["narrative"] = "Bodley hat die linke Hälfte von Lord Valthalaks Amulett, und seine Wahrsagerei verrät nun, wer die rechte trug: die Geschwister Jarien und Sothos aus seiner alten Söldnertruppe. Sie schlossen sich dem Scharlachroten Kreuzzug an und sollen bei ihrer Aufnahme in der Scharlachroten Bastion von Stratholme gescheitert und getötet worden sein. Ruf die beiden mit dem Räuchergefäß der Beschwörung herbei, besiege sie, füge die Hälften zusammen und bring Bodley im Blackrock das ganze Amulett samt Räuchergefäß.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die rechte Hälfte liegt bei zwei Abtrünnigen.",
+            ["title"] = "Das rechte Stück von Lord Valthalaks Amulett",
+            ["zone"] = "Stratholme",
+        },
+        [8992] = {
+            ["chain"] = {
+                ["next"] = 8994,
+                ["prev"] = 8988,
+            },
+            ["narrative"] = "Bodley hat die linke Hälfte von Lord Valthalaks Amulett, und seine Wahrsagerei verrät nun, wer die rechte trug: Kormok, ein Oger aus seiner alten Söldnertruppe, der sich der Nekromantie zuwandte. Er nahm sein Amulettstück mit in die Scholomance, wo ihn geisterhafte Meuchler töteten. Ruf seinen Geist mit dem Räuchergefäß der Beschwörung herbei, besiege ihn, füge die beiden Hälften zusammen und bring Bodley im Blackrock das ganze Amulett samt Räuchergefäß.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die rechte Hälfte liegt bei einem toten Nekromanten.",
+            ["title"] = "Das rechte Stück von Lord Valthalaks Amulett",
+            ["zone"] = "Scholomance",
         },
         [8995] = {
             ["chain"] = {
