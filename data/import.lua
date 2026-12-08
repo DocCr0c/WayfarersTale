@@ -36,5 +36,29 @@ return {
         { key = "mulgore", zone = 215 }, -- Mulgore, around Bloodhoof Village
         { key = "undercity", zone = 1497 }, -- Undercity, the Forsaken capital
         { key = "thunder-bluff", zone = 1638 }, -- Thunder Bluff, the tauren capital
+        { key = "ragefire-chasm", zone = 2437 }, -- Ragefire Chasm, below Orgrimmar
+        { key = "wailing-caverns", zone = 718 }, -- Wailing Caverns, the Barrens
+        { key = "shadowfang-keep", zone = 209 }, -- Shadowfang Keep, Silverpine Forest
+        { key = "blackfathom-deeps", zone = 719 }, -- Blackfathom Deeps, Ashenvale
+        { key = "razorfen-kraul", zone = 1717 }, -- Razorfen Kraul, the Barrens
+        { key = "gnomeregan", zone = 133 }, -- Gnomeregan, Dun Morogh
+        { key = "scarlet-monastery", zone = 796 }, -- Scarlet Monastery, Tirisfal Glades
+        { key = "razorfen-downs", zone = 722 }, -- Razorfen Downs, the Barrens
+        { key = "uldaman", zone = 1517 }, -- Uldaman, Badlands
+        { key = "zulfarrak", zone = 978 }, -- Zul'Farrak, Tanaris
+        { key = "maraudon", zone = 2100 }, -- Maraudon, Desolace
+        { key = "sunken-temple", zone = 1417 }, -- The Temple of Atal'Hakkar, Swamp of Sorrows
+        { key = "blackrock-depths", zone = 1584 }, -- Blackrock Depths
+        { key = "blackrock-spire", zone = 1583 }, -- Blackrock Spire
+        { key = "dire-maul", zone = 2557 }, -- Dire Maul, Feralas
+        { key = "stratholme", zone = 2017 }, -- Stratholme
+        { key = "scholomance", zone = 2057 }, -- Scholomance
+        { key = "zulgurub", zone = 1977 }, -- Zul'Gurub, Stranglethorn Vale
+        { key = "zulgurub", zone = 19 }, -- Zul'Gurub (outdoor area id)
+        { key = "molten-core", zone = 2717 }, -- Molten Core
+        { key = "onyxias-lair", zone = 2159 }, -- Onyxia's Lair
+        { key = "blackwing-lair", zone = 2677 }, -- Blackwing Lair
+        { key = "ruins-of-ahnqiraj", zone = 3429 }, -- Ruins of Ahn'Qiraj
+        { key = "temple-of-ahnqiraj", zone = 3428 }, -- Temple of Ahn'Qiraj
     },
 }

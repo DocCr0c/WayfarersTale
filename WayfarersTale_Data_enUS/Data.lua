@@ -2949,9 +2949,14 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["zone"] = "the Hinterlands",
         },
         [2936] = {
+            ["chain"] = {
+                ["next"] = 2937,
+                ["prev"] = 2935,
+            },
             ["narrative"] = "According to Master Gadrin, the Witherbark draw their most potent venom from their spider god. Whoever wants that venom must summon the god, and that takes knowing her true name. It is written on the Tablet of Theka, which lies in a tomb in Zul'Farrak, the troll city in Tanaris. Read it, then return to Gadrin in Sen'jin Village.",
             ["review"] = "checked",
             ["spoiler"] = 0,
+            ["title"] = "The Spider God",
             ["zone"] = "the Hinterlands",
         },
         [2937] = {
@@ -3345,9 +3350,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["zone"] = "Stranglethorn Vale",
         },
         [3380] = {
+            ["chain"] = {
+                ["next"] = 3444,
+            },
             ["narrative"] = "Restless spirits roam this world, some corrupted by long isolation and bound to an ancient evil. Witch Doctor Uzer'i speaks of a temple sunk deep beneath the earth, sealed away by powers greater than any you have seen. Marvon Rivetseeker, a goblin scholar who left Ratchet to study troll ruins in Tanaris, may know more.",
             ["review"] = "checked",
             ["spoiler"] = 0,
+            ["title"] = "The Sunken Temple",
             ["zone"] = "Feralas",
         },
         [3382] = {
@@ -4534,15 +4543,20 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["zone"] = "Feralas",
         },
         [4121] = {
+            ["chain"] = {
+                ["prev"] = 4122,
+            },
             ["narrative"] = "Grark Lorkrub is in chains and sneers that no one gets out of a Blackrock fortress without the guards noticing. Lead your prisoner anyway through the Burning Steppes and Blackrock Mountain to the Searing Gorge, where Lexlort's men will take him into custody. Afterward, return the Thorium Shackles to Lexlort.",
             ["review"] = "checked",
             ["spoiler"] = 0,
+            ["title"] = "Precarious Predicament",
             ["zone"] = "the Burning Steppes",
         },
         [4122] = {
             ["narrative"] = "Grark Lorkrub passed details of the Kargath Expeditionary Force's daily operations to the Blackrock orcs. Lexlort wants him brought to justice. Find him in the great Blackrock fortress in the Burning Steppes, bind him with the Thorium Shackles and lead him through Blackrock Mountain to the Searing Gorge, where Lexlort's men are waiting.",
             ["review"] = "checked",
             ["spoiler"] = 0,
+            ["title"] = "Grark Lorkrub",
             ["zone"] = "the Burning Steppes",
         },
         [4145] = {
@@ -4556,9 +4570,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["zone"] = "Un'Goro Crater",
         },
         [4146] = {
+            ["chain"] = {
+                ["prev"] = 4147,
+            },
             ["narrative"] = "Marvon Rivetseeker has been gone a long time, but Liv Rizzlefix has been running experiments of her own, among them a short-range bug zapper. With a few adjustments it should handle the Bloodpetals. She gives you a prototype, but you must collect its fuel yourself: Atal'ai Haze from the Temple of Atal'Hakkar. Larion is waiting for both.",
             ["review"] = "checked",
             ["spoiler"] = 0,
+            ["title"] = "Zapper Fuel",
             ["zone"] = "Un'Goro Crater",
         },
         [4147] = {
@@ -5222,15 +5240,23 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["zone"] = "the Burning Steppes",
         },
         [4734] = {
+            ["chain"] = {
+                ["prev"] = 4810,
+            },
             ["narrative"] = "Tinkee Steamboil has built a new device, the prototype eggscilloscope. It is meant to freeze a dragon egg solid with a blast of cold, since by her reckoning frozen eggs are harmless. Test it on an egg in the rookery high in Blackrock Spire and tell her how it works.",
             ["review"] = "checked",
             ["spoiler"] = 0,
+            ["title"] = "Egg Freezing",
             ["zone"] = "the Burning Steppes",
         },
         [4735] = {
+            ["chain"] = {
+                ["prev"] = 4734,
+            },
             ["narrative"] = "Tinkee Steamboil needs real dragon eggs for her research. Her collectronic module extracts an egg and readies it for transport, but freeze each one first or it might hatch. Bring her eight eggs from the rookery of Blackrock Spire; her patron is eager to receive them.",
             ["review"] = "checked",
             ["spoiler"] = 0,
+            ["title"] = "Egg Collection",
             ["zone"] = "the Burning Steppes",
         },
         [4741] = {
@@ -6661,9 +6687,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["zone"] = "Hillsbrad Foothills",
         },
         [5341] = {
+            ["chain"] = {
+                ["next"] = 5342,
+            },
             ["narrative"] = "Alexi Barov says his family's fortune lies hidden in Scholomance. Apart from him, only his brother Weldon survives, a man he calls a coward, and Weldon is already after the deeds. Recover the deeds to Caer Darrow, Brill, Tarren Mill and Southshore before he does, and a generous reward awaits.",
             ["review"] = "checked",
             ["spoiler"] = 0,
+            ["title"] = "Barov Family Fortune",
             ["zone"] = "the Western Plaguelands",
         },
         [5342] = {

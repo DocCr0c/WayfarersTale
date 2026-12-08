@@ -93,4 +93,12 @@ describe("QuestieDB import", function()
         assert.matches("Gornek schickt dich zu den Ebern%.", pack) -- hand-written name wins
         assert.matches('%["prev"%] = 4641', pack)
     end)
+
+    it("renders sparse ID tables as maps, not lists", function()
+        local text = Import.Render({ quests = { [2] = { area = "x" }, [788] = { area = "y" } }, ids = { 3, 4 } }, "")
+        local rendered = assert(loadstring("return " .. text))()
+        assert.are.equal("x", rendered.quests[2].area)
+        assert.are.equal("y", rendered.quests[788].area)
+        assert.are.same({ 3, 4 }, rendered.ids)
+    end)
 end)
