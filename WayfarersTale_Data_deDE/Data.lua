@@ -12,6 +12,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:10717"] = "Kim'jaels Kompass",
         ["item:10718"] = "Kim'jaels Wizzlegoober",
         ["item:10722"] = "Kim'jaels gefülltes Huhn",
+        ["item:10999"] = "Ironfel",
         ["item:11018"] = "Un'Goro-Erde",
         ["item:11112"] = "Forscherausrüstung",
         ["item:11113"] = "Kiste mit Lebensmitteln",
@@ -138,7 +139,11 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10176"] = "Kaltunk",
         ["npc:10181"] = "Fürstin Sylvanas Windrunner",
         ["npc:10182"] = "Rexxar",
+        ["npc:10220"] = "Halycon",
+        ["npc:10257"] = "Bijou",
+        ["npc:10260"] = "Kibler",
         ["npc:10267"] = "Tinkee Steamboil",
+        ["npc:10296"] = "Vaelan",
         ["npc:10302"] = "Krakle",
         ["npc:10303"] = "Storm Shadowhoof",
         ["npc:10305"] = "Umi Rumplesnicker",
@@ -163,7 +168,10 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:1068"] = "Gorn",
         ["npc:10737"] = "Shy-Rotam",
         ["npc:10739"] = "Mulgris Deepriver",
+        ["npc:10740"] = "Awbee",
+        ["npc:10776"] = "Pip Quickwit",
         ["npc:10781"] = "Königlicher Vorarbeiter Bauhaus",
+        ["npc:10799"] = "Warosh",
         ["npc:10806"] = "Ursius",
         ["npc:10807"] = "Brumeran",
         ["npc:10837"] = "Hochexekutor Derrington",
@@ -335,6 +343,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:16014"] = "Mux Manascrambler",
         ["npc:16016"] = "Anthion Harmon",
         ["npc:16031"] = "Ysida Harmon",
+        ["npc:16032"] = "Falrin Treeshaper",
+        ["npc:16033"] = "Bodley",
+        ["npc:16080"] = "Mor Grayhoof",
         ["npc:16212"] = "Einsatzkommandant Metz",
         ["npc:16226"] = "Wache Didier",
         ["npc:16254"] = "Feldmarschall Chambers",
@@ -673,15 +684,28 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:8588"] = "Umbranse der Geistsprecher",
         ["npc:8659"] = "Jes'rimon",
         ["npc:8737"] = "Linken",
+        ["npc:8888"] = "Franclorn Forgewright",
+        ["npc:8929"] = "Prinzessin Moira Bronzebeard",
+        ["npc:9017"] = "Lord Incendius",
+        ["npc:9019"] = "Imperator Dagran Thaurissan",
+        ["npc:9020"] = "Kommandant Gor'shak",
+        ["npc:9033"] = "General Zornesschmied",
         ["npc:9076"] = "Ghede",
+        ["npc:9077"] = "Kriegsherr Goretooth",
+        ["npc:9078"] = "Schattenmagierin Vivian Lagrave",
         ["npc:9079"] = "Hierophantin Theodora Mulvadania",
+        ["npc:9080"] = "Lexlort",
+        ["npc:9081"] = "Galamav der Schütze",
         ["npc:9082"] = "Thal'trak Proudtusk",
+        ["npc:9084"] = "Thunderheart",
         ["npc:9087"] = "Bashana Runetotem",
         ["npc:9116"] = "Eridan Bluewind",
         ["npc:9117"] = "J.D. Collie",
         ["npc:9118"] = "Larion",
         ["npc:9119"] = "Muigin",
         ["npc:9136"] = "Sha'ni Proudtusk",
+        ["npc:9196"] = "Hochlord Omokk",
+        ["npc:9237"] = "Kriegsmeister Voone",
         ["npc:9270"] = "Williden Marshal",
         ["npc:9271"] = "Hol'anyee Marshal",
         ["npc:9272"] = "Spark Nilminer",
@@ -691,13 +715,18 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:9317"] = "Rilli Greasygob",
         ["npc:9376"] = "Sturmflamme",
         ["npc:9459"] = "Cyrus Therepentous",
+        ["npc:9500"] = "Herrin Nagmara",
         ["npc:9518"] = "Rakaiah",
         ["npc:9529"] = "Maybess Riverbreeze",
         ["npc:9536"] = "Maxwort Uberglint",
+        ["npc:9544"] = "Yuka Screwspigot",
+        ["npc:9563"] = "Struppiger John",
+        ["npc:9568"] = "Oberanführer Wyrmthalak",
         ["npc:9618"] = "Karna Remtravel",
         ["npc:9619"] = "Torwa Pathfinder",
         ["npc:9620"] = "Dreka'Sur",
         ["npc:9623"] = "A-Me 01",
+        ["npc:9706"] = "Yorba Screwspigot",
         ["npc:9796"] = "Galgar",
         ["npc:9860"] = "Salia",
         ["npc:9861"] = "Moora",
@@ -728,6 +757,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:15"] = "Marschen von Dustwallow",
         ["zone:1517"] = "Uldaman",
         ["zone:154"] = "Deathknell",
+        ["zone:1583"] = "Blackrockspitze",
+        ["zone:1584"] = "Blackrocktiefen",
         ["zone:16"] = "Azshara",
         ["zone:1637"] = "Orgrimmar",
         ["zone:1638"] = "Thunder Bluff",
@@ -736,10 +767,12 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:209"] = "Burg Schattenfang",
         ["zone:2100"] = "Maraudon",
         ["zone:215"] = "Mulgore",
+        ["zone:2159"] = "Onyxias Hort",
         ["zone:220"] = "Red Cloud Mesa",
         ["zone:221"] = "Camp Narache",
         ["zone:2437"] = "Ragefireabgrund",
         ["zone:267"] = "Vorgebirge von Hillsbrad",
+        ["zone:2677"] = "Pechschwingenhort",
         ["zone:28"] = "Westliche Pestländer",
         ["zone:3"] = "Ödland",
         ["zone:33"] = "Schlingendorntal",
@@ -5025,6 +5058,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Nachtweber",
             ["zone"] = "Deathknell",
         },
+        [3801] = {
+            ["chain"] = {
+                ["next"] = 3802,
+            },
+            ["narrative"] = "Im Blackrock begegnet dir der Geist von Franclorn Forgewright. Einst schuf er die großen Steinbauten der Dunkeleisenzwerge, doch nun liegt ein Fluch auf seiner Stadt. Er braucht Hilfe und bietet dir als Lohn einen Schlüssel zu ihren Tiefen. Hör dir an, was er dafür von dir verlangt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein alter Baumeister bittet um Hilfe.",
+            ["title"] = "Dunkeleisenerbe",
+            ["zone"] = "Blackrocktiefen",
+        },
+        [3802] = {
+            ["chain"] = {
+                ["prev"] = 3801,
+            },
+            ["narrative"] = "Der große Hammer Ironfel gehört Franclorn Forgewright, doch Fineous Darkvire hat ihn an sich gebracht und versteckt sich jenseits des Rings des Gesetzes in den Blackrocktiefen. Töte ihn und leg den Hammer auf die Statue, die man Franclorn im Schrein von Thaurissan errichtet hat. Dann öffnet sich ein Fach mit dem Schlüssel, und wer den Hammer je wieder fortnehmen will, zerbricht Statue und Waffe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gestohlener Hammer soll heimkehren.",
+            ["title"] = "Dunkeleisenerbe",
+            ["zone"] = "Blackrocktiefen",
+        },
         [381] = {
             ["chain"] = {
                 ["next"] = 382,
@@ -5158,6 +5213,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Neue Rekruten brauchen Ausrüstung.",
             ["title"] = "Beutesuche in Deathknell",
             ["zone"] = "Deathknell",
+        },
+        [3907] = {
+            ["chain"] = {
+                ["prev"] = 3906,
+            },
+            ["narrative"] = "Der Feuergeist im Steinbruch im Blackrock ist vernichtet, doch die Störung der Elemente reicht tiefer in den Berg. Die Elemente rufen Thunderheart in Kargath einen Namen zu: Lord Incendius. Doch Incendius ist nur der Gesandte einer anderen Macht. Spür ihn in den Blackrocktiefen auf, töte ihn und bring Thunderheart alles, was verrät, wo sein Herr sich verbirgt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Spur des Feuers führt tiefer in den Berg.",
+            ["title"] = "Disharmonie des Feuers",
+            ["zone"] = "Blackrocktiefen",
         },
         [3908] = {
             ["chain"] = {
@@ -5320,6 +5386,77 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "GESUCHT: Madenauge",
             ["zone"] = "Tirisfal",
         },
+        [3981] = {
+            ["chain"] = {
+                ["next"] = 3982,
+                ["prev"] = 3906,
+            },
+            ["narrative"] = "In Kargath hat ein Pfeil Gargal mitten auf den Kopf getroffen, und an seinem Schaft hing eine zusammengerollte Nachricht: die grobe Zeichnung eines Orcs hinter Gittern, unterschrieben von Kommandant Gor'shak. Es könnte eine Falle sein, das weiß auch Galamav der Schütze, doch gerade deshalb schickt er dich: Er muss wissen, ob der Kommandant noch lebt. Such in den Blackrocktiefen nach einem Gefängnis, in dem er festgehalten werden könnte.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Nachricht kommt mit einem Pfeil.",
+            ["title"] = "Kommandant Gor'shak",
+            ["zone"] = "Blackrocktiefen",
+        },
+        [3982] = {
+            ["chain"] = {
+                ["next"] = 4001,
+                ["prev"] = 3981,
+            },
+            ["narrative"] = "Du hast Kommandant Gor'shak gefunden, und er hat sich absichtlich fangen lassen, um den Feind auszuspähen. Was er herausgefunden hat, ist brisant: Die Prinzessin von Ironforge befindet sich hier in der Stadt der Dunkeleisenzwerge. Doch bevor er mehr erzählen kann, stürmen Wachen heran. Verteidige den Kommandanten.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Der Kommandant hat Neuigkeiten, doch die Wachen kommen.",
+            ["title"] = "Was ist los?",
+            ["zone"] = "Blackrocktiefen",
+        },
+        [4001] = {
+            ["chain"] = {
+                ["next"] = 4002,
+                ["prev"] = 3982,
+            },
+            ["narrative"] = "Die Wachen sind besiegt, und Kommandant Gor'shak schickt dich zur Zelle gegenüber: Dort sitzt der Zwerg Kharan Mighthammer, und Gor'shak hat ihn bereits überzeugt, dass ihr ihm nichts Böses wollt. Erfahre von ihm alles über die Entführung von Prinzessin Moira Bronzebeard und über ihre Entführer. Bring diese Nachrichten zu Thrall nach Orgrimmar. Der Kriegshäuptling will die Prinzessin wohlbehalten nach Ironforge zurückbringen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gefangener Zwerg weiß mehr.",
+            ["title"] = "Was ist los?",
+            ["zone"] = "Blackrocktiefen",
+        },
+        [4002] = {
+            ["chain"] = {
+                ["next"] = 4003,
+                ["prev"] = 4001,
+            },
+            ["narrative"] = "Thrall hat deinen Bericht gehört und sieht darin eine Gelegenheit: Hilft die Horde den Zwergen, könnte das die Beziehungen zwischen den Völkern für Generationen verändern. Einen Plan hat er bereits, und ein Scheitern kommt nicht infrage. Sag ihm, ob du bereit bist, die Mission zu übernehmen. Ein Zurück gibt es danach nicht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Thrall hat einen Plan.",
+            ["title"] = "Das östliche Königreich",
+            ["zone"] = "Blackrocktiefen",
+        },
+        [4003] = {
+            ["chain"] = {
+                ["next"] = 4004,
+                ["prev"] = 4002,
+            },
+            ["narrative"] = "Thrall glaubt, dass Imperator Dagran Thaurissan die Prinzessin mit einem Zauber gefügig gemacht hat, und nur der Tod des Imperators kann ihn brechen. Dring in den Blackrocktiefen bis zu ihm vor und töte ihn. Thrall warnt dich: Die Prinzessin wird sich im Kampf gegen dich stellen, doch ihr darf kein Leid geschehen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Prinzessin soll befreit werden.",
+            ["title"] = "Die königliche Rettung",
+            ["zone"] = "Blackrocktiefen",
+        },
+        [4004] = {
+            ["chain"] = {
+                ["prev"] = 4003,
+            },
+            ["narrative"] = "Der Imperator ist tot, doch Prinzessin Moira Bronzebeard dankt dir nicht. Sie wirft dir vor, ihren Gemahl ermordet zu haben. Ihr ungeborenes Kind werde ohne Vater aufwachsen, einst über Ironforge herrschen, und die Horde werde dafür gejagt. Wirkt der Zauber noch nach? Sie schickt dich fort. Kehr zu Thrall zurück und berichte ihm, was geschehen ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 2,
+            ["teaser"] = "Zurück zum Kriegshäuptling.",
+            ["title"] = "Ist die Prinzessin gerettet?",
+            ["zone"] = "Blackrocktiefen",
+        },
         [4005] = {
             ["chain"] = {
                 ["next"] = 3961,
@@ -5365,6 +5502,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Fremder hält dich für unwürdig.",
             ["title"] = "Eine Kostprobe der Flamme",
             ["zone"] = "Brennende Steppe",
+        },
+        [4024] = {
+            ["chain"] = {
+                ["prev"] = 4022,
+            },
+            ["narrative"] = "Die Haut hat Cyrus Therepentous überzeugt. Nun verrät er, was er wirklich will: Er sehnt sich nach der Glut des Blackrock und verlangt einen Teil des inneren Feuers von Bael'Gar. Töte den Riesen irgendwo in den Blackrocktiefen und benutze die veränderte Haut des schwarzen Drachenschwarms an seinen Überresten, um die feurige Essenz einzufangen. Bring sie Cyrus.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Cyrus will eine Kostprobe vom Feuer.",
+            ["title"] = "Eine Kostprobe der Flamme",
+            ["zone"] = "Blackrocktiefen",
         },
         [404] = {
             ["narrative"] = "Die Geißel ist bis in die Gegend westlich von Brill vorgedrungen, rund um die alte Brücke. Todeswache Dillinger schickt dich hin: Zerschlag die verrottenden Toten und geschändeten Leichen dort und bring sieben eitrige Klauen als Beweis deiner Arbeit nach Brill.",
@@ -5417,6 +5565,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Aufstieg der Maschinen",
             ["zone"] = "Ödland",
         },
+        [4063] = {
+            ["chain"] = {
+                ["prev"] = 4062,
+            },
+            ["narrative"] = "Ein Blick auf die Probe genügt Lotwil Veriatus: Golemlord Argelmach, sein alter Feind, hat also überlebt und verdreht weiter seine Forschung. Lotwil will dem ein Ende setzen. Töte Argelmach in den Blackrocktiefen und bring Lotwil seinen Kopf, dazu zehn intakte Elementarkerne von den Wuthäschergolems und Kriegshetzerkonstrukten, die ihn beschützen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein alter Feind baut wieder Maschinen.",
+            ["title"] = "Aufstieg der Maschinen",
+            ["zone"] = "Blackrocktiefen",
+        },
         [407] = {
             ["chain"] = {
                 ["prev"] = 365,
@@ -5438,6 +5597,25 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "In der Familiengruft regen sich die Toten.",
             ["title"] = "Die Familiengruft",
             ["zone"] = "Tirisfal",
+        },
+        [4081] = {
+            ["narrative"] = "Ein Aushang in Kargath verkündet es: Die Truppen von General Zornesschmied haben eine Division des Expeditionskorps abgeschlachtet. Kriegsherr Goretooth setzt einen Lohn für alle aus, die ihre vorderste Linie in den Blackrocktiefen zerschlagen. Töte 15 Gardisten, 10 Aufseher und 5 Fußsoldaten der Zorneshämmer, und unterschätze ihre Grausamkeit nicht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Kargath sinnt auf Rache.",
+            ["title"] = "SOFORT TÖTEN: Dunkeleisenzwerge",
+            ["zone"] = "Blackrocktiefen",
+        },
+        [4082] = {
+            ["chain"] = {
+                ["prev"] = 4081,
+            },
+            ["narrative"] = "Späher haben die hochrangigen Dunkeleisenzwerge aufgespürt, die tief in den Blackrocktiefen Truppen gegen Kargath ausbilden. Kriegsherr Goretooth will die Fachleute treffen, die das feindliche Heer am Laufen halten. Töte je zehn Sanitäter, Soldaten und Offiziere der Zorneshämmer und hol dir in Kargath deinen Lohn.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Nun sind die Offiziere dran.",
+            ["title"] = "SOFORT TÖTEN: Hochrangige Führungskräfte der Dunkeleisenzwerge",
+            ["zone"] = "Blackrocktiefen",
         },
         [4084] = {
             ["chain"] = {
@@ -5509,6 +5687,58 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Grark Lorkrub",
             ["zone"] = "Brennende Steppe",
         },
+        [4123] = {
+            ["narrative"] = "Seit Jahren versucht Maxwort Uberglint in der brennenden Steppe, den Dunkeleisenzwergen einen ganz bestimmten Edelstein abzukaufen, doch sie geben ihn nicht her. Nun ist seine Geduld am Ende, und er greift zu härteren Mitteln: Brich in den Blackrocktiefen in den gut bewachten Tresor ein und bring ihm das Herz des Berges.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Juwel, das man nicht kaufen kann.",
+            ["title"] = "Das Herz des Berges",
+            ["zone"] = "Blackrocktiefen",
+        },
+        [4132] = {
+            ["chain"] = {
+                ["prev"] = 4121,
+            },
+            ["narrative"] = "Der Verräter Grark Lorkrub ist in Gewahrsam, nun ist der General an der Reihe, der die Angriffe auf das Expeditionskorps befohlen hat. Kriegsherr Goretooth schickt dich in die Blackrocktiefen gegen General Zornesschmied. Es wird der schwerste Auftrag dieses Feldzugs, doch der Lohn für die Rache an den abgeschlachteten Truppen ist hoch.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zeit für den General.",
+            ["title"] = "Operation: Tod dem Zornesschmied",
+            ["zone"] = "Blackrocktiefen",
+        },
+        [4133] = {
+            ["chain"] = {
+                ["next"] = 4134,
+            },
+            ["narrative"] = "Apothekerin Zinge schickt dich nach Kargath im Ödland. Dort geht Schattenmagierin Vivian Lagrave Gerüchten über ein Gebräu der Dunkeleisenzwerge nach und braucht Unterstützung. Such die Schattenmagierin auf und frag sie, was es mit dem Getränk auf sich hat und welche Dienste sie von dir erwartet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gerücht über ein seltsames Gebräu.",
+            ["title"] = "Vivian Lagrave",
+            ["zone"] = "Blackrocktiefen",
+        },
+        [4134] = {
+            ["chain"] = {
+                ["prev"] = 4133,
+            },
+            ["narrative"] = "Schattenmagierin Vivian Lagrave will ein Bier untersuchen, das Kraft und Mut verleihen soll. Vielleicht nützt es den Zielen der Verlassenen. Angeblich hat der Dunkeleisenzwerg Hurley Pestatem das Rezept gestohlen. Such ihn in den Blackrocktiefen und hol ihr das verlorene Donnerbräurezept. Zeigt sich Hurley nicht, lock ihn hervor, indem du sein kostbares Bier bedrohst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bier, das Mut macht?",
+            ["title"] = "Verlorenes Donnerbräurezept",
+            ["zone"] = "Blackrocktiefen",
+        },
+        [4136] = {
+            ["chain"] = {
+                ["prev"] = 4324,
+            },
+            ["narrative"] = "Yuka Screwspigot hat ihren Bruder Ribbly bis in die Blackrocktiefen verfolgt. Seine Schulden und gescheiterten Pläne haben ihm ein Kopfgeld eingebracht, und die Familie will es kassieren. Such Ribbly und bring ihn lebend zu Yuka in die brennende Steppe. Will er nicht mitkommen, genügt auch sein Kopf für die Belohnung.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Familie ist Familie, auch beim Kopfgeld.",
+            ["title"] = "Ribbly Screwspigot",
+            ["zone"] = "Blackrocktiefen",
+        },
         [4145] = {
             ["chain"] = {
                 ["next"] = 4147,
@@ -5553,6 +5783,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Probe, um den Schrumpfer einzustellen.",
             ["title"] = "Blutblütenschrumpfer",
             ["zone"] = "Un'Goro Krater",
+        },
+        [4201] = {
+            ["narrative"] = "Herrin Nagmara schwärmt für den Gefreiten Rocknot, doch der beachtet sie nicht. Ein Liebestrank soll das ändern. Die Zutaten findet man allerdings nur weit von hier: Bring ihr vier Gromsblut-Kräuter, zehn Riesensilbervenen und ihre gefüllte Phiole, dann kann sie den Trank brauen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Liebe geht durch den Trank.",
+            ["title"] = "Der Liebestrank",
+            ["zone"] = "Blackrocktiefen",
         },
         [421] = {
             ["chain"] = {
@@ -5827,6 +6065,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Moment zum Rechnen.",
             ["title"] = "Die Sache verstehen",
             ["zone"] = "Un'Goro Krater",
+        },
+        [4324] = {
+            ["chain"] = {
+                ["next"] = 4136,
+            },
+            ["narrative"] = "Endlich ist Ribbly etwas wert, der kleine Bruder von Yorba Screwspigot: Auf ihn ist ein Kopfgeld ausgesetzt. Seine Schwester Yuka Screwspigot sucht Ribbly seit Wochen und ist ihm bis in die brennende Steppe gefolgt, doch sie braucht angeheuerte Hilfe. Such sie in ihrem Versteck am Flammenkamm auf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein kleiner Bruder ist endlich etwas wert.",
+            ["title"] = "Yuka Screwspigot",
+            ["zone"] = "Blackrocktiefen",
         },
         [435] = {
             ["chain"] = {
@@ -6287,6 +6536,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Wilde Wächter",
             ["zone"] = "Teufelswald",
         },
+        [4724] = {
+            ["narrative"] = "Die vielen Worgs der Blutäxte stammen nicht von Dämonen ab, sondern von Halycon und ihrem Gefährten. Galamav der Schütze will die Zucht an der Wurzel treffen. Töte die riesige Rudelführerin in der Blackrockspitze und nimm dich vor ihrem Gefährten in Acht, über den kaum jemand etwas weiß.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Woher kommen all die Worgs?",
+            ["title"] = "Die Herrin der Meute",
+            ["zone"] = "Blackrockspitze",
+        },
         [4726] = {
             ["chain"] = {
                 ["next"] = 4808,
@@ -6297,6 +6554,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine neue Erfindung braucht einen Testlauf.",
             ["title"] = "Brutlingessenz",
             ["zone"] = "Brennende Steppe",
+        },
+        [4729] = {
+            ["narrative"] = "Kibler handelt mit exotischen Tieren, die er für reiche Kundschaft abrichtet. Nun wünscht er sich einen Worgwelpen der Blutäxte aus der Blackrockspitze. Fang eines der wilden Biester mit seinem Käfig ein und bring es lebend zurück. Zum Dank zähmt Kibler auch einen Welpen für dich.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Haustier mit scharfen Zähnen.",
+            ["title"] = "Kiblers Exotische Tiere",
+            ["zone"] = "Blackrockspitze",
         },
         [4734] = {
             ["chain"] = {
@@ -6332,6 +6597,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Wilde Wächter",
             ["zone"] = "Teufelswald",
         },
+        [4742] = {
+            ["chain"] = {
+                ["next"] = 4743,
+            },
+            ["narrative"] = "Vaelan erklärt dir, was das unverzierte Siegel des Aufstiegs braucht: In seine drei leeren Fassungen gehört je ein Edelstein der Befehlsgewalt. Die Steine tragen die Generäle der Blackrockspitze: Kriegsmeister Voone der Gluthauer, Hochlord Omokk der Felsspitzoger und Oberanführer Wyrmthalak der Blutäxte. Doch nur selten hat ein General seinen Stein bei sich, also bleib beharrlich. Bring alle drei mit dem Siegel zu Vaelan.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Drei Steine für ein Siegel.",
+            ["title"] = "Siegel des Aufstiegs",
+            ["zone"] = "Blackrockspitze",
+        },
+        [4743] = {
+            ["chain"] = {
+                ["prev"] = 4742,
+            },
+            ["narrative"] = "Die Edelsteine sitzen in ihren Fassungen, doch das Siegel muss noch in den Flammen des schwarzen Drachenschwarms geschmiedet werden. Oberanführer Wyrmthalak lässt sich dazu nicht zwingen, darum hat Vaelan ein anderes Ziel: Aschenschwinge, einen alten Drachen im Drachensumpf der Marschen von Dustwallow. Brich im Kampf seinen Willen, leg das Siegel vor ihn und unterwirf seinen Geist mit der Kugel der drachischen Energie. Dann zwing seine Flammen auf das Siegel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Siegel braucht Drachenfeuer.",
+            ["title"] = "Siegel des Aufstiegs",
+            ["zone"] = "Blackrockspitze",
+        },
         [4767] = {
             ["narrative"] = "Die Windreitermeister brauchen mehr Flügeldrachen, als sich abrichten lassen. Elu will deshalb Eier aus dem Steilhang holen lassen. Sei vorsichtig: Die ausgewachsenen Flügeldrachen verteidigen ihre Nester erbittert.",
             ["review"] = "checked",
@@ -6339,6 +6626,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eier für die Windreiter.",
             ["title"] = "Windreiter",
             ["zone"] = "Tausend Nadeln",
+        },
+        [4768] = {
+            ["chain"] = {
+                ["prev"] = 4769,
+            },
+            ["narrative"] = "Der Text, den Schattenmagierin Vivian Lagrave sucht, stammt von Urheld Darkstone, einem längst verstorbenen Alchemisten der Zwerge. Seine Zeitgenossen hielten ihn für verrückt, also teilte er seine Forschung mit niemandem und ritzte sie stattdessen in Tafeln. Eine davon soll in der Blackrockspitze liegen, in einer Kammer, die einst „Halle des Glücks“ hieß. Bring ihr die Darkstone-Schrifttafel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Formeln eines verkannten Alchemisten.",
+            ["title"] = "Die Darkstone-Schrifttafel",
+            ["zone"] = "Blackrockspitze",
+        },
+        [4769] = {
+            ["chain"] = {
+                ["next"] = 4768,
+            },
+            ["narrative"] = "Apothekerin Zinge hat von Schattenmagierin Vivian Lagrave gehört: In der Blackrockspitze soll ein uralter Text liegen, der der Forschung der Apotheker nützen könnte. Die Schattenmagierin braucht jemanden, der ihn holt und prüft, ob er etwas taugt. Sprich mit ihr in Kargath, bevor du dich auf die gefährliche Suche machst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein alter Text für die Apotheker.",
+            ["title"] = "Vivian Lagrave und die Darkstone-Schrifttafel",
+            ["zone"] = "Blackrockspitze",
         },
         [477] = {
             ["chain"] = {
@@ -6382,6 +6691,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Ei, das einen Gott halten kann.",
             ["title"] = "Das uralte Ei",
             ["zone"] = "Hinterland",
+        },
+        [4788] = {
+            ["chain"] = {
+                ["prev"] = 5065,
+            },
+            ["narrative"] = "Während Ausgrabungsleiter Ironboot die bisherigen Schrifttafeln entziffert, fehlen ihm noch die letzten beiden der Prophezeiung von Mosh'aru. Die fünfte und die sechste Tafel haben die Trolle der Blackrockspitze, und dorthin führt ein besonders gefährlicher Weg. Hol beide Tafeln und bring sie ihm nach Tanaris.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die letzten Teile der Prophezeiung.",
+            ["title"] = "Die letzten Schrifttafeln",
+            ["zone"] = "Blackrockspitze",
         },
         [479] = {
             ["chain"] = {
@@ -6507,6 +6827,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Sucht OOX-09/HL!",
             ["zone"] = "Hinterland",
         },
+        [4862] = {
+            ["narrative"] = "Kibler hat Kunden, die sich für exotische Spinnen begeistern. Eigentlich sollte Bijou ihm die Eier beschaffen, doch sie ist aus der Spitze nicht zurückgekehrt. Sammle fünfzehn Spitzenspinneneier in der Blackrockspitze, am besten dort, wo Spinnen sind. Kibler zahlt gut und legt ein gezähmtes Tier obendrauf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Kibler will Spinneneier.",
+            ["title"] = "Be-Öh-Es-Eh",
+            ["zone"] = "Blackrockspitze",
+        },
         [4865] = {
             ["chain"] = {
                 ["next"] = 5062,
@@ -6518,6 +6846,22 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine beunruhigende Beobachtung.",
             ["title"] = "Wilde Schlange",
             ["zone"] = "Tausend Nadeln",
+        },
+        [4866] = {
+            ["narrative"] = "Struppiger John will ein Spinnengift, das er für ungewöhnlich stark hält: das von Mutter Glimmernetz im Herzen der Blackrockspitze. Eine Giftdrüse reicht ihm nicht, er will das Gift frisch in deinem Blut. Lass dich von der Spinne vergiften, wahrscheinlich musst du sie dabei auch töten, und kehr dann zu ihm zurück, damit er dich melken kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein seltsamer Wunsch nach Gift.",
+            ["title"] = "Muttermilch",
+            ["zone"] = "Blackrockspitze",
+        },
+        [4867] = {
+            ["narrative"] = "Warosh bringt kaum ein Wort heraus. Ein Fluch von Urok scheint seinen Geist zu quälen, und ohne sein Mojo kommt er nicht wieder zu Kräften. Er drückt dir eine Notiz in die Hand. Lies Waroshs Rolle, folge ihren Anweisungen und bring ihm sein Mojo zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Warosh fehlen die Worte.",
+            ["title"] = "Urok Schreckensbote",
+            ["zone"] = "Blackrockspitze",
         },
         [4881] = {
             ["chain"] = {
@@ -6552,6 +6896,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Geheimnisse bewahren",
             ["zone"] = "Winterspring",
         },
+        [4903] = {
+            ["chain"] = {
+                ["next"] = 4941,
+            },
+            ["narrative"] = "Kriegsherr Goretooth hat neue Befehle, und diesmal geht es gegen die Anführer des Feindes. In der Blackrockspitze sollst du drei von ihnen töten: Hochlord Omokk, den grausamen Troll Kriegsmeister Voone und Oberanführer Wyrmthalak, den Zuchtmeister der unteren Stadt. Bring außerdem alle wichtigen Dokumente mit, die du findest. Erfolg bringt Ehre, Versagen das Vergessen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Drei Anführer, ein Befehl.",
+            ["title"] = "Befehl des Kriegsherrn",
+            ["zone"] = "Blackrockspitze",
+        },
         [4904] = {
             ["narrative"] = "Arnak Grimmtotem wollte Lakota Windsong heiraten. Als sie ablehnte, entführte er sie und tötete ihren Bruder, der ihn aufhalten wollte. Nun sitzt sie auf dem Düsterwolkengipfel fest und will zurück zu Thalia Amberhide am Freiwindposten, die sich bestimmt große Sorgen macht.",
             ["review"] = "checked",
@@ -6559,6 +6914,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Gefangene will nach Hause.",
             ["title"] = "Endlich frei",
             ["zone"] = "Tausend Nadeln",
+        },
+        [4907] = {
+            ["chain"] = {
+                ["next"] = 4734,
+                ["prev"] = 4810,
+            },
+            ["narrative"] = "Felnok Steelspring hat eine Nachricht für dich: Tinkee Steamboil erinnert sich gut an dich und braucht wieder deine Hilfe, vermutlich für ihre Drachenstudien. Besuch sie am Flammenkamm in der brennenden Steppe und finde heraus, was sie diesmal vorhat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Tinkee erinnert sich an dich.",
+            ["title"] = "Tinkee Steamboil",
+            ["zone"] = "Blackrockspitze",
         },
         [491] = {
             ["chain"] = {
@@ -6658,6 +7025,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Tempus fugit",
             ["zone"] = "Westliche Pestländer",
         },
+        [4974] = {
+            ["chain"] = {
+                ["prev"] = 4941,
+            },
+            ["narrative"] = "Thrall ist überzeugt, dass Rend Blackhand seine großspurigen Ansprüche nur dank des Schutzes des schwarzen Drachenschwarms erheben kann. Nun will Thrall dem selbsternannten Kriegshäuptling der Blackrock ein Ende machen. Kämpf dich durch die Blackrockspitze, töte Rend und bring seinen Kopf nach Orgrimmar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Thrall ruft dich zu den Waffen.",
+            ["title"] = "Für die Horde!",
+            ["zone"] = "Blackrockspitze",
+        },
         [498] = {
             ["chain"] = {
                 ["next"] = 533,
@@ -6668,6 +7046,40 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Zwei gefangene Krieger in Burg Durnholde.",
             ["title"] = "Die Rettung",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [4981] = {
+            ["chain"] = {
+                ["next"] = 4982,
+            },
+            ["narrative"] = "Lexlort ist wütend: Die Agentin Bijou wurde zuletzt gesehen, als sie die Blackrockspitze betrat, und sie soll mit Geldern der Horde nebenher für Kibler gearbeitet haben, einen zwielichtigen Händler exotischer Tiere. Lexlort will sie lebend zurück. Finde heraus, was aus ihr geworden ist, und lass dich von ihren Ausreden nicht einwickeln.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Agentin ist verschwunden.",
+            ["title"] = "Agentin Bijou",
+            ["zone"] = "Blackrockspitze",
+        },
+        [4982] = {
+            ["chain"] = {
+                ["next"] = 4983,
+                ["prev"] = 4981,
+            },
+            ["narrative"] = "Bijou lebt. Sie hat einen Alarm ausgelöst und musste fliehen, ihre Ausrüstung und ihre Aufklärungsunterlagen hat sie dabei auf der untersten Ebene der Stadt versteckt. Wegen der verstärkten Patrouillen kommt sie nicht mehr heran. Hol ihr ihre Habseligkeiten, dann kehrt sie friedlich zurück. Sagt sie jedenfalls.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Bijou hat etwas versteckt.",
+            ["title"] = "Bijous Habseligkeiten",
+            ["zone"] = "Blackrockspitze",
+        },
+        [4983] = {
+            ["chain"] = {
+                ["prev"] = 4982,
+            },
+            ["narrative"] = "Nun, da sie ihre Sachen wiederhat, überreicht dir Bijou ihren Aufklärungsbericht. Mitkommen will sie aber nicht, sie habe hier noch zu tun. Bring den Bericht zu Großmeister Lexlort nach Kargath. Er soll ihren Ruf wiederherstellen und der Horde einen Vorteil verschaffen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bericht für Kargath.",
+            ["title"] = "Bijous Aufklärungsbericht",
+            ["zone"] = "Blackrockspitze",
         },
         [4984] = {
             ["chain"] = {
@@ -6832,6 +7244,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Segen des Schutzes.",
             ["title"] = "Klingenhaut",
             ["zone"] = "Brachland",
+        },
+        [5047] = {
+            ["narrative"] = "Pip Quickwit hat seinen Urlaub im Inneren der Bestie überlebt und ist bester Laune. Richte Malyfous Darkhammer in Everlook aus, dass es ihm gut geht und der Anzug perfekt funktioniert hat. Dazu gibt er dir ein glühendes Stück Fleisch aus den Eingeweiden der Bestie mit: Malyfous soll beurteilen, was sich aus Teilen eines solchen Ungeheuers fertigen lässt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein unerwarteter Überlebender.",
+            ["title"] = "Pip Quickwit, zu Euren Diensten!",
+            ["zone"] = "Blackrockspitze",
         },
         [5049] = {
             ["chain"] = {
@@ -7238,6 +7658,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Lorax' Geschichte",
             ["zone"] = "Winterspring",
         },
+        [5127] = {
+            ["chain"] = {
+                ["prev"] = 5126,
+            },
+            ["narrative"] = "Lorax macht Geschäfte, aber nur zu seinen Bedingungen. Goraluk Hammerbruch hat ihm seine Seele verkauft, und nun will der Satyr sie eintreiben. Töte den Schmied in der Blackrockspitze und benutze die blutbefleckte Pike an seiner Leiche, bis sie seine Seele aufgesogen hat. Finde außerdem die ungeschmiedete runenbedeckte Brustplatte, die er gestohlen hat. Bring beides Lorax nach Winterspring, dann lehrt er dich, was Goraluk lernen sollte.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Satyr will eine Seele eintreiben.",
+            ["title"] = "Die Dämonenschmiede",
+            ["zone"] = "Blackrockspitze",
+        },
         [5128] = {
             ["chain"] = {
                 ["prev"] = 5123,
@@ -7407,6 +7838,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "In einer Höhle sammeln sich Untote.",
             ["title"] = "Beren's Peril",
             ["zone"] = "Silberwald",
+        },
+        [5160] = {
+            ["chain"] = {
+                ["next"] = 5161,
+            },
+            ["narrative"] = "Awbee will, dass Haleh, die oberste Beschützerin des blauen Drachenschwarms, sieht, was Awbee an diesem unseligen Ort gesehen und gespürt hat. Eine Schuppe macht es möglich: In ihr kann Haleh die Erinnerungen lesen. Reise nach Winterspring, such Haleh in den eisigen Höhlen und gib ihr Awbees Schuppe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Schuppe voller Erinnerungen.",
+            ["title"] = "Die oberste Beschützerin",
+            ["zone"] = "Blackrockspitze",
         },
         [5161] = {
             ["chain"] = {
@@ -10114,6 +10556,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Nachricht von Rexxar",
             ["zone"] = "Desolace",
         },
+        [6569] = {
+            ["chain"] = {
+                ["next"] = 6570,
+                ["prev"] = 6568,
+            },
+            ["narrative"] = "Myranda die Vettel hat die Nachricht von Rexxar gelesen. Sie kann dich wie ein Wesen des schwarzen Drachenschwarms erscheinen lassen, doch für diese Täuschung braucht sie schwer zu beschaffende Zutaten. Bring ihr zwanzig schwarze Drachenbrutaugen aus der Blackrockspitze.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Illusion braucht Augen.",
+            ["title"] = "Oculus-Illusionen",
+            ["zone"] = "Blackrockspitze",
+        },
         [6570] = {
             ["chain"] = {
                 ["prev"] = 6569,
@@ -10196,6 +10650,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Tarnung stößt an ihre Grenzen.",
             ["title"] = "Aufstieg...",
             ["zone"] = "Marschen von Dustwallow",
+        },
+        [6602] = {
+            ["chain"] = {
+                ["prev"] = 6601,
+            },
+            ["narrative"] = "Rexxar weiß einen Ausweg: Eine Verkleidung brauchst du gar nicht mehr. Dem Medaillon fehlt nur noch das Blut von General Drakkisath, damit es erwacht. Stell dich dem General in der Blackrockspitze, töte ihn und bring Rexxar sein Blut. Damit öffnet sich dir der Weg zu Onyxias Hort.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das Blut eines Generals.",
+            ["title"] = "Blut des schwarzen Großdrachen-Helden",
+            ["zone"] = "Blackrockspitze",
         },
         [6603] = {
             ["chain"] = {
@@ -10859,6 +11324,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Stein ist besser als Stoff",
             ["zone"] = "Ödland",
         },
+        [7201] = {
+            ["narrative"] = "Schattenmagierin Vivian Lagrave hat herausgefunden, woher die Golems der Dunkeleisenzwerge ihre gewaltige Kraft nehmen: aus der Essenz der Elemente. Sie will diese Energiequelle für die Monstrositäten der Verlassenen erforschen. Bring ihr zehn Essenzen der Elemente aus den Blackrocktiefen. Such bei den Golems und ihren Erbauern, aber auch bei den Elementaren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das Geheimnis der Golems.",
+            ["title"] = "Das letzte Element",
+            ["zone"] = "Blackrocktiefen",
+        },
         [728] = {
             ["chain"] = {
                 ["next"] = 736,
@@ -11408,6 +11881,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine große Jagd in den Ebenen.",
             ["title"] = "Riten der Erdenmutter",
             ["zone"] = "Mulgore",
+        },
+        [7761] = {
+            ["narrative"] = "In einem Brief, der dir in die Hände gefallen ist, tadelt Rend Blackhand seinen Quartiermeister für dessen nachlässige Wachsamkeit. Ausgerechnet darin steht: Die Befehlskugel bringt jeden direkt in den Pechschwingenhort, der das Mal von Drakkisath in die Hand gebrannt trägt, und das Brandzeichen bewacht General Drakkisath selbst. Wie töricht, so etwas aufzuschreiben. Geh der Sache in der Blackrockspitze nach.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Brief, der besser verbrannt worden wäre.",
+            ["title"] = "Blackhands Befehl",
+            ["zone"] = "Blackrockspitze",
         },
         [777] = {
             ["chain"] = {
@@ -13428,6 +13909,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Des Minenarbeiters Vermögen",
             ["zone"] = "Brachland",
         },
+        [8966] = {
+            ["chain"] = {
+                ["next"] = 8970,
+                ["prev"] = 8962,
+            },
+            ["narrative"] = "Mor Grayhoof war der Erste, den ein Stück von Lord Valthalaks Amulett in seinen Bann zog. Gemeinsam mit Bodley stahl er Valthalaks Zauberbuch und Amulett und floh aus der oberen Blackrockspitze, stürzte aber in den unteren Teil. Dort fing ihn Kriegsmeister Voone und folterte ihn, bis Geisterassassinen ihn töteten. Beschwör seinen Geist mit dem Räuchergefäß der Beschwörung, vernichte ihn und bring Bodley das linke Stück und das Räuchergefäß.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein ruheloser Geist trägt ein Amulettstück.",
+            ["title"] = "Das linke Stück von Lord Valthalaks Amulett",
+            ["zone"] = "Blackrockspitze",
+        },
         [897] = {
             ["narrative"] = "Das insektenhafte Wesen, das man den Ernter nennt, gehört nicht zur natürlichen Ordnung im Brachland. Sein Kopf ist ein Beweisstück, das Jorn Skyseer in Camp Taurajo sehen sollte.",
             ["review"] = "checked",
@@ -13444,6 +13937,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Aus der Gefangenschaft befreit",
             ["zone"] = "Brachland",
         },
+        [8989] = {
+            ["chain"] = {
+                ["next"] = 8994,
+                ["prev"] = 8986,
+            },
+            ["narrative"] = "Das letzte fehlende Stück von Lord Valthalaks Amulett trug Mor Grayhoof. Nach dem Diebstahl von Zauberbuch und Amulett stürzte er auf der Flucht aus der oberen Blackrockspitze in den unteren Teil, wo Kriegsmeister Voone ihn fing und folterte, bis Geisterassassinen ihn töteten. Beschwör seinen Geist mit dem Räuchergefäß der Beschwörung und vernichte ihn. Bring Bodley das wieder zusammengesetzte Amulett und das Räuchergefäß.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein ruheloser Geist trägt das letzte Stück.",
+            ["title"] = "Das rechte Stück von Lord Valthalaks Amulett",
+            ["zone"] = "Blackrockspitze",
+        },
         [899] = {
             ["narrative"] = "Mankrik ist von Hass auf die Borstennacken zerfressen. Er will, dass du dich seinem Kampf anschließt und ihm ihre Hauer bringst, doch es sieht nicht so aus, als würde ihn das je zufriedenstellen.",
             ["review"] = "checked",
@@ -13451,6 +13956,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Krieger, den nur Rache antreibt.",
             ["title"] = "Von Hass zerfressen",
             ["zone"] = "Brachland",
+        },
+        [8995] = {
+            ["chain"] = {
+                ["next"] = 8996,
+                ["prev"] = 8994,
+            },
+            ["narrative"] = "Alles ist bereit. Geh in die Kammer der Bestie in der oberen Blackrockspitze, wo Lord Valthalak einst lebte, und beschwör ihn mit dem Räuchergefäß. Er nimmt wieder Gestalt an und muss erneut sterben. Kümmere dich vorher um die Bestie und bring genug Gefährten mit. Benutze dann das Amulett an seiner Leiche, damit sein Geist wieder eins wird. Danach verlangt der Geist von Lord Valthalak sein Amulett zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zeit für eine Entschuldigung.",
+            ["title"] = "Mea Culpa, Lord Valthalak",
+            ["zone"] = "Blackrockspitze",
         },
         [900] = {
             ["chain"] = {
@@ -13475,6 +13992,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine verschlossene Konsole.",
             ["title"] = "Samophlang",
             ["zone"] = "Brachland",
+        },
+        [9015] = {
+            ["chain"] = {
+                ["prev"] = 8950,
+            },
+            ["narrative"] = "Falrin Treeshaper hat dein Banner verzaubert: Theldren, der Zwerg mit dem ersten Stück von Lord Valthalaks Amulett, kann deine Herausforderung nun nicht mehr ausschlagen. Er kämpft als Gladiator für die Dunkeleisenzwerge. Lass dich im Ring des Gesetzes in den Blackrocktiefen von Oberrichter Grimmstein verurteilen und stell das Banner der Provokation in die Mitte. Besiege Theldren und seine Gladiatoren und bring das Stück zu Anthion Harmon in die östlichen Pestländer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gladiator, der nicht ablehnen kann.",
+            ["title"] = "Die Herausforderung",
+            ["zone"] = "Blackrocktiefen",
         },
         [902] = {
             ["chain"] = {
