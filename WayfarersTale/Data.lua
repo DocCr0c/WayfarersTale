@@ -3,6 +3,7 @@
 --
 -- Pack format:
 --   quests[questID] = {
+--     title     = "...",           -- official quest title, for quests no longer in the log
 --     narrative = "...",           -- story text, required
 --     teaser    = "...",           -- one spoiler-free sentence for before acceptance
 --     chain     = { prev = id, next = id, part = n, total = n },

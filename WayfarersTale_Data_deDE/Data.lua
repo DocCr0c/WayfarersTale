@@ -631,6 +631,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Feldmesser ist in der Wüste verschwunden.",
+            ["title"] = "Die Erlösung von Scrimshank",
             ["zone"] = "Tanaris",
         },
         [1036] = {
@@ -641,6 +642,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Blutsegelbukaniere werben um dich.",
+            ["title"] = "Hierher, Taugenichts",
             ["zone"] = "Schlingendorntal",
         },
         [105] = {
@@ -651,6 +653,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Lich von Andorhal soll fallen.",
+            ["title"] = "Weh dir, Andorhal",
             ["zone"] = "Westliche Pestländer",
         },
         [1058] = {
@@ -658,6 +661,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zutaten für einen fragwürdigen Zauber.",
+            ["title"] = "Jin'Zils Waldmagie",
             ["zone"] = "Steinkrallengebirge",
         },
         [1060] = {
@@ -668,6 +672,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Brief für einen Hexendoktor.",
+            ["title"] = "Brief an Jin'Zil",
             ["zone"] = "Brachland",
         },
         [1061] = {
@@ -675,6 +680,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Land, dessen Geister leiden.",
+            ["title"] = "Die Geister des Steinkrallengebirges",
             ["zone"] = "Steinkrallengebirge",
         },
         [1062] = {
@@ -682,6 +688,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Holzfäller, die zu viel nehmen.",
+            ["title"] = "Goblin-Eindringlinge",
             ["zone"] = "Steinkrallengebirge",
         },
         [1063] = {
@@ -692,6 +699,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Rat aus Thunder Bluff.",
+            ["title"] = "Die Ältestengreisin",
             ["zone"] = "Steinkrallengebirge",
         },
         [1068] = {
@@ -702,6 +710,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zwei Maschinen, die den Wald fressen.",
+            ["title"] = "Schreddermaschinen",
             ["zone"] = "Steinkrallengebirge",
         },
         [1069] = {
@@ -709,6 +718,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Spinneneier für ein neues Geschäft.",
+            ["title"] = "Eier der Kluftmoosspinnen",
             ["zone"] = "Brachland",
         },
         [1087] = {
@@ -719,6 +729,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Feindin der Druiden sucht Hilfe.",
+            ["title"] = "Cenarius' Vermächtnis",
             ["zone"] = "Steinkrallengebirge",
         },
         [1088] = {
@@ -730,6 +741,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Sohn des Waldgottes im Visier.",
+            ["title"] = "Ordanus",
             ["zone"] = "Steinkrallengebirge",
         },
         [1089] = {
@@ -740,6 +752,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Hort hinter vielen Schlössern.",
+            ["title"] = "Der Höhlenbau",
             ["zone"] = "Steinkrallengebirge",
         },
         [1090] = {
@@ -750,6 +763,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Spitzel in der Mine.",
+            ["title"] = "Gerenzos Befehle",
             ["zone"] = "Steinkrallengebirge",
         },
         [1092] = {
@@ -760,6 +774,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Beweis, der eilt.",
+            ["title"] = "Gerenzos Befehle",
             ["zone"] = "Steinkrallengebirge",
         },
         [1093] = {
@@ -771,6 +786,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Pläne für eine Riesenmaschine.",
+            ["title"] = "Superschnitter 6000",
             ["zone"] = "Steinkrallengebirge",
         },
         [1094] = {
@@ -782,6 +798,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Umschlag für Ratchet.",
+            ["title"] = "Weitere Instruktionen",
             ["zone"] = "Steinkrallengebirge",
         },
         [1095] = {
@@ -793,6 +810,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Neue Befehle für Ziz Fizziks.",
+            ["title"] = "Weitere Instruktionen",
             ["zone"] = "Steinkrallengebirge",
         },
         [1096] = {
@@ -803,6 +821,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Gnom mit eisernem Arm.",
+            ["title"] = "Gerenzo Wrenchwhistle",
             ["zone"] = "Steinkrallengebirge",
         },
         [110] = {
@@ -814,6 +833,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Was hat die Untersuchung ergeben?",
+            ["title"] = "Insektenteil-Analyse",
             ["zone"] = "Tanaris",
         },
         [1104] = {
@@ -821,6 +841,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Gnom braucht Skorpidgift für seinen Raketentreibstoff.",
+            ["title"] = "Salziges Gift",
             ["zone"] = "Tausend Nadeln",
         },
         [1105] = {
@@ -828,6 +849,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Schildkrötenpanzer für bessere Tanks.",
+            ["title"] = "Gehärtete Schalen",
             ["zone"] = "Tausend Nadeln",
         },
         [1106] = {
@@ -838,6 +860,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Brief ins ferne Ödland.",
+            ["title"] = "Martek der Verbannte",
             ["zone"] = "Tausend Nadeln",
         },
         [1107] = {
@@ -848,6 +871,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Murlocflossen gegen Reibung und Salz.",
+            ["title"] = "Verkrustete Schwanzflossen",
             ["zone"] = "Tausend Nadeln",
         },
         [1108] = {
@@ -858,6 +882,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Proben eines seltenen Metalls.",
+            ["title"] = "Indurium",
             ["zone"] = "Tausend Nadeln",
         },
         [1110] = {
@@ -865,6 +890,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Aus Schrott wird Geld.",
+            ["title"] = "Raketenwagenteile",
             ["zone"] = "Tausend Nadeln",
         },
         [1111] = {
@@ -875,6 +901,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine liegen gebliebene Bestellung in Ratchet.",
+            ["title"] = "Werftmeister Dizzywig",
             ["zone"] = "Tausend Nadeln",
         },
         [1112] = {
@@ -885,6 +912,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Paket und eine Mahnung.",
+            ["title"] = "Teile für Kravel",
             ["zone"] = "Tausend Nadeln",
         },
         [1114] = {
@@ -895,6 +923,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Empfindliche Teile, nicht ganz vollständig.",
+            ["title"] = "Lieferung für die Gnome",
             ["zone"] = "Tausend Nadeln",
         },
         [1115] = {
@@ -906,6 +935,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin mit einem anderen Namen.",
+            ["title"] = "Der Gerüchteverbreiter",
             ["zone"] = "Tausend Nadeln",
         },
         [1116] = {
@@ -917,6 +947,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Auskunft hat ihren Preis.",
+            ["title"] = "Traumstaub im Sumpf",
             ["zone"] = "Sümpfe des Elends",
         },
         [1117] = {
@@ -927,6 +958,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Heikle Neuigkeiten für Kravel.",
+            ["title"] = "Gerüchte für Kravel",
             ["zone"] = "Tausend Nadeln",
         },
         [1118] = {
@@ -937,6 +969,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Kravel hat einen neuen Plan.",
+            ["title"] = "Zurück nach Booty Bay",
             ["zone"] = "Tausend Nadeln",
         },
         [1119] = {
@@ -944,6 +977,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Bier mit besonderer Wirkung.",
+            ["title"] = "Zanzils Mixtur und Fools Starkbier",
             ["zone"] = "Tausend Nadeln",
         },
         [1120] = {
@@ -954,6 +988,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Freibier für die Gnome.",
+            ["title"] = "Die Gnome betrunken machen",
             ["zone"] = "Tausend Nadeln",
         },
         [1121] = {
@@ -964,6 +999,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Freibier für die Goblins.",
+            ["title"] = "Die Goblins betrunken machen",
             ["zone"] = "Tausend Nadeln",
         },
         [1122] = {
@@ -974,6 +1010,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Bericht für Booty Bay.",
+            ["title"] = "Meldet Euch bei Fizzlebub",
             ["zone"] = "Tausend Nadeln",
         },
         [1125] = {
@@ -985,6 +1022,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gequälte Geister spuken in den Ruinen des Südwindpostens.",
+            ["title"] = "Die Geister vom Südwindposten",
             ["zone"] = "Silithus",
         },
         [1126] = {
@@ -996,6 +1034,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schwarmbau im Turm will aufgescheucht werden.",
+            ["title"] = "Schwarmbau im Turm",
             ["zone"] = "Silithus",
         },
         [1127] = {
@@ -1006,6 +1045,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Frisches Starkbier für die nächsten Rennen.",
+            ["title"] = "Fools Starkbier",
             ["zone"] = "Schlingendorntal",
         },
         [113] = {
@@ -1016,6 +1056,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Warnung, die weit reisen soll.",
+            ["title"] = "Insektenteil-Analyse",
             ["zone"] = "Tanaris",
         },
         [1137] = {
@@ -1026,6 +1067,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Neuigkeiten für den Gnom in der schimmernden Ebene.",
+            ["title"] = "Neuigkeiten für Fizzle",
             ["zone"] = "Tausend Nadeln",
         },
         [1145] = {
@@ -1036,6 +1078,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Warnung für Orgrimmar.",
+            ["title"] = "Der Schwarm wächst",
             ["zone"] = "Brachland",
         },
         [1147] = {
@@ -1046,6 +1089,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein geschwächter Trupp braucht Verstärkung.",
+            ["title"] = "Der Schwarm wächst",
             ["zone"] = "Tausend Nadeln",
         },
         [1148] = {
@@ -1056,6 +1100,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Panzer, der Fragen aufwirft.",
+            ["title"] = "Teile des Schwarms",
             ["zone"] = "Tausend Nadeln",
         },
         [1149] = {
@@ -1066,6 +1111,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Sprung ins Ungewisse.",
+            ["title"] = "Test des Glaubens",
             ["zone"] = "Tausend Nadeln",
         },
         [1150] = {
@@ -1077,6 +1123,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Durchhalten in der Harpyienhöhle.",
+            ["title"] = "Test der Belastbarkeit",
             ["zone"] = "Tausend Nadeln",
         },
         [1151] = {
@@ -1088,6 +1135,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Elementar als Prüfstein.",
+            ["title"] = "Test der Kraft",
             ["zone"] = "Tausend Nadeln",
         },
         [1152] = {
@@ -1099,6 +1147,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein neuer Lehrer wartet.",
+            ["title"] = "Test der Lehre",
             ["zone"] = "Tausend Nadeln",
         },
         [1153] = {
@@ -1109,6 +1158,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Erz, das neugierig macht.",
+            ["title"] = "Eine neue Erzprobe",
             ["zone"] = "Brachland",
         },
         [1154] = {
@@ -1120,6 +1170,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Buch aus einer bewachten Grabstätte.",
+            ["title"] = "Test der Lehre",
             ["zone"] = "Tausend Nadeln",
         },
         [1159] = {
@@ -1131,6 +1182,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Weg führt nach Undercity.",
+            ["title"] = "Test der Lehre",
             ["zone"] = "Tausend Nadeln",
         },
         [1166] = {
@@ -1138,6 +1190,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Oberanführer vermisst seine Habseligkeiten.",
+            ["title"] = "Oberanführer Mok'Morokks Sorgen",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1168] = {
@@ -1145,6 +1198,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein trauernder Oger will Rache.",
+            ["title"] = "Armee des schwarzen Großdrachen",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1169] = {
@@ -1155,6 +1209,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Oger, der Antworten sucht.",
+            ["title"] = "Die Brut identifizieren",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1170] = {
@@ -1166,6 +1221,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Nachricht für den Oberanführer.",
+            ["title"] = "Die Brut von Onyxia",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1171] = {
@@ -1177,6 +1233,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Oberanführer hat entschieden.",
+            ["title"] = "Die Brut von Onyxia",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1172] = {
@@ -1187,6 +1244,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Keine weiteren Welpen.",
+            ["title"] = "Die Brut von Onyxia",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1173] = {
@@ -1197,6 +1255,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Kampf um die Führung des Clans.",
+            ["title"] = "Fordert Oberanführer Mok'Morokk heraus",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1175] = {
@@ -1204,6 +1263,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Basilisken auf der Rennstrecke.",
+            ["title"] = "Eine Straßenunebenheit",
             ["zone"] = "Tausend Nadeln",
         },
         [1176] = {
@@ -1214,6 +1274,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Leichte Knochen für schnelle Wagen.",
+            ["title"] = "Gewicht reduzieren",
             ["zone"] = "Tausend Nadeln",
         },
         [1177] = {
@@ -1221,6 +1282,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein hungriger Oger stellt Forderungen.",
+            ["title"] = "Hunger!",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1178] = {
@@ -1232,6 +1294,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein versprochenes Teil ist nie angekommen.",
+            ["title"] = "Goblin-Sponsoring",
             ["zone"] = "Tausend Nadeln",
         },
         [1180] = {
@@ -1243,6 +1306,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Spur nach Booty Bay.",
+            ["title"] = "Goblin-Sponsoring",
             ["zone"] = "Tausend Nadeln",
         },
         [1181] = {
@@ -1254,6 +1318,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Baron weiß mehr.",
+            ["title"] = "Goblin-Sponsoring",
             ["zone"] = "Tausend Nadeln",
         },
         [1182] = {
@@ -1265,6 +1330,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Blaupausen aus dem Haus eines Vorarbeiters.",
+            ["title"] = "Goblin-Sponsoring",
             ["zone"] = "Tausend Nadeln",
         },
         [1183] = {
@@ -1276,6 +1342,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zurück zu Pozzik mit den Plänen.",
+            ["title"] = "Goblin-Sponsoring",
             ["zone"] = "Tausend Nadeln",
         },
         [1184] = {
@@ -1286,6 +1353,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zurück nach Orgrimmar mit Neuigkeiten.",
+            ["title"] = "Teile des Schwarms",
             ["zone"] = "Tausend Nadeln",
         },
         [1186] = {
@@ -1297,6 +1365,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Pilot mit eigenen Ideen.",
+            ["title"] = "Der achtzehnte Rennfahrer",
             ["zone"] = "Tausend Nadeln",
         },
         [1187] = {
@@ -1308,6 +1377,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Ersatzteil in einem abgestürzten Zeppelin.",
+            ["title"] = "Razzerics Basteln",
             ["zone"] = "Tausend Nadeln",
         },
         [1188] = {
@@ -1319,6 +1389,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Weg mit der Sicherung.",
+            ["title"] = "Sicherheit zuerst",
             ["zone"] = "Tausend Nadeln",
         },
         [1189] = {
@@ -1329,6 +1400,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Mehr Leistung, weniger Spielraum.",
+            ["title"] = "Sicherheit zuerst",
             ["zone"] = "Tausend Nadeln",
         },
         [1190] = {
@@ -1340,6 +1412,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Blick in die Pläne der Konkurrenz.",
+            ["title"] = "Tempo halten",
             ["zone"] = "Tausend Nadeln",
         },
         [1192] = {
@@ -1350,6 +1423,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Erz aus Uldaman.",
+            ["title"] = "Induriumerz",
             ["zone"] = "Tausend Nadeln",
         },
         [1194] = {
@@ -1360,6 +1434,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das Geheimnis der Gnome.",
+            ["title"] = "Rizzles Baupläne",
             ["zone"] = "Tausend Nadeln",
         },
         [1201] = {
@@ -1370,6 +1445,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Fremde Augen beobachten Brackenwall.",
+            ["title"] = "Theramores Spione",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1202] = {
@@ -1380,6 +1456,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gestohlene Papiere auf dem Meeresgrund.",
+            ["title"] = "Die Docks von Theramore",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1203] = {
@@ -1390,6 +1467,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Einsiedler braucht ein Schwert.",
+            ["title"] = "Jarl braucht eine Klinge",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1205] = {
@@ -1397,6 +1475,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Erlösung für einen alten Krokilisken.",
+            ["title"] = "Schlammwühler",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1206] = {
@@ -1408,6 +1487,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein ungewöhnlicher Durst.",
+            ["title"] = "Jarl braucht Augen",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1218] = {
@@ -1418,6 +1498,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Eintopf braucht Würze.",
+            ["title"] = "Feine Gewürze",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1238] = {
@@ -1425,6 +1506,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Fund in der lockeren Erde.",
+            ["title"] = "Der verlorene Bericht",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1239] = {
@@ -1436,6 +1518,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein grausiger Fund.",
+            ["title"] = "Der abgetrennte Kopf",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1240] = {
@@ -1446,6 +1529,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Toter soll sprechen.",
+            ["title"] = "Der Troll-Hexendoktor",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1251] = {
@@ -1456,6 +1540,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schild hat das Feuer überstanden.",
+            ["title"] = "Der schwarze Schild",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1261] = {
@@ -1467,6 +1552,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Geist erzählt von seinem letzten Auftrag.",
+            ["title"] = "Marg spricht",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1262] = {
@@ -1477,6 +1563,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schmuckstück voller Fragen.",
+            ["title"] = "Bei Zor melden",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1268] = {
@@ -1484,6 +1571,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Spuren im Schlamm.",
+            ["title"] = "Verdächtige Hufabdrücke",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1269] = {
@@ -1491,6 +1579,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Name unter der Asche.",
+            ["title"] = "Lieutenant Paval Reethe",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1270] = {
@@ -1498,6 +1587,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Kräutersammler in der Klemme.",
+            ["title"] = "Stinkis Flucht",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1273] = {
@@ -1508,6 +1598,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Endlich eine Spur zu Reethe.",
+            ["title"] = "Befragt Reethe",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1276] = {
@@ -1518,6 +1609,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Spur nach Thunder Bluff.",
+            ["title"] = "Der Schwarze Schild",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1321] = {
@@ -1529,6 +1621,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schild für den Schmied.",
+            ["title"] = "Der Schwarze Schild",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1322] = {
@@ -1540,6 +1633,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Säure für eine verborgene Inschrift.",
+            ["title"] = "Der Schwarze Schild",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1323] = {
@@ -1550,6 +1644,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Name auf dem Schild.",
+            ["title"] = "Der Schwarze Schild",
             ["zone"] = "Marschen von Dustwallow",
         },
         [1361] = {
@@ -1560,6 +1655,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Werber der Horde sucht Freiwillige.",
+            ["title"] = "Regthar Deathgate",
             ["zone"] = "Desolace",
         },
         [1362] = {
@@ -1570,6 +1666,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das Übel der Kolkar an der Wurzel packen.",
+            ["title"] = "Die Kolkar von Desolace",
             ["zone"] = "Desolace",
         },
         [1365] = {
@@ -1577,6 +1674,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schlag gegen den Anführer der Kolkar.",
+            ["title"] = "Khan Dez'hepah",
             ["zone"] = "Desolace",
         },
         [1366] = {
@@ -1587,6 +1685,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Kopfgeld auf Zentauren jedes Clans.",
+            ["title"] = "Zentaurenkopfgeld",
             ["zone"] = "Desolace",
         },
         [1367] = {
@@ -1597,6 +1696,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Bündnis mit den Magram.",
+            ["title"] = "Allianz mit den Magram",
             ["zone"] = "Desolace",
         },
         [1368] = {
@@ -1607,6 +1707,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Bündnis mit den Gelkis.",
+            ["title"] = "Allianz mit den Gelkis",
             ["zone"] = "Desolace",
         },
         [1369] = {
@@ -1618,6 +1719,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Glaube, den die Magram brechen wollen.",
+            ["title"] = "Zerbrochene Tränen",
             ["zone"] = "Desolace",
         },
         [1370] = {
@@ -1629,6 +1731,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Magram sollen hungern.",
+            ["title"] = "Diebstahl von Vorräten",
             ["zone"] = "Desolace",
         },
         [1371] = {
@@ -1639,6 +1742,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Warug vermisst sein Spielzeug.",
+            ["title"] = "Gizmo für Warug",
             ["zone"] = "Desolace",
         },
         [1373] = {
@@ -1650,6 +1754,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein fremder Kristall für die Magie der Gelkis.",
+            ["title"] = "Ongeku",
             ["zone"] = "Desolace",
         },
         [1374] = {
@@ -1661,6 +1766,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Erde spricht gegen die Magram.",
+            ["title"] = "Khan Jehn",
             ["zone"] = "Desolace",
         },
         [1375] = {
@@ -1672,6 +1778,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Warug will einen Kopf zum Verspotten.",
+            ["title"] = "Khan Shaka",
             ["zone"] = "Desolace",
         },
         [1380] = {
@@ -1682,6 +1789,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Gelkis wenden sich gegen die Maraudine.",
+            ["title"] = "Khan Hratha",
             ["zone"] = "Desolace",
         },
         [1381] = {
@@ -1692,6 +1800,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Magram wenden sich gegen die Maraudine.",
+            ["title"] = "Khan Hratha",
             ["zone"] = "Desolace",
         },
         [1389] = {
@@ -1699,6 +1808,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Heilige Kristalle in den Händen der Verirrten.",
+            ["title"] = "Draenethystkristalle",
             ["zone"] = "Sümpfe des Elends",
         },
         [1392] = {
@@ -1706,6 +1816,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Knüppel, der für viel Leid steht.",
+            ["title"] = "Noboru der Knüppel",
             ["zone"] = "Sümpfe des Elends",
         },
         [1393] = {
@@ -1713,6 +1824,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Gefangener, der einen Schatz verspricht.",
+            ["title"] = "Galens Flucht",
             ["zone"] = "Sümpfe des Elends",
         },
         [1394] = {
@@ -1723,6 +1835,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zurück an den Anfang deiner Prüfungen.",
+            ["title"] = "Letzte Überfahrt",
             ["zone"] = "Tausend Nadeln",
         },
         [1418] = {
@@ -1733,6 +1846,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Aus Kargath kommt keine Nachricht mehr.",
+            ["title"] = "Neeka Bloodscar",
             ["zone"] = "Sümpfe des Elends",
         },
         [1419] = {
@@ -1740,6 +1854,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Diebe auf vier Pfoten in Kargath.",
+            ["title"] = "Kojoten-Diebe",
             ["zone"] = "Ödland",
         },
         [1420] = {
@@ -1750,6 +1865,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Bericht, der sicher nach Stonard muss.",
+            ["title"] = "Bericht für Helgrum",
             ["zone"] = "Ödland",
         },
         [1422] = {
@@ -1761,6 +1877,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Statt Bier: Strandpatrouille.",
+            ["title"] = "Gefahr aus dem Meer",
             ["zone"] = "Sümpfe des Elends",
         },
         [1424] = {
@@ -1771,6 +1888,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein versunkener Tempel und viele offene Fragen.",
+            ["title"] = "Tränenteich",
             ["zone"] = "Sümpfe des Elends",
         },
         [1426] = {
@@ -1782,6 +1900,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Orc mit tiefem Groll gegen Murlocs.",
+            ["title"] = "Gefahr aus dem Meer",
             ["zone"] = "Sümpfe des Elends",
         },
         [1427] = {
@@ -1792,6 +1911,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine neue Waffe wartet.",
+            ["title"] = "Gefahr aus dem Meer",
             ["zone"] = "Sümpfe des Elends",
         },
         [1428] = {
@@ -1802,6 +1922,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Murlocs geben keine Ruhe.",
+            ["title"] = "Fortwährende Gefahr",
             ["zone"] = "Sümpfe des Elends",
         },
         [1429] = {
@@ -1813,6 +1934,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Verbannter, der mehr wissen könnte.",
+            ["title"] = "Der Verbannte der Atal'ai",
             ["zone"] = "Sümpfe des Elends",
         },
         [1430] = {
@@ -1820,6 +1942,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Kriecherbeine, eine Delikatesse in Orgrimmar.",
+            ["title"] = "Frischfleisch",
             ["zone"] = "Sümpfe des Elends",
         },
         [1444] = {
@@ -1831,6 +1954,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Verstoßener warnt vor einer Prophezeiung.",
+            ["title"] = "Rückkehr zu Fel'Zerul",
             ["zone"] = "Hinterland",
         },
         [1480] = {
@@ -1841,6 +1965,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Haut voller roter Runen.",
+            ["title"] = "Der Verderber",
             ["zone"] = "Desolace",
         },
         [1481] = {
@@ -1852,6 +1977,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Zutat, um einen Dämon aufzuspüren.",
+            ["title"] = "Der Verderber",
             ["zone"] = "Desolace",
         },
         [1482] = {
@@ -1862,6 +1988,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Kristall aus dem Reich der Naga.",
+            ["title"] = "Der Verderber",
             ["zone"] = "Desolace",
         },
         [1483] = {
@@ -1872,6 +1999,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin sucht einen neuen Auftraggeber.",
+            ["title"] = "Ziz Fizziks",
             ["zone"] = "Brachland",
         },
         [1484] = {
@@ -1882,6 +2010,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein heikles Angebot an einen stolzen Schwertkämpfer.",
+            ["title"] = "Der Verderber",
             ["zone"] = "Desolace",
         },
         [1488] = {
@@ -1892,6 +2021,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Dämonenfürst und sein Diener.",
+            ["title"] = "Der Verderber",
             ["zone"] = "Desolace",
         },
         [1492] = {
@@ -1899,6 +2029,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Kiste für den Hafen.",
+            ["title"] = "Werftmeister Dizzywig",
             ["zone"] = "Brachland",
         },
         [1560] = {
@@ -1906,6 +2037,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine verirrte Schildkröte will heim.",
+            ["title"] = "Toogas Bitte",
             ["zone"] = "Tanaris",
         },
         [1690] = {
@@ -1916,6 +2048,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Banditen sitzen auf Gadgetzans Brunnen.",
+            ["title"] = "Wüstenläufergerechtigkeit",
             ["zone"] = "Tanaris",
         },
         [1691] = {
@@ -1926,6 +2059,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Jetzt geht es den Gefährlicheren an den Kragen.",
+            ["title"] = "Noch mehr Wüstenläufergerechtigkeit",
             ["zone"] = "Tanaris",
         },
         [1707] = {
@@ -1933,6 +2067,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gestohlenes Wasser zurück nach Gadgetzan.",
+            ["title"] = "Wasserbeutelkopfgeld",
             ["zone"] = "Tanaris",
         },
         [185] = {
@@ -1944,6 +2079,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Jägerin prüft dich an jungen Tigern.",
+            ["title"] = "Beherrschen der Tigerjagd",
             ["zone"] = "Schlingendorntal",
         },
         [186] = {
@@ -1955,6 +2091,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Jetzt sind die ausgewachsenen Tiger dran.",
+            ["title"] = "Beherrschen der Tigerjagd",
             ["zone"] = "Schlingendorntal",
         },
         [187] = {
@@ -1966,6 +2103,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die alten Tiger des Dschungels warten auf dich.",
+            ["title"] = "Beherrschen der Tigerjagd",
             ["zone"] = "Schlingendorntal",
         },
         [188] = {
@@ -1976,6 +2114,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Tigerin, die seit Wochen allen entkommt.",
+            ["title"] = "Beherrschen der Tigerjagd",
             ["zone"] = "Schlingendorntal",
         },
         [189] = {
@@ -1983,6 +2122,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin zahlt für Vergeltung an den Bloodscalp.",
+            ["title"] = "Ohren der Bloodscalp",
             ["zone"] = "Schlingendorntal",
         },
         [190] = {
@@ -1994,6 +2134,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Pantherjagd beginnt bei den Jungtieren.",
+            ["title"] = "Beherrschen der Pantherjagd",
             ["zone"] = "Schlingendorntal",
         },
         [191] = {
@@ -2005,6 +2146,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ausgewachsene Panther als nächste Prüfung.",
+            ["title"] = "Beherrschen der Pantherjagd",
             ["zone"] = "Schlingendorntal",
         },
         [1918] = {
@@ -2015,6 +2157,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Kugel mit fauligem Wasser.",
+            ["title"] = "Das beschmutzte Element",
             ["zone"] = "Ashenvale",
         },
         [192] = {
@@ -2026,6 +2169,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die gefährlichsten Panther des Dschungels.",
+            ["title"] = "Beherrschen der Pantherjagd",
             ["zone"] = "Schlingendorntal",
         },
         [193] = {
@@ -2036,6 +2180,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Panther, der allen Jägern entkommt.",
+            ["title"] = "Beherrschen der Pantherjagd",
             ["zone"] = "Schlingendorntal",
         },
         [194] = {
@@ -2047,6 +2192,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Nesingwary prüft dich mit Raptoren.",
+            ["title"] = "Beherrschen der Raptorenjagd",
             ["zone"] = "Schlingendorntal",
         },
         [195] = {
@@ -2058,6 +2204,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Schwerere Beute für die Raptorenjagd.",
+            ["title"] = "Beherrschen der Raptorenjagd",
             ["zone"] = "Schlingendorntal",
         },
         [196] = {
@@ -2069,6 +2216,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Dschungelpirscher sind schwer zu fassen.",
+            ["title"] = "Beherrschen der Raptorenjagd",
             ["zone"] = "Schlingendorntal",
         },
         [197] = {
@@ -2079,6 +2227,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Raptor, den selbst Nesingwary nie erlegt hat.",
+            ["title"] = "Beherrschen der Raptorenjagd",
             ["zone"] = "Schlingendorntal",
         },
         [2] = {
@@ -2089,6 +2238,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Trophäe vom Himmel.",
+            ["title"] = "Klaue von Scharfkralle",
             ["zone"] = "Ashenvale",
         },
         [201] = {
@@ -2096,6 +2246,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Krazek will wissen, wo die Jäger lagern.",
+            ["title"] = "Untersuchung des Lagers",
             ["zone"] = "Schlingendorntal",
         },
         [208] = {
@@ -2103,6 +2254,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die begehrteste Beute: ein großer weißer Tiger.",
+            ["title"] = "Großwildjagd",
             ["zone"] = "Schlingendorntal",
         },
         [209] = {
@@ -2113,6 +2265,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Kebok braucht Trollhauer für falsche Tigerzähne.",
+            ["title"] = "Hauer der Skullsplitter",
             ["zone"] = "Schlingendorntal",
         },
         [213] = {
@@ -2120,6 +2273,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Kebok will die Kristalle der Venture Company.",
+            ["title"] = "Feindliche Übernahme",
             ["zone"] = "Schlingendorntal",
         },
         [216] = {
@@ -2127,6 +2281,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Furbolgs im Weg der Horde.",
+            ["title"] = "Hart auf hart",
             ["zone"] = "Ashenvale",
         },
         [2161] = {
@@ -2134,6 +2289,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein ängstlicher Peon und eine schwere Last.",
+            ["title"] = "Die Bürde eines Peons",
             ["zone"] = "Durotar",
         },
         [2203] = {
@@ -2144,6 +2300,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Frisches Drachenblut, direkt von der Quelle.",
+            ["title"] = "Reagenzien-Suche im Ödland II",
             ["zone"] = "Ödland",
         },
         [2258] = {
@@ -2154,6 +2311,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Alchemist mit langer Einkaufsliste.",
+            ["title"] = "Reagenzien-Suche im Ödland",
             ["zone"] = "Ödland",
         },
         [23] = {
@@ -2164,6 +2322,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Tatze mit einem seltsamen Zeichen.",
+            ["title"] = "Ursangus' Tatze",
             ["zone"] = "Ashenvale",
         },
         [24] = {
@@ -2174,6 +2333,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein weiterer Beweis für die Jagd.",
+            ["title"] = "Schattumbras Kopf",
             ["zone"] = "Ashenvale",
         },
         [243] = {
@@ -2185,6 +2345,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Apothekerin braucht Proben aus der Wüste.",
+            ["title"] = "Auf ins Feld",
             ["zone"] = "Tanaris",
         },
         [247] = {
@@ -2192,6 +2353,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das Ende der großen Jagd.",
+            ["title"] = "Die Jagd ist abgeschlossen",
             ["zone"] = "Ashenvale",
         },
         [25] = {
@@ -2199,6 +2361,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein blockierter Weg am Mystralsee.",
+            ["title"] = "Stillstand am Steinkrallenpfad",
             ["zone"] = "Ashenvale",
         },
         [2521] = {
@@ -2206,6 +2369,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Draenei sucht seltene Kristalle.",
+            ["title"] = "Ein Dienst für Kum'isha",
             ["zone"] = "Verwüstete Lande",
         },
         [2581] = {
@@ -2213,6 +2377,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Hyänen, die Metall durchbeißen.",
+            ["title"] = "Kicherfangunterkiefer",
             ["zone"] = "Verwüstete Lande",
         },
         [2583] = {
@@ -2220,6 +2385,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Elixier aus Eberlungen.",
+            ["title"] = "Lebenskraft des Ebers",
             ["zone"] = "Verwüstete Lande",
         },
         [2585] = {
@@ -2227,6 +2393,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Flinkheit der Skorpoks im Trank.",
+            ["title"] = "Der Entscheidungsschlag",
             ["zone"] = "Verwüstete Lande",
         },
         [2601] = {
@@ -2234,6 +2401,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Kluge Basilisken.",
+            ["title"] = "Der Biss des Basilisken",
             ["zone"] = "Verwüstete Lande",
         },
         [2603] = {
@@ -2241,6 +2409,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Was Geier gegen Seuchen schützt.",
+            ["title"] = "Lebensenergie des Geiers",
             ["zone"] = "Verwüstete Lande",
         },
         [2605] = {
@@ -2251,6 +2420,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein durstiger Goblin hat eine Idee.",
+            ["title"] = "Der durstige Goblin",
             ["zone"] = "Tanaris",
         },
         [2606] = {
@@ -2262,6 +2432,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das Getränk braucht mehr Geschmack.",
+            ["title"] = "Dem guten Geschmacke",
             ["zone"] = "Tanaris",
         },
         [2621] = {
@@ -2273,6 +2444,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Verschollene Befehle und ein Kommandant in Stonard.",
+            ["title"] = "Der Entehrte",
             ["zone"] = "Verwüstete Lande",
         },
         [2622] = {
@@ -2284,6 +2456,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Überlebender, der mehr wissen könnte.",
+            ["title"] = "Die fehlenden Befehle",
             ["zone"] = "Sümpfe des Elends",
         },
         [2623] = {
@@ -2294,6 +2467,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Murloc mit gestohlenen Befehlen.",
+            ["title"] = "Der Sumpfredner",
             ["zone"] = "Sümpfe des Elends",
         },
         [2641] = {
@@ -2304,6 +2478,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Geheimzutat aus dem Hinterland.",
+            ["title"] = "Sprinkles Geheimzutat",
             ["zone"] = "Tanaris",
         },
         [2661] = {
@@ -2315,6 +2490,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Pulver für Marin.",
+            ["title"] = "Lieferung für Marin",
             ["zone"] = "Tanaris",
         },
         [2662] = {
@@ -2325,6 +2501,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das Elixier ist fast fertig.",
+            ["title"] = "Noggenfogger-Elixier",
             ["zone"] = "Tanaris",
         },
         [2681] = {
@@ -2336,6 +2513,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gefangene Seelen an alten Steinen.",
+            ["title"] = "Die Steine, die uns binden",
             ["zone"] = "Verwüstete Lande",
         },
         [2701] = {
@@ -2346,6 +2524,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Erbstück für den Kampf gegen die Legion.",
+            ["title"] = "Helden der Vergangenheit",
             ["zone"] = "Verwüstete Lande",
         },
         [2702] = {
@@ -2357,6 +2536,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Dank im Namen alter Helden.",
+            ["title"] = "Helden der Vergangenheit",
             ["zone"] = "Verwüstete Lande",
         },
         [2721] = {
@@ -2368,6 +2548,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein verschollener Lieutenant.",
+            ["title"] = "Kirith",
             ["zone"] = "Verwüstete Lande",
         },
         [2741] = {
@@ -2375,6 +2556,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Maschine für Hippogryphen-Eier.",
+            ["title"] = "Der Super-Ei-O-Mat",
             ["zone"] = "Tanaris",
         },
         [2742] = {
@@ -2385,6 +2567,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein gefangener Troll bittet um Hilfe.",
+            ["title"] = "Rin'ji steckt in der Falle!",
             ["zone"] = "Hinterland",
         },
         [2743] = {
@@ -2396,6 +2579,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Neues Wissen für den gefallenen Helden.",
+            ["title"] = "Der Mantel der Dunkelheit",
             ["zone"] = "Verwüstete Lande",
         },
         [2744] = {
@@ -2407,6 +2591,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Dämonenjäger in Azshara.",
+            ["title"] = "Der Dämonenjäger",
             ["zone"] = "Verwüstete Lande",
         },
         [2766] = {
@@ -2417,6 +2602,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Metallei, das mit Gnomenstimme spricht.",
+            ["title"] = "Findet OOX-22/FE!",
             ["zone"] = "Feralas",
         },
         [2767] = {
@@ -2427,6 +2613,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Roboter braucht Geleitschutz zur Küste.",
+            ["title"] = "Die Rettung von OOX-22/FE",
             ["zone"] = "Feralas",
         },
         [2781] = {
@@ -2434,6 +2621,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Anführer der Wüstenläufer wird gesucht.",
+            ["title"] = "GESUCHT: Kalif Skorpidstich",
             ["zone"] = "Tanaris",
         },
         [2782] = {
@@ -2444,6 +2632,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Tafel voller rätselhafter Zeichen.",
+            ["title"] = "Rin'jis Geheimnis",
             ["zone"] = "Hinterland",
         },
         [2784] = {
@@ -2454,6 +2643,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Geist will gehört werden.",
+            ["title"] = "In Ungnade fallen",
             ["zone"] = "Verwüstete Lande",
         },
         [2801] = {
@@ -2465,6 +2655,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Held erzählt weiter.",
+            ["title"] = "Eine Geschichte voller Leid",
             ["zone"] = "Verwüstete Lande",
         },
         [2822] = {
@@ -2472,6 +2663,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Lederverarbeiter will nur das Beste.",
+            ["title"] = "Das Zeichen der Qualität",
             ["zone"] = "Feralas",
         },
         [2862] = {
@@ -2482,6 +2674,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gnolle bedrängen das Camp Mojache.",
+            ["title"] = "Krieg gegen die Waldpfoten",
             ["zone"] = "Feralas",
         },
         [2863] = {
@@ -2493,6 +2686,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein schneller Schlag gegen die Anführer der Gnolle.",
+            ["title"] = "Schlag gegen die Alphas",
             ["zone"] = "Feralas",
         },
         [2872] = {
@@ -2503,6 +2697,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Wette um den besten Rum.",
+            ["title"] = "Stoleys Schuld",
             ["zone"] = "Tanaris",
         },
         [2873] = {
@@ -2514,6 +2709,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Piraten haben den Rum gestohlen.",
+            ["title"] = "Stoleys Lieferung",
             ["zone"] = "Tanaris",
         },
         [2874] = {
@@ -2524,6 +2720,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Flasche Rum entscheidet die Wette.",
+            ["title"] = "Lieferung für MacKinley",
             ["zone"] = "Tanaris",
         },
         [2875] = {
@@ -2531,6 +2728,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Pirat wird gesucht.",
+            ["title"] = "GESUCHT: Andre Feuerbart",
             ["zone"] = "Tanaris",
         },
         [2876] = {
@@ -2538,6 +2736,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Pläne für Überfälle auf See.",
+            ["title"] = "Schiffzeitpläne",
             ["zone"] = "Tanaris",
         },
         [2902] = {
@@ -2549,6 +2748,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Wer plant die Angriffe der Gnolle?",
+            ["title"] = "Waldpfotennachforschung",
             ["zone"] = "Feralas",
         },
         [2903] = {
@@ -2559,6 +2759,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Pläne, die jemand deuten muss.",
+            ["title"] = "Die Schlachtpläne",
             ["zone"] = "Feralas",
         },
         [2932] = {
@@ -2566,6 +2767,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Pike voller Schädel als Warnung.",
+            ["title"] = "Grausige Botschaft",
             ["zone"] = "Hinterland",
         },
         [2933] = {
@@ -2576,6 +2778,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Grünes Gift in Trollhänden.",
+            ["title"] = "Giftflaschen",
             ["zone"] = "Hinterland",
         },
         [2934] = {
@@ -2587,6 +2790,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Frisches Gift für die Forschung.",
+            ["title"] = "Unbeschädigter Giftbeutel",
             ["zone"] = "Hinterland",
         },
         [2935] = {
@@ -2598,6 +2802,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Rat aus Sen'jin.",
+            ["title"] = "Konsultiert Meister Gadrin",
             ["zone"] = "Hinterland",
         },
         [2936] = {
@@ -2615,6 +2820,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gift von einem Spinnengott.",
+            ["title"] = "Die Beschwörung von Shadra",
             ["zone"] = "Hinterland",
         },
         [2938] = {
@@ -2625,6 +2831,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine gefährliche Probe für Undercity.",
+            ["title"] = "Gift für Undercity",
             ["zone"] = "Hinterland",
         },
         [2954] = {
@@ -2635,6 +2842,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein steinerner Wächter vor Uldum.",
+            ["title"] = "Der Steinbehüter",
             ["zone"] = "Tanaris",
         },
         [2973] = {
@@ -2645,6 +2853,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Geschenk für Korrin.",
+            ["title"] = "Schimmer für einen neuen Umhang",
             ["zone"] = "Feralas",
         },
         [2974] = {
@@ -2656,6 +2865,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Fremde Tauren in den Wäldern von Feralas.",
+            ["title"] = "Eine grausige Entdeckung",
             ["zone"] = "Feralas",
         },
         [2975] = {
@@ -2666,6 +2876,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Oger auf dem Vormarsch.",
+            ["title"] = "Die Oger von Feralas",
             ["zone"] = "Feralas",
         },
         [2976] = {
@@ -2676,6 +2887,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Kiste voller Hörner für Orgrimmar.",
+            ["title"] = "Eine grausige Entdeckung",
             ["zone"] = "Feralas",
         },
         [2978] = {
@@ -2686,6 +2898,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine schmutzige Rolle voller Ogerzeichen.",
+            ["title"] = "Die Gordunnischriftrolle",
             ["zone"] = "Feralas",
         },
         [2979] = {
@@ -2697,6 +2910,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Oger planen etwas Dunkles.",
+            ["title"] = "Dunkle Zeremonie",
             ["zone"] = "Feralas",
         },
         [2980] = {
@@ -2707,6 +2921,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Stärkere Oger in alten Ruinen.",
+            ["title"] = "Die Oger von Feralas",
             ["zone"] = "Feralas",
         },
         [2981] = {
@@ -2721,6 +2936,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin wittert ein Geschäft.",
+            ["title"] = "Gordunnikobalt",
             ["zone"] = "Feralas",
         },
         [3002] = {
@@ -2731,6 +2947,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Kugel für einen Magier in Orgrimmar.",
+            ["title"] = "Die Gordunnikugel",
             ["zone"] = "Feralas",
         },
         [3062] = {
@@ -2738,6 +2955,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das Herz einer Harpyienkönigin.",
+            ["title"] = "Dunkles Herz",
             ["zone"] = "Feralas",
         },
         [3063] = {
@@ -2745,6 +2963,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine alte Rechnung mit den Harpyien.",
+            ["title"] = "Rache an den Nordschwingen",
             ["zone"] = "Feralas",
         },
         [3121] = {
@@ -2755,6 +2974,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schrumpfkopf als Bezahlung.",
+            ["title"] = "Eine seltsame Anforderung",
             ["zone"] = "Feralas",
         },
         [3122] = {
@@ -2765,6 +2985,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Kräuter für den Hexendoktor.",
+            ["title"] = "Kehrt zu Hexendoktor Uzer'i zurück",
             ["zone"] = "Feralas",
         },
         [3123] = {
@@ -2776,6 +2997,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine erste Probe für ein Geistergefäß.",
+            ["title"] = "Das Gefäß wird getestet",
             ["zone"] = "Feralas",
         },
         [3124] = {
@@ -2787,6 +3009,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Geist der Hippogryphen.",
+            ["title"] = "Muisek von Hippogryphen",
             ["zone"] = "Feralas",
         },
         [3125] = {
@@ -2798,6 +3021,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zarte Flügel, starker Geist.",
+            ["title"] = "Muisek von Feendrachen",
             ["zone"] = "Feralas",
         },
         [3126] = {
@@ -2809,6 +3033,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Kraft der Waldhüter.",
+            ["title"] = "Muisek von Treants",
             ["zone"] = "Feralas",
         },
         [3127] = {
@@ -2819,6 +3044,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der letzte und größte Fang.",
+            ["title"] = "Muisek von Bergriesen",
             ["zone"] = "Feralas",
         },
         [3128] = {
@@ -2826,6 +3052,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Holz, Stein und Sehnen für ein Ritual.",
+            ["title"] = "Natürliche Materialien",
             ["zone"] = "Feralas",
         },
         [3129] = {
@@ -2833,6 +3060,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Geister, gebunden in Waffen.",
+            ["title"] = "Waffen des Geistes",
             ["zone"] = "Feralas",
         },
         [3141] = {
@@ -2844,6 +3072,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Dämonenjäger erzählt seine Geschichte.",
+            ["title"] = "Loramus",
             ["zone"] = "Azshara",
         },
         [3161] = {
@@ -2851,6 +3080,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin auf Schatzsuche.",
+            ["title"] = "Gahz'ridian",
             ["zone"] = "Tanaris",
         },
         [32] = {
@@ -2861,6 +3091,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Bericht für einen Fachmann in Orgrimmar.",
+            ["title"] = "Aufstieg der Silithid",
             ["zone"] = "Tanaris",
         },
         [3261] = {
@@ -2872,6 +3103,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein neuer Lehrmeister wartet im Süden.",
+            ["title"] = "Jorn Skyseer",
             ["zone"] = "Brachland",
         },
         [3281] = {
@@ -2882,6 +3114,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das Silber ist noch nicht wieder da.",
+            ["title"] = "Gestohlenes Silber",
             ["zone"] = "Brachland",
         },
         [3301] = {
@@ -2892,6 +3125,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Probe für eine Druidin in der Ferne.",
+            ["title"] = "Mura Runetotem",
             ["zone"] = "Brachland",
         },
         [3362] = {
@@ -2899,6 +3133,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Pflanzenwesen versperren ein Tal.",
+            ["title"] = "Disteltal",
             ["zone"] = "Tanaris",
         },
         [3369] = {
@@ -2909,6 +3144,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Splitter voller verstörender Bilder.",
+            ["title"] = "Alptraum",
             ["zone"] = "Brachland",
         },
         [3374] = {
@@ -2919,6 +3155,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schwur, der Opfer verlangt.",
+            ["title"] = "Die Essenz des Eranikus",
             ["zone"] = "Sümpfe des Elends",
         },
         [338] = {
@@ -2929,6 +3166,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein verwehtes Manuskript muss zusammengesetzt werden.",
+            ["title"] = "Die Grünen Hügel des Schlingendorntals",
             ["zone"] = "Schlingendorntal",
         },
         [3380] = {
@@ -2943,6 +3181,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Naga bedrohen eine Schiffsmannschaft an der Küste.",
+            ["title"] = "Eine Mannschaft in Bedrängnis",
             ["zone"] = "Azshara",
         },
         [339] = {
@@ -2950,6 +3189,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Seiten des ersten Kapitels fehlen noch.",
+            ["title"] = "Kapitel I",
             ["zone"] = "Schlingendorntal",
         },
         [340] = {
@@ -2957,6 +3197,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Seiten des zweiten Kapitels fehlen noch.",
+            ["title"] = "Kapitel II",
             ["zone"] = "Schlingendorntal",
         },
         [341] = {
@@ -2964,6 +3205,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Seiten des dritten Kapitels fehlen noch.",
+            ["title"] = "Kapitel III",
             ["zone"] = "Schlingendorntal",
         },
         [342] = {
@@ -2971,6 +3213,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die letzten Seiten des Manuskripts fehlen noch.",
+            ["title"] = "Kapitel IV",
             ["zone"] = "Schlingendorntal",
         },
         [3441] = {
@@ -2978,6 +3221,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Fremder mit einer Geschichte.",
+            ["title"] = "Göttliche Vergeltung",
             ["zone"] = "Sengende Schlucht",
         },
         [3442] = {
@@ -2989,6 +3233,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zutaten für eine besondere Fackel.",
+            ["title"] = "Die fehlerlose Flamme",
             ["zone"] = "Sengende Schlucht",
         },
         [3443] = {
@@ -3000,6 +3245,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Dolche für einen Fackelschaft.",
+            ["title"] = "Das Schmieden des Schafts",
             ["zone"] = "Sengende Schlucht",
         },
         [3444] = {
@@ -3010,6 +3256,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Stein mit einem rätselhaften Zeichen.",
+            ["title"] = "Der runde Stein",
             ["zone"] = "Tanaris",
         },
         [3452] = {
@@ -3021,6 +3268,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Symbol für die Hülle der Flamme.",
+            ["title"] = "Die Ummantelung der Flamme",
             ["zone"] = "Sengende Schlucht",
         },
         [3453] = {
@@ -3032,6 +3280,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Fackel nimmt Gestalt an.",
+            ["title"] = "Die Fackel der Vergeltung",
             ["zone"] = "Sengende Schlucht",
         },
         [3454] = {
@@ -3042,6 +3291,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Fackel wartet auf ihren Träger.",
+            ["title"] = "Die Fackel der Vergeltung",
             ["zone"] = "Sengende Schlucht",
         },
         [3462] = {
@@ -3053,6 +3303,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Weitere Anweisungen für die Fackel.",
+            ["title"] = "Knappe Maltrake",
             ["zone"] = "Sengende Schlucht",
         },
         [3463] = {
@@ -3063,6 +3314,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Vier Türme sollen brennen.",
+            ["title"] = "Setzt sie in Brand!",
             ["zone"] = "Sengende Schlucht",
         },
         [348] = {
@@ -3070,6 +3322,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein kranker Goblin braucht ein ganz besonderes Heilmittel.",
+            ["title"] = "Schlingendornfieber",
             ["zone"] = "Schlingendorntal",
         },
         [3481] = {
@@ -3080,6 +3333,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Truhe als kleiner Lohn.",
+            ["title"] = "Plunder...",
             ["zone"] = "Sengende Schlucht",
         },
         [349] = {
@@ -3087,6 +3341,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Hexendoktor will Gorillazähne für sein Ritual.",
+            ["title"] = "Schlingendornfieber",
             ["zone"] = "Schlingendorntal",
         },
         [3501] = {
@@ -3097,6 +3352,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Auch Bruchstücke sind etwas wert.",
+            ["title"] = "Im Dutzend besser",
             ["zone"] = "Verwüstete Lande",
         },
         [3504] = {
@@ -3136,6 +3392,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Ritual soll den Weg weisen.",
+            ["title"] = "Den Zauberschutz brechen",
             ["zone"] = "Azshara",
         },
         [3509] = {
@@ -3147,6 +3404,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Name, der einen Dämon verwundbar macht.",
+            ["title"] = "Der Name der Bestie",
             ["zone"] = "Azshara",
         },
         [351] = {
@@ -3157,6 +3415,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein abgestürzter Roboter ruft um Hilfe.",
+            ["title"] = "Findet OOX-17/TN!",
             ["zone"] = "Tanaris",
         },
         [3510] = {
@@ -3168,6 +3427,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Meeresriese will Rache an einer Hydra.",
+            ["title"] = "Der Name der Bestie",
             ["zone"] = "Azshara",
         },
         [3511] = {
@@ -3179,6 +3439,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Name und Härter für Loramus.",
+            ["title"] = "Der Name der Bestie",
             ["zone"] = "Azshara",
         },
         [3512] = {
@@ -3189,6 +3450,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Drache, gefangen in Albträumen.",
+            ["title"] = "Mit Eranikus' eigenen Worten",
             ["zone"] = "Sümpfe des Elends",
         },
         [3513] = {
@@ -3199,6 +3461,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein rätselhaftes Schreiben der Elfen.",
+            ["title"] = "Die runenverzierte Rolle",
             ["zone"] = "Brachland",
         },
         [3514] = {
@@ -3209,6 +3472,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Grenze, die respektiert werden soll.",
+            ["title"] = "Hordenpräsenz",
             ["zone"] = "Brachland",
         },
         [3517] = {
@@ -3216,6 +3480,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Wertvolle Tafeln aus alten Ruinen.",
+            ["title"] = "Wissen stehlen",
             ["zone"] = "Azshara",
         },
         [3518] = {
@@ -3227,6 +3492,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Schrifttafel für eine Älteste in Thunder Bluff.",
+            ["title"] = "Lieferung an Magatha Grimmtotem",
             ["zone"] = "Azshara",
         },
         [3520] = {
@@ -3237,6 +3503,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Troll jagt Vogelgeister.",
+            ["title"] = "Kreischergeister",
             ["zone"] = "Tanaris",
         },
         [3541] = {
@@ -3248,6 +3515,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine heimliche Lieferung nach Orgrimmar.",
+            ["title"] = "Lieferung an Jes'rimon",
             ["zone"] = "Azshara",
         },
         [3542] = {
@@ -3259,6 +3527,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Schrifttafel für die Magier von Undercity.",
+            ["title"] = "Lieferung an Andron Gant",
             ["zone"] = "Azshara",
         },
         [3561] = {
@@ -3270,6 +3539,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die letzte Tafel geht an einen unheimlichen Erzmagier.",
+            ["title"] = "Lieferung für Erzmagier Xylem",
             ["zone"] = "Azshara",
         },
         [3562] = {
@@ -3280,6 +3550,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Nachricht über die Bezahlung.",
+            ["title"] = "Magathas Bezahlung für Jediga",
             ["zone"] = "Azshara",
         },
         [3563] = {
@@ -3290,6 +3561,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein zufriedener Käufer in Orgrimmar.",
+            ["title"] = "Jes'rimons Bezahlung für Jediga",
             ["zone"] = "Azshara",
         },
         [3564] = {
@@ -3300,6 +3572,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Notiz aus Undercity.",
+            ["title"] = "Androns Bezahlung für Jediga",
             ["zone"] = "Azshara",
         },
         [3565] = {
@@ -3310,6 +3583,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Antwort des Erzmagiers.",
+            ["title"] = "Xylems Bezahlung für Jediga",
             ["zone"] = "Azshara",
         },
         [3567] = {
@@ -3317,6 +3591,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Aussicht mit Haken.",
+            ["title"] = "An die Spitze",
             ["zone"] = "Feralas",
         },
         [3601] = {
@@ -3324,6 +3599,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein betrogener Goblin will seine Ausrüstung zurück.",
+            ["title"] = "Kim'jael, fürwahr!",
             ["zone"] = "Azshara",
         },
         [3602] = {
@@ -3334,6 +3610,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Harte Kristalle für eine Waffe gegen Dämonen.",
+            ["title"] = "Azsharit",
             ["zone"] = "Azshara",
         },
         [3621] = {
@@ -3345,6 +3622,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schmied im Schlingendorntal.",
+            ["title"] = "Die Herstellung von Teufelsbann",
             ["zone"] = "Azshara",
         },
         [3625] = {
@@ -3356,6 +3634,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Waffe gegen Razelikh entsteht.",
+            ["title"] = "Verzauberte Azsharit-Teufelswaffe",
             ["zone"] = "Schlingendorntal",
         },
         [3626] = {
@@ -3367,6 +3646,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zurück zum gefallenen Helden.",
+            ["title"] = "Rückkehr in die verwüsteten Lande",
             ["zone"] = "Schlingendorntal",
         },
         [3627] = {
@@ -3378,6 +3658,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Drei Diener, drei Amulette.",
+            ["title"] = "Das zerbrochene Amulett vereinen",
             ["zone"] = "Verwüstete Lande",
         },
         [3628] = {
@@ -3388,6 +3669,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Kampf gegen den Entweiher.",
+            ["title"] = "Ihr seid Rakh'likh, Dämon",
             ["zone"] = "Verwüstete Lande",
         },
         [3783] = {
@@ -3398,6 +3680,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Umi hat ein Geheimprojekt.",
+            ["title"] = "Sind wir endlich da, Yeti?",
             ["zone"] = "Winterspring",
         },
         [379] = {
@@ -3408,6 +3691,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Wasser gegen eine Kraftquelle.",
+            ["title"] = "Durstlöscher",
             ["zone"] = "Tanaris",
         },
         [3821] = {
@@ -3418,6 +3702,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Kriegerin, die nicht zurückkam.",
+            ["title"] = "Schreckensfels",
             ["zone"] = "Ödland",
         },
         [3822] = {
@@ -3428,6 +3713,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Ehering soll zu Thal'trak nach Kargath zurück.",
+            ["title"] = "Krom'Grul",
             ["zone"] = "Brennende Steppe",
         },
         [3844] = {
@@ -3438,6 +3724,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Floß, gestrandet an einem Tümpel.",
+            ["title"] = "Es ist für jeden ein Geheimnis",
             ["zone"] = "Un'Goro Krater",
         },
         [3845] = {
@@ -3449,6 +3736,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Wem gehört dieses Bündel?",
+            ["title"] = "Es ist für jeden ein Geheimnis",
             ["zone"] = "Un'Goro Krater",
         },
         [3881] = {
@@ -3456,6 +3744,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Expedition hat ihre Vorräte verloren.",
+            ["title"] = "Rettungsexpedition",
             ["zone"] = "Un'Goro Krater",
         },
         [3882] = {
@@ -3463,6 +3752,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Knochen gesucht, gern von lebenden Tieren.",
+            ["title"] = "Knochenklappern",
             ["zone"] = "Un'Goro Krater",
         },
         [3883] = {
@@ -3470,6 +3760,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Insekten, die nicht hierher gehören.",
+            ["title"] = "Eine fremdartige Ökologie",
             ["zone"] = "Un'Goro Krater",
         },
         [3884] = {
@@ -3477,6 +3768,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Tagebuch, das von einer Flucht erzählt.",
+            ["title"] = "Willidens Tagebuch",
             ["zone"] = "Un'Goro Krater",
         },
         [3908] = {
@@ -3488,6 +3780,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Mann ohne Gedächtnis und sein Schwert.",
+            ["title"] = "Es ist für jeden ein Geheimnis",
             ["zone"] = "Un'Goro Krater",
         },
         [3909] = {
@@ -3499,6 +3792,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Elixier für ein schwieriges Gespräch.",
+            ["title"] = "Das Videre-Elixier",
             ["zone"] = "Un'Goro Krater",
         },
         [3912] = {
@@ -3510,6 +3804,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Treffen, das starke Nerven verlangt.",
+            ["title"] = "Treffen am Grab",
             ["zone"] = "Un'Goro Krater",
         },
         [3913] = {
@@ -3521,6 +3816,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Grabstein mit einem Geheimnis.",
+            ["title"] = "Grabesstille",
             ["zone"] = "Un'Goro Krater",
         },
         [3914] = {
@@ -3532,6 +3828,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das Schwert kehrt zu seinem Besitzer zurück.",
+            ["title"] = "Linkens Schwert",
             ["zone"] = "Un'Goro Krater",
         },
         [3921] = {
@@ -3543,6 +3840,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Tüftlerin soll es richten.",
+            ["title"] = "Wenikee Boltbucket",
             ["zone"] = "Brachland",
         },
         [3922] = {
@@ -3553,6 +3851,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ersatzteile aus feindlichen Beständen.",
+            ["title"] = "Nugget-Patronen",
             ["zone"] = "Brachland",
         },
         [3923] = {
@@ -3564,6 +3863,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Expertin für fremde Technik.",
+            ["title"] = "Rilli Greasygob",
             ["zone"] = "Brachland",
         },
         [3924] = {
@@ -3574,6 +3874,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Handbuch in vielen Stücken.",
+            ["title"] = "Samophlang-Handbuch",
             ["zone"] = "Brachland",
         },
         [3941] = {
@@ -3585,6 +3886,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Vielleicht erinnert sich die Gnomin.",
+            ["title"] = "Die Hilfe des Gnoms",
             ["zone"] = "Un'Goro Krater",
         },
         [3942] = {
@@ -3596,6 +3898,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Spur führt in den Teufelswald.",
+            ["title"] = "Linkens Andenken",
             ["zone"] = "Un'Goro Krater",
         },
         [3961] = {
@@ -3607,6 +3910,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Totem für ein verlorenes Gedächtnis.",
+            ["title"] = "Linkens Abenteuer",
             ["zone"] = "Un'Goro Krater",
         },
         [3962] = {
@@ -3617,6 +3921,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Allein ist es gefährlich.",
+            ["title"] = "Allein ist es gefährlich",
             ["zone"] = "Un'Goro Krater",
         },
         [4005] = {
@@ -3628,6 +3933,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Wesen aus Wasser soll ein Totem formen.",
+            ["title"] = "Aquementas",
             ["zone"] = "Un'Goro Krater",
         },
         [4021] = {
@@ -3638,6 +3944,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Zentauren schlagen zurück.",
+            ["title"] = "Gegenangriff!",
             ["zone"] = "Brachland",
         },
         [4022] = {
@@ -3649,6 +3956,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Beweis für einen misstrauischen Fremden.",
+            ["title"] = "Eine Kostprobe der Flamme",
             ["zone"] = "Brennende Steppe",
         },
         [4023] = {
@@ -3659,6 +3967,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Fremder hält dich für unwürdig.",
+            ["title"] = "Eine Kostprobe der Flamme",
             ["zone"] = "Brennende Steppe",
         },
         [4041] = {
@@ -3666,6 +3975,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein gesprächiger Alchemist.",
+            ["title"] = "Das Videre-Elixier",
             ["zone"] = "Feralas",
         },
         [4061] = {
@@ -3676,6 +3986,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Woher kommen die Maschinen?",
+            ["title"] = "Aufstieg der Maschinen",
             ["zone"] = "Brennende Steppe",
         },
         [4062] = {
@@ -3687,6 +3998,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Wer hat diese Maschinen gebaut?",
+            ["title"] = "Aufstieg der Maschinen",
             ["zone"] = "Ödland",
         },
         [4084] = {
@@ -3698,6 +4010,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Wie bricht man eine böse Aura?",
+            ["title"] = "Silberherz",
             ["zone"] = "Un'Goro Krater",
         },
         [4102] = {
@@ -3705,6 +4018,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ihr Wissen über die kranken Pflanzen teilt sie nicht mit jedem.",
+            ["title"] = "Den Teufelswald säubern",
             ["zone"] = "Teufelswald",
         },
         [4120] = {
@@ -3712,6 +4026,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Wie stark macht die Verderbnis?",
+            ["title"] = "Die Kraft der Verderbnis",
             ["zone"] = "Feralas",
         },
         [4121] = {
@@ -3736,6 +4051,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zwei Gefährten, ein Streit und viele Pflanzen.",
+            ["title"] = "Larion und Muigin",
             ["zone"] = "Un'Goro Krater",
         },
         [4146] = {
@@ -3754,6 +4070,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zeit für ein Gerät aus Ratchet.",
+            ["title"] = "Marvons Werkstatt",
             ["zone"] = "Un'Goro Krater",
         },
         [4148] = {
@@ -3764,6 +4081,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Probe, um den Schrumpfer einzustellen.",
+            ["title"] = "Blutblütenschrumpfer",
             ["zone"] = "Un'Goro Krater",
         },
         [4243] = {
@@ -3774,6 +4092,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Maschine ist im Affengebiet verschollen.",
+            ["title"] = "Chasing A-Me 01",
             ["zone"] = "Un'Goro Krater",
         },
         [4244] = {
@@ -3784,6 +4103,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Mithrilgehäuse für eine Reparatur.",
+            ["title"] = "Chasing A-Me 01",
             ["zone"] = "Un'Goro Krater",
         },
         [4245] = {
@@ -3794,6 +4114,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Geleitschutz durch das Gebiet der Gorillas.",
+            ["title"] = "Chasing A-Me 01",
             ["zone"] = "Un'Goro Krater",
         },
         [4284] = {
@@ -3801,6 +4122,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Bunte Kristalle voller Rätsel.",
+            ["title"] = "Machtkristalle",
             ["zone"] = "Un'Goro Krater",
         },
         [4285] = {
@@ -3811,6 +4133,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gibt es den Nordpylonen wirklich?",
+            ["title"] = "Der Nordpylon",
             ["zone"] = "Un'Goro Krater",
         },
         [4287] = {
@@ -3821,6 +4144,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Steht im Osten ein Pylon?",
+            ["title"] = "Der Ostpylon",
             ["zone"] = "Un'Goro Krater",
         },
         [4288] = {
@@ -3831,6 +4155,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Pylon im Westen soll Antworten liefern.",
+            ["title"] = "Der Westpylon",
             ["zone"] = "Un'Goro Krater",
         },
         [4289] = {
@@ -3838,6 +4163,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Jagd zu Ehren der Erdenmutter.",
+            ["title"] = "Die Affen von Un'Goro",
             ["zone"] = "Un'Goro Krater",
         },
         [4290] = {
@@ -3848,6 +4174,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine alte Rechnung mit einem Raubtier.",
+            ["title"] = "Lar'korwis Mahl",
             ["zone"] = "Un'Goro Krater",
         },
         [4291] = {
@@ -3859,6 +4186,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Duft als Lockmittel.",
+            ["title"] = "Lar'korwis Fährte",
             ["zone"] = "Un'Goro Krater",
         },
         [4292] = {
@@ -3869,6 +4197,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zwei Lockmittel für ein Raubtier.",
+            ["title"] = "Ein Köder für Lar'korwi",
             ["zone"] = "Un'Goro Krater",
         },
         [4296] = {
@@ -3876,6 +4205,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das Wissen der Sieben soll reich machen.",
+            ["title"] = "Schrifttafel der Sieben",
             ["zone"] = "Brennende Steppe",
         },
         [4301] = {
@@ -3886,6 +4216,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der mächtigste Affe des Kraters.",
+            ["title"] = "Der mächtige U'cha",
             ["zone"] = "Un'Goro Krater",
         },
         [4321] = {
@@ -3893,6 +4224,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Moment zum Rechnen.",
+            ["title"] = "Die Sache verstehen",
             ["zone"] = "Un'Goro Krater",
         },
         [4402] = {
@@ -3903,6 +4235,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Koch, der sich nach etwas Frischem sehnt.",
+            ["title"] = "Galgars Kaktusapfel Surprise",
             ["zone"] = "Tal der Prüfungen",
         },
         [4449] = {
@@ -3913,6 +4246,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Jemand sitzt im Plumpsklo fest.",
+            ["title"] = "Eingesperrt!",
             ["zone"] = "Sengende Schlucht",
         },
         [4450] = {
@@ -3923,6 +4257,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein liegen gebliebener Auftrag aus Gadgetzan.",
+            ["title"] = "Geschäftsbuch aus Tanaris",
             ["zone"] = "Sengende Schlucht",
         },
         [4451] = {
@@ -3930,6 +4265,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schlüssel sucht sein Schloss.",
+            ["title"] = "Der Schlüssel zur Freiheit",
             ["zone"] = "Sengende Schlucht",
         },
         [4491] = {
@@ -3940,6 +4276,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein erschöpfter Freund auf dem Heimweg.",
+            ["title"] = "Etwas Hilfe von guten Freunden",
             ["zone"] = "Un'Goro Krater",
         },
         [4492] = {
@@ -3947,6 +4284,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Freund ist nicht zurückgekehrt.",
+            ["title"] = "Verloren!",
             ["zone"] = "Un'Goro Krater",
         },
         [4496] = {
@@ -3954,6 +4292,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Köder für eine Königin.",
+            ["title"] = "Dschungelei",
             ["zone"] = "Tanaris",
         },
         [4501] = {
@@ -3961,6 +4300,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Aushang sucht Pterrordaxjäger.",
+            ["title"] = "Vorsicht, Pterrordax!",
             ["zone"] = "Un'Goro Krater",
         },
         [4502] = {
@@ -3968,6 +4308,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Asche für eine Tüftlerin in Ratchet.",
+            ["title"] = "Vulkanische Aktivität",
             ["zone"] = "Un'Goro Krater",
         },
         [4503] = {
@@ -3975,6 +4316,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin will fliegen, aber nicht reiten.",
+            ["title"] = "Shizzles Flieger",
             ["zone"] = "Un'Goro Krater",
         },
         [4504] = {
@@ -3982,6 +4324,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Klebriger Teer für ein gutes Geschäft.",
+            ["title"] = "Superkleber",
             ["zone"] = "Tanaris",
         },
         [4505] = {
@@ -3992,6 +4335,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Verlassene hat Pläne mit verderbtem Wasser und einer Katze.",
+            ["title"] = "Brunnen der Verderbnis",
             ["zone"] = "Teufelswald",
         },
         [4506] = {
@@ -4002,6 +4346,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Kätzchen, ein Korb und ein verderbter Mondbrunnen.",
+            ["title"] = "Verderbte Säbler",
             ["zone"] = "Teufelswald",
         },
         [4507] = {
@@ -4012,6 +4357,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Köder ist fertig, jetzt kommt die Königin.",
+            ["title"] = "Bauer schlägt Dame",
             ["zone"] = "Tanaris",
         },
         [4509] = {
@@ -4023,6 +4369,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gadgetzan braucht die Hilfe der Horde.",
+            ["title"] = "Die Ruhe vor dem Sturm",
             ["zone"] = "Tanaris",
         },
         [4521] = {
@@ -4033,6 +4380,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Was bewachen die Eulenbestien von Winterspring?",
+            ["title"] = "Wilde Wächter",
             ["zone"] = "Teufelswald",
         },
         [4542] = {
@@ -4043,6 +4391,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine dringende Warnung für den Freiwindposten.",
+            ["title"] = "Nachricht zum Freiwindposten",
             ["zone"] = "Tausend Nadeln",
         },
         [4621] = {
@@ -4053,6 +4402,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Admiralsrang gegen zwei Köpfe aus Booty Bay.",
+            ["title"] = "Holla, Admiral!",
             ["zone"] = "Schlingendorntal",
         },
         [4641] = {
@@ -4063,6 +4413,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein erster Schritt in den Dienst der Horde.",
+            ["title"] = "Euer Platz in der Welt",
             ["zone"] = "Tal der Prüfungen",
         },
         [4721] = {
@@ -4073,6 +4424,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Höhlen in Winterspring und Eulenbestien, die den Verstand verloren haben.",
+            ["title"] = "Wilde Wächter",
             ["zone"] = "Teufelswald",
         },
         [4726] = {
@@ -4083,6 +4435,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine neue Erfindung braucht einen Testlauf.",
+            ["title"] = "Brutlingessenz",
             ["zone"] = "Brennende Steppe",
         },
         [4734] = {
@@ -4108,6 +4461,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Weiter nach Norden, zu noch wilderen Eulenbestien.",
+            ["title"] = "Wilde Wächter",
             ["zone"] = "Teufelswald",
         },
         [4767] = {
@@ -4115,6 +4469,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eier für die Windreiter.",
+            ["title"] = "Windreiter",
             ["zone"] = "Tausend Nadeln",
         },
         [4770] = {
@@ -4122,6 +4477,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein verirrter Forscher im Steilhang.",
+            ["title"] = "Auf der Heimreise",
             ["zone"] = "Tausend Nadeln",
         },
         [4787] = {
@@ -4133,6 +4489,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Ei, das einen Gott halten kann.",
+            ["title"] = "Das uralte Ei",
             ["zone"] = "Hinterland",
         },
         [4808] = {
@@ -4144,6 +4501,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Brief nach Winterspring.",
+            ["title"] = "Felnok Steelspring",
             ["zone"] = "Brennende Steppe",
         },
         [4809] = {
@@ -4155,6 +4513,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Kälte, gesammelt in einem Horn.",
+            ["title"] = "Hörner der Eiswindschimären",
             ["zone"] = "Winterspring",
         },
         [4810] = {
@@ -4165,6 +4524,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Paket für Tinkee.",
+            ["title"] = "Rückkehr zu Tinkee",
             ["zone"] = "Winterspring",
         },
         [4821] = {
@@ -4172,6 +4532,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein rätselhaftes Ei in einer Schlangenhöhle.",
+            ["title"] = "Fremdartiges Ei",
             ["zone"] = "Tausend Nadeln",
         },
         [4841] = {
@@ -4183,6 +4544,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Vergeltung an den Galak.",
+            ["title"] = "Befriedung der Zentauren",
             ["zone"] = "Tausend Nadeln",
         },
         [4842] = {
@@ -4193,6 +4555,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Was wärmt die Quellen wirklich?",
+            ["title"] = "Sonderbare Quellen",
             ["zone"] = "Winterspring",
         },
         [485] = {
@@ -4203,6 +4566,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Notsignal ruft um Hilfe.",
+            ["title"] = "Sucht OOX-09/HL!",
             ["zone"] = "Hinterland",
         },
         [4865] = {
@@ -4214,6 +4578,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine beunruhigende Beobachtung.",
+            ["title"] = "Wilde Schlange",
             ["zone"] = "Tausend Nadeln",
         },
         [4881] = {
@@ -4224,6 +4589,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Mordkomplott gegen einen Jäger.",
+            ["title"] = "Auftragsmordplan",
             ["zone"] = "Tausend Nadeln",
         },
         [4882] = {
@@ -4234,6 +4600,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine leuchtende Halskette gibt dir Rätsel auf.",
+            ["title"] = "Geheimnisse bewachen",
             ["zone"] = "Winterspring",
         },
         [4883] = {
@@ -4244,6 +4611,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Für Magie braucht es eine Expertin.",
+            ["title"] = "Geheimnisse bewahren",
             ["zone"] = "Winterspring",
         },
         [4904] = {
@@ -4251,6 +4619,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Gefangene will nach Hause.",
+            ["title"] = "Endlich frei",
             ["zone"] = "Tausend Nadeln",
         },
         [4921] = {
@@ -4258,6 +4627,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Krieger sucht seine Frau.",
+            ["title"] = "In der Schlacht vermisst",
             ["zone"] = "Brachland",
         },
         [494] = {
@@ -4265,6 +4635,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine eilige Botschaft für Tarrens Mühle.",
+            ["title"] = "Zeit zum Zuschlagen",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [496] = {
@@ -4275,6 +4646,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zutaten für ein Gift gegen die Menschen.",
+            ["title"] = "Elixier des Leidens",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [4966] = {
@@ -4285,6 +4657,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Jäger braucht Rückendeckung.",
+            ["title"] = "Kanati Greycloud schützen",
             ["zone"] = "Tausend Nadeln",
         },
         [4971] = {
@@ -4292,6 +4665,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Etwas frisst an der Zeit von Andorhal.",
+            ["title"] = "Eine Frage der Zeit",
             ["zone"] = "Westliche Pestländer",
         },
         [4972] = {
@@ -4302,6 +4676,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Uhren aus dem Schutt von Andorhal.",
+            ["title"] = "Tempus fugit",
             ["zone"] = "Westliche Pestländer",
         },
         [498] = {
@@ -4312,6 +4687,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zwei gefangene Krieger in Burg Durnholde.",
+            ["title"] = "Die Rettung",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [4984] = {
@@ -4322,6 +4698,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gnade für die kranken Wölfe.",
+            ["title"] = "Die Tierwelt leidet auch",
             ["zone"] = "Westliche Pestländer",
         },
         [4985] = {
@@ -4332,6 +4709,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Erlösung für die kranken Grizzlys.",
+            ["title"] = "Die Tierwelt leidet auch",
             ["zone"] = "Westliche Pestländer",
         },
         [4987] = {
@@ -4342,6 +4720,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein warmer Ast mit einer Botschaft.",
+            ["title"] = "Glyphenverzierter Eichenast",
             ["zone"] = "Westliche Pestländer",
         },
         [499] = {
@@ -4352,6 +4731,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein erster Test für ein neues Elixier.",
+            ["title"] = "Elixier des Leidens",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [501] = {
@@ -4362,6 +4742,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Löwenblut für ein Todesgebräu.",
+            ["title"] = "Elixier der Schmerzen",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [502] = {
@@ -4372,6 +4753,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Leckerbissen für einen Hofhund.",
+            ["title"] = "Elixier der Schmerzen",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5021] = {
@@ -4379,6 +4761,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Geist wartet auf ein Paket.",
+            ["title"] = "Besser spät als nie",
             ["zone"] = "Westliche Pestländer",
         },
         [5023] = {
@@ -4390,6 +4773,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Paket sucht seinen Empfänger.",
+            ["title"] = "Besser spät als nie",
             ["zone"] = "Westliche Pestländer",
         },
         [503] = {
@@ -4401,6 +4785,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Gefangener im Alteracgebirge.",
+            ["title"] = "Gol'dir",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5041] = {
@@ -4411,6 +4796,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Verlorene Vorräte in den Lagern der Stacheleber.",
+            ["title"] = "Vorräte für Crossroads",
             ["zone"] = "Brachland",
         },
         [5042] = {
@@ -4421,6 +4807,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Segen der Stärke.",
+            ["title"] = "Agammagans Kraft",
             ["zone"] = "Brachland",
         },
         [5043] = {
@@ -4431,6 +4818,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Segen der Beweglichkeit.",
+            ["title"] = "Agammagans Beweglichkeit",
             ["zone"] = "Brachland",
         },
         [5044] = {
@@ -4441,6 +4829,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Segen der Weisheit.",
+            ["title"] = "Weisheit von Agammagan",
             ["zone"] = "Brachland",
         },
         [5045] = {
@@ -4451,6 +4840,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Segen für den Geist.",
+            ["title"] = "Steigerung des Geistes",
             ["zone"] = "Brachland",
         },
         [5046] = {
@@ -4461,6 +4851,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Segen des Schutzes.",
+            ["title"] = "Klingenhaut",
             ["zone"] = "Brachland",
         },
         [5049] = {
@@ -4479,6 +4870,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein halber Glücksbringer für einen Geist.",
+            ["title"] = "Glücksbringer",
             ["zone"] = "Westliche Pestländer",
         },
         [5051] = {
@@ -4489,6 +4881,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die zweite Hälfte liegt irgendwo auf dem Hof.",
+            ["title"] = "Zwei Hälften vereint",
             ["zone"] = "Westliche Pestländer",
         },
         [5052] = {
@@ -4499,6 +4892,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Splitter mit der Kraft eines Halbgottes.",
+            ["title"] = "Blutsplitter von Agammagan",
             ["zone"] = "Brachland",
         },
         [5054] = {
@@ -4509,6 +4903,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Bär, der Jäger jagt.",
+            ["title"] = "Ursius von den Splitterzahnbären",
             ["zone"] = "Winterspring",
         },
         [5055] = {
@@ -4520,6 +4915,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Anmutig, schnell und tödlich.",
+            ["title"] = "Brumeran von den Eiswindschimären",
             ["zone"] = "Winterspring",
         },
         [5056] = {
@@ -4530,6 +4926,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Herrin der Frostsäbler wartet.",
+            ["title"] = "Shy-Rotam",
             ["zone"] = "Winterspring",
         },
         [5057] = {
@@ -4540,6 +4937,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein alter Freund will von deinen Taten hören.",
+            ["title"] = "Frühere Abenteuer",
             ["zone"] = "Winterspring",
         },
         [5058] = {
@@ -4547,6 +4945,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Tagebuch erzählt vom Ende eines Hofes.",
+            ["title"] = "Mrs. Dalsons Tagebuch",
             ["zone"] = "Westliche Pestländer",
         },
         [5059] = {
@@ -4554,6 +4953,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Etwas stöhnt hinter einer verschlossenen Tür.",
+            ["title"] = "Weggeschlossen",
             ["zone"] = "Westliche Pestländer",
         },
         [506] = {
@@ -4565,6 +4965,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Was Gol'dir in Gefangenschaft erfahren hat.",
+            ["title"] = "Blackmoores Vermächtnis",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5060] = {
@@ -4572,6 +4973,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein verschlossener Schrank.",
+            ["title"] = "Weggeschlossen",
             ["zone"] = "Westliche Pestländer",
         },
         [5062] = {
@@ -4582,6 +4984,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein heiliges Feuer muss entzündet werden.",
+            ["title"] = "Hochheiliges Feuer",
             ["zone"] = "Tausend Nadeln",
         },
         [5063] = {
@@ -4592,6 +4995,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Kappe für Zauberkundige, wenn die Zutaten stimmen.",
+            ["title"] = "Kappe des scharlachroten Wissenden",
             ["zone"] = "Winterspring",
         },
         [5064] = {
@@ -4602,6 +5006,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Geheime Treffen der Grimmtotem.",
+            ["title"] = "Grimmtotemspionage",
             ["zone"] = "Tausend Nadeln",
         },
         [5065] = {
@@ -4613,6 +5018,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Prophezeiung ist länger als gedacht.",
+            ["title"] = "Die verlorenen Schrifttafeln von Mosh'aru",
             ["zone"] = "Östliche Pestländer",
         },
         [5067] = {
@@ -4623,6 +5029,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Etwas, das noch nie gelungen ist.",
+            ["title"] = "Gamaschen von Arcana",
             ["zone"] = "Winterspring",
         },
         [5068] = {
@@ -4633,6 +5040,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Panzer, wie ihn einst Garona trug.",
+            ["title"] = "Brustplatte des Blutdurstes",
             ["zone"] = "Winterspring",
         },
         [507] = {
@@ -4644,6 +5052,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Anführer des Syndikats muss fallen.",
+            ["title"] = "Lord Aliden Perenolde",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [508] = {
@@ -4654,6 +5063,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Anhänger für den Kriegshäuptling.",
+            ["title"] = "Tarethas Geschenk",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5082] = {
@@ -4664,6 +5074,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Furbolgs lassen Donova nicht in Ruhe.",
+            ["title"] = "Bedrohung durch die Winterfelle",
             ["zone"] = "Winterspring",
         },
         [5083] = {
@@ -4674,6 +5085,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein leeres Fläschchen mit seltsamem Rest.",
+            ["title"] = "Feuerwasser der Winterfelle",
             ["zone"] = "Winterspring",
         },
         [5084] = {
@@ -4685,6 +5097,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Führt die Spur in den Teufelswald?",
+            ["title"] = "Der Verderbnis erliegen",
             ["zone"] = "Winterspring",
         },
         [5085] = {
@@ -4696,6 +5109,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Glibber kommt dir bekannt vor.",
+            ["title"] = "Geheimnisvoller Glibber",
             ["zone"] = "Winterspring",
         },
         [5086] = {
@@ -4707,6 +5121,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gift zum Vergleich.",
+            ["title"] = "Toxinschrecken",
             ["zone"] = "Winterspring",
         },
         [5087] = {
@@ -4718,6 +5133,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Schneide den Winterfellen den Nachschub ab.",
+            ["title"] = "Läufer der Winterfelle",
             ["zone"] = "Winterspring",
         },
         [5088] = {
@@ -4728,6 +5144,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Schlange, die Rache sucht.",
+            ["title"] = "Arikara",
             ["zone"] = "Tausend Nadeln",
         },
         [509] = {
@@ -4738,6 +5155,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Zutat von einem Feld im Süden.",
+            ["title"] = "Elixier der Pein",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5093] = {
@@ -4748,6 +5166,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Pestländer brauchen Kämpfer.",
+            ["title"] = "Der Ruf zu den Waffen: Die Pestländer!",
             ["zone"] = "Westliche Pestländer",
         },
         [5094] = {
@@ -4758,6 +5177,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Pestländer brauchen Kämpfer.",
+            ["title"] = "Der Ruf zu den Waffen: Die Pestländer!",
             ["zone"] = "Westliche Pestländer",
         },
         [5095] = {
@@ -4768,6 +5188,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Pestländer brauchen Kämpfer.",
+            ["title"] = "Der Ruf zu den Waffen: Die Pestländer!",
             ["zone"] = "Westliche Pestländer",
         },
         [5096] = {
@@ -4778,6 +5199,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein falsches Banner für den Kreuzzug.",
+            ["title"] = "Scharlachrote Ablenkung",
             ["zone"] = "Westliche Pestländer",
         },
         [5098] = {
@@ -4788,6 +5210,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Vier Türme, eine Fackel.",
+            ["title"] = "Turm um Turm",
             ["zone"] = "Westliche Pestländer",
         },
         [5121] = {
@@ -4798,6 +5221,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Häuptling muss gestoppt werden.",
+            ["title"] = "Oberhäuptling der Winterfelle",
             ["zone"] = "Winterspring",
         },
         [5123] = {
@@ -4808,6 +5232,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Buch voller Kritzeleien.",
+            ["title"] = "Das letzte Stück",
             ["zone"] = "Winterspring",
         },
         [5124] = {
@@ -4818,6 +5243,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Malyfous will hinter das Geheimnis der Stulpen kommen.",
+            ["title"] = "Feurige Plattenstulpen",
             ["zone"] = "Winterspring",
         },
         [5126] = {
@@ -4825,6 +5251,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Satyr, der mit sich selbst redet.",
+            ["title"] = "Lorax' Geschichte",
             ["zone"] = "Winterspring",
         },
         [5128] = {
@@ -4835,6 +5262,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das Logbuch braucht einen Kenner der Furbolgs.",
+            ["title"] = "Worte des Oberhäuptlings",
             ["zone"] = "Winterspring",
         },
         [513] = {
@@ -4846,6 +5274,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Gemisch für den Meister in Undercity.",
+            ["title"] = "Elixier der Pein",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5142] = {
@@ -4856,6 +5285,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Tante sucht ihre verschollene Nichte.",
+            ["title"] = "Klein-Pamela",
             ["zone"] = "Östliche Pestländer",
         },
         [5147] = {
@@ -4863,6 +5293,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Mörder auf dem Steckbrief.",
+            ["title"] = "GESUCHT: Arnak Grimmtotem",
             ["zone"] = "Tausend Nadeln",
         },
         [5149] = {
@@ -4873,6 +5304,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein kleines Mädchen vermisst seine Puppe.",
+            ["title"] = "Pamelas Puppe",
             ["zone"] = "Östliche Pestländer",
         },
         [515] = {
@@ -4884,6 +5316,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Was die Mixtur noch braucht.",
+            ["title"] = "Elixier der Pein",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5151] = {
@@ -4891,6 +5324,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Panther mit wertvollem Halsschmuck.",
+            ["title"] = "Hyperkondensator-Dingsda",
             ["zone"] = "Tausend Nadeln",
         },
         [5152] = {
@@ -4902,6 +5336,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Vielleicht weiß Tante Marlene mehr.",
+            ["title"] = "Tante Marlene",
             ["zone"] = "Östliche Pestländer",
         },
         [5153] = {
@@ -4913,6 +5348,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Ehering und eine seltsame Gnomin.",
+            ["title"] = "Ein seltsamer Historiker",
             ["zone"] = "Östliche Pestländer",
         },
         [5154] = {
@@ -4923,6 +5359,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Buch über Darrowshire.",
+            ["title"] = "Die Annalen von Darrowshire",
             ["zone"] = "Westliche Pestländer",
         },
         [5155] = {
@@ -4933,6 +5370,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Erst Taten gegen den Schattenrat, dann Vertrauen.",
+            ["title"] = "Streitmacht von Jaedenar",
             ["zone"] = "Teufelswald",
         },
         [5156] = {
@@ -4940,6 +5378,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Steht in den alten Kratern noch immer verderbtes Wasser?",
+            ["title"] = "Die Verderbnis überprüfen",
             ["zone"] = "Teufelswald",
         },
         [5157] = {
@@ -4951,6 +5390,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Wasser aus einem verderbten Mondbrunnen gegen magische Flammen.",
+            ["title"] = "Verderbtes Wasser sammeln",
             ["zone"] = "Teufelswald",
         },
         [5158] = {
@@ -4961,6 +5401,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine weite Reise zu einer Schamanin am Meer.",
+            ["title"] = "Spirituelle Hilfe suchen",
             ["zone"] = "Teufelswald",
         },
         [5159] = {
@@ -4972,6 +5413,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Geläutertes Wasser auf dem Weg zurück in den Teufelswald.",
+            ["title"] = "Gesäubertes Wasser wird zum Teufelswald gebracht",
             ["zone"] = "Teufelswald",
         },
         [5161] = {
@@ -4983,6 +5425,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Haleh bietet dir die Macht ihres Schwarms an.",
+            ["title"] = "Der Zorn des blauen Drachenschwarms",
             ["zone"] = "Winterspring",
         },
         [5162] = {
@@ -4994,6 +5437,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Haleh schickt dich zu einem weisen Helfer.",
+            ["title"] = "Der Zorn des blauen Drachenschwarms",
             ["zone"] = "Westliche Pestländer",
         },
         [5163] = {
@@ -5004,6 +5448,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zeit für einen Streich unter Freunden.",
+            ["title"] = "Sind wir endlich da, Yeti?",
             ["zone"] = "Winterspring",
         },
         [5164] = {
@@ -5014,6 +5459,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Verzeichnis voller gefährlicher Aufgaben.",
+            ["title"] = "Verzeichnis der Abtrünnigen",
             ["zone"] = "Westliche Pestländer",
         },
         [5165] = {
@@ -5024,6 +5470,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Vier Kohlenpfannen, die erlöschen müssen.",
+            ["title"] = "Übergießen der Flammen des Schutzes",
             ["zone"] = "Teufelswald",
         },
         [5166] = {
@@ -5034,6 +5481,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Brustplatte aus chromatischen Schuppen.",
+            ["title"] = "Brustplatte des Chromatischen Drachenschwarms",
             ["zone"] = "Westliche Pestländer",
         },
         [5167] = {
@@ -5044,6 +5492,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Beinplatten für den Kampf gegen Drachen.",
+            ["title"] = "Beinplatten des chromatischen Widersetzers",
             ["zone"] = "Westliche Pestländer",
         },
         [5168] = {
@@ -5054,6 +5503,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Erinnerungsstücke an die Helden von Darrowshire.",
+            ["title"] = "Helden von Darrowshire",
             ["zone"] = "Östliche Pestländer",
         },
         [517] = {
@@ -5065,6 +5515,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Fässchen aus Dun Garok.",
+            ["title"] = "Elixier der Pein",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [518] = {
@@ -5076,6 +5527,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Oger von Alterac müssen weniger werden.",
+            ["title"] = "Die Krone des Willens",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5181] = {
@@ -5086,6 +5538,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Auch die Feinde von Darrowshire haben Spuren hinterlassen.",
+            ["title"] = "Bösewichte von Darrowshire",
             ["zone"] = "Östliche Pestländer",
         },
         [519] = {
@@ -5097,6 +5550,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Drei Leutnants stehen im Weg.",
+            ["title"] = "Die Krone des Willens",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [520] = {
@@ -5108,6 +5562,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Jetzt geht es gegen Mug'Thol selbst.",
+            ["title"] = "Die Krone des Willens",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5202] = {
@@ -5115,6 +5570,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schlüssel aus Knochen sucht sein Schloss.",
+            ["title"] = "Ein merkwürdiger roter Schlüssel",
             ["zone"] = "Teufelswald",
         },
         [5203] = {
@@ -5126,6 +5582,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Gefangene will nicht ohne das Schwert ihres Freundes gehen.",
+            ["title"] = "Rettung aus Jaedenar",
             ["zone"] = "Teufelswald",
         },
         [5204] = {
@@ -5137,6 +5594,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Peiniger soll büßen, und ein Paladin soll heimkehren.",
+            ["title"] = "Vergeltung des Lichts",
             ["zone"] = "Teufelswald",
         },
         [5206] = {
@@ -5147,6 +5605,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Schädel aus der Schlacht um Darrowshire.",
+            ["title"] = "Marodeure von Darrowshire",
             ["zone"] = "Östliche Pestländer",
         },
         [521] = {
@@ -5157,6 +5616,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Krone für Undercity.",
+            ["title"] = "Die Krone des Willens",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5210] = {
@@ -5168,6 +5628,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Bruder, der die Schlacht überlebt hat.",
+            ["title"] = "Bruder Carlin",
             ["zone"] = "Östliche Pestländer",
         },
         [5211] = {
@@ -5178,6 +5639,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Verteidiger von Darrowshire finden keine Ruhe.",
+            ["title"] = "Verteidiger von Darrowshire",
             ["zone"] = "Östliche Pestländer",
         },
         [5228] = {
@@ -5189,6 +5651,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Plan gegen die Seuchenkessel.",
+            ["title"] = "Die Geißelkessel",
             ["zone"] = "Westliche Pestländer",
         },
         [5229] = {
@@ -5200,6 +5663,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der erste Kessel, die erste Probe.",
+            ["title"] = "Ziel: Teufelssteinfeld",
             ["zone"] = "Westliche Pestländer",
         },
         [5230] = {
@@ -5211,6 +5675,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Probe muss zum Bollwerk.",
+            ["title"] = "Rückkehr zum Bollwerk",
             ["zone"] = "Westliche Pestländer",
         },
         [5231] = {
@@ -5222,6 +5687,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der zweite Kessel wartet.",
+            ["title"] = "Ziel: Dalsons Tränenfeld",
             ["zone"] = "Westliche Pestländer",
         },
         [5232] = {
@@ -5233,6 +5699,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die zweite Probe für Vandis.",
+            ["title"] = "Rückkehr zum Bollwerk",
             ["zone"] = "Westliche Pestländer",
         },
         [5233] = {
@@ -5244,6 +5711,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der dritte Kessel, nahe Andorhal.",
+            ["title"] = "Ziel: Das trostlose Feld",
             ["zone"] = "Westliche Pestländer",
         },
         [5234] = {
@@ -5255,6 +5723,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die dritte Probe für Vandis.",
+            ["title"] = "Rückkehr zum Bollwerk",
             ["zone"] = "Westliche Pestländer",
         },
         [5235] = {
@@ -5266,6 +5735,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der letzte und gefährlichste Kessel.",
+            ["title"] = "Ziel: Gahrrons Trauerfeld",
             ["zone"] = "Westliche Pestländer",
         },
         [5236] = {
@@ -5276,6 +5746,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die letzte Probe zum Bollwerk.",
+            ["title"] = "Rückkehr zum Bollwerk",
             ["zone"] = "Westliche Pestländer",
         },
         [5237] = {
@@ -5286,6 +5757,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Lohn für die Arbeit an den Kesseln.",
+            ["title"] = "Mission erfüllt!",
             ["zone"] = "Westliche Pestländer",
         },
         [524] = {
@@ -5296,6 +5768,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Fest für die gefangenen Bauern.",
+            ["title"] = "Elixier der Pein",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5241] = {
@@ -5307,6 +5780,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Onkel, der nachts weint.",
+            ["title"] = "Onkel Carlin",
             ["zone"] = "Östliche Pestländer",
         },
         [5242] = {
@@ -5317,6 +5791,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Anführer des Schattenrats hat jetzt einen Namen.",
+            ["title"] = "Der endgültige Schlag",
             ["zone"] = "Teufelswald",
         },
         [5264] = {
@@ -5328,6 +5803,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine seltene Audienz in der Kapelle.",
+            ["title"] = "Lord Maxwell Tyrosus",
             ["zone"] = "Östliche Pestländer",
         },
         [5265] = {
@@ -5338,6 +5814,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Tresor, der lange verschlossen war.",
+            ["title"] = "Der Argentumtresor",
             ["zone"] = "Östliche Pestländer",
         },
         [527] = {
@@ -5348,6 +5825,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der erste Schlag gegen Hillsbrad.",
+            ["title"] = "Kampf um Hillsbrad",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [528] = {
@@ -5359,6 +5837,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Flüchtenden sollen nicht entkommen.",
+            ["title"] = "Kampf um Hillsbrad",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5281] = {
@@ -5369,6 +5848,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Toten von Stratholme brauchen Hilfe.",
+            ["title"] = "Die ruhelosen Seelen",
             ["zone"] = "Östliche Pestländer",
         },
         [529] = {
@@ -5380,6 +5860,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Schmiede von Hillsbrad soll verstummen.",
+            ["title"] = "Kampf um Hillsbrad",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [532] = {
@@ -5391,6 +5872,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schlag gegen die Führung von Hillsbrad.",
+            ["title"] = "Kampf um Hillsbrad",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [533] = {
@@ -5402,6 +5884,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Spuren eines verschleppten Gefangenen.",
+            ["title"] = "Unterwanderung",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5341] = {
@@ -5419,6 +5902,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Bruder zu viel.",
+            ["title"] = "Der letzte Barov",
             ["zone"] = "Westliche Pestländer",
         },
         [5361] = {
@@ -5426,6 +5910,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Brief unter Brüdern.",
+            ["title"] = "Stammbaum",
             ["zone"] = "Tausend Nadeln",
         },
         [5381] = {
@@ -5436,6 +5921,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Kasten, der Dämonenportale öffnet.",
+            ["title"] = "Hand von Iruxos",
             ["zone"] = "Desolace",
         },
         [5385] = {
@@ -5446,6 +5932,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein letzter Weg für einen Paladin.",
+            ["title"] = "Die Überreste von Trey Lightforge",
             ["zone"] = "Teufelswald",
         },
         [5386] = {
@@ -5453,6 +5940,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Tauren mit Appetit auf Fisch.",
+            ["title"] = "Der Fang des Tages",
             ["zone"] = "Desolace",
         },
         [539] = {
@@ -5464,6 +5952,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Mine soll kein Eisen mehr liefern.",
+            ["title"] = "Kampf um Hillsbrad",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5405] = {
@@ -5471,6 +5960,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Anstecknadel für den Kampf gegen die Geißel.",
+            ["title"] = "Anstecknadel der Argentumdämmerung",
             ["zone"] = "Westliche Pestländer",
         },
         [541] = {
@@ -5482,6 +5972,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Angriff auf Dun Garok.",
+            ["title"] = "Kampf um Hillsbrad",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [544] = {
@@ -5492,6 +5983,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Vier Diebe und die Schätze der Dunklen Fürstin.",
+            ["title"] = "Gefängnis-Einbruch",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5441] = {
@@ -5502,6 +5994,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Jemand muss die Arbeiter wieder wach bekommen.",
+            ["title"] = "Faule Peons",
             ["zone"] = "Tal der Prüfungen",
         },
         [545] = {
@@ -5512,6 +6005,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Patrouillen vor der Kuppel von Dalaran.",
+            ["title"] = "Patrouillen von Dalaran",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [546] = {
@@ -5522,6 +6016,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Sammler, der auf Wache festsitzt.",
+            ["title"] = "Andenken des Todes",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5461] = {
@@ -5533,6 +6028,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Andenken aus Stromgarde.",
+            ["title"] = "Der Mensch Ras Frostraunen",
             ["zone"] = "Westliche Pestländer",
         },
         [5462] = {
@@ -5544,6 +6040,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Wo gab Ras Frostraunen sein Leben hin?",
+            ["title"] = "Der Sterbende Ras Frostraunen",
             ["zone"] = "Westliche Pestländer",
         },
         [5464] = {
@@ -5555,6 +6052,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Andenken, an das sich eine Seele klammert.",
+            ["title"] = "Menethils Geschenk",
             ["zone"] = "Östliche Pestländer",
         },
         [5465] = {
@@ -5566,6 +6064,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zurück nach Caer Darrow.",
+            ["title"] = "Seelengebundenes Andenken",
             ["zone"] = "Westliche Pestländer",
         },
         [547] = {
@@ -5573,6 +6072,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schwert, das nie hätte verschwinden dürfen.",
+            ["title"] = "Humberts Schwert",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [549] = {
@@ -5580,6 +6080,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Kopfgeld auf das Syndikat.",
+            ["title"] = "GESUCHT: Syndikatspersonal",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [550] = {
@@ -5590,6 +6091,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Belobigung für Undercity.",
+            ["title"] = "Kampf um Hillsbrad",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5501] = {
@@ -5597,6 +6099,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin wittert ein Geschäft mit Knochen.",
+            ["title"] = "Knochensammler",
             ["zone"] = "Desolace",
         },
         [5503] = {
@@ -5604,6 +6107,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Argentumdämmerung nimmt dich in ihre Reihen.",
+            ["title"] = "Anstecknadel der Argentumdämmerung",
             ["zone"] = "Östliche Pestländer",
         },
         [5511] = {
@@ -5614,6 +6118,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der fertige Schlüssel zur Scholomance.",
+            ["title"] = "Der Schlüssel zur Scholomance",
             ["zone"] = "Westliche Pestländer",
         },
         [5514] = {
@@ -5625,6 +6130,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein teurer Schmied in Gadgetzan.",
+            ["title"] = "Sold reimt sich auf...",
             ["zone"] = "Westliche Pestländer",
         },
         [552] = {
@@ -5635,6 +6141,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Lehrling sinnt auf Rache.",
+            ["title"] = "Helculars Rache",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5522] = {
@@ -5646,6 +6153,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gefrorene Eier für die Kapelle des Hoffnungsvollen Lichts.",
+            ["title"] = "Leonid Barthalomew",
             ["zone"] = "Brennende Steppe",
         },
         [553] = {
@@ -5656,6 +6164,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Drei Flammen und ein Grab in Southshore.",
+            ["title"] = "Helculars Rache",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5534] = {
@@ -5666,6 +6175,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Irgendeine Rune für Kim'jael.",
+            ["title"] = "Kim'jaels 'fehlende' Ausrüstung",
             ["zone"] = "Azshara",
         },
         [5535] = {
@@ -5673,6 +6183,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ruhelose Geister der Hochgeborenen.",
+            ["title"] = "Spirituelle Unruhe",
             ["zone"] = "Azshara",
         },
         [5536] = {
@@ -5680,6 +6191,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Satyrn entweihen heiliges Land.",
+            ["title"] = "Ein Land voller Hass",
             ["zone"] = "Azshara",
         },
         [5542] = {
@@ -5690,6 +6202,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Einsiedler bittet um ein wenig Hilfe.",
+            ["title"] = "Dämonenhunde",
             ["zone"] = "Östliche Pestländer",
         },
         [5543] = {
@@ -5700,6 +6213,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gefahr aus der Luft.",
+            ["title"] = "Blutgefärbter Himmel",
             ["zone"] = "Östliche Pestländer",
         },
         [5544] = {
@@ -5710,6 +6224,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Vorräte für den Winter.",
+            ["title"] = "Aassammlung",
             ["zone"] = "Östliche Pestländer",
         },
         [556] = {
@@ -5717,6 +6232,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Marken, mit denen Magier Elementare lenken.",
+            ["title"] = "Steinmarken",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5561] = {
@@ -5724,6 +6240,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin und seine Kodomaschine.",
+            ["title"] = "Kodozusammentrieb",
             ["zone"] = "Desolace",
         },
         [557] = {
@@ -5734,6 +6251,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das Gegenstück zu den Steinmarken.",
+            ["title"] = "Armschienen der Bindung",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [5581] = {
@@ -5744,6 +6262,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Portale, die geschlossen werden müssen.",
+            ["title"] = "Portale der Legion",
             ["zone"] = "Desolace",
         },
         [5601] = {
@@ -5754,6 +6273,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Schwester, die in Lordaeron zurückblieb.",
+            ["title"] = "Schwester Pamela",
             ["zone"] = "Östliche Pestländer",
         },
         [566] = {
@@ -5761,6 +6281,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Tot gesucht: ein Baron des Syndikats.",
+            ["title"] = "GESUCHT: Baron Vardus",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [567] = {
@@ -5768,6 +6289,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Vier Gesuchte, die sich verstecken.",
+            ["title"] = "Gefährlich!",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [568] = {
@@ -5778,6 +6300,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Raptoren bedrohen den Nachschub von Grom'gol.",
+            ["title"] = "Die Verteidigung von Grom'gol",
             ["zone"] = "Schlingendorntal",
         },
         [569] = {
@@ -5788,6 +6311,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Oger überfallen die Karawanen nach Stonard.",
+            ["title"] = "Die Verteidigung von Grom'gol",
             ["zone"] = "Schlingendorntal",
         },
         [570] = {
@@ -5798,6 +6322,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Scharfseher braucht Teile von Raubkatzen.",
+            ["title"] = "Mok'Thardins Verzauberung",
             ["zone"] = "Schlingendorntal",
         },
         [571] = {
@@ -5809,6 +6334,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine makellose Gorillasehne als magisches Band.",
+            ["title"] = "Mok'Thardins Verzauberung",
             ["zone"] = "Schlingendorntal",
         },
         [572] = {
@@ -5820,6 +6346,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Federn von Raptoren für die Verzauberung.",
+            ["title"] = "Mok'Thardins Verzauberung",
             ["zone"] = "Schlingendorntal",
         },
         [5721] = {
@@ -5831,6 +6358,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine alte Schlacht wird noch einmal geschlagen.",
+            ["title"] = "Die Schlacht um Darrowshire",
             ["zone"] = "Östliche Pestländer",
         },
         [573] = {
@@ -5841,6 +6369,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Heiliges Wasser, bewacht von Naga.",
+            ["title"] = "Mok'Thardins Verzauberung",
             ["zone"] = "Schlingendorntal",
         },
         [5741] = {
@@ -5851,6 +6380,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Szepter, das Städte versenken kann.",
+            ["title"] = "Szepter des Lichts",
             ["zone"] = "Desolace",
         },
         [5742] = {
@@ -5861,6 +6391,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zeit, den Einsiedler kennenzulernen.",
+            ["title"] = "Erlösung",
             ["zone"] = "Östliche Pestländer",
         },
         [575] = {
@@ -5868,6 +6399,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Lederverarbeiter braucht Häute für einen großen Auftrag.",
+            ["title"] = "Angebot und Nachfrage",
             ["zone"] = "Schlingendorntal",
         },
         [576] = {
@@ -5878,6 +6410,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Piraten haben ein magisches Glasauge gestohlen.",
+            ["title"] = "Ein Auge offen halten",
             ["zone"] = "Schlingendorntal",
         },
         [5762] = {
@@ -5885,6 +6418,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine verspätete Lieferung für einen Großwildjäger.",
+            ["title"] = "Hemet Nesingwary",
             ["zone"] = "Tausend Nadeln",
         },
         [5763] = {
@@ -5892,6 +6426,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Einladung an einen alten Jagdfreund.",
+            ["title"] = "Jagd im Schlingendorntal",
             ["zone"] = "Desolace",
         },
         [577] = {
@@ -5903,6 +6438,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Dicke Häute für das Innere der Stiefel.",
+            ["title"] = "Etwas Zusammenbau benötigt",
             ["zone"] = "Schlingendorntal",
         },
         [5781] = {
@@ -5914,6 +6450,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Kinderspielzeug an einem falschen Grab.",
+            ["title"] = "Von vergessenen Erinnerungen",
             ["zone"] = "Östliche Pestländer",
         },
         [580] = {
@@ -5921,6 +6458,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Verlorener Portwein, bevor die Peitsche knallt.",
+            ["title"] = "Whiskey Slim's verlorener Grog",
             ["zone"] = "Schlingendorntal",
         },
         [5802] = {
@@ -5932,6 +6470,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schlüssel, geschmiedet in Lava.",
+            ["title"] = "Feuerfeder geschmiedet",
             ["zone"] = "Tanaris",
         },
         [5804] = {
@@ -5942,6 +6481,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das letzte Teil des Schlüssels trägt ein Lich.",
+            ["title"] = "Arajs Skarabäus",
             ["zone"] = "Westliche Pestländer",
         },
         [581] = {
@@ -5952,6 +6492,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Sohn eines Häuptlings wird vermisst.",
+            ["title"] = "Die Suche nach Yenniku",
             ["zone"] = "Schlingendorntal",
         },
         [582] = {
@@ -5962,6 +6503,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine düstere Suche unter Schrumpfköpfen.",
+            ["title"] = "Kopfjägerei",
             ["zone"] = "Schlingendorntal",
         },
         [5821] = {
@@ -5969,6 +6511,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Kriegstrommeln, und die Karawane steht still.",
+            ["title"] = "Leibwache zu mieten",
             ["zone"] = "Desolace",
         },
         [583] = {
@@ -5976,6 +6519,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein berühmter Jäger hat sein Lager im Dschungel.",
+            ["title"] = "Willkommen im Dschungel",
             ["zone"] = "Schlingendorntal",
         },
         [584] = {
@@ -5986,6 +6530,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Köpfe der Bloodscalp-Anführer sollen reden.",
+            ["title"] = "Köpfe des Bloodscalpklans",
             ["zone"] = "Schlingendorntal",
         },
         [5843] = {
@@ -5993,6 +6538,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein kleines Geschenk zum Start.",
+            ["title"] = "Willkommen!",
             ["zone"] = "Tal der Prüfungen",
         },
         [5845] = {
@@ -6004,6 +6550,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ehre, die in Northdale zurückblieb.",
+            ["title"] = "Von verlorener Ehre",
             ["zone"] = "Östliche Pestländer",
         },
         [5846] = {
@@ -6015,6 +6562,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Auf der Spur eines alten Familienbildes.",
+            ["title"] = "Von Liebe und Familie",
             ["zone"] = "Östliche Pestländer",
         },
         [585] = {
@@ -6025,6 +6573,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Nezzliok redet nur gegen einen Preis.",
+            ["title"] = "Mit Nezzliok sprechen",
             ["zone"] = "Schlingendorntal",
         },
         [586] = {
@@ -6035,6 +6584,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gan'zulah verlangt Rache an den Skullsplitter.",
+            ["title"] = "Mit Gan'zulah sprechen",
             ["zone"] = "Schlingendorntal",
         },
         [5861] = {
@@ -6046,6 +6596,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Verkleidung für Hearthglen.",
+            ["title"] = "Myranda suchen",
             ["zone"] = "Westliche Pestländer",
         },
         [5862] = {
@@ -6056,6 +6607,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Verkleidet nach Hearthglen.",
+            ["title"] = "Scharlachrote Täuschung",
             ["zone"] = "Westliche Pestländer",
         },
         [5863] = {
@@ -6063,6 +6615,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Oger sammeln sich in der Wüste.",
+            ["title"] = "Das Truppenlager der Dünenbrecher",
             ["zone"] = "Tanaris",
         },
         [587] = {
@@ -6073,6 +6626,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Piraten haben den Schnupftabak gestohlen.",
+            ["title"] = "Auf dem Schnupftabak",
             ["zone"] = "Schlingendorntal",
         },
         [588] = {
@@ -6083,6 +6637,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Gefangener in der Gewalt eines Hexendoktors.",
+            ["title"] = "Yennikus Schicksal",
             ["zone"] = "Schlingendorntal",
         },
         [5881] = {
@@ -6090,6 +6645,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gute Nachrichten für einen müden Wächter.",
+            ["title"] = "Hinzurufen der Reserve",
             ["zone"] = "Steinkrallengebirge",
         },
         [5882] = {
@@ -6100,6 +6656,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Seelensplitter gegen heilende Salbe.",
+            ["title"] = "Salbe durch Jagd",
             ["zone"] = "Teufelswald",
         },
         [5883] = {
@@ -6110,6 +6667,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Aus verderbtem Gestein wird Heilung.",
+            ["title"] = "Salbe durch Bergbau",
             ["zone"] = "Teufelswald",
         },
         [5884] = {
@@ -6120,6 +6678,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Auch in Kräutern steckt die Verderbnis.",
+            ["title"] = "Salbe durch Sammlung",
             ["zone"] = "Teufelswald",
         },
         [5885] = {
@@ -6130,6 +6689,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Besudelte Häute für die Heilung der Pflanzen.",
+            ["title"] = "Salbe durch Kürschnerei",
             ["zone"] = "Teufelswald",
         },
         [5886] = {
@@ -6140,6 +6700,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Magische Essenz statt Leuchtfeuer.",
+            ["title"] = "Salbe durch Entzauberung",
             ["zone"] = "Teufelswald",
         },
         [589] = {
@@ -6151,6 +6712,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Kristallsplitter, um ein Artefakt zu bändigen.",
+            ["title"] = "Die singenden Kristalle",
             ["zone"] = "Schlingendorntal",
         },
         [5901] = {
@@ -6175,6 +6737,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Ogermagier besitzt das gesuchte Artefakt.",
+            ["title"] = "Das Gedankenauge",
             ["zone"] = "Schlingendorntal",
         },
         [592] = {
@@ -6185,6 +6748,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Seelenedelstein für Yennikus Rettung.",
+            ["title"] = "Yennikus Rettung",
             ["zone"] = "Schlingendorntal",
         },
         [593] = {
@@ -6192,6 +6756,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Jetzt kommt es auf den Seelenedelstein an.",
+            ["title"] = "Den Seelenedelstein füllen",
             ["zone"] = "Schlingendorntal",
         },
         [594] = {
@@ -6202,6 +6767,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Hilferuf in einer Flasche.",
+            ["title"] = "Flaschenpost",
             ["zone"] = "Schlingendorntal",
         },
         [5941] = {
@@ -6213,6 +6779,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Relikte sind beisammen.",
+            ["title"] = "Rückkehr zu Chromie",
             ["zone"] = "Östliche Pestländer",
         },
         [5942] = {
@@ -6223,6 +6790,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schlüssel als Dank.",
+            ["title"] = "Versteckte Schätze",
             ["zone"] = "Östliche Pestländer",
         },
         [5943] = {
@@ -6230,6 +6798,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Unruhige Kodos vor Mannorocs Koven.",
+            ["title"] = "Gizeltons Karawane",
             ["zone"] = "Desolace",
         },
         [5944] = {
@@ -6240,6 +6809,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Taelan will zu seinem Vater.",
+            ["title"] = "In den Träumen",
             ["zone"] = "Westliche Pestländer",
         },
         [595] = {
@@ -6250,6 +6820,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Maat schickt dich, die Piraten auszuspähen.",
+            ["title"] = "Die Blutsegelbukaniere",
             ["zone"] = "Schlingendorntal",
         },
         [596] = {
@@ -6257,6 +6828,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Blutige Trophäen der Bloodscalp.",
+            ["title"] = "Blutige Knochenhalskette",
             ["zone"] = "Schlingendorntal",
         },
         [597] = {
@@ -6268,6 +6840,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Karte mit beunruhigenden Anweisungen.",
+            ["title"] = "Die Blutsegelbukaniere",
             ["zone"] = "Schlingendorntal",
         },
         [598] = {
@@ -6278,6 +6851,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein alter Krieg der Dunkelspeere geht weiter.",
+            ["title"] = "Spaltknochenhalskette",
             ["zone"] = "Schlingendorntal",
         },
         [599] = {
@@ -6289,6 +6863,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Flottenmeister muss gewarnt werden.",
+            ["title"] = "Die Blutsegelbukaniere",
             ["zone"] = "Schlingendorntal",
         },
         [600] = {
@@ -6299,6 +6874,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Kristalle, die der Venture Company nicht gehören sollen.",
+            ["title"] = "Venture Company-Bergbau",
             ["zone"] = "Schlingendorntal",
         },
         [6004] = {
@@ -6309,6 +6885,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine verwundete Späherin braucht Hilfe.",
+            ["title"] = "Offene Rechnungen",
             ["zone"] = "Westliche Pestländer",
         },
         [6021] = {
@@ -6316,6 +6893,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Leichenräuber bei Nacht.",
+            ["title"] = "Zaeldarr der Ausgestoßene",
             ["zone"] = "Östliche Pestländer",
         },
         [6022] = {
@@ -6323,6 +6901,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Futter für die Hunde des Waldläuferlords.",
+            ["title"] = "Töten zu einem bestimmten Zweck",
             ["zone"] = "Östliche Pestländer",
         },
         [6023] = {
@@ -6334,6 +6913,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zwei Anführer vor Hearthglen.",
+            ["title"] = "Offene Rechnungen",
             ["zone"] = "Westliche Pestländer",
         },
         [6024] = {
@@ -6341,6 +6921,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Troll bittet um seinen eigenen Tod.",
+            ["title"] = "Hameyas Bitte",
             ["zone"] = "Östliche Pestländer",
         },
         [6025] = {
@@ -6351,6 +6932,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Blick auf Hearthglen von oben.",
+            ["title"] = "Offene Rechnungen",
             ["zone"] = "Westliche Pestländer",
         },
         [6026] = {
@@ -6361,6 +6943,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Abrissauftrag mit geteiltem Lohn.",
+            ["title"] = "Das ist viel verlangt",
             ["zone"] = "Östliche Pestländer",
         },
         [6027] = {
@@ -6371,6 +6954,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Buch voller Geheimnisse der Naga.",
+            ["title"] = "Buch der Uralten",
             ["zone"] = "Desolace",
         },
         [6029] = {
@@ -6378,6 +6962,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Bericht für das Bollwerk.",
+            ["title"] = "Der Everlook-Bericht",
             ["zone"] = "Winterspring",
         },
         [6030] = {
@@ -6385,6 +6970,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Buch, das niemand lesen kann.",
+            ["title"] = "Fürst Nicholas Zverenhoff",
             ["zone"] = "Winterspring",
         },
         [6031] = {
@@ -6403,6 +6989,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Karten und Befehle der Piraten erbeuten.",
+            ["title"] = "Die Blutsegelbukaniere",
             ["zone"] = "Schlingendorntal",
         },
         [6041] = {
@@ -6413,6 +7000,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zeit für ein paar Explosionen.",
+            ["title"] = "When Smokey Sings, I Get Violent",
             ["zone"] = "Östliche Pestländer",
         },
         [6042] = {
@@ -6420,6 +7008,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Fledermäuse, die einem Jäger lästig sind.",
+            ["title"] = "Die kleinen Ärgernisse des Un-Lebens",
             ["zone"] = "Östliche Pestländer",
         },
         [605] = {
@@ -6430,6 +7019,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Kristallsplitter aus der Haut von Basilisken.",
+            ["title"] = "Singende blaue Splitter",
             ["zone"] = "Schlingendorntal",
         },
         [606] = {
@@ -6440,6 +7030,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schuldner soll das Fürchten lernen.",
+            ["title"] = "Zitterhand Angst einjagen",
             ["zone"] = "Schlingendorntal",
         },
         [607] = {
@@ -6451,6 +7042,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zitterhand zahlt, und zwar mit vielen Ausreden.",
+            ["title"] = "Rückkehr zu MacKinley",
             ["zone"] = "Schlingendorntal",
         },
         [608] = {
@@ -6461,6 +7053,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schlag gegen die Anführer der Piraten.",
+            ["title"] = "Die Blutsegelbukaniere",
             ["zone"] = "Schlingendorntal",
         },
         [609] = {
@@ -6472,6 +7065,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Schulden eintreiben bei verfluchten Männern.",
+            ["title"] = "Voodooschulden",
             ["zone"] = "Schlingendorntal",
         },
         [613] = {
@@ -6482,6 +7076,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Schlüssel zu einem seltsamen Versteck.",
+            ["title"] = "Maurys Fuß aufbrechen",
             ["zone"] = "Schlingendorntal",
         },
         [6132] = {
@@ -6489,6 +7084,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Händlerin, die nicht im Kochtopf enden will.",
+            ["title"] = "Holt mich hier raus!",
             ["zone"] = "Desolace",
         },
         [6133] = {
@@ -6496,6 +7092,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Dokument aus einem früheren Leben.",
+            ["title"] = "Das Ersuchen des Waldläuferlords",
             ["zone"] = "Östliche Pestländer",
         },
         [6134] = {
@@ -6503,6 +7100,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin will mit Geistern handeln.",
+            ["title"] = "Geisterplasmasuche",
             ["zone"] = "Desolace",
         },
         [6135] = {
@@ -6513,6 +7111,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Jagd auf eine weiße Fledermaus.",
+            ["title"] = "Dämmerschwinge, oh, wie ich Euch hasse...",
             ["zone"] = "Östliche Pestländer",
         },
         [6136] = {
@@ -6520,6 +7119,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Ungetüm, das ganze Regimenter frisst.",
+            ["title"] = "Der Korpulente",
             ["zone"] = "Östliche Pestländer",
         },
         [6142] = {
@@ -6527,6 +7127,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der beste Köder für eine leidenschaftliche Anglerin.",
+            ["title"] = "Muschelköder",
             ["zone"] = "Desolace",
         },
         [6143] = {
@@ -6534,6 +7135,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Rache für eine verlorene Mannschaft.",
+            ["title"] = "Andere Fische zu grillen",
             ["zone"] = "Desolace",
         },
         [6144] = {
@@ -6544,6 +7146,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Undercity braucht fähige Helfer.",
+            ["title"] = "Der Befehl",
             ["zone"] = "Östliche Pestländer",
         },
         [6145] = {
@@ -6555,6 +7158,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Befehl auf dem Weg nach Tyrs Hand.",
+            ["title"] = "Der Purpurrote Kurier",
             ["zone"] = "Östliche Pestländer",
         },
         [6146] = {
@@ -6566,6 +7170,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein gefälschter Befehl für den Kreuzzug.",
+            ["title"] = "Nathanos' List",
             ["zone"] = "Östliche Pestländer",
         },
         [6147] = {
@@ -6577,6 +7182,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die List scheint aufzugehen.",
+            ["title"] = "Kehrt zu Nathanos zurück.",
             ["zone"] = "Östliche Pestländer",
         },
         [6148] = {
@@ -6587,6 +7193,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das Orakel ist unterwegs.",
+            ["title"] = "Das Scharlachrote Orakel Demetria",
             ["zone"] = "Östliche Pestländer",
         },
         [6161] = {
@@ -6594,6 +7201,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein versteckter Schatz und zwei verlorene Schlüssel.",
+            ["title"] = "Nehmt Rackmores Schatz!",
             ["zone"] = "Desolace",
         },
         [6162] = {
@@ -6601,6 +7209,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Witwe will Rache für ihren Mann.",
+            ["title"] = "Eines Ehemanns letzter Kampf",
             ["zone"] = "Teufelswald",
         },
         [6164] = {
@@ -6608,6 +7217,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Händler ohne Quittungsbuch.",
+            ["title"] = "Augustus' Quittungsbuch",
             ["zone"] = "Östliche Pestländer",
         },
         [617] = {
@@ -6615,6 +7225,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Schilfrohr der Naga für einen guten Preis.",
+            ["title"] = "Bündelweise Akiris",
             ["zone"] = "Schlingendorntal",
         },
         [619] = {
@@ -6622,6 +7233,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Köder für einen hungrigen Riesen.",
+            ["title"] = "Negolash anlocken",
             ["zone"] = "Schlingendorntal",
         },
         [621] = {
@@ -6629,6 +7241,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Crank will hinter Zanzils Geheimnis kommen.",
+            ["title"] = "Zanzils Geheimnis",
             ["zone"] = "Schlingendorntal",
         },
         [624] = {
@@ -6639,6 +7252,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Rätsel führt dich in die Sümpfe.",
+            ["title"] = "Cortellos Rätsel",
             ["zone"] = "Schlingendorntal",
         },
         [625] = {
@@ -6650,6 +7264,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das Rätsel führt über das Meer.",
+            ["title"] = "Cortellos Rätsel",
             ["zone"] = "Schlingendorntal",
         },
         [626] = {
@@ -6660,6 +7275,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der letzte Vers von Cortellos Rätsel.",
+            ["title"] = "Cortellos Rätsel",
             ["zone"] = "Schlingendorntal",
         },
         [628] = {
@@ -6670,6 +7286,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die feinste Haut für die äußere Schicht.",
+            ["title"] = "Exzelsior",
             ["zone"] = "Schlingendorntal",
         },
         [6282] = {
@@ -6680,6 +7297,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Harpyien, die das Land bedrängen.",
+            ["title"] = "Harpyien drohen",
             ["zone"] = "Steinkrallengebirge",
         },
         [6283] = {
@@ -6690,6 +7308,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Quelle des Schwarms.",
+            ["title"] = "Blutfuriengeschlecht",
             ["zone"] = "Steinkrallengebirge",
         },
         [6284] = {
@@ -6697,6 +7316,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Kopfgeld auf eine Spinne.",
+            ["title"] = "Arachnophobie",
             ["zone"] = "Steinkrallengebirge",
         },
         [629] = {
@@ -6704,6 +7324,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein heiliges Bruchstück aus der Tiefe.",
+            ["title"] = "Das finstere Riff",
             ["zone"] = "Schlingendorntal",
         },
         [630] = {
@@ -6714,6 +7335,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine gefangene Prinzessin wartet auf Befreiung.",
+            ["title"] = "Flaschenpost",
             ["zone"] = "Schlingendorntal",
         },
         [6301] = {
@@ -6721,6 +7343,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Samen für ein verwundetes Land.",
+            ["title"] = "Zyklus der Wiedergeburt",
             ["zone"] = "Steinkrallengebirge",
         },
         [6361] = {
@@ -6731,6 +7354,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Bälge für einen Handwerker.",
+            ["title"] = "Ein Bündel Bälge",
             ["zone"] = "Brachland",
         },
         [6362] = {
@@ -6742,6 +7366,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Flug mit wertvoller Fracht.",
+            ["title"] = "Flug nach Thunder Bluff",
             ["zone"] = "Brachland",
         },
         [6363] = {
@@ -6753,6 +7378,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Fertige Ware für die Rückreise.",
+            ["title"] = "Tal der Windreitermeister",
             ["zone"] = "Brachland",
         },
         [6364] = {
@@ -6763,6 +7389,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zurück nach Crossroads.",
+            ["title"] = "Rückkehr zu Jahan",
             ["zone"] = "Brachland",
         },
         [6365] = {
@@ -6773,6 +7400,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Fleisch für ein Gasthaus.",
+            ["title"] = "Fleisch für Orgrimmar",
             ["zone"] = "Brachland",
         },
         [638] = {
@@ -6783,6 +7411,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Vol'jin will ein legendäres Schwert.",
+            ["title"] = "Trollbane",
             ["zone"] = "Schlingendorntal",
         },
         [6381] = {
@@ -6793,6 +7422,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Neues Leben in verbrannter Erde.",
+            ["title"] = "Neues Leben",
             ["zone"] = "Steinkrallengebirge",
         },
         [6382] = {
@@ -6800,6 +7430,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Neue Jagdgründe im Norden.",
+            ["title"] = "Die Jagd in Ashenvale",
             ["zone"] = "Brachland",
         },
         [6383] = {
@@ -6810,6 +7441,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Jagd auf die Legenden des Waldes.",
+            ["title"] = "Die Jagd in Ashenvale",
             ["zone"] = "Ashenvale",
         },
         [6384] = {
@@ -6821,6 +7453,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Flug nach Orgrimmar.",
+            ["title"] = "Flug nach Orgrimmar",
             ["zone"] = "Brachland",
         },
         [6385] = {
@@ -6832,6 +7465,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Dankesbrief für die Rückreise.",
+            ["title"] = "Doras der Windreitermeister",
             ["zone"] = "Brachland",
         },
         [6386] = {
@@ -6842,6 +7476,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Gruß aus Orgrimmar.",
+            ["title"] = "Kehrt nach Crossroads zurück",
             ["zone"] = "Brachland",
         },
         [639] = {
@@ -6853,6 +7488,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schwert, das einst Trolle erschlug.",
+            ["title"] = "Siegelzeichen von Strom",
             ["zone"] = "Arathihochland",
         },
         [6390] = {
@@ -6863,6 +7499,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Termiten für den Kreuzzug.",
+            ["title"] = "Eine Plage komme über Euch",
             ["zone"] = "Westliche Pestländer",
         },
         [6393] = {
@@ -6870,6 +7507,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Wasser gegen Feuer.",
+            ["title"] = "Krieg der Elementare",
             ["zone"] = "Steinkrallengebirge",
         },
         [6394] = {
@@ -6880,6 +7518,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein vergessenes Werkzeug in einer dunklen Höhle.",
+            ["title"] = "Thazz'rils Hacke",
             ["zone"] = "Tal der Prüfungen",
         },
         [640] = {
@@ -6890,6 +7529,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Elf Bruchstücke, verteilt auf die Verteidiger von Stromgarde.",
+            ["title"] = "Das zerbrochene Siegelzeichen",
             ["zone"] = "Arathihochland",
         },
         [6401] = {
@@ -6900,6 +7540,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Nachricht, auf die jemand wartet.",
+            ["title"] = "Kaya lebt",
             ["zone"] = "Steinkrallengebirge",
         },
         [641] = {
@@ -6911,6 +7552,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Siegelzeichen, wieder ganz.",
+            ["title"] = "Siegelzeichen des Thoradin",
             ["zone"] = "Arathihochland",
         },
         [642] = {
@@ -6921,6 +7563,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Stimme spricht aus dem Kristall.",
+            ["title"] = "Die gefangene Prinzessin",
             ["zone"] = "Arathihochland",
         },
         [6421] = {
@@ -6928,6 +7571,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Was graben die Kobolde aus?",
+            ["title"] = "Steinschlagklamm",
             ["zone"] = "Steinkrallengebirge",
         },
         [643] = {
@@ -6939,6 +7583,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Anführer der Reiterei trägt ein Siegelzeichen bei sich.",
+            ["title"] = "Siegelzeichen von Arathor",
             ["zone"] = "Arathihochland",
         },
         [644] = {
@@ -6950,6 +7595,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das letzte Siegelzeichen trägt der Prinz.",
+            ["title"] = "Siegelzeichen von Trollbane",
             ["zone"] = "Arathihochland",
         },
         [6441] = {
@@ -6957,6 +7603,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Geschäft mit Hörnern.",
+            ["title"] = "Satyrhörner",
             ["zone"] = "Ashenvale",
         },
         [6442] = {
@@ -6964,6 +7611,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Naga am Zoramstrand.",
+            ["title"] = "Die Naga am Zoramstrand",
             ["zone"] = "Ashenvale",
         },
         [645] = {
@@ -6975,6 +7623,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Siegelzeichen sind vereint.",
+            ["title"] = "Trol'kalar",
             ["zone"] = "Arathihochland",
         },
         [646] = {
@@ -6985,6 +7634,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das Schwert muss nach Hammerfall.",
+            ["title"] = "Trol'kalar",
             ["zone"] = "Arathihochland",
         },
         [6461] = {
@@ -6992,6 +7642,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Spinnen, die die Beute stehlen.",
+            ["title"] = "Blutfresser",
             ["zone"] = "Steinkrallengebirge",
         },
         [6462] = {
@@ -6999,6 +7650,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Heilige Gegenstände in falschen Händen.",
+            ["title"] = "Troll-Glücksbringer",
             ["zone"] = "Ashenvale",
         },
         [648] = {
@@ -7009,6 +7661,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Geleitschutz für einen Roboter.",
+            ["title"] = "Rettet OOX-17/TN!",
             ["zone"] = "Tanaris",
         },
         [6481] = {
@@ -7019,6 +7672,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schläfer im Resonitfässlein.",
+            ["title"] = "Der Irdene erhebt sich",
             ["zone"] = "Steinkrallengebirge",
         },
         [6482] = {
@@ -7026,6 +7680,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Gefangener, der kein Bär ist.",
+            ["title"] = "Freiheit für Ruul",
             ["zone"] = "Ashenvale",
         },
         [6503] = {
@@ -7033,6 +7688,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Späher der Allianz im Unterholz.",
+            ["title"] = "Die Kundschafter von Ashenvale",
             ["zone"] = "Ashenvale",
         },
         [6504] = {
@@ -7040,6 +7696,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Anleitung im Wind.",
+            ["title"] = "Die verlorenen Seiten",
             ["zone"] = "Ashenvale",
         },
         [651] = {
@@ -7051,6 +7708,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Drei Schlüssel von drei Steinen.",
+            ["title"] = "Steine der Bindung",
             ["zone"] = "Arathihochland",
         },
         [652] = {
@@ -7061,6 +7719,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein letztes Schloss und ein Wächter mit dem Schlüssel.",
+            ["title"] = "Den Hauptstein zerbrechen",
             ["zone"] = "Arathihochland",
         },
         [6523] = {
@@ -7071,6 +7730,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Flucht, die Schutz braucht.",
+            ["title"] = "Schützt Kaya",
             ["zone"] = "Steinkrallengebirge",
         },
         [654] = {
@@ -7082,6 +7742,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Proben sammeln, bevor die Kraftquelle versiegt.",
+            ["title"] = "Tanaris-Feldproben",
             ["zone"] = "Tanaris",
         },
         [6541] = {
@@ -7092,6 +7753,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Feldzug braucht neue Kräfte.",
+            ["title"] = "Meldung bei Kadrak",
             ["zone"] = "Brachland",
         },
         [6542] = {
@@ -7102,6 +7764,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Feldzug braucht neue Kräfte.",
+            ["title"] = "Meldung bei Kadrak",
             ["zone"] = "Steinkrallengebirge",
         },
         [6543] = {
@@ -7109,6 +7772,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Läufer zwischen den Außenposten.",
+            ["title"] = "Die Warsongberichte",
             ["zone"] = "Brachland",
         },
         [6544] = {
@@ -7116,6 +7780,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Angriff auf die Silverwing.",
+            ["title"] = "Toreks Angriff",
             ["zone"] = "Ashenvale",
         },
         [6545] = {
@@ -7123,6 +7788,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Bericht von der Küste.",
+            ["title"] = "Warsongläufer-Update",
             ["zone"] = "Ashenvale",
         },
         [6546] = {
@@ -7130,6 +7796,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Bericht von der Ostgrenze.",
+            ["title"] = "Warsongvorhut-Update",
             ["zone"] = "Ashenvale",
         },
         [6547] = {
@@ -7137,6 +7804,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Bericht aus dem umkämpften Wald.",
+            ["title"] = "Warsongspäher-Update",
             ["zone"] = "Ashenvale",
         },
         [6548] = {
@@ -7147,6 +7815,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Rache für ein zerstörtes Dorf.",
+            ["title"] = "Rächt mein Dorf",
             ["zone"] = "Steinkrallengebirge",
         },
         [655] = {
@@ -7157,6 +7826,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein alter Krieger ohne Hoffnung.",
+            ["title"] = "Hammerfall",
             ["zone"] = "Arathihochland",
         },
         [656] = {
@@ -7167,6 +7837,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Myzrael darf nicht stärker werden.",
+            ["title"] = "Beschwören der Prinzessin",
             ["zone"] = "Arathihochland",
         },
         [6568] = {
@@ -7178,6 +7849,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Illusion gegen den schwarzen Drachenschwarm.",
+            ["title"] = "Nachricht von Rexxar",
             ["zone"] = "Desolace",
         },
         [6570] = {
@@ -7188,6 +7860,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Verkleidung für den Bau eines Drachen.",
+            ["title"] = "Aschenschwinge",
             ["zone"] = "Marschen von Dustwallow",
         },
         [6571] = {
@@ -7195,6 +7868,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Lager, dem alles fehlt.",
+            ["title"] = "Warsongnachschub",
             ["zone"] = "Ashenvale",
         },
         [6581] = {
@@ -7202,6 +7876,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Tausch: Waffe gegen Sägeblätter.",
+            ["title"] = "Warsongsägeblätter",
             ["zone"] = "Ashenvale",
         },
         [6582] = {
@@ -7212,6 +7887,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Prüfung gegen den blauen Drachenschwarm.",
+            ["title"] = "Die Prüfung der Schädel, Scryer",
             ["zone"] = "Marschen von Dustwallow",
         },
         [6583] = {
@@ -7222,6 +7898,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Prüfung gegen den grünen Drachenschwarm.",
+            ["title"] = "Die Prüfung der Schädel, Somnus",
             ["zone"] = "Marschen von Dustwallow",
         },
         [6584] = {
@@ -7232,6 +7909,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Prüfung gegen den bronzenen Drachenschwarm.",
+            ["title"] = "Die Prüfung der Schädel, Chronalis",
             ["zone"] = "Marschen von Dustwallow",
         },
         [6585] = {
@@ -7242,6 +7920,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Prüfung gegen den roten Drachenschwarm.",
+            ["title"] = "Die Prüfung der Schädel, Axtroz",
             ["zone"] = "Marschen von Dustwallow",
         },
         [6601] = {
@@ -7253,6 +7932,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Tarnung stößt an ihre Grenzen.",
+            ["title"] = "Aufstieg...",
             ["zone"] = "Marschen von Dustwallow",
         },
         [6603] = {
@@ -7263,6 +7943,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ärger in Winterspring, aber welcher?",
+            ["title"] = "Probleme in Winterspring",
             ["zone"] = "Winterspring",
         },
         [6605] = {
@@ -7273,6 +7954,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Harlo hat eine seltsame Bekanntschaft gemacht.",
+            ["title"] = "Eine seltsame Person",
             ["zone"] = "Winterspring",
         },
         [6606] = {
@@ -7283,6 +7965,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein bisschen Glück kann nicht schaden.",
+            ["title"] = "Ein bisschen Glück",
             ["zone"] = "Winterspring",
         },
         [662] = {
@@ -7293,6 +7976,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Seekarten und Logbücher am Meeresgrund.",
+            ["title"] = "Tiefsee-Bergung",
             ["zone"] = "Arathihochland",
         },
         [6621] = {
@@ -7303,6 +7987,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Banner als Herausforderung.",
+            ["title"] = "König der Fäulnisklauen",
             ["zone"] = "Ashenvale",
         },
         [6627] = {
@@ -7314,6 +7999,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Frage ohne Zeitdruck.",
+            ["title"] = "Test der Lehre",
             ["zone"] = "Tausend Nadeln",
         },
         [6628] = {
@@ -7325,6 +8011,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Noch eine Frage, viel Bedenkzeit.",
+            ["title"] = "Test der Lehre",
             ["zone"] = "Tausend Nadeln",
         },
         [6629] = {
@@ -7335,6 +8022,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Anführer des Überfalls.",
+            ["title"] = "Tötet Grundig Finsterwolke",
             ["zone"] = "Steinkrallengebirge",
         },
         [663] = {
@@ -7342,6 +8030,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zwei Schiffe fehlen in der Bucht.",
+            ["title"] = "Land Ho!",
             ["zone"] = "Arathihochland",
         },
         [664] = {
@@ -7349,6 +8038,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Kapitän ohne Schiff will Rache.",
+            ["title"] = "Ertrunkene Trauer",
             ["zone"] = "Arathihochland",
         },
         [6641] = {
@@ -7356,6 +8046,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Feuer, das eine Hydra lockt.",
+            ["title"] = "Vorsha die Peitscherin",
             ["zone"] = "Ashenvale",
         },
         [665] = {
@@ -7366,6 +8057,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Brille, die erst geladen werden muss.",
+            ["title"] = "Versunkener Schatz",
             ["zone"] = "Arathihochland",
         },
         [666] = {
@@ -7377,6 +8069,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Mit der Brille auf Schatzsuche.",
+            ["title"] = "Versunkener Schatz",
             ["zone"] = "Arathihochland",
         },
         [667] = {
@@ -7387,6 +8080,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Naga kommen aus dem Wasser.",
+            ["title"] = "Tod von unten",
             ["zone"] = "Arathihochland",
         },
         [668] = {
@@ -7398,6 +8092,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Piratenbeute behält man besser nicht.",
+            ["title"] = "Versunkener Schatz",
             ["zone"] = "Arathihochland",
         },
         [669] = {
@@ -7409,6 +8104,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Beweisstück für Booty Bay.",
+            ["title"] = "Versunkener Schatz",
             ["zone"] = "Arathihochland",
         },
         [670] = {
@@ -7419,6 +8115,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein geheimer Brief für Shakes O'Breen.",
+            ["title"] = "Versunkener Schatz",
             ["zone"] = "Arathihochland",
         },
         [671] = {
@@ -7426,6 +8123,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Blutstein und dämonische Spuren.",
+            ["title"] = "Elende Magien",
             ["zone"] = "Arathihochland",
         },
         [672] = {
@@ -7437,6 +8135,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Raptorenaugen für ein Amulett mit Kraft.",
+            ["title"] = "Mut machen",
             ["zone"] = "Arathihochland",
         },
         [673] = {
@@ -7447,6 +8146,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Hexenmeister in Stromgarde ruft Dämonen.",
+            ["title"] = "Elende Magien",
             ["zone"] = "Arathihochland",
         },
         [674] = {
@@ -7458,6 +8158,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Amulett für Gor'mul.",
+            ["title"] = "Mut machen",
             ["zone"] = "Arathihochland",
         },
         [675] = {
@@ -7469,6 +8170,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Veteran schüttet dir sein Herz aus.",
+            ["title"] = "Mut machen",
             ["zone"] = "Arathihochland",
         },
         [676] = {
@@ -7479,6 +8181,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Erst die Oger, dann Hammerfall.",
+            ["title"] = "Der Hammer kann fallen",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [677] = {
@@ -7490,6 +8193,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Angriff auf die Trolllager beginnt.",
+            ["title"] = "Zu den Waffen",
             ["zone"] = "Arathihochland",
         },
         [678] = {
@@ -7501,6 +8205,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Härtere Gegner warten bei den Ogern.",
+            ["title"] = "Zu den Waffen",
             ["zone"] = "Arathihochland",
         },
         [679] = {
@@ -7511,6 +8216,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Anführer der Oger sitzen in Stromgarde.",
+            ["title"] = "Zu den Waffen",
             ["zone"] = "Arathihochland",
         },
         [680] = {
@@ -7521,6 +8227,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Frau verschweigt ihrem Mann eine Gefahr.",
+            ["title"] = "Die echte Bedrohung",
             ["zone"] = "Arathihochland",
         },
         [6804] = {
@@ -7528,6 +8235,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Vergiftete Elementare in den Pestländern.",
+            ["title"] = "Vergiftetes Wasser",
             ["zone"] = "Azshara",
         },
         [6805] = {
@@ -7535,6 +8243,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Treuebeweis in Silithus.",
+            ["title"] = "Stürmer und Rumpler",
             ["zone"] = "Azshara",
         },
         [6821] = {
@@ -7545,6 +8254,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Feuerelementar in der Blackrockspitze.",
+            ["title"] = "Auge des Glutsehers",
             ["zone"] = "Azshara",
         },
         [6822] = {
@@ -7556,6 +8266,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Prüfung im geschmolzenen Kern.",
+            ["title"] = "Der geschmolzene Kern",
             ["zone"] = "Azshara",
         },
         [6823] = {
@@ -7567,6 +8278,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ausdauer im Krieg der Elemente.",
+            ["title"] = "Agent von Hydraxis",
             ["zone"] = "Azshara",
         },
         [6824] = {
@@ -7577,6 +8289,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Vier Hände aus dem geschmolzenen Kern.",
+            ["title"] = "Hände des Feindes",
             ["zone"] = "Azshara",
         },
         [6844] = {
@@ -7588,6 +8301,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein verkrustetes Fundstück für den Archivar in Moonglade.",
+            ["title"] = "Umber, Archivar",
             ["zone"] = "Silithus",
         },
         [687] = {
@@ -7599,6 +8313,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein verwirrter Flüchtling mit einer gestohlenen Schriftrolle.",
+            ["title"] = "Theldurin der Verirrte",
             ["zone"] = "Arathihochland",
         },
         [688] = {
@@ -7610,6 +8325,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Myzrael braucht Zeit, und Zaruk kennt den Weg.",
+            ["title"] = "Myzraels Verbündete",
             ["zone"] = "Arathihochland",
         },
         [692] = {
@@ -7620,6 +8336,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Schriftrolle, mit der man Myzrael ruft, liegt in Fetzen.",
+            ["title"] = "Die verlorenen Fragmente",
             ["zone"] = "Ödland",
         },
         [6922] = {
@@ -7627,6 +8344,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine seltsame Kugel aus der Tiefe.",
+            ["title"] = "Baron Aquanis",
             ["zone"] = "Ashenvale",
         },
         [698] = {
@@ -7637,6 +8355,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Hungrige Soldaten am Strand.",
+            ["title"] = "Mangelnde Reserven",
             ["zone"] = "Sümpfe des Elends",
         },
         [699] = {
@@ -7648,6 +8367,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Krokiliskenklauen für gute Klingen.",
+            ["title"] = "Mangelnde Reserven",
             ["zone"] = "Sümpfe des Elends",
         },
         [7003] = {
@@ -7655,6 +8375,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schrumpfstrahl sucht Testpersonen.",
+            ["title"] = "Geschrumpfte Riesen",
             ["zone"] = "Feralas",
         },
         [701] = {
@@ -7666,6 +8387,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Raptorherzen für einen neuen Versuch.",
+            ["title"] = "Arglist des Raptors",
             ["zone"] = "Arathihochland",
         },
         [702] = {
@@ -7676,6 +8398,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Kugel voller Raptorgeist für Gor'mul.",
+            ["title"] = "Arglist des Raptors",
             ["zone"] = "Arathihochland",
         },
         [703] = {
@@ -7683,6 +8406,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin mit Grill, aber ohne Flügel.",
+            ["title"] = "Gegrillte Bussardflügel",
             ["zone"] = "Ödland",
         },
         [705] = {
@@ -7690,6 +8414,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ohne Perlenpulver keine Blitzbomben.",
+            ["title"] = "Perlentauchen",
             ["zone"] = "Ödland",
         },
         [710] = {
@@ -7700,6 +8425,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Forscher, der Elementare in Fesseln legen will.",
+            ["title"] = "Element-Studie: Fels",
             ["zone"] = "Ödland",
         },
         [711] = {
@@ -7711,6 +8437,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Größere Steine für größere Versuche.",
+            ["title"] = "Element-Studie: Fels",
             ["zone"] = "Ödland",
         },
         [712] = {
@@ -7721,6 +8448,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Was taugen die Fesseln eines verrückten Forschers?",
+            ["title"] = "Element-Studie: Fels",
             ["zone"] = "Ödland",
         },
         [713] = {
@@ -7731,6 +8459,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Kühles Öl für ein heißes Experiment.",
+            ["title"] = "Kühlaufsätze setzen sich durch",
             ["zone"] = "Ödland",
         },
         [714] = {
@@ -7741,6 +8470,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein kleines Teil, ohne das nichts läuft.",
+            ["title"] = "Gyro... Was?",
             ["zone"] = "Ödland",
         },
         [715] = {
@@ -7751,6 +8481,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Assistent, der lieber vorsorgt.",
+            ["title"] = "Flüssigstein",
             ["zone"] = "Ödland",
         },
         [716] = {
@@ -7761,6 +8492,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Übrig gebliebene Steine, gut verarbeitet.",
+            ["title"] = "Stein ist besser als Stoff",
             ["zone"] = "Ödland",
         },
         [728] = {
@@ -7772,6 +8504,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Buch in Undercity und ein Siegelzeichen als Schlüssel.",
+            ["title"] = "Auf nach Undercity zu 'Yagyins Zusammenstellung'",
             ["zone"] = "Ödland",
         },
         [734] = {
@@ -7782,6 +8515,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Zahnrad Nr. 5, mehr nicht.",
+            ["title"] = "Das wird schwierig",
             ["zone"] = "Ödland",
         },
         [737] = {
@@ -7792,6 +8526,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Buch voller Wahrheiten, die brennen können.",
+            ["title"] = "Verbotenes Wissen",
             ["zone"] = "Ödland",
         },
         [7486] = {
@@ -7802,6 +8537,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Geschenk der Wasserlords.",
+            ["title"] = "Die Belohnung eines Helden",
             ["zone"] = "Azshara",
         },
         [7541] = {
@@ -7812,6 +8548,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Horde vergisst ihre Helfer nicht.",
+            ["title"] = "Dienst an der Horde",
             ["zone"] = "Marschen von Dustwallow",
         },
         [77] = {
@@ -7822,6 +8559,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Kostbarer Schnaps zwischen Schleim und Schlamm.",
+            ["title"] = "Eine schwierige Situation",
             ["zone"] = "Hinterland",
         },
         [7701] = {
@@ -7829,6 +8567,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Kopfgeld auf einen Verräter.",
+            ["title"] = "GESUCHT: Vorarbeiter Maltorius",
             ["zone"] = "Sengende Schlucht",
         },
         [7704] = {
@@ -7836,6 +8575,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Kissen von beachtlicher Größe.",
+            ["title"] = "Schau dir die Größe an!",
             ["zone"] = "Sengende Schlucht",
         },
         [7721] = {
@@ -7843,6 +8583,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Treibstoff aus dem Meer.",
+            ["title"] = "Treibstoff fürs Schrumpfen",
             ["zone"] = "Feralas",
         },
         [7722] = {
@@ -7850,6 +8591,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein gestohlenes Schmiedegeheimnis.",
+            ["title"] = "Was zum Fluxus?!",
             ["zone"] = "Sengende Schlucht",
         },
         [7723] = {
@@ -7857,6 +8599,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Dicke Finger, harte Golems.",
+            ["title"] = "Verdammt seien diese fetten Finger",
             ["zone"] = "Sengende Schlucht",
         },
         [7724] = {
@@ -7864,6 +8607,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Spinnen, die Feuer spucken, nur nicht vorn.",
+            ["title"] = "Feurige Bedrohung!",
             ["zone"] = "Sengende Schlucht",
         },
         [7727] = {
@@ -7871,6 +8615,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Echsen in den Lavabecken.",
+            ["title"] = "Incendosaurier? Was-auch-immer-Saurier?",
             ["zone"] = "Sengende Schlucht",
         },
         [7728] = {
@@ -7878,6 +8623,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gestohlenes Werkzeug gesucht.",
+            ["title"] = "GESTOHLEN: Schmiedewindform und ein Ausguck-Handfernrohr",
             ["zone"] = "Sengende Schlucht",
         },
         [7729] = {
@@ -7885,6 +8631,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Blutige Arbeit für die Bruderschaft.",
+            ["title"] = "STELLE ZU VERGEBEN: Erledige die Konkurrenz",
             ["zone"] = "Sengende Schlucht",
         },
         [7730] = {
@@ -7895,6 +8642,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Insekten in der Tiefe.",
+            ["title"] = "Zukk'ash-Plage",
             ["zone"] = "Feralas",
         },
         [7731] = {
@@ -7905,6 +8653,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Riese unter den Insekten.",
+            ["title"] = "Zornstachel",
             ["zone"] = "Feralas",
         },
         [7732] = {
@@ -7912,6 +8661,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Bericht für einen Fachmann in Orgrimmar.",
+            ["title"] = "Bericht über die Zukk'ash",
             ["zone"] = "Feralas",
         },
         [7734] = {
@@ -7922,6 +8672,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Noch bessere Bälge, noch zähere Yetis.",
+            ["title"] = "Beste Qualität",
             ["zone"] = "Feralas",
         },
         [7738] = {
@@ -7929,6 +8680,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Balg ohne jeden Makel.",
+            ["title"] = "Perfekter Yetibalg",
             ["zone"] = "Feralas",
         },
         [777] = {
@@ -7940,6 +8692,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Zahnrad und ein Assistent, der in Deckung geht.",
+            ["title"] = "Das wird schwierig",
             ["zone"] = "Ödland",
         },
         [778] = {
@@ -7950,6 +8703,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die große Vorführung steht an.",
+            ["title"] = "Das wird schwierig",
             ["zone"] = "Ödland",
         },
         [7810] = {
@@ -7957,6 +8711,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schmuckstück aus der Arena wirft Fragen auf.",
+            ["title"] = "Meister der Arena",
             ["zone"] = "Schlingendorntal",
         },
         [7815] = {
@@ -7964,6 +8719,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Schildkröten, die einem Angler das Leben schwer machen.",
+            ["title"] = "Schnappkiefer, Alter!",
             ["zone"] = "Hinterland",
         },
         [7816] = {
@@ -7974,6 +8730,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein verschluckter Köder.",
+            ["title"] = "Gammerita, Alter!",
             ["zone"] = "Hinterland",
         },
         [782] = {
@@ -7984,6 +8741,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schlüssel in den Händen treuloser Oger.",
+            ["title"] = "Zerbrochene Allianzen",
             ["zone"] = "Ödland",
         },
         [7828] = {
@@ -7991,6 +8749,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Jäger werden zu Gejagten.",
+            ["title"] = "Die Pirsch auf die Pirscher",
             ["zone"] = "Hinterland",
         },
         [7829] = {
@@ -7998,6 +8757,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Klauen und Schnäbel in der Wildnis.",
+            ["title"] = "Jagt die Wilden",
             ["zone"] = "Hinterland",
         },
         [7830] = {
@@ -8005,6 +8765,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Rache an den Greifen der Wildhammer.",
+            ["title"] = "Die Gefallenen rächen",
             ["zone"] = "Hinterland",
         },
         [7838] = {
@@ -8015,6 +8776,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Wer wird Großmeister der Arena?",
+            ["title"] = "Großmeister der Arena",
             ["zone"] = "Schlingendorntal",
         },
         [7839] = {
@@ -8022,6 +8784,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Werkzeuge mit Erinnerungswert.",
+            ["title"] = "Schläger der Vilebranch",
             ["zone"] = "Hinterland",
         },
         [784] = {
@@ -8032,6 +8795,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Alte Feinde haben sich an der Küste festgesetzt.",
+            ["title"] = "Vernichtet die Verräter",
             ["zone"] = "Durotar",
         },
         [7840] = {
@@ -8039,6 +8803,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein hungriger Wirt und eine verlorene Mahlzeit.",
+            ["title"] = "Lards vergessene Brotzeit",
             ["zone"] = "Hinterland",
         },
         [7841] = {
@@ -8049,6 +8814,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Warnung in Blut.",
+            ["title"] = "Eine Botschaft an die Wildhammer",
             ["zone"] = "Hinterland",
         },
         [7842] = {
@@ -8060,6 +8826,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Federn für eine weitere Botschaft.",
+            ["title"] = "Eine weitere Botschaft an die Wildhammer",
             ["zone"] = "Hinterland",
         },
         [7843] = {
@@ -8070,6 +8837,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Speer mitten in Aerie Peak.",
+            ["title"] = "Die letzte Botschaft an die Wildhammer",
             ["zone"] = "Hinterland",
         },
         [7844] = {
@@ -8077,6 +8845,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Trolle, die Trolle fressen.",
+            ["title"] = "Kannibalistische Vettern",
             ["zone"] = "Hinterland",
         },
         [7845] = {
@@ -8087,6 +8856,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Ältester in den Händen der Vilebranch.",
+            ["title"] = "Die Entführung des Älteren Torntusk",
             ["zone"] = "Hinterland",
         },
         [7846] = {
@@ -8098,6 +8868,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schlüssel für die Freiheit.",
+            ["title"] = "Erlangt den Schlüssel!",
             ["zone"] = "Hinterland",
         },
         [7847] = {
@@ -8108,6 +8879,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gute Nachricht für Revantusk.",
+            ["title"] = "Rückkehr zu Primal Torntusk",
             ["zone"] = "Hinterland",
         },
         [7849] = {
@@ -8115,6 +8887,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Jäger trauert um seinen Bruder.",
+            ["title"] = "Die getrennten Brüder",
             ["zone"] = "Hinterland",
         },
         [7850] = {
@@ -8122,6 +8895,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Blut, das einen Stamm in den Wahnsinn treibt.",
+            ["title"] = "Dunkle Gefäße",
             ["zone"] = "Hinterland",
         },
         [786] = {
@@ -8129,6 +8903,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Pläne, die nie ausgeführt werden dürfen.",
+            ["title"] = "Vereitelung der Kolkaraggression",
             ["zone"] = "Durotar",
         },
         [7861] = {
@@ -8136,6 +8911,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gesucht: die Herrin von Jintha'Alor.",
+            ["title"] = "GESUCHT: Üble Priesterin Hexx und ihre Diener",
             ["zone"] = "Hinterland",
         },
         [7862] = {
@@ -8143,6 +8919,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Revantusk sucht einen neuen Wachbefehlshaber.",
+            ["title"] = "Offener Posten: Wachbefehlshaber von Revantusk",
             ["zone"] = "Hinterland",
         },
         [787] = {
@@ -8153,6 +8930,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein alter Krieger erzählt, warum er zurückkam.",
+            ["title"] = "Die neue Horde",
             ["zone"] = "Tal der Prüfungen",
         },
         [788] = {
@@ -8163,6 +8941,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine erste Kampfprobe ganz in der Nähe.",
+            ["title"] = "Scharfe Zähne",
             ["zone"] = "Tal der Prüfungen",
         },
         [789] = {
@@ -8173,6 +8952,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gefährliche Beute, die dem ganzen Tal nützt.",
+            ["title"] = "Stich des Skorpiden",
             ["zone"] = "Tal der Prüfungen",
         },
         [790] = {
@@ -8183,6 +8963,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein verwundeter Krieger bittet um Hilfe.",
+            ["title"] = "Sarkoth",
             ["zone"] = "Tal der Prüfungen",
         },
         [791] = {
@@ -8190,6 +8971,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Mehr Platz für deine Ausrüstung.",
+            ["title"] = "Akzeptiert Euer Schicksal",
             ["zone"] = "Durotar",
         },
         [792] = {
@@ -8200,6 +8982,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Etwas Dunkles regt sich in einer Höhle des Tals.",
+            ["title"] = "Üble Familiare",
             ["zone"] = "Tal der Prüfungen",
         },
         [793] = {
@@ -8210,6 +8993,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Gefängnis, das sich nur mit drei Runensteinen öffnet.",
+            ["title"] = "Zerbrochene Allianzen",
             ["zone"] = "Ödland",
         },
         [794] = {
@@ -8221,6 +9005,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Weissagung führt tiefer in die Höhle.",
+            ["title"] = "Medaillon der Burning Blade",
             ["zone"] = "Tal der Prüfungen",
         },
         [804] = {
@@ -8231,6 +9016,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Nachricht, die nicht warten kann.",
+            ["title"] = "Sarkoth",
             ["zone"] = "Tal der Prüfungen",
         },
         [805] = {
@@ -8241,6 +9027,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Neuigkeiten für das Dorf Sen'jin.",
+            ["title"] = "Bericht erstatten in Sen'jin",
             ["zone"] = "Tal der Prüfungen",
         },
         [806] = {
@@ -8251,6 +9038,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein dunkler Zauberer sammelt Anhänger.",
+            ["title"] = "Dunkle Stürme",
             ["zone"] = "Durotar",
         },
         [808] = {
@@ -8258,6 +9046,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine gefangene Seele wartet auf Erlösung.",
+            ["title"] = "Minshinas Schädel",
             ["zone"] = "Durotar",
         },
         [809] = {
@@ -8269,6 +9058,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Spur führt zu Neerus Gehilfen.",
+            ["title"] = "Ak'Zeloth",
             ["zone"] = "Durotar",
         },
         [812] = {
@@ -8276,6 +9066,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Vergifteter wartet auf Hilfe.",
+            ["title"] = "Heilmittel benötigt",
             ["zone"] = "Durotar",
         },
         [813] = {
@@ -8283,6 +9074,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gift als Zutat für ein Heilmittel.",
+            ["title"] = "Suche nach dem Gegengift",
             ["zone"] = "Durotar",
         },
         [815] = {
@@ -8290,6 +9082,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Koch mit einer gefährlichen Einkaufsliste.",
+            ["title"] = "Zerbrecht ein paar Eier",
             ["zone"] = "Durotar",
         },
         [816] = {
@@ -8297,6 +9090,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Mutter wartet auf ihren Sohn.",
+            ["title"] = "Verloren, aber nicht vergessen",
             ["zone"] = "Durotar",
         },
         [817] = {
@@ -8304,6 +9098,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Jagd, die einem Zweck dient.",
+            ["title"] = "Praktische Beute",
             ["zone"] = "Durotar",
         },
         [818] = {
@@ -8311,6 +9106,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Seltsame Zutaten für einen Alchemisten.",
+            ["title"] = "Ein geistvolles Getränk",
             ["zone"] = "Durotar",
         },
         [8182] = {
@@ -8321,6 +9117,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Zandalar könnten Hakkar aufhalten.",
+            ["title"] = "Die Hand von Rastakhan",
             ["zone"] = "Tanaris",
         },
         [819] = {
@@ -8331,6 +9128,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein leeres Fass mit einem berühmten Namen.",
+            ["title"] = "Chens leeres Fässchen",
             ["zone"] = "Brachland",
         },
         [82] = {
@@ -8341,6 +9139,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Insekten graben Gadgetzan das Wasser ab.",
+            ["title"] = "Erkundung des Giftigen Unterschlupfes",
             ["zone"] = "Tanaris",
         },
         [821] = {
@@ -8352,6 +9151,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zutaten für ein legendäres Gebräu.",
+            ["title"] = "Chens leeres Fässchen",
             ["zone"] = "Brachland",
         },
         [822] = {
@@ -8362,6 +9162,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein zweites Rezept von Chen.",
+            ["title"] = "Chens leeres Fässchen",
             ["zone"] = "Brachland",
         },
         [823] = {
@@ -8369,6 +9170,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Was du weißt, wird in Klingenhügel gebraucht.",
+            ["title"] = "Bericht an Orgnil",
             ["zone"] = "Durotar",
         },
         [824] = {
@@ -8379,6 +9181,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Rätsel für den Irdenen Ring.",
+            ["title"] = "Je'neu vom Irdenen Ring",
             ["zone"] = "Ashenvale",
         },
         [825] = {
@@ -8389,6 +9192,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Im Treibgut steckt mehr als nur Holz.",
+            ["title"] = "Aus den Wrackteilen geborgen...",
             ["zone"] = "Durotar",
         },
         [826] = {
@@ -8396,6 +9200,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein wahnsinniger Hexendoktor herrscht über die Inseln.",
+            ["title"] = "Zalazane",
             ["zone"] = "Durotar",
         },
         [827] = {
@@ -8406,6 +9211,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Seltsamer Schmuck aus der Höhle der Kultisten.",
+            ["title"] = "Die Knochenhöhle",
             ["zone"] = "Durotar",
         },
         [8273] = {
@@ -8416,6 +9222,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Gelehrte zeigt sich dankbar.",
+            ["title"] = "Orans Dankbarkeit",
             ["zone"] = "Hinterland",
         },
         [8277] = {
@@ -8423,6 +9230,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin ringt mit einem tödlichen Wüstengift.",
+            ["title"] = "Tödliches Wüstengift",
             ["zone"] = "Silithus",
         },
         [8278] = {
@@ -8433,6 +9241,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Noggles Leben hängt an einem neuen Gegengift.",
+            ["title"] = "Noggles letzte Hoffnung",
             ["zone"] = "Silithus",
         },
         [8279] = {
@@ -8444,6 +9253,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Drei Kapitel, drei Hüter, ein Lexikon.",
+            ["title"] = "Das Lexikon der Twilight",
             ["zone"] = "Silithus",
         },
         [828] = {
@@ -8455,6 +9265,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schamane weiß mehr über den Kult.",
+            ["title"] = "Margoz",
             ["zone"] = "Durotar",
         },
         [8280] = {
@@ -8465,6 +9276,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Wüstenwürmer bedrohen den Nachschub der Burg.",
+            ["title"] = "Sicherung der Versorgungslinien",
             ["zone"] = "Silithus",
         },
         [8281] = {
@@ -8475,6 +9287,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die größeren Würmer aus dem Süden rücken nach.",
+            ["title"] = "Verstärkte Sicherheit",
             ["zone"] = "Silithus",
         },
         [8282] = {
@@ -8485,6 +9298,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Noggles Ranzen liegt irgendwo im südlichen Gebirge.",
+            ["title"] = "Noggles verlorener Ranzen",
             ["zone"] = "Silithus",
         },
         [8283] = {
@@ -8492,6 +9306,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Kopfgeld auf den gefürchtetsten Skorpid der Wüste.",
+            ["title"] = "GESUCHT: Totenstachel, Terror der Wüste",
             ["zone"] = "Silithus",
         },
         [8284] = {
@@ -8502,6 +9317,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Tafelbruchstücke könnten das Geheimnis des Kults lüften.",
+            ["title"] = "Das Geheimnis der Twilight-Hammer",
             ["zone"] = "Silithus",
         },
         [8285] = {
@@ -8513,6 +9329,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Deserteur des Kults könnte die Tafel lesen.",
+            ["title"] = "Der Deserteur",
             ["zone"] = "Silithus",
         },
         [8286] = {
@@ -8520,6 +9337,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Wächter fragt, ob Anachronos zurückgekehrt ist.",
+            ["title"] = "Was uns morgen erwartet",
             ["zone"] = "Silithus",
         },
         [8287] = {
@@ -8530,6 +9348,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die entschlüsselte Tafel muss zum Kommandanten.",
+            ["title"] = "Ein teuflischer Plan",
             ["zone"] = "Silithus",
         },
         [829] = {
@@ -8541,6 +9360,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Rat von jemandem, dem nicht jeder traut.",
+            ["title"] = "Neeru Fireblade",
             ["zone"] = "Durotar",
         },
         [830] = {
@@ -8551,6 +9371,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schreiben mit einem fremden Siegel.",
+            ["title"] = "Die Befehle des Admirals",
             ["zone"] = "Durotar",
         },
         [8304] = {
@@ -8561,6 +9382,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Kommandant vermisst seine geliebte Natalia.",
+            ["title"] = "Liebste Natalia",
             ["zone"] = "Silithus",
         },
         [8306] = {
@@ -8571,6 +9393,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Natalias Spur führt tief in einen Silithidenbau.",
+            ["title"] = "Der Schlund des Wahnsinns",
             ["zone"] = "Silithus",
         },
         [8307] = {
@@ -8585,6 +9408,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Brief von Brann Bronzebeard, verloren im Sand.",
+            ["title"] = "Der verlorene Brief von Brann Bronzebeard",
             ["zone"] = "Silithus",
         },
         [8309] = {
@@ -8595,6 +9419,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Uralte Glyphen in drei Silithidenbauten.",
+            ["title"] = "Glyphenjagd",
             ["zone"] = "Silithus",
         },
         [831] = {
@@ -8605,6 +9430,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Papiere gehören in erfahrenere Hände.",
+            ["title"] = "Die Befehle des Admirals",
             ["zone"] = "Durotar",
         },
         [8310] = {
@@ -8615,6 +9441,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Zwerg braucht Gehirne für ein besonderes Elixier.",
+            ["title"] = "Knackt den Kode",
             ["zone"] = "Silithus",
         },
         [8313] = {
@@ -8632,6 +9459,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Kristallprisma für die Geologin.",
+            ["title"] = "Des Rätsels Lösung",
             ["zone"] = "Silithus",
         },
         [8315] = {
@@ -8642,6 +9470,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Ruf in den Sand, und vielleicht antwortet ein Qiraji.",
+            ["title"] = "Die Anrufung",
             ["zone"] = "Silithus",
         },
         [8317] = {
@@ -8656,6 +9485,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ohne seine Botschaften gerät der Kult ins Stolpern.",
+            ["title"] = "Geheime Nachrichten",
             ["zone"] = "Silithus",
         },
         [832] = {
@@ -8663,6 +9493,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schmuckstück, das Botschaften trägt.",
+            ["title"] = "Brennende Schatten",
             ["zone"] = "Durotar",
         },
         [8320] = {
@@ -8673,6 +9504,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schlag gegen die Anführer des Kults.",
+            ["title"] = "Geolords der Twilight",
             ["zone"] = "Silithus",
         },
         [8321] = {
@@ -8683,6 +9515,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Vyral der Üble versteckt sich in einer Höhle.",
+            ["title"] = "Vyral der Üble",
             ["zone"] = "Silithus",
         },
         [8323] = {
@@ -8693,6 +9526,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Einsiedler will wissen, ob der Kult ihn noch jagt.",
+            ["title"] = "Wahrer Glauben",
             ["zone"] = "Silithus",
         },
         [8331] = {
@@ -8703,6 +9537,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Für den nächsten Schritt braucht es eine Handwerkerin.",
+            ["title"] = "Aurel Goldleaf",
             ["zone"] = "Silithus",
         },
         [8332] = {
@@ -8714,6 +9549,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Verkleidung, die selbst einen Fürsten täuscht.",
+            ["title"] = "Fürsten des Rates",
             ["zone"] = "Silithus",
         },
         [834] = {
@@ -8724,6 +9560,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gestohlene Vorräte in den Klauen von Harpyien.",
+            ["title"] = "Wind in der Wüste",
             ["zone"] = "Durotar",
         },
         [8341] = {
@@ -8735,6 +9572,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Für einen Lord braucht es einen Herrschaftsring.",
+            ["title"] = "Lords des Rates",
             ["zone"] = "Silithus",
         },
         [8343] = {
@@ -8745,6 +9583,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Aurel Goldleaf hat eine gefährliche Entdeckung gemacht.",
+            ["title"] = "Goldleafs Entdeckung",
             ["zone"] = "Silithus",
         },
         [8348] = {
@@ -8755,6 +9594,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Fürst des Rates soll fallen.",
+            ["title"] = "Siegel der Fürsten",
             ["zone"] = "Silithus",
         },
         [8349] = {
@@ -8766,6 +9606,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Bor Wildmane plant den nächsten Schlag.",
+            ["title"] = "Bor Wildmane",
             ["zone"] = "Silithus",
         },
         [835] = {
@@ -8776,6 +9617,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Wege durch die Schluchten sollen sicher werden.",
+            ["title"] = "Sicherung der Linien",
             ["zone"] = "Durotar",
         },
         [8351] = {
@@ -8787,6 +9629,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Bor Wildmane will dich sprechen.",
+            ["title"] = "Bor möchte Euch sprechen",
             ["zone"] = "Silithus",
         },
         [8352] = {
@@ -8797,6 +9640,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Lord des Rates, nur mit einer Streitmacht zu besiegen.",
+            ["title"] = "Szepter des Rates",
             ["zone"] = "Silithus",
         },
         [836] = {
@@ -8807,6 +9651,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein angeschlagener Roboter will nach Hause.",
+            ["title"] = "Rettet OOX-09/HL!",
             ["zone"] = "Hinterland",
         },
         [8361] = {
@@ -8814,6 +9659,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Templer der Elementare als erstes Ziel.",
+            ["title"] = "Abyssische Kontakte",
             ["zone"] = "Silithus",
         },
         [8365] = {
@@ -8821,6 +9667,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Mode aus Piratenhüten.",
+            ["title"] = "Piratenhüte Ahoy!",
             ["zone"] = "Tanaris",
         },
         [8366] = {
@@ -8828,6 +9675,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Piraten brechen die Abmachung.",
+            ["title"] = "Gaunerei und Erpressung im Südmeer",
             ["zone"] = "Tanaris",
         },
         [837] = {
@@ -8835,6 +9683,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Stacheleber geben ihre Lager nicht auf.",
+            ["title"] = "Übergriff",
             ["zone"] = "Durotar",
         },
         [838] = {
@@ -8846,6 +9695,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Schlüssel für die Scholomance.",
+            ["title"] = "Scholomance",
             ["zone"] = "Westliche Pestländer",
         },
         [840] = {
@@ -8856,6 +9706,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Weg aus Durotar hinaus.",
+            ["title"] = "Freiwilliger der Horde",
             ["zone"] = "Durotar",
         },
         [842] = {
@@ -8866,6 +9717,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Nächster Halt: Crossroads.",
+            ["title"] = "Crossroads-Wehrpflicht",
             ["zone"] = "Durotar",
         },
         [843] = {
@@ -8876,6 +9728,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Tauren verteidigt das Land seiner Ahnen.",
+            ["title"] = "Ganns Rekultivierung",
             ["zone"] = "Brachland",
         },
         [844] = {
@@ -8887,6 +9740,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine erste Jagd vor den Toren der Siedlung.",
+            ["title"] = "Ebenenschreiter-Bedrohung",
             ["zone"] = "Brachland",
         },
         [845] = {
@@ -8898,6 +9752,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Schnellere Beute, härtere Probe.",
+            ["title"] = "Die Zhevras",
             ["zone"] = "Brachland",
         },
         [846] = {
@@ -8909,6 +9764,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Waffen der Zwerge gegen sie selbst.",
+            ["title"] = "Ganns Rache",
             ["zone"] = "Brachland",
         },
         [8460] = {
@@ -8916,6 +9772,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Furbolg gibt dir eine Chance.",
+            ["title"] = "Verbündeter der Holzschlundfeste",
             ["zone"] = "Teufelswald",
         },
         [8461] = {
@@ -8933,6 +9790,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Wächter im Norden braucht Hilfe.",
+            ["title"] = "Sprecht mit Nafien",
             ["zone"] = "Teufelswald",
         },
         [8464] = {
@@ -8950,6 +9808,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Quer durch die Holzschlundfeste nach Winterspring.",
+            ["title"] = "Sprecht mit Salfa",
             ["zone"] = "Teufelswald",
         },
         [847] = {
@@ -8960,6 +9819,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Veteran ist bereit zuzuhören.",
+            ["title"] = "Arglist des Raptors",
             ["zone"] = "Arathihochland",
         },
         [8470] = {
@@ -8967,6 +9827,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Totem voller Verzweiflung.",
+            ["title"] = "Ritualtotem der Totenwaldfelle",
             ["zone"] = "Teufelswald",
         },
         [8471] = {
@@ -8974,6 +9835,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Totem voller Furcht und Verzweiflung.",
+            ["title"] = "Ritualtotem der Winterfelle",
             ["zone"] = "Winterspring",
         },
         [848] = {
@@ -8981,6 +9843,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Pilze mit seltsamen Eigenschaften.",
+            ["title"] = "Pilzsporen",
             ["zone"] = "Brachland",
         },
         [8481] = {
@@ -9005,6 +9868,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Maschine, die verschwinden soll.",
+            ["title"] = "Ganns Rache",
             ["zone"] = "Brachland",
         },
         [850] = {
@@ -9012,6 +9876,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Zentauren haben neue Anführer.",
+            ["title"] = "Anführer der Kolkar",
             ["zone"] = "Brachland",
         },
         [851] = {
@@ -9023,6 +9888,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Anführer, der sich nicht blicken lässt.",
+            ["title"] = "Verog der Derwisch",
             ["zone"] = "Brachland",
         },
         [852] = {
@@ -9033,6 +9899,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der mächtigste der Zentaurenanführer.",
+            ["title"] = "Hezrul Blutmal",
             ["zone"] = "Brachland",
         },
         [853] = {
@@ -9043,6 +9910,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Lieferung, die nicht warten kann.",
+            ["title"] = "Apothekerin Zamah",
             ["zone"] = "Brachland",
         },
         [855] = {
@@ -9050,6 +9918,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Kopfgeld auf die Kolkar.",
+            ["title"] = "Zentaurenarmschienen",
             ["zone"] = "Brachland",
         },
         [8551] = {
@@ -9057,6 +9926,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Riese benutzt eine Kapitänstruhe als Tabakdose.",
+            ["title"] = "Die Truhe des Kapitäns",
             ["zone"] = "Schlingendorntal",
         },
         [8552] = {
@@ -9064,6 +9934,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Schärpe mit zwei Buchstaben.",
+            ["title"] = "Die Schärpe mit Monogramm",
             ["zone"] = "Schlingendorntal",
         },
         [8553] = {
@@ -9075,6 +9946,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein überlebender Koch kennt den Dieb.",
+            ["title"] = "Der Entersäbel des Kapitäns",
             ["zone"] = "Schlingendorntal",
         },
         [8554] = {
@@ -9085,6 +9957,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Riese mit Vorliebe für Wein und Bussardflügel.",
+            ["title"] = "Negolash entgegentreten",
             ["zone"] = "Schlingendorntal",
         },
         [8555] = {
@@ -9095,6 +9968,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Drei Drachen, drei Schicksale.",
+            ["title"] = "Der Bund der Drachenschwärme",
             ["zone"] = "Tanaris",
         },
         [857] = {
@@ -9102,6 +9976,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Verbannter und sein verlorener Schatz.",
+            ["title"] = "Die Träne der Monde",
             ["zone"] = "Brachland",
         },
         [8575] = {
@@ -9109,6 +9984,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Buch in einer fremden Sprache.",
+            ["title"] = "Azuregos' magisches Buch",
             ["zone"] = "Azshara",
         },
         [8576] = {
@@ -9119,6 +9995,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Gnom, ein Drachenbuch und ein riesiges Huhn.",
+            ["title"] = "Übersetzung des Buchs",
             ["zone"] = "Tanaris",
         },
         [8577] = {
@@ -9130,6 +10007,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Ex-Freund hat die Brille geklaut.",
+            ["title"] = "Stewvul, Ex-B.F.F.I.",
             ["zone"] = "Tanaris",
         },
         [858] = {
@@ -9137,6 +10015,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin in der Klemme.",
+            ["title"] = "Zündung",
             ["zone"] = "Brachland",
         },
         [8584] = {
@@ -9148,6 +10027,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Wo bekommt man ein 500-Pfund-Huhn?",
+            ["title"] = "Fragt mich nie nach meinen Angelegenheiten",
             ["zone"] = "Tanaris",
         },
         [8585] = {
@@ -9159,6 +10039,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Ersatz für das Riesenhuhn.",
+            ["title"] = "Die Insel des Schreckens!",
             ["zone"] = "Tanaris",
         },
         [8586] = {
@@ -9170,6 +10051,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die letzten Zutaten für Dirges Rezept.",
+            ["title"] = "Dirges abgefahrene Chimaerokkoteletts",
             ["zone"] = "Tanaris",
         },
         [8587] = {
@@ -9180,6 +10062,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein sehr schweres Huhn.",
+            ["title"] = "Rückkehr zu Narain",
             ["zone"] = "Tanaris",
         },
         [8597] = {
@@ -9191,6 +10074,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein vergrabenes Buch auf einer fernen Insel.",
+            ["title"] = "Drachisch für Dummies",
             ["zone"] = "Tanaris",
         },
         [8598] = {
@@ -9202,6 +10086,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das Buch wurde entführt.",
+            ["title"] = "lÖsEGeLd",
             ["zone"] = "Tanaris",
         },
         [8599] = {
@@ -9209,6 +10094,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Liebesbrief aus dem Meer.",
+            ["title"] = "Liebesbrief für Narain",
             ["zone"] = "Tanaris",
         },
         [860] = {
@@ -9220,6 +10106,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Jagd führt hinaus ins Brachland.",
+            ["title"] = "Sergra Darkthorn",
             ["zone"] = "Brachland",
         },
         [8606] = {
@@ -9231,6 +10118,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Falle für die Buchnapper.",
+            ["title"] = "Lockvogel!",
             ["zone"] = "Tanaris",
         },
         [8620] = {
@@ -9241,6 +10129,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Acht verlorene Kapitel.",
+            ["title"] = "Der einzige Weg",
             ["zone"] = "Tanaris",
         },
         [863] = {
@@ -9251,6 +10140,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Flucht auf eisernen Beinen.",
+            ["title"] = "Die Flucht",
             ["zone"] = "Brachland",
         },
         [865] = {
@@ -9258,6 +10148,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Geschäftsidee mit Hörnern.",
+            ["title"] = "Raptorhörner",
             ["zone"] = "Brachland",
         },
         [867] = {
@@ -9268,6 +10159,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Harpyien über den Karawanenwegen.",
+            ["title"] = "Räuberische Harpyien",
             ["zone"] = "Brachland",
         },
         [868] = {
@@ -9275,6 +10167,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eier von rätselhaften Insekten.",
+            ["title"] = "Eierjagd",
             ["zone"] = "Brachland",
         },
         [869] = {
@@ -9285,6 +10178,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Diebe mit Krallen und Zähnen.",
+            ["title"] = "Raptorendiebe",
             ["zone"] = "Brachland",
         },
         [870] = {
@@ -9296,6 +10190,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Kraft unter dem Wasser.",
+            ["title"] = "Die vergessenen Teiche",
             ["zone"] = "Brachland",
         },
         [871] = {
@@ -9303,6 +10198,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Versorgungsroute ist in Gefahr.",
+            ["title"] = "Vereitelung der Angriffe",
             ["zone"] = "Brachland",
         },
         [872] = {
@@ -9313,6 +10209,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Anführer der Überfälle hat einen Namen.",
+            ["title"] = "Das Ende der Unterbrechungen",
             ["zone"] = "Brachland",
         },
         [8728] = {
@@ -9324,6 +10221,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Seltene Metalle für eine Arkanitboje.",
+            ["title"] = "Die gute und die schlechte Nachricht",
             ["zone"] = "Tanaris",
         },
         [8729] = {
@@ -9334,6 +10232,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Szeptersplitter in der Bucht der Stürme.",
+            ["title"] = "Der Zorn von Neptulon",
             ["zone"] = "Azshara",
         },
         [873] = {
@@ -9344,6 +10243,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Bestie aus der Tiefe.",
+            ["title"] = "Isha Awak",
             ["zone"] = "Brachland",
         },
         [874] = {
@@ -9355,6 +10255,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Jagd führt an die Küste.",
+            ["title"] = "Mahren Skyseer",
             ["zone"] = "Brachland",
         },
         [8742] = {
@@ -9362,6 +10263,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Bist du bereit für das Zepter?",
+            ["title"] = "Die Macht von Kalimdor",
             ["zone"] = "Tanaris",
         },
         [875] = {
@@ -9373,6 +10275,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Befehlskette soll brechen.",
+            ["title"] = "Offiziere der Harpyien",
             ["zone"] = "Brachland",
         },
         [876] = {
@@ -9383,6 +10286,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Anführerin, die Rache sucht.",
+            ["title"] = "Serena Blutfeder",
             ["zone"] = "Brachland",
         },
         [877] = {
@@ -9394,6 +10298,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Versuch mit unfruchtbaren Samen.",
+            ["title"] = "Die brackige Oase",
             ["zone"] = "Brachland",
         },
         [878] = {
@@ -9401,6 +10306,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Gefangener mit eigenen Plänen.",
+            ["title"] = "Stämme im Krieg",
             ["zone"] = "Brachland",
         },
         [879] = {
@@ -9412,6 +10318,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Verrat in den eigenen Reihen.",
+            ["title"] = "Verräter in den eigenen Reihen",
             ["zone"] = "Brachland",
         },
         [8798] = {
@@ -9422,6 +10329,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Umi teilt ihr Geheimnis mit dir.",
+            ["title"] = "Euer eigener Yeti",
             ["zone"] = "Winterspring",
         },
         [880] = {
@@ -9432,6 +10340,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Das Wasser verändert die Tiere.",
+            ["title"] = "Veränderte Wesen",
             ["zone"] = "Brachland",
         },
         [8800] = {
@@ -9439,6 +10348,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Abzeichen gegen Ausrüstung.",
+            ["title"] = "Schlachtrüstung des Cenarius",
             ["zone"] = "Silithus",
         },
         [881] = {
@@ -9450,6 +10360,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein legendärer Jäger der Ebene.",
+            ["title"] = "Echeyakee",
             ["zone"] = "Brachland",
         },
         [882] = {
@@ -9461,6 +10372,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Raptor, der aus Lust am Töten jagt.",
+            ["title"] = "Ishamuhale",
             ["zone"] = "Brachland",
         },
         [883] = {
@@ -9468,6 +10380,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Huf voller Stärke.",
+            ["title"] = "Lakota'mani",
             ["zone"] = "Brachland",
         },
         [884] = {
@@ -9475,6 +10388,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Stachel, der Funken sprüht.",
+            ["title"] = "Owatanka",
             ["zone"] = "Brachland",
         },
         [885] = {
@@ -9482,6 +10396,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Feder, die schmerzt.",
+            ["title"] = "Washte Pawne",
             ["zone"] = "Brachland",
         },
         [8857] = {
@@ -9489,6 +10404,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Probe vom Koloss, bevor sie verdirbt.",
+            ["title"] = "Geheimnisse des Kolosses - Ashi",
             ["zone"] = "Silithus",
         },
         [8858] = {
@@ -9496,6 +10412,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Aufseher Oilfist zahlt gut für frische Proben.",
+            ["title"] = "Geheimnisse des Kolosses - Regal",
             ["zone"] = "Silithus",
         },
         [8859] = {
@@ -9503,6 +10420,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Probe vom Koloss für den Kampf gegen die Geißel.",
+            ["title"] = "Geheimnisse des Kolosses - Zora",
             ["zone"] = "Silithus",
         },
         [886] = {
@@ -9513,6 +10431,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Etwas regt sich in den Oasen.",
+            ["title"] = "Die Oasen des Brachlandes",
             ["zone"] = "Brachland",
         },
         [887] = {
@@ -9523,6 +10442,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Piraten vor der Küste.",
+            ["title"] = "Südmeerfreibeuter",
             ["zone"] = "Brachland",
         },
         [888] = {
@@ -9533,6 +10453,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Zwei Dinge, die nicht verloren gehen dürfen.",
+            ["title"] = "Gestohlene Beute",
             ["zone"] = "Brachland",
         },
         [889] = {
@@ -9543,6 +10464,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Segen der Schnelligkeit.",
+            ["title"] = "Geist des Windes",
             ["zone"] = "Brachland",
         },
         [890] = {
@@ -9554,6 +10476,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Lieferung ist verschwunden.",
+            ["title"] = "Die verloren gegangene Lieferung",
             ["zone"] = "Brachland",
         },
         [891] = {
@@ -9561,6 +10484,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Kanonen, die Schiffe versenken.",
+            ["title"] = "Die Kanonen von Northwatch",
             ["zone"] = "Brachland",
         },
         [892] = {
@@ -9572,6 +10496,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Spur führt zurück zum Auftraggeber.",
+            ["title"] = "Die verloren gegangene Lieferung",
             ["zone"] = "Brachland",
         },
         [8921] = {
@@ -9583,6 +10508,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin baut eine Geistermaschine.",
+            ["title"] = "Der Ektoplasmadestillierer",
             ["zone"] = "Tanaris",
         },
         [8923] = {
@@ -9594,6 +10520,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Gerät, das mit den Toten spricht.",
+            ["title"] = "Ein übernatürlicher Apparat",
             ["zone"] = "Tanaris",
         },
         [8924] = {
@@ -9605,6 +10532,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ektoplasma aus drei Ecken der Welt.",
+            ["title"] = "Ektoplasmajagd",
             ["zone"] = "Tanaris",
         },
         [8925] = {
@@ -9616,6 +10544,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein glühendes Herz als Energiequelle.",
+            ["title"] = "Eine portable Energiequelle",
             ["zone"] = "Tanaris",
         },
         [8928] = {
@@ -9626,6 +10555,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Wichtel mit dem richtigen Bauteil.",
+            ["title"] = "Ein verschlagener Händler",
             ["zone"] = "Tanaris",
         },
         [893] = {
@@ -9633,6 +10563,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Woher haben die Stacheleber ihre Waffen?",
+            ["title"] = "Ausgewählte Waffen",
             ["zone"] = "Brachland",
         },
         [8930] = {
@@ -9644,6 +10575,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Kann man mit den Toten reden?",
+            ["title"] = "Suche nach Anthion",
             ["zone"] = "Östliche Pestländer",
         },
         [894] = {
@@ -9654,6 +10586,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein geheimnisvolles Gerät der Goblins.",
+            ["title"] = "Samophlang",
             ["zone"] = "Brachland",
         },
         [8946] = {
@@ -9665,6 +10598,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Medaillon als Lebenszeichen.",
+            ["title"] = "Lebensbeweis",
             ["zone"] = "Östliche Pestländer",
         },
         [8947] = {
@@ -9676,6 +10610,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Vorbereitungen für einen erzwungenen Kampf.",
+            ["title"] = "Anthions merkwürdige Anforderung",
             ["zone"] = "Östliche Pestländer",
         },
         [895] = {
@@ -9683,6 +10618,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Steckbrief am Hafen.",
+            ["title"] = "GESUCHT: Baron Küstenschipper",
             ["zone"] = "Brachland",
         },
         [896] = {
@@ -9690,6 +10626,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Edelstein und ein gutes Geschäft.",
+            ["title"] = "Des Minenarbeiters Vermögen",
             ["zone"] = "Brachland",
         },
         [897] = {
@@ -9697,6 +10634,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Wesen, das nicht hierhergehört.",
+            ["title"] = "Der Ernter",
             ["zone"] = "Brachland",
         },
         [898] = {
@@ -9704,6 +10642,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Gefangener will nach Hause.",
+            ["title"] = "Aus der Gefangenschaft befreit",
             ["zone"] = "Brachland",
         },
         [899] = {
@@ -9711,6 +10650,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Krieger, den nur Rache antreibt.",
+            ["title"] = "Von Hass zerfressen",
             ["zone"] = "Brachland",
         },
         [900] = {
@@ -9722,6 +10662,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Erst abschalten, dann ausbauen.",
+            ["title"] = "Samophlang",
             ["zone"] = "Brachland",
         },
         [901] = {
@@ -9733,6 +10674,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine verschlossene Konsole.",
+            ["title"] = "Samophlang",
             ["zone"] = "Brachland",
         },
         [902] = {
@@ -9743,6 +10685,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Beute muss nach Ratchet.",
+            ["title"] = "Samophlang",
             ["zone"] = "Brachland",
         },
         [903] = {
@@ -9754,6 +10697,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Wenn der Jäger zur Beute wird.",
+            ["title"] = "Streuner des Brachlandes",
             ["zone"] = "Brachland",
         },
         [905] = {
@@ -9765,6 +10709,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Mut beweist sich im Revier der Beute.",
+            ["title"] = "Die wütenden Sensenklauen",
             ["zone"] = "Brachland",
         },
         [906] = {
@@ -9775,6 +10720,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Beweis für Crossroads.",
+            ["title"] = "Verräter in den eigenen Reihen",
             ["zone"] = "Brachland",
         },
         [907] = {
@@ -9786,6 +10732,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Riesen, die die Erde beben lassen.",
+            ["title"] = "Wütende Donnerechsen",
             ["zone"] = "Brachland",
         },
         [913] = {
@@ -9797,6 +10744,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Beute am Himmel über der Ebene.",
+            ["title"] = "Der Ruf des Donnerfalken",
             ["zone"] = "Brachland",
         },
         [9165] = {
@@ -9804,6 +10752,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine Unterschrift von einem gefürchteten Feldmarschall.",
+            ["title"] = "Verfügung des freien Geleits",
             ["zone"] = "Östliche Pestländer",
         },
         [924] = {
@@ -9814,6 +10763,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Eine dunkle Quelle, die versiegen muss.",
+            ["title"] = "Die Dämonensaat",
             ["zone"] = "Durotar",
         },
         [9259] = {
@@ -9821,6 +10771,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Nachgemachte Kopftücher statt Mord an Kameraden.",
+            ["title"] = "Verrat am Blutsegel",
             ["zone"] = "Schlingendorntal",
         },
         [926] = {
@@ -9828,6 +10779,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Stein, dessen Kraft schwindet.",
+            ["title"] = "Fehlerhafter Kraftstein",
             ["zone"] = "Durotar",
         },
         [9272] = {
@@ -9835,6 +10787,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Kleider machen Seebären.",
+            ["title"] = "Kleider machen Seebären",
             ["zone"] = "Schlingendorntal",
         },
         [9416] = {
@@ -9845,6 +10798,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Horde braucht Verstärkung im Wüstensand.",
+            ["title"] = "Meldung bei General Kirika",
             ["zone"] = "Silithus",
         },
         [9422] = {
@@ -9855,6 +10809,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Jeder Brocken Silithyst zählt im Kampf um die Wüste.",
+            ["title"] = "Durchkämmen der Wüste",
             ["zone"] = "Silithus",
         },
         [964] = {
@@ -9866,6 +10821,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Knochen aus Andorhal für einen Schlüssel.",
+            ["title"] = "Skelettfragmente",
             ["zone"] = "Westliche Pestländer",
         },
         [9665] = {
@@ -9873,6 +10829,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Die Allianz greift nach den Türmen.",
+            ["title"] = "Verstärkung der Verteidigung",
             ["zone"] = "Östliche Pestländer",
         },
         [969] = {
@@ -9884,6 +10841,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Glücksbringer will verdient sein.",
+            ["title"] = "Das Glück sei mit Euch",
             ["zone"] = "Winterspring",
         },
         [974] = {
@@ -9894,6 +10852,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Goblin rätselt über heiße Quellen.",
+            ["title"] = "Die Quelle finden",
             ["zone"] = "Un'Goro Krater",
         },
         [975] = {
@@ -9904,6 +10863,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Der Glücksbringer ist fast fertig.",
+            ["title"] = "Behälter von Mau'ari",
             ["zone"] = "Winterspring",
         },
         [977] = {
@@ -9915,6 +10875,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Yeti ohne Hörner? Undenkbar.",
+            ["title"] = "Sind wir endlich da, Yeti?",
             ["zone"] = "Winterspring",
         },
         [980] = {
@@ -9926,6 +10887,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Heiße Quellen ganz ohne Vulkan?",
+            ["title"] = "Die neuen Quellen",
             ["zone"] = "Un'Goro Krater",
         },
         [992] = {
@@ -9936,6 +10898,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Gadgetzan sucht nach neuem Wasser.",
+            ["title"] = "Gadgetzan Wassersondierung",
             ["zone"] = "Tanaris",
         },
     },
