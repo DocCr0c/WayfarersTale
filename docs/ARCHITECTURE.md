@@ -85,9 +85,11 @@ log while that is shown (anchored to its outermost frame, the world map on retai
 opened with `/wt` it stands on its own, can be dragged, and keeps its position.
 
 Look: a sheet of aged parchment with a ragged, singed edge, an ink divider under the title, tabs written in ink
-(the open one underlined) and the client's book fonts (`QuestTitleFont`, `QuestFont`) where it has them. The two
-textures in `WayfarersTale/Media/` are our own: `tools/make_media.py` draws them from noise and simple shapes
-(GPL like the rest; nothing from the game or other addons). If a texture does not load, the window falls back to a
+(the open one underlined) and the client's book fonts (`QuestTitleFont`, `QuestFont`) where it has them. The
+textures in `WayfarersTale/Media/` are our own: `tools/make_media.py` draws the parchment and the divider,
+`tools/make_icon.py` the wax seal logo (`Icon.tga` for the TOC's `IconTexture`, `docs/media/logo.png` for the
+README and the CurseForge page), all from noise and simple shapes (GPL like the rest; nothing from the game or
+other addons). If a texture does not load, the window falls back to a
 plain parchment colour and hides the divider.
 
 Settings per character in `WayfarersTaleCharDB.settings`: `attach` (open beside the quest log, default on),
