@@ -81,6 +81,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:13176"] = "Scourge Data",
         ["item:13180"] = "Stratholme Holy Water",
         ["item:13194"] = "Felstone Field Cauldron Key",
+        ["item:13512"] = "Flask of Supreme Power",
         ["item:13542"] = "Demon Box",
         ["item:13546"] = "Bloodbelly Fish",
         ["item:13626"] = "Human Head of Ras Frostwhisper",
@@ -131,7 +132,13 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:21939"] = "Fel Elemental Rod",
         ["item:21982"] = "Ogre Warbeads",
         ["item:21984"] = "Left Piece of Lord Valthalak's Amulet",
+        ["item:22014"] = "Hallowed Brazier",
+        ["item:22056"] = "Brazier of Beckoning",
         ["item:22224"] = "Jeering Spectre's Essence",
+        ["item:22226"] = "Druidical Remains",
+        ["item:22227"] = "Starbreeze Village Relic",
+        ["item:22228"] = "Brilliant Sword of Zealotry",
+        ["item:22229"] = "Soul Ashes of the Banished",
         ["item:2842"] = "Silver Bar",
         ["item:2868"] = "Patterned Bronze Bracers",
         ["item:3155"] = "Remedy of Arugal",
@@ -459,6 +466,10 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:16033"] = "Bodley",
         ["npc:16073"] = "Spirit of Lord Valthalak",
         ["npc:16080"] = "Mor Grayhoof",
+        ["npc:16097"] = "Isalien",
+        ["npc:16101"] = "Jarien",
+        ["npc:16102"] = "Sothos",
+        ["npc:16118"] = "Kormok",
         ["npc:16212"] = "Dispatch Commander Metz",
         ["npc:16226"] = "Guard Didier",
         ["npc:16254"] = "Field Marshal Chambers",
@@ -581,6 +592,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3139"] = "Gar'Thok",
         ["npc:3140"] = "Lar Prowltusk",
         ["npc:3142"] = "Orgnil Soulscar",
+        ["npc:3144"] = "Eitrigg",
         ["npc:3147"] = "Furl Scornbrow",
         ["npc:3188"] = "Master Gadrin",
         ["npc:3189"] = "Kor'ghan",
@@ -803,6 +815,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:9017"] = "Lord Incendius",
         ["npc:9019"] = "Emperor Dagran Thaurissan",
         ["npc:9020"] = "Commander Gor'shak",
+        ["npc:9026"] = "Overmaster Pyron",
         ["npc:9033"] = "General Angerforge",
         ["npc:9076"] = "Ghede",
         ["npc:9077"] = "Warlord Goretooth",
@@ -853,6 +866,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["object:144072"] = "Highvale Notes",
         ["object:144073"] = "Highvale Report",
         ["object:149025"] = "Sentry Brazier",
+        ["object:164869"] = "Spectral Chalice",
         ["object:176091"] = "Deadwood Cauldron",
         ["object:1761"] = "Hillsbrad Proclamation",
         ["object:176192"] = "Catalogue of the Wayward",
@@ -889,6 +903,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:220"] = "Red Cloud Mesa",
         ["zone:221"] = "Camp Narache",
         ["zone:2437"] = "Ragefire Chasm",
+        ["zone:25"] = "Blackrock Mountain",
         ["zone:2557"] = "Dire Maul",
         ["zone:267"] = "Hillsbrad Foothills",
         ["zone:2677"] = "Blackwing Lair",
@@ -5019,6 +5034,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Scavenging Deathknell",
             ["zone"] = "Deathknell",
         },
+        [3906] = {
+            ["chain"] = {
+                ["next"] = 3907,
+            },
+            ["narrative"] = "The elders feel the elements slipping out of balance, and Thunderheart in Kargath has found the cause: the Dark Iron dwarves have summoned a malevolent spirit of fire. Left alone, it could parch the land with a drought that never ends. Travel to the quarry in Blackrock Mountain, slay Overmaster Pyron and then return to Thunderheart.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Disharmony of Flame",
+            ["zone"] = "Blackrock Mountain",
+        },
         [3907] = {
             ["chain"] = {
                 ["prev"] = 3906,
@@ -5384,6 +5409,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "KILL ON SIGHT: High Ranking Dark Iron Officials",
+            ["zone"] = "Blackrock Depths",
+        },
+        [4083] = {
+            ["narrative"] = "For miners who know their craft, one of the Dark Iron spirits in Blackrock Depths calls forth a Spectral Chalice. Hovering in midair, it bobs gently up and down like a pulse about to fade. The chalice demands an offering: two star rubies, twenty gold bars and ten truesilver bars. Whoever brings it afterward learns from the spirit how to smelt dark iron ore into bars.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Spectral Chalice",
             ["zone"] = "Blackrock Depths",
         },
         [4084] = {
@@ -6644,6 +6676,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Time To Strike",
             ["zone"] = "Hillsbrad Foothills",
+        },
+        [4941] = {
+            ["chain"] = {
+                ["next"] = 4974,
+                ["prev"] = 4903,
+            },
+            ["narrative"] = "Among the papers you brought back from Blackrock Spire, Warlord Goretooth finds something he can hardly believe: Rend Blackhand is alive, though everyone had long believed him dead. Before the Warchief hears of it, Eitrigg must see the evidence, for no one knows the Blackrock better than he does. Speak with him in Thrall's chambers in Orgrimmar, then seek counsel from Thrall.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Eitrigg's Wisdom",
+            ["zone"] = "Orgrimmar",
         },
         [495] = {
             ["chain"] = {
@@ -10148,6 +10191,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Allegiance to the Old Gods",
             ["zone"] = "Blackfathom Deeps",
         },
+        [6566] = {
+            ["chain"] = {
+                ["next"] = 6567,
+                ["prev"] = 4974,
+            },
+            ["narrative"] = "The wind has carried news from the east to Thrall. Horde spies in upper Blackrock Spire have learned that the black dragonflight had stretched its claws all the way to the court of Stormwind: Onyxia had slipped in there in human guise and steered Highlord Bolvar Fordragon until she was unmasked and driven out. Leaving the Alliance to its fate is out of the question for Thrall, for the peace with it is fragile but too precious to give up. Sit with him and listen.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "What the Wind Carries",
+            ["zone"] = "Orgrimmar",
+        },
         [6567] = {
             ["chain"] = {
                 ["next"] = 6568,
@@ -13476,6 +13530,60 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Miner's Fortune",
             ["zone"] = "the Barrens",
         },
+        [8961] = {
+            ["chain"] = {
+                ["prev"] = 9032,
+            },
+            ["narrative"] = "Mokvar was right: Bodley is dead, but his ghost knows how the curse can be broken. Lord Valthalak must be summoned, and for that the two remaining pieces of his amulet are needed. To call up those who once carried them, Bodley means to light a brazier with special coals that only three nobles of flame carry: Lord Incendius in Blackrock Depths, Pyroguard Emberseer in Blackrock Spire and the Duke of Cynders in Silithus. Bring him a remnant from each, along with a Hallowed Brazier from the Argent Dawn.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Three Kings of Flame",
+            ["zone"] = "Blackrock Mountain",
+        },
+        [8962] = {
+            ["chain"] = {
+                ["next"] = 8966,
+                ["prev"] = 8961,
+            },
+            ["narrative"] = "The brazier is ready, but to draw out the spirit of Mor Grayhoof it still needs a focus with a personal tie to him. The druid once fought at Bodley's side and had many friends in the Cenarion Circle, some of whom fell to the silithid. Collect Druidical Remains from the silithid in southeastern Silithus and bring them to Bodley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Components of Importance",
+            ["zone"] = "Blackrock Mountain",
+        },
+        [8963] = {
+            ["chain"] = {
+                ["next"] = 8967,
+                ["prev"] = 8961,
+            },
+            ["narrative"] = "The brazier is ready, but to call forth the spirit of Isalien it needs a focus from her former life. The priestess from Bodley's old company grew up in Starbreeze Village in Winterspring. Giants who dwell in a gorge in southern Winterspring and sometimes raid to the north have carried off relics of the village. Take a Starbreeze Village Relic from them and bring it to Bodley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Components of Importance",
+            ["zone"] = "Blackrock Mountain",
+        },
+        [8964] = {
+            ["chain"] = {
+                ["next"] = 8968,
+                ["prev"] = 8961,
+            },
+            ["narrative"] = "The brazier is ready, but to call forth the siblings Jarien and Sothos it needs a focus strong enough. The two believed in the Scarlet Crusade and dreamed of becoming its knights. A sword from the praetorians of Tyr's Hand in the Eastern Plaguelands will serve. Get Bodley a Brilliant Sword of Zealotry.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Components of Importance",
+            ["zone"] = "Blackrock Mountain",
+        },
+        [8965] = {
+            ["chain"] = {
+                ["next"] = 8969,
+                ["prev"] = 8961,
+            },
+            ["narrative"] = "The brazier is ready, but to lure the spirit of Kormok it needs a strong focus. The ogre from Bodley's old company was a necromancer who took delight in summoning the souls of the banished dead on Purgation Isle, off the southern coast of Hillsbrad Foothills. Gather Soul Ashes of the Banished from their remains there and bring them to Bodley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Components of Importance",
+            ["zone"] = "Blackrock Mountain",
+        },
         [8966] = {
             ["chain"] = {
                 ["next"] = 8970,
@@ -13527,6 +13635,12 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Harvester",
             ["zone"] = "the Barrens",
         },
+        [8970] = {
+            ["narrative"] = "Bodley once thought of becoming a diviner, but the trade was too dangerous and its reagents too costly. He still knows enough to pinpoint the last piece of Lord Valthalak's amulet and the spirit that carries it. To power his spells, though, he needs bloodkelp. Gather 20 from the Strashaz naga on Alcaz Island off the coast of Dustwallow Marsh, and you had better bring friends.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Blackrock Mountain",
+        },
         [8978] = {
             ["chain"] = {
                 ["prev"] = 8928,
@@ -13543,6 +13657,50 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Free From the Hold",
             ["zone"] = "the Barrens",
+        },
+        [8985] = {
+            ["chain"] = {
+                ["next"] = 8990,
+                ["prev"] = 8970,
+            },
+            ["narrative"] = "Bodley's divination has found the last piece of Lord Valthalak's amulet, and the trail leads to Isalien. To call forth her spirit, the brazier needs a focus from her childhood in Starbreeze Village in Winterspring. Giants from a gorge in southern Winterspring have carried off relics of the village. Take a Starbreeze Village Relic from them and bring it to Bodley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "More Components of Importance",
+            ["zone"] = "Blackrock Mountain",
+        },
+        [8986] = {
+            ["chain"] = {
+                ["next"] = 8989,
+                ["prev"] = 8970,
+            },
+            ["narrative"] = "Bodley's divination has found the last piece of Lord Valthalak's amulet, and the trail leads to Mor Grayhoof. To draw out the druid's spirit, the brazier needs a focus with a personal tie to him. Mor had many friends in the Cenarion Circle, some of whom fell to the silithid. Collect Druidical Remains from the silithid in southeastern Silithus and bring them to Bodley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "More Components of Importance",
+            ["zone"] = "Blackrock Mountain",
+        },
+        [8987] = {
+            ["chain"] = {
+                ["next"] = 8991,
+                ["prev"] = 8970,
+            },
+            ["narrative"] = "Bodley's divination has found the last piece of Lord Valthalak's amulet, and the trail leads to the siblings Jarien and Sothos. To call them forth, the brazier needs a focus strong enough. The two believed in the Scarlet Crusade and dreamed of becoming its knights. Get Bodley a Brilliant Sword of Zealotry from the praetorians of Tyr's Hand in the Eastern Plaguelands.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "More Components of Importance",
+            ["zone"] = "Blackrock Mountain",
+        },
+        [8988] = {
+            ["chain"] = {
+                ["next"] = 8992,
+                ["prev"] = 8970,
+            },
+            ["narrative"] = "Bodley's divination has found the last piece of Lord Valthalak's amulet, and the trail leads to Kormok. To lure the ogre's spirit, the brazier needs a focus that recalls his necromancy. He once took delight in summoning the souls of the banished dead on Purgation Isle, off the southern coast of Hillsbrad Foothills. Gather Soul Ashes of the Banished from their remains there and bring them to Bodley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "More Components of Importance",
+            ["zone"] = "Blackrock Mountain",
         },
         [8989] = {
             ["chain"] = {
@@ -13595,6 +13753,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Right Piece of Lord Valthalak's Amulet",
             ["zone"] = "Scholomance",
         },
+        [8994] = {
+            ["chain"] = {
+                ["next"] = 8995,
+                ["prev"] = 8989,
+            },
+            ["narrative"] = "The amulet is whole again; all that is missing now is Lord Valthalak himself. To make him appear, Bodley wants to attune the brazier one last time. The bracers worn by the orcs of Blackrock Spire hold traces of a metal he needs, though only a little in each. Bring him 40 Blackrock bracers and a Flask of Supreme Power so he can complete the enchantment.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Final Preparations",
+            ["zone"] = "Blackrock Mountain",
+        },
         [8995] = {
             ["chain"] = {
                 ["next"] = 8996,
@@ -13605,6 +13774,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Mea Culpa, Lord Valthalak",
             ["zone"] = "Blackrock Spire",
+        },
+        [8996] = {
+            ["chain"] = {
+                ["prev"] = 8995,
+            },
+            ["narrative"] = "The Spirit of Lord Valthalak has back what was stolen from him: the rest of his soul. For a feeble mortal, he grants, you have shown courage. Now you are to return to the thieves and tell them they are safe. For now. Go before he changes his mind, and take the Brazier of Beckoning back to Bodley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Bodley",
+            ["zone"] = "Blackrock Mountain",
+        },
+        [8998] = {
+            ["chain"] = {
+                ["prev"] = 8996,
+            },
+            ["narrative"] = "Lord Valthalak has what belongs to him, and Bodley thanks you for it. Should you ever want to talk with him again, you know where to find him. For now, though, Mokvar is waiting for your report. Return to Orgrimmar and tell him at Grommash Hold in the Valley of Wisdom what happened.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Back to the Beginning",
+            ["zone"] = "Orgrimmar",
         },
         [900] = {
             ["chain"] = {
@@ -13658,6 +13847,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Prowlers of the Barrens",
             ["zone"] = "the Barrens",
+        },
+        [9032] = {
+            ["chain"] = {
+                ["next"] = 8961,
+                ["prev"] = 8957,
+            },
+            ["narrative"] = "Anthion's parting words give Mokvar no rest: the amulet seems to have held Valthalak's very soul, which explains the strength of his curse, and only joining its pieces again can break it. Only Bodley can find them, but he was last heard preparing to go back into Blackrock Spire, and no one has seen him since. Mokvar fears he is dead. Take the Extra-Dimensional Ghost Revealer to Blackrock Mountain and search for Bodley near the Spire.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bodley's Unfortunate Fate",
+            ["zone"] = "Blackrock Mountain",
         },
         [905] = {
             ["chain"] = {
