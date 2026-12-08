@@ -140,6 +140,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:4473"] = "Eldritch Shackles",
         ["item:4628"] = "Bracers of Rock Binding",
         ["item:4640"] = "Sign of the Earth",
+        ["item:4819"] = "Fizsprocket's Clipboard",
         ["item:5860"] = "Legacy of the Aspects",
         ["item:5862"] = "Seaforium Booster",
         ["item:6067"] = "Centaur Ear",
@@ -261,6 +262,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11920"] = "Goggeroc",
         ["npc:11936"] = "Artist Renfray",
         ["npc:11939"] = "Umber",
+        ["npc:11944"] = "Vorn Skyseer",
         ["npc:11945"] = "Claire Willower",
         ["npc:12031"] = "Mai'Lahii",
         ["npc:12046"] = "Gor'marok the Ravager",
@@ -447,8 +449,23 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2920"] = "Lucien Tosselwrench",
         ["npc:2921"] = "Lotwil Veriatus",
         ["npc:2934"] = "Keeper Bel'dugur",
+        ["npc:2947"] = "Harken Windtotem",
+        ["npc:2948"] = "Mull Thunderhorn",
+        ["npc:2980"] = "Grull Hawkwind",
+        ["npc:2981"] = "Chief Hawkwind",
+        ["npc:2982"] = "Seer Graytongue",
+        ["npc:2984"] = "Seer Wiserunner",
+        ["npc:2985"] = "Ruul Eagletalon",
         ["npc:2986"] = "Dorn Plainstalker",
+        ["npc:2988"] = "Morin Cloudstalker",
+        ["npc:2991"] = "Greatmother Hawkwind",
+        ["npc:2993"] = "Baine Bloodhoof",
+        ["npc:2994"] = "Ancestral Spirit",
         ["npc:2995"] = "Tal",
+        ["npc:3052"] = "Skorn Whitecloud",
+        ["npc:3054"] = "Zarlman Two-Moons",
+        ["npc:3055"] = "Maur Raincaller",
+        ["npc:3057"] = "Cairne Bloodhoof",
         ["npc:3139"] = "Gar'Thok",
         ["npc:3140"] = "Lar Prowltusk",
         ["npc:3142"] = "Orgnil Soulscar",
@@ -460,8 +477,10 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3193"] = "Misha Tor'kren",
         ["npc:3194"] = "Vel'rin Fang",
         ["npc:3208"] = "Margoz",
+        ["npc:3209"] = "Brave Windfeather",
         ["npc:3216"] = "Neeru Fireblade",
         ["npc:3230"] = "Nazgrel",
+        ["npc:3233"] = "Lorekeeper Raintotem",
         ["npc:3292"] = "Brewmaster Drohn",
         ["npc:3293"] = "Rezlak",
         ["npc:3304"] = "Master Vornal",
@@ -476,6 +495,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3389"] = "Regthar Deathgate",
         ["npc:3390"] = "Apothecary Helbrim",
         ["npc:3391"] = "Gazlowe",
+        ["npc:3418"] = "Kirge Sternhorn",
         ["npc:3419"] = "Apothecary Zamah",
         ["npc:3421"] = "Feegly the Exiled",
         ["npc:3428"] = "Korran",
@@ -562,6 +582,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:6134"] = "Lord Arkkoroc",
         ["npc:6389"] = "Deathguard Podrig",
         ["npc:6522"] = "Andron Gant",
+        ["npc:6747"] = "Innkeeper Kauth",
+        ["npc:6775"] = "Antur Fallow",
         ["npc:6784"] = "Calvin Montague",
         ["npc:6786"] = "Ukor",
         ["npc:6868"] = "Jarkal Mossmeld",
@@ -678,6 +700,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:1637"] = "Orgrimmar",
         ["zone:1638"] = "Thunder Bluff",
         ["zone:17"] = "the Barrens",
+        ["zone:215"] = "Mulgore",
+        ["zone:220"] = "Red Cloud Mesa",
+        ["zone:221"] = "Camp Narache",
         ["zone:267"] = "Hillsbrad Foothills",
         ["zone:28"] = "the Western Plaguelands",
         ["zone:3"] = "the Badlands",
@@ -1994,6 +2019,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Tooga's Quest",
             ["zone"] = "Tanaris",
         },
+        [1656] = {
+            ["narrative"] = "Antur Fallow is in the middle of her Rite of Strength and cannot also manage her father's errand: a Bundle of Furs for the inn in Bloodhoof Village. If you take over the delivery, she can focus on her trial. Innkeeper Kauth is waiting for the furs.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Task Unfinished",
+            ["zone"] = "Red Cloud Mesa",
+        },
         [1690] = {
             ["chain"] = {
                 ["next"] = 1691,
@@ -3015,6 +3047,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Essence of Eranikus",
             ["zone"] = "the Swamp of Sorrows",
+        },
+        [3376] = {
+            ["narrative"] = "The tauren have settled this land, but the Bristlebacks of Brambleblade Ravine still wage war on them, led by Chief Sharptusk Thornmantle from their camp in the ravine. Others have failed to stop him. Brave Windfeather hopes you will succeed and asks for his head.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Break Sharptusk!",
+            ["zone"] = "Red Cloud Mesa",
         },
         [338] = {
             ["chain"] = {
@@ -6835,6 +6874,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Welcome!",
             ["zone"] = "Valley of Trials",
         },
+        [5844] = {
+            ["narrative"] = "A gift voucher lets you claim a small companion for your travels. Hand it to Vorn Skyseer in Camp Narache to receive the collector's edition gift.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Welcome!",
+            ["zone"] = "Camp Narache",
+        },
         [5845] = {
             ["chain"] = {
                 ["next"] = 5846,
@@ -8709,6 +8755,47 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Forbidden Knowledge",
             ["zone"] = "the Badlands",
         },
+        [743] = {
+            ["narrative"] = "Ruul Eagletalon thinks you should prepare for adventures beyond Mulgore. The best measure of how far you have come is an old enemy of his people: the Windfury harpies. Bring him eight Windfury Talons as proof of your strength and skill.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Dangers of the Windfury",
+            ["zone"] = "Mulgore",
+        },
+        [745] = {
+            ["narrative"] = "The Palemane gnolls hunt Mulgore without restraint and reject every attempt to talk. Baine Bloodhoof sees the harm they do to the land and wants them challenged before the threat grows any further. Kill ten Palemane Tanners, eight Palemane Skinners and five Palemane Poachers.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Sharing the Land",
+            ["zone"] = "Mulgore",
+        },
+        [746] = {
+            ["narrative"] = "Northwest of Bloodhoof Village, dwarves are digging up the earth in search of hidden secrets. Baine Bloodhoof does not doubt the secrets exist, but he sees tearing open the land as the wrong path to knowledge, and the digging stirs up Mulgore's beasts. Collect five Prospector's Picks, smash them at a forge and bring him the Broken Tools.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Dwarven Digging",
+            ["zone"] = "Mulgore",
+        },
+        [747] = {
+            ["chain"] = {
+                ["next"] = 750,
+            },
+            ["narrative"] = "In Camp Narache, Grull Hawkwind wants to teach you to hunt, and your very first hunt is to serve the village: the camp needs meat and feathers. He sends you after the plainstriders of the mesa. Bring him seven feathers and seven pieces of meat, and your lesson will restock Narache's stores as well.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Hunt Begins",
+            ["zone"] = "Red Cloud Mesa",
+        },
+        [748] = {
+            ["chain"] = {
+                ["next"] = 754,
+            },
+            ["narrative"] = "Goblins have poisoned the sacred wells of Mulgore. Mull Thunderhorn means to cleanse the water with a ritual, starting at the first fouled well. For the totem he needs, he asks you for six Prairie Wolf Paws and four Plainstrider Talons.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Poison Water",
+            ["zone"] = "Mulgore",
+        },
         [7486] = {
             ["chain"] = {
                 ["prev"] = 6824,
@@ -8718,6 +8805,69 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Hero's Reward",
             ["zone"] = "Azshara",
+        },
+        [749] = {
+            ["chain"] = {
+                ["next"] = 751,
+            },
+            ["narrative"] = "A few days ago, Morin Cloudstalker and his group attacked and burned a Venture Co. caravan. They left the supply crates behind, sure the fire had ruined anything of value. But company salvagers have since been seen near the wagons. Go to the Ravaged Caravan and find out what the crates still hold.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Ravaged Caravan",
+            ["zone"] = "Mulgore",
+        },
+        [750] = {
+            ["chain"] = {
+                ["next"] = 780,
+                ["prev"] = 747,
+            },
+            ["narrative"] = "Your first catch pleased Grull Hawkwind, but he has a lesson to add: a hunter does not hunt for trophies but for the people. The camp's children need clothing, and the tents are worn and torn. Ten Mountain Cougar Pelts would cover both, so you head out again, this time after the cougars of the mesa.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Hunt Continues",
+            ["zone"] = "Red Cloud Mesa",
+        },
+        [751] = {
+            ["chain"] = {
+                ["prev"] = 749,
+            },
+            ["narrative"] = "The crate holds ore and minerals, with a tightly bound bundle of documents on top. It all strengthens the suspicion that the goblins are mining in Mulgore, and from the foothills to the east you hear the sounds of work and see smoke rising. Take the documents to Morin Cloudstalker so he can study them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Ravaged Caravan",
+            ["zone"] = "Mulgore",
+        },
+        [752] = {
+            ["chain"] = {
+                ["next"] = 753,
+            },
+            ["narrative"] = "Chief Hawkwind leads Camp Narache and has his hands full with the duties of the tribe. His mother went to the well southeast of the camp to fetch water and has been gone longer than expected. He asks you to check on her: a small task, but one close to his heart.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Humble Task",
+            ["zone"] = "Red Cloud Mesa",
+        },
+        [753] = {
+            ["chain"] = {
+                ["next"] = 755,
+                ["prev"] = 752,
+            },
+            ["narrative"] = "At the well you find Greatmother Hawkwind safe and sound. She still does her duties, though age has slowed her down. She gladly leaves the walk back to younger legs: take the Water Pitcher from the well and carry it to her son in Camp Narache, northwest of here.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Humble Task",
+            ["zone"] = "Red Cloud Mesa",
+        },
+        [754] = {
+            ["chain"] = {
+                ["next"] = 756,
+                ["prev"] = 748,
+            },
+            ["narrative"] = "From paws and talons, Mull Thunderhorn has made the Winterhoof Cleansing Totem. Now it must be used at the Winterhoof Water Well. Be on your guard: the goblins who poisoned the water still watch the well and may try to stop the ritual.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Winterhoof Cleansing",
+            ["zone"] = "Mulgore",
         },
         [7541] = {
             ["chain"] = {
@@ -8729,6 +8879,127 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Service to the Horde",
             ["zone"] = "Dustwallow Marsh",
         },
+        [755] = {
+            ["chain"] = {
+                ["next"] = 757,
+                ["prev"] = 753,
+            },
+            ["narrative"] = "Back in camp, Chief Hawkwind accepts the pitcher. Your humility and your will to learn have convinced him: your training now turns to the Rites of the Earthmother, and the first of them is a test of strength. He sends you to Seer Graytongue, who lives in the hills just south of the camp.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rites of the Earthmother",
+            ["zone"] = "Red Cloud Mesa",
+        },
+        [756] = {
+            ["chain"] = {
+                ["next"] = 758,
+                ["prev"] = 754,
+            },
+            ["narrative"] = "The water of Winterhoof is clean again, but the Thunderhorn well is still fouled. For it, Mull Thunderhorn needs a new totem, made from the claws of the plains' predators. Bring him six Stalker Claws and six Cougar Claws.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Thunderhorn Totem",
+            ["zone"] = "Mulgore",
+        },
+        [757] = {
+            ["chain"] = {
+                ["next"] = 763,
+                ["prev"] = 755,
+            },
+            ["narrative"] = "Seer Graytongue explains the Rite of Strength to you. The Bristlebacks push onto tribal land, ambush hunters and steal by night. Whoever wants to show courage in Narache's service faces them in Brambleblade Ravine. Bring Chief Hawkwind twelve Bristleback Belts as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rite of Strength",
+            ["zone"] = "Red Cloud Mesa",
+        },
+        [758] = {
+            ["chain"] = {
+                ["next"] = 759,
+                ["prev"] = 756,
+            },
+            ["narrative"] = "The totem for Thunderhorn is ready. Since you gathered the claws for the sacred tool, Mull Thunderhorn entrusts the ritual itself to you as well. Use the Thunderhorn Cleansing Totem at the Thunderhorn Water Well, then return to him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Thunderhorn Cleansing",
+            ["zone"] = "Mulgore",
+        },
+        [759] = {
+            ["chain"] = {
+                ["next"] = 760,
+                ["prev"] = 758,
+            },
+            ["narrative"] = "Two wells are cleansed; only one remains poisoned. For the last ritual, Mull Thunderhorn needs a third totem, and for that the teeth of the prairie alphas, the leaders of the prairie wolves. Bring him eight Prairie Alpha Teeth.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Wildmane Totem",
+            ["zone"] = "Mulgore",
+        },
+        [760] = {
+            ["chain"] = {
+                ["prev"] = 759,
+            },
+            ["narrative"] = "With the teeth, the final totem is complete. The Wildmane Water Well north of Thunder Bluff still needs the ritual that undoes the goblins' poison. Use the Wildmane Cleansing Totem there and bring Mull Thunderhorn word that all three wells run clean again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Wildmane Cleansing",
+            ["zone"] = "Mulgore",
+        },
+        [761] = {
+            ["narrative"] = "To Harken Windtotem, hunting swoops is a test of cleverness and determination. Bring him eight Trophy Swoop Quills: they prove a skill that brings honor to both the hunter and the clan.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Swoop Hunting",
+            ["zone"] = "Mulgore",
+        },
+        [763] = {
+            ["chain"] = {
+                ["next"] = 767,
+                ["prev"] = 757,
+            },
+            ["narrative"] = "Chief Hawkwind is pleased: you have passed the Rite of Strength. But the Rites of the Earthmother are not over, and the next steps lie beyond Camp Narache. He gives you the Totem of Hawkwind, carved to bear witness to your progress, and sends you down the road to Bloodhoof Village, where Baine Bloodhoof will guide the next stage of your training.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rites of the Earthmother",
+            ["zone"] = "Red Cloud Mesa",
+        },
+        [764] = {
+            ["chain"] = {
+                ["prev"] = 751,
+            },
+            ["narrative"] = "Morin Cloudstalker has read the documents: the Venture Co. keeps expanding its mining across Mulgore. He will not stand by while the goblins exploit tauren land, and he wants to strike hard at their operation in the nearby mine. Kill fourteen Venture Co. Workers and six Venture Co. Supervisors.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Venture Co.",
+            ["zone"] = "Mulgore",
+        },
+        [765] = {
+            ["chain"] = {
+                ["prev"] = 751,
+            },
+            ["narrative"] = "The caravan papers reveal more: the Venture Co. has drawn up schemes to drive the tauren off their land and plunder it. Morin Cloudstalker is appalled. He names the mastermind, Supervisor Fizsprocket, at the mine east of the caravan. Kill him and bring back Fizsprocket's Clipboard; it may reveal what the company plans next.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Supervisor Fizsprocket",
+            ["zone"] = "Mulgore",
+        },
+        [766] = {
+            ["narrative"] = "Maur Raincaller's grandfather once fought Mazzranache, a strider with demonic red eyes and a venomous bite. Now the beast has caught Maur on the plains and bitten him in the shoulder, and the wound is infected. For a remedy he urgently needs a Prairie Wolf Heart, a Flatland Cougar Femur, a Plainstrider Scale and a Swoop Gizzard.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Mazzranache",
+            ["zone"] = "Mulgore",
+        },
+        [767] = {
+            ["chain"] = {
+                ["next"] = 771,
+                ["prev"] = 763,
+            },
+            ["narrative"] = "In Bloodhoof Village, Baine Bloodhoof, son of Cairne, accepts the Totem of Hawkwind. The next rite teaches you to honor the land as the sacred provider of your people. Zarlman Two-Moons, the village's spiritual leader, will prepare the way to the vision. Go and speak with him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rite of Vision",
+            ["zone"] = "Mulgore",
+        },
         [77] = {
             ["chain"] = {
                 ["prev"] = 650,
@@ -8738,6 +9009,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Sticky Situation",
             ["zone"] = "the Hinterlands",
+        },
+        [770] = {
+            ["narrative"] = "Ghost Howl's hide still bears a deep wound from the wolf's battles against the Burning Legion. Now that you have brought him down, someone in Bloodhoof Village who knew of him should hear of his end. The old hunter Skorn Whitecloud may be the one.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Demon Scarred Cloak",
+            ["zone"] = "Mulgore",
         },
         [7701] = {
             ["narrative"] = "Overseer Maltorius betrayed the Thorium Brotherhood and now commands the Dark Iron dwarves in the Slag Pit of the Cauldron. Overseer Oilfist wants the turncoat dead and demands his head as proof. Lookout Captain Lolo Longstriker pays the reward.",
@@ -8752,6 +9030,28 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Look at the Size of It!",
             ["zone"] = "the Searing Gorge",
+        },
+        [771] = {
+            ["chain"] = {
+                ["next"] = 772,
+                ["prev"] = 767,
+            },
+            ["narrative"] = "Zarlman Two-Moons is preparing the Water of the Seers, which brings on a vision beside the tribal fire. What he needs must come from the land itself: Well Stones lie around the wells of Mulgore, Ambercorn beneath its mighty trees. Bring him two of each.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rite of Vision",
+            ["zone"] = "Mulgore",
+        },
+        [772] = {
+            ["chain"] = {
+                ["next"] = 773,
+                ["prev"] = 771,
+            },
+            ["narrative"] = "From what you gathered, Zarlman Two-Moons has brewed the Water of the Seers. Drink it before the tribal fire in Bloodhoof Village and wait for the vision to appear. Then follow it wherever it leads. Someone is already expecting you at its end.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rite of Vision",
+            ["zone"] = "Mulgore",
         },
         [7721] = {
             ["narrative"] = "The sea elementals along the Forgotten Coast are a nuisance to Zorbin Fandazzle's business, yet their cores make fine fuel for his shrinker. Bring him ten water elemental cores, and he can improve his machine while getting rid of some of those pests.",
@@ -8802,6 +9102,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "JOB OPPORTUNITY: Culling the Competition",
             ["zone"] = "the Searing Gorge",
         },
+        [773] = {
+            ["chain"] = {
+                ["next"] = 775,
+                ["prev"] = 772,
+            },
+            ["narrative"] = "The vision has led you to Seer Wiserunner, and you have passed the Rite of Vision. Because you drank the Water of the Seers, you may now seek the blessing of the ancestors. The Rite of Wisdom takes you to Red Rocks east of Thunder Bluff, where an Ancestral Spirit awaits you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rite of Wisdom",
+            ["zone"] = "Mulgore",
+        },
         [7730] = {
             ["chain"] = {
                 ["prev"] = 2903,
@@ -8846,6 +9157,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Perfect Yeti Hide",
             ["zone"] = "Feralas",
         },
+        [775] = {
+            ["chain"] = {
+                ["next"] = 776,
+                ["prev"] = 773,
+            },
+            ["narrative"] = "At Red Rocks, the Ancestral Spirit speaks to you. The ancestors who founded and protected Thunder Bluff pass that duty on to you, and the Rite of Wisdom is passed. With this recognition you may enter the city and stand before Cairne Bloodhoof, who resides atop its highest mesa.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Journey into Thunder Bluff",
+            ["zone"] = "Mulgore",
+        },
+        [776] = {
+            ["chain"] = {
+                ["prev"] = 775,
+            },
+            ["narrative"] = "Cairne Bloodhoof receives you in Thunder Bluff. You have earned your place in the city, but he expects continued service to the people. Prove your skill at tracking and hunting: somewhere on the plains of Mulgore roams Arra'chea, a mighty kodo. Bring Cairne its horn.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rites of the Earthmother",
+            ["zone"] = "Mulgore",
+        },
         [777] = {
             ["chain"] = {
                 ["next"] = 778,
@@ -8866,6 +9198,23 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "This Is Going to Be Hard",
             ["zone"] = "the Badlands",
+        },
+        [780] = {
+            ["chain"] = {
+                ["prev"] = 750,
+            },
+            ["narrative"] = "Grull Hawkwind has one more task for you, and this time it is about more than supplies. The Bristleback quilboar train battleboars, and the beasts keep pushing into the tribe's hunting grounds. Stop them and bring him eight Battleboar Snouts and eight Battleboar Flanks: the meat will become a stew for the camp's young.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Battleboars",
+            ["zone"] = "Red Cloud Mesa",
+        },
+        [781] = {
+            ["narrative"] = "On one of the Bristlebacks you found a map. It lays out how their warchief means to wear Camp Narache down in a long siege. Chief Hawkwind must learn of these attack plans before it is too late.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Attack on Camp Narache",
+            ["zone"] = "Red Cloud Mesa",
         },
         [7810] = {
             ["narrative"] = "The arena's treasure chest has earned you the Arena Master trinket, but there seems to be more to it. Short John Mithril, the pirate who runs the Gurubashi contests, can tell you more. Speak with him at the Gurubashi Arena.",
@@ -9614,6 +9963,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "True Believers",
             ["zone"] = "Silithus",
         },
+        [833] = {
+            ["narrative"] = "At Red Rocks lie the honored dead of the tauren. Now Bristleback Interlopers are ravaging the sacred burial ground, and Lorekeeper Raintotem can no longer drive them off alone. Kill eight of the interlopers so the ancestors may rest in peace again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Sacred Burial",
+            ["zone"] = "Mulgore",
+        },
         [8331] = {
             ["chain"] = {
                 ["next"] = 8332,
@@ -9960,6 +10316,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Apothecary Zamah",
             ["zone"] = "the Barrens",
         },
+        [854] = {
+            ["narrative"] = "Kirge Sternhorn foresaw your coming and believes great things await you. The lives of the tauren are bound up with those of the orcs, and the Crossroads needs help. From Camp Taurajo, follow the road east and then north, and report to Thork, who carries the Earthmother's blessing.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Journey to the Crossroads",
+            ["zone"] = "Mulgore",
+        },
         [855] = {
             ["narrative"] = "The Kolkar threaten the Horde's position in the Barrens. Regthar Deathgate offers a bounty on the Kolkar, with their bracers as proof.",
             ["review"] = "checked",
@@ -10147,6 +10510,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Decoy!",
             ["zone"] = "Tanaris",
+        },
+        [861] = {
+            ["narrative"] = "Skorn Whitecloud sees a hunter's spirit in you and sends you to Melor Stonehoof in Thunder Bluff, who guides anyone who seeks the hunter's path. To show you have the skill and resolve to begin, bring Melor four Flatland Prowler Claws from the cunning predators of Mulgore.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Hunter's Way",
+            ["zone"] = "Mulgore",
         },
         [8620] = {
             ["chain"] = {

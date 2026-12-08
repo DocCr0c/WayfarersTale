@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Stories for the Tauren starting zone: Red Cloud Mesa and Mulgore (37 quests, German and English). Not tested in game.
+
 - Stories for Silverpine Forest (42 quests, German and English). Not tested in game.
 
 - Stories for the Undead starting zone: Deathknell and Tirisfal Glades (44 quests, German and English). Not tested in game.
