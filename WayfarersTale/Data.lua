@@ -105,6 +105,7 @@ end
 local function zoneKey(name)
     return (name:lower():gsub("^the ", ""):gsub("[%s%p]", ""))
 end
+Data.ZoneKey = zoneKey
 
 -- The introduction of a zone by its name as the client shows it; nil if there is none.
 function Data:GetZoneIntro(name)

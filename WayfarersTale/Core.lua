@@ -120,7 +120,7 @@ local commands = {
     [""] = function() ns.Window:Toggle() end,
     status = status,
     selftest = function() ns.SelfTest:Print() end,
-    verlauf = open("history"), history = open("history"),
+    verlauf = open("history"), history = open("history"), tagebuch = open("history"), journal = open("history"),
     optionen = open("settings"), einstellungen = open("settings"),
     options = open("settings"), settings = open("settings"),
     gebiet = function() ns.Zones:ShowCurrent() end, zone = function() ns.Zones:ShowCurrent() end,

@@ -9,14 +9,14 @@ local texts = {
         STORY_FOUND = "Geschichte vorhanden (%s).",
         ADAPTERS = "Anbindungen: %s",
         ADAPTERS_NONE = "keine",
-        HISTORY_EMPTY = "Der Verlauf ist noch leer.",
-        HELP = "Befehle: /wt (Fenster), /wt verlauf, /wt gebiet, /wt optionen, /wt status, /wt selftest",
-        TAB_story = "Geschichte", TAB_history = "Verlauf", TAB_settings = "Einstellungen",
+        HISTORY_EMPTY = "Dein Tagebuch ist noch leer. Nimm eine Quest an, und deine Reise beginnt.",
+        HELP = "Befehle: /wt (Fenster), /wt tagebuch, /wt gebiet, /wt optionen, /wt status, /wt selftest",
+        TAB_story = "Geschichte", TAB_history = "Tagebuch", TAB_settings = "Einstellungen",
         OPT_ATTACH = "Neben dem Questlog öffnen",
         OPT_SIZE = "Schriftgröße: %s",
         SIZE_1 = "klein", SIZE_2 = "normal", SIZE_3 = "groß",
-        SETTINGS_HINT = "/wt öffnet und schließt dieses Fenster, /wt verlauf zeigt den Verlauf. "
-            .. "Ein Klick auf eine Quest im Verlauf zeigt ihre Geschichte; der Reiter Geschichte führt zurück "
+        SETTINGS_HINT = "/wt öffnet und schließt dieses Fenster, /wt tagebuch zeigt dein Tagebuch. "
+            .. "Ein Klick auf eine Quest im Tagebuch zeigt ihre Geschichte; der Reiter Geschichte führt zurück "
             .. "zur Quest im Fokus. Das Fenster lässt sich mit der Maus verschieben, "
             .. "solange es nicht am Questlog hängt.",
         WINDOW_BROKEN = "Das Fenster konnte nicht geöffnet werden (%s). Mehr dazu: /wt selftest",
@@ -33,6 +33,7 @@ local texts = {
         VOICE_PLAY = "Questtext anhören (Spoken)", VOICE_STOP = "Vorlesen beenden",
         OPT_ZONE_INTRO = "Gebiete beim ersten Betreten vorstellen",
         ZONE_NONE = "Zu diesem Gebiet gibt es keine Einleitung.",
+        JOURNAL_DATE = "%d.%m.", JOURNAL_COUNT = "%d von %d abgegeben", JOURNAL_ELSEWHERE = "Unterwegs",
     },
     enUS = {
         FOCUS = "In focus: %s (source: %s)",
@@ -41,14 +42,14 @@ local texts = {
         STORY_FOUND = "Story available (%s).",
         ADAPTERS = "Integrations: %s",
         ADAPTERS_NONE = "none",
-        HISTORY_EMPTY = "Your history is still empty.",
-        HELP = "Commands: /wt (window), /wt history, /wt zone, /wt options, /wt status, /wt selftest",
-        TAB_story = "Story", TAB_history = "History", TAB_settings = "Settings",
+        HISTORY_EMPTY = "Your journal is still empty. Accept a quest, and your journey begins.",
+        HELP = "Commands: /wt (window), /wt journal, /wt zone, /wt options, /wt status, /wt selftest",
+        TAB_story = "Story", TAB_history = "Journal", TAB_settings = "Settings",
         OPT_ATTACH = "Open beside the quest log",
         OPT_SIZE = "Text size: %s",
         SIZE_1 = "small", SIZE_2 = "normal", SIZE_3 = "large",
-        SETTINGS_HINT = "/wt opens and closes this window, /wt history shows your history. "
-            .. "Click a quest in the history to read its story; the Story tab takes you back to the quest in focus. "
+        SETTINGS_HINT = "/wt opens and closes this window, /wt journal shows your journal. "
+            .. "Click a quest in the journal to read its story; the Story tab takes you back to the quest in focus. "
             .. "Drag the window to move it while it is not attached to the quest log.",
         WINDOW_BROKEN = "The window could not be opened (%s). More: /wt selftest",
         SELFTEST_RESULT = "Self-test: %d of %d checks passed.",
@@ -64,6 +65,7 @@ local texts = {
         VOICE_PLAY = "Listen to the quest text (Spoken)", VOICE_STOP = "Stop reading aloud",
         OPT_ZONE_INTRO = "Introduce zones on first visit",
         ZONE_NONE = "There is no introduction for this zone.",
+        JOURNAL_DATE = "%b %d", JOURNAL_COUNT = "%d of %d turned in", JOURNAL_ELSEWHERE = "On the road",
     },
 }
 

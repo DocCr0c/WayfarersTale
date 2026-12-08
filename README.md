@@ -17,7 +17,7 @@ Valley of Trials to Silithus (level 1–60), in German and English, and a readin
 Everything passes the automatic checks, but nothing has been played with the addon yet: expect errors, and please
 [report them](https://github.com/DocCr0c/WayfarersTale/issues).
 
-- **Reading window:** the story of the quest in focus, right beside the quest log; your history and the
+- **Reading window:** the story of the quest in focus, right beside the quest log; your journal and the
   settings in the same window.
 - **Chains read as one story:** in a quest chain, the chapters you have finished stand above the current one,
   so the story grows chapter by chapter. Later chapters stay hidden.
@@ -27,7 +27,9 @@ Everything passes the automatic checks, but nothing has been played with the add
   RestedXP step, Questie, Polestar, quest tracker, last accepted.
 - **Spoken (optional):** if Spoken has a voiced recording of the quest, a button below the story plays the
   quest's own text aloud. Our stories themselves are not voiced.
-- **History per character:** accepted, turned in, later also "missed" for quests your guide skipped.
+- **Journal per character:** your quests as a chronicle of the journey, one chapter per zone (latest zone first),
+  each with its dates, how many quests you turned in there and the zone's introduction. Click a quest to read its
+  story again.
 - **Language packs:** loaded only when needed.
 - **In-game self-test:** `/wt selftest` checks the addon and its integrations.
 
@@ -36,7 +38,7 @@ Everything passes the automatic checks, but nothing has been played with the add
 | Command | What it does |
 |---|---|
 | `/wt` | opens or closes the reading window with the story of the quest in focus |
-| `/wt verlauf` (`/wt history`) | the window with your history; click a quest to read its story |
+| `/wt tagebuch` (`/wt journal`; also `/wt verlauf`, `/wt history`) | the window with your journal; click a quest to read its story |
 | `/wt gebiet` (`/wt zone`) | the introduction of the zone you are in |
 | `/wt optionen` (`/wt options`) | the window's settings: open beside the quest log, text size, zone introductions |
 | `/wt status` | the quest in focus, whether it has a story, and the state of the integrations, in the chat |
