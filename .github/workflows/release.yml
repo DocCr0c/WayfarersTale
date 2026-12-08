@@ -5,12 +5,17 @@ name: Release
 # CI runs first, then the addon ZIP is attached to a new GitHub release.
 # Notes: the version's section of CHANGELOG.md, then the pull request list (.github/release.yml).
 # Versions with a suffix (0.2.0-beta.1) become pre-releases.
+# The same ZIP then goes to CurseForge (project id: ## X-Curse-Project-ID in the TOC) when the repository
+# secret CF_API_KEY holds a CurseForge API token (https://legacy.curseforge.com/account/api-tokens);
+# -beta/-alpha versions are uploaded as Beta/Alpha files. Without the secret this step is skipped.
 on:
   push:
     tags: ["v*"]
   workflow_dispatch:
 permissions:
   contents: read
+env:
+  CF_GAME_VERSION: "1.60.1" # WoW: Forever client version as named on CurseForge
 jobs:
   checks:
     uses: ./.github/workflows/ci.yml
@@ -46,3 +51,18 @@ jobs:
           PRE=""; case "$TAG" in *-*) PRE="--prerelease" ;; esac
           gh release create "$TAG" "WayfarersTale-$TAG.zip" --target "$GITHUB_SHA" $PRE \
             --title "Wayfarer's Tale ${TAG#v}" --notes-file notes.md --generate-notes
+      - name: Upload to CurseForge
+        env:
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+        run: |
+          [ -n "$CF_API_KEY" ] || { echo "::notice::CF_API_KEY not set, CurseForge upload skipped"; exit 0; }
+          PROJECT=$(sed -n 's/^## X-Curse-Project-ID: *//p' WayfarersTale/WayfarersTale.toc | tr -d '\r')
+          API=https://wow.curseforge.com/api
+          GAME=$(curl -fsS -H "X-Api-Token: $CF_API_KEY" "$API/game/versions" \
+            | jq -c --arg v "$CF_GAME_VERSION" '[.[] | select(.name == $v) | .id]')
+          [ "$(jq length <<< "$GAME")" = 1 ] || { echo "Game version $CF_GAME_VERSION not unique on CurseForge: $GAME"; exit 1; }
+          case "$TAG" in *-alpha*) TYPE=alpha ;; *-*) TYPE=beta ;; *) TYPE=release ;; esac
+          jq -n --rawfile notes notes.md --arg name "Wayfarer's Tale ${TAG#v}" --arg type "$TYPE" --argjson game "$GAME" \
+            '{changelog: $notes, changelogType: "markdown", displayName: $name, gameVersions: $game, releaseType: $type}' > metadata.json
+          curl -fsS -H "X-Api-Token: $CF_API_KEY" -F "metadata=<metadata.json" -F "file=@WayfarersTale-$TAG.zip" \
+            "$API/projects/$PROJECT/upload-file"
