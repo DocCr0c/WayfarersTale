@@ -63,8 +63,10 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:12402"] = "Ancient Egg",
         ["item:12530"] = "Spire Spider Egg",
         ["item:12731"] = "Pristine Hide of the Beast",
+        ["item:12735"] = "Frayed Abomination Stitching",
         ["item:12738"] = "Dalson Outhouse Key",
         ["item:12739"] = "Dalson Cabinet Key",
+        ["item:12753"] = "Skin of Shadow",
         ["item:12800"] = "Azerothian Diamond",
         ["item:12806"] = "Unforged Rune Covered Breastplate",
         ["item:12812"] = "Unfired Plate Gauntlets",
@@ -121,12 +123,18 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:18706"] = "Arena Master",
         ["item:19023"] = "Katoom's Best Lure",
         ["item:19034"] = "Lard's Lunch",
+        ["item:20384"] = "Silithid Carapace Fragment",
+        ["item:20407"] = "Twilight Cultist Robe",
         ["item:20452"] = "Smoked Desert Dumplings",
         ["item:20466"] = "Vyral's Signet Ring",
+        ["item:20515"] = "Abyssal Scepter",
+        ["item:20803"] = "Twilight Battle Orders",
         ["item:20951"] = "Narain's Scrying Goggles",
         ["item:21027"] = "Lakmaeran's Carcass",
         ["item:21137"] = "Blue Scepter Shard",
         ["item:21138"] = "Red Scepter Shard",
+        ["item:21147"] = "Fragment of the Nightmare's Corruption",
+        ["item:21175"] = "The Scepter of the Shifting Sands",
         ["item:21229"] = "Qiraji Lord's Insignia",
         ["item:21938"] = "Magma Core",
         ["item:21939"] = "Fel Elemental Rod",
@@ -134,6 +142,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:21984"] = "Left Piece of Lord Valthalak's Amulet",
         ["item:22014"] = "Hallowed Brazier",
         ["item:22056"] = "Brazier of Beckoning",
+        ["item:22216"] = "Venoxis's Venom Sac",
+        ["item:22217"] = "Kurinnaxx's Venom Sac",
         ["item:22224"] = "Jeering Spectre's Essence",
         ["item:22226"] = "Druidical Remains",
         ["item:22227"] = "Starbreeze Village Relic",
@@ -445,6 +455,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:15270"] = "Huum Wildmane",
         ["npc:15282"] = "Aurel Goldleaf",
         ["npc:15306"] = "Bor Wildmane",
+        ["npc:15307"] = "Earthen Templar",
         ["npc:15362"] = "Malfurion Stormrage",
         ["npc:15379"] = "Caelestrasz",
         ["npc:15395"] = "Nafien",
@@ -452,8 +463,10 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:15526"] = "Meridith the Mermaiden",
         ["npc:15540"] = "Windcaller Kaldon",
         ["npc:1560"] = "Yvette Farthing",
+        ["npc:15624"] = "Forest Wisp",
         ["npc:1568"] = "Undertaker Mordo",
         ["npc:1569"] = "Shadow Priest Sarvis",
+        ["npc:15693"] = "Jonathan the Revelator",
         ["npc:1570"] = "Executor Arren",
         ["npc:15797"] = "Colossus Researcher Sophia",
         ["npc:15798"] = "Colossus Researcher Nestor",
@@ -466,6 +479,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:16033"] = "Bodley",
         ["npc:16073"] = "Spirit of Lord Valthalak",
         ["npc:16080"] = "Mor Grayhoof",
+        ["npc:16091"] = "Dirk Thunderwood",
         ["npc:16097"] = "Isalien",
         ["npc:16101"] = "Jarien",
         ["npc:16102"] = "Sothos",
@@ -876,6 +890,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["object:1770"] = "Flame of Uzel",
         ["object:177491"] = "Termite Barrel",
         ["object:177787"] = "Rackmore's Log",
+        ["object:180633"] = "Crystalline Tear",
+        ["object:180717"] = "The Scarab Gong",
         ["zone:130"] = "Silverpine Forest",
         ["zone:133"] = "Gnomeregan",
         ["zone:1377"] = "Silithus",
@@ -12250,6 +12266,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Admiral's Orders",
             ["zone"] = "Durotar",
         },
+        [8301] = {
+            ["chain"] = {
+                ["prev"] = 8288,
+            },
+            ["narrative"] = "You brought Baristolth of the Shifting Sands the broodlord's head, yet the Brood of Nozdormu is far from trusting mortals. Whoever would become their ally must prove a willingness to stand against the swarm. Fight your way through Hive'Ashi, Hive'Zora and Hive'Regal, gather 200 Silithid Carapace Fragments and bring them to Baristolth.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Path of the Righteous",
+            ["zone"] = "Silithus",
+        },
+        [8303] = {
+            ["chain"] = {
+                ["next"] = 8305,
+                ["prev"] = 8301,
+            },
+            ["narrative"] = "For a long time Baristolth of the Shifting Sands had to keep silent, for the brood's enemies are near and listening. Now he believes the time has come to share what he knows. He hands you an old tome about the war once fought in this desert against the qiraji. Read it so you are prepared, then seek out Anachronos in the Caverns of Time in Tanaris.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Anachronos",
+            ["zone"] = "Silithus",
+        },
         [8304] = {
             ["chain"] = {
                 ["next"] = 8306,
@@ -12258,6 +12295,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Dearest Natalia",
+            ["zone"] = "Silithus",
+        },
+        [8305] = {
+            ["chain"] = {
+                ["next"] = 8519,
+                ["prev"] = 8303,
+            },
+            ["narrative"] = "Anachronos wants you to understand what was once at stake. In southern Silithus, near the sacred barrier, rises the Crystalline Tear, a memorial to everything lost in the ancient war against the qiraji. Travel there and gaze deep into the crystal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Long Forgotten Memories",
             ["zone"] = "Silithus",
         },
         [8306] = {
@@ -12714,6 +12762,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Revenge of Gann",
             ["zone"] = "the Barrens",
         },
+        [8498] = {
+            ["narrative"] = "The hold's scouts have news: the leaders of the Twilight's Hammer have drawn up fresh commands, and Twilight Prophets are taking them to the cult's troops with a strong guard around them. Intercept the Twilight Battle Orders and bring them, along with your briefing, to Commander Mar'alith at Cenarion Hold. Whoever knows where the cult will strike next can be ready for it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Twilight Battle Orders",
+            ["zone"] = "Silithus",
+        },
         [850] = {
             ["narrative"] = "New leaders are bringing order to the centaurs' ranks and making them more dangerous. Regthar Deathgate wants you to stop Barak Kodobane to disrupt their coordination and protect the Horde's settlements.",
             ["review"] = "checked",
@@ -12731,6 +12786,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Verog the Dervish",
             ["zone"] = "the Barrens",
+        },
+        [8519] = {
+            ["chain"] = {
+                ["prev"] = 8305,
+            },
+            ["narrative"] = "The longer you gaze into the Crystalline Tear, the more something stirs within it: a long-forgotten memory takes shape. Watch closely and learn all the past has to show you. Then return to Anachronos in the Caverns of Time and speak with him about it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Pawn on the Eternal Board",
+            ["zone"] = "Silithus",
         },
         [852] = {
             ["chain"] = {
@@ -12751,6 +12816,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Apothecary Zamah",
             ["zone"] = "the Barrens",
+        },
+        [8536] = {
+            ["narrative"] = "A new enemy waits behind the walls of Ahn'Qiraj, yet the old ones have not gone away: the Twilight's Hammer and its elemental lords still threaten Silithus. Your briefing calls for summoning and destroying an Earthen Templar. The cultists call such servants at their wind stones, and in their garb you can do the same. Then report to Bor Wildmane at Cenarion Hold.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Earthen Templar",
+            ["zone"] = "Silithus",
         },
         [854] = {
             ["narrative"] = "Kirge Sternhorn foresaw your coming and believes great things await you. The lives of the tauren are bound up with those of the orcs, and the Crossroads needs help. From Camp Taurajo, follow the road east and then north, and report to Thork, who carries the Earthmother's blessing.",
@@ -13114,6 +13186,36 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Eranikus, Tyrant of the Dream",
             ["zone"] = "the Temple of Atal'Hakkar",
         },
+        [8734] = {
+            ["chain"] = {
+                ["next"] = 8735,
+                ["prev"] = 8733,
+            },
+            ["narrative"] = "Malfurion's agent outside the walls of Darnassus turns out to be a Forest Wisp. It promises to send word to Tyrande. The next step lies with Keeper Remulos, who knows how Eranikus can be summoned and redeemed. Travel to Moonglade and speak with him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["zone"] = "Moonglade",
+        },
+        [8735] = {
+            ["chain"] = {
+                ["prev"] = 8734,
+            },
+            ["narrative"] = "Keeper Remulos knows that Eranikus cannot be drawn out of the Dream against his will. Yet the dragon is eager to enter the mortal world anyway, to destroy Malfurion. For the summoning, Remulos needs samples of the corruption. Travel to the four portals of the Emerald Dream in Azeroth; the dragonkin guarding each one carry a Fragment of the Nightmare's Corruption. Bring all four back to Moonglade.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Nightmare's Corruption",
+            ["zone"] = "Moonglade",
+        },
+        [8736] = {
+            ["chain"] = {
+                ["prev"] = 8735,
+            },
+            ["narrative"] = "Eranikus is coming, and his wrath will fall on Moonglade. Yet the aim is to redeem him, not to slay him. Keeper Remulos needs you at his side: defend Nighthaven, keep Remulos alive and withstand the dragon's attacks without killing him. Tyrande is already on her way. Hold out until she arrives.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Nightmare Manifests",
+            ["zone"] = "Moonglade",
+        },
         [874] = {
             ["chain"] = {
                 ["next"] = 873,
@@ -13125,12 +13227,42 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Mahren Skyseer",
             ["zone"] = "the Barrens",
         },
+        [8741] = {
+            ["chain"] = {
+                ["prev"] = 8736,
+            },
+            ["narrative"] = "Freed from the corruption, Eranikus has returned to the Dream to atone for what he has done. Left behind is the green scepter shard he guarded for so long. Keeper Remulos places it in your hands: take it to Anachronos in the Caverns of Time, where you are already expected.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Champion Returns",
+            ["zone"] = "Moonglade",
+        },
         [8742] = {
             ["narrative"] = "After all you have done for the bronze dragonflight, Anachronos sees a chance to defy C'Thun's prophecy. Tell him you are ready, and he will entrust you with the scepter that can open the way into Ahn'Qiraj.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "The Might of Kalimdor",
             ["zone"] = "Tanaris",
+        },
+        [8743] = {
+            ["chain"] = {
+                ["prev"] = 8742,
+            },
+            ["narrative"] = "The Scarab Gong looms before the gates of Ahn'Qiraj. The Scepter of the Shifting Sands rests in your hand, and one blow with it will open the gates. But what stirs behind them will bring chaos and ruin upon Kalimdor. Ring the gong only if you are ready to defend your people.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bang a Gong!",
+            ["zone"] = "Silithus",
+        },
+        [8745] = {
+            ["chain"] = {
+                ["prev"] = 8742,
+            },
+            ["narrative"] = "Jonathan the Revelator guards the gong and keeps watch for the bronze dragonflight. You bear the Scepter of the Shifting Sands, and for that he may grant you, in the name of Nozdormu, the Timeless One, a piece from the dragon's own treasury: a weapon for the battles against C'Thun.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Treasure of the Timeless One",
+            ["zone"] = "Silithus",
         },
         [875] = {
             ["chain"] = {
@@ -13257,6 +13389,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Ishamuhale",
             ["zone"] = "the Barrens",
+        },
+        [8829] = {
+            ["narrative"] = "The Twilight's Hammer's secrets seem to lead to a place no one has yet been able to reach. The Circle suspects that the stones the cultists use to summon their masters open the way in both directions. To test this, Aurel Goldleaf wants to reproduce an emissary's robe down to the last detail. Bring her a Skin of Shadow, three Frayed Abomination Stitchings and a Twilight Cultist Robe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Ultimate Deception",
+            ["zone"] = "Silithus",
         },
         [883] = {
             ["narrative"] = "The hoof of Lakota'mani, the great gray kodo, is a sign of its strength. Take it to Jorn Skyseer in Camp Taurajo as proof of your encounter with this creature of the plains.",
@@ -13837,6 +13976,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Samophlange",
             ["zone"] = "the Barrens",
         },
+        [9023] = {
+            ["narrative"] = "Dirk Thunderwood brews poisons for Lord Ravenholdt, and his master has charged him with finding a new and especially potent compound. Its ingredients come from two deadly foes: Venoxis in Zul'Gurub and Kurinnaxx in the Ruins of Ahn'Qiraj. Bring Dirk Venoxis's Venom Sac and Kurinnaxx's Venom Sac.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Perfect Poison",
+            ["zone"] = "Silithus",
+        },
         [903] = {
             ["chain"] = {
                 ["next"] = 881,
@@ -13928,6 +14074,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Demon Seed",
             ["zone"] = "Durotar",
+        },
+        [9248] = {
+            ["narrative"] = "Anyone who defeats a lord of the Abyssal Council deserves recognition. Bring Aurel Goldleaf an Abyssal Scepter as proof, and she will have a gift ready to aid you against the qiraji, provided the Cenarion Circle already holds you in honor.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Humble Offering",
+            ["zone"] = "Silithus",
         },
         [9259] = {
             ["narrative"] = "Baron Revilgaz pardons former Bloodsail Buccaneers like you who turn on their captain and bring the bandannas of fallen crewmates as proof. But the Bloodsail Traitor won't ask anyone to murder their own crew. Bring silk cloth and red dye instead for replica bandannas. The pirates still won't take it kindly.",

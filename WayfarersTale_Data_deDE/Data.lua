@@ -36,6 +36,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:12360"] = "Arkanitbarren",
         ["item:12738"] = "Dalsons Plumpskloschlüssel",
         ["item:12739"] = "Dalsons Schrankschlüssel",
+        ["item:12753"] = "Schattenhaut",
         ["item:12822"] = "Toxinschrecken-Tröpfchen",
         ["item:12845"] = "Medaillon des Glaubens",
         ["item:12894"] = "Josephs Ehering",
@@ -75,14 +76,21 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:18962"] = "Zornstachels Drüsen",
         ["item:19023"] = "Katooms bester Köder",
         ["item:19034"] = "Lards Brotzeit",
+        ["item:20407"] = "Twilightkultistenrobe",
         ["item:20466"] = "Vyrals Siegelring",
+        ["item:20515"] = "Abyssisches Szepter",
+        ["item:20803"] = "Schlachtordnungen der Twilight",
         ["item:20951"] = "Narains Wahrsagebrille",
         ["item:21027"] = "Lakmaerans Kadaver",
+        ["item:21147"] = "Verderbnisfragment des Alptraums",
+        ["item:21175"] = "Das Szepter der Sandstürme",
         ["item:21938"] = "Magmakern",
         ["item:21982"] = "Ogerkriegsperlen",
         ["item:22014"] = "Geheiligtes Räuchergefäß",
         ["item:22056"] = "Räuchergefäß der Beschwörung",
         ["item:22138"] = "Blackrockarmschienen",
+        ["item:22216"] = "Venoxis' Giftbeutel",
+        ["item:22217"] = "Kurinnaxx' Giftbeutel",
         ["item:22224"] = "Essenz eines spöttischen Geisterwesens",
         ["item:22226"] = "Druidenüberreste",
         ["item:22227"] = "Relikt von Starbreeze",
@@ -381,8 +389,10 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:15526"] = "Meridith die Meerjungfrau",
         ["npc:15540"] = "Windrufer Kaldon",
         ["npc:1560"] = "Yvette Farthing",
+        ["npc:15624"] = "Waldirrlicht",
         ["npc:1568"] = "Totengräber Mordo",
         ["npc:1569"] = "Schattenpriester Sarvis",
+        ["npc:15693"] = "Jonathan der Weise",
         ["npc:1570"] = "Exekutor Arren",
         ["npc:15797"] = "Kolossforscherin Sophia",
         ["npc:15798"] = "Kolossforscher Nestor",
@@ -395,6 +405,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:16033"] = "Bodley",
         ["npc:16073"] = "Geist von Lord Valthalak",
         ["npc:16080"] = "Mor Grayhoof",
+        ["npc:16091"] = "Dirk Thunderwood",
         ["npc:16097"] = "Isalien",
         ["npc:16101"] = "Jarien",
         ["npc:16102"] = "Sothos",
@@ -803,6 +814,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["object:1770"] = "Flamme von Uzel",
         ["object:177491"] = "Termitenfass",
         ["object:177787"] = "Rackmores Logbuch",
+        ["object:180633"] = "Kristallträne",
+        ["object:180717"] = "Der Skarabäusgong",
         ["zone:130"] = "Silberwald",
         ["zone:133"] = "Gnomeregan",
         ["zone:1377"] = "Silithus",
@@ -13371,6 +13384,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Befehle des Admirals",
             ["zone"] = "Durotar",
         },
+        [8301] = {
+            ["chain"] = {
+                ["prev"] = 8288,
+            },
+            ["narrative"] = "Den Kopf des Brutwächters hast du Baristolth der Sandstürme gebracht, doch die Brut Nozdormus traut den Sterblichen noch lange nicht. Wer ihr Verbündeter werden will, muss beweisen, dass er dem Schwarm die Stirn bietet. Kämpfe im Bau des Ashischwarms, im Bau des Zoraschwarms und im Bau des Regalschwarms, sammle 200 Silithidenknochenpanzerfragmente und bring sie Baristolth.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das Vertrauen der Brut Nozdormus muss man sich hart verdienen.",
+            ["title"] = "Der Pfad des Gerechten",
+            ["zone"] = "Silithus",
+        },
+        [8303] = {
+            ["chain"] = {
+                ["next"] = 8305,
+                ["prev"] = 8301,
+            },
+            ["narrative"] = "Lange musste Baristolth der Sandstürme schweigen, denn die Feinde der Brut sind nah und hören mit. Nun hält er die Zeit für gekommen, sein Wissen zu teilen. Er gibt dir ein altes Buch über den Krieg, der einst in dieser Wüste gegen die Qiraji tobte. Lies es, damit du vorbereitet bist, und such dann Anachronos in den Höhlen der Zeit in Tanaris auf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Baristolth bricht sein Schweigen.",
+            ["title"] = "Anachronos",
+            ["zone"] = "Silithus",
+        },
         [8304] = {
             ["chain"] = {
                 ["next"] = 8306,
@@ -13380,6 +13416,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Der Kommandant vermisst seine geliebte Natalia.",
             ["title"] = "Liebste Natalia",
+            ["zone"] = "Silithus",
+        },
+        [8305] = {
+            ["chain"] = {
+                ["next"] = 8519,
+                ["prev"] = 8303,
+            },
+            ["narrative"] = "Anachronos will, dass du verstehst, was einst auf dem Spiel stand. Im Süden von Silithus, nahe der heiligen Barriere, ragt die Kristallträne auf, ein Mahnmal für alles, was im alten Krieg gegen die Qiraji verloren ging. Reise dorthin und blick tief in den Kristall.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Kristall bewahrt die Trauer eines alten Krieges.",
+            ["title"] = "Lang Vergessenes",
             ["zone"] = "Silithus",
         },
         [8306] = {
@@ -13887,6 +13935,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ganns Rache",
             ["zone"] = "Brachland",
         },
+        [8498] = {
+            ["narrative"] = "Die Späher der Burg haben Neues erfahren: Die Anführer des Twilight-Hammers haben frische Befehle aufgesetzt, und Propheten der Twilight bringen sie, gut beschützt, zu den Truppen des Kults. Fang die Schlachtordnungen der Twilight ab und bring sie zusammen mit deinem Einsatzbefehl zu Kommandant Mar'alith auf Burg Cenarius. Wer weiß, wo der Kult als Nächstes zuschlägt, kann sich darauf vorbereiten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Befehle des Kults sind unterwegs. Fang sie ab.",
+            ["title"] = "Schlachtordnungen der Twilight",
+            ["zone"] = "Silithus",
+        },
         [850] = {
             ["narrative"] = "Neue Anführer bringen Ordnung in die Reihen der Zentauren und machen sie gefährlicher. Regthar Deathgate will, dass du Barak Kodobann ausschaltest, um ihre Zusammenarbeit zu stören und die Siedlungen der Horde zu schützen.",
             ["review"] = "checked",
@@ -13906,6 +13962,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Anführer, der sich nicht blicken lässt.",
             ["title"] = "Verog der Derwisch",
             ["zone"] = "Brachland",
+        },
+        [8519] = {
+            ["chain"] = {
+                ["prev"] = 8305,
+            },
+            ["narrative"] = "Je länger du in die Kristallträne blickst, desto mehr regt sich in ihrem Innern: Eine längst vergessene Erinnerung nimmt Gestalt an. Sieh genau hin und lerne alles, was die Vergangenheit dir zeigen will. Danach kehr zu Anachronos in die Höhlen der Zeit zurück und sprich mit ihm darüber.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Vergangenheit erwacht im Kristall.",
+            ["title"] = "Eine Spielfigur auf dem Schachbrett der Ewigkeit",
+            ["zone"] = "Silithus",
         },
         [852] = {
             ["chain"] = {
@@ -13928,6 +13995,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Lieferung, die nicht warten kann.",
             ["title"] = "Apothekerin Zamah",
             ["zone"] = "Brachland",
+        },
+        [8536] = {
+            ["narrative"] = "Hinter den Mauern von Ahn'Qiraj wartet ein neuer Feind, doch die alten sind nicht verschwunden: Der Twilight-Hammer und seine Elementarfürsten bedrohen Silithus weiterhin. Dein Einsatzbefehl verlangt, einen irdenen Templer herbeizurufen und zu vernichten. Die Kultisten rufen solche Diener an ihren Windsteinen, und in ihrer Tracht kannst du es ihnen gleichtun. Danach erstattest du Bor Wildmane auf Burg Cenarius Bericht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Diener der Erde soll fallen.",
+            ["title"] = "Irdener Templer",
+            ["zone"] = "Silithus",
         },
         [854] = {
             ["narrative"] = "Kirge Sternhorn hat dein Kommen vorausgesehen und glaubt, dass Großes auf dich wartet. Das Leben der Tauren ist eng mit dem der Orcs verbunden, und in Crossroads wird Hilfe gebraucht. Folge von Camp Taurajo aus der Straße nach Osten und dann nach Norden und melde dich dort bei Thork, der den Segen der Erdenmutter trägt.",
@@ -14330,6 +14405,39 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Eranikus, der Tyrann des Traums",
             ["zone"] = "Tempel von Atal'Hakkar",
         },
+        [8734] = {
+            ["chain"] = {
+                ["next"] = 8735,
+                ["prev"] = 8733,
+            },
+            ["narrative"] = "Malfurions Agent vor den Mauern von Darnassus ist ein Waldirrlicht. Es verspricht, Tyrande zu unterrichten. Den nächsten Schritt kennt Bewahrer Remulos: Er weiß, wie sich Eranikus herbeirufen lässt, um ihn zu erlösen. Reise nach Moonglade und sprich mit ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Irrlicht weist dir den Weg nach Moonglade.",
+            ["zone"] = "Moonglade",
+        },
+        [8735] = {
+            ["chain"] = {
+                ["prev"] = 8734,
+            },
+            ["narrative"] = "Bewahrer Remulos weiß: Gegen seinen Willen lässt sich Eranikus nicht aus dem Traum holen. Doch der Drache drängt ohnehin in die Welt der Sterblichen, um Malfurion zu vernichten. Für die Beschwörung braucht Remulos Proben der Verderbnis. Reise zu den vier Portalen des Smaragdgrünen Traums in Azeroth; die Drachkin, die dort wachen, tragen je ein Verderbnisfragment des Alptraums bei sich. Bring alle vier nach Moonglade.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Vier Portale, vier Splitter des Alptraums.",
+            ["title"] = "Die Verderbnis des Alptraums",
+            ["zone"] = "Moonglade",
+        },
+        [8736] = {
+            ["chain"] = {
+                ["prev"] = 8735,
+            },
+            ["narrative"] = "Eranikus kommt, und sein Zorn wird Moonglade treffen. Doch das Ziel ist seine Erlösung, nicht sein Tod. Bewahrer Remulos braucht dich an seiner Seite: Verteidige Nighthaven, sorg dafür, dass Remulos überlebt, und halte den Angriffen des Drachen stand, ohne ihn zu erschlagen. Tyrande ist bereits unterwegs. Halte durch, bis sie eintrifft.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Drache, den du nicht töten darfst.",
+            ["title"] = "Der Alptraum offenbart sich",
+            ["zone"] = "Moonglade",
+        },
         [874] = {
             ["chain"] = {
                 ["next"] = 873,
@@ -14342,6 +14450,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Mahren Skyseer",
             ["zone"] = "Brachland",
         },
+        [8741] = {
+            ["chain"] = {
+                ["prev"] = 8736,
+            },
+            ["narrative"] = "Eranikus ist von der Verderbnis befreit und in den Traum zurückgekehrt, um wiedergutzumachen, was er angerichtet hat. Zurück bleibt der grüne Szeptersplitter, den er so lange gehütet hat. Bewahrer Remulos legt ihn in deine Hände: Bring ihn zu Anachronos in die Höhlen der Zeit, wo man dich schon erwartet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der grüne Splitter kehrt heim.",
+            ["title"] = "Der Held kehrt zurück",
+            ["zone"] = "Moonglade",
+        },
         [8742] = {
             ["narrative"] = "Nach allem, was du für den bronzenen Drachenschwarm getan hast, sieht Anachronos eine Möglichkeit, der Prophezeiung C'Thuns zu trotzen. Sag ihm, dass du bereit bist, und er vertraut dir das Szepter an, mit dem sich der Weg nach Ahn'Qiraj öffnen lässt.",
             ["review"] = "checked",
@@ -14349,6 +14468,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Bist du bereit für das Szepter?",
             ["title"] = "Die Macht von Kalimdor",
             ["zone"] = "Tanaris",
+        },
+        [8743] = {
+            ["chain"] = {
+                ["prev"] = 8742,
+            },
+            ["narrative"] = "Der Skarabäusgong ragt vor den Toren von Ahn'Qiraj auf. Das Szepter der Sandstürme liegt in deiner Hand, und ein Schlag damit öffnet die Tore. Doch was dahinter erwacht, bringt Chaos und Zerstörung über Kalimdor. Schlag den Gong nur, wenn du bereit bist, dein Volk zu verteidigen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Schlag, und die Tore öffnen sich.",
+            ["title"] = "Schlagt den Gong!",
+            ["zone"] = "Silithus",
+        },
+        [8745] = {
+            ["chain"] = {
+                ["prev"] = 8742,
+            },
+            ["narrative"] = "Jonathan der Weise hütet den Gong und hält für den bronzenen Drachenschwarm Wache. Du trägst das Szepter der Sandstürme, und dafür darf er dir im Namen Nozdormus, des Zeitlosen, ein Stück aus dessen Schatz überlassen: eine Waffe für die Kämpfe gegen C'Thun.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Wächter des Gongs hat eine Gabe für dich.",
+            ["title"] = "Der Schatz des Zeitlosen",
+            ["zone"] = "Silithus",
         },
         [875] = {
             ["chain"] = {
@@ -14488,6 +14629,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Raptor, der aus Lust am Töten jagt.",
             ["title"] = "Ishamuhale",
             ["zone"] = "Brachland",
+        },
+        [8829] = {
+            ["narrative"] = "Die Spuren des Twilight-Hammers führen an einen Ort, den bisher niemand erreicht hat. Der Zirkel vermutet, dass die Steine, mit denen die Kultisten ihre Herren rufen, den Weg in beide Richtungen öffnen. Um das zu prüfen, will Aurel Goldleaf die Robe eines Abgesandten des Kults bis ins kleinste Detail nachbilden. Bring ihr dafür eine Schattenhaut, drei ausgefranste Monstrositätenstickereien und eine Twilightkultistenrobe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Robe, die den Weg zu den Herren des Kults öffnen soll.",
+            ["title"] = "Die ultimative Täuschung",
+            ["zone"] = "Silithus",
         },
         [883] = {
             ["narrative"] = "Der Huf von Lakota'mani, dem großen grauen Kodo, ist ein Zeichen seiner Stärke. Bring ihn zu Jorn Skyseer ins Camp Taurajo, als Beweis für deine Begegnung mit diesem Wesen der Ebene.",
@@ -15127,6 +15276,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Samophlang",
             ["zone"] = "Brachland",
         },
+        [9023] = {
+            ["narrative"] = "Dirk Thunderwood braut Gifte für Lord Ravenholdt, und sein Herr hat ihm aufgetragen, ein neues, besonders wirksames Gift zu finden. Die Zutaten stammen von zwei gefährlichen Gegnern: Venoxis in Zul'Gurub und Kurinnaxx in den Ruinen von Ahn'Qiraj. Bring Dirk Venoxis' Giftbeutel und Kurinnaxx' Giftbeutel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ravenholdt braucht ein Gift, wie es noch keines gab.",
+            ["title"] = "Das perfekte Gift",
+            ["zone"] = "Silithus",
+        },
         [903] = {
             ["chain"] = {
                 ["next"] = 881,
@@ -15227,6 +15384,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine dunkle Quelle, die versiegen muss.",
             ["title"] = "Die Dämonensaat",
             ["zone"] = "Durotar",
+        },
+        [9248] = {
+            ["narrative"] = "Wer einen Lord des Abyssischen Rates bezwingt, verdient Anerkennung. Bring Aurel Goldleaf als Beweis ein Abyssisches Szepter, dann hält sie eine Gabe für dich bereit, die dir im Kampf gegen die Qiraji helfen soll. Allerdings nur, wenn dein Ruf beim Zirkel des Cenarius schon wohlwollend ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Beweis deines Sieges über den Abyssischen Rat.",
+            ["title"] = "Eine bescheidene Darbringung",
+            ["zone"] = "Silithus",
         },
         [9259] = {
             ["narrative"] = "Baron Revilgaz begnadigt frühere Blutsegelbukaniere wie dich, wenn sie sich gegen ihren Kapitän stellen und als Beweis die Kopftücher gefallener Kameraden bringen. Doch der Verräter der Blutsegelbukaniere verlangt von niemandem, die eigene Mannschaft zu ermorden. Bring stattdessen Seidenstoff und roten Farbstoff für nachgemachte Kopftücher. Die Piraten werden das trotzdem nicht gut aufnehmen.",
