@@ -9,7 +9,7 @@ files["WayfarersTale/**"] = {
         "LibStub", "C_QuestLog", "C_SuperTrack", "C_Timer", "C_AddOns", "CreateFrame", "DEFAULT_CHAT_FRAME",
         "GetLocale", "GetRealZoneText", "GetAddOnMetadata", "IsAddOnLoaded", "LoadAddOn", "UnitOnTaxi",
         "hooksecurefunc", "issecretvalue", "securecallfunction", "strtrim", "time",
-        "QuestMapFrame", "QuestLogFrame", "UIParent", "SelectQuestLogEntry", "Questie", "Polestar",
+        "QuestMapFrame", "QuestLogFrame", "UIParent", "SelectQuestLogEntry", "Questie", "Polestar", "Spoken",
     },
 }
 

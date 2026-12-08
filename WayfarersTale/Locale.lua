@@ -29,6 +29,8 @@ local texts = {
         SOURCE_questie = "Questie", SOURCE_polestar = "Polestar",
         SOURCE_watch = "Questverfolgung", SOURCE_recent = "zuletzt angenommen",
         CHAPTER = "Kapitel %d", CHAIN_MORE = "Fortsetzung folgt …",
+        SOURCE_spoken = "Spoken",
+        VOICE_PLAY = "Questtext anhören (Spoken)", VOICE_STOP = "Vorlesen beenden",
     },
     enUS = {
         FOCUS = "In focus: %s (source: %s)",
@@ -56,6 +58,8 @@ local texts = {
         SOURCE_questie = "Questie", SOURCE_polestar = "Polestar",
         SOURCE_watch = "quest tracker", SOURCE_recent = "last accepted",
         CHAPTER = "Chapter %d", CHAIN_MORE = "To be continued …",
+        SOURCE_spoken = "Spoken",
+        VOICE_PLAY = "Listen to the quest text (Spoken)", VOICE_STOP = "Stop reading aloud",
     },
 }
 

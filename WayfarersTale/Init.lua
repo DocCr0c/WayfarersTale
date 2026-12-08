@@ -11,6 +11,7 @@ ns.Events = {
     TAXI_STARTED = "TAXI_STARTED",
     TAXI_ENDED = "TAXI_ENDED",
     DATA_LOADED = "DATA_LOADED",             -- locale
+    VOICE_CHANGED = "VOICE_CHANGED",         -- Spoken's queue or settings changed (Spoken adapter)
 }
 
 ns.callbacks = LibStub("CallbackHandler-1.0"):New(ns)

@@ -23,6 +23,8 @@ Everything passes the automatic checks, but nothing has been played with the add
   so the story grows chapter by chapter. Later chapters stay hidden.
 - **Focus:** finds the quest you are on right now. Order: selection in the open quest log,
   RestedXP step, Questie, Polestar, quest tracker, last accepted.
+- **Spoken (optional):** if Spoken has a voiced recording of the quest, a button below the story plays the
+  quest's own text aloud. Our stories themselves are not voiced.
 - **History per character:** accepted, turned in, later also "missed" for quests your guide skipped.
 - **Language packs:** loaded only when needed.
 - **In-game self-test:** `/wt selftest` checks the addon and its integrations.
