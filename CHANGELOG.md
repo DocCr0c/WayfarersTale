@@ -1,6 +1,15 @@
 # Changelog
 
-## 0.1.0 – unreleased
+## 0.1.0-beta.1 – 2026-12-08
+
+First beta. **Not tested in game yet:** lint, unit tests with WoW API stand-ins and the data checks pass, but
+nobody has played with this version. Expect errors and please report them as issues.
+
+- Stories for 987 Horde quests (and quests open to both factions) along the levelling route from the Valley of
+  Trials to Silithus (level 1–60), in German and English. Alliance, dungeons and raids are not covered yet.
+- Install: extract `WayfarersTale` and `WayfarersTale_Data_*` from the ZIP to
+  `World of Warcraft/_forever_/Interface/AddOns/`.
+- Release: tags with a suffix such as `-beta.1` are published as pre-releases; the notes come from this file.
 
 - Stories: 43 Silithus quests (Horde and both factions) in German and English.
 

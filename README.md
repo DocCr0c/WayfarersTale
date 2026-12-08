@@ -12,8 +12,10 @@ your guide or the quest you are working on.
 
 ## Status
 
-🚧 **Version 0.1.0, early days.** The core and a simple reading window are done; a more polished look comes later.
-The first stories cover the orc starting area (Valley of Trials, Durotar).
+🧪 **Beta 0.1.0-beta.1, not tested in game yet.** Stories for 987 Horde quests along the levelling route from the
+Valley of Trials to Silithus (level 1–60), in German and English, and a reading window in parchment style.
+Everything passes the automatic checks, but nothing has been played with the addon yet: expect errors, and please
+[report them](https://github.com/DocCr0c/WayfarersTale/issues).
 
 - **Reading window:** the story of the quest in focus, right beside the quest log; your history and the
   settings in the same window.
@@ -35,9 +37,11 @@ The first stories cover the orc starting area (Valley of Trials, Durotar).
 
 ## Installation
 
-1. Download the ZIP of the latest [release](https://github.com/DocCr0c/WayfarersTale/releases).
+1. Download `WayfarersTale-<version>.zip` from the newest entry under
+   [Releases](https://github.com/DocCr0c/WayfarersTale/releases) (betas are marked "Pre-release").
 2. Extract the folders `WayfarersTale` and `WayfarersTale_Data_*` (language packs, loaded only when needed)
-   to `World of Warcraft/_forever_/Interface/AddOns/` (folder name of the Forever client: to be checked).
+   to `World of Warcraft/_forever_/Interface/AddOns/`.
+3. If the addon is missing from the in-game addon list, tick "Load out of date AddOns" there.
 
 ## Contributing
 
