@@ -14,6 +14,7 @@ local INK = { 0.25, 0.16, 0.07 }
 local FADED = { 0.47, 0.36, 0.22 }
 local HISTORY_LIMIT = 100                        -- rows in the history list
 local ROW_HEIGHT = 18
+local WHEEL_STEP = 3 * ROW_HEIGHT                -- scroll distance per mouse wheel notch
 local TABS = { "story", "history", "settings" }
 
 local L = ns.L
@@ -26,6 +27,7 @@ end
 local function label(parent, font, color)
     local text = parent:CreateFontString(nil, "OVERLAY", font)
     text:SetTextColor(color[1], color[2], color[3])
+    text:SetShadowOffset(0, 0) -- ink needs no shadow; the GameFont templates would smear it on parchment
     text:SetJustifyH("LEFT")
     return text
 end
@@ -52,6 +54,22 @@ local function inkButton(parent, text, width, onClick)
     return widget
 end
 
+-- A thin ink border and a faint wash, so a button on the parchment reads as one.
+local function outline(widget)
+    local fill = widget:CreateTexture(nil, "BACKGROUND")
+    fill:SetAllPoints()
+    fill:SetColorTexture(EDGE[1], EDGE[2], EDGE[3], 0.08)
+    for _, side in ipairs({ { "TOPLEFT", "TOPRIGHT", true }, { "BOTTOMLEFT", "BOTTOMRIGHT", true },
+        { "TOPLEFT", "BOTTOMLEFT" }, { "TOPRIGHT", "BOTTOMRIGHT" } }) do
+        local line = widget:CreateTexture(nil, "BORDER")
+        line:SetColorTexture(EDGE[1], EDGE[2], EDGE[3], 0.6)
+        line:SetPoint(side[1])
+        line:SetPoint(side[2])
+        if side[3] then line:SetHeight(1) else line:SetWidth(1) end
+    end
+    widget.outlined = true
+end
+
 local function markButton(widget, marked)
     widget.underline:SetShown(marked)
     local color = marked and INK or FADED
@@ -59,9 +77,10 @@ local function markButton(widget, marked)
     if marked then widget:Disable() else widget:Enable() end
 end
 
--- A vertical scroll area filling the page (below a region, if given); returns the scroll child.
+-- A vertical scroll area filling the page (below a region, if given), with a slim ink scroll bar
+-- that only shows when there is something to scroll. Returns the scroll child and the bar.
 local function scrollArea(page, below)
-    local scroll = CreateFrame("ScrollFrame", nil, page, "UIPanelScrollFrameTemplate")
+    local scroll = CreateFrame("ScrollFrame", nil, page)
     if below then
         scroll:SetPoint("TOPLEFT", below, "BOTTOMLEFT", 0, -10)
     else
@@ -71,7 +90,37 @@ local function scrollArea(page, below)
     local child = CreateFrame("Frame", nil, scroll)
     child:SetSize(WIDTH - 2 * PAD - 26, 1)
     scroll:SetScrollChild(child)
-    return child
+
+    local bar = CreateFrame("Slider", nil, scroll)
+    bar:SetOrientation("VERTICAL")
+    bar:EnableMouse(true)
+    bar:SetWidth(10)
+    bar:SetPoint("TOPLEFT", scroll, "TOPRIGHT", 8, 0)
+    bar:SetPoint("BOTTOMLEFT", scroll, "BOTTOMRIGHT", 8, 0)
+    local track = bar:CreateTexture(nil, "BACKGROUND")
+    track:SetWidth(2)
+    track:SetPoint("TOP")
+    track:SetPoint("BOTTOM")
+    track:SetColorTexture(EDGE[1], EDGE[2], EDGE[3], 0.3)
+    local thumb = bar:CreateTexture(nil, "OVERLAY")
+    thumb:SetSize(6, 36)
+    thumb:SetColorTexture(EDGE[1], EDGE[2], EDGE[3], 0.8)
+    bar:SetThumbTexture(thumb)
+    bar:SetValueStep(1)
+    bar:SetMinMaxValues(0, 0)
+    bar:SetValue(0)
+    bar:Hide()
+    bar:SetScript("OnValueChanged", function(_, value) scroll:SetVerticalScroll(value) end)
+
+    scroll:EnableMouseWheel(true)
+    scroll:SetScript("OnMouseWheel", function(_, delta) bar:SetValue(bar:GetValue() - delta * WHEEL_STEP) end)
+    scroll:SetScript("OnScrollRangeChanged", function()
+        local range = math.max(0, scroll:GetVerticalScrollRange() or 0)
+        bar:SetMinMaxValues(0, range)
+        bar:SetShown(range > 0)
+        if bar:GetValue() > range then bar:SetValue(range) end
+    end)
+    return child, bar
 end
 
 -- The frame the quest log lives in (the world map on retail-style clients).
@@ -107,7 +156,7 @@ function Window:BuildStory(page)
     self.heading:SetWidth(WIDTH - 2 * PAD)
     self.zone = label(page, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED)
     self.zone:SetPoint("TOPLEFT", self.heading, "BOTTOMLEFT", 0, -4)
-    self.storyChild = scrollArea(page, self.zone)
+    self.storyChild, self.storyBar = scrollArea(page, self.zone)
     self.body = label(self.storyChild, fontObject("QuestFont", "GameFontHighlight"), INK)
     self.body:SetJustifyV("TOP")
     self.body:SetPoint("TOPLEFT", self.storyChild, "TOPLEFT", 0, 0)
@@ -115,7 +164,7 @@ function Window:BuildStory(page)
 end
 
 function Window:BuildHistory(page)
-    self.historyChild = scrollArea(page)
+    self.historyChild, self.historyBar = scrollArea(page)
     self.historyEmpty = label(page, "GameFontHighlight", FADED)
     self.historyEmpty:SetPoint("TOPLEFT", page, "TOPLEFT", 0, 0)
     self.historyEmpty:SetText(L("HISTORY_EMPTY"))
@@ -131,14 +180,15 @@ function Window:BuildSettings(page)
         settings.attach = check:GetChecked() and true or false
         Window:Place()
     end)
-    local attachText = label(page, "GameFontHighlight", INK)
-    attachText:SetPoint("LEFT", self.attachCheck, "RIGHT", 2, 0)
-    attachText:SetText(L("OPT_ATTACH"))
+    self.attachText = label(page, "GameFontHighlight", INK)
+    self.attachText:SetPoint("LEFT", self.attachCheck, "RIGHT", 2, 0)
+    self.attachText:SetText(L("OPT_ATTACH"))
 
     self.sizeButton = inkButton(page, "", 180, function()
         settings.size = settings.size % #SIZES + 1
         Window:Update()
     end)
+    outline(self.sizeButton)
     self.sizeButton:SetPoint("TOPLEFT", self.attachCheck, "BOTTOMLEFT", 4, -12)
 
     local hint = label(page, "GameFontHighlightSmall", FADED)
@@ -231,8 +281,14 @@ function Window:UpdateHistory()
             row = CreateFrame("Button", nil, self.historyChild)
             row:SetSize(WIDTH - 2 * PAD - 26, ROW_HEIGHT)
             row:SetPoint("TOPLEFT", self.historyChild, "TOPLEFT", 0, -(position - 1) * ROW_HEIGHT)
+            -- The state stands apart on the right; a title too long for the rest is cut off with "...".
+            row.state = label(row, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED)
+            row.state:SetJustifyH("RIGHT")
+            row.state:SetPoint("RIGHT", row, "RIGHT", 0, 0)
             row.text = label(row, fontObject("QuestFont", "GameFontHighlight"), INK)
-            row.text:SetAllPoints()
+            row.text:SetWordWrap(false)
+            row.text:SetPoint("LEFT", row, "LEFT", 0, 0)
+            row.text:SetPoint("RIGHT", row.state, "LEFT", -8, 0)
             local wash = row:CreateTexture(nil, "HIGHLIGHT")
             wash:SetAllPoints()
             wash:SetColorTexture(EDGE[1], EDGE[2], EDGE[3], 0.12)
@@ -240,7 +296,8 @@ function Window:UpdateHistory()
             self.rows[position] = row
         end
         row.questID = entry.id
-        row.text:SetText(L("HISTORY_ENTRY"):format(entry.title or questTitle(entry.id), L("STATE_" .. entry.state)))
+        row.text:SetText(entry.title or questTitle(entry.id))
+        row.state:SetText(L("STATE_" .. entry.state))
         row:Show()
     end
     for position = #entries + 1, #self.rows do self.rows[position]:Hide() end

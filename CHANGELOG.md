@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Reading window: ink text without the dark game-font shadow, history rows with the state on the right (long
+  titles end in "..."), a framed text size button and a slim ink scroll bar that only shows when needed.
+  Not tested in game.
+
 ## 0.1.0-beta.1 – 2026-12-08
 
 First beta. **Not tested in game yet:** lint, unit tests with WoW API stand-ins and the data checks pass, but
