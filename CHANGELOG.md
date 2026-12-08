@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Stories for the new WoW: Forever areas: Mount Hyjal (121 quests), Riverglades (96), Zephras Isle for Horde
+  Skyborne (91), Shen'dralas (38), the Darkspear Islands (8) and the new dungeons Dalaran, the Drowned City, Blackmaw
+  Hold, Ruins of Lordaeron, Alcaz Prison, the Shaper's Terrace, the Excavation Site, Krol'dok Stronghold and the Hall
+  of Thanes (51), German and English. Not tested in game.
+
+- Stories for the missing links of chains told in finished zones: Orgrimmar and Moonglade, Blackrock and
+  Valthalak, Silithus and the Nightmare (57 quests, German and English). German names in the early zones now match
+  the client. Not tested in game.
+
 ## 0.3.0-beta.1 – 2026-12-08
 
 Third beta, now with stories for 1347 quests. **Still not tested in game:** lint, unit tests with WoW API
