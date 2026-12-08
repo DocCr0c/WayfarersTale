@@ -184,6 +184,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10638"] = "Kanati Greycloud",
         ["npc:10645"] = "Thalia Amberhide",
         ["npc:10646"] = "Lakota Windsong",
+        ["npc:10665"] = "Junior Apothecary Holland",
+        ["npc:10666"] = "Gordo",
         ["npc:10667"] = "Chromie",
         ["npc:1068"] = "Gorn",
         ["npc:10737"] = "Shy-Rotam",
@@ -258,6 +260,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11920"] = "Goggeroc",
         ["npc:11936"] = "Artist Renfray",
         ["npc:11939"] = "Umber",
+        ["npc:11945"] = "Claire Willower",
         ["npc:12031"] = "Mai'Lahii",
         ["npc:12046"] = "Gor'marok the Ravager",
         ["npc:12277"] = "Melizza Brimbuzzle",
@@ -304,26 +307,40 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:14741"] = "Huntsman Markhor",
         ["npc:14757"] = "Elder Torntusk",
         ["npc:14875"] = "Molthor",
+        ["npc:1495"] = "Deathguard Linnea",
+        ["npc:1496"] = "Deathguard Dillinger",
+        ["npc:1497"] = "Gunther Arcanus",
+        ["npc:1498"] = "Bethor Iceshard",
+        ["npc:1499"] = "Magistrate Sevren",
+        ["npc:1500"] = "Coleman Farthing",
+        ["npc:1515"] = "Executor Zygand",
         ["npc:15165"] = "Haughty Modiste",
         ["npc:15170"] = "Rutgar Glyphshaper",
         ["npc:15171"] = "Frankal Stonebridge",
         ["npc:15174"] = "Calandrath",
         ["npc:15176"] = "Vargus",
+        ["npc:1518"] = "Apothecary Johaan",
         ["npc:15180"] = "Baristolth of the Shifting Sands",
         ["npc:15181"] = "Commander Mar'alith",
         ["npc:15182"] = "Vish Kozus",
         ["npc:15183"] = "Geologist Larksbane",
         ["npc:15189"] = "Beetix Ficklespragg",
+        ["npc:1519"] = "Deathguard Simmer",
         ["npc:15190"] = "Noggle Ficklespragg",
         ["npc:15191"] = "Windcaller Proudhorn",
         ["npc:15192"] = "Anachronos",
         ["npc:15194"] = "Hermit Ortell",
+        ["npc:1521"] = "Gretchen Dedmar",
         ["npc:15270"] = "Huum Wildmane",
         ["npc:15282"] = "Aurel Goldleaf",
         ["npc:15306"] = "Bor Wildmane",
         ["npc:15395"] = "Nafien",
         ["npc:15526"] = "Meridith the Mermaiden",
         ["npc:15540"] = "Windcaller Kaldon",
+        ["npc:1560"] = "Yvette Farthing",
+        ["npc:1568"] = "Undertaker Mordo",
+        ["npc:1569"] = "Shadow Priest Sarvis",
+        ["npc:1570"] = "Executor Arren",
         ["npc:15797"] = "Colossus Researcher Sophia",
         ["npc:15798"] = "Colossus Researcher Nestor",
         ["npc:15799"] = "Colossus Researcher Eazel",
@@ -335,12 +352,20 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:16226"] = "Guard Didier",
         ["npc:16254"] = "Field Marshal Chambers",
         ["npc:16399"] = "Bloodsail Traitor",
+        ["npc:1652"] = "Deathguard Burgess",
+        ["npc:1661"] = "Novice Elreth",
+        ["npc:1662"] = "Captain Perrine",
+        ["npc:1664"] = "Captain Vachon",
+        ["npc:1665"] = "Captain Melrache",
         ["npc:17072"] = "Emmisary Gormok",
         ["npc:17079"] = "General Kirika",
         ["npc:17081"] = "Scout Bloodfist",
+        ["npc:1740"] = "Deathguard Saltain",
         ["npc:1776"] = "Magtoor",
         ["npc:1842"] = "Highlord Taelan Fordring",
         ["npc:1855"] = "Tirion Fordring",
+        ["npc:1937"] = "Apothecary Renferrel",
+        ["npc:1946"] = "Lillith Nefara",
         ["npc:2055"] = "Master Apothecary Faranell",
         ["npc:2214"] = "Deathstalker Lesh",
         ["npc:2215"] = "High Executor Darthalia",
@@ -513,6 +538,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:5594"] = "Alchemist Pestlezugg",
         ["npc:5598"] = "Atal'ai Exile",
         ["npc:5641"] = "Takata Steelblade",
+        ["npc:5688"] = "Innkeeper Renee",
         ["npc:5760"] = "Lord Azrethoc",
         ["npc:5769"] = "Arch Druid Hamuul Runetotem",
         ["npc:5770"] = "Nara Wildmane",
@@ -523,6 +549,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:6019"] = "Hornizz Brimbuzzle",
         ["npc:6134"] = "Lord Arkkoroc",
         ["npc:6522"] = "Andron Gant",
+        ["npc:6784"] = "Calvin Montague",
         ["npc:6786"] = "Ukor",
         ["npc:6868"] = "Jarkal Mossmeld",
         ["npc:6928"] = "Innkeeper Grosk",
@@ -627,11 +654,13 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["object:1770"] = "Flame of Uzel",
         ["object:177491"] = "Termite Barrel",
         ["object:177787"] = "Rackmore's Log",
+        ["zone:130"] = "Silverpine Forest",
         ["zone:1377"] = "Silithus",
         ["zone:139"] = "the Eastern Plaguelands",
         ["zone:14"] = "Durotar",
         ["zone:1497"] = "Undercity",
         ["zone:15"] = "Dustwallow Marsh",
+        ["zone:154"] = "Deathknell",
         ["zone:16"] = "Azshara",
         ["zone:1637"] = "Orgrimmar",
         ["zone:1638"] = "Thunder Bluff",
@@ -3276,6 +3305,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Screecher Spirits",
             ["zone"] = "Tanaris",
         },
+        [354] = {
+            ["narrative"] = "Coleman Farthing once worked for the Agamands, a wealthy family who owned the mills northwest of Brill. When the plague came, they barricaded themselves in their home and talked their workers into staying to help defend it. Now the Agamands serve the Scourge themselves. Coleman wants revenge: bring him the remains of Gregor, Nissa and Thurman Agamand.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Deaths in the Family",
+            ["zone"] = "Tirisfal Glades",
+        },
         [3541] = {
             ["chain"] = {
                 ["next"] = 3563,
@@ -3297,6 +3333,24 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Delivery to Andron Gant",
             ["zone"] = "Azshara",
+        },
+        [355] = {
+            ["chain"] = {
+                ["next"] = 408,
+                ["prev"] = 354,
+            },
+            ["narrative"] = "With the Agamands' remains in hand, Coleman Farthing has had his revenge. But the mills remain a danger to all Forsaken, and that is more than a private matter. Coleman has told Magistrate Sevren of your deeds, and the magistrate wants to speak with you. Find him in Brill.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Speak with Sevren",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [356] = {
+            ["narrative"] = "The Bulwark shields Tirisfal Glades from the Plaguelands, and its defenders are always on alert. Still, some Scourge slip through, many of them gathering at the Balnir Farmstead to the east. Deathguard Linnea asks you to patrol there so the Bulwark need not fight on two fronts. Kill eight bleeding horrors and eight wandering spirits.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rear Guard Patrol",
+            ["zone"] = "Tirisfal Glades",
         },
         [3561] = {
             ["chain"] = {
@@ -3356,6 +3410,34 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "To the Top",
             ["zone"] = "Feralas",
         },
+        [358] = {
+            ["narrative"] = "The plague's victims lie in mass graves across Tirisfal Glades, and the Rot Hide gnolls are digging them up for the Scourge. Every corpse they haul away may return as a soldier of the Lich King. Magistrate Sevren means to stop it: kill the Rot Hide graverobbers and mongrels, and bring him eight samples of their embalming ichor.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Graverobbers",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [359] = {
+            ["chain"] = {
+                ["next"] = 360,
+                ["prev"] = 358,
+            },
+            ["narrative"] = "With the gnolls dealt with, Magistrate Sevren turns to another worry: the border with the Plaguelands. He needs a fresh report from the deathguard waystation to the east. Speak with Deathguard Linnea; she knows whether the Scourge has slipped past the Bulwark into Tirisfal Glades.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Forsaken Duties",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [360] = {
+            ["chain"] = {
+                ["prev"] = 359,
+            },
+            ["narrative"] = "Deathguard Linnea has given you her report: the Bulwark holds back most of the Scourge, but some still slip through. Carry the news quickly to Magistrate Sevren in Brill, so that he can respond in time.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to the Magistrate",
+            ["zone"] = "Tirisfal Glades",
+        },
         [3601] = {
             ["narrative"] = "The blood elves hired Kim'jael to help them search for lost treasure, then turned on him and tried to kill him. He got away, but his gear did not. Recover Kim'Jael's Compass, Kim'Jael's Scope, Kim'Jael's Stuffed Chicken and Kim'Jael's Wizzlegoober from the Thalassian Base Camp.",
             ["review"] = "checked",
@@ -3372,6 +3454,20 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Azsharite",
             ["zone"] = "Azshara",
+        },
+        [361] = {
+            ["narrative"] = "A letter has come into your hands. Thurman Agamand, Gregor Agamand's eldest son, wrote it to Yvette Farthing, but it seems it never reached her. Find Yvette in Tirisfal Glades and deliver it at last.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Letter Undelivered",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [362] = {
+            ["narrative"] = "Coleman Farthing still has a score to settle with the Agamands. Of the family's two sons, Thurman was the gentle one, while Devlin was weak and sharp-tongued. When the plague reached the mills, he was among the first to fall, and his mad chatter can still be heard near the road there. Slay Devlin and bring Coleman his remains.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Haunted Mills",
+            ["zone"] = "Tirisfal Glades",
         },
         [3621] = {
             ["chain"] = {
@@ -3427,6 +3523,135 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "You Are Rakh'likh, Demon",
             ["zone"] = "the Blasted Lands",
         },
+        [363] = {
+            ["chain"] = {
+                ["next"] = 364,
+            },
+            ["narrative"] = "You wake in the crypt of Deathknell, and for the first time in a long while your thoughts are your own. The Lich King no longer commands you. Undertaker Mordo welcomes you among the Forsaken and sends you to Shadow Priest Sarvis, who can explain what you have become and what path now lies open to you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rude Awakening",
+            ["zone"] = "Deathknell",
+        },
+        [364] = {
+            ["chain"] = {
+                ["prev"] = 363,
+            },
+            ["narrative"] = "Shadow Priest Sarvis has explained what sets you apart from the other undead: you have your will back, and they do not. Mindless and wretched zombies, still obedient to the Lich King, have overrun the northern part of Deathknell. Destroy eight of each to protect the settlement. It is your first service to the Forsaken.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Mindless Ones",
+            ["zone"] = "Deathknell",
+        },
+        [365] = {
+            ["chain"] = {
+                ["next"] = 407,
+            },
+            ["narrative"] = "Anyone who would prove themselves to the Dark Lady must learn the ways of the Forsaken. Deathguard Simmer sends you to the farm to the west, just north of Deathknell, where a Scarlet Crusade tower watches over the pumpkin fields. Steal ten pumpkins and take them to Apothecary Johaan in Brill, who is waiting for the ingredients.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Fields of Grief",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [366] = {
+            ["chain"] = {
+                ["next"] = 409,
+                ["prev"] = 357,
+            },
+            ["narrative"] = "Bethor Iceshard now knows whose spellbook it is: Gunther Arcanus, who studied with him among the Kirin Tor in Dalaran. Both fell to the plague. Bethor hopes Gunther, too, has broken free of the Lich King, and he has enchanted the book so that it proves his own freedom. Return it to Gunther on his island, Gunther's Retreat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return the Book",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [367] = {
+            ["chain"] = {
+                ["next"] = 368,
+            },
+            ["narrative"] = "Sylvanas has charged the Royal Apothecary Society with creating a plague deadlier than any known, to destroy the Lich King's army. In Brill, Apothecary Johaan is working on it. He wants to know whether the blood of the darkhounds of Tirisfal Glades could be the key to his formula. Bring him five vials of it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A New Plague",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [368] = {
+            ["chain"] = {
+                ["next"] = 369,
+                ["prev"] = 367,
+            },
+            ["narrative"] = "The darkhound blood has moved Apothecary Johaan forward, but his disease must not stop at single victims. For the next experiments he needs five Vile Fin scales from the murlocs of Tirisfal Glades. With them, he hopes to turn his formula into a plague that spreads far and wide.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A New Plague",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [369] = {
+            ["chain"] = {
+                ["next"] = 492,
+                ["prev"] = 368,
+            },
+            ["narrative"] = "The scales are put to use, and in an old text Apothecary Johaan has found an account of a plague that once killed thousands. Its deadly agent was later found preserved in Night Web spider venom. Bring him four venom samples from Vicious Night Web spiders so he can test whether that contagious element strengthens his new plague.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A New Plague",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [370] = {
+            ["chain"] = {
+                ["next"] = 371,
+                ["prev"] = 427,
+            },
+            ["narrative"] = "The warriors have fallen, but Executor Zygand has intercepted more news: a Crusade force led by Captain Perrine has taken up position in the ruined tower southwest of Brill. Kill the captain along with three Scarlet zealots and three Scarlet missionaries, and the Forsaken offensive against the Crusade pushes on.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "At War With The Scarlet Crusade",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [371] = {
+            ["chain"] = {
+                ["next"] = 372,
+                ["prev"] = 370,
+            },
+            ["narrative"] = "With Captain Perrine dead, one leader has fallen, but the Crusade does not give up. From a ruined tower in southeastern Tirisfal Glades, near the Balnir Farmstead, Captain Vachon leads the Crusade's raids. Kill the captain and five Scarlet friars before the Crusade can dig in.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "At War With The Scarlet Crusade",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [372] = {
+            ["chain"] = {
+                ["prev"] = 371,
+            },
+            ["narrative"] = "Two Crusade captains are dead, and now Executor Zygand turns to the next. Captain Melrache leads raids from a ruined tower in northern Tirisfal Glades, and two bodyguards never leave his side. Kill the captain and both of his guards: as long as the Crusade harasses the Forsaken soldiers, the Dark Lady's plans cannot move forward.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "At War With The Scarlet Crusade",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [374] = {
+            ["chain"] = {
+                ["prev"] = 427,
+            },
+            ["narrative"] = "Your fight against the Scarlet Crusade has not gone unnoticed. Varimathras, the Dark Lady's lieutenant, wants the crusaders in Tirisfal Glades wiped out, and he wants proof. Deathguard Burgess asks you to bring ten Scarlet insignia rings taken from fallen crusaders.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Proof of Demise",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [375] = {
+            ["narrative"] = "Gretchen Dedmar feels the chill of undeath sapping her body and fears her mind will follow. A warm blanket would let her keep serving Sylvanas. Bring her five duskbat pelts and some coarse thread so she can sew one.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Chill of Death",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [376] = {
+            ["narrative"] = "Deathknell has little, yet it must tend its wounded and equip new recruits. Novice Elreth needs materials from the surrounding wilds for that: six scavenger paws and six duskbat wings. What you gather helps the settlement, and in the end it helps you too.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Damned",
+            ["zone"] = "Deathknell",
+        },
         [3783] = {
             ["chain"] = {
                 ["next"] = 977,
@@ -3447,6 +3672,39 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Slake That Thirst",
             ["zone"] = "Tanaris",
         },
+        [380] = {
+            ["chain"] = {
+                ["next"] = 381,
+                ["prev"] = 376,
+            },
+            ["narrative"] = "Executor Arren has work for you as well. Gold is scarce, and the gold mine northwest of Deathknell has been overrun by spiders. Arren lacks the people to retake it in one stroke, so it will go piece by piece. Kill ten young Night Web spiders and eight grown ones so the work there can begin.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Night Web's Hollow",
+            ["zone"] = "Deathknell",
+        },
+        [381] = {
+            ["chain"] = {
+                ["next"] = 382,
+                ["prev"] = 380,
+            },
+            ["narrative"] = "The spiders were only the beginning. Executor Arren reports that the Scarlet Crusade has pitched a new camp near Deathknell. The crusaders hunt all undead and never ask who is free and who serves the Scourge. Weaken the camp before it strikes the settlement, and bring Arren twelve Scarlet armbands from its converts and initiates.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Scarlet Crusade",
+            ["zone"] = "Deathknell",
+        },
+        [382] = {
+            ["chain"] = {
+                ["next"] = 383,
+                ["prev"] = 381,
+            },
+            ["narrative"] = "A messenger named Meven Korgal is staying at the Crusade's camp. Executor Arren suspects he carries word that could serve the Forsaken. Kill the messenger and bring Arren any information you find on him. It may reveal what the Crusade intends.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Red Messenger",
+            ["zone"] = "Deathknell",
+        },
         [3821] = {
             ["chain"] = {
                 ["next"] = 3822,
@@ -3466,6 +3724,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Krom'Grul",
             ["zone"] = "the Burning Steppes",
+        },
+        [383] = {
+            ["chain"] = {
+                ["prev"] = 382,
+            },
+            ["narrative"] = "The messenger's documents are too important to leave in Deathknell. Executor Arren sends you with them to Executor Zygand in Brill, where they can be turned against the Crusade. Your time in Deathknell ends here, but new work awaits you in Brill.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Vital Intelligence",
+            ["zone"] = "Deathknell",
         },
         [3844] = {
             ["chain"] = {
@@ -3515,6 +3783,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Williden's Journal",
             ["zone"] = "Un'Goro Crater",
+        },
+        [3901] = {
+            ["chain"] = {
+                ["prev"] = 364,
+            },
+            ["narrative"] = "The zombies are dealt with, and Shadow Priest Sarvis is pleased with you. Now he expects more: rattling Scourge skeletons roam near Deathknell, and they are tougher foes. Destroy twelve of them, then return to him. It will show whether you hold up under pressure.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rattling the Rattlecages",
+            ["zone"] = "Deathknell",
+        },
+        [3902] = {
+            ["chain"] = {
+                ["prev"] = 376,
+            },
+            ["narrative"] = "More Forsaken will soon awaken in Deathknell, and they will need clothing and gear. Deathguard Saltain sends you to search the settlement and its surroundings for anything useful, best of all in the stacks of crates. Bring back six pieces of scavenged goods, and hurry: dawdlers get no reward.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Scavenging Deathknell",
+            ["zone"] = "Deathknell",
         },
         [3908] = {
             ["chain"] = {
@@ -3656,6 +3944,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "It's Dangerous to Go Alone",
             ["zone"] = "Un'Goro Crater",
         },
+        [398] = {
+            ["narrative"] = "Brill has sentenced the gnoll Maggot Eye to death for stealing corpses for the Lich King's army. He was last seen plundering near Garren's Haunt, north of town, and a reward awaits whoever carries out the sentence. Kill him and bring his paw to Executor Zygand as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Wanted: Maggot Eye",
+            ["zone"] = "Tirisfal Glades",
+        },
         [4005] = {
             ["chain"] = {
                 ["next"] = 3961,
@@ -3698,12 +3993,30 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Taste of Flame",
             ["zone"] = "the Burning Steppes",
         },
+        [404] = {
+            ["narrative"] = "The Scourge has pushed into the land west of Brill, around the old bridge. Deathguard Dillinger sends you there: smash the rotting dead and ravaged corpses, and bring seven putrid claws back to Brill as proof of your work.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Putrid Task",
+            ["zone"] = "Tirisfal Glades",
+        },
         [4041] = {
             ["narrative"] = "Donova Snowden in Winterspring sent you to Gregan Brewspewer about Linken's sword, for he is the only one she knows who can brew the Videre Elixir. He is happy to help but first wants an Evoroot. And if you are not careful, he will tell you at length about his skill with herbs and alchemy.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "The Videre Elixir",
             ["zone"] = "Feralas",
+        },
+        [405] = {
+            ["chain"] = {
+                ["next"] = 357,
+                ["prev"] = 358,
+            },
+            ["narrative"] = "Your work against the graverobbers has convinced Magistrate Sevren. In Undercity, the mage Bethor Iceshard is looking for someone proven against the Scourge for a dangerous task: winning a wayward lich over to the Forsaken. Take Sevren's orders to the Magic Quarter and show them to Bethor.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Prodigal Lich",
+            ["zone"] = "Tirisfal Glades",
         },
         [4061] = {
             ["chain"] = {
@@ -3726,6 +4039,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Rise of the Machines",
             ["zone"] = "the Badlands",
         },
+        [407] = {
+            ["chain"] = {
+                ["prev"] = 365,
+            },
+            ["narrative"] = "Apothecary Johaan has soaked one of your stolen pumpkins in his latest concoction. A captured Scarlet zealot sits in the cellar of the Gallows' End Tavern in Brill. Bring him the pumpkin. Whatever the mixture does to him is part of the experiments by which the apothecaries hope to arm the Dark Lady.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "Fields of Grief",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [408] = {
+            ["chain"] = {
+                ["prev"] = 355,
+            },
+            ["narrative"] = "Magistrate Sevren gets straight to the point: the Scourge has dug in at the Agamand mills, and its stronghold is the family crypt. There Captain Dargol, the skeleton who leads the Scourge in the area, raises the Agamand ancestors through necromancy. Kill eight wailing and eight rotting ancestors, then Dargol himself, and bring Sevren his skull.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Family Crypt",
+            ["zone"] = "Tirisfal Glades",
+        },
         [4084] = {
             ["chain"] = {
                 ["next"] = 4005,
@@ -3737,12 +4070,33 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Silver Heart",
             ["zone"] = "Un'Goro Crater",
         },
+        [409] = {
+            ["chain"] = {
+                ["next"] = 411,
+                ["prev"] = 366,
+            },
+            ["narrative"] = "Bethor's enchantment has shown Gunther Arcanus that you do not serve the Lich King. Whether you stand against the Scourge, though, he wants to see for himself. Take a Candle of Beckoning from the crate on his island and light it at the bloody altar off the southern shore. There Lillith Nefara, a powerful agent of the Scourge, awakens. Destroy her and return to Gunther.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Proving Allegiance",
+            ["zone"] = "Tirisfal Glades",
+        },
         [4102] = {
             ["narrative"] = "Maybess Riverbreeze of the Emerald Circle knows how to heal the corrupted plants of Felwood, but she shares that knowledge only with people she trusts. Prove that you truly mean to help the Cenarion Circle: bring her Blood Amber, the sap of the Warpwood elementals in the caverns to the north. She wants to study the corruption in it and make salves against it.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Cleansing Felwood",
             ["zone"] = "Felwood",
+        },
+        [411] = {
+            ["chain"] = {
+                ["prev"] = 409,
+            },
+            ["narrative"] = "By defeating Lillith Nefara, you have convinced Gunther Arcanus: he is not the only one who has torn free of the Lich King. Now he entrusts you with a Nether Gem that will let him speak with his old comrade, for he has much to tell. Bring the gem to Bethor Iceshard in Undercity.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Prodigal Lich Returns",
+            ["zone"] = "Tirisfal Glades",
         },
         [4120] = {
             ["narrative"] = "Talo Thornhoof believes the corruption in Felwood has not only driven the bears and wolves there mad but made them stronger. He wants you to test their strength yourself and learn from the enemy. Hunt Angerclaw grizzlies and Felpaw ravagers.",
@@ -3829,6 +4183,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Chasing A-Me 01",
             ["zone"] = "Un'Goro Crater",
+        },
+        [426] = {
+            ["chain"] = {
+                ["prev"] = 404,
+            },
+            ["narrative"] = "The bridge is clear, but Deathguard Dillinger has worse news: the Scourge wants to turn the Agamand mills into a base for attacks across Tirisfal Glades. The deathguards have orders to destroy them there. Gather five notched ribs and three blackened skulls from the skeletons at the mills, then return to Dillinger.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Mills Overrun",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [427] = {
+            ["chain"] = {
+                ["next"] = 370,
+                ["prev"] = 383,
+            },
+            ["narrative"] = "The papers from Deathknell have shown Executor Zygand where the Scarlet Crusade stands in Tirisfal Glades. The deathguards already have their hands full holding back the Scourge, so the attack falls to you. Kill ten Scarlet warriors so that the intelligence does not go to waste.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "At War With The Scarlet Crusade",
+            ["zone"] = "Tirisfal Glades",
         },
         [4284] = {
             ["narrative"] = "J.D. Collie suspects that the crystals scattered across the crater hold power, though her experiments have not proved it yet. To keep testing she needs more samples: red, blue, yellow and green power crystals.",
@@ -3948,6 +4323,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Caught!",
             ["zone"] = "the Searing Gorge",
+        },
+        [445] = {
+            ["narrative"] = "Apothecary Johaan is not the only apothecary working on the new plague. To speed things along, he wants to share his findings with Apothecary Renferrel, who does his research at the Sepulcher in Silverpine Forest. Take Johaan's notes to him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Delivery to Silverpine Forest",
+            ["zone"] = "Tirisfal Glades",
         },
         [4450] = {
             ["chain"] = {
@@ -4284,6 +4666,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Free at Last",
             ["zone"] = "Thousand Needles",
+        },
+        [492] = {
+            ["chain"] = {
+                ["prev"] = 369,
+            },
+            ["narrative"] = "Every ingredient has been boiled down, and Apothecary Johaan is ready to test the result. The deathguards are holding a captured dwarven mountaineer in the cellar of the Gallows' End Tavern. Bring him Johaan's special drink. With it, you become part of the apothecaries' work on their new weapon.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "A New Plague",
+            ["zone"] = "Tirisfal Glades",
         },
         [4921] = {
             ["narrative"] = "In a battle, Mankrik was separated from his wife before he was wounded. A druid saved him, but his wife is still missing. He asks you to search for any sign of her.",
@@ -5610,6 +6002,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Humbert's Sword",
             ["zone"] = "Hillsbrad Foothills",
         },
+        [5481] = {
+            ["chain"] = {
+                ["next"] = 5482,
+            },
+            ["narrative"] = "Gordo has big hands, too big to pick herbs with care. Yet Junior Apothecary Holland at the Brill graveyard needs herbs for his work. Gather three gloom weeds growing near the road and bring them to the junior apothecary.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Gordo's Task",
+            ["zone"] = "Tirisfal Glades",
+        },
+        [5482] = {
+            ["chain"] = {
+                ["prev"] = 5481,
+            },
+            ["narrative"] = "Gloom weed? Junior Apothecary Holland has no use for it. Gordo keeps picking the wrong plant, and you have just helped him do it. What Holland truly needs is doom weed, which grows by the mass graves north of the graveyard. Bring him ten and watch out for the gnolls there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Doom Weed",
+            ["zone"] = "Tirisfal Glades",
+        },
         [549] = {
             ["narrative"] = "A poster in Tarren Mill declares the Syndicate an enemy of the Forsaken. High Executor Darthalia pays a reward to anyone who fights the Syndicate rogues and watchmen gathering in the ruins of Durnholde Keep.",
             ["review"] = "checked",
@@ -6052,6 +6464,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Of Love and Family",
             ["zone"] = "the Eastern Plaguelands",
         },
+        [5847] = {
+            ["narrative"] = "The gift voucher from Deathknell promises you a small welcome gift: a companion for your travels. Take the voucher to Claire Willower, and you may choose one.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Welcome!",
+            ["zone"] = "Deathknell",
+        },
         [585] = {
             ["chain"] = {
                 ["prev"] = 584,
@@ -6187,6 +6606,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Singing Crystals",
             ["zone"] = "Stranglethorn Vale",
+        },
+        [590] = {
+            ["chain"] = {
+                ["prev"] = 8,
+            },
+            ["narrative"] = "The letter is delivered, and you want your pay. But Calvin Montague will hear none of it: he owes you no money, he claims, and he knows nothing of any letter. If you want what you were promised, you will have to fight for it. Defeat Calvin in Deathknell.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "A Rogue's Deal",
+            ["zone"] = "Deathknell",
         },
         [5901] = {
             ["chain"] = {
@@ -6922,6 +7351,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Thazz'ril's Pick",
             ["zone"] = "Valley of Trials",
+        },
+        [6395] = {
+            ["chain"] = {
+                ["prev"] = 376,
+            },
+            ["narrative"] = "During the plague, Samuel Fipps became one of the Scourge and killed his wife Marla, who was spared undeath. Her dying wish was to be buried beside him. Novice Elreth asks you to end Samuel's wandering at a ruined camp along the road northeast of Deathknell. Lay his remains at Marla's grave in the first row of the graveyard, then return.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Marla's Last Wish",
+            ["zone"] = "Deathknell",
         },
         [640] = {
             ["chain"] = {
@@ -8263,6 +8702,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Burning Blade Medallion",
             ["zone"] = "Valley of Trials",
+        },
+        [8] = {
+            ["narrative"] = "Calvin Montague has a letter for Innkeeper Renee in Brill and promises you a reward if you deliver it. Her inn, he says, is a welcoming place where other victims of the Scourge are trying to build new lives, and a good place for you to rest as well.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Rogue's Deal",
+            ["zone"] = "Deathknell",
         },
         [804] = {
             ["chain"] = {
