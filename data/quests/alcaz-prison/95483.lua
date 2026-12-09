@@ -11,7 +11,7 @@ return {
             by = "DocCr0c",
         },
         enUS = {
-            narrative = "According to the perfumed note, the king of {zone:1519} is dead, and the Kor'kron mission has failed. Commander Folkar will stay behind with {npc:260383} until he is fit to travel himself, so someone else must carry the news to {npc:4949} in {zone:1637}. The Warchief needs to know how Varian Wrynn met his end in {zone:16620}, and how many Kor'kron paid to learn it.",
+            narrative = "According to the perfumed note, the king of Stormwind is dead, and the Kor'kron mission has failed. Commander Folkar will stay behind with {npc:260383} until he is fit to travel himself, so someone else must carry the news to {npc:4949} in {zone:1637}. The Warchief needs to know how Varian Wrynn met his end in {zone:16620}, and how many Kor'kron paid to learn it.",
             review = "checked",
             by = "DocCr0c",
         },

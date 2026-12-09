@@ -11,7 +11,7 @@ return {
             by = "DocCr0c",
         },
         enUS = {
-            narrative = "Commander Folkar's axe arm is broken, and most of his elite Kor'kron lie dead. The honor of the Kor'kron now rests with you, he says. They came to {zone:16620} with a single order from {zone:1637}: bring King Varian Wrynn of {zone:1519} back alive. Black dragons have made that far harder than anyone expected. While Folkar waits here, search the prison for the king.",
+            narrative = "Commander Folkar's axe arm is broken, and most of his elite Kor'kron lie dead. The honor of the Kor'kron now rests with you, he says. They came to {zone:16620} with a single order from {zone:1637}: bring King Varian Wrynn of Stormwind back alive. Black dragons have made that far harder than anyone expected. While Folkar waits here, search the prison for the king.",
             review = "checked",
             by = "DocCr0c",
         },
