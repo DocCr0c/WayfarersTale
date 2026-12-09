@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.5.0-beta.1 – 2026-12-09
+
+Fifth beta, now with stories for 2065 quests. **Still not tested in game:** lint, unit tests with WoW API
+stand-ins and the data checks pass, but nobody has played with this version yet. Expect errors and please report
+them as issues.
+
 - Stories for 256 quests that WoW: Forever added to zones that already had stories (Durotar, the Barrens, Mulgore,
   Tirisfal, Stranglethorn, Azshara, Desolace and more), German and English. Not tested in game.
 
