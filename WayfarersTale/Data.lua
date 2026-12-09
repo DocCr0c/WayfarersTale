@@ -101,9 +101,13 @@ function Data:GetEntity(id)
 end
 
 -- Zone names compared without case, a leading article and punctuation, so "The Barrens" (client) finds
--- "the Barrens" (name list) and "Un'Goro-Krater" finds "Un'Goro Krater".
+-- "the Barrens" (name list), "Die Todesminen" finds "Todesminen" and "Un'Goro-Krater" finds "Un'Goro Krater".
+local ARTICLES = { the = true, der = true, die = true, das = true }
 local function zoneKey(name)
-    return (name:lower():gsub("^the ", ""):gsub("[%s%p]", ""))
+    local key = name:lower()
+    local first, rest = key:match("^(%a+) (.+)$")
+    if first and ARTICLES[first] then key = rest end
+    return (key:gsub("[%s%p]", ""))
 end
 Data.ZoneKey = zoneKey
 

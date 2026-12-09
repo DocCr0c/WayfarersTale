@@ -76,6 +76,8 @@ describe("story data", function()
         local Data = world.ns.Data
         assert.same({ "Dry plains.", "enUS" }, { Data:GetZoneIntro("The Barrens") })
         assert.equals("A crater.", (Data:GetZoneIntro("Un'Goro-Krater")))
+        assert.equals("A crater.", (Data:GetZoneIntro("Der Un'Goro Krater")))
+        assert.is_nil(Data:GetZoneIntro("Theramore"))
         assert.is_nil(Data:GetZoneIntro("Durotar"))
         assert.is_nil(Data:GetZoneIntro(nil))
         assert.is_nil(Data:GetZoneIntro(""))
