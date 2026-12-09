@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Stories for 131 Horde class quests of mages (36), shamans (60) and hunters (35): trainer letters, totem
+  chains, pet quests, the Skyborne starts and the level-60 class quests, German and English. Not tested in game.
+
 ## 0.5.0-beta.1 – 2026-12-09
 
 Fifth beta, now with stories for 2065 quests. **Still not tested in game:** lint, unit tests with WoW API
