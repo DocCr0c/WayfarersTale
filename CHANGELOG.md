@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+## 0.7.0-beta.1 – 2026-12-09
+
+Seventh beta: every zone now has an introduction. **Still not tested in game:** lint, unit tests with WoW API
+stand-ins and the data checks pass, but nobody has played with this version yet. Expect errors and please report
+them as issues.
+
+- Zone introductions for all 96 zones of WoW: Forever (62 new), German and English: the neutral zones and new
+  Forever areas (Mount Hyjal, Riverglades, Zephras Isle, Shen'dralas, Moonglade, Alterac Mountains, Deadwind
+  Pass), the battlegrounds including the Darkspear Islands, every dungeon and raid from Ragefire Chasm to
+  Naxxramas and the new Forever dungeons, and the Alliance starting areas, zones and capitals. Not tested in game.
+- The English name of Stormwind is now "Stormwind City", as the English client shows it.
+
 ## 0.6.0-beta.1 – 2026-12-09
 
 Sixth beta, now with stories for 2196 quests, including the first class quests. **Still not tested in game:** lint,
