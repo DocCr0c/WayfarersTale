@@ -83,4 +83,5 @@ return {
     ["zone:16732"] = "Ausgrabungsstätte",
     ["zone:16842"] = "Feste Krol'dok",
     ["zone:16919"] = "Halle der Thanen",
+    ["zone:36"] = "Alteracgebirge",
 }
