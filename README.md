@@ -14,7 +14,7 @@ your guide or the quest you are working on.
 
 ## Status
 
-🧪 **Beta 0.6.0-beta.1, not tested in game yet.** Stories for 2196 Horde quests (and quests open to both factions)
+🧪 **Beta 0.7.0-beta.1, not tested in game yet.** Stories for 2196 Horde quests (and quests open to both factions)
 in German and English: the levelling route from the Valley of Trials to Silithus (level 1–60), the Undead and Tauren
 starting lands, the capitals, the dungeons and raids, and the new WoW: Forever areas (Mount Hyjal, Riverglades,
 Shen'dralas, Zephras Isle, the Darkspear Islands and the new dungeons). A reading window in parchment style shows them.
@@ -25,7 +25,8 @@ Everything passes the automatic checks, but nothing has been played with the add
   settings in the same window.
 - **Chains read as one story:** in a quest chain, the chapters you have finished stand above the current one,
   so the story grows chapter by chapter. Later chapters stay hidden.
-- **Zone introductions:** the first time you enter a zone of the Horde route, a parchment note tells you in a few
+- **Zone introductions:** the first time you enter a zone (every zone, capital, battleground, dungeon and raid of
+  WoW: Forever, Alliance zones included), a parchment note tells you in a few
   lines what the zone is about. Never during combat or a flight; `/wt zone` shows it again.
 - **Focus:** finds the quest you are on right now. Order: selection in the open quest log,
   RestedXP step, Questie, Polestar, quest tracker, last accepted.
