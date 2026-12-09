@@ -2,8 +2,16 @@
 
 ## Unreleased
 
+## 0.6.0-beta.1 – 2026-12-09
+
+Sixth beta, now with stories for 2196 quests, including the first class quests. **Still not tested in game:** lint,
+unit tests with WoW API stand-ins and the data checks pass, but nobody has played with this version yet. Expect
+errors and please report them as issues.
+
 - Stories for 131 Horde class quests of mages (36), shamans (60) and hunters (35): trainer letters, totem
   chains, pet quests, the Skyborne starts and the level-60 class quests, German and English. Not tested in game.
+- Zone introductions now also appear when the German client writes a zone name with a leading article ("Das
+  Brachland"). Not tested in game.
 
 ## 0.5.0-beta.1 – 2026-12-09
 
