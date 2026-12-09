@@ -63,6 +63,10 @@ return {
         { key = "orgrimmar", zone = 1637 }, -- Orgrimmar, links of chains told in other zones
         { key = "moonglade", zone = 493 }, -- Moonglade, links of the Nightmare and Silithus chains
         { key = "blackrock-mountain", zone = 25 }, -- Blackrock Mountain, links of dungeon chains
+        -- Class quests QuestieDB files under a class instead of a zone (sort keys); stories set the real zone
+        { key = "class-mage", zone = -161 }, -- Mage class quests
+        { key = "class-shaman", zone = -82 }, -- Shaman class quests
+        { key = "class-hunter", zone = -261 }, -- Hunter class quests
         -- New areas of WoW: Forever (QuestieDB adds their quests through its Forever corrections)
         { key = "mount-hyjal", zone = 616 }, -- Mount Hyjal, unsealed in Forever
         { key = "mount-hyjal", zone = 16848 }, -- Elderwild, a Mount Hyjal subarea (one quest)

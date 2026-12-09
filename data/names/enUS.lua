@@ -83,5 +83,6 @@ return {
     ["zone:16732"] = "the Excavation Site",
     ["zone:16842"] = "Krol'dok Stronghold",
     ["zone:16919"] = "the Hall of Thanes",
+    ["zone:36"] = "the Alterac Mountains",
     ["npc:8479"] = "Velarok Windblade",
 }
