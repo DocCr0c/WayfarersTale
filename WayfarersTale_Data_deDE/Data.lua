@@ -444,6 +444,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:1443"] = "Fel'zerul",
         ["npc:1449"] = "Hexendoktor Unbagwa",
         ["npc:14508"] = "Short John Mithril",
+        ["npc:14524"] = "Vartrus der Uralte",
+        ["npc:14525"] = "Stoma der Uralte",
+        ["npc:14526"] = "Hastat der Uralte",
         ["npc:14624"] = "Meisterschmied Burninate",
         ["npc:14625"] = "Aufseher Oilfist",
         ["npc:14626"] = "Zuchtmeister Scrange",
@@ -544,6 +547,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:1978"] = "Todespirscher Erland",
         ["npc:2050"] = "Raleigh Andrean",
         ["npc:2055"] = "Apothekermeister Faranell",
+        ["npc:205729"] = "Eberton Schattentotem",
         ["npc:2058"] = "Todespirscherin Faerleia",
         ["npc:2121"] = "Schattenpriester Allister",
         ["npc:2124"] = "Isabella",
@@ -629,6 +633,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2501"] = "Seewolf MacKinley",
         ["npc:2502"] = "Zitterhand Phillipe",
         ["npc:250686"] = "Tabitha Heartweaver",
+        ["npc:250874"] = "Vuldrenalpha",
         ["npc:250937"] = "Urseraplünderer",
         ["npc:251001"] = "Todeswache Kristof",
         ["npc:251361"] = "Rorian der Tagsucher",
@@ -637,6 +642,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:251366"] = "Aetheen von den Winden",
         ["npc:251368"] = "Elatrell Featherlight",
         ["npc:251374"] = "Windformer Boro",
+        ["npc:251376"] = "Tai'ree Farsight",
         ["npc:251379"] = "Dorii Brightwhisper",
         ["npc:251404"] = "Zirrusfliegenkönigin",
         ["npc:251487"] = "Ventaari Brightwish",
@@ -660,6 +666,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:252378"] = "Yorana Windyreed",
         ["npc:252382"] = "Sessaria Skystride",
         ["npc:252383"] = "Valennia Stormfist",
+        ["npc:252389"] = "Quel'ana Quickgale",
         ["npc:252448"] = "Alvarion Windfield",
         ["npc:252457"] = "Mazzogore",
         ["npc:252475"] = "Elaadrin Evengale",
@@ -686,11 +693,13 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:253851"] = "Hagiak",
         ["npc:254040"] = "Rokren",
         ["npc:254082"] = "Aarnor Galestrike",
+        ["npc:254084"] = "Elayaa Easewind",
         ["npc:254089"] = "Coriella Calmbreeze",
         ["npc:254131"] = "Himmelsfürst Omnuron",
         ["npc:254151"] = "Vayn Moongaze",
         ["npc:254344"] = "Endaria Mistgaze",
         ["npc:254357"] = "Khan Jehn",
+        ["npc:254411"] = "Quel'dora Quickgale",
         ["npc:2545"] = "Schönling Duncan",
         ["npc:254578"] = "Mithera",
         ["npc:2546"] = "Flottenmeister Firallon",
@@ -899,11 +908,14 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3009"] = "Bena Winterhoof",
         ["npc:3024"] = "Tah Winterhoof",
         ["npc:3032"] = "Beram Skychaser",
+        ["npc:3038"] = "Kary Thunderhorn",
+        ["npc:3039"] = "Holt Thunderhorn",
         ["npc:3050"] = "Veren Tallstrider",
         ["npc:3052"] = "Skorn Whitecloud",
         ["npc:3054"] = "Zarlman Two-Moons",
         ["npc:3055"] = "Maur Raincaller",
         ["npc:3057"] = "Cairne Bloodhoof",
+        ["npc:3061"] = "Lanka Farshot",
         ["npc:3062"] = "Meela Dawnstrider",
         ["npc:3063"] = "Krang Stonehoof",
         ["npc:3065"] = "Yaw Sharpmane",
@@ -915,8 +927,10 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3144"] = "Etrigg",
         ["npc:3145"] = "Zureetha Fargaze",
         ["npc:3147"] = "Furl Scornbrow",
+        ["npc:3154"] = "Jen'shan",
         ["npc:3157"] = "Shikrik",
         ["npc:3159"] = "Kzan Thornslash",
+        ["npc:3171"] = "Thotar",
         ["npc:3173"] = "Swart",
         ["npc:3188"] = "Meister Gadrin",
         ["npc:3189"] = "Kor'ghan",
@@ -944,6 +958,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3341"] = "Gann Stonespire",
         ["npc:3347"] = "Yelmak",
         ["npc:3348"] = "Kor'geld",
+        ["npc:3352"] = "Ormak Grimshot",
         ["npc:3362"] = "Ogunaro Wolfrunner",
         ["npc:3368"] = "Borstan",
         ["npc:3387"] = "Jorn Skyseer",
@@ -951,6 +966,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3389"] = "Regthar Deathgate",
         ["npc:3390"] = "Apotheker Helbrim",
         ["npc:3391"] = "Gazlowe",
+        ["npc:3407"] = "Sian'dur",
         ["npc:3412"] = "Nogg",
         ["npc:3413"] = "Sovik",
         ["npc:3418"] = "Kirge Sternhorn",
@@ -5110,6 +5126,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Rache an den Nordschwingen",
             ["zone"] = "Feralas",
         },
+        [3082] = {
+            ["chain"] = {
+                ["prev"] = 788,
+            },
+            ["narrative"] = "Kaum hast du im Tal der Prüfungen deine ersten Pflichten erledigt, da reicht dir Gornek eine geätzte Schrifttafel. Sie stammt von Jen'shan, und ihre Botschaft ist klar: Deine Ausbildung als Jäger soll beginnen. Für einen jungen Troll ist das mehr als ein Brief. Es ist der erste Schritt auf einem Weg, der Geduld, ein scharfes Auge und ein ruhiges Herz verlangt. Mach dich auf und such Jen'shan im Tal auf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine geätzte Schrifttafel ruft dich zu deiner ersten Lektion als Jäger im Tal der Prüfungen.",
+            ["title"] = "Geätzte Schrifttafel",
+            ["zone"] = "Durotar",
+        },
         [3084] = {
             ["chain"] = {
                 ["prev"] = 788,
@@ -5132,6 +5159,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Glyphen-Schrifttafel",
             ["zone"] = "Tal der Prüfungen",
         },
+        [3087] = {
+            ["chain"] = {
+                ["prev"] = 788,
+            },
+            ["narrative"] = "Während du im Tal der Prüfungen deine ersten Aufgaben erfüllst, erreicht dich ein geätztes Pergament. Jen'shan lädt dich darin zur Ausbildung als Jäger ein. Für einen jungen Orc ist das eine Ehre: Wer jagt, ernährt den Clan, liest Fährten und lernt, im richtigen Augenblick zuzuschlagen. Lies die Zeilen sorgfältig und such dann Jen'shan im Tal auf. Dort beginnt dein Weg mit Bogen und Büchse.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein geätztes Pergament lädt dich zu deiner Ausbildung als Jäger ein.",
+            ["title"] = "Geätztes Pergament",
+            ["zone"] = "Durotar",
+        },
         [3089] = {
             ["chain"] = {
                 ["prev"] = 788,
@@ -5142,6 +5180,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Pergament voller Runen ruft dich zu deiner Lehrerin.",
             ["title"] = "Mit Runen beschriftetes Pergament",
             ["zone"] = "Tal der Prüfungen",
+        },
+        [3092] = {
+            ["chain"] = {
+                ["prev"] = 747,
+            },
+            ["narrative"] = "Ein Bote hat dich in Camp Narache gesucht und überbringt dir eine geätzte Notiz von Lanka Farshot. Die Worte rufen dich zur Ausbildung als Jäger. Bei den Tauren ist die Jagd kein bloßes Töten, sondern ein Band mit dem Land und seinen Tieren, wie die Erdenmutter es lehrt. Lies die Notiz und such Lanka Farshot in Red Cloud Mesa auf. Deine ersten Lektionen warten schon.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine geätzte Notiz ruft dich auf Red Cloud Mesa zur Ausbildung als Jäger.",
+            ["title"] = "Geätzte Notiz",
+            ["zone"] = "Mulgore",
         },
         [3093] = {
             ["chain"] = {
@@ -11222,6 +11271,83 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Zitterhand Angst einjagen",
             ["zone"] = "Schlingendorntal",
         },
+        [6061] = {
+            ["chain"] = {
+                ["next"] = 6087,
+            },
+            ["narrative"] = "Für die Tauren bringt das Zähmen eines Tieres dich der Natur näher, so wie die Erdenmutter es will. Yaw Sharpmane gibt dir eine Zähmrute und schickt dich hinaus in die Ebenen von Mulgore. Dein erster Gefährte auf Zeit soll ein ausgewachsener Ebenenschreiter sein. Zähme ihn, kämpfe mit ihm und lerne, auf ihn zu achten. Dann bring die Rute zurück nach Bloodhoof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein ausgewachsener Ebenenschreiter soll dein erster Gefährte auf Zeit werden.",
+            ["title"] = "Die Zähmung der Bestie",
+            ["zone"] = "Mulgore",
+        },
+        [6062] = {
+            ["chain"] = {
+                ["next"] = 6083,
+            },
+            ["narrative"] = "Thotar drückt dir eine Zähmrute in die Hand. Bevor du dir einen eigenen Begleiter wählst, sollst du lernen, wie es ist, Seite an Seite mit einem Tier zu kämpfen. Die erste Prüfung: ein scheckiger Terroreber in der Nähe von Klingenhügel. Zähme ihn, kämpfe eine Weile mit ihm gegen die Gefahren in Durotar und spüre, wie seine Kraft zu deiner wird. Dann bring die Rute zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Mit einer Zähmrute sollst du einen wilden Eber in Durotar für dich gewinnen.",
+            ["title"] = "Die Zähmung der Bestie",
+            ["zone"] = "Durotar",
+        },
+        [6065] = {
+            ["chain"] = {
+                ["next"] = 6061,
+            },
+            ["narrative"] = "Kary Thunderhorn sieht, wie sicher du inzwischen mit dem Bogen umgehst und Fährten liest, und hält dich für bereit, ein Tier als Gefährten zu zähmen und abzurichten. Doch diesen Weg kann dir Yaw Sharpmane in Bloodhoof weisen. Ein eigener Begleiter ist für einen Jäger mehr als Hilfe im Kampf: Er wird zum zweiten Paar Augen und zu einem treuen Freund in der Wildnis. Mach dich auf den Weg nach Bloodhoof in Mulgore.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Deine Fortschritte zeigen: Du bist bereit, dein erstes Tier zu zähmen.",
+            ["title"] = "Der Weg des Jägers",
+            ["zone"] = "Thunder Bluff",
+        },
+        [6066] = {
+            ["chain"] = {
+                ["next"] = 6061,
+            },
+            ["narrative"] = "Lanka Farshot sieht, wie sicher du inzwischen mit dem Bogen umgehst und Fährten liest, und hält dich für bereit, ein Tier als Gefährten zu zähmen und abzurichten. Doch diesen Weg kann dir Yaw Sharpmane in Bloodhoof weisen. Ein eigener Begleiter ist für einen Jäger mehr als Hilfe im Kampf: Er wird zum zweiten Paar Augen und zu einem treuen Freund in der Wildnis. Mach dich auf den Weg nach Bloodhoof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Deine Fortschritte zeigen: Du bist bereit, dein erstes Tier zu zähmen.",
+            ["title"] = "Der Weg des Jägers",
+            ["zone"] = "Mulgore",
+        },
+        [6067] = {
+            ["chain"] = {
+                ["next"] = 6061,
+            },
+            ["narrative"] = "Thotar sieht, wie sicher du inzwischen mit dem Bogen umgehst und Fährten liest, und hält dich für bereit, ein Tier als Gefährten zu zähmen und abzurichten. Doch diesen Weg kann dir Yaw Sharpmane in Bloodhoof, weit im Westen in Mulgore, weisen. Ein eigener Begleiter ist für einen Jäger mehr als Hilfe im Kampf: Er wird zum zweiten Paar Augen und zu einem treuen Freund in der Wildnis. Mach dich auf den Weg nach Mulgore, in die Heimat deines Volkes.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Deine Fortschritte zeigen: Du bist bereit, dein erstes Tier zu zähmen.",
+            ["title"] = "Der Weg des Jägers",
+            ["zone"] = "Durotar",
+        },
+        [6068] = {
+            ["chain"] = {
+                ["next"] = 6062,
+            },
+            ["narrative"] = "Jen'shan sieht, wie sicher du inzwischen mit dem Bogen umgehst und Fährten liest, und hält dich für bereit, ein Tier als Gefährten zu zähmen und abzurichten. Doch diesen Weg kann dir Thotar in Klingenhügel weisen. Ein eigener Begleiter ist für einen Jäger mehr als Hilfe im Kampf: Er wird zum zweiten Paar Augen und zu einem treuen Freund in der Wildnis. Mach dich auf den Weg nach Klingenhügel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Deine Fortschritte zeigen: Du bist bereit, dein erstes Tier zu zähmen.",
+            ["title"] = "Der Weg des Jägers",
+            ["zone"] = "Durotar",
+        },
+        [6069] = {
+            ["chain"] = {
+                ["next"] = 6062,
+            },
+            ["narrative"] = "Sian'dur sieht, wie sicher du inzwischen mit dem Bogen umgehst und Fährten liest, und hält dich für bereit, ein Tier als Gefährten zu zähmen und abzurichten. Doch diesen Weg kann dir Thotar in Klingenhügel weisen. Ein eigener Begleiter ist für einen Jäger mehr als Hilfe im Kampf: Er wird zum zweiten Paar Augen und zu einem treuen Freund in der Wildnis. Mach dich auf den Weg nach Klingenhügel in Durotar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Deine Fortschritte zeigen: Du bist bereit, dein erstes Tier zu zähmen.",
+            ["title"] = "Der Weg des Jägers",
+            ["zone"] = "Orgrimmar",
+        },
         [607] = {
             ["chain"] = {
                 ["next"] = 609,
@@ -11234,6 +11360,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Rückkehr zu MacKinley",
             ["zone"] = "Schlingendorntal",
         },
+        [6070] = {
+            ["chain"] = {
+                ["next"] = 6062,
+            },
+            ["narrative"] = "Sian'dur sieht, wie sicher du inzwischen mit dem Bogen umgehst und Fährten liest, und hält dich für bereit, ein Tier als Gefährten zu zähmen und abzurichten. Doch diesen Weg kann dir Thotar in Klingenhügel weisen. Ein eigener Begleiter ist für einen Jäger mehr als Hilfe im Kampf: Er wird zum zweiten Paar Augen und zu einem treuen Freund in der Wildnis. Mach dich auf den Weg nach Klingenhügel in Durotar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Deine Fortschritte zeigen: Du bist bereit, dein erstes Tier zu zähmen.",
+            ["title"] = "Der Weg des Jägers",
+            ["zone"] = "Orgrimmar",
+        },
         [608] = {
             ["chain"] = {
                 ["prev"] = 604,
@@ -11244,6 +11381,76 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Schlag gegen die Anführer der Piraten.",
             ["title"] = "Die Blutsegelbukaniere",
             ["zone"] = "Schlingendorntal",
+        },
+        [6081] = {
+            ["chain"] = {
+                ["prev"] = 6082,
+            },
+            ["narrative"] = "Du hast drei Tiere gezähmt und weißt nun, wie es ist, mit einem Gefährten zu jagen. Doch zähmen allein reicht nicht. Ein Tier will auch gepflegt, gefüttert und ausgebildet werden, damit es mit dir wächst. Diese Kunst lehrt Ormak Grimshot in Orgrimmar. Thotar schickt dich deshalb in die Hauptstadt der Horde, wo dein eigener Begleiter seine ersten richtigen Lektionen erhalten kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Nach dem Zähmen musst du lernen, wie man ein Tier ausbildet – in Orgrimmar.",
+            ["title"] = "Die Ausbildung des Tiers",
+            ["zone"] = "Durotar",
+        },
+        [6082] = {
+            ["chain"] = {
+                ["next"] = 6081,
+                ["prev"] = 6083,
+            },
+            ["narrative"] = "Eine letzte Zähmprobe hat Thotar für dich: einen gepanzerten Skorpid aus dem roten Ödland von Durotar. Diese Tiere sind flink, selbstbewusst und wehrhaft, und wer sie für sich gewinnt, hat viel über Vertrauen zwischen Jäger und Tier gelernt. Zähme einen Skorpid mit der Rute, kämpfe eine Weile mit ihm und kehre dann nach Klingenhügel zurück. Danach bist du bereit für den nächsten Schritt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die letzte Zähmprobe führt dich zu den gepanzerten Skorpiden Durotars.",
+            ["title"] = "Die Zähmung der Bestie",
+            ["zone"] = "Durotar",
+        },
+        [6083] = {
+            ["chain"] = {
+                ["next"] = 6082,
+                ["prev"] = 6062,
+            },
+            ["narrative"] = "Der Eber hat dir gezeigt, was Entschlossenheit bedeutet. Nun gibt dir Thotar eine neue Zähmrute und schickt dich an die Küste von Durotar. Dort leben die Brandungskriecher – zäh, gepanzert und hartnäckig. Zähme einen von ihnen und lass ihn an deiner Seite kämpfen. Ein guter Jäger lernt, wie verschieden Tiere sind, und wie jedes von ihnen deine eigenen Fähigkeiten ergänzen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Am Strand von Durotar wartet ein Brandungskriecher auf seinen neuen Meister auf Zeit.",
+            ["title"] = "Die Zähmung der Bestie",
+            ["zone"] = "Durotar",
+        },
+        [6087] = {
+            ["chain"] = {
+                ["next"] = 6088,
+                ["prev"] = 6061,
+            },
+            ["narrative"] = "Der Ebenenschreiter hat dir die ersten Grundlagen gezeigt. Jetzt reicht dir Yaw Sharpmane eine neue Zähmrute: Diesmal sollst du einen Präriepirscher für dich gewinnen. Die Wölfe in Mulgore sind schnell und mutig und jagen gemeinsam. Wenn du einen von ihnen zähmst und mit ihm kämpfst, lernst du, wie Jäger und Tier im Einklang handeln. Kehre danach zu Yaw nach Bloodhoof zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Präriewolf soll dich lehren, wie Jäger und Tier gemeinsam jagen.",
+            ["title"] = "Die Zähmung der Bestie",
+            ["zone"] = "Mulgore",
+        },
+        [6088] = {
+            ["chain"] = {
+                ["next"] = 6089,
+                ["prev"] = 6087,
+            },
+            ["narrative"] = "Die letzte Zähmprobe führt dich vom Boden in die Luft. Yaw Sharpmane gibt dir eine dritte Zähmrute und schickt dich zu den Sturzfliegern in Mulgore. Ein Vogel kämpft anders als Wolf oder Ebenenschreiter, und genau das sollst du erfahren. Zähme einen Sturzflieger, lerne seine Angriffe kennen und bring die Rute dann nach Bloodhoof zurück. Danach bist du bereit für den nächsten Schritt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die letzte Zähmprobe führt dich zu den Sturzfliegern über den Ebenen Mulgores.",
+            ["title"] = "Die Zähmung der Bestie",
+            ["zone"] = "Mulgore",
+        },
+        [6089] = {
+            ["chain"] = {
+                ["prev"] = 6088,
+            },
+            ["narrative"] = "Du hast drei Tiere gezähmt und weißt nun, wie es ist, mit einem Gefährten zu jagen. Doch ein Tier zu zähmen ist nur der Anfang: Es will auch gepflegt und ausgebildet werden, damit es mit dir wächst. Diese Kunst lehrt Holt Thunderhorn auf der Anhöhe der Jäger in Thunder Bluff. Yaw Sharpmane schickt dich dorthin, damit du lernst, deinen eigenen Begleiter richtig auszubilden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Nach dem Zähmen musst du lernen, wie man ein Tier ausbildet – in Thunder Bluff.",
+            ["title"] = "Die Ausbildung des Tiers",
+            ["zone"] = "Mulgore",
         },
         [609] = {
             ["chain"] = {
@@ -13403,6 +13610,40 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Sturzfliegerjagd",
             ["zone"] = "Mulgore",
         },
+        [76156] = {
+            ["chain"] = {
+                ["next"] = 76160,
+            },
+            ["narrative"] = "Eberton Schattentotem glaubt, in dir ein verborgenes Talent für die leisen Künste zu spüren. Um es zu prüfen, bekommst du eine Verkleidung der Venture Co. Damit sollst du dich in deren Mine südöstlich von Thunder Bluff schleichen und aus den Loren fünf Zephyriumbergbauladungen stehlen. Für einen jungen Tauren ist das eine ungewohnte Aufgabe: täuschen, ablenken und unbemerkt bleiben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Mit einer Maske sollst du dich in eine Mine der Venture Company schleichen.",
+            ["title"] = "Schleicht mit der Erdenmutter",
+            ["zone"] = "Thunder Bluff",
+        },
+        [76160] = {
+            ["chain"] = {
+                ["next"] = 76240,
+                ["prev"] = 76156,
+            },
+            ["narrative"] = "Eberton Schattentotem fragt sich, ob dein Talent vielleicht eher bei Giften liegt als bei Verkleidungen. Im Norden von Thunder Bluff nisten Harpyien in Bäumen mit giftigem Harz. Sammle acht der herabgefallenen Windzornzapfen und zerstampfe sie mit Mörser und Stößel. Daraus entsteht eine Salbe für eine Klinge. Es ist eine weitere Probe, die zeigen soll, was in dir steckt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Giftiges Harz aus dem Norden soll zeigen, ob in dir ein Giftmischer steckt.",
+            ["title"] = "Schleicht mit der Erdenmutter",
+            ["zone"] = "Thunder Bluff",
+        },
+        [76240] = {
+            ["chain"] = {
+                ["prev"] = 76160,
+            },
+            ["narrative"] = "Eberton Schattentotem ist weiterhin überzeugt, dass ein verborgenes Talent in dir schlummert, und versucht es diesmal auf weniger direktem Weg. Besorg dir einen rohen glänzenden Kleinfisch, ob gekauft oder selbst gefangen, und filetiere ihn mit dem Messersatz direkt vor Eberton Schattentotem. Denk nicht zu viel nach. Handle einfach natürlich, und vielleicht zeigt sich dann, was in dir steckt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Fisch und ein Satz Messer sollen dein verborgenes Talent ans Licht bringen.",
+            ["title"] = "Schleicht mit der Erdenmutter",
+            ["zone"] = "Thunder Bluff",
+        },
         [763] = {
             ["chain"] = {
                 ["next"] = 767,
@@ -13414,6 +13655,55 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Totem, das für dich spricht.",
             ["title"] = "Riten der Erdenmutter",
             ["zone"] = "Red Cloud Mesa",
+        },
+        [7632] = {
+            ["narrative"] = "Aus der Glut des Geschmolzenen Kerns hast du ein uraltes versteinertes Blatt mitgebracht. Seine Oberfläche ist tief geädert und leuchtet, als ruhe noch immer eine alte, mächtige Kraft darin. Ein solches Blatt gehört nicht in die Tiefen des Blackrock. Irgendwo muss es einen Besitzer geben, der es wiedererkennt. Die Welt ist groß, doch die Suche lohnt sich.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein leuchtendes, versteinertes Blatt sucht seinen ursprünglichen Besitzer.",
+            ["title"] = "Das uralte Blatt",
+            ["zone"] = "Teufelswald",
+        },
+        [7633] = {
+            ["narrative"] = "Vartrus der Uralte hat das Blatt wiedererkannt und hört dich an. Die Uralten verloren im Kampf gegen die Brennende Legion ihre körperliche Gestalt, doch ihre Geister wachen noch immer über den Wald. Wer ihnen dient, dem öffnen sie ihre Geheimnisse. Vartrus der Uralte erklärt dir, welche Aufgaben die Uralten für dich bereithalten und wie du sie später wieder rufen kannst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Geister der Uralten im Teufelswald bieten dir ihre Hilfe an – gegen einen Dienst.",
+            ["title"] = "Eine Einführung",
+            ["zone"] = "Teufelswald",
+        },
+        [7634] = {
+            ["chain"] = {
+                ["prev"] = 7632,
+            },
+            ["narrative"] = "Hastat der Uralte kann aus einem seiner Blätter einen außergewöhnlichen Köcher fertigen, wie ihn nur ein Jäger zu schätzen weiß. Doch dafür braucht er ein passendes Band: die Sehne eines ausgewachsenen blauen Drachen. Solche Drachen sind mächtige Gegner, und die Sehne bekommst du nicht ohne harten Kampf. Findest du sie, bring sie zurück in den Teufelswald, damit der Uralte sein Werk vollenden kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Für einen uralten Köcher braucht Hastat die Sehne eines blauen Drachen.",
+            ["title"] = "Uraltes in Sehnen eingewickeltes Laminablatt",
+            ["zone"] = "Teufelswald",
+        },
+        [7635] = {
+            ["chain"] = {
+                ["prev"] = 7632,
+            },
+            ["narrative"] = "Ein Bogen der Uralten braucht eine Sehne, die Stoma der Uralte verzaubern kann. Gewöhnliches Material genügt nicht. Es muss die Sehne eines ausgewachsenen schwarzen Drachen sein, stark genug für eine Waffe, wie sie nur wenige Jäger je tragen. Zusammen mit dem Holzstab, den Vartrus dir in Aussicht stellt, soll daraus etwas Großes entstehen. Findest du die Sehne, bring sie in den Teufelswald.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Für den Bogen der Uralten braucht Stoma die Sehne eines schwarzen Drachen.",
+            ["title"] = "Die passende Sehne",
+            ["zone"] = "Teufelswald",
+        },
+        [7636] = {
+            ["chain"] = {
+                ["prev"] = 7632,
+            },
+            ["narrative"] = "Noch immer verderben Diener der Legion die Natur. Vartrus der Uralte gibt dir versteinerte Rinde mit Hinweisen auf vier dämonische Verderber: Simone die Verführerin, Klinfran der Wahnsinnige, Solenor der Schlächter und Artorius der Verhängnisvolle. Du musst sie allein jagen. Kämen andere mit dir, würden die Dämonen fliehen, statt sich dir zu stellen. Für einen Jäger ist es die härteste Pirsch: allein, geduldig und ohne Fehler.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Vier dämonische Verderber warten darauf, von dir allein gestellt zu werden.",
+            ["title"] = "Holzstab der Uralten",
+            ["zone"] = "Teufelswald",
         },
         [764] = {
             ["chain"] = {
@@ -14396,6 +14686,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Zerbrecht ein paar Eier",
             ["zone"] = "Durotar",
         },
+        [8151] = {
+            ["chain"] = {
+                ["next"] = 8153,
+            },
+            ["narrative"] = "Über die Jägerlehrer der Horde erreicht dich eine Nachricht. Ogtinc hat seinen Stamm verlassen, um dem Zirkel des Cenarius zu helfen, und sucht erfahrene Jäger, mit denen er seine Lehren teilen kann. In Azshara wartet eine Unterweisung, die dein Verständnis der Jagd vertiefen und dich Gleichgewicht lehren soll. Für einen Jäger deiner Erfahrung ist das eine seltene Gelegenheit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "In Azshara wartet ein ungewöhnlicher Lehrer auf erfahrene Jäger.",
+            ["title"] = "Der Talisman des Jägers",
+            ["zone"] = "Orgrimmar",
+        },
         [8152] = {
             ["chain"] = {
                 ["next"] = 97986,
@@ -14407,6 +14708,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Durchnässte Spuren, die nach Antworten verlangen.",
             ["title"] = "Eilige Flucht",
             ["zone"] = "Östliche Pestländer",
+        },
+        [8153] = {
+            ["chain"] = {
+                ["next"] = 8231,
+                ["prev"] = 8151,
+            },
+            ["narrative"] = "Für Ogtinc ist ein unversehrtes Geweih das Zeichen eines besonders selbstbewussten Tiergeistes. Die Mooshufrenner in Azshara verteidigen sich heftig, und dabei brechen die Spitzen ihrer Geweihe oft ab. Bring ein perfektes Rennergeweih, und die Lektion über Selbstvertrauen kann beginnen. Für dich als Jäger heißt das: sauber jagen, mit Bedacht treffen und die Beute ehren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Nur ein unversehrtes Geweih taugt für Ogtincs Lektion über Selbstvertrauen.",
+            ["title"] = "Gehörnte Renner",
+            ["zone"] = "Azshara",
         },
         [816] = {
             ["narrative"] = "Kron, der Sohn von Misha Tor'kren, wollte Krokilisken jagen und ist nicht zurückgekehrt. Seine Mutter fürchtet, dass sein Stolz ihn zu weit getrieben hat. Sie bittet dich, nach ihm zu suchen oder ihr wenigstens Gewissheit über sein Schicksal zu bringen.",
@@ -14571,6 +14884,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Was du weißt, wird in Klingenhügel gebraucht.",
             ["title"] = "Bericht an Orgnil",
             ["zone"] = "Durotar",
+        },
+        [8231] = {
+            ["chain"] = {
+                ["next"] = 8232,
+                ["prev"] = 8153,
+            },
+            ["narrative"] = "Die nächste Lektion von Ogtinc handelt von der Stärke eines Jägers. Als Sinnbild dienen die zähen, schimmernden Schuppen der Wellenhauer, die an der Küste von Azshara zwischen Wasser und Land leben. Spüre die Tiere auf und bring sechs ihrer Schuppen zu den Klippen nordöstlich der Ruinen von Eldarath. Wer solche Beute erjagt, beweist Ausdauer und ein sicheres Auge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Schuppen der Wellenhauer an Azsharas Küste sind Ogtincs Sinnbild für Stärke.",
+            ["title"] = "Wellenjagd",
+            ["zone"] = "Azshara",
+        },
+        [8232] = {
+            ["chain"] = {
+                ["prev"] = 8231,
+            },
+            ["narrative"] = "Diesmal geht es um die Stärke, die im gemeinsamen Jagen liegt. Morphaz, ein grüner Drache im Tempel von Atal'Hakkar, ist zu gefährlich, um ihm allein gegenüberzutreten. Ogtinc will seinen Zahn sehen, als Zeichen dafür, dass du gelernt hast, mit Gefährten zu jagen. Sammle Verbündete, dringe in den versunkenen Tempel vor und bring den Zahn zurück nach Azshara.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die nächste Lektion verlangt Gefährten: Morphaz ist keine Beute für einen allein.",
+            ["title"] = "Der grüne Drache",
+            ["zone"] = "Azshara",
         },
         [824] = {
             ["chain"] = {
@@ -17944,6 +18280,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ein Schüler des Arkanen",
             ["zone"] = "Insel Zephras",
         },
+        [92482] = {
+            ["chain"] = {
+                ["prev"] = 92461,
+            },
+            ["narrative"] = "Während du dich um die Vuldren gekümmert hast, hat Tai'ree Farsight eine gekritzelte Notiz für dich hinterlassen, und Rorian der Tagsucher gibt sie an dich weiter. Die Jägerausbilderin des Dorfes möchte dich treffen und wartet nahe der Dorfmitte auf dich. Auf der Insel Zephras lebt man mit Wind und Wild im Gleichgewicht, und ein Jäger lernt hier, beides zu lesen. Lies die Notiz und such Tai'ree Farsight im Thendalhain auf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine gekritzelte Notiz ruft dich zu deiner Ausbildung als Jäger im Thendalhain.",
+            ["title"] = "Der Weg des Jägers",
+            ["zone"] = "Insel Zephras",
+        },
         [92484] = {
             ["chain"] = {
                 ["prev"] = 92461,
@@ -19742,6 +20089,37 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Goblinhändlerin",
             ["zone"] = "Flusslanden",
         },
+        [94007] = {
+            ["narrative"] = "Die Wildnis des Hochlands ist dir inzwischen vertraut geworden. Elayaa Easewind hält dich daher für bereit, einen eigenen tierischen Gefährten zu suchen. Im Hafen von Valanaar im Südosten wartet Quel'ana Quickgale, der sich auf die Kunst des Zähmens versteht. Er kann dir zeigen, wie das Band mit einem wilden Tier beginnt. Für jeden jungen Jäger ist das ein besonderer Schritt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "In Valanaar wartet ein Meister des Zähmens auf dich.",
+            ["title"] = "Die Bestie zähmen",
+            ["zone"] = "Insel Zephras",
+        },
+        [94013] = {
+            ["chain"] = {
+                ["next"] = 94050,
+                ["prev"] = 94979,
+            },
+            ["narrative"] = "Zwei Zähmungen sind dir gelungen, eine letzte Probe bleibt. Quel'ana Quickgale schickt dich erneut ins Böenbeerentiefland, diesmal zu einem Vuldrenalpha. Ein Leittier ist stärker und stolzer als die anderen seines Rudels, und es zu zähmen verlangt Mut und Geschick. Gelingt es dir, bist du bereit für die tieferen Lektionen auf dem Weg des Jägers.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die letzte Zähmprobe führt dich zu einem stolzen Leittier der Vuldren.",
+            ["title"] = "Die Bestie zähmen",
+            ["zone"] = "Insel Zephras",
+        },
+        [94050] = {
+            ["chain"] = {
+                ["prev"] = 94013,
+            },
+            ["narrative"] = "Ein Tier zu zähmen ist nur der Anfang. Ein echter Gefährte will gepflegt, gefüttert und ausgebildet werden, damit er mit dir wächst. Diese Kunst lehrt Quel'dora Quickgale in Valanaar, und Quel'ana Quickgale schickt dich dorthin. Dort lernst du, deinen neuen Begleiter abzurichten und das Band zwischen euch weiter zu stärken.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "In Valanaar lernst du, deinen neuen Gefährten richtig abzurichten.",
+            ["title"] = "Die Bestie abrichten",
+            ["zone"] = "Insel Zephras",
+        },
         [9416] = {
             ["chain"] = {
                 ["next"] = 9422,
@@ -20306,6 +20684,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Da'grosh will die Ohren der Kultisten als Zeichen seiner Rache.",
             ["title"] = "Ein Symbol der Rache",
             ["zone"] = "Feste Krol'dok",
+        },
+        [94978] = {
+            ["chain"] = {
+                ["next"] = 94979,
+            },
+            ["narrative"] = "Deine erste Zähmprobe dreht sich um das Band zwischen Tier und Jäger. Quel'ana Quickgale gibt dir eine Zähmerrute und schickt dich zu den Gewässern der Insel. Dort leben die Windweisenkriecher. Zähme einen von ihnen, kämpfe eine Weile an seiner Seite und zeig, dass du sein Vertrauen verdienst. Dann bring die Rute zurück nach Valanaar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Windweisenkriecher an den Gewässern der Insel soll dein erster Gefährte auf Zeit werden.",
+            ["title"] = "Die Bestie zähmen",
+            ["zone"] = "Insel Zephras",
+        },
+        [94979] = {
+            ["chain"] = {
+                ["next"] = 94013,
+                ["prev"] = 94978,
+            },
+            ["narrative"] = "Der Kriecher hat dir vertraut, nun sollst du dich auf offenem Gelände beweisen. Quel'ana Quickgale reicht dir eine neue Zähmerrute und schickt dich ins Böenbeerentiefland. Dort streifen störrische Windschreiter umher, die sich nicht leicht beeindrucken lassen. Gewinne das Vertrauen eines dieser Tiere, kämpfe mit ihm und kehre dann nach Valanaar zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Im Böenbeerentiefland wartet ein störrischer Windschreiter auf dich.",
+            ["title"] = "Die Bestie zähmen",
+            ["zone"] = "Insel Zephras",
         },
         [95026] = {
             ["narrative"] = "Seit fünf Jahren leben die Überlebenden von Holderwild abgeschnitten auf dem Hyjal, doch sicher sind sie nicht mehr. Aus dem Osten fallen Untote über sie her: Vergessener Soldat und Fleischschinderräuber. Zet'gan fordert dich heraus, sie niederzustrecken und zu zeigen, was für ein Jäger du bist. Vermissen wird sie niemand, und jeder, der fällt, macht das Dorf ein Stück sicherer.",
