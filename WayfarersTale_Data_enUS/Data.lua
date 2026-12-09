@@ -129,13 +129,17 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:18336"] = "Gauntlet of Gordok Might",
         ["item:18412"] = "Core Fragment",
         ["item:18562"] = "Elementium Ore",
+        ["item:18704"] = "Mature Blue Dragon Sinew",
+        ["item:18705"] = "Mature Black Dragon Sinew",
         ["item:18706"] = "Arena Master",
         ["item:19023"] = "Katoom's Best Lure",
         ["item:19034"] = "Lard's Lunch",
+        ["item:20019"] = "Tooth of Morphaz",
         ["item:20028"] = "Glittering Dust",
         ["item:20029"] = "Enchanted Coral",
         ["item:2007"] = "The Third Troll Legend",
         ["item:20085"] = "Arcane Shard",
+        ["item:20087"] = "Wavethrasher Scales",
         ["item:20384"] = "Silithid Carapace Fragment",
         ["item:20407"] = "Twilight Cultist Robe",
         ["item:20452"] = "Smoked Desert Dumplings",
@@ -143,6 +147,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:20515"] = "Abyssal Scepter",
         ["item:20610"] = "Bloodshot Spider Eye",
         ["item:20611"] = "Thick Black Claw",
+        ["item:206157"] = "Seaforium Mining Charge",
         ["item:20803"] = "Twilight Battle Orders",
         ["item:20951"] = "Narain's Scrying Goggles",
         ["item:21027"] = "Lakmaeran's Carcass",
@@ -598,6 +603,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:1443"] = "Fel'zerul",
         ["npc:1449"] = "Witch Doctor Unbagwa",
         ["npc:14508"] = "Short John Mithril",
+        ["npc:14524"] = "Vartrus the Ancient",
+        ["npc:14525"] = "Stoma the Ancient",
+        ["npc:14526"] = "Hastat the Ancient",
         ["npc:14624"] = "Master Smith Burninate",
         ["npc:14625"] = "Overseer Oilfist",
         ["npc:14626"] = "Taskmaster Scrange",
@@ -703,6 +711,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:1978"] = "Deathstalker Erland",
         ["npc:2050"] = "Raleigh Andrean",
         ["npc:2055"] = "Master Apothecary Faranell",
+        ["npc:205729"] = "Boarton Shadetotem",
         ["npc:2058"] = "Deathstalker Faerleia",
         ["npc:2121"] = "Shadow Priest Allister",
         ["npc:2124"] = "Isabella",
@@ -788,6 +797,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2501"] = "\"Sea Wolf\" MacKinley",
         ["npc:2502"] = "\"Shaky\" Phillipe",
         ["npc:250686"] = "Tabitha Heartweaver",
+        ["npc:250874"] = "Vuldren Alpha",
         ["npc:250929"] = "Malfunctioning Cyclone Construct",
         ["npc:251001"] = "Deathguard Kristof",
         ["npc:251361"] = "Rorian the Dayseeker",
@@ -796,6 +806,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:251366"] = "Aetheen of the Gales",
         ["npc:251368"] = "Elatrell Featherlight",
         ["npc:251374"] = "Windshaper Boro",
+        ["npc:251376"] = "Tai'ree Farsight",
         ["npc:251379"] = "Dorii Brightwhisper",
         ["npc:251404"] = "Cirrusfly Queen",
         ["npc:251487"] = "Ventaari Brightwish",
@@ -819,6 +830,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:252378"] = "Yorana Windyreed",
         ["npc:252382"] = "Sessaria Skystride",
         ["npc:252383"] = "Valennia Stormfist",
+        ["npc:252389"] = "Quel'ana Quickgale",
         ["npc:252448"] = "Alvarion Windfield",
         ["npc:252457"] = "Mazzogore",
         ["npc:252475"] = "Elaadrin Evengale",
@@ -847,6 +859,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:253851"] = "Hagiak",
         ["npc:254040"] = "Rokren",
         ["npc:254082"] = "Aarnor Galestrike",
+        ["npc:254084"] = "Elayaa Easewind",
         ["npc:254089"] = "Coriella Calmbreeze",
         ["npc:254131"] = "Skylord Omnuron",
         ["npc:254151"] = "Vayn Moongaze",
@@ -854,6 +867,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:254284"] = "Outcast Marauder",
         ["npc:254344"] = "Endaria Mistgaze",
         ["npc:254357"] = "Khan Jehn",
+        ["npc:254411"] = "Quel'dora Quickgale",
         ["npc:2545"] = "\"Pretty Boy\" Duncan",
         ["npc:254566"] = "Rowdy Rose",
         ["npc:254567"] = "Terrible Tulip",
@@ -1073,11 +1087,14 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3009"] = "Bena Winterhoof",
         ["npc:3024"] = "Tah Winterhoof",
         ["npc:3032"] = "Beram Skychaser",
+        ["npc:3038"] = "Kary Thunderhorn",
+        ["npc:3039"] = "Holt Thunderhorn",
         ["npc:3050"] = "Veren Tallstrider",
         ["npc:3052"] = "Skorn Whitecloud",
         ["npc:3054"] = "Zarlman Two-Moons",
         ["npc:3055"] = "Maur Raincaller",
         ["npc:3057"] = "Cairne Bloodhoof",
+        ["npc:3061"] = "Lanka Farshot",
         ["npc:3062"] = "Meela Dawnstrider",
         ["npc:3063"] = "Krang Stonehoof",
         ["npc:3065"] = "Yaw Sharpmane",
@@ -1088,8 +1105,10 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3143"] = "Gornek",
         ["npc:3144"] = "Eitrigg",
         ["npc:3147"] = "Furl Scornbrow",
+        ["npc:3154"] = "Jen'shan",
         ["npc:3157"] = "Shikrik",
         ["npc:3159"] = "Kzan Thornslash",
+        ["npc:3171"] = "Thotar",
         ["npc:3173"] = "Swart",
         ["npc:3188"] = "Master Gadrin",
         ["npc:3189"] = "Kor'ghan",
@@ -1116,6 +1135,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3341"] = "Gann Stonespire",
         ["npc:3347"] = "Yelmak",
         ["npc:3348"] = "Kor'geld",
+        ["npc:3352"] = "Ormak Grimshot",
         ["npc:3362"] = "Ogunaro Wolfrunner",
         ["npc:3368"] = "Borstan",
         ["npc:3387"] = "Jorn Skyseer",
@@ -1123,6 +1143,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3389"] = "Regthar Deathgate",
         ["npc:3390"] = "Apothecary Helbrim",
         ["npc:3391"] = "Gazlowe",
+        ["npc:3407"] = "Sian'dur",
         ["npc:3412"] = "Nogg",
         ["npc:3413"] = "Sovik",
         ["npc:3418"] = "Kirge Sternhorn",
@@ -4939,6 +4960,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Vengeance on the Northspring",
             ["zone"] = "Feralas",
         },
+        [3082] = {
+            ["chain"] = {
+                ["prev"] = 788,
+            },
+            ["narrative"] = "You have barely finished your first duties in the Valley of Trials when Gornek hands you an etched tablet. It comes from Jen'shan, and its message is plain: your training as a hunter is to begin. For a young troll this is more than a letter. It is the first step on a path that asks for patience, a keen eye and a steady heart. Go and seek out Jen'shan in the valley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Etched Tablet",
+            ["zone"] = "Durotar",
+        },
         [3084] = {
             ["chain"] = {
                 ["prev"] = 788,
@@ -4959,6 +4990,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Glyphic Tablet",
             ["zone"] = "Valley of Trials",
         },
+        [3087] = {
+            ["chain"] = {
+                ["prev"] = 788,
+            },
+            ["narrative"] = "While you see to your first tasks in the Valley of Trials, an etched parchment finds its way to you. In it, Jen'shan invites you to train as a hunter. For a young orc this is an honor: a hunter feeds the clan, reads tracks and learns to strike at the right moment. Read the lines carefully, then seek out Jen'shan in the valley. Your path with bow and gun begins there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Etched Parchment",
+            ["zone"] = "Durotar",
+        },
         [3089] = {
             ["chain"] = {
                 ["prev"] = 788,
@@ -4968,6 +5009,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Rune-Inscribed Parchment",
             ["zone"] = "Valley of Trials",
+        },
+        [3092] = {
+            ["chain"] = {
+                ["prev"] = 747,
+            },
+            ["narrative"] = "A messenger has been searching Camp Narache for you and hands you an etched note from Lanka Farshot. Its words summon you to train as a hunter. Among the tauren, the hunt is not mere killing but a bond with the land and its creatures, as the Earth Mother teaches. Read the note and seek out Lanka Farshot on Red Cloud Mesa. Your first lessons are already waiting.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Etched Note",
+            ["zone"] = "Mulgore",
         },
         [3093] = {
             ["chain"] = {
@@ -10475,6 +10526,76 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Scaring Shaky",
             ["zone"] = "Stranglethorn Vale",
         },
+        [6061] = {
+            ["chain"] = {
+                ["next"] = 6087,
+            },
+            ["narrative"] = "Among the tauren, taming a beast brings you closer to nature, as the Earth Mother intends. Yaw Sharpmane hands you a Taming Rod and sends you out onto the plains of Mulgore. Your first temporary companion is to be an Adult Plainstrider. Tame it, fight beside it, and learn to look after it. Then bring the rod back to Bloodhoof Village.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Taming the Beast",
+            ["zone"] = "Mulgore",
+        },
+        [6062] = {
+            ["chain"] = {
+                ["next"] = 6083,
+            },
+            ["narrative"] = "Thotar places a Taming Rod in your hands. Before you choose a companion of your own, you must learn what it means to fight side by side with a beast. The first trial: a Dire Mottled Boar near Razor Hill. Tame it, fight with it for a while against the dangers of Durotar, and feel its strength become your own. Then bring the rod back to Thotar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Taming the Beast",
+            ["zone"] = "Durotar",
+        },
+        [6065] = {
+            ["chain"] = {
+                ["next"] = 6061,
+            },
+            ["narrative"] = "Kary Thunderhorn has seen how skilled you have become with bow and trail, and judges you ready to tame and train a beast as your companion. But it is Yaw Sharpmane in Bloodhoof Village who can set you on that path. For a hunter, a companion of your own is more than help in battle: it becomes a second pair of eyes and a loyal friend in the wild. Make your way to Bloodhoof Village in Mulgore.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Hunter's Path",
+            ["zone"] = "Thunder Bluff",
+        },
+        [6066] = {
+            ["chain"] = {
+                ["next"] = 6061,
+            },
+            ["narrative"] = "Lanka Farshot has seen how skilled you have become with bow and trail, and judges you ready to tame and train a beast as your companion. But it is Yaw Sharpmane in Bloodhoof Village who can set you on that path. For a hunter, a companion of your own is more than help in battle: it becomes a second pair of eyes and a loyal friend in the wild. Make your way to Bloodhoof Village.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Hunter's Path",
+            ["zone"] = "Mulgore",
+        },
+        [6067] = {
+            ["chain"] = {
+                ["next"] = 6061,
+            },
+            ["narrative"] = "Thotar has seen how skilled you have become with bow and trail, and judges you ready to tame and train a beast as your companion. But it is Yaw Sharpmane in Bloodhoof Village, far to the west in Mulgore, who can set you on that path. For a hunter, a companion of your own is more than help in battle: it becomes a second pair of eyes and a loyal friend in the wild. Make your way to Mulgore, the home of your people.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Hunter's Path",
+            ["zone"] = "Durotar",
+        },
+        [6068] = {
+            ["chain"] = {
+                ["next"] = 6062,
+            },
+            ["narrative"] = "Jen'shan has seen how skilled you have become with bow and trail, and judges you ready to tame and train a beast as your companion. But it is Thotar in Razor Hill who can set you on that path. For a hunter, a companion of your own is more than help in battle: it becomes a second pair of eyes and a loyal friend in the wild. Make your way to Razor Hill.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Hunter's Path",
+            ["zone"] = "Durotar",
+        },
+        [6069] = {
+            ["chain"] = {
+                ["next"] = 6062,
+            },
+            ["narrative"] = "Sian'dur has seen how skilled you have become with bow and trail, and judges you ready to tame and train a beast as your companion. But it is Thotar in Razor Hill who can set you on that path. For a hunter, a companion of your own is more than help in battle: it becomes a second pair of eyes and a loyal friend in the wild. Make your way to Razor Hill in Durotar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Hunter's Path",
+            ["zone"] = "Orgrimmar",
+        },
         [607] = {
             ["chain"] = {
                 ["next"] = 609,
@@ -10486,6 +10607,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Return to MacKinley",
             ["zone"] = "Stranglethorn Vale",
         },
+        [6070] = {
+            ["chain"] = {
+                ["next"] = 6062,
+            },
+            ["narrative"] = "Sian'dur has seen how skilled you have become with bow and trail, and judges you ready to tame and train a beast as your companion. But it is Thotar in Razor Hill who can set you on that path. For a hunter, a companion of your own is more than help in battle: it becomes a second pair of eyes and a loyal friend in the wild. Make your way to Razor Hill in Durotar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Hunter's Path",
+            ["zone"] = "Orgrimmar",
+        },
         [608] = {
             ["chain"] = {
                 ["prev"] = 604,
@@ -10495,6 +10626,70 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Bloodsail Buccaneers",
             ["zone"] = "Stranglethorn Vale",
+        },
+        [6081] = {
+            ["chain"] = {
+                ["prev"] = 6082,
+            },
+            ["narrative"] = "You have tamed three beasts and know what it is like to hunt with a companion. But taming alone is not enough. A beast must also be cared for, fed and trained so that it grows alongside you. Ormak Grimshot teaches that art in Orgrimmar. So Thotar sends you to the capital of the Horde, where a companion of your own can receive its first real lessons.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Training the Beast",
+            ["zone"] = "Durotar",
+        },
+        [6082] = {
+            ["chain"] = {
+                ["next"] = 6081,
+                ["prev"] = 6083,
+            },
+            ["narrative"] = "Thotar has one last taming trial for you: an Armored Scorpid from the red wastes of Durotar. These creatures are quick, bold and well defended, and whoever wins one over has learned much about trust between hunter and beast. Tame a scorpid with the rod, fight beside it for a while, then return to Razor Hill. After that, you will be ready for the next step.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Taming the Beast",
+            ["zone"] = "Durotar",
+        },
+        [6083] = {
+            ["chain"] = {
+                ["next"] = 6082,
+                ["prev"] = 6062,
+            },
+            ["narrative"] = "The boar showed you what determination means. Now Thotar hands you a new Taming Rod and sends you to the coast of Durotar. The Surf Crawlers live there, tough, armored and stubborn. Tame one of them and let it fight at your side. A good hunter learns how different beasts are, and how each of them can add to the hunter's own skills.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Taming the Beast",
+            ["zone"] = "Durotar",
+        },
+        [6087] = {
+            ["chain"] = {
+                ["next"] = 6088,
+                ["prev"] = 6061,
+            },
+            ["narrative"] = "The plainstrider taught you the basics. Now Yaw Sharpmane hands you a new Taming Rod: this time you are to win over a Prairie Stalker. The wolves of Mulgore are swift and brave and hunt together. If you tame one and fight at its side, you learn how hunter and beast act as one. Afterward, return to Yaw in Bloodhoof Village.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Taming the Beast",
+            ["zone"] = "Mulgore",
+        },
+        [6088] = {
+            ["chain"] = {
+                ["next"] = 6089,
+                ["prev"] = 6087,
+            },
+            ["narrative"] = "The final taming trial takes you from the ground into the air. Yaw Sharpmane hands you a third Taming Rod and sends you to the Swoops of Mulgore. A bird fights differently than a wolf or a plainstrider, and that is exactly what you are meant to learn. Tame a Swoop, get to know its attacks, then bring the rod back to Bloodhoof Village. After that, you will be ready for the next step.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Taming the Beast",
+            ["zone"] = "Mulgore",
+        },
+        [6089] = {
+            ["chain"] = {
+                ["prev"] = 6088,
+            },
+            ["narrative"] = "You have tamed three beasts and know what it is like to hunt with a companion. But taming is only the beginning: a beast must also be cared for and trained so that it grows alongside you. Holt Thunderhorn teaches that art on Hunter Rise in Thunder Bluff. Yaw Sharpmane sends you there, so you can learn how to train a companion of your own properly.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Training the Beast",
+            ["zone"] = "Mulgore",
         },
         [609] = {
             ["chain"] = {
@@ -12445,6 +12640,37 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Swoop Hunting",
             ["zone"] = "Mulgore",
         },
+        [76156] = {
+            ["chain"] = {
+                ["next"] = 76160,
+            },
+            ["narrative"] = "Boarton Shadetotem senses in you a hidden talent for the subtle arts. To test it, you receive a Venture Co. disguise. With it, you are to sneak into the Venture Company mine southeast of Thunder Bluff and steal five Seaforium Mining Charge from the carts of blasting supplies. For a young tauren, it is an unusual task: deceive, distract and stay unseen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stalk With The Earthmother",
+            ["zone"] = "Thunder Bluff",
+        },
+        [76160] = {
+            ["chain"] = {
+                ["next"] = 76240,
+                ["prev"] = 76156,
+            },
+            ["narrative"] = "Boarton Shadetotem wonders whether your talent lies with poisons rather than disguises. North of Thunder Bluff, harpies nest in trees with toxic resin. Gather eight of the fallen Windfury Cones and crush them with the mortar and pestle. The result is a salve for a blade. It is another test meant to show what lies within you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stalk With The Earthmother",
+            ["zone"] = "Thunder Bluff",
+        },
+        [76240] = {
+            ["chain"] = {
+                ["prev"] = 76160,
+            },
+            ["narrative"] = "Boarton Shadetotem remains convinced that a hidden talent slumbers within you, and tries a less direct approach this time. Buy or catch a Raw Brilliant Smallfish, then fillet it with the knife set right in front of your examiner. Do not think too hard. Just act naturally, and perhaps what lies within you will finally show itself.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stalk With The Earthmother",
+            ["zone"] = "Thunder Bluff",
+        },
         [763] = {
             ["chain"] = {
                 ["next"] = 767,
@@ -12455,6 +12681,50 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Rites of the Earthmother",
             ["zone"] = "Red Cloud Mesa",
+        },
+        [7632] = {
+            ["narrative"] = "From the heat of the Molten Core you have brought back an Ancient Petrified Leaf. Its deeply veined surface glows as if an old and powerful energy still rests within it. A leaf like this does not belong in the depths of Blackrock. Somewhere there must be an owner who would recognize it. The world is large, but the search is worth it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Ancient Leaf",
+            ["zone"] = "Felwood",
+        },
+        [7633] = {
+            ["narrative"] = "Vartrus the Ancient has recognized the leaf and listens to you. The Ancients lost their physical forms in the fight against the Burning Legion, yet their spirits still watch over the forest. To those who serve them, they open their secrets. Vartrus the Ancient explains which tasks the Ancients have for you, and how you can call upon them again later.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "An Introduction",
+            ["zone"] = "Felwood",
+        },
+        [7634] = {
+            ["chain"] = {
+                ["prev"] = 7632,
+            },
+            ["narrative"] = "Hastat the Ancient can turn one of his leaves into an exceptional quiver, the kind only a hunter truly appreciates. But for that he needs a fitting binding: a Mature Blue Dragon Sinew. Such dragons are mighty foes, and the sinew will not be won without a hard fight. Should you find it, bring it back to Felwood so the Ancient can complete his work.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ancient Sinew Wrapped Lamina",
+            ["zone"] = "Felwood",
+        },
+        [7635] = {
+            ["chain"] = {
+                ["prev"] = 7632,
+            },
+            ["narrative"] = "A bow of the Ancients needs a string that Stoma the Ancient can enchant. Ordinary material will not do. It must be a Mature Black Dragon Sinew, strong enough for a weapon few hunters ever carry. Together with the stave Vartrus offers, something great is meant to take shape. Should you find the sinew, bring it to Felwood.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Proper String",
+            ["zone"] = "Felwood",
+        },
+        [7636] = {
+            ["chain"] = {
+                ["prev"] = 7632,
+            },
+            ["narrative"] = "Servants of the Legion still corrupt the land. Vartrus the Ancient gives you a piece of Petrified Bark with clues to four demonic corrupters: Simone the Seductress, Klinfran the Crazed, Solenor the Slayer and Artorius the Doombringer. You must hunt them alone. If others came with you, the demons would flee rather than face you. For a hunter, it is the hardest stalk of all: alone, patient and without mistakes.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stave of the Ancients",
+            ["zone"] = "Felwood",
         },
         [764] = {
             ["chain"] = {
@@ -13339,6 +13609,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Break a Few Eggs",
             ["zone"] = "Durotar",
         },
+        [8151] = {
+            ["chain"] = {
+                ["next"] = 8153,
+            },
+            ["narrative"] = "Your hunter trainer has a message for you. Ogtinc left his tribe to aid the Cenarion Circle and is looking for experienced hunters to share his teachings with. In Azshara, instruction awaits that is meant to deepen your understanding of the hunt and teach you balance. For a hunter of your experience, it is a rare opportunity.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Hunter's Charm",
+            ["zone"] = "Orgrimmar",
+        },
         [8152] = {
             ["chain"] = {
                 ["next"] = 97986,
@@ -13349,6 +13629,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Rapid Escape",
             ["zone"] = "the Eastern Plaguelands",
+        },
+        [8153] = {
+            ["chain"] = {
+                ["next"] = 8231,
+                ["prev"] = 8151,
+            },
+            ["narrative"] = "To Ogtinc, unbroken antlers are the sign of an especially confident animal spirit. The Mosshoof Coursers of Azshara defend themselves fiercely, and the points of their antlers often break in the struggle. Bring back a pair of perfect courser antlers, and the lesson about confidence can begin. For you as a hunter, that means hunting cleanly, striking with care and honoring your prey.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Courser Antlers",
+            ["zone"] = "Azshara",
         },
         [816] = {
             ["narrative"] = "Kron, the son of Misha Tor'kren, went out to hunt crocolisks and never came back. His mother fears his pride carried him too far. She asks you to search for him, or at least to bring her certainty about his fate.",
@@ -13496,6 +13787,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Report to Orgnil",
             ["zone"] = "Durotar",
+        },
+        [8231] = {
+            ["chain"] = {
+                ["next"] = 8232,
+                ["prev"] = 8153,
+            },
+            ["narrative"] = "The next lesson from Ogtinc is about a hunter's strength. Its symbol is the tough, reflective scales of the wavethrashers, which live along the coast of Azshara between water and land. Track the creatures down and bring six Wavethrasher Scales to the cliffs northeast of the Ruins of Eldarath. Whoever takes such prey proves endurance and a sure eye.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Wavethrashing",
+            ["zone"] = "Azshara",
+        },
+        [8232] = {
+            ["chain"] = {
+                ["prev"] = 8231,
+            },
+            ["narrative"] = "This time the lesson is about the strength found in hunting together. Morphaz, a green drake in the Temple of Atal'Hakkar, is too dangerous to face alone. Ogtinc wants to see the Tooth of Morphaz as a sign that you have learned to hunt with companions. Gather allies, push into the sunken temple, and bring the tooth back to Azshara.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Green Drake",
+            ["zone"] = "Azshara",
         },
         [824] = {
             ["chain"] = {
@@ -16544,6 +16856,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Student of the Arcane",
             ["zone"] = "Zephras Isle",
         },
+        [92482] = {
+            ["chain"] = {
+                ["prev"] = 92461,
+            },
+            ["narrative"] = "While you were dealing with the vuldren, Tai'ree Farsight left a scribbled note for you, and Rorian the Dayseeker passes it on. The village's hunter trainer wishes to meet you, and she is waiting near the village center. On Zephras Isle, life is lived in balance with wind and wildlife, and a hunter learns to read both. Read the note and seek out Tai'ree in Thendal Grove.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Way of the Hunter",
+            ["zone"] = "Zephras Isle",
+        },
         [92484] = {
             ["chain"] = {
                 ["prev"] = 92461,
@@ -18173,6 +18495,34 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Goblin Trader",
             ["zone"] = "Riverglades",
         },
+        [94007] = {
+            ["narrative"] = "The wilds of the highlands have become familiar to you. That is why Elayaa Easewind believes you are ready to seek an animal companion of your own. At the port of Valanaar to the southeast, Quel'ana Quickgale awaits, a master of beast taming. He can show you how the bond with a wild creature begins. For any young hunter, this is a special step.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Taming the Beast",
+            ["zone"] = "Zephras Isle",
+        },
+        [94013] = {
+            ["chain"] = {
+                ["next"] = 94050,
+                ["prev"] = 94979,
+            },
+            ["narrative"] = "Two tamings have gone well; one final trial remains. Quel'ana Quickgale sends you back into the Gustberry Lowlands, this time to a Vuldren Alpha. A pack leader is stronger and prouder than the rest of its kin, and taming it takes courage and skill. If you succeed, you will be ready for the deeper lessons of the hunter's path.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Taming the Beast",
+            ["zone"] = "Zephras Isle",
+        },
+        [94050] = {
+            ["chain"] = {
+                ["prev"] = 94013,
+            },
+            ["narrative"] = "Taming a beast is only the beginning. A true companion must be cared for, fed and trained so that it grows alongside you. Quel'dora Quickgale teaches that art in Valanaar, and Quel'ana Quickgale sends you there. You will learn how to train your new pet and keep strengthening the bond between you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Training the Beast",
+            ["zone"] = "Zephras Isle",
+        },
         [9416] = {
             ["chain"] = {
                 ["next"] = 9422,
@@ -18683,6 +19033,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Token of Vengeance",
             ["zone"] = "Krol'dok Stronghold",
+        },
+        [94978] = {
+            ["chain"] = {
+                ["next"] = 94979,
+            },
+            ["narrative"] = "Your first taming trial is about the bond between beast and hunter. Quel'ana Quickgale hands you a Taming Rod and sends you to the waters of the island, where the Windsong Crawlers live. Tame one of them, fight at its side for a while, and show that you deserve its trust. Then bring the rod back to Valanaar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Taming the Beast",
+            ["zone"] = "Zephras Isle",
+        },
+        [94979] = {
+            ["chain"] = {
+                ["next"] = 94013,
+                ["prev"] = 94978,
+            },
+            ["narrative"] = "The crawler trusted you; now you must prove yourself on open ground. Quel'ana Quickgale hands you a new Taming Rod and sends you into the Gustberry Lowlands. Ornery Galestriders roam there, beasts not easily impressed. Earn the trust of one of them, fight beside it, then return to Valanaar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Taming the Beast",
+            ["zone"] = "Zephras Isle",
         },
         [95026] = {
             ["narrative"] = "For five years the survivors of Elderwild have lived cut off on Mount Hyjal, but they are no longer safe. From the east, undead prey on them: Forgotten Soldier and Fleshflay Ravener. Zet'gan challenges you to cut them down and show what kind of hunter you are. No one will miss them, and every one that falls makes the village a little safer.",
