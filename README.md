@@ -14,7 +14,7 @@ your guide or the quest you are working on.
 
 ## Status
 
-🧪 **Beta 0.5.0-beta.1, not tested in game yet.** Stories for 2065 Horde quests (and quests open to both factions)
+🧪 **Beta 0.6.0-beta.1, not tested in game yet.** Stories for 2196 Horde quests (and quests open to both factions)
 in German and English: the levelling route from the Valley of Trials to Silithus (level 1–60), the Undead and Tauren
 starting lands, the capitals, the dungeons and raids, and the new WoW: Forever areas (Mount Hyjal, Riverglades,
 Shen'dralas, Zephras Isle, the Darkspear Islands and the new dungeons). A reading window in parchment style shows them.
