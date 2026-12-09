@@ -11,7 +11,7 @@ return {
             by = "DocCr0c",
         },
         enUS = {
-            narrative = "Connery's trunk held no gold, only papers: maps, reports and documents bearing the seals of {zone:1519}, Lordaeron and other realms. You cannot tell what they are worth, but a goblin can always tell you what he is willing to pay. {npc:214954} works in asset recovery and might take such finds off your hands. Show him the document box and hear his offer.",
+            narrative = "Connery's trunk held no gold, only papers: maps, reports and documents bearing the seals of Stormwind, Lordaeron and other realms. You cannot tell what they are worth, but a goblin can always tell you what he is willing to pay. {npc:214954} works in asset recovery and might take such finds off your hands. Show him the document box and hear his offer.",
             review = "checked",
             by = "DocCr0c",
         },

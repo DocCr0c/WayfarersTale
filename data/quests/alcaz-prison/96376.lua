@@ -11,7 +11,7 @@ return {
             by = "DocCr0c",
         },
         enUS = {
-            narrative = "Connery's trunk held no gold, only papers: maps, reports and documents bearing the seals of {zone:1519}, Lordaeron and other realms. Their worth is hard to judge, but they smell of state secrets. {npc:3230}, advisor to the Warchief in {zone:1637}, makes it his business to know what the Alliance hides. Bring him the document box and ask whether he can make sense of it.",
+            narrative = "Connery's trunk held no gold, only papers: maps, reports and documents bearing the seals of Stormwind, Lordaeron and other realms. Their worth is hard to judge, but they smell of state secrets. {npc:3230}, advisor to the Warchief in {zone:1637}, makes it his business to know what the Alliance hides. Bring him the document box and ask whether he can make sense of it.",
             review = "checked",
             by = "DocCr0c",
         },
