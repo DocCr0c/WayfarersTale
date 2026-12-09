@@ -141,6 +141,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:20452"] = "Smoked Desert Dumplings",
         ["item:20466"] = "Vyral's Signet Ring",
         ["item:20515"] = "Abyssal Scepter",
+        ["item:20610"] = "Bloodshot Spider Eye",
+        ["item:20611"] = "Thick Black Claw",
         ["item:20803"] = "Twilight Battle Orders",
         ["item:20951"] = "Narain's Scrying Goggles",
         ["item:21027"] = "Lakmaeran's Carcass",
@@ -151,6 +153,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:21147"] = "Fragment of the Nightmare's Corruption",
         ["item:21175"] = "The Scepter of the Shifting Sands",
         ["item:21229"] = "Qiraji Lord's Insignia",
+        ["item:212792"] = "Eye of the Tempest",
         ["item:213526"] = "Hybrid Haunch",
         ["item:213527"] = "Smuggler's Spice Blend",
         ["item:21938"] = "Magma Core",
@@ -348,6 +351,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:4631"] = "Tablet of Ryun'eh",
         ["item:4640"] = "Sign of the Earth",
         ["item:4819"] = "Fizsprocket's Clipboard",
+        ["item:5026"] = "Fire Tar",
         ["item:5535"] = "Compendium of the Fallen",
         ["item:5739"] = "Barbaric Harness",
         ["item:5860"] = "Legacy of the Aspects",
@@ -360,6 +364,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:6212"] = "Head of Jammal'an",
         ["item:6441"] = "Shadowstalker Scalp",
         ["item:6442"] = "Oracle Crystal",
+        ["item:6637"] = "Water Sapta",
+        ["item:6652"] = "Reagent Pouch",
+        ["item:6655"] = "Glowing Ember",
         ["item:7227"] = "Balnir Snapdragons",
         ["item:7247"] = "Chest of Containment Coffers",
         ["item:7268"] = "Xavian Water Sample",
@@ -571,6 +578,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:13020"] = "Vaelastrasz the Corrupt",
         ["npc:13220"] = "Layo Starstrike",
         ["npc:13278"] = "Duke Hydraxis",
+        ["npc:13417"] = "Sagorne Creststrider",
         ["npc:13656"] = "Willow",
         ["npc:13696"] = "Noxxious Scion",
         ["npc:13697"] = "Cavindra",
@@ -787,8 +795,10 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:251363"] = "Dalia the Collector",
         ["npc:251366"] = "Aetheen of the Gales",
         ["npc:251368"] = "Elatrell Featherlight",
+        ["npc:251374"] = "Windshaper Boro",
         ["npc:251379"] = "Dorii Brightwhisper",
         ["npc:251404"] = "Cirrusfly Queen",
+        ["npc:251487"] = "Ventaari Brightwish",
         ["npc:251488"] = "Ghansurok",
         ["npc:251523"] = "Constable Aonda",
         ["npc:251684"] = "Strange Hermit",
@@ -807,6 +817,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:252172"] = "Danarii Bellowveil",
         ["npc:252359"] = "Lotheluum Starbreeze",
         ["npc:252378"] = "Yorana Windyreed",
+        ["npc:252382"] = "Sessaria Skystride",
         ["npc:252383"] = "Valennia Stormfist",
         ["npc:252448"] = "Alvarion Windfield",
         ["npc:252457"] = "Mazzogore",
@@ -835,6 +846,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:253844"] = "Valennia Stormfist",
         ["npc:253851"] = "Hagiak",
         ["npc:254040"] = "Rokren",
+        ["npc:254082"] = "Aarnor Galestrike",
         ["npc:254089"] = "Coriella Calmbreeze",
         ["npc:254131"] = "Skylord Omnuron",
         ["npc:254151"] = "Vayn Moongaze",
@@ -992,10 +1004,13 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:267364"] = "Brown Skeletal Horse",
         ["npc:268168"] = "Lisbael Highfeather",
         ["npc:268557"] = "Olana Brighthoof",
+        ["npc:268592"] = "Olariaan Swiftburn",
+        ["npc:268679"] = "Brazier of Eternal Flame",
         ["npc:268682"] = "Migi",
         ["npc:268684"] = "Thra",
         ["npc:268701"] = "Thatog",
         ["npc:268705"] = "Aka'rai",
+        ["npc:268762"] = "Brazier of Offering",
         ["npc:268831"] = "Plains Prowler",
         ["npc:268992"] = "Zimmix Sputterspark",
         ["npc:269068"] = "Eylah Sunhorn",
@@ -1057,20 +1072,25 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2995"] = "Tal",
         ["npc:3009"] = "Bena Winterhoof",
         ["npc:3024"] = "Tah Winterhoof",
+        ["npc:3032"] = "Beram Skychaser",
         ["npc:3050"] = "Veren Tallstrider",
         ["npc:3052"] = "Skorn Whitecloud",
         ["npc:3054"] = "Zarlman Two-Moons",
         ["npc:3055"] = "Maur Raincaller",
         ["npc:3057"] = "Cairne Bloodhoof",
+        ["npc:3062"] = "Meela Dawnstrider",
         ["npc:3063"] = "Krang Stonehoof",
         ["npc:3065"] = "Yaw Sharpmane",
+        ["npc:3066"] = "Narm Skychaser",
         ["npc:3139"] = "Gar'Thok",
         ["npc:3140"] = "Lar Prowltusk",
         ["npc:3142"] = "Orgnil Soulscar",
         ["npc:3143"] = "Gornek",
         ["npc:3144"] = "Eitrigg",
         ["npc:3147"] = "Furl Scornbrow",
+        ["npc:3157"] = "Shikrik",
         ["npc:3159"] = "Kzan Thornslash",
+        ["npc:3173"] = "Swart",
         ["npc:3188"] = "Master Gadrin",
         ["npc:3189"] = "Kor'ghan",
         ["npc:3190"] = "Rhinag",
@@ -1232,12 +1252,22 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:5883"] = "Enyo",
         ["npc:5884"] = "Mai'ah",
         ["npc:5885"] = "Deino",
+        ["npc:5887"] = "Canaga Earthcaller",
+        ["npc:5888"] = "Seer Ravenfeather",
+        ["npc:5892"] = "Searn Firewarder",
+        ["npc:5895"] = "Minor Manifestation of Water",
+        ["npc:5899"] = "Brine",
+        ["npc:5900"] = "Telf Joolam",
         ["npc:5901"] = "Islen Waterseer",
+        ["npc:5905"] = "Prate Cloudseer",
+        ["npc:5906"] = "Xanis Flameweaver",
+        ["npc:5907"] = "Kranal Fiss",
         ["npc:5911"] = "Grunt Logmar",
         ["npc:5955"] = "Tooga",
         ["npc:6015"] = "Torta",
         ["npc:6019"] = "Hornizz Brimbuzzle",
         ["npc:6134"] = "Lord Arkkoroc",
+        ["npc:6176"] = "Bath'rah the Windwatcher",
         ["npc:6389"] = "Deathguard Podrig",
         ["npc:6522"] = "Andron Gant",
         ["npc:6546"] = "Tabetha",
@@ -1255,6 +1285,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:6929"] = "Innkeeper Gryshka",
         ["npc:6986"] = "Dran Droffers",
         ["npc:6987"] = "Malton Droffers",
+        ["npc:7007"] = "Tiev Mordune",
         ["npc:7010"] = "Zilzibin Drumlore",
         ["npc:715"] = "Hemet Nesingwary",
         ["npc:716"] = "Barnil Stonepot",
@@ -1382,6 +1413,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:9998"] = "Shizzle",
         ["npc:9999"] = "Ringo",
         ["object:102986"] = "Ju-Ju Heap",
+        ["object:113791"] = "Brazier of Everfount",
         ["object:138492"] = "Shards of Myzrael",
         ["object:144071"] = "Highvale Records",
         ["object:144072"] = "Highvale Notes",
@@ -1400,6 +1432,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["object:180633"] = "Crystalline Tear",
         ["object:180717"] = "The Scarab Gong",
         ["object:441061"] = "Weathered Etching",
+        ["object:460001"] = "Elemental Convergence",
         ["object:506307"] = "Legashi Cauldron",
         ["object:577959"] = "Shen'dralar Pylon",
         ["object:613848"] = "Battle Cache",
@@ -1463,6 +1496,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:3429"] = "the Ruins of Ahn'Qiraj",
         ["zone:35"] = "Booty Bay",
         ["zone:357"] = "Feralas",
+        ["zone:36"] = "the Alterac Mountains",
         ["zone:361"] = "Felwood",
         ["zone:362"] = "Razor Hill",
         ["zone:363"] = "Valley of Trials",
@@ -1503,6 +1537,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Scrimshank Redemption",
             ["zone"] = "Tanaris",
+        },
+        [100] = {
+            ["chain"] = {
+                ["next"] = 96,
+                ["prev"] = 63,
+            },
+            ["narrative"] = "The ritual at the brazier has consumed the last of the pure water, and the corrupted spirits have scattered. Now that the sacred shrine is cleansed, a Minor Manifestation of Water appears. Speak with it while it lingers. For a young shaman, this is what all the samples and long roads were leading to: for the first time, a spirit of water is listening to you.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "Call of Water",
+            ["zone"] = "Silverpine Forest",
         },
         [1000] = {
             ["chain"] = {
@@ -1817,6 +1862,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Vengeful Fate",
             ["zone"] = "Razorfen Kraul",
+        },
+        [1103] = {
+            ["chain"] = {
+                ["prev"] = 100,
+            },
+            ["narrative"] = "Did you miss the moment when the Minor Manifestation of Water appeared? Tiev Mordune can help you see the pure water spirit again. He asks for a Water Sapta from Islen Waterseer as proof that you are ready, and in return he will hold back his own offering so you get a second meeting. Patience is part of the way of water.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Water",
+            ["zone"] = "Silverpine Forest",
         },
         [1104] = {
             ["narrative"] = "Out on the Shimmering Flats, Fizzle Brassbolts is working on a fuel that should make his rocket car faster. One ingredient is still missing from the mix: the salty venom of the scorpids that crawl across the salt flats. Bring him enough of it so he can keep experimenting.",
@@ -3042,6 +3097,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Jammal'an the Prophet",
             ["zone"] = "the Temple of Atal'Hakkar",
         },
+        [1462] = {
+            ["narrative"] = "A sapta does not last forever, and sometimes it is lost before the trial is done. If your Earth Sapta is gone, return to Seer Ravenfeather in Camp Narache and ask her for another drink. The seer will prepare a fresh draught so that your spirit can once again perceive the earth and your training can go on.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Earth Sapta",
+            ["zone"] = "Red Cloud Mesa",
+        },
+        [1463] = {
+            ["narrative"] = "If your Earth Sapta is lost before you have met the earth, there is no need to despair. Return to Canaga Earthcaller in the Valley of Trials and ask for another draught, so that your spirit can perceive the earth again and your shamanic training can continue.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Earth Sapta",
+            ["zone"] = "Valley of Trials",
+        },
+        [1464] = {
+            ["narrative"] = "If the manifestation of fire has bested you, your trial is not over. Telf Joolam offers you another Fire Sapta. With the drink, you can see the shrine's spirits once more and face the fire again, giving you another attempt at that encounter as your shamanic training continues.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Fire Sapta",
+            ["zone"] = "Durotar",
+        },
         [1480] = {
             ["chain"] = {
                 ["next"] = 1481,
@@ -3154,6 +3230,209 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Wharfmaster Dizzywig",
+            ["zone"] = "the Barrens",
+        },
+        [1516] = {
+            ["chain"] = {
+                ["next"] = 1517,
+            },
+            ["narrative"] = "Canaga Earthcaller senses that you are nearly ready to meet the earth itself. But before a young shaman may answer an element's call, readiness must be proven. Canaga sends you to the felstalkers living north of the settlement in the Valley of Trials. Bring back two of their hooves, and only then will your training on the path of earth go on.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Earth",
+            ["zone"] = "Valley of Trials",
+        },
+        [1517] = {
+            ["chain"] = {
+                ["next"] = 1518,
+                ["prev"] = 1516,
+            },
+            ["narrative"] = "With the Earth Sapta in hand, you stand at the threshold of your first meeting with an element. The draught lets your spirit perceive the earth, but only at the proper place. Canaga Earthcaller sends you to Spirit Rock, where you are to drink the sapta and respect the ritual that makes contact with the earth possible. What answers you there, you must discover yourself.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Earth",
+            ["zone"] = "Valley of Trials",
+        },
+        [1518] = {
+            ["chain"] = {
+                ["prev"] = 1517,
+            },
+            ["narrative"] = "The earth has heard you: at Spirit Rock, the manifestation left you a piece of Rough Quartz. The humble stone proves your meeting, and it is meant to become the heart of a totem. Take it to Canaga Earthcaller in the Valley of Trials. Canaga's lesson goes on, and it is one founded on patience, endurance and respect for the earth.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "Call of Earth",
+            ["zone"] = "Valley of Trials",
+        },
+        [1519] = {
+            ["chain"] = {
+                ["next"] = 1520,
+            },
+            ["narrative"] = "Earth has always guided the tauren people, and soon it may speak to you as well. Seer Ravenfeather in Camp Narache is preparing you for this initiation. The potion she will brew for it requires the ritual salve of the quilboar, and she asks you to bring her two applications. It is your first test on the path of earth.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Earth",
+            ["zone"] = "Red Cloud Mesa",
+        },
+        [1520] = {
+            ["chain"] = {
+                ["next"] = 1521,
+                ["prev"] = 1519,
+            },
+            ["narrative"] = "The Earth Sapta is ready. The draught binds your spirit to the earth and lets you perceive the element in a new way. Yet Seer Ravenfeather urges you to honor the sacred nature of this encounter: do not drink it just anywhere, but at Kodo Rock, the shaman shrine. At that holy place you will learn whether the earth answers your call.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Earth",
+            ["zone"] = "Red Cloud Mesa",
+        },
+        [1521] = {
+            ["chain"] = {
+                ["prev"] = 1520,
+            },
+            ["narrative"] = "At Kodo Rock, the manifestation of earth left you a piece of Rough Quartz. The stone proves your meeting, and one day it will form the core of a totem. Take it to Seer Ravenfeather in Camp Narache. The seer needs it to continue her lesson, one built around patience, endurance and the pursuit of wisdom.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "Call of Earth",
+            ["zone"] = "Red Cloud Mesa",
+        },
+        [1522] = {
+            ["chain"] = {
+                ["next"] = 1524,
+            },
+            ["narrative"] = "You have called upon the earth, and it has answered. Now Searn Firewarder in Orgrimmar believes you are ready to begin learning about fire. That lesson can come from Kranal Fiss, who understands the elements and lives in the Barrens, north of the Crossroads. Set out to find him, for the next stage of your training begins at his home.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Fire",
+            ["zone"] = "Orgrimmar",
+        },
+        [1523] = {
+            ["chain"] = {
+                ["next"] = 1524,
+            },
+            ["narrative"] = "Your progress as a shaman has not gone unnoticed by Beram Skychaser in Thunder Bluff. The time has come for the lessons of fire to begin, an element whose power includes destruction and chaos. Kranal Fiss lives in the Barrens and can guide you toward understanding it. Seek him out and show him that you are ready.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Fire",
+            ["zone"] = "Thunder Bluff",
+        },
+        [1524] = {
+            ["chain"] = {
+                ["next"] = 1525,
+                ["prev"] = 1522,
+            },
+            ["narrative"] = "Kranal Fiss makes it clear that having the strength to wield a fire totem does not mean you are ready. So he hands you the Torch of the Dormant Flame. Carry it to the shrine of Telf Joolam in Durotar. Only when you return with the torch burning will you have proven that you have learned what fire demands of you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Fire",
+            ["zone"] = "the Barrens",
+        },
+        [1525] = {
+            ["chain"] = {
+                ["next"] = 1526,
+                ["prev"] = 1524,
+            },
+            ["narrative"] = "To bind yourself to fire, you will need a sapta. Telf Joolam can prepare it, but the brew still lacks its components: a piece of Fire Tar and a Reagent Pouch. Such things are held by the quilboar and the cultists of the Burning Blade. Take them from their keepers and bring them to the shrine so the ritual can go forward.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Fire",
+            ["zone"] = "Durotar",
+        },
+        [1526] = {
+            ["chain"] = {
+                ["next"] = 1527,
+                ["prev"] = 1525,
+            },
+            ["narrative"] = "The Fire Sapta is ready, and with it you can perceive what was hidden before: a manifestation of fire at the Shrine of Eternal Flame. Telf Joolam urges you to confront its strength before it grows any further. Defeat it, take its Glowing Ember and place it in the brazier atop the shrine to light your torch.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Fire",
+            ["zone"] = "Durotar",
+        },
+        [1527] = {
+            ["chain"] = {
+                ["prev"] = 1526,
+            },
+            ["narrative"] = "The torch in your hand now burns, kindled from the manifestation's ember. There is nothing left for you at the shrine. Carry the Torch of the Eternal Flame back to Kranal Fiss in the Barrens. He began this stage of your training, and it is to him that you bring the evidence of your encounter with fire.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Fire",
+            ["zone"] = "Durotar",
+        },
+        [1528] = {
+            ["chain"] = {
+                ["next"] = 1530,
+            },
+            ["narrative"] = "Your lessons in fire are behind you, and now your path as a shaman turns toward water. Searn Firewarder sends you to Islen Waterseer, who knows its nature like few others. Her fishing hut stands on the coast of the Barrens, south of Ratchet. Water gives life and takes it, and a shaman who wants to call on it must first learn to listen. Set out and seek her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Water",
+            ["zone"] = "Orgrimmar",
+        },
+        [1529] = {
+            ["chain"] = {
+                ["next"] = 1530,
+            },
+            ["narrative"] = "Your lessons in fire are behind you, and now your path as a shaman turns toward water. Xanis Flameweaver sends you to Islen Waterseer, who knows its nature like few others. Her fishing hut stands on the coast of the Barrens, south of Ratchet. Water gives life and takes it, and a shaman who wants to call on it must first learn to listen. Set out and seek her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Water",
+            ["zone"] = "Thunder Bluff",
+        },
+        [1530] = {
+            ["chain"] = {
+                ["next"] = 1535,
+                ["prev"] = 1528,
+            },
+            ["narrative"] = "Islen Waterseer speaks quietly about water: pure, it is a source of renewal; fouled, it ruins everything it touches. You must grasp that difference before you may carry a water totem. For the next lessons she sends you to Brine, who lives in the southern part of the Barrens. There the work begins that will lead you toward the sapta the rite requires.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Water",
+            ["zone"] = "the Barrens",
+        },
+        [1531] = {
+            ["narrative"] = "Your progress has not gone unnoticed. Searn Firewarder tells you that the next trial awaits, the one that leads to the totem of air. Air is hard to master, restless and never still. Prate Cloudseer in Thousand Needles knows how this training continues. Show her the respect a teacher deserves, and she will guide you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Air",
+            ["zone"] = "Orgrimmar",
+        },
+        [1532] = {
+            ["narrative"] = "Your progress has not gone unnoticed. Xanis Flameweaver tells you that the next trial awaits, the one that leads to the totem of air. Air is hard to master, restless and never still. Prate Cloudseer in Thousand Needles knows how this training continues. Show her the respect a teacher deserves, and she will guide you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Air",
+            ["zone"] = "Thunder Bluff",
+        },
+        [1534] = {
+            ["chain"] = {
+                ["next"] = 220,
+                ["prev"] = 1536,
+            },
+            ["narrative"] = "The final sample must come from a sacred source. Brine sends you with the Empty Blue Waterskin to the Ruins of Stardust in Ashenvale. For a Horde shaman these are hostile woods, so tread carefully. Once you return with this water, your teacher has every component she needs before sending you back for the next part of your training.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Water",
+            ["zone"] = "the Barrens",
+        },
+        [1535] = {
+            ["chain"] = {
+                ["next"] = 1536,
+                ["prev"] = 1530,
+            },
+            ["narrative"] = "To understand water, you have to watch how it keeps creatures alive and how they fight over it. Brine hands you an Empty Brown Waterskin and sends you to the watering hole below her hut. It is a simple errand, yet this first sample begins a lesson about purity, about what water does, and about the respect owed to its sources.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Water",
+            ["zone"] = "the Barrens",
+        },
+        [1536] = {
+            ["chain"] = {
+                ["next"] = 1534,
+                ["prev"] = 1535,
+            },
+            ["narrative"] = "On her travels, Brine found something strange: a well in Tarren Mill that holds pure water amid corrupted land. She wants you to capture that very contrast. With the Empty Red Waterskin you journey far to the north, fill it at the well, and bring it back to the Barrens. The lesson: purity can endure even where no one would expect it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Water",
             ["zone"] = "the Barrens",
         },
         [1560] = {
@@ -3638,6 +3917,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Peon's Burden",
             ["zone"] = "Durotar",
+        },
+        [220] = {
+            ["chain"] = {
+                ["prev"] = 1534,
+            },
+            ["narrative"] = "Your time with Brine is over, but your trial of water is not. She hands you a Vial of Purest Water for the work still ahead. Take it to Islen Waterseer: without it, the remaining part of your training cannot begin. Hold the vial tight, for soon every drop will matter.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Water",
+            ["zone"] = "the Barrens",
         },
         [2202] = {
             ["chain"] = {
@@ -4565,6 +4854,46 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Threat in Feralas",
             ["zone"] = "Feralas",
         },
+        [2983] = {
+            ["chain"] = {
+                ["next"] = 1524,
+            },
+            ["narrative"] = "You have learned patiently from Swart in Razor Hill, and that patience has prepared you for another elemental test. In the Barrens lives Kranal Fiss, who can teach you about fire. Travel there and find him before you confront the demands of that power and take the next step on the shaman's path.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Fire",
+            ["zone"] = "Razor Hill",
+        },
+        [2984] = {
+            ["chain"] = {
+                ["next"] = 1524,
+            },
+            ["narrative"] = "You have learned patiently from Narm Skychaser in Mulgore, and that patience has prepared you for another elemental test. In the Barrens lives Kranal Fiss, who can teach you about fire. Travel there and find him before you confront the demands of that power and take the next step on the shaman's path.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Fire",
+            ["zone"] = "Mulgore",
+        },
+        [2985] = {
+            ["chain"] = {
+                ["next"] = 1530,
+            },
+            ["narrative"] = "Your lessons in fire are behind you, and now your path as a shaman turns toward water. Swart sends you to Islen Waterseer, who knows its nature like few others. Her fishing hut stands on the coast of the Barrens, south of Ratchet. Water gives life and takes it, and a shaman who wants to call on it must first learn to listen. Set out and seek her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Water",
+            ["zone"] = "Durotar",
+        },
+        [2986] = {
+            ["chain"] = {
+                ["next"] = 1530,
+            },
+            ["narrative"] = "Your lessons in fire are behind you, and now your path as a shaman turns toward water. Narm Skychaser sends you to Islen Waterseer, who knows its nature like few others. Her fishing hut stands on the coast of the Barrens, south of Ratchet. Water gives life and takes it, and a shaman who wants to call on it must first learn to listen. Set out and seek her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Water",
+            ["zone"] = "Mulgore",
+        },
         [2987] = {
             ["narrative"] = "Orwin Gizzmick is new to Feralas and has heard that the Gordunni bury valuable minerals. He lends you his shovel and sends you to the ogres' outpost north of Camp Mojache. Where the ground glows blue, cobalt lies hidden, and the goblin means to sell it at a tidy profit.",
             ["review"] = "checked",
@@ -4610,6 +4939,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Vengeance on the Northspring",
             ["zone"] = "Feralas",
         },
+        [3084] = {
+            ["chain"] = {
+                ["prev"] = 788,
+            },
+            ["narrative"] = "While you were handling your first duties for Gornek, a message arrived for you: a tablet covered in runes. It comes from Shikrik, the shaman trainer in the Valley of Trials. Shikrik summons you to begin your training. For a young troll, this is the first step on the path of those who call upon the spirits of the elements.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rune-Inscribed Tablet",
+            ["zone"] = "Valley of Trials",
+        },
         [3086] = {
             ["chain"] = {
                 ["prev"] = 788,
@@ -4619,6 +4958,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Glyphic Tablet",
             ["zone"] = "Valley of Trials",
+        },
+        [3089] = {
+            ["chain"] = {
+                ["prev"] = 788,
+            },
+            ["narrative"] = "While you were handling your first duties for Gornek, a message arrived for you: a parchment covered in runes. Read it, for it comes from Shikrik, the shaman trainer in the Valley of Trials. Shikrik summons you to begin your training. For a young orc, this opens the old path of your people's shamans.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rune-Inscribed Parchment",
+            ["zone"] = "Valley of Trials",
+        },
+        [3093] = {
+            ["chain"] = {
+                ["prev"] = 747,
+            },
+            ["narrative"] = "A messenger has been looking for you with a note covered in runes. Read it, for it comes from Meela Dawnstrider, the shaman trainer in Camp Narache. Meela summons you to the camp to begin your training as a shaman. For a young tauren, this is the first step on the path of those who listen to the elements.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rune-Inscribed Note",
+            ["zone"] = "Red Cloud Mesa",
         },
         [3098] = {
             ["chain"] = {
@@ -10390,6 +10749,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Vile Reef",
             ["zone"] = "Stranglethorn Vale",
         },
+        [63] = {
+            ["chain"] = {
+                ["next"] = 100,
+                ["prev"] = 220,
+            },
+            ["narrative"] = "The plague has tainted a sacred shrine in Silverpine Forest and silenced the spirits of water there. Islen Waterseer sends you to face the Corrupt Manifestation of Water. Afterward, place its bracers along with the Remaining Drops of Purest Water on the Brazier of Everfount. Only then can the ritual be prepared that is meant to cleanse the water and restore your bond with its spirits.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Water",
+            ["zone"] = "the Barrens",
+        },
         [630] = {
             ["chain"] = {
                 ["prev"] = 594,
@@ -12113,6 +12483,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Mazzranache",
             ["zone"] = "Mulgore",
         },
+        [7667] = {
+            ["chain"] = {
+                ["next"] = 8258,
+            },
+            ["narrative"] = "In the Valley of Wisdom, Sagorne Creststrider is finishing a device meant to pierce the shadows of the Great Ossuary. It is nearly complete, but he lacks the means for the final diamonds. If you want to help, bring him an Azerothian Diamond and a Pristine Black Diamond. The device is a tool for spiritual work, and that concerns every shaman.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Material Assistance",
+            ["zone"] = "Orgrimmar",
+        },
         [767] = {
             ["chain"] = {
                 ["next"] = 771,
@@ -12741,6 +13121,57 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Broken Alliances",
             ["zone"] = "the Badlands",
         },
+        [79360] = {
+            ["chain"] = {
+                ["next"] = 79364,
+                ["prev"] = 1531,
+            },
+            ["narrative"] = "A shaman asks the elements for aid and never demands their power. Now it is time to repay that help: the quilboar in Razorfen Kraul are bending the elements to their own ends and spreading their reach. Enter their kraul, confront Charlga Razorflank, and learn what they are planning. In doing so you shield Azeroth from that abuse.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Elemental Aid",
+            ["zone"] = "Thousand Needles",
+        },
+        [79361] = {
+            ["chain"] = {
+                ["next"] = 79366,
+                ["prev"] = 79364,
+            },
+            ["narrative"] = "The quilboar mean to flood Thousand Needles with their twisted shamanism. Prate Cloudseer would rather have continued your training in earnest, but there is no time for that now. She hands you a tome meant for study that may hold the key to dispersing the coming storm. Gather the twisted totems of fire, earth, air, and water, so every creature in the canyon can be protected.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Storm, Earth, and Fire",
+            ["zone"] = "Thousand Needles",
+        },
+        [79364] = {
+            ["chain"] = {
+                ["next"] = 79361,
+                ["prev"] = 79360,
+            },
+            ["narrative"] = "The note you recovered is troubling: the Razormane are preparing a ritual in Thousand Needles, and its talk of storms and rising tides raises fears that they mean to flood the canyon. Your allies cannot stand against an elemental threat like this alone. Speak with Prate Cloudseer, a shaman who will know what must be done.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Eyes on the Sky",
+            ["zone"] = "Thousand Needles",
+        },
+        [79365] = {
+            ["narrative"] = "Your friends in Thousand Needles need you. Bath'rah the Windwatcher hands you a Squall-breakers Potion that will shield you from the storm's elements, but only for a short while, and there is nothing more he can do for you. Return to Rau Cliffrunner at Freewind Post. The wind riders there have found something but cannot get close enough to judge what it is.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "With Wind Beneath Your Wings",
+            ["zone"] = "the Alterac Mountains",
+        },
+        [79366] = {
+            ["chain"] = {
+                ["next"] = 79442,
+                ["prev"] = 79361,
+            },
+            ["narrative"] = "The twisted totems can summon the corrupted elementals that feed the quilboar ritual. Begin the cleansing at the steam pools to the west, a place rich in every element. The ceremony's leaders will defend their plans. Now you will find out whether you have learned to call the elements rather than force them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Heed My Call",
+            ["zone"] = "Thousand Needles",
+        },
         [794] = {
             ["chain"] = {
                 ["next"] = 805,
@@ -12751,6 +13182,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Burning Blade Medallion",
             ["zone"] = "Valley of Trials",
+        },
+        [79442] = {
+            ["chain"] = {
+                ["prev"] = 79366,
+            },
+            ["narrative"] = "Your allies in Thousand Needles have no use for the Eye of the Tempest, but they know of a shaman versed in storm elemental magic: Bath'rah the Windwatcher in the Alterac Mountains. Take the strange trophy to him. Perhaps he can give it a purpose, and perhaps your path takes a new turn with it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Tempest's Weapons",
+            ["zone"] = "Thousand Needles",
         },
         [79624] = {
             ["chain"] = {
@@ -13121,6 +13562,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Destroy Morphaz",
             ["zone"] = "Azshara",
+        },
+        [8258] = {
+            ["chain"] = {
+                ["prev"] = 7667,
+            },
+            ["narrative"] = "Death Knight Darkreaver lords over the Great Ossuary in Scholomance and threatens to bend the spirit realm to his will. With the Divination Scryer from Sagorne Creststrider, you can call forth his servants in the heart of the basement. Defeat them until Darkreaver himself appears, then bring his head back to Orgrimmar. Here, as a shaman, you stand up for the spirits themselves.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Darkreaver Menace",
+            ["zone"] = "Orgrimmar",
         },
         [826] = {
             ["narrative"] = "The witch doctor Zalazane has seized the Echo Isles, once the home of the Darkspear trolls. With his voodoo he turns more and more trolls into mindless servants. Master Gadrin wants this stopped, and that means Zalazane must fall.",
@@ -13656,6 +14107,46 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Another Power Source?",
             ["zone"] = "Tanaris",
+        },
+        [8410] = {
+            ["chain"] = {
+                ["next"] = 8412,
+            },
+            ["narrative"] = "Bath'rah the Windwatcher is calling for a shaman of your experience. As proof that you are ready, he asks for samples of all four elements: air, fire, earth, and water. His summons leads you to the riverside ruins north of Tarren Mill, in the Alterac Mountains. Whoever seeks mastery of the elements must show that they can find every one of them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Elemental Mastery",
+            ["zone"] = "Orgrimmar",
+        },
+        [8411] = {
+            ["chain"] = {
+                ["next"] = 8412,
+            },
+            ["narrative"] = "Before Bath'rah the Windwatcher will say more, he wants earth, air, fire, and water. Bringing them proves the readiness his summons asked for and lays the ground for whatever else the Windwatcher has to tell you. For a seasoned shaman, this is a test of commitment rather than luck.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Mastering the Elements",
+            ["zone"] = "the Alterac Mountains",
+        },
+        [8412] = {
+            ["chain"] = {
+                ["prev"] = 8410,
+            },
+            ["narrative"] = "The elemental spirits nearby have turned hostile toward Bath'rah the Windwatcher. To protect himself, he needs a spirit totem, and for that he seeks a more primal force: parts from the beasts of the Western Plaguelands. Bring him a Bloodshot Spider Eye and a Thick Black Claw. A shaman who can no longer rely on the elements must find other paths.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Spirit Totem",
+            ["zone"] = "the Alterac Mountains",
+        },
+        [8413] = {
+            ["chain"] = {
+                ["prev"] = 8412,
+            },
+            ["narrative"] = "The spirit totem still lacks the magic Bath'rah the Windwatcher needs. The troll guardians in the Temple of Atal'Hakkar carry amber, blue, and green voodoo feathers that hold exactly that voodoo. Take them from the sunken temple so the totem can be finished. For a Horde shaman, even old troll magic is a tool when it serves protection.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Da Voodoo",
+            ["zone"] = "the Alterac Mountains",
         },
         [84146] = {
             ["chain"] = {
@@ -15947,6 +16438,37 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Agitators",
             ["zone"] = "Zephras Isle",
         },
+        [92466] = {
+            ["chain"] = {
+                ["next"] = 92467,
+            },
+            ["narrative"] = "Your people owe much to the wind, yet the shaman's path means answering all four elements. Before the trial of earth begins, Windshaper Boro demands proof of your resolve. Al'Aketh converts have been seen at the standing stones to the east. Confront these cultists, who threaten your homeland, and bring Boro one of their signets as proof of your deeds.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Earth",
+            ["zone"] = "Zephras Isle",
+        },
+        [92467] = {
+            ["chain"] = {
+                ["next"] = 92468,
+                ["prev"] = 1516,
+            },
+            ["narrative"] = "The Earth Sapta binds your spirit to the earth so that you can perceive the element in a new way. But such a draught must be drunk in a sacred place. Windshaper Boro sends you to the Rise of Spirits, the site of this trial, where your bond with the earth can begin. What reveals itself there, you will learn when you arrive.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Earth",
+            ["zone"] = "Zephras Isle",
+        },
+        [92468] = {
+            ["chain"] = {
+                ["prev"] = 1517,
+            },
+            ["narrative"] = "At the Rise of Spirits, the manifestation of earth left you a piece of Rough Quartz. It is small, but it proves your meeting, and Windshaper Boro means to craft it into the heart of your totem. Take the stone to Boro in Thendal Grove. His lesson is one of patience, strength and respect for small things.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "Call of Earth",
+            ["zone"] = "Zephras Isle",
+        },
         [92469] = {
             ["chain"] = {
                 ["prev"] = 92465,
@@ -16020,6 +16542,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "A Student of the Arcane",
+            ["zone"] = "Zephras Isle",
+        },
+        [92484] = {
+            ["chain"] = {
+                ["prev"] = 92461,
+            },
+            ["narrative"] = "While you were dealing with the vuldren problem, Windshaper Boro left a message for you: a humming recall crystal. Examine it, for it carries the shaman trainer's summons. Afterward, Boro expects to meet you in Thendal Grove. There begins your path toward the elements whose spirits speak on Zephras.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Embracing the Elements",
             ["zone"] = "Zephras Isle",
         },
         [92500] = {
@@ -16185,6 +16717,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "The Windshapers",
+            ["zone"] = "Zephras Isle",
+        },
+        [92598] = {
+            ["narrative"] = "Skysight is a gift of the elemental spirits, and it grows stronger wherever the elements converge. Ventaari Brightwish sends you to the standing stones northeast of the village in Thendal Grove. Find the Elemental Convergence there and use your gift beside it. Only by practicing it can you explore that affinity and the wisdom such places may offer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Gift of Skysight",
             ["zone"] = "Zephras Isle",
         },
         [926] = {
@@ -18927,6 +19466,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Gurubashi Legends of Old",
             ["zone"] = "Stranglethorn Vale",
         },
+        [95753] = {
+            ["narrative"] = "The odd totem pulses with wild magic. The image of a ghostly wolf appears in your mind and lays down a challenge: at the far end of the massive skeleton waits a second totem, twin to the one beneath your hand. Reach it before time runs out. For a shaman it is a test set by the spirits of the wild, and nature itself will judge you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Challenge of the Desert Wolf",
+            ["zone"] = "Tanaris",
+        },
         [95766] = {
             ["chain"] = {
                 ["prev"] = 91770,
@@ -19139,6 +19685,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "WANTED: Ghostmaw",
             ["zone"] = "Riverglades",
         },
+        [96] = {
+            ["chain"] = {
+                ["prev"] = 100,
+            },
+            ["narrative"] = "The Minor Manifestation of Water grants you a Shard of Water, and with it a lesson: water is meant to protect life and resist corruption, and so is the one who calls upon it. Carry the shard to Islen Waterseer in the Barrens. What began at the sacred shrine will be completed with her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Water",
+            ["zone"] = "Silverpine Forest",
+        },
         [96003] = {
             ["chain"] = {
                 ["next"] = 96025,
@@ -19328,6 +19884,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "An Oldstone But An Old Friend",
             ["zone"] = "Mount Hyjal",
+        },
+        [96136] = {
+            ["chain"] = {
+                ["next"] = 79360,
+            },
+            ["narrative"] = "The elements of Azeroth are not the ones you came to know on Zephras Isle, and channeling nature's forces down here takes a different kind of schooling. Alaana Stormwalker could simply hand you the totem of air, but prefers to send you to Prate Cloudseer in Thousand Needles, who teaches this world's initiates. As a Windshaper, you will learn there to call the air far from home.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Air",
+            ["zone"] = "Mulgore",
         },
         [96145] = {
             ["narrative"] = "Lisbael Highfeather warns you about the road ahead: the Shrine of Aviana has fallen into the claws of the Wormwing harpies, who attack anyone who passes. Yet someone is still holding out there: Phoebe Highfeather, a cousin of Lisbael Highfeather, guards the shrine with what strength she has left. If you can get past the harpies, seek her out. She can use all the help she can get.",
@@ -20125,6 +20691,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Blackmaw Magic",
             ["zone"] = "Blackmaw Hold",
         },
+        [972] = {
+            ["narrative"] = "Need a new Water Sapta? Islen Waterseer gladly provides one so you can keep seeking the corrupted pool in Silverpine Forest. She trusts that you can master this part of your shamanic training.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Water Sapta",
+            ["zone"] = "the Barrens",
+        },
         [97200] = {
             ["narrative"] = "Among the Darkspear, riding a raptor is a bond, not a convenience. Xar'Ti sees that you have become a seasoned traveler and offers to teach you, for a fee, how to sit a raptor and trust it at full speed. Once your training is done, Zjolnir has a mount waiting for you. It is a step every young troll rider remembers.",
             ["review"] = "checked",
@@ -20177,6 +20750,39 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Yelmak's Medley",
             ["zone"] = "Orgrimmar",
         },
+        [97243] = {
+            ["chain"] = {
+                ["next"] = 97244,
+                ["prev"] = 98517,
+            },
+            ["narrative"] = "Although Zephras lies in Skywall, the spirits of all four elements speak there. Now it is fire's turn. Olariaan Swiftburn shares a special bond with that element and can guide your learning at his shrine. Carry the Torch of the Dormant Flame to the Shrine of Flames in the Gustberry Lowlands and seek him out.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Fire",
+            ["zone"] = "Zephras Isle",
+        },
+        [97244] = {
+            ["chain"] = {
+                ["next"] = 97245,
+                ["prev"] = 97243,
+            },
+            ["narrative"] = "Skypriest Faladiel was once a Windshaper. He traded that loyalty for the cult's power and killed his former companions. Now Olariaan Swiftburn needs his heart for the fire ritual. It is a grim task, but a necessary one. Find Faladiel in the Gustberry Lowlands and bring Olariaan what the ritual requires.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Fire",
+            ["zone"] = "Zephras Isle",
+        },
+        [97245] = {
+            ["chain"] = {
+                ["next"] = 97257,
+                ["prev"] = 97244,
+            },
+            ["narrative"] = "In the Shen'dar Highlands, Kuramaa, an ancient spirit, dwells in a twisted stump. Olariaan Swiftburn needs its mask for the ritual. Kuramaa resists magic, and only fire can overcome that resistance. Summon the spirit, defeat it in combat and bring the mask to Olariaan in the Gustberry Lowlands.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Fire",
+            ["zone"] = "Zephras Isle",
+        },
         [97246] = {
             ["chain"] = {
                 ["next"] = 97249,
@@ -20211,6 +20817,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Parts and Pieces",
             ["zone"] = "the Barrens",
+        },
+        [97257] = {
+            ["chain"] = {
+                ["prev"] = 97245,
+            },
+            ["narrative"] = "Everything is ready. At the Brazier of Offering, Olariaan Swiftburn offers the gathered materials to the spirits so they may kindle the Eternal Flame. Capture it in your torch and hurry to Valanaar and the Brazier of Eternal Flame. Flames of the Firelands fade quickly in Skywall, so you have no time to lose.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Fire",
+            ["zone"] = "Zephras Isle",
         },
         [97264] = {
             ["narrative"] = "The shardtooth bears of Winterspring grow more rabid with every season, and they roam right up to the clearing where Sarna Brownhorn hopes to raise a new camp. Sarna takes no joy in killing them, but a cull is kinder than letting the families starve: fewer bears means more food for the rest, and in time a stronger herd. Hunt down twelve of the elder shardtooth in the surrounding wilds.",
@@ -20776,6 +21392,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Al'Aketh Assassins",
             ["zone"] = "Zephras Isle",
+        },
+        [98517] = {
+            ["chain"] = {
+                ["next"] = 97243,
+            },
+            ["narrative"] = "The spirits believe you are ready to heed fire's call. But that training belongs with the mentors of your homeland. Return to Zephras and report to Sessaria Skystride or Aarnor Galestrike. The skycutter transport that docks at Skywatcher Plateau, northwest of Thunder Bluff in Mulgore, will carry you back to the isle.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Call of Fire",
+            ["zone"] = "Orgrimmar",
         },
         [98545] = {
             ["chain"] = {
