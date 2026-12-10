@@ -11,7 +11,9 @@ local VERSION = "1"
 local PER_MESSAGE = 25      -- entries per message (8 characters each, 255 allowed)
 local MAX_PARTS = 4
 local MAX_FRIENDS = 20      -- shared lists kept, the oldest dropped first
-local GAP = 0.3             -- seconds between whispers, so a long friends list does not flood the server
+local GAP = 1.0             -- seconds between messages, below the client's addon-message throttle
+local MAX_QUEUE = 60        -- messages waiting at most; more are dropped
+local ANSWER_GAP = 60       -- seconds before the same player gets another answer to a request
 
 local L = ns.L
 local chat = C_ChatInfo or {}
@@ -63,7 +65,7 @@ function Share.Decode(message)
 end
 
 function Share:Init(store, settings)
-    self.store, self.settings, self.incoming = store, settings, {}
+    self.store, self.settings, self.incoming, self.answered = store, settings, {}, {}
     if type(settings.shareOnInspect) ~= "boolean" then settings.shareOnInspect = true end
     ns.Call(chat.RegisterAddonMessagePrefix, PREFIX)
     self.enabled = type(chat.SendAddonMessage) == "function"
@@ -80,6 +82,7 @@ end
 
 local function send(channel, target)
     for _, message in ipairs(Share.Encode(Share.store.unlocked or {})) do
+        if #queue >= MAX_QUEUE then break end
         queue[#queue + 1] = { message, channel, target }
     end
     if not sending then sending = true; pump() end
@@ -99,7 +102,9 @@ end
 function Share:Send(where)
     if not self.enabled then return ns.Print(L("SHARE_UNAVAILABLE")) end
     if where == "group" then
-        local channel = ns.Call(IsInRaid) and "RAID" or ns.Call(IsInGroup) and "PARTY"
+        local instance, home = _G.LE_PARTY_CATEGORY_INSTANCE, _G.LE_PARTY_CATEGORY_HOME
+        local channel = instance and ns.Call(IsInGroup, instance) and "INSTANCE_CHAT"
+            or ns.Call(IsInRaid, home) and "RAID" or ns.Call(IsInGroup, home) and "PARTY"
         if not channel then return ns.Print(L("SHARE_NO_GROUP")) end
         send(channel)
     elseif where == "guild" then
@@ -135,22 +140,32 @@ function Share:Store(sender, list)
     for position = MAX_FRIENDS + 1, #names do friends[names[position]] = nil end
 end
 
-function Share:Receive(message, sender)
+function Share:Receive(message, sender, channel)
     if type(sender) ~= "string" or sender == "" then return end
     local me = ns.Call(UnitName, "player")
     if shortName(sender) == me then return end
     if message == "Q" .. VERSION then
-        if self.settings.shareOnInspect then send("WHISPER", sender) end
+        local now = time()
+        local last = self.answered[sender]
+        local tooSoon = last and now - last < ANSWER_GAP
+        if channel ~= "WHISPER" or not self.settings.shareOnInspect or tooSoon then return end
+        self.answered[sender] = now
+        send("WHISPER", sender)
         return
     end
     local part, parts, list = Share.Decode(message)
     if not part then return end
     local pending = self.incoming[sender]
-    if not pending or pending.parts ~= parts or part == 1 then pending = { parts = parts, got = 0, list = {} } end
+    if part == 1 then
+        pending = { parts = parts, nextPart = 1, list = {} }
+    elseif not pending or pending.parts ~= parts or pending.nextPart ~= part then
+        self.incoming[sender] = nil   -- a part is missing or repeated: drop the whole share
+        return
+    end
     for id, record in pairs(list) do pending.list[id] = record end
-    pending.got = pending.got + 1
+    pending.nextPart = part + 1
     self.incoming[sender] = pending
-    if pending.got < parts then return end
+    if part < parts then return end
     self.incoming[sender] = nil
     local name = shortName(sender)
     self:Store(name, pending.list)
@@ -191,8 +206,8 @@ local frame = CreateFrame("Frame")
 frame:SetScript("OnEvent", function(_, event, ...)
     if not ns.ready then return end
     if event == "CHAT_MSG_ADDON" then
-        local prefix, message, _, sender = ...
-        if prefix == PREFIX then Share:Receive(message, sender) end
+        local prefix, message, channel, sender = ...
+        if prefix == PREFIX then Share:Receive(message, sender, channel) end
     else
         Share:HookInspect()
     end

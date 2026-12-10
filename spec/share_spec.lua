@@ -64,6 +64,10 @@ describe("sharing achievements", function()
         local last = sentMessages(w)[3]
         assert.same({ "WHISPER", "Thrall" }, { last[3], last[4] })
         assert.equals(3, #sentMessages(w))
+        w.instanceGroup = true
+        Share:Send("group")
+        w.flush()
+        assert.equals("INSTANCE_CHAT", sentMessages(w)[4][3])
     end)
 
     it("keep what others shared and compare it in the achievements tab", function()
@@ -87,8 +91,14 @@ describe("sharing achievements", function()
         deliver(w, "Thrall-Forever", "Q1")
         w.flush()
         assert.same({ "WHISPER", "Thrall-Forever" }, { sentMessages(w)[1][3], sentMessages(w)[1][4] })
-        w.env.WayfarersTaleCharDB.settings.shareOnInspect = false
         deliver(w, "Thrall-Forever", "Q1")
+        w.flush()
+        assert.equals(1, #sentMessages(w))
+        w.fire("CHAT_MSG_ADDON", "WayfarersTale", "Q1", "GUILD", "Rexxar-Forever")
+        w.flush()
+        assert.equals(1, #sentMessages(w))
+        w.env.WayfarersTaleCharDB.settings.shareOnInspect = false
+        deliver(w, "Garrosh-Forever", "Q1")
         w.flush()
         assert.equals(1, #sentMessages(w))
         assert.is_true(Share:Request("Jaina-Forever"))
@@ -96,6 +106,19 @@ describe("sharing achievements", function()
         assert.equals("Q1", sentMessages(w)[2][2])
         deliver(w, "Jaina-Forever", Share.Encode({ diarist = { at = 1765370000 } })[1])
         assert.equals("Jaina", w.ns.Window.compare.name)
+    end)
+
+    it("drop a share when a part is missing", function()
+        local w, Share, A = world()
+        local unlocked = {}
+        for index = 1, 31 do unlocked[A.list[index].id] = { at = 1765370000 } end
+        local messages = Share.Encode(unlocked)
+        assert.is_true(#messages >= 2)
+        deliver(w, "Thrall-Forever", messages[#messages])
+        assert.is_nil(A.db.friends.Thrall)
+        deliver(w, "Thrall-Forever", messages[1])
+        for index = 2, #messages do deliver(w, "Thrall-Forever", messages[index]) end
+        assert.is_table(A.db.friends.Thrall)
     end)
 
     it("add a button to the inspect window once it exists", function()

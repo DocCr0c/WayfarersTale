@@ -156,7 +156,8 @@ function M.new(options)
         local who = member(unit)
         return who ~= nil and who.quests ~= nil and who.quests[questID] == true
     end
-    env.IsInRaid = function() return world.raid == true end
+    env.LE_PARTY_CATEGORY_HOME, env.LE_PARTY_CATEGORY_INSTANCE = 1, 2
+    env.IsInRaid = function(category) return category ~= 2 and world.raid == true end
     env.GetNumGroupMembers = function() return #world.group end
     env.GetNumSubgroupMembers = function() return #world.group end
     env.UnitName = function(unit)
@@ -181,7 +182,10 @@ function M.new(options)
         GetFriendInfoByIndex = function(position) return world.friends[position] end,
     }
     env.IsInGuild = function() return world.guild == true end
-    env.IsInGroup = function() return #world.group > 0 end
+    env.IsInGroup = function(category)
+        if category == 2 then return world.instanceGroup == true end
+        return #world.group > 0
+    end
     env.Ambiguate = function(name) return (name:match("^[^%-]+")) end
     env.UnitIsPlayer = function(unit) return unit ~= nil end
     -- The player: options.race/class (IDs), options.faction; world.completed = { [questID] = true }.
