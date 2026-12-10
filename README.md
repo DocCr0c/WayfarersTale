@@ -14,7 +14,7 @@ your guide or the quest you are working on.
 
 ## Status
 
-📜 **Version 1.4.1.** Stories for 3454 quests in German and English. Horde (and quests open
+📜 **Version 1.4.2.** Stories for 3454 quests in German and English. Horde (and quests open
 to both factions): the levelling route from the Valley of Trials to Silithus (level 1–60), the Undead and Tauren
 starting lands, the capitals, the dungeons and raids, and the new WoW: Forever areas (Mount Hyjal, Riverglades,
 Shen'dralas, Zephras Isle, the Darkspear Islands and the new dungeons). Alliance: the starting lands (Northshire and

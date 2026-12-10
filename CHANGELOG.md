@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.4.2 – 2026-12-10
+
+The window closes with the map again.
+
 - The window closes together with the map when it opened with the quest log, also when no quest details were
   shown.
 
