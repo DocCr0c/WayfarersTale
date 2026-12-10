@@ -73,6 +73,8 @@ return {
         { key = "loch-modan", zone = 38 }, -- Loch Modan, around Thelsamar
         { key = "darkshore", zone = 148 }, -- Darkshore, around Auberdine
         { key = "redridge-mountains", zone = 44 }, -- Redridge Mountains, around Lakeshire
+        { key = "duskwood", zone = 10 }, -- Duskwood, around Darkshire
+        { key = "wetlands", zone = 11 }, -- Wetlands, around Menethil Harbor
         -- Class quests QuestieDB files under a class instead of a zone (sort keys); stories set the real zone
         { key = "class-mage", zone = -161 }, -- Mage class quests
         { key = "class-shaman", zone = -82 }, -- Shaman class quests
