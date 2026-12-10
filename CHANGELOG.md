@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+## 1.3.0 – 2026-12-10
+
+The whole Alliance levelling route, from level 1 to 60. Please report any error as an issue.
+
+- Stories for 489 more Alliance quests in 29 zones, German and English: Riverglades, Mount Hyjal and Felwood,
+  Feralas and Desolace, Stranglethorn Vale and the south, the Plaguelands and Alterac Mountains, Dustwallow Marsh,
+  Tanaris and Azshara, and the Badlands to the Hinterlands. Stories for 3296 quests in total.
+
 ## 1.2.0 – 2026-12-10
 
 The Alliance levelling route up to level 30. Please report any error as an issue.
