@@ -69,6 +69,10 @@ return {
         { key = "dun-morogh", zone = 1 }, -- Dun Morogh, around Kharanos
         { key = "shadowglen", zone = 188 }, -- Night elf starting area
         { key = "teldrassil", zone = 141 }, -- Teldrassil, around Dolanaar
+        { key = "westfall", zone = 40 }, -- Westfall, around Sentinel Hill
+        { key = "loch-modan", zone = 38 }, -- Loch Modan, around Thelsamar
+        { key = "darkshore", zone = 148 }, -- Darkshore, around Auberdine
+        { key = "redridge-mountains", zone = 44 }, -- Redridge Mountains, around Lakeshire
         -- Class quests QuestieDB files under a class instead of a zone (sort keys); stories set the real zone
         { key = "class-mage", zone = -161 }, -- Mage class quests
         { key = "class-shaman", zone = -82 }, -- Shaman class quests
