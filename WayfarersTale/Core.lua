@@ -45,6 +45,11 @@ local function installHooks()
             hooked[name] = true
         end
     end
+    -- Closing the map hides the quest log inside it; the map's own OnHide covers clients that do not pass it on.
+    if not hooked.map and type(WorldMapFrame) == "table" and type(WorldMapFrame.HookScript) == "function" then
+        WorldMapFrame:HookScript("OnHide", function() ns.Call(ns.Window.QuestLogHidden, ns.Window) end)
+        hooked.map = true
+    end
 end
 
 local function initialise()

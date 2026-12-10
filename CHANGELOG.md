@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- The window closes together with the map when it opened with the quest log, also when no quest details were
+  shown.
+
 ## 1.4.1 – 2026-12-10
 
 Two fixes for the journal and the window.

@@ -618,7 +618,10 @@ function Window:Place()
     local frame = self.frame
     if not frame then return end
     frame:ClearAllPoints()
-    self.attached = self.settings.attach and self.questLog ~= nil and ns.Quest.IsLogVisible()
+    -- The quest log frame itself counts: its details pane is often still hidden right after it opened.
+    local log = self.questLog
+    self.attached = self.settings.attach and log ~= nil
+        and (ns.Call(log.IsVisible, log) == true or ns.Quest.IsLogVisible())
     local point = self.settings.point
     if self.attached then
         frame:SetPoint("TOPLEFT", outerFrame(self.questLog), "TOPRIGHT", 4, 0)
@@ -647,6 +650,7 @@ function Window:Open(tab, fromTab)
 end
 
 function Window:Hide()
+    self.withLog = nil
     if self.frame then self.frame:Hide() end
 end
 
@@ -675,12 +679,14 @@ function Window:QuestLogShown(questLog)
     if self:Ensure() then
         self.frame:Hide() -- re-place even when it was already open on its own
         self:Open("story")
+        self.withLog = true
     end
 end
 
+-- Closes the window when it was opened with the quest log or sits beside it.
 function Window:QuestLogHidden()
-    if self.attached then
-        self.attached = false
+    if self.attached or self.withLog then
+        self.attached, self.withLog = false, nil
         self:Hide()
     end
 end
