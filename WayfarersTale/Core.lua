@@ -45,6 +45,7 @@ local function initialise()
     ns.Window:Init(db.settings)
     ns.Zones:Init(db.zones, db.settings)
     ns.Achievements:Init(db.achievements, db.zones)
+    ns.Share:Init(db.achievements, db.settings)
     ns.ready = true
     ns.Focus:RegisterBuiltInSources()
     installHooks()

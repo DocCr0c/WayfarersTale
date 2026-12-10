@@ -167,6 +167,23 @@ function M.new(options)
     env.UnitIsUnit = function(a, b) return a == b or b == "player" and (member(a) or {}).me == true end
     env.UnitIsVisible = function(unit) local who = member(unit); return who ~= nil and who.visible == true end
     env.UNKNOWNOBJECT = "Unknown"
+    -- Addon messages sent: world.sent = { { prefix, message, channel, target }, ... }; friends, guild.
+    world.sent = {}
+    env.C_ChatInfo = {
+        RegisterAddonMessagePrefix = function() return true end,
+        SendAddonMessage = function(prefix, message, channel, target)
+            table.insert(world.sent, { prefix, message, channel, target })
+        end,
+    }
+    world.friends = options.friends or {}
+    env.C_FriendList = {
+        GetNumFriends = function() return #world.friends end,
+        GetFriendInfoByIndex = function(position) return world.friends[position] end,
+    }
+    env.IsInGuild = function() return world.guild == true end
+    env.IsInGroup = function() return #world.group > 0 end
+    env.Ambiguate = function(name) return (name:match("^[^%-]+")) end
+    env.UnitIsPlayer = function(unit) return unit ~= nil end
     -- The player: options.race/class (IDs), options.faction; world.completed = { [questID] = true }.
     world.completed = options.completed or {}
     env.C_QuestLog.IsQuestFlaggedCompleted = function(questID) return world.completed[questID] or nil end

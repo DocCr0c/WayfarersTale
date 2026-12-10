@@ -135,7 +135,7 @@ local function scrollArea(page, below)
     end)
     return child, bar
 end
-Window.ScrollArea, Window.TEXT_WIDTH = scrollArea, TEXT_WIDTH
+Window.ScrollArea, Window.TEXT_WIDTH, Window.InkButton, Window.Outline = scrollArea, TEXT_WIDTH, inkButton, outline
 
 -- The frame the quest log lives in (the world map on retail-style clients).
 local function outerFrame(frame)
@@ -275,8 +275,34 @@ function Window:BuildSettings(page)
     companionText:SetPoint("LEFT", self.companionCheck, "RIGHT", 2, 0)
     companionText:SetText(L("OPT_COMPANIONS"))
 
+    -- Sharing achievements: three buttons in a row, and whether others may look at them when inspecting.
+    local shareText = label(page, "GameFontHighlight", INK)
+    shareText:SetPoint("TOPLEFT", self.companionCheck, "BOTTOMLEFT", 4, -12)
+    shareText:SetText(L("OPT_SHARE"))
+    local buttonWidth, previous = (WIDTH - 2 * PAD - 12) / 3, nil
+    self.shareButtons = {}
+    for _, where in ipairs({ "friends", "group", "guild" }) do
+        local button = inkButton(page, L("SHARE_" .. where), buttonWidth, function() ns.Share:Send(where) end)
+        outline(button)
+        if previous then
+            button:SetPoint("LEFT", previous, "RIGHT", 6, 0)
+        else
+            button:SetPoint("TOPLEFT", shareText, "BOTTOMLEFT", 0, -6)
+        end
+        self.shareButtons[where], previous = button, button
+    end
+    self.inspectCheck = CreateFrame("CheckButton", nil, page, "UICheckButtonTemplate")
+    self.inspectCheck:SetSize(26, 26)
+    self.inspectCheck:SetPoint("TOPLEFT", self.shareButtons.friends, "BOTTOMLEFT", -4, -6)
+    self.inspectCheck:SetScript("OnClick", function(check)
+        settings.shareOnInspect = check:GetChecked() and true or false
+    end)
+    local inspectText = label(page, "GameFontHighlight", INK)
+    inspectText:SetPoint("LEFT", self.inspectCheck, "RIGHT", 2, 0)
+    inspectText:SetText(L("OPT_SHARE_INSPECT"))
+
     local hint = label(page, "GameFontHighlightSmall", FADED)
-    hint:SetPoint("TOPLEFT", self.companionCheck, "BOTTOMLEFT", 4, -16)
+    hint:SetPoint("TOPLEFT", self.inspectCheck, "BOTTOMLEFT", 4, -12)
     hint:SetWidth(WIDTH - 2 * PAD)
     hint:SetText(L("SETTINGS_HINT"))
 end
@@ -570,6 +596,7 @@ function Window:Update()
     self.attachCheck:SetChecked(self.settings.attach)
     self.zoneCheck:SetChecked(self.settings.zoneIntro)
     self.companionCheck:SetChecked(self.settings.companions)
+    self.inspectCheck:SetChecked(self.settings.shareOnInspect)
     self.sizeButton:SetText(L("OPT_SIZE"):format(L("SIZE_" .. self.settings.size)))
     if self.tab == "story" then
         self:UpdateStory()
