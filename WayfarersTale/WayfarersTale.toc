@@ -4,7 +4,7 @@
 ## Notes-deDE: Kurze, spoilerfreie Geschichten zu deinen Quests. Läuft allein; RestedXP und Questie sind optional.
 ## Author: DocCr0c
 ## IconTexture: Interface\AddOns\WayfarersTale\Media\Icon
-## Version: 0.7.0-beta.1
+## Version: 1.0.0
 ## X-License: GPL-3.0-or-later
 ## X-Curse-Project-ID: 1861042
 ## OptionalDeps: RXPGuides, Questie, Polestar, Spoken, ForeverCore

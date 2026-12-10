@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+## 1.0.0 – 2026-12-10
+
+First full release: the same content as 0.7.0-beta.1, now published as a regular release instead of a beta.
+**Not tested in game:** lint, unit tests with WoW API stand-ins and the data checks pass, but the addon has not
+been played with yet. Please report any error as an issue.
+
+- Stories for 2196 Horde quests (and quests open to both factions) and zone introductions for all 96 zones of
+  WoW: Forever, German and English. Not tested in game.
+
 ## 0.7.0-beta.1 – 2026-12-09
 
 Seventh beta: every zone now has an introduction. **Still not tested in game:** lint, unit tests with WoW API

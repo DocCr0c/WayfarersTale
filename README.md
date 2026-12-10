@@ -14,7 +14,7 @@ your guide or the quest you are working on.
 
 ## Status
 
-🧪 **Beta 0.7.0-beta.1, not tested in game yet.** Stories for 2196 Horde quests (and quests open to both factions)
+📜 **Version 1.0.0, not tested in game yet.** Stories for 2196 Horde quests (and quests open to both factions)
 in German and English: the levelling route from the Valley of Trials to Silithus (level 1–60), the Undead and Tauren
 starting lands, the capitals, the dungeons and raids, and the new WoW: Forever areas (Mount Hyjal, Riverglades,
 Shen'dralas, Zephras Isle, the Darkspear Islands and the new dungeons). A reading window in parchment style shows them.
@@ -52,7 +52,7 @@ Everything passes the automatic checks, but nothing has been played with the add
 ## Installation
 
 1. Download `WayfarersTale-<version>.zip` from the newest entry under
-   [Releases](https://github.com/DocCr0c/WayfarersTale/releases) (betas are marked "Pre-release").
+   [Releases](https://github.com/DocCr0c/WayfarersTale/releases) (betas, if any, are marked "Pre-release").
 2. Extract the folders `WayfarersTale` and `WayfarersTale_Data_*` (language packs, loaded only when needed)
    to `World of Warcraft/_forever_/Interface/AddOns/`.
 3. If the addon is missing from the in-game addon list, tick "Load out of date AddOns" there.
