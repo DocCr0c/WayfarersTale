@@ -14,6 +14,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:10717"] = "Kim'jaels Kompass",
         ["item:10718"] = "Kim'jaels Wizzlegoober",
         ["item:10722"] = "Kim'jaels gefülltes Huhn",
+        ["item:10958"] = "Hilarys Halskette",
         ["item:10999"] = "Ironfel",
         ["item:11018"] = "Un'Goro-Erde",
         ["item:11112"] = "Forscherausrüstung",
@@ -42,6 +43,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:12355"] = "Talisman der Verderbnis",
         ["item:12360"] = "Arkanitbarren",
         ["item:1256"] = "Kristalltangwedel",
+        ["item:1260"] = "Tharil'zuns Kopf",
+        ["item:1262"] = "Fässchen Donnerbräu",
         ["item:12738"] = "Dalsons Plumpskloschlüssel",
         ["item:12739"] = "Dalsons Schrankschlüssel",
         ["item:12753"] = "Schattenhaut",
@@ -51,6 +54,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:12900"] = "Annalen von Darrowshire",
         ["item:12954"] = "Davils Buchband",
         ["item:12955"] = "Redpaths Schild",
+        ["item:1309"] = "Oslows Werkzeugkasten",
         ["item:13176"] = "Geißeldaten",
         ["item:13180"] = "Weihwasser von Stratholme",
         ["item:13512"] = "Fläschchen mit oberster Macht",
@@ -87,6 +91,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:18962"] = "Zornstachels Drüsen",
         ["item:19023"] = "Katooms bester Köder",
         ["item:19034"] = "Lards Brotzeit",
+        ["item:1939"] = "Schlauch mit süßem Rum",
+        ["item:1941"] = "Fässlein mit Merlot",
+        ["item:1942"] = "Flasche mit Fusel",
         ["item:2004"] = "Grelin Whitebeards Tagebuch",
         ["item:20407"] = "Twilightkultistenrobe",
         ["item:20466"] = "Vyrals Siegelring",
@@ -208,8 +215,10 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:3564"] = "Eisenlieferung",
         ["item:3575"] = "Eisenbarren",
         ["item:3601"] = "Schreiben des Syndikats",
+        ["item:3614"] = "Jaulers Tatze",
         ["item:3616"] = "Gedankenauge",
         ["item:3626"] = "Kopf von Baron Vardus",
+        ["item:3631"] = "Stopfwansts Hauer",
         ["item:3657"] = "Stadtverzeichnis von Hillsbrad",
         ["item:3693"] = "Humberts Schwert",
         ["item:3708"] = "Helculars Rute",
@@ -315,6 +324,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10666"] = "Gordo",
         ["npc:10667"] = "Chromie",
         ["npc:1068"] = "Gorn",
+        ["npc:1070"] = "Deputy Feldon",
         ["npc:1073"] = "Ashlan Stonesmirk",
         ["npc:10737"] = "Shy-Rotam",
         ["npc:10739"] = "Mulgris Deepriver",
@@ -870,6 +880,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:256083"] = "Riaani Nightwind",
         ["npc:256222"] = "Ketharas",
         ["npc:256247"] = "Belathaan Brightwish",
+        ["npc:256390"] = "Marcy Baker",
         ["npc:256418"] = "Krom'rosh",
         ["npc:256626"] = "Fennar Mossmane",
         ["npc:256627"] = "Älteste Mistpaw",
@@ -935,6 +946,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:261367"] = "Terry Longdrink",
         ["npc:2614"] = "Argentumsanitäter",
         ["npc:262399"] = "Gelinda Coppergleam",
+        ["npc:263"] = "Lord Ello Ebonlocke",
         ["npc:263113"] = "Myriaal Mistwake",
         ["npc:263190"] = "Tan'jani",
         ["npc:263367"] = "Sleebo Fizzlespout",
@@ -1083,6 +1095,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3063"] = "Krang Stonehoof",
         ["npc:3065"] = "Yaw Sharpmane",
         ["npc:3066"] = "Narm Skychaser",
+        ["npc:313"] = "Theocritus",
         ["npc:3139"] = "Gar'Thok",
         ["npc:3140"] = "Lar Prowltusk",
         ["npc:3142"] = "Orgnil Soulscar",
@@ -1131,27 +1144,33 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3390"] = "Apotheker Helbrim",
         ["npc:3391"] = "Gazlowe",
         ["npc:3407"] = "Sian'dur",
+        ["npc:341"] = "Großknecht Oslow",
         ["npc:3412"] = "Nogg",
         ["npc:3413"] = "Sovik",
         ["npc:3418"] = "Kirge Sternhorn",
         ["npc:3419"] = "Apothekerin Zamah",
+        ["npc:342"] = "Martie Jainrose",
         ["npc:3421"] = "Feegly der Verbannte",
         ["npc:3428"] = "Korran",
         ["npc:3429"] = "Thork",
+        ["npc:343"] = "Küchenchefin Breanna",
         ["npc:3430"] = "Quetschzahn",
         ["npc:3432"] = "Mankrik",
         ["npc:3433"] = "Tatternack Steelforge",
+        ["npc:344"] = "Magistrat Solomon",
         ["npc:3441"] = "Melor Stonehoof",
         ["npc:3442"] = "Sputtervalve",
         ["npc:3446"] = "Mebok Mizzyrix",
         ["npc:3448"] = "Tonga Runetotem",
         ["npc:3449"] = "Darsok Swiftdagger",
         ["npc:3453"] = "Werftmeister Dizzywig",
+        ["npc:346"] = "Barkeeper Daniels",
         ["npc:3464"] = "Gazrog",
         ["npc:3465"] = "Gilthares Firebough",
         ["npc:3483"] = "Jahan Hawkwing",
         ["npc:3484"] = "Kil'hala",
         ["npc:3489"] = "Zargh",
+        ["npc:349"] = "Corporal Keeshan",
         ["npc:3514"] = "Tenaron Stormgrip",
         ["npc:3515"] = "Corithras Moonrage",
         ["npc:3516"] = "Erzdruide Fandral Staghelm",
@@ -1184,6 +1203,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3692"] = "Volcor",
         ["npc:3693"] = "Terenthis",
         ["npc:3701"] = "Tharnariun Treetender",
+        ["npc:379"] = "Darcy",
+        ["npc:381"] = "Dockmeister Baren",
+        ["npc:382"] = "Marshal Marris",
         ["npc:383"] = "Jason Mathers",
         ["npc:3836"] = "Gebirgsjägerin Pebblebitty",
         ["npc:3838"] = "Vesprystus",
@@ -1206,6 +1228,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4074"] = "XT:9",
         ["npc:40833"] = "Tiala Weißmähne",
         ["npc:4092"] = "Lariia",
+        ["npc:415"] = "Verner Osgood",
         ["npc:41861"] = "Fayran Elthas",
         ["npc:4198"] = "Braelyn Firehand",
         ["npc:4200"] = "Laird",
@@ -1242,6 +1265,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4629"] = "Rennstreckenleiter Zherin",
         ["npc:4630"] = "Pozzik",
         ["npc:4631"] = "Werftmeister Lozgil",
+        ["npc:464"] = "Wache Parker",
+        ["npc:466"] = "General Marcus Jonathan",
         ["npc:4706"] = "Razzeric",
         ["npc:4708"] = "Shreev",
         ["npc:4709"] = "Zamek",
@@ -1265,6 +1290,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:49808"] = "Grenhild Darktalon",
         ["npc:4983"] = "Ogron",
         ["npc:5087"] = "Do'gol",
+        ["npc:514"] = "Schmied Argus",
         ["npc:5204"] = "Apothekerin Zinge",
         ["npc:523"] = "Thor",
         ["npc:5353"] = "Itharius",
@@ -1438,10 +1464,14 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:878"] = "Späher Galiaan",
         ["npc:8888"] = "Franclorn Forgewright",
         ["npc:8929"] = "Prinzessin Moira Bronzebeard",
+        ["npc:8962"] = "Hilary",
+        ["npc:8965"] = "Shawn",
+        ["npc:900"] = "Büttel Conacher",
         ["npc:9017"] = "Lord Incendius",
         ["npc:9019"] = "Imperator Dagran Thaurissan",
         ["npc:9020"] = "Kommandant Gor'shak",
         ["npc:9026"] = "Übermeister Pyron",
+        ["npc:903"] = "Wache Howe",
         ["npc:9033"] = "General Zornesschmied",
         ["npc:9076"] = "Ghede",
         ["npc:9077"] = "Kriegsherr Goretooth",
@@ -1516,6 +1546,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["object:654121"] = "Geschmückte Waffenscheide",
         ["object:661778"] = "Statue von Malorne",
         ["zone:1"] = "Dun Morogh",
+        ["zone:10"] = "Dämmerwald",
         ["zone:11"] = "Sumpfland",
         ["zone:12"] = "Wald von Elwynn",
         ["zone:130"] = "Silberwald",
@@ -2558,6 +2589,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Test des Glaubens",
             ["zone"] = "Tausend Nadeln",
         },
+        [115] = {
+            ["chain"] = {
+                ["prev"] = 20,
+            },
+            ["narrative"] = "Die Zauberkundigen der Blackrock tragen Mitternachtskugeln bei sich, die von dämonischer Magie durchdrungen sind, und richten damit unter den Verteidigern schweren Schaden an. Marshal Marris will diese finsteren Werkzeuge aus dem Kampf entfernen und sicher vernichten lassen. Nimm den Orcs drei Mitternachtskugeln ab und bring sie dem Marshal. Jede Kugel, die du erbeutest, nimmt dem Feind einen gefährlichen Vorteil.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Orcs setzen dunkle Magie gegen Seenhain ein.",
+            ["title"] = "Schattenmagie",
+            ["zone"] = "Rotkammgebirge",
+        },
         [1150] = {
             ["chain"] = {
                 ["next"] = 1151,
@@ -2628,6 +2670,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Weg führt nach Undercity.",
             ["title"] = "Test der Lehre",
             ["zone"] = "Tausend Nadeln",
+        },
+        [116] = {
+            ["narrative"] = "Der Krieg mit den Orcs hat die Lieferungen ins Gasthaus von Seenhain aufgehalten, und Barkeeper Daniels sieht mit Sorge, wie seine Regale sich leeren. Ausgerechnet jetzt brauchen die Leute einen Schluck, um die Nerven zu beruhigen. Besorg ihm ein Fässchen Donnerbräu, ein Fässlein mit Merlot, eine Flasche mit Fusel und einen Schlauch mit süßem Rum. Die Getränke findest du nicht alle an einem Ort, also stell dich auf eine kleine Reise ein.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Im Gasthaus von Seenhain geht der Vorrat zur Neige.",
+            ["title"] = "Trockene Zeiten",
+            ["zone"] = "Rotkammgebirge",
         },
         [1160] = {
             ["chain"] = {
@@ -2773,6 +2823,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Goblin-Sponsoring",
             ["zone"] = "Tausend Nadeln",
         },
+        [118] = {
+            ["chain"] = {
+                ["next"] = 119,
+            },
+            ["narrative"] = "Um die Wachen von Seenhain auszurüsten, hat Verner Osgood so viel Eisen verbraucht, dass für die Pferde im Stall nichts mehr übrig ist. Ohne neue Hufeisen kommen die Tiere nicht weit, und in Kriegszeiten ist ein gutes Pferd unbezahlbar. Bring Verners Nachricht zu Schmied Argus nach Goldhain im Wald von Elwynn und hoffe, dass der Schmied eine Lieferung entbehren kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Pferde von Seenhain brauchen neue Hufeisen.",
+            ["title"] = "Der Preis für Hufeisen",
+            ["zone"] = "Rotkammgebirge",
+        },
         [1180] = {
             ["chain"] = {
                 ["next"] = 1181,
@@ -2890,6 +2951,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Sicherheit zuerst",
             ["zone"] = "Tausend Nadeln",
         },
+        [119] = {
+            ["chain"] = {
+                ["prev"] = 118,
+            },
+            ["narrative"] = "Sorgfältig hat Schmied Argus die Hufeisen, die Verner Osgood so dringend braucht, in eine Kiste gepackt. Obenauf hat er eine Notiz für Verner befestigt, die dieser unbedingt lesen soll. Bring die Kiste mit Hufeisen zurück ins Rotkammgebirge und übergib sie Verner. Dann können die Pferde im Stall endlich wieder beschlagen werden, und Seenhain hat eine Sorge weniger.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Kiste Hufeisen muss zurück ins Rotkammgebirge.",
+            ["title"] = "Zurück zu Verner",
+            ["zone"] = "Rotkammgebirge",
+        },
         [1190] = {
             ["chain"] = {
                 ["next"] = 1194,
@@ -2985,6 +3057,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Volksmiliz",
             ["zone"] = "Westfall",
         },
+        [120] = {
+            ["chain"] = {
+                ["next"] = 121,
+            },
+            ["narrative"] = "Die Orcs der Blackrock und die Gnolle setzen Seenhain von allen Seiten zu, und die Verteidiger halten nicht mehr lange stand. Magistrat Solomon hat einen dringenden Bericht verfasst, der um Verstärkung bittet. Bring das Schreiben zu General Marcus Jonathan nach Stormwind und verliere unterwegs keine Zeit. Sobald der General es gelesen hat, will der Magistrat dich so schnell wie möglich wiedersehen, mit welcher Antwort auch immer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Seenhain braucht Hilfe, und jemand muss die Bitte nach Stormwind tragen.",
+            ["title"] = "Botschaft nach Stormwind",
+            ["zone"] = "Rotkammgebirge",
+        },
         [1201] = {
             ["chain"] = {
                 ["next"] = 1202,
@@ -3038,6 +3121,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Jarl braucht Augen",
             ["zone"] = "Marschen von Dustwallow",
         },
+        [121] = {
+            ["chain"] = {
+                ["prev"] = 120,
+            },
+            ["narrative"] = "In Stormwind hat General Marcus Jonathan den Bericht aus Seenhain gelesen, doch über Truppen kann er nicht allein entscheiden, und die Antwort des Königshauses steht noch aus. Damit Magistrat Solomon nicht im Ungewissen bleibt, hat der General ihm einen eigenen Brief geschrieben. Bring das Antwortschreiben zurück nach Seenhain und übergib es dem Magistrat. Jeder Tag, an dem die Stadt auf Nachricht wartet, ist ein Tag, an dem ihre Verteidiger allein kämpfen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der General hat eine Antwort für Seenhain, wenn auch nicht die endgültige.",
+            ["title"] = "Botschaft nach Stormwind",
+            ["zone"] = "Rotkammgebirge",
+        },
         [1218] = {
             ["chain"] = {
                 ["next"] = 1206,
@@ -3048,6 +3142,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Eintopf braucht Würze.",
             ["title"] = "Feine Gewürze",
             ["zone"] = "Marschen von Dustwallow",
+        },
+        [122] = {
+            ["chain"] = {
+                ["prev"] = 119,
+            },
+            ["narrative"] = "Die Hufeisen aus Goldhain wollen bezahlt sein, und Verner Osgood hat eine Idee, wie er seine Schuld begleichen kann. Die Bauchschuppen schwarzer Drachenwelpen sind bei Schmieden begehrt, und aus dem, was übrig bleibt, ließe sich sogar noch etwas Nützliches für dich fertigen. Erlege die schwarzen Großdrachenwelpen in den Bergen und bring Verner sechs Welpenbauchschuppen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Verner Osgood hat Schulden, und Drachenschuppen könnten sie begleichen.",
+            ["title"] = "Bauchschuppen",
+            ["zone"] = "Rotkammgebirge",
         },
         [1221] = {
             ["narrative"] = "Blaulaubknollen wachsen tief unter der Erde des Krals von Razorfen und sind schwer zu finden, doch Mebok Mizzyrix zahlt gut für die seltene Delikatesse. Er stellt dir eine Kiste mit Löchern, einen Leitstecken und eine Anleitung für Schnüffelnasenziesel bereit. Lass im Kral ein Ziesel nach den Knollen schnüffeln und bring Mebok sechs Stück samt Kiste und Stecken zurück.",
@@ -3088,6 +3193,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der abgetrennte Kopf",
             ["zone"] = "Marschen von Dustwallow",
         },
+        [124] = {
+            ["chain"] = {
+                ["next"] = 126,
+                ["prev"] = 119,
+            },
+            ["narrative"] = "Als wären die Überfälle der Orcs nicht genug, muss Verner Osgood auch noch um seine Pferde fürchten. Gnolle lauern am nördlichen Höhenzug und schnappen sich jedes Tier, das sich zu weit vom Stall entfernt. Zieh in die Hügel und erschlage zehn Schläger der Rotkammgnolle und acht Mystiker der Rotkammgnolle. Wenn ihre Reihen schrumpfen, kann Verner seine Pferde wieder in Ruhe grasen lassen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gnolle machen Jagd auf die Pferde von Seenhain.",
+            ["title"] = "Das Bellen der Gnolle",
+            ["zone"] = "Rotkammgebirge",
+        },
         [1240] = {
             ["chain"] = {
                 ["prev"] = 1239,
@@ -3099,6 +3216,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Troll-Hexendoktor",
             ["zone"] = "Marschen von Dustwallow",
         },
+        [125] = {
+            ["narrative"] = "Für den Wiederaufbau von Seenhain wartet Großknecht Oslow dringend auf sein Werkzeug. Weil die Brücke zerstört ist, sollte es per Boot über den See kommen, doch Orcs griffen das Boot an, und der Kasten versank. Nun liegt Oslows Werkzeugkasten irgendwo auf dem Grund des Immerruhsees. Tauch hinab und hol ihn herauf, bevor dir die Luft ausgeht. Ohne sein Werkzeug kann der Großknecht keinen einzigen Nagel einschlagen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein wichtiger Werkzeugkasten liegt auf dem Grund des Sees.",
+            ["title"] = "Die verlorenen Werkzeuge",
+            ["zone"] = "Rotkammgebirge",
+        },
         [1251] = {
             ["chain"] = {
                 ["next"] = 1321,
@@ -3109,6 +3234,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Schild hat das Feuer überstanden.",
             ["title"] = "Der schwarze Schild",
             ["zone"] = "Marschen von Dustwallow",
+        },
+        [126] = {
+            ["chain"] = {
+                ["prev"] = 124,
+            },
+            ["narrative"] = "Noch immer jagen die Gnolle in den Hügeln über Seenhain, angeführt von einem Rudelführer namens Jauler. Verner Osgood hofft, dass sich das Rudel zerstreut, wenn sein Anführer fällt. Spür Jauler auf, besiege ihn und bring Verner Jaulers Tatze als Beweis. Dann können die Pferde im Stall vielleicht endlich wieder ruhig schlafen, und die Hügel gehören nicht länger den Gnollen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Rudelführer der Gnolle hält die Hügel über Seenhain in Atem.",
+            ["title"] = "Geheul in den Hügeln",
+            ["zone"] = "Rotkammgebirge",
         },
         [1261] = {
             ["chain"] = {
@@ -3149,6 +3285,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Lieutenant Paval Reethe",
             ["zone"] = "Marschen von Dustwallow",
         },
+        [127] = {
+            ["narrative"] = "Die Kundschaft von Dockmeister Baren verlangt nach gefleckten Sonnenfischen, doch sein Vorrat ist erschöpft. Der Immerruhsee ist voll davon, du musst sie nur herausholen. Ob du selbst die Angel auswirfst oder den Murlocs am Ufer ihren Fang abnimmst, ist dem Dockmeister gleich. Bring ihm zehn Sonnenfische, und seine Stammkunden in Seenhain werden wieder zufrieden sein.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Dem Dockmeister von Seenhain gehen die Fische aus.",
+            ["title"] = "Fischhandel",
+            ["zone"] = "Rotkammgebirge",
+        },
         [1270] = {
             ["narrative"] = "Stinki Ignatz freut sich, endlich jemanden zu treffen, der ihn nicht fressen will. Mebok Mizzyrix aus Ratchet hat ihn gut bezahlt, damit er im Sumpf die Blätter einer bestimmten Pflanze für einen Trank sammelt. Doch die Biester der Marschen haben ihn umzingelt, bevor er sie fand. Jetzt braucht er jemanden, der ihm den Rücken freihält.",
             ["review"] = "checked",
@@ -3179,6 +3323,25 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Schwarze Schild",
             ["zone"] = "Marschen von Dustwallow",
         },
+        [128] = {
+            ["narrative"] = "Die Obrigkeit von Seenhain hat ein Kopfgeld auf die Orcs ausgesetzt, die das Rotkammgebirge besetzt halten. Die Berichte nennen die Helden der Blackrock als Anführer ihrer Trupps, und wer sie schwächt, trifft die ganze Streitmacht. Wache Howe zahlt die Belohnung aus. Erschlage fünfzehn Helden der Blackrock und kehr dann zu ihm zurück. Sie sind zäh und gut gerüstet, also geh nicht leichtfertig vor.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Auf die Anführer der Orcs ist ein Kopfgeld ausgesetzt.",
+            ["title"] = "Kopfgeld auf die Blackrocks",
+            ["zone"] = "Rotkammgebirge",
+        },
+        [129] = {
+            ["chain"] = {
+                ["next"] = 130,
+            },
+            ["narrative"] = "Im Gasthaus von Seenhain hat Darcy ein Mittagessen für Wache Parker eingepackt. Der Wachmann patrouilliert auf der Straße nach Dunkelhain, und seit Gnolle und Orcs durch die Hügel streifen, traut sie sich allein nicht dorthin. Bring Parker sein Essen, solange es noch warm ist. Für Darcy ist es nur eine Kleinigkeit, doch für einen hungrigen Wachmann auf einsamer Straße ist es mehr wert als jede Münze.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein hungriger Wachmann wartet auf der Straße nach Dunkelhain auf sein Essen.",
+            ["title"] = "Ein geschenktes Mittagessen",
+            ["zone"] = "Rotkammgebirge",
+        },
         [13] = {
             ["chain"] = {
                 ["next"] = 14,
@@ -3190,6 +3353,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Defias plündern weiter, und die Volksmiliz braucht erneut deine Klinge.",
             ["title"] = "Die Volksmiliz",
             ["zone"] = "Westfall",
+        },
+        [130] = {
+            ["chain"] = {
+                ["next"] = 131,
+                ["prev"] = 129,
+            },
+            ["narrative"] = "Das Mittagessen von Darcy hat Wache Parker sichtlich gerührt, und er möchte sich erkenntlich zeigen. Ein Strauß Blumen wäre genau das Richtige, doch er kann seinen Posten nicht verlassen. Geh in Seenhain zu Martie Jainrose, der Kräuterkundigen, und bitte sie um einen passenden Strauß. Parker bittet dich um Verschwiegenheit: Die Kräuterkundige muss weder wissen, von wem die Blumen kommen, noch, für wen sie bestimmt sind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Wachmann braucht diskrete Hilfe in einer Herzensangelegenheit.",
+            ["title"] = "Besuch im Kräuterladen",
+            ["zone"] = "Rotkammgebirge",
+        },
+        [131] = {
+            ["chain"] = {
+                ["prev"] = 130,
+            },
+            ["narrative"] = "Mit einem Lächeln, als hätte sie das Geheimnis längst erraten, hat Martie Jainrose Narzissen für den Strauß gewählt, frisch und leuchtend gelb. Weitere Fragen stellt sie nicht. Bleibt nur noch der letzte Schritt: Bring den Narzissenstrauß zu Darcy ins Gasthaus von Seenhain. Ob du ihr verrätst, wer die Blumen schickt, überlässt du am besten deinem eigenen Gespür.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Strauß Blumen soll in die richtigen Hände gelangen.",
+            ["title"] = "Narzissen für eine Dame",
+            ["zone"] = "Rotkammgebirge",
         },
         [132] = {
             ["chain"] = {
@@ -3665,6 +3851,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Verbannte der Atal'ai",
             ["zone"] = "Sümpfe des Elends",
         },
+        [143] = {
+            ["chain"] = {
+                ["next"] = 144,
+                ["prev"] = 121,
+            },
+            ["narrative"] = "Auf Soldaten aus Stormwind kann Magistrat Solomon nicht ewig warten, also setzt er auf eine andere Hoffnung. In Westfall hat Gryan Stoutmantle aus Bauern und Vertriebenen eine Volksmiliz aufgestellt, die beweist, dass einfache Leute ihr Land selbst verteidigen können. Der Magistrat hat ein Hilfegesuch an ihn aufgesetzt. Bring den Brief nach Westfall und übergib ihn Stoutmantle persönlich. Vielleicht antworten jene, die selbst Not kennen, wo die Hauptstadt schweigt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Vielleicht findet Seenhain in Westfall die Hilfe, die Stormwind nicht schickt.",
+            ["title"] = "Botschaft nach Westfall",
+            ["zone"] = "Rotkammgebirge",
+        },
         [1430] = {
             ["narrative"] = "Wer in Orgrimmar gut isst, zahlt viel für das Fleisch der riesigen Kriecher an der Küste. Wenn du ohnehin zum Strand gehst, nimmt Dar dir zehn monströse Kriecherbeine ab und verschifft sie in die Hauptstadt.",
             ["review"] = "checked",
@@ -3672,6 +3870,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Kriecherbeine, eine Delikatesse in Orgrimmar.",
             ["title"] = "Frischfleisch",
             ["zone"] = "Sümpfe des Elends",
+        },
+        [144] = {
+            ["chain"] = {
+                ["prev"] = 143,
+            },
+            ["narrative"] = "Mit ernster Miene liest Gryan Stoutmantle das Gesuch aus Seenhain. Seine Volksmiliz führt in Westfall ihren eigenen Krieg gegen die Bruderschaft der Defias, ohne Sold und kaum unterstützt von der Hauptstadt. Die Lage am Immerruhsee bedauert er aufrichtig, und seine Antwort hat er sorgfältig niedergeschrieben. Bring den Brief zurück zu Magistrat Solomon und erzähl ihm, was du vom Kampf in Westfall gesehen hast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gryan Stoutmantle hat eine Antwort für den Magistrat von Seenhain.",
+            ["title"] = "Botschaft nach Westfall",
+            ["zone"] = "Rotkammgebirge",
         },
         [1444] = {
             ["chain"] = {
@@ -3703,6 +3912,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Verbannter will Rache.",
             ["title"] = "Jammal'an der Prophet",
             ["zone"] = "Tempel von Atal'Hakkar",
+        },
+        [145] = {
+            ["chain"] = {
+                ["next"] = 146,
+                ["prev"] = 144,
+            },
+            ["narrative"] = "Weder Stormwind noch Westfall haben Seenhain geholfen, doch Magistrat Solomon gibt nicht auf. Im Dämmerwald hält die Nachtwache von Dunkelhain die Finsternis in Schach, und Lord Ello Ebonlocke, der Herr der Stadt, könnte vielleicht einige Wachen entbehren. Bring ihm den Brief des Magistrats, so schnell du kannst. Die Straße durch den Dämmerwald ist gefährlich: Wölfe, Spinnen und Schlimmeres lauern zwischen den toten Bäumen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein weiterer Hilferuf aus Seenhain, diesmal in den finsteren Dämmerwald.",
+            ["title"] = "Botschaft nach Dunkelhain",
+            ["zone"] = "Rotkammgebirge",
+        },
+        [146] = {
+            ["chain"] = {
+                ["prev"] = 145,
+            },
+            ["narrative"] = "Den Brief aus Seenhain hat Lord Ello Ebonlocke gelesen, und er weiß nur zu gut, wie es ist, vom Königreich vergessen zu werden. Auch Dunkelhain hat vergeblich auf Hilfe aus Stormwind gewartet, und jeder Mann der Nachtwache wird gebraucht, um die Stadt vor den Schrecken des Waldes zu schützen. Seine Antwort hat der Lord in einem Schreiben festgehalten. Bring es zurück zu Magistrat Solomon nach Seenhain.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Lord Ebonlocke hat Seenhain etwas zu sagen.",
+            ["title"] = "Botschaft nach Dunkelhain",
+            ["zone"] = "Rotkammgebirge",
         },
         [1462] = {
             ["narrative"] = "Ein Sapta wirkt nicht ewig, und manchmal geht es verloren, bevor die Prüfung vorüber ist. Ist dir dein Erdsapta abhandengekommen, dann kehr zur Seherin Ravenfeather ins Camp Narache zurück. Die Seherin bereitet dir einen neuen Trank zu, damit dein Geist die Erde erneut wahrnehmen kann und deine Ausbildung weitergeht.",
@@ -3876,6 +4108,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Kobolde haben sich weiter ausgebreitet als gedacht.",
             ["title"] = "Überprüfung der Echokammmine",
             ["zone"] = "Nordhaintal",
+        },
+        [150] = {
+            ["narrative"] = "Murlocs siedeln sich an den Ufern des Immerruhsees an und fischen ihn rücksichtslos leer. Dockmeister Baren fürchtet, dass bald kein Fisch mehr für die Leute von Seenhain übrig bleibt, und zahlt jedem eine Belohnung, der die Murlocs zurückdrängt. Zieh die Ufer entlang, stell dich den Fischmenschen und bring dem Dockmeister acht Murlocflossen als Beweis für deine Arbeit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Am Immerruhsee werden die Fische knapp, und schuld daran sind die Murlocs.",
+            ["title"] = "Murlocwilderer",
+            ["zone"] = "Rotkammgebirge",
         },
         [151] = {
             ["narrative"] = "Der Wagen der Furlbrows ist kaputt, und die Familie sitzt am Straßenrand fest. Am meisten sorgt sich Verna Furlbrow um Graumähne, ihre alte Stute, die völlig erschöpft ist. Ohne Kraft kann das Pferd die beiden nirgendwohin bringen. Auf den Feldern von Westfall findet sich noch Hafer, wenn man weiß, wo man suchen muss. Bring Verna acht Hände voll davon, damit die treue Stute wieder zu Kräften kommt.",
@@ -4164,6 +4404,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Eine unvollendete Aufgabe",
             ["zone"] = "Red Cloud Mesa",
         },
+        [169] = {
+            ["narrative"] = "Der Steckbrief nennt den Orc, der hinter den Überfällen steckt: Gath'Ilzogg. Er lenkt die Angriffe auf das Umland und hat sich in der eroberten Burg Steinwacht verschanzt. Solange er dort sitzt, wird Seenhain keine Ruhe finden. Magistrat Solomon hat ein hohes Kopfgeld ausgesetzt. Kämpf dich in die Burg vor, besiege den Kriegsherrn und bring dem Magistrat seinen Kopf als Beweis.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Steckbrief nennt den Kopf hinter den Überfällen der Orcs.",
+            ["title"] = "GESUCHT: Gath'Ilzogg",
+            ["zone"] = "Rotkammgebirge",
+        },
         [1690] = {
             ["chain"] = {
                 ["next"] = 1691,
@@ -4213,6 +4461,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "GESUCHT: \"Hogger\"",
             ["zone"] = "Wald von Elwynn",
         },
+        [178] = {
+            ["narrative"] = "Als du den verblassten Schattenfellanhänger in die Hand nimmst, erklingt eine Stimme daraus. Sie gehört Theocritus, einem Magier, dem es gelungen ist, sich in die Verbindung einzuklinken, die diese Anhänger zwischen den Gnollen und Morganth knüpfen. Er will das Schmuckstück genauer untersuchen. Bring den Anhänger zu Theocritus an den Turm von Azora im Wald von Elwynn.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein unscheinbarer Anhänger spricht zu dir.",
+            ["title"] = "Wiederbeschaffung für Theocritus",
+            ["zone"] = "Rotkammgebirge",
+        },
         [179] = {
             ["narrative"] = "Im Coldridgetal beißt die Kälte, und wer frisch in Anvilmar ankommt, spürt das zuerst an den Fingern. Sten Stoutarm fertigt Handschuhe, die dem Frost standhalten, doch umsonst gibt es bei ihm nichts. Er braucht Fleisch für seine Vorräte, und die Wölfe im Tal liefern es. Jag sie und bring ihm acht Stücke zähes Wolfsfleisch. Dafür bekommst du wärmere Hände, und Sten hat endlich etwas Ordentliches im Kochtopf.",
             ["review"] = "checked",
@@ -4231,6 +4487,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Bande in roten Kopftüchern macht das Tal unsicher.",
             ["title"] = "Bruderschaft der Diebe",
             ["zone"] = "Nordhaintal",
+        },
+        [180] = {
+            ["narrative"] = "Der Steckbrief gilt Lieutenant Fangor, dem Anführer der Gnolle, die im Dienst von Morganth stehen. Für Seenhain ist er ein gefährlicher Feind, und Magistrat Solomon will ihn ausgeschaltet sehen. Lange genug haben seine Gnolle die Höfe heimgesucht. Das Kopfgeld gibt es aber nur gegen einen eindeutigen Beweis. Spür Fangor auf, besiege ihn und bring dem Magistrat seine Tatze nach Seenhain.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Auf den Anführer der Gnolle ist ein Kopfgeld ausgesetzt.",
+            ["title"] = "GESUCHT: Leutnant Fangor",
+            ["zone"] = "Rotkammgebirge",
         },
         [182] = {
             ["chain"] = {
@@ -4357,6 +4621,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Goblin zahlt für Vergeltung an den Bloodscalp.",
             ["title"] = "Ohren der Bloodscalp",
             ["zone"] = "Schlingendorntal",
+        },
+        [19] = {
+            ["chain"] = {
+                ["prev"] = 20,
+            },
+            ["narrative"] = "Hinterhalte der Orcs haben den Weg zur Burg Steinwacht in eine Todesfalle verwandelt. Marshal Marris hat herausgefunden, wer die Späher der Blackrock anführt: Tharil'zun. Solange er lebt, werden die Überfälle nicht aufhören. Spür den Anführer auf, besiege ihn und bring dem Marshal Tharil'zuns Kopf als Beweis. Es ist eine harte Botschaft, doch eine, die die Blackrock verstehen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Marshal kennt jetzt den Namen hinter den Hinterhalten.",
+            ["title"] = "Tharil'zun",
+            ["zone"] = "Rotkammgebirge",
         },
         [190] = {
             ["chain"] = {
@@ -4707,6 +4982,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Klaue von Scharfkralle",
             ["zone"] = "Ashenvale",
         },
+        [20] = {
+            ["chain"] = {
+                ["next"] = 19,
+            },
+            ["narrative"] = "Die Orcs der Blackrock haben die Burg Steinwacht besetzt und ziehen von dort plündernd durchs Land. Die Bewohner von Seenhain trauen sich kaum noch vor die Tür. Marshal Marris will den Druck auf die Stadt verringern, indem er den Feind dort trifft, wo es wehtut. Zieh gegen die Orcs ins Feld und bring dem Marshal zehn kampferprobte Äxte als Beweis deiner Siege.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Blackrock terrorisieren das Land, und der Marshal sucht Kämpfer.",
+            ["title"] = "Bedrohung durch die Blackrock",
+            ["zone"] = "Rotkammgebirge",
+        },
         [201] = {
             ["narrative"] = "Krazek hat in Booty Bay gehört, dass sich Jäger flussaufwärts vom Lager der Venture Company niedergelassen haben, und angeblich ist Hemet Nesingwary unter ihnen. Er will wissen, wo genau das Lager liegt und was die Jäger dort vorhaben. Finde es und berichte ihm.",
             ["review"] = "checked",
@@ -4878,6 +5164,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Grelins wertvollste Aufzeichnungen sind in die falschen Hände geraten.",
             ["title"] = "Das gestohlene Tagebuch",
             ["zone"] = "Coldridgetal",
+        },
+        [219] = {
+            ["narrative"] = "Tief in einer Höhle der Orcs stößt du auf Corporal Keeshan. Er hat den Angriff überlebt, der seine Einheit aufgerieben hat, doch er ist verwundet und war lange gefangen. Allein schafft er es nicht zurück. Begleite ihn aus der Höhle und durch feindliches Gebiet bis zu Marshal Marris nach Seenhain. Die Orcs werden ihren Gefangenen nicht kampflos ziehen lassen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verwundeter Soldat braucht einen Weg nach Hause.",
+            ["title"] = "Vermisst",
+            ["zone"] = "Rotkammgebirge",
         },
         [22] = {
             ["narrative"] = "Salma Saldean hat für ihre Pastete schon fast alles vorbereitet: Der Teig ist geknetet, die Kräuter sind gehackt, die Soße köchelt auf dem Herd. Nur das Wichtigste fehlt noch, nämlich die Leber. Die wilden Eber, die über die Felder von Westfall streifen, liefern genau das Richtige. Bring Salma acht Geiferzahnlebern, und auf Saldeans Hof gibt es bald ein ordentliches Essen.",
@@ -5188,6 +5482,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der smaragdgrüne Traumfänger",
             ["zone"] = "Teldrassil",
         },
+        [244] = {
+            ["chain"] = {
+                ["next"] = 246,
+            },
+            ["narrative"] = "Auf seiner Patrouille hat Wache Parker Lager der Gnolle nördlich und östlich seiner Straße entdeckt. Noch ist der Weg sicher, doch die Zahl der Lagerfeuer wächst, und dort draußen sammelt sich eine Streitmacht. Seenhain muss gewarnt werden, bevor es zu spät ist. Geh zurück in die Stadt und erstatte Deputy Feldon Bericht über das, was Parker beobachtet hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Wache Parker hat in den Hügeln etwas Beunruhigendes gesehen.",
+            ["title"] = "Eindringende Gnolle",
+            ["zone"] = "Rotkammgebirge",
+        },
         [2440] = {
             ["chain"] = {
                 ["prev"] = 2280,
@@ -5210,6 +5515,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ferocitas der Traumfresser",
             ["zone"] = "Teldrassil",
         },
+        [246] = {
+            ["chain"] = {
+                ["prev"] = 244,
+            },
+            ["narrative"] = "Für die Gnolle im Süden hat Deputy Feldon keinen einzigen Mann übrig. Also bittet er dich, ihre Lager zu durchstreifen und ihre Reihen zu lichten. Erschlage zehn Bastarde der Rotkammgnolle und sechs Wilderer der Rotkammgnolle. Achte beim Kämpfen darauf, wie viele es sind und wie gut sie bewaffnet sind, denn der Deputy muss wissen, wie groß die Gefahr für Seenhain wirklich ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Deputy Feldon muss wissen, wie viele Gnolle sich vor Seenhain sammeln.",
+            ["title"] = "Einschätzung der Gefahr",
+            ["zone"] = "Rotkammgebirge",
+        },
         [247] = {
             ["narrative"] = "Wenn du alle drei Trophäen der Jagd in Ashenvale zusammengetragen hast, erkennt Senani Thunderheart deine Stärke und Ausdauer an. Mit ihrer Belohnung ist die Jagd abgeschlossen.",
             ["review"] = "checked",
@@ -5217,6 +5533,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Das Ende der großen Jagd.",
             ["title"] = "Die Jagd ist abgeschlossen",
             ["zone"] = "Ashenvale",
+        },
+        [248] = {
+            ["chain"] = {
+                ["prev"] = 94,
+            },
+            ["narrative"] = "Durch die Glyphe an der alten Löwenstatue hat Theocritus etwas Seltsames beobachtet: Zwischen Morganth und den Orcs herrscht Streit, doch worum es geht, bleibt im Dunkeln. Um mehr zu erfahren, braucht er eine zweite Glyphe näher bei den Orcs. Steig in den unversehrten Wachturm neben der Burg Steinwacht und versteck die Glyphe von Azora in einem passenden Behälter. Die Orcs dürfen nichts davon bemerken.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Glyphe hat mehr gezeigt, als der Magier erwartet hatte.",
+            ["title"] = "Weitere Beobachtungen",
+            ["zone"] = "Rotkammgebirge",
+        },
+        [249] = {
+            ["chain"] = {
+                ["prev"] = 248,
+            },
+            ["narrative"] = "Die Glyphen haben Theocritus gezeigt, was er befürchtet hat: Morganth sucht nach der Sense von Elune und hat sie womöglich schon gefunden. In den Händen eines solchen Zauberers wäre ihre Macht eine Gefahr für das ganze Königreich. Zum Beobachten bleibt keine Zeit mehr. Dring in den Turm von Ilgalar ein, besiege Morganth und bring seinen Schattenanhänger zu Theocritus am Turm von Azora im Wald von Elwynn.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Zeit des Beobachtens ist vorbei.",
+            ["title"] = "Morganth",
+            ["zone"] = "Rotkammgebirge",
         },
         [2498] = {
             ["chain"] = {
@@ -6912,6 +7250,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Kapitel I",
             ["zone"] = "Schlingendorntal",
         },
+        [34] = {
+            ["narrative"] = "Schon wieder hat Martie Jainrose ihren Garten verwüstet vorgefunden, samt allen Blumen der Saison. Der Übeltäter ist Stopfwanst, ein riesiger Eber, der auf den Feldern rund um ihr Haus umherstreift. Martie hat genug: Mach Jagd auf das Biest und bring ihr Stopfwansts Hauer als Beweis, damit er nie wieder durch ihre Beete pflügt. Auch eine sanftmütige Kräuterkundige hat ihre Grenzen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Eber hat einen Garten in Seenhain auf dem Gewissen.",
+            ["title"] = "Ein ungebetener Gast",
+            ["zone"] = "Rotkammgebirge",
+        },
         [340] = {
             ["narrative"] = "Im zweiten Kapitel geht es um die Jagd auf Tiger und Panther, doch es ist noch lückenhaft. Barnil Stonepot fehlen die Seiten 10, 11, 14 und 16. Bring sie ihm, damit auch dieser Teil des Manuskripts gerettet ist.",
             ["review"] = "checked",
@@ -7807,6 +8153,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Kreuzzug soll fallen, und jemand will Beweise sehen.",
             ["title"] = "Beweise des Ablebens",
             ["zone"] = "Tirisfal",
+        },
+        [3741] = {
+            ["narrative"] = "Beim Angeln hat Hilary ihre Halskette verloren, und ihre Freunde sind sicher, dass sie in den Immerruhsee gefallen ist. Shawn würde selbst danach tauchen, doch die Eltern haben den Kindern streng verboten, in dem See zu schwimmen, in dem Murlocs und andere Gefahren lauern. Such im Wasser bei Seenhain nach Hilarys Halskette und bring sie Hilary zurück. Für ein Kind ist so ein Schmuckstück ein großer Schatz.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Kind in Seenhain vermisst ein kostbares Schmuckstück.",
+            ["title"] = "Hilarys Halskette",
+            ["zone"] = "Rotkammgebirge",
         },
         [375] = {
             ["narrative"] = "Gretchen Dedmar spürt, wie die Kälte des Untods ihren Körper schwächt, und fürchtet, bald auch den Verstand zu verlieren. Mit einer warmen Decke könnte sie Sylvanas weiter dienen. Bring ihr fünf Nachtsaugerpelze und etwas groben Faden, damit sie sich eine nähen kann.",
@@ -19544,6 +19898,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Geist des Windes",
             ["zone"] = "Brachland",
         },
+        [89] = {
+            ["chain"] = {
+                ["prev"] = 125,
+            },
+            ["narrative"] = "Die Brücke am Immerruhsee liegt noch immer in Trümmern, und Seenhain braucht sie dringend. Großknecht Oslow könnte sie wieder aufbauen, doch das verfügbare Eisen wurde während der Orcinvasion zu Waffen geschmiedet, und die Ersatzlieferung haben Gnolle gestohlen. Hol dir das Baumaterial von ihnen zurück: fünf Eisenspitzen und fünf Eisennieten. Dann kann der Großknecht endlich weiterarbeiten, denn jeder Tag ohne Brücke macht der belagerten Stadt das Leben schwerer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ohne Eisen keine Brücke, und das Eisen haben die Gnolle.",
+            ["title"] = "Die Immerruhbrücke",
+            ["zone"] = "Rotkammgebirge",
+        },
         [890] = {
             ["chain"] = {
                 ["next"] = 892,
@@ -20192,6 +20557,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Augen der Beobachter",
             ["zone"] = "Hyjal",
         },
+        [91] = {
+            ["narrative"] = "Morganth bedient sich der Gnolle, um seinen Einfluss im Rotkammgebirge auszudehnen. Für Büttel Conacher und das Gesetz von Seenhain sind sie damit Komplizen eines Verbrechers, und Magistrat Solomon hat ein hartes Vorgehen angeordnet. Stell dich den Gnollen, die solche Anhänger tragen, und bring dem Büttel zehn Schattenfellanhänger als Beweis. Du findest ihn im Rathaus von Seenhain.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das Gesetz von Seenhain greift gegen die Handlanger eines Verbrechers durch.",
+            ["title"] = "Das Gesetz des Solomon",
+            ["zone"] = "Rotkammgebirge",
+        },
         [913] = {
             ["chain"] = {
                 ["next"] = 874,
@@ -20738,6 +21111,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Spur der Verderbnis führt hinauf auf den Hyjal.",
             ["title"] = "Die Quelle der Verderbnis",
             ["zone"] = "Teufelswald",
+        },
+        [92] = {
+            ["narrative"] = "Während des Orcaufstands hat Küchenchefin Breanna ihre ganze Speisekammer aufgebraucht, um die Soldaten satt zu bekommen. Nun möchte sie endlich wieder ihr berühmtes Rotkammgulasch kochen, doch dafür fehlen frische Zutaten. Jage in der Umgebung von Seenhain Kondore, Geiferzähne und Spinnen und bring ihr zähes Kondorfleisch, knuspriges Spinnenfleisch und große Geiferzahnschnauzen, von allem fünf. Wer ihr hilft, bekommt bestimmt die erste Schüssel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "In der Küche von Seenhain fehlen die Zutaten für ein berühmtes Gericht.",
+            ["title"] = "Rotkammgulasch",
+            ["zone"] = "Rotkammgebirge",
         },
         [920] = {
             ["chain"] = {
@@ -23317,6 +23698,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Goblinhändlerin",
             ["zone"] = "Flusslanden",
         },
+        [94] = {
+            ["chain"] = {
+                ["next"] = 248,
+            },
+            ["narrative"] = "Von seinem Turm im Wald von Elwynn aus kann Theocritus Morganth durch ein magisches Auge beobachten, doch in dessen Gedanken kann er nicht blicken. Um mehr über seine Pläne zu erfahren, hat der Magier eine Glyphe vorbereitet, die seine Sicht erweitern soll. Bring die Glyphe von Azora ins Rotkammgebirge und lege sie an der Löwenstatue nahe dem Turm von Ilgalar ab, in dem Morganth haust. Bleib wachsam, so nah an seinem Unterschlupf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Magier will einem gefährlichen Nachbarn genauer auf die Finger schauen.",
+            ["title"] = "Ein wachsames Auge",
+            ["zone"] = "Rotkammgebirge",
+        },
         [940] = {
             ["chain"] = {
                 ["next"] = 952,
@@ -25277,6 +25669,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein weißer Krokilisk macht die Flüsse unsicher.",
             ["title"] = "GESUCHT: Geisterrachen",
             ["zone"] = "Flusslanden",
+        },
+        [95999] = {
+            ["narrative"] = "Der Steckbrief lässt keinen Zweifel: Verbrenner Gar'im führt einen Vorstoß der Orcs an und arbeitet womöglich mit den Blackrock in der Burg Steinwacht zusammen. Seine Zauberkundigen sind gefährlich, und Magistrat Solomon will dem ein Ende setzen. Stell Gar'im, besiege ihn und bring seinen zerbrochenen Stab als Beweis zum Magistrat nach Seenhain. Die Stadt hat schon genug Feuer gesehen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Steckbrief gilt einem Orc, der das Feuer liebt.",
+            ["title"] = "GESUCHT: Verbrenner Gar'im",
+            ["zone"] = "Rotkammgebirge",
         },
         [96] = {
             ["chain"] = {
@@ -27368,6 +27768,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Wirkstoff",
             ["zone"] = "Marschen von Dustwallow",
         },
+        [98247] = {
+            ["narrative"] = "Du hast ein Versandetikett gefunden, das einst an einer Kiste hing. Woher die Lieferung stammt, lässt sich noch lesen, doch der Name des Empfängers ist verblasst. Die Handelskommission von Azeroth bittet darum, leere Kisten und nicht zugestellte Sendungen zurückzubringen, und zahlt für die Mühe eine Entschädigung. Bring das Etikett zum Handelszentrum der Kommission im Rotkammgebirge, wo sich Marcy Baker der Sache annimmt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verwaistes Versandetikett sucht seinen Weg zurück.",
+            ["title"] = "Versandetikett",
+            ["zone"] = "Rotkammgebirge",
+        },
         [98248] = {
             ["narrative"] = "An einer gut gefüllten Kiste klebt ein zerrissenes Versandetikett. Das Wichtigste ist noch lesbar: Beschädigte Sendungen und leere Kisten gehören zu einem Handelsaußenposten westlich der Crossroads, betrieben von Versorgung und Logistik Durotar. Wer sich um solche Rücksendungen kümmert, wird für die Mühe entschädigt. Bring das Etikett zu jemandem im Außenposten und hör dir an, was man dort dazu sagt.",
             ["review"] = "checked",
@@ -27478,6 +27886,25 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Eisheuler",
             ["zone"] = "Dun Morogh",
         },
+        [98386] = {
+            ["chain"] = {
+                ["prev"] = 89,
+            },
+            ["narrative"] = "Kaum ist ein Hindernis beseitigt, droht schon das nächste die Arbeit an der Brücke zu verzögern. In Althers Mühle haben sich Taranteln eingenistet, und die Arbeiter wagen sich nicht mehr hin, um das Holz zu holen, das Großknecht Oslow so dringend braucht. Erschlage zwölf große Taranteln und zerstöre sechs Taranteleier, damit die Plage nicht zurückkehrt. Dann kann der Großknecht seine Frist vielleicht doch noch einhalten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Taranteln halten die Holzfäller von Seenhain von der Arbeit ab.",
+            ["title"] = "Althers Mühle",
+            ["zone"] = "Rotkammgebirge",
+        },
+        [98387] = {
+            ["narrative"] = "Auch die Orcs der Blackrock brauchen Waffen und Vorräte, um ihren Vormarsch fortzusetzen, und genau dort will Marshal Marris ansetzen. Überfalle ihre Lager im Rotkammgebirge, nimm ihnen ab, was ihren Krieg am Laufen hält, und bring dem Marshal acht gestohlene Waffen und zehn Blackrockvorräte. Jede Kiste, die den Orcs fehlt, verschafft den Verteidigern von Seenhain ein wenig mehr Luft.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Marshal will die Blackrock dort treffen, wo es ihnen wehtut: bei den Vorräten.",
+            ["title"] = "Die Blockade der Blackrock",
+            ["zone"] = "Rotkammgebirge",
+        },
         [98389] = {
             ["chain"] = {
                 ["prev"] = 376,
@@ -27534,6 +27961,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Hinter Melenas steckte offenbar noch jemand anderes.",
             ["title"] = "Krankhafter Hass",
             ["zone"] = "Teldrassil",
+        },
+        [98407] = {
+            ["chain"] = {
+                ["prev"] = 244,
+            },
+            ["narrative"] = "Die Gnolle schlagen ihre Lager immer näher an den Höfen der Menschen auf. Deputy Feldon glaubt, dass nur eine deutliche Machtdemonstration sie zurückhalten kann. Die Hauer der Rotkammgnolle sind ihre zähesten Kämpfer, und jeder von ihnen trägt ein Stachelhalsband. Nimm ihnen fünf davon ab und bring sie dem Deputy. Spricht sich das herum, überlegt es sich jeder Gnoll zweimal, ob er weiter auf Seenhain vorrückt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Deputy Feldon will den Gnollen zeigen, mit wem sie es zu tun haben.",
+            ["title"] = "Machtdemonstration",
+            ["zone"] = "Rotkammgebirge",
         },
         [98423] = {
             ["narrative"] = "Die Steintafel, die du gefunden hast, hält ein Abkommen zwischen den Clans Bronzebeard und Wildhammer fest, offenbar geschlossen nach dem Krieg der drei Hämmer, der die Zwerge einst entzweite. Ein solches Stück könnte von großer geschichtlicher Bedeutung sein. Wer wäre besser geeignet, es zu begutachten, als der König selbst? Bring die Tafel zu König Magni Bronzebeard nach Ironforge.",
