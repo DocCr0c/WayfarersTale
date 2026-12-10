@@ -149,6 +149,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:255657"] = "Pylonsplitter",
         ["item:255662"] = "Manasieb",
         ["item:255875"] = "Nekromantisches Gewand",
+        ["item:257107"] = "Kopf der Kreischlingmatriarchin",
         ["item:257941"] = "Windsongkriecherfleisch",
         ["item:257942"] = "Vulgaras Kopf",
         ["item:258530"] = "Glücksköder",
@@ -159,6 +160,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:262802"] = "Mondschleiermoos",
         ["item:262818"] = "Bärenbeeren",
         ["item:2629"] = "Geldkassettenschlüssel der INTREPID",
+        ["item:2634"] = "Giftfarnextrakt",
         ["item:263418"] = "Schattensang-Familiensiegel",
         ["item:264360"] = "Dimetrodonfleisch",
         ["item:264361"] = "Pterrordaxfleisch",
@@ -183,6 +185,13 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:271611"] = "Kubische Drakonia",
         ["item:271612"] = "Kopf von Scaldaron",
         ["item:271776"] = "Lichtungsviperngift",
+        ["item:272017"] = "Nefarians Vollmacht",
+        ["item:272019"] = "Bronzebeards Ehevertrag",
+        ["item:272020"] = "Teufelsrankensamen",
+        ["item:272022"] = "Erdsteindiamantring für den kleinen Finger",
+        ["item:272026"] = "Yseras Träne",
+        ["item:272027"] = "Mal des Xavius",
+        ["item:272028"] = "Freyas Siegel",
         ["item:272973"] = "Tropfen gestohlenen Lebens",
         ["item:272974"] = "Das Juwel des Horizonts",
         ["item:273008"] = "Teufelsschleimschlamm",
@@ -237,6 +246,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:3575"] = "Eisenbarren",
         ["item:3601"] = "Schreiben des Syndikats",
         ["item:3614"] = "Jaulers Tatze",
+        ["item:3615"] = "Kurzens Kopf",
         ["item:3616"] = "Gedankenauge",
         ["item:3618"] = "Gobblers Kopf",
         ["item:3619"] = "Snelligs Schnupftabakdose",
@@ -262,6 +272,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:3925"] = "Jon-Jons goldenes Handfernrohr",
         ["item:3926"] = "Chuckys gewaltiger Ring",
         ["item:3932"] = "Smotts' Truhe",
+        ["item:4027"] = "Catelyns Klinge",
+        ["item:4034"] = "Stein der Gezeiten",
         ["item:4103"] = "Fesselschlüssel",
         ["item:4371"] = "Bronzeröhre",
         ["item:4389"] = "Gyrochronatom",
@@ -288,6 +300,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:6067"] = "Zentaurenohr",
         ["item:6069"] = "Primitiv getrocknetes Fleisch",
         ["item:6077"] = "Schlüsselfragment der Maraudine",
+        ["item:6170"] = "Hexer-Reagenzien",
         ["item:6190"] = "Draenethystsplitter",
         ["item:6212"] = "Jammal'ans Kopf",
         ["item:6245"] = "Karnitols Ranzen",
@@ -579,6 +592,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:1378"] = "Pilot Bellowfiz",
         ["npc:1379"] = "Miran",
         ["npc:1416"] = "Grimand Elmore",
+        ["npc:1422"] = "Corporal Sethman",
         ["npc:14242"] = "Sulhasa",
         ["npc:14322"] = "Stampfer Kreeg",
         ["npc:14325"] = "Captain Kromcrush",
@@ -647,6 +661,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:15282"] = "Aurel Goldleaf",
         ["npc:15306"] = "Bor Wildmane",
         ["npc:15350"] = "Kriegshetzer der Horde",
+        ["npc:15351"] = "Brigadegeneral der Allianz",
         ["npc:15362"] = "Malfurion Stormrage",
         ["npc:15379"] = "Caelestrasz",
         ["npc:15395"] = "Nafien",
@@ -695,7 +710,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:1694"] = "Loslor Rudge",
         ["npc:1698"] = "Frast Dokner",
         ["npc:17079"] = "General Kirika",
+        ["npc:17080"] = "Marschall Bluewall",
         ["npc:17081"] = "Späher Bloodfist",
+        ["npc:17082"] = "Scharfschütze Torrig",
         ["npc:1738"] = "Todeswache Terrence",
         ["npc:1740"] = "Todeswache Saltain",
         ["npc:1742"] = "Todeswache Bartholomew",
@@ -767,7 +784,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2230"] = "Umpi",
         ["npc:2254"] = "Crushridge-Raufer",
         ["npc:2274"] = "Stanley",
+        ["npc:2277"] = "Meister der Lehren Dibbs",
         ["npc:2278"] = "Melisara",
+        ["npc:227853"] = "Pix Xizzix",
         ["npc:228"] = "Avette Felwood",
         ["npc:228216"] = "Nami",
         ["npc:228956"] = "Sebastian Jürgens",
@@ -788,6 +807,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:235906"] = "Älteste Bramblesnap",
         ["npc:235909"] = "Fellse",
         ["npc:236573"] = "Torhüter Donnerschrei",
+        ["npc:2366"] = "Barkeeper Kelly",
         ["npc:236770"] = "Korsa",
         ["npc:237"] = "Bauer Furlbrow",
         ["npc:237007"] = "Graal",
@@ -878,6 +898,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:251523"] = "Wachtmeisterin Aonda",
         ["npc:2519"] = "Kin'weelay",
         ["npc:251902"] = "Illaya Amberwind",
+        ["npc:251903"] = "Rathiril Sunlance",
         ["npc:251904"] = "Sania Silverstream",
         ["npc:251905"] = "Zerril Softbreeze",
         ["npc:251906"] = "Teeri Wellwind",
@@ -905,6 +926,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:252863"] = "Ferauu der Knüttel",
         ["npc:253"] = "William Pestle",
         ["npc:2530"] = "Yenniku",
+        ["npc:253004"] = "Iaadaria Bitterwind",
         ["npc:253066"] = "Umarak",
         ["npc:253092"] = "Alba Fairmoon",
         ["npc:253096"] = "Halea",
@@ -915,7 +937,10 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:253163"] = "Grolkar",
         ["npc:253166"] = "Talra",
         ["npc:253177"] = "Nerlokh",
+        ["npc:253204"] = "Dondallion Whisperwind",
         ["npc:253279"] = "Alba Fairmoon",
+        ["npc:253284"] = "Fillion Flamebreeze",
+        ["npc:253285"] = "Fillion Flamebreeze",
         ["npc:253395"] = "Ozwin Ironsprocket",
         ["npc:253471"] = "Mordent Evenshade",
         ["npc:253527"] = "Kog'thug der Tapfere",
@@ -931,6 +956,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:254089"] = "Coriella Calmbreeze",
         ["npc:254131"] = "Himmelsfürst Omnuron",
         ["npc:254151"] = "Vayn Moongaze",
+        ["npc:2542"] = "Catelyn die Klinge",
+        ["npc:2543"] = "Erzmagier Ansirem Runeweaver",
         ["npc:254344"] = "Endaria Mistgaze",
         ["npc:254357"] = "Khan Jehn",
         ["npc:254411"] = "Quel'dora Quickgale",
@@ -952,6 +979,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:255305"] = "Veteran des Dritten Krieges",
         ["npc:255486"] = "Historiker Biraxas",
         ["npc:255534"] = "\"Übelwind\" Bennic",
+        ["npc:255597"] = "Vater Tuttle",
         ["npc:255679"] = "Corswyn Aseril",
         ["npc:255683"] = "Shalla'kal",
         ["npc:255685"] = "Solstice",
@@ -1016,6 +1044,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:259050"] = "Eleanor Holmsby",
         ["npc:259051"] = "Behüter Fredericks",
         ["npc:259057"] = "Dunston Willis",
+        ["npc:259084"] = "Denaaris Stargale",
         ["npc:259118"] = "Muln Earthfury",
         ["npc:259119"] = "Alaana Stormwalker",
         ["npc:259158"] = "Fuzzle",
@@ -1051,6 +1080,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:261366"] = "Walton",
         ["npc:261367"] = "Terry Longdrink",
         ["npc:2614"] = "Argentumsanitäter",
+        ["npc:2616"] = "Freibeuter Groy",
         ["npc:262031"] = "Schwester Rowland",
         ["npc:262399"] = "Gelinda Coppergleam",
         ["npc:263"] = "Lord Ello Ebonlocke",
@@ -1093,6 +1123,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:265895"] = "Maruke",
         ["npc:266"] = "Wiley der Schwarze",
         ["npc:266484"] = "Morbin Lightbane",
+        ["npc:266508"] = "Sergeant Danneth",
+        ["npc:266524"] = "Leutnant Connar",
+        ["npc:266593"] = "Sergeant Danneth",
         ["npc:266802"] = "Thark Gorax",
         ["npc:266803"] = "Quintus Wainworth",
         ["npc:266849"] = "Kammschattenlauerer",
@@ -1121,6 +1154,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:268592"] = "Olariaan Swiftburn",
         ["npc:268682"] = "Migi",
         ["npc:268684"] = "Thra",
+        ["npc:2687"] = "Gnaz Blunderflame",
         ["npc:268701"] = "Thatog",
         ["npc:268705"] = "Aka'rai",
         ["npc:268831"] = "Ebenenstreuner",
@@ -1154,6 +1188,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:272633"] = "Nuara Tremorhoof",
         ["npc:273"] = "Schankwart Smitts",
         ["npc:273017"] = "Fendaal Windstone",
+        ["npc:275273"] = "Brelinda McFarry",
         ["npc:275276"] = "Nizook Boof",
         ["npc:275657"] = "Heglan Shadeeye",
         ["npc:275683"] = "Schildwache Eralya Leafshadow",
@@ -1186,6 +1221,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:279"] = "Morgan Pestle",
         ["npc:2792"] = "Gor'mul",
         ["npc:2817"] = "Rigglefuzz",
+        ["npc:2832"] = "Nixxrax Fillamug",
         ["npc:288"] = "Jitters",
         ["npc:289"] = "Calvinius",
         ["npc:2911"] = "Archäologe Flagongut",
@@ -1292,6 +1328,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3430"] = "Quetschzahn",
         ["npc:3432"] = "Mankrik",
         ["npc:3433"] = "Tatternack Steelforge",
+        ["npc:34365"] = "Waisenmatrone Aria",
         ["npc:344"] = "Magistrat Solomon",
         ["npc:3441"] = "Melor Stonehoof",
         ["npc:3442"] = "Sputtervalve",
@@ -1313,6 +1350,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3519"] = "Schildwache Arynia Cloudsbreak",
         ["npc:352"] = "Dungar Longdrink",
         ["npc:3521"] = "Ak'Zeloth",
+        ["npc:3546"] = "Bernie Heisten",
         ["npc:3549"] = "Shelene Rhobart",
         ["npc:3567"] = "Tallonkai Swiftroot",
         ["npc:3568"] = "Nebel",
@@ -1431,6 +1469,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4631"] = "Werftmeister Lozgil",
         ["npc:464"] = "Wache Parker",
         ["npc:466"] = "General Marcus Jonathan",
+        ["npc:469"] = "Lieutenant Doren",
         ["npc:4706"] = "Razzeric",
         ["npc:4708"] = "Shreev",
         ["npc:4709"] = "Zamek",
@@ -1472,6 +1511,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:5412"] = "Gurda Wildmane",
         ["npc:5413"] = "Furen Longbeard",
         ["npc:5464"] = "Wachhauptmann Sorigal",
+        ["npc:5476"] = "Behüter Biggs",
         ["npc:5543"] = "Clarice Foster",
         ["npc:5591"] = "Dar",
         ["npc:5592"] = "Tok'Kar",
@@ -1560,8 +1600,11 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:7311"] = "Uthel'nay",
         ["npc:7317"] = "Oben Zornklaue",
         ["npc:7318"] = "Zornklaue",
+        ["npc:733"] = "Sergeant Yohwa",
         ["npc:7363"] = "Kum'isha der Sammler",
         ["npc:737"] = "Kebok",
+        ["npc:738"] = "Gefreiter Thorsen",
+        ["npc:739"] = "Bruder Nimetz",
         ["npc:7406"] = "Oglethorpe Obnoticus",
         ["npc:7407"] = "Chefingenieur Bilgewhizzle",
         ["npc:7408"] = "Leitungshahnmaschinist Luglunket",
@@ -1573,6 +1616,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:7623"] = "Zentralen-Kommandant Ruag",
         ["npc:7643"] = "Bengor",
         ["npc:7683"] = "Alessandro Luca",
+        ["npc:770"] = "Corporal Kaleb",
         ["npc:7724"] = "Leitender Feldmesser Fizzledowser",
         ["npc:7729"] = "Geist von Kirith",
         ["npc:773"] = "Krazek",
@@ -1597,6 +1641,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:7804"] = "Trenton Lighthammer",
         ["npc:7806"] = "Leitroboter OOX-09/HL",
         ["npc:7825"] = "Oran Snakewrithe",
+        ["npc:7826"] = "Botschafter Ardalan",
         ["npc:7850"] = "Kernobee",
         ["npc:7852"] = "Pratt McGrubben",
         ["npc:7853"] = "Scooty",
@@ -1656,6 +1701,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:8587"] = "Jediga",
         ["npc:8588"] = "Umbranse der Geistsprecher",
         ["npc:8659"] = "Jes'rimon",
+        ["npc:8679"] = "Knaz Blunderflame",
         ["npc:8737"] = "Linken",
         ["npc:878"] = "Späher Galiaan",
         ["npc:888"] = "Behüter Dodds",
@@ -4505,6 +4551,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Vorräte für Nethergarde",
             ["zone"] = "Dämmerwald",
         },
+        [1396] = {
+            ["chain"] = {
+                ["next"] = 1421,
+            },
+            ["narrative"] = "Die Verirrten haben eine Karawane überfallen, und Behüter Biggs ist ihr einziger Überlebender. Er hat geschworen, die verbliebenen Vorräte zu schützen, doch die Tiere des Sumpfes rücken immer näher an sein Lager heran. Hilf ihm, sie zurückzudrängen: Töte acht junge Sägezahnkrokilisken, zehn Trauerspinner und zehn Sumpfjaguare. Dann kann Biggs wieder durchatmen und überlegen, wie es weitergeht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein einsamer Überlebender und die Bestien des Sumpfes.",
+            ["title"] = "Lauernde Tierwelt",
+            ["zone"] = "Sümpfe des Elends",
+        },
+        [1398] = {
+            ["chain"] = {
+                ["next"] = 1425,
+                ["prev"] = 1421,
+            },
+            ["narrative"] = "Bevor Behüter Biggs nach Nethergarde weiterziehen kann, muss der Wagen repariert werden. Das Holz aus dem Sumpf taugt dafür nicht, es ist zu nass und zu morsch. An der Küste dagegen liegt Treibholz, das die Sonne getrocknet und gehärtet hat. Sammle dort acht Stücke sonnengetrocknetes Treibholz und bring sie Biggs. Dann rollt der Wagen bald wieder.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Holz aus dem Sumpf taugt nichts für einen Wagen.",
+            ["title"] = "Treibholz",
+            ["zone"] = "Sümpfe des Elends",
+        },
         [14] = {
             ["chain"] = {
                 ["prev"] = 13,
@@ -4580,6 +4649,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Bericht für Helgrum",
             ["zone"] = "Ödland",
         },
+        [1421] = {
+            ["chain"] = {
+                ["next"] = 1398,
+                ["prev"] = 1396,
+            },
+            ["narrative"] = "Bevor er das Bewusstsein verlor, sah Behüter Biggs noch, wie die Verirrten einen der Wagen in Richtung ihres Dorfes zerrten. Darauf befanden sich Reagenzien, die die Zauberer von Nethergarde dringend brauchen. Wenigstens diesen Teil der Ladung will Biggs retten. Such die Karawanentruhe im Fallow Heiligtum, nimm die Hexer-Reagenzien an dich und bring sie ihm zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verschleppter Wagen mit wertvoller Fracht.",
+            ["title"] = "Die verlorene Karawane",
+            ["zone"] = "Sümpfe des Elends",
+        },
         [1422] = {
             ["chain"] = {
                 ["next"] = 1426,
@@ -4601,6 +4682,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein versunkener Tempel und viele offene Fragen.",
             ["title"] = "Tränenteich",
+            ["zone"] = "Sümpfe des Elends",
+        },
+        [1425] = {
+            ["chain"] = {
+                ["prev"] = 1398,
+            },
+            ["narrative"] = "Behüter Biggs hat die wichtigsten Vorräte, die er retten konnte, sorgfältig verpackt. Er selbst muss beim Wagen bleiben und die Reparatur zu Ende bringen. Darum bittet er dich, die Ladung nach Nethergarde zu schaffen. Die Burg hält am Rand der Verwüsteten Lande Wache und wartet schon lange auf Nachschub. Übergib die Ladung in der Burg Nethergarde an Rüstmeister Lungertz.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die gerettete Fracht muss endlich ankommen.",
+            ["title"] = "Die erste Lieferung überbringen",
             ["zone"] = "Sümpfe des Elends",
         },
         [1426] = {
@@ -6085,6 +6177,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Beherrschen der Raptorenjagd",
             ["zone"] = "Schlingendorntal",
         },
+        [198] = {
+            ["narrative"] = "Sonst kommen die Vorräte für den Trupp von Lieutenant Doren regelmäßig, doch seit die Trolle die Wege unsicher machen, bleibt alles in Booty Bay liegen. Krazek hat eine Kiste mit verschiedenen Goblin-Vorräten gepackt und sucht jemanden, der sie heil durch den Dschungel bringt. Empfänger ist der Gefreite Thorsen, der weiter nördlich auf die Lieferung wartet. Halte nach Trollen Ausschau und bring die Kiste sicher ans Ziel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Lieferung, die mitten durch Trollgebiet muss.",
+            ["title"] = "Vorräte für den Gefreiten Thorsen",
+            ["zone"] = "Schlingendorntal",
+        },
         [199] = {
             ["chain"] = {
                 ["next"] = 161,
@@ -6119,12 +6219,43 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Bedrohung durch die Blackrock",
             ["zone"] = "Rotkammgebirge",
         },
+        [200] = {
+            ["chain"] = {
+                ["next"] = 328,
+                ["prev"] = 215,
+            },
+            ["narrative"] = "Dass Thorsens geheime Mission aufgeflogen ist, kann nur eines bedeuten: Irgendwo unter den Rebellen sitzt ein Spion. Lieutenant Doren hat eine Spur. Buchmacher Herod verwaltete den Nachschub der Gegenseite und führte sorgfältig Buch über alles, was durch seine Hände ging. Vielleicht verraten seine Aufzeichnungen, wie das Geheimnis nach außen drang. Finde Herods Unterlagen und sieh nach, ob sie zum Verräter führen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Spion unter den Rebellen?",
+            ["title"] = "Buchmacher Herod",
+            ["zone"] = "Schlingendorntal",
+        },
         [201] = {
             ["narrative"] = "Krazek hat in Booty Bay gehört, dass sich Jäger flussaufwärts vom Lager der Venture Company niedergelassen haben, und angeblich ist Hemet Nesingwary unter ihnen. Er will wissen, wo genau das Lager liegt und was die Jäger dort vorhaben. Finde es und berichte ihm.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Krazek will wissen, wo die Jäger lagern.",
             ["title"] = "Untersuchung des Lagers",
+            ["zone"] = "Schlingendorntal",
+        },
+        [202] = {
+            ["chain"] = {
+                ["prev"] = 574,
+            },
+            ["narrative"] = "Lieutenant Doren setzt seine Hoffnung auf dich. Colonel Kurzen hat sich in den Höhlen seines Lagers verschanzt und lenkt von dort seine Männer und Offiziere. Solange er lebt, finden die Rebellen keinen Frieden. Kämpf dich durch sechs seiner Elitesoldaten und vier seiner Stabschefs, stell dich dem Colonel selbst und bring Kurzens Kopf ins Rebellenlager. Dann haben Doren und seine Leute endlich eine Zukunft.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Rebellen wollen Kurzens Herrschaft beenden.",
+            ["title"] = "Colonel Kurzen",
+            ["zone"] = "Schlingendorntal",
+        },
+        [203] = {
+            ["narrative"] = "Die Rebellen haben sich von Colonel Kurzen losgesagt, doch seine Leute sind in der Überzahl und verstehen ihr Handwerk. Sergeant Yohwa setzt deshalb auf schnelle Überfälle: zuschlagen, Verluste zufügen und verschwinden, bevor Verstärkung die Angreifer einkesseln kann. Du sollst den Anfang machen. Zieh in den Dschungel, töte fünfzehn von Kurzens Dschungelkämpfern und kehr zu Yohwa ins Rebellenlager zurück, ehe sich die Schlinge um dich zuzieht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Schnelle Schläge gegen eine Übermacht.",
+            ["title"] = "Die zweite Rebellion",
             ["zone"] = "Schlingendorntal",
         },
         [2038] = {
@@ -6134,6 +6265,44 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein abgestürzter Gnom vermisst sein Werkzeug, und die Troggs wissen, wo es ist.",
             ["title"] = "Bingles' verschwundene Werkzeuge",
             ["zone"] = "Loch Modan",
+        },
+        [204] = {
+            ["narrative"] = "Kurzens Heiler halten seine Soldaten auf den Beinen und vergiften zugleich die Rebellen. Sergeant Yohwa will ihnen diesen Vorteil nehmen. Erbeute sieben Dschungelarzneien von Kurzens Leuten, damit die Verwundeten im Rebellenlager versorgt werden können, und bring dazu einen Giftfarnextrakt mit. Wenn die Rebellen das Gift untersuchen, finden sie vielleicht ein Mittel dagegen. Jede Arznei, die du mitbringst, fehlt dem Feind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Kurzens Heiler sind den Rebellen ein Dorn im Auge.",
+            ["title"] = "Schlechte Medizin",
+            ["zone"] = "Schlingendorntal",
+        },
+        [205] = {
+            ["chain"] = {
+                ["prev"] = 207,
+            },
+            ["narrative"] = "Die Legenden der Schrifttafeln liegen vor Bruder Nimetz, doch Worte allein genügen ihm nicht. Um die Magie der Trolle wirklich zu verstehen, braucht er die Gegenstände, mit denen sie gewirkt wird. Die Trolle vom Stamm der Skullsplitter tragen solche Fetische bei sich. Zieh gegen sie aus und bring Bruder Nimetz vier Fetische der Skullsplitter ins Rebellenlager, damit er seine Untersuchung fortsetzen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Legenden genügen nicht, Nimetz braucht greifbare Beweise.",
+            ["title"] = "Troll-Hexerei",
+            ["zone"] = "Schlingendorntal",
+        },
+        [206] = {
+            ["narrative"] = "Bruder Nimetz ist sich inzwischen sicher: Der Oger Mai'Zoth hat Colonel Kurzen mit Gedankenmagie unterworfen. Er fürchtet, dass Mai'Zoth noch weitere Seelen ins Unglück stürzt, wenn ihn niemand aufhält. Mit dem Gedankenauge zwingt der Oger andere unter seinen Willen. Töte Mai'Zoth und bring das Gedankenauge ins Rebellenlager, bevor es noch mehr Unheil anrichtet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Hinter Kurzens Fall steckt mehr als Wahnsinn.",
+            ["title"] = "Mai'Zoth",
+            ["zone"] = "Schlingendorntal",
+        },
+        [207] = {
+            ["chain"] = {
+                ["next"] = 205,
+            },
+            ["narrative"] = "Bruder Nimetz will verstehen, wie Colonel Kurzen so tief fallen konnte. Er hegt einen Verdacht: Trollmagie. Noch ist es nur eine Vermutung, Beweise hat er keine. Im ganzen Schlingendorntal stehen uralte Schrifttafeln der Trolle, auf denen ihre Legenden festgehalten sind. Finde die vier Tafeln und bring ihre Legenden zu Bruder Nimetz ins Rebellenlager.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Was hat Colonel Kurzen verändert?",
+            ["title"] = "Das Geheimnis um Kurzen",
+            ["zone"] = "Schlingendorntal",
         },
         [2078] = {
             ["chain"] = {
@@ -6187,6 +6356,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Scharmützel in der Echokammmine",
             ["zone"] = "Nordhaintal",
         },
+        [210] = {
+            ["chain"] = {
+                ["next"] = 627,
+            },
+            ["narrative"] = "Der Spezialtopf hat dem Koch im Rebellenlager viel Arbeit abgenommen, bis er eines Tages den Geist aufgab. Corporal Kaleb will ihn reparieren lassen, und zwar von dem, der ihn verkauft hat: dem Goblin Krazek in Booty Bay. Bring ihm Krazeks Spezialtopf und frag, ob er das Ding wieder in Gang bringt. Die Rebellen haben genug zu kämpfen, da wollen sie wenigstens warm essen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein kaputter Kochtopf und ein Goblin, der ihn verkauft hat.",
+            ["title"] = "Kochen mit Krazek",
+            ["zone"] = "Schlingendorntal",
+        },
         [2118] = {
             ["chain"] = {
                 ["next"] = 2138,
@@ -6227,6 +6407,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein letzter, schwerer Auftrag für den Wald.",
             ["title"] = "Tharnariuns Hoffnung",
             ["zone"] = "Dunkelküste",
+        },
+        [215] = {
+            ["chain"] = {
+                ["next"] = 200,
+            },
+            ["narrative"] = "Nachdem du ihm geholfen hast, rückt Gefreiter Thorsen mit einem Teil der Wahrheit heraus: Er sollte sich im Auftrag von Lieutenant Doren beim Feind einschleichen, als er in Bedrängnis geriet. Mehr darf er nicht sagen, die Sache ist geheim. Sein Vorgesetzter dagegen kann dir erklären, was vorgefallen ist, ohne die Mission bloßzustellen. Geh ins Rebellenlager und sprich mit Lieutenant Doren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Thorsen hütet ein Geheimnis.",
+            ["title"] = "Geheimnisse im Dschungel",
+            ["zone"] = "Schlingendorntal",
         },
         [2158] = {
             ["narrative"] = "Falkhaan Isenstrider weiß, wie sehr die Straße an den Kräften zehrt. Wer viel unterwegs ist, braucht einen sicheren Ort zum Ausruhen, sagt er, und im Wald von Elwynn ist dieser Ort das Gasthaus Zur Höhle des Löwen in Goldhain. Besuch dort Gastwirt Farley. Er zeigt dir, welche Ruhe und welche Vorräte ein Gasthaus einem Abenteurer bieten kann, und du weißt künftig, wo du Kraft schöpfen kannst.",
@@ -7470,6 +7661,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Tafel voller rätselhafter Zeichen.",
             ["title"] = "Rin'jis Geheimnis",
             ["zone"] = "Hinterland",
+        },
+        [2783] = {
+            ["chain"] = {
+                ["next"] = 2801,
+            },
+            ["narrative"] = "Der Streit mit der Horde lenkt von einer größeren Gefahr ab, die in den Verwüsteten Landen heranwächst. Botschafter Ardalan bittet dich, die alte Feindschaft für einen Moment ruhen zu lassen. Im Grenzgebiet zwischen den Verwüsteten Landen und dem Sumpf wartet ein Geist, der als Gefallener Held der Horde bekannt ist. Er kennt die Wahrheit über die Macht der Legion in dieser Gegend. Hör dir an, was er zu sagen hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Manchmal muss man auch dem Feind zuhören.",
+            ["title"] = "Kleinliches Gezänk",
+            ["zone"] = "Verwüstete Lande",
         },
         [2784] = {
             ["chain"] = {
@@ -8999,6 +9201,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Jorn Skyseer",
             ["zone"] = "Brachland",
         },
+        [328] = {
+            ["chain"] = {
+                ["next"] = 329,
+                ["prev"] = 200,
+            },
+            ["narrative"] = "In Herods Aufzeichnungen fällt Thorsens Name kein einziges Mal. Doch zwischen den Seiten steckt ein kleiner Messingschlüssel, und an mehreren Stellen ist von einer gut gesicherten Geldkassette die Rede. Was Herod in seinen Büchern verschwieg, hat er womöglich dort verwahrt. Finde die Kassette, öffne sie mit dem Schlüssel und sieh nach, ob sich darin erklärt, wie Thorsens Tarnung aufgeflogen ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein kleiner Schlüssel zwischen alten Seiten.",
+            ["title"] = "Der versteckte Schlüssel",
+            ["zone"] = "Schlingendorntal",
+        },
         [3281] = {
             ["chain"] = {
                 ["prev"] = 869,
@@ -9009,6 +9223,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Das Silber ist noch nicht wieder da.",
             ["title"] = "Gestohlenes Silber",
             ["zone"] = "Brachland",
+        },
+        [329] = {
+            ["chain"] = {
+                ["next"] = 330,
+                ["prev"] = 328,
+            },
+            ["narrative"] = "In der Geldkassette liegt eine schlammverschmierte Notiz. Wer sie geschrieben hat, kannte Thorsens Patrouillen und seine Gespräche erschreckend genau. So nah kommt nur jemand, der Tag für Tag an seiner Seite war. Der Verräter muss also mitten im Rebellenlager sitzen. Bring die Notiz zu Lieutenant Doren. Er muss erfahren, wie dicht der Feind schon an seine Leute herangekommen ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Notiz, die zu viel weiß.",
+            ["title"] = "Der entlarvte Spion",
+            ["zone"] = "Schlingendorntal",
         },
         [33] = {
             ["chain"] = {
@@ -9021,6 +9247,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Wölfe an der Grenze",
             ["zone"] = "Nordhaintal",
         },
+        [330] = {
+            ["chain"] = {
+                ["next"] = 331,
+                ["prev"] = 329,
+            },
+            ["narrative"] = "Unterschrieben ist die Notiz nur mit einem einzigen Buchstaben, doch sie verrät, dass ihr Verfasser mit Thorsen auf Patrouille ging. Corporal Sethman führt die Dienstpläne des Lagers und kann nachsehen, wer in der fraglichen Woche mit Thorsen eingeteilt war. Lieutenant Doren schickt dich zu ihm. Frag nach den Plänen, aber halte die Augen offen: Noch weiß niemand, wem im Lager zu trauen ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Dienstpläne könnten den Verfasser verraten.",
+            ["title"] = "Patrouillen-Pläne",
+            ["zone"] = "Schlingendorntal",
+        },
         [3301] = {
             ["chain"] = {
                 ["prev"] = 880,
@@ -9031,6 +9269,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Probe für eine Druidin in der Ferne.",
             ["title"] = "Mura Runetotem",
             ["zone"] = "Brachland",
+        },
+        [331] = {
+            ["chain"] = {
+                ["prev"] = 330,
+            },
+            ["narrative"] = "Corporal Sethman hat die Dienstpläne durchgesehen, und nun steht schwarz auf weiß fest, wer in jener Woche mit Thorsen Streife ging. Diese Auskunft gehört sofort zu Lieutenant Doren, der die Suche nach dem Verräter leitet. Kehr zu ihm zurück und berichte, was du erfahren hast. Was daraus folgt, entscheidet Doren. Die Spur, die mit Herods Büchern begann, liegt nun in seinen Händen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zurück zu Doren mit den Dienstplänen.",
+            ["title"] = "Meldung bei Doren",
+            ["zone"] = "Schlingendorntal",
         },
         [3341] = {
             ["narrative"] = "Die Stacheleber in den Hügeln von Razorfen im Brachland haben sich mit der Geißel verbündet und gehorchen dem Lich Amnennar dem Kältebringer. Über eine geistige Verbindung zu Ner'zhul lenkt er seine neuen Diener. Andrew Brownell in Undercity will diese Verbindung durchtrennen: Töte Amnennar und bring ihm den Schädel des Kältebringers.",
@@ -11223,6 +11472,51 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein guter Tropfen soll mit einem Kameraden geteilt werden.",
             ["title"] = "Starkbier für Kadrell",
             ["zone"] = "Dun Morogh",
+        },
+        [4141] = {
+            ["chain"] = {
+                ["next"] = 4142,
+            },
+            ["narrative"] = "Muigin und sein Gefährte Larion reden kein Wort mehr miteinander, seit sie sich im Krater zerstritten haben. Muigin sinnt auf einen Streich: Er glaubt, die Pflanzenwesen des Kraters ließen sich abrichten. Um herauszufinden, ob sie Befehlen gehorchen, braucht er Proben. Sammle fünfzehn Blutblüten von den Pflanzenwesen im Un'Goro Krater und bring sie Muigin.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zwei zerstrittene Gefährten und eine Idee voller Blüten.",
+            ["title"] = "Muigin und Larion",
+            ["zone"] = "Un'Goro Krater",
+        },
+        [4142] = {
+            ["chain"] = {
+                ["next"] = 4143,
+                ["prev"] = 4141,
+            },
+            ["narrative"] = "Die Proben deuten darauf hin, dass die Pflanzen eine Art Verstand besitzen, doch Muigin wird daraus nicht schlau. Einer kennt sich mit solchen Dingen aus: Gregan Brewspewer in Feralas. Bring ihm eine Blutblüte und bitte ihn um Rat. Mit etwas Glück zeigt er Muigin, wie sich die Pflanzen lenken lassen, und der Streich gegen Larion kann weitergehen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Fall für einen Kenner seltsamer Pflanzen.",
+            ["title"] = "Ein Besuch bei Gregan",
+            ["zone"] = "Un'Goro Krater",
+        },
+        [4143] = {
+            ["chain"] = {
+                ["prev"] = 4142,
+            },
+            ["narrative"] = "Gregan Brewspewer glaubt zu wissen, womit sich die Pflanzen gefügig machen lassen: mit einem Dunst aus dem versunkenen Tempel von Atal'Hakkar. Die Kreaturen des Heiligtums tragen ihn bei sich. Hol fünf Proben Dunst der Atal'ai von ihnen und bring sie Muigin in den Un'Goro Krater. So bekommt der Streit der beiden Gefährten neuen Zündstoff.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Dunst aus einem versunkenen Tempel.",
+            ["title"] = "Der Dunst des Bösen",
+            ["zone"] = "Un'Goro Krater",
+        },
+        [4144] = {
+            ["chain"] = {
+                ["prev"] = 4143,
+            },
+            ["narrative"] = "Jetzt, da der Dunst der Atal'ai da ist, fehlt Muigin nur noch eines: junge Pflanzen, an denen er die Wirkung erproben kann. Er will Blutblütensprösslinge, frisch aus dem Krater. Larion soll sehen, wozu Muigins Pflanzen fähig sind, und zwar so lange, bis er endlich zugibt, dass Muigin recht hatte. Sammle die Sprösslinge und bring sie zu ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Junge Sprösslinge für einen alten Streit.",
+            ["title"] = "Blutblütensprösslinge",
+            ["zone"] = "Un'Goro Krater",
         },
         [4145] = {
             ["chain"] = {
@@ -15727,6 +16021,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Verborgene Feinde",
             ["zone"] = "Orgrimmar",
         },
+        [574] = {
+            ["chain"] = {
+                ["next"] = 202,
+            },
+            ["narrative"] = "Kurzens gewöhnliche Truppen sind geschwächt, doch seine besten Leute stehen noch. Seine Kommandosoldaten und Kopfschrumpfer sind grausam und ihm treu ergeben, gefährliche Gegner also. Sergeant Yohwa schickt dich gegen sie: Töte zehn von Kurzens Kommandosoldaten und sechs seiner Kopfschrumpfer. Danach erstattest du Lieutenant Doren im Rebellenlager selbst Bericht, wie es um die Elite des Colonels steht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Kurzens beste Soldaten stehen noch.",
+            ["title"] = "Spezialtruppe",
+            ["zone"] = "Schlingendorntal",
+        },
         [5741] = {
             ["chain"] = {
                 ["next"] = 6027,
@@ -15802,6 +16107,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Dicke Häute für das Innere der Stiefel.",
             ["title"] = "Etwas Zusammenbau benötigt",
+            ["zone"] = "Schlingendorntal",
+        },
+        [578] = {
+            ["chain"] = {
+                ["next"] = 601,
+                ["prev"] = 616,
+            },
+            ["narrative"] = "Die Gerüchte über einen Magier und Elementare lassen Baron Revilgaz aufhorchen. Sie erinnern ihn an eine Legende, die er einst in einem alten Buch gelesen hat: die Legende vom Stein der Gezeiten. Er bittet dich, die Spukinsel ausfindig zu machen und dich dort umzusehen. Als Lohn verspricht er dir Zugang zu genau dem Buch, das ihn auf die Fährte gebracht hat. Finde die Insel und berichte ihm davon.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine alte Legende und eine Insel voller Gerüchte.",
+            ["title"] = "Der Stein der Gezeiten",
             ["zone"] = "Schlingendorntal",
         },
         [5781] = {
@@ -16367,6 +16684,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Offene Rechnungen",
             ["zone"] = "Westliche Pestländer",
         },
+        [601] = {
+            ["chain"] = {
+                ["next"] = 602,
+                ["prev"] = 578,
+            },
+            ["narrative"] = "Bevor Baron Revilgaz den Stein der Gezeiten an sich bringt, will er wissen, welcher Fluch auf ihm liegt. Die Wasserelementare der Spukinsel tragen Armschienen, an denen noch Reste ihrer Magie haften. Ein Kundiger könnte daraus lesen, wie sich der Fluch brechen lässt. Kehr zur Insel zurück, besiege die Elementare und bring dem Baron sechs ihrer Armschienen nach Booty Bay.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Magische Spuren an den Armen der Elementare.",
+            ["title"] = "Wasserelementare",
+            ["zone"] = "Schlingendorntal",
+        },
+        [602] = {
+            ["chain"] = {
+                ["prev"] = 601,
+            },
+            ["narrative"] = "Die Armschienen müssen von einem Fachmann untersucht werden, und Baron Revilgaz vertraut dabei nur einem: Erzmagier Ansirem Runeweaver. Der Erzmagier arbeitet in Dalaran am Wiederaufbau der Stadt und kennt sich mit verzwickter Magie aus wie kaum ein anderer. Bring ihm die Armschienen der Wasserelementare. Vielleicht kann er sagen, welcher Fluch auf dem Stein der Gezeiten liegt und wie man ihm beikommt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Fall für einen Erzmagier aus Dalaran.",
+            ["title"] = "Magische Analyse",
+            ["zone"] = "Schlingendorntal",
+        },
         [6021] = {
             ["narrative"] = "Die untoten Trolle von Zaeldarr dem Ausgestoßenen rauben nachts Leichen und schleppen sie ins Tiefgewölbe. Verwalter Alen will, dass diese Raubzüge aufhören. Stell Zaeldarr im Tiefgewölbe und bring Alen den Kopf des Trolls.",
             ["review"] = "checked",
@@ -16451,6 +16791,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Bericht für das Bollwerk.",
             ["title"] = "Der Everlook-Bericht",
             ["zone"] = "Winterspring",
+        },
+        [603] = {
+            ["chain"] = {
+                ["next"] = 610,
+                ["prev"] = 602,
+            },
+            ["narrative"] = "Erzmagier Ansirem Runeweaver hat die Armschienen untersucht. Der Stein der Gezeiten bezieht seine Kraft über einen Altar, und ein uralter Dolch könnte diese Verbindung stören. Diesen Dolch hat der Erzmagier vor Jahren seiner Tochter geschenkt: Catelyn die Klinge lebt heute in Booty Bay. Reise zurück in die Hafenstadt und sprich mit Catelyn. Ansirem hofft, dass sie dir die Waffe leiht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Schlüssel liegt in der Familie des Erzmagiers.",
+            ["title"] = "Ansirems Schlüssel",
+            ["zone"] = "Schlingendorntal",
         },
         [6030] = {
             ["narrative"] = "Umbranse der Geistsprecher, ein zurückgezogen lebendes Medium im Osten von Winterspring, hat der Argentumdämmerung ein Buch überlassen: Studien zur Geistersuche. Für Gregor Greystone ist es ein einziges Durcheinander unverständlicher Schrift. Fürst Nicholas Zverenhoff, einer der angesehensten Anführer der Dämmerung und ein brillanter Sprachkenner, kann es vielleicht entziffern. Bring es ihm in die Kapelle des Hoffnungsvollen Lichts.",
@@ -16724,6 +17076,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Lieferung nach Stormwind",
             ["zone"] = "Wald von Elwynn",
         },
+        [610] = {
+            ["chain"] = {
+                ["next"] = 611,
+                ["prev"] = 603,
+            },
+            ["narrative"] = "Catelyn die Klinge würde dir ihren Dolch leihen, wenn sie ihn noch hätte. Ein anderer Pirat, Schönling Duncan, hat ihn an sich genommen. Ohne die Klinge lässt sich der Altar nicht bezwingen, gegen den ihr Vater vorgehen will. Spür Duncan auf, nimm ihm Catelyns Klinge ab und bring den Dolch zurück zu Catelyn nach Booty Bay. Danach steht dem nächsten Schritt nichts mehr im Weg.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Catelyns Dolch ist in falschen Händen.",
+            ["title"] = "Schönling Duncan",
+            ["zone"] = "Schlingendorntal",
+        },
+        [611] = {
+            ["chain"] = {
+                ["prev"] = 610,
+            },
+            ["narrative"] = "Der Dolch ist wieder da, und Catelyn die Klinge hat eine Vermutung, wo der Altar der Gezeiten liegt: in versunkenen Ruinen vor der Küste. Sie leiht ihn dir, damit du die Verbindung zwischen Stein und Altar zerstörst, will ihn aber unbedingt zurück. Zertrümmere den Altar mit Catelyns Klinge, besiege Gazban und bring den Stein der Gezeiten zusammen mit dem Dolch zu Baron Revilgaz.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein versunkener Altar und ein geliehener Dolch.",
+            ["title"] = "Der Fluch der Gezeiten",
+            ["zone"] = "Schlingendorntal",
+        },
         [613] = {
             ["chain"] = {
                 ["prev"] = 609,
@@ -16863,6 +17238,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Das Scharlachrote Orakel Demetria",
             ["zone"] = "Östliche Pestländer",
         },
+        [616] = {
+            ["chain"] = {
+                ["next"] = 578,
+            },
+            ["narrative"] = "Seeleute erzählen sich in Booty Bay von einer Insel vor der Küste, auf der Wasserelementare umgehen und angeblich sogar der Geist eines Goblins spukt. Krazek kennt jemanden, der solche Geschichten liebt: Baron Revilgaz, den Herrn der Stadt, der sich für jedes seltsame Vorkommnis in der Gegend interessiert. Geh zu ihm und erzähl ihm, was man sich in den Hafenkneipen über die Spukinsel zuflüstert.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Seemannsgarn über eine Insel voller Geister.",
+            ["title"] = "Die Spukinsel",
+            ["zone"] = "Schlingendorntal",
+        },
         [6161] = {
             ["narrative"] = "Rackmores Logbuch erzählt, wie Käpt'n Rackmore auf dem Weg zur Festung Feathermoon von Kreaturen aus dem Meer angegriffen wurde. Damit seine Feinde den Schatz nicht bekämen, versteckte er seine Truhe auf einer Insel vor der Küste von Desolace. Zum Öffnen braucht es zwei Schlüssel, einen silbernen und einen goldenen, und beide gingen verloren.",
             ["review"] = "checked",
@@ -16944,6 +17330,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Zanzils Geheimnis",
             ["zone"] = "Schlingendorntal",
         },
+        [622] = {
+            ["chain"] = {
+                ["prev"] = 627,
+            },
+            ["narrative"] = "Krazek hat Wort gehalten: Der Topf ist repariert und, weil er schon dabei war, gleich mit ein paar Verbesserungen versehen. Ob der Koch sie zu schätzen weiß, wird sich zeigen. Bring Krazeks reparierten Topf zurück zu Corporal Kaleb ins Rebellenlager. Dort wartet man schon sehnsüchtig darauf, dass die Mahlzeiten wieder wie von selbst vor sich hin köcheln.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Topf ist repariert und sogar verbessert.",
+            ["title"] = "Rückkehr zu Corporal Kaleb",
+            ["zone"] = "Schlingendorntal",
+        },
+        [623] = {
+            ["chain"] = {
+                ["prev"] = 617,
+            },
+            ["narrative"] = "Freibeuter Groy in Theramore war mit der letzten Lieferung Akirisschilfrohr sehr zufrieden, und schon hat ein Kunde mehr bestellt. Freibeuter Bloads selbst kommt so bald nicht nach Theramore. Statt das Geschäft warten zu lassen, bietet er dir die Lieferung an. Pack das Bündel Akirisschilfrohr ein und bring es zu Freibeuter Groy, bevor der Kunde die Geduld verliert. Gute Geschäfte warten nicht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Mehr Schilfrohr für einen Kunden in Theramore.",
+            ["title"] = "Bündelweise Akiris",
+            ["zone"] = "Schlingendorntal",
+        },
         [624] = {
             ["chain"] = {
                 ["next"] = 625,
@@ -16989,6 +17397,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Kiste voller Ausrüstung wartet darauf, auf schnellstem Weg verschickt zu werden.",
             ["title"] = "Dungar Longdrink",
             ["zone"] = "Westfall",
+        },
+        [627] = {
+            ["chain"] = {
+                ["next"] = 622,
+                ["prev"] = 210,
+            },
+            ["narrative"] = "Krazek repariert den Topf gern, verlangt aber einen kleinen Gefallen: Bring ihm vier Ladungen geringes Blutsteinerz, solange er schraubt. Selbst die geringe Sorte ist für Kenner einiges wert, und Krazek weiß genau, wozu er sie braucht. Hast du selbst kein Händchen für den Bergbau, findest du vielleicht einen Bergmann, der dir hilft. Dann ist der Topf schneller fertig, als du denkst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Hand wäscht die andere, sagt Krazek.",
+            ["title"] = "Gefallen für Krazek",
+            ["zone"] = "Schlingendorntal",
         },
         [628] = {
             ["chain"] = {
@@ -21345,6 +21765,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Scholomance",
             ["zone"] = "Westliche Pestländer",
         },
+        [83934] = {
+            ["narrative"] = "Pix Xizzix sammelt Münzen aus Undermine, der Stadt der Goblins. Solche Reale sind weit herumgekommen und tauchen in den unmöglichsten Taschen wieder auf, oft angelaufen, aber für Pix noch immer etwas wert. Wer ihm einen davon bringt, zeigt, dass er an seltene Ware herankommt. Finde einen angelaufenen Real aus Undermine und bring ihn Pix nach Booty Bay. Vielleicht kommt ihr danach ins Geschäft.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Goblin mit einer Schwäche für alte Münzen.",
+            ["title"] = "Her mit dem Geld!",
+            ["zone"] = "Schlingendorntal",
+        },
         [84] = {
             ["chain"] = {
                 ["next"] = 87,
@@ -22364,6 +22792,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Szeptersplitter in der Bucht der Stürme.",
             ["title"] = "Der Zorn von Neptulon",
             ["zone"] = "Azshara",
+        },
+        [87295] = {
+            ["narrative"] = "Bernie Heisten in Burg Nethergarde hat eine Idee für einen Schild, an dem Hiebe und Klauen einfach abgleiten. Das richtige Material dafür sieht er in den Schuppen der Rotsteinbasilisken, die durch die Verwüsteten Lande streifen: hart, glatt und reichlich vorhanden, sofern man sich an die Biester herantraut. Bring ihm zehn Rotsteinbasiliskenschuppen, und Bernie kann mit der Arbeit beginnen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Basiliskenschuppen für einen besonderen Schild.",
+            ["title"] = "Der perfekte Schild",
+            ["zone"] = "Verwüstete Lande",
         },
         [873] = {
             ["chain"] = {
@@ -24024,6 +24460,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der westliche Posten",
             ["zone"] = "Hyjal",
         },
+        [91882] = {
+            ["narrative"] = "Als die Brennende Legion einst den Hyjal angriff, standen Völker Seite an Seite, die sonst wenig verband. Botschafter Ardalan glaubt, dass auf dem Berg noch immer etwas vom Vermächtnis dieses großen Bündnisses zu finden ist, und will wissen, ob mehr davon übrig ist als Erinnerungen. Reise auf den Hyjal und such nach Spuren des alten Bündnisses. Halte dort Ausschau nach Sefira Everbright.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Was ist vom großen Bündnis geblieben?",
+            ["title"] = "Das große Bündnis",
+            ["zone"] = "Verwüstete Lande",
+        },
         [91883] = {
             ["narrative"] = "Im Kampf gegen die Harpyien der Wurmschwingen geriet Himmelsfürst Omnuron in einen Hinterhalt, und eine Harpyie namens Zarrat Wurmschwinge riss Omnurons Speer an sich. Der Speer ist seit Generationen im Besitz der Familie und hilft beim Wirken der Zauber gegen die Harpyien. Zarrat ist listig und schwer zu finden. Du sollst sie aufspüren, töten und den Speer zurückbringen.",
             ["review"] = "checked",
@@ -24929,6 +25373,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Windformer",
             ["zone"] = "Insel Zephras",
         },
+        [92596] = {
+            ["chain"] = {
+                ["next"] = 94413,
+            },
+            ["narrative"] = "Rathiril Sunlance spürt, dass dich ein Band mit der arkanen Magie verbindet, ob du nun Magier bist oder nicht. Er lädt dich ein, Platz zu nehmen und ihm zuzuhören. Er möchte dir vom Hohen Orden erzählen, dem er angehört, von den Energien, die die Insel Zephras durchströmen, und von den Sorgen seines Volkes. Setz dich zu ihm und hör dir an, was er zu sagen hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Magier, der in dir mehr sieht.",
+            ["title"] = "Der Hohe Orden",
+            ["zone"] = "Insel Zephras",
+        },
         [92598] = {
             ["narrative"] = "Die Himmelssicht ist eine Gabe der Elementargeister, und an Orten, an denen die Elemente zusammenfließen, wird sie stärker. Ventaari Brightwish schickt dich zu den stehenden Steinen nordöstlich des Dorfes im Thendalhain. Such dort die Elementarkonvergenz und wende deine Gabe an. Nur wer sie übt, erfährt, welche Weisheit solche Orte bereithalten.",
             ["review"] = "checked",
@@ -25110,6 +25565,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Was ist meine Funktion?",
             ["zone"] = "Insel Zephras",
         },
+        [92699] = {
+            ["chain"] = {
+                ["prev"] = 92701,
+            },
+            ["narrative"] = "Valennia Stormfist schickt dich zu Elaadrin Evengale, dem Obersten Magister des Hohen Ordens, der sein Versammlungshaus in Valanaar hat. Sie fügt eine Warnung hinzu: Hoher Orden und Windformer leben nur in brüchigem Frieden nebeneinander. Solange der Kult die Insel bedroht, darf ihr Streit nicht noch mehr Gewalt bringen. Stell dich bei Elaadrin vor und handle mit Bedacht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Oberste Magister erwartet dich, doch der Frieden ist brüchig.",
+            ["title"] = "Der oberste Magister",
+            ["zone"] = "Insel Zephras",
+        },
         [927] = {
             ["narrative"] = "Das Moosungeheuer, das du besiegt hast, hinterlässt etwas Unheimliches: ein Herz, das unter einer dunklen, öligen Moosschicht noch immer schlägt. So etwas hast du noch nie gesehen. Denalan am Al'Amethsee erforscht die seltsamen, pflanzenartigen Lebensformen des Waldes. Wenn jemand verstehen kann, was es mit diesem Herzen auf sich hat, dann er. Bring es ihm, so unangenehm es sich auch anfühlt.",
             ["review"] = "checked",
@@ -25127,6 +25593,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Die Windformer von Valanaar erwarten dich.",
             ["title"] = "Die hohe Himmelseherin",
+            ["zone"] = "Insel Zephras",
+        },
+        [92701] = {
+            ["chain"] = {
+                ["next"] = 92699,
+            },
+            ["narrative"] = "Shen'dar und sein Pylon sind fürs Erste sicher, doch Wachtmeisterin Aonda macht sich keine Illusionen. Der Kult der Al'Aketh wächst weiter, und der nächste Kampf ist nur eine Frage der Zeit. In einem schriftlichen Bericht hat sie alles festgehalten, was sie weiß. Er ist für Valennia Stormfist bestimmt, die Anführerin der Friedensbewahrer der Insel in Valanaar. Bring ihr den Bericht, damit Valanaar sich rüsten kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Warnung für die Friedensbewahrer.",
+            ["title"] = "Nach Valanaar",
             ["zone"] = "Insel Zephras",
         },
         [92702] = {
@@ -25178,6 +25655,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ein großes Abenteuer",
             ["zone"] = "Insel Zephras",
         },
+        [92709] = {
+            ["chain"] = {
+                ["prev"] = 92699,
+            },
+            ["narrative"] = "Elaadrin Evengale erkennt, aus welcher Linie du stammst, und glaubt fest daran, dass die junge Generation ihre Heimat retten kann. Er hat dir einiges zu erzählen: über die Aufgabe des Hohen Ordens und über Pläne, die weit über die Insel Zephras hinausreichen. Nimm dir Zeit und hör zu, was der Oberste Magister in Valanaar zu sagen hat. Es könnte dein Leben verändern.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Oberste Magister hat große Pläne.",
+            ["title"] = "Ein großes Abenteuer",
+            ["zone"] = "Insel Zephras",
+        },
         [9272] = {
             ["narrative"] = "Wer mit alten Seebären wie Flottenmeister Firallon segeln will, sollte nicht herumlaufen wie eine Landratte. Firallon hat passende Kleidung für dich, die einst einem anderen Mann seiner Mannschaft gehörte. Trag sie mit Stolz.",
             ["review"] = "checked",
@@ -25185,6 +25673,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Kleider machen Seebären.",
             ["title"] = "Kleider machen Seebären",
             ["zone"] = "Schlingendorntal",
+        },
+        [92727] = {
+            ["chain"] = {
+                ["next"] = 92849,
+                ["prev"] = 92699,
+            },
+            ["narrative"] = "Dondallion Whisperwind macht sich Sorgen. Fillion Flamebreeze, ein Gelehrter des Hohen Ordens, ist ins Hochland aufgebrochen, um die vom Wind getragene Magie zu studieren, und nicht zurückgekehrt. Seit sich der Kult ausbreitet, ist niemand dort draußen mehr sicher, und man fürchtet, dass ihm unterwegs etwas zugestoßen ist. Folge seiner Spur aus Valanaar hinaus und finde heraus, was aus Fillion geworden ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gelehrter ist von seiner Reise nicht zurückgekehrt.",
+            ["title"] = "Der vermisste Gelehrte",
+            ["zone"] = "Insel Zephras",
+        },
+        [92741] = {
+            ["chain"] = {
+                ["prev"] = 92699,
+            },
+            ["narrative"] = "Die Kreischlinge vermehren sich rasant und dringen über ihre angestammten Wälder hinaus vor. Iaadaria Bitterwind will ihre Zahl verringern und verbindet das gleich mit eigener Forschung, denn die Krallen der Biester haben alchemistische Eigenschaften. Reise in den Schattenwindwald und sammle acht Kreischlingskrallen für Iaadaria in Valanaar. So wird der Wald sicherer, und die Alchemie gewinnt dazu.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zu viele Kreischlinge, zu nah an der Stadt.",
+            ["title"] = "Unwillkommene Besucher",
+            ["zone"] = "Insel Zephras",
         },
         [92742] = {
             ["narrative"] = "Irgendein unbekanntes Gift zerfrisst die Felder von Westfall, und Alba Fairmoon will herausfinden, woher es kommt. Am Anfang ihrer Untersuchung steht das Wasser, denn was durch die Brunnen fließt, landet früher oder später im Boden. Nimm ihr Set für Brunnenwasserproben und fülle Proben aus den Brunnen auf Jansens Hof und auf Molsens Hof ab. Bring sie dann zu Alba, damit sie mit der Analyse beginnen kann.",
@@ -25383,6 +25894,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ve'hans Ende",
             ["zone"] = "Hyjal",
         },
+        [92834] = {
+            ["chain"] = {
+                ["prev"] = 92840,
+            },
+            ["narrative"] = "Ein Gesandter sollte mit dem Kult verhandeln. Zurück kam nur eine grausame Botschaft, und der Gesandte selbst trug ihre Spuren am Leib. Elaadrin Evengale war sein Freund und hat jede Hoffnung aufgegeben, mit den Al'Aketh vernünftig zu reden. Jetzt fordert er Vergeltung. Sammle zehn Windsteinamulette der Al'Aketh von Kultisten nördlich von Valanaar, auf den Böenbeerenfeldern oder am Schrein von Akir.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Auf Gewalt folgt Vergeltung.",
+            ["title"] = "Zehnfache Vergeltung",
+            ["zone"] = "Insel Zephras",
+        },
+        [92840] = {
+            ["chain"] = {
+                ["prev"] = 99260,
+            },
+            ["narrative"] = "Die Daten, die Fillion sammeln sollte, werden noch immer gebraucht, also übernimmst du seine Aufgabe. Elaadrin Evengale gibt dir den Index Esoteria mit. Bring ihn zu den Menhiren der Warte im Shen'darhochland und verwende ihn an den Windsteinformationen in der Umgebung, um Messungen vorzunehmen. Rechne aber damit, dass die Windformer deine Arbeit nicht gern sehen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Messungen an den Windsteinen, unter wachsamen Augen.",
+            ["title"] = "Windfang",
+            ["zone"] = "Insel Zephras",
+        },
         [92841] = {
             ["chain"] = {
                 ["next"] = 92844,
@@ -25436,6 +25969,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Verderbende Tränen",
             ["zone"] = "Shen'dralas",
         },
+        [92849] = {
+            ["chain"] = {
+                ["next"] = 92850,
+                ["prev"] = 92727,
+            },
+            ["narrative"] = "Am Wegrand liegt ein blutbefleckter Beutel, und alles deutet darauf hin, dass er Fillion gehört. Der Gelehrte ist offenbar in Schwierigkeiten geraten, doch Blut allein heißt noch nicht, dass alle Hoffnung verloren ist. Nördlich von hier liegt eine Höhle, der nächste Ort, an dem du suchen kannst. Halte nach Spuren eines Lagers Ausschau und such weiter nach Fillion Flamebreeze.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine blutige Spur führt nach Norden.",
+            ["title"] = "Der vermisste Gelehrte",
+            ["zone"] = "Insel Zephras",
+        },
+        [92850] = {
+            ["chain"] = {
+                ["next"] = 99260,
+                ["prev"] = 92849,
+            },
+            ["narrative"] = "Fillion Flamebreeze lebt und kann den Rückweg allein antreten. Doch er hat gesehen, wie nah die Kreischlinge ihr Nest an Valanaar gebaut haben, und das beunruhigt ihn. Während er Elaadrin vom Stand seiner Mission berichtet, sollst du dich um ihre Matriarchin kümmern. Töte die Kreischlingmatriarchin im Kreischlingsbau und bring den Kopf der Kreischlingmatriarchin zu Fillion nach Valanaar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Kreischlinge nisten gefährlich nah an der Stadt.",
+            ["title"] = "Der vermisste Gelehrte",
+            ["zone"] = "Insel Zephras",
+        },
         [92858] = {
             ["narrative"] = "Ein Steckbrief ruft zur Jagd auf Ohk'zi auf, einen gefährlichen Gegner, der im Nordosten von Feralas sein Unwesen treibt. Wer sich an ihn heranwagt, sollte besser Gefährten mitbringen. Latronicus Moonspear in der Festung Feathermoon zahlt eine Belohnung für den Beweis, dass Ohk'zi nicht mehr lebt. Bring ihm Ohk'zis Stab, dann weiß er, dass diese Bedrohung gebannt ist.",
             ["review"] = "checked",
@@ -25454,6 +26011,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Trank soll dich in der Wildnis von Winterspring tarnen.",
             ["title"] = "Schleier der Winterwildnis",
             ["zone"] = "Winterspring",
+        },
+        [92860] = {
+            ["chain"] = {
+                ["next"] = 93320,
+                ["prev"] = 92840,
+            },
+            ["narrative"] = "Die Feindseligkeit des Kults und Berichte über größere Truppenbewegungen machen klar, dass sich der Konflikt nicht länger vermeiden lässt. Elaadrin Evengale stellt den Hohen Orden an die Seite der Friedensbewahrer. Geh zu Valennia Stormfist und versichere ihr, dass der Orden Valanaar gegen alles verteidigen wird, was die Al'Aketh vorbereiten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Hohe Orden bezieht Stellung.",
+            ["title"] = "Im Dienste von Zephras",
+            ["zone"] = "Insel Zephras",
         },
         [92871] = {
             ["chain"] = {
@@ -25786,6 +26355,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Magram verlangen einen Beweis deiner Treue.",
             ["title"] = "Langzeitlösungen",
             ["zone"] = "Shen'dralas",
+        },
+        [93089] = {
+            ["chain"] = {
+                ["next"] = 94946,
+                ["prev"] = 94369,
+            },
+            ["narrative"] = "Talaanis Shadowsong gibt der Expedition des Hohen Ordens nach Azeroth seinen Segen. Mit Hilfe der Kirin Tor wollen die Magier einen Weg finden, der Insel Zephras ihre verlorene Stabilität zurückzugeben. Für dich beginnt damit ein neues Kapitel, fern der Heimat. Nimm dir die Zeit, die du brauchst. Wenn du bereit bist, die Insel zu verlassen, sprich mit Elaadrin Evengale.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Reise ins Unbekannte beginnt.",
+            ["title"] = "Was kommt als Nächstes",
+            ["zone"] = "Insel Zephras",
         },
         [93090] = {
             ["chain"] = {
@@ -26168,6 +26749,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Den Köder einholen",
             ["zone"] = "Sümpfe des Elends",
         },
+        [93443] = {
+            ["narrative"] = "Im Schlingendorntal stößt du auf eine Transportkiste, die offenbar vom Weg abgekommen ist. Das Etikett nennt ihren Besitzer: Friz Frazzlespark vom Hafen von Powderfuse in den Flusslanden. Wie die Kiste so weit fort geraten ist, verrät es nicht. Sie ist schwer und gut verschlossen, und ihr Inhalt bleibt ein Rätsel. Der Weg ist lang, doch bring sie zu Friz zurück. Dort wird sie bestimmt schon vermisst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Kiste, weit weg von ihrem Besitzer.",
+            ["title"] = "Die verlorene Transportkiste",
+            ["zone"] = "Schlingendorntal",
+        },
         [93444] = {
             ["narrative"] = "Ghansurok, die gefährlichste Teufelsschimäre am Hyjal, quält mit ihrem Gift seit viel zu langer Zeit die Geschöpfe des Berges und bedroht sogar die Flugrouten der Hippogryphen. Deshalb will Fayran Elthas sie tot sehen. Erlege einen Nachtsäblerwächter in den Schatten des Gipfels und leg seine Keule auf dem nördlichen Kamm aus, wo die Schimären fressen. Lock die Bestie an, töte sie und bring ihr Herz zurück. Marn Euhorn will es untersuchen, um dem Berg zu helfen.",
             ["review"] = "checked",
@@ -26187,6 +26776,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Geisterschmied vermisst sein Schwert.",
             ["title"] = "Geisterhafte Probleme",
             ["zone"] = "Shen'dralas",
+        },
+        [93461] = {
+            ["narrative"] = "Wachtmeisterin Aonda freut sich über jede helfende Hand in Shen'dar. Bevor du dich nützlich machst, sollst du aber die wichtigsten Leute im Dorf kennenlernen. Rathiril Sunlance ist der Älteste des Hohen Ordens hier und weiß viel über die Lage auf der Insel. Coriella Calmbreeze führt das Gasthaus und bietet dir Unterkunft und Vorräte für deinen Aufenthalt. Sprich mit beiden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Erst einmal ankommen in Shen'dar.",
+            ["title"] = "Willkommen in Shen'dar",
+            ["zone"] = "Insel Zephras",
         },
         [93464] = {
             ["chain"] = {
@@ -26335,6 +26932,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eiferer des Wildniskönigs stören die Hüter von Nordrassil.",
             ["title"] = "Das Ende eines Kults",
             ["zone"] = "Hyjal",
+        },
+        [93585] = {
+            ["narrative"] = "Vater Tuttle reist im Auftrag der Kirche des Heiligen Lichts. Er will Kontakt zu den Draenei im sicheren Hafen aufnehmen, in friedlicher Absicht und vielleicht auch zum Nutzen der Allianz. Doch ihre vom Wahnsinn gezeichneten Verwandten, die Verirrten, versperren den Weg durch den Sumpf. Allein kommt der Priester nicht durch. Beschütze ihn unterwegs und bring ihn wohlbehalten zum sicheren Hafen, wo Magtoor lebt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Priester auf einer friedlichen Mission durch gefährliches Land.",
+            ["title"] = "Mein Licht",
+            ["zone"] = "Sümpfe des Elends",
         },
         [93594] = {
             ["chain"] = {
@@ -26735,6 +27340,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Höhlenkäfer",
             ["zone"] = "Hyjal",
         },
+        [93835] = {
+            ["chain"] = {
+                ["next"] = 94369,
+                ["prev"] = 93958,
+            },
+            ["narrative"] = "Hohepriesterin Lorthuna ist durch ein Portal zu den Türmen der Rohashi über dem Schrein geflohen. Elaadrin Evengale und Ayessa Dawnsinger sind ihr dicht auf den Fersen. Valennia Stormfist ist verwundet, und Verstärkung ist nicht in Sicht. Nimm das Portal nach oben, schließ dich Elaadrin und Ayessa an und hilf ihnen, Lorthuna aufzuhalten, bevor sie entkommt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Hohepriesterin flieht nach oben.",
+            ["title"] = "Konfrontiert Lorthuna",
+            ["zone"] = "Insel Zephras",
+        },
         [93836] = {
             ["chain"] = {
                 ["next"] = 93090,
@@ -26929,6 +27546,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Das Einpflanzen des Herzens",
             ["zone"] = "Teldrassil",
         },
+        [9415] = {
+            ["chain"] = {
+                ["next"] = 9419,
+            },
+            ["narrative"] = "Marschall Bluewall wartet auf Verstärkung, während die Wüste seine Soldaten einen nach dem anderen dahinrafft. Scharfschütze Torrig hält dich für genau die Art Rekrut, die der Marschall jetzt braucht. Melde dich bei ihm im Lager der Allianz in der Nähe des Zoraschwarmbaus. Dort erfährst du, worauf es im Kampf um Silithus ankommt und welche Gefahren im Sand auf dich lauern.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Allianz braucht Verstärkung in der Wüste.",
+            ["title"] = "Meldung bei Marschall Bluewall",
+            ["zone"] = "Silithus",
+        },
         [9416] = {
             ["chain"] = {
                 ["next"] = 9422,
@@ -26938,6 +27566,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Die Horde braucht Verstärkung im Wüstensand.",
             ["title"] = "Meldung bei General Kirika",
+            ["zone"] = "Silithus",
+        },
+        [9419] = {
+            ["chain"] = {
+                ["prev"] = 9415,
+            },
+            ["narrative"] = "Die Allianz hat unterschätzt, wie viel die Horde schon aus Silithus herausholt. Jetzt muss sie aufholen, und Marschall Bluewall braucht jede Hand. In der Wüste finden sich Vorkommen von Silithyst, einem begehrten Mineral, um das beide Seiten ringen. Finde Silithyst, bring es zum Silithystextraktor und sprich danach mit dem Marschall. Jede Ladung, die die Allianz sichert, fehlt der Horde.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Wettlauf um die Schätze der Wüste.",
+            ["title"] = "Durchkämmen der Wüste",
             ["zone"] = "Silithus",
         },
         [942] = {
@@ -26974,6 +27613,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der geistesabwesende Ausgrabungsleiter",
             ["zone"] = "Dunkelküste",
         },
+        [94369] = {
+            ["chain"] = {
+                ["next"] = 93089,
+                ["prev"] = 93835,
+            },
+            ["narrative"] = "Der Kampf an den Türmen der Rohashi ist vorüber, doch die Schutzzauber, die die Insel Zephras verborgen hielten, sind gefallen. Damit liegt die Insel offen vor Al'Akir, mitten in seinem eigenen Reich. Talaanis Shadowsong muss von dieser Gefahr erfahren, ebenso von der Expedition nach Azeroth, die nach einer Lösung suchen soll. Elaadrin Evengale schickt dich zu ihm nach Valanaar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Insel liegt plötzlich schutzlos da.",
+            ["title"] = "Das Schicksal Zephras'",
+            ["zone"] = "Insel Zephras",
+        },
         [94399] = {
             ["narrative"] = "Die Tiere, die Mor'vek als Ravasaurusausbilder aufzieht, sind reine Fleischfresser, und im Un'Goro Krater ist Beute nicht immer leicht zu finden. Damit sein Rudel satt wird, braucht Mor'vek frisches Fleisch. Jag die Echsen des Kraters, am Boden wie in der Luft, und bring ihm je fünf Stücke Dimetrodonfleisch und Pterrordaxfleisch. So wie er sich die Lippen leckt, würde er wohl am liebsten selbst zubeißen.",
             ["review"] = "checked",
@@ -27003,6 +27654,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Magier des Hohen Ordens missachten die heiligen Menhire, und die Windformer verlieren die Geduld.",
             ["title"] = "Einmischende Magier",
+            ["zone"] = "Insel Zephras",
+        },
+        [94413] = {
+            ["chain"] = {
+                ["prev"] = 92596,
+            },
+            ["narrative"] = "Für den Hohen Orden sind die neu erwachten Leylinien der Insel eine Gelegenheit, die Magie zu erforschen. Die Windformer dagegen sehen darin Wunden im Land, die geheilt werden müssen, und ihre Seher stellen sich den Studien in den Weg. Rathiril Sunlance will den Zugang zu diesen Energien nicht kampflos aufgeben. Zieh ins Shen'darhochland und töte sechs Sehernovizen der Windformer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zwei Lager, zwei Ansichten über dieselbe Magie.",
+            ["title"] = "Ein magischer Affront",
             ["zone"] = "Insel Zephras",
         },
         [94414] = {
@@ -27838,6 +28500,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Felle für Friz",
             ["zone"] = "Flusslanden",
         },
+        [94929] = {
+            ["chain"] = {
+                ["prev"] = 1398,
+            },
+            ["narrative"] = "Nicht alles, was Behüter Biggs retten konnte, war für Nethergarde bestimmt. Eine zweite Lieferung soll an Demar Brant in Burg Farholde in den Flusslanden gehen. Biggs kann den Wagen nicht im Stich lassen, also fragt er dich, ob du auch diesen Weg auf dich nimmst. Bring die Lieferung zu Demar Brant. Nach allem, was die Karawane durchgemacht hat, kommt so wenigstens dieser Teil der Fracht noch an.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Auch die zweite Lieferung braucht einen Boten.",
+            ["title"] = "Die zweite Lieferung überbringen",
+            ["zone"] = "Sümpfe des Elends",
+        },
         [94930] = {
             ["narrative"] = "Du stößt auf eine verlorene Kiste mit handgeschriebenem Etikett: Eigentum von Friz Frazzlespark aus dem Hafen von Powderfuse, nicht ohne Aufsicht öffnen. Eine grobe Karte darauf markiert einen Küstenstreifen im Südosten, nördlich eines Tempels, umgeben von Wasser und geflügelten Wesen. Wer die Kiste findet, soll sie zu Friz in die Flusslanden zurückbringen. Ein weiter Weg, doch dort vermisst sie bestimmt jemand.",
             ["review"] = "checked",
@@ -27853,6 +28526,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Gnolle haben ausgerechnet das Wichtigste aus dem Sägewerk gestohlen.",
             ["title"] = "Gestohlene Sägen",
             ["zone"] = "Flusslanden",
+        },
+        [94946] = {
+            ["chain"] = {
+                ["prev"] = 93089,
+            },
+            ["narrative"] = "Die Folgen der Kultkrise halten Elaadrin Evengale vorerst in Valanaar fest. In Dalaran warten jedoch andere Magier auf dein Volk, und du sollst schon vorausreisen und die neue Welt erkunden, während auf der Insel Zephras wieder Ordnung einkehrt. Nimm das Himmelsseglerschiff nach Dalaran und sprich bei deiner Ankunft mit Denaaris Stargale.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Himmelssegler wartet auf dich.",
+            ["title"] = "Die magische Stadt Dalaran",
+            ["zone"] = "Insel Zephras",
         },
         [94961] = {
             ["chain"] = {
@@ -29327,6 +30011,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "...ist eine gute Laugenschuppe",
             ["zone"] = "Versunkene Stadt",
         },
+        [95786] = {
+            ["chain"] = {
+                ["prev"] = 205,
+            },
+            ["narrative"] = "Bruder Nimetz hat viel über die Trolle der Gegend zusammengetragen: Berichte, Abschriften und eigene Beobachtungen. Alles ist zu einem Bündel geschnürt, dem Berichtsbündel der Ungezähmten Küste. Ein Bekannter von ihm soll es bekommen: Meister der Lehren Dibbs in Southshore, ein Gelehrter, der solche Aufzeichnungen zu schätzen weiß. Bring ihm das Bündel und richte Grüße aus dem Rebellenlager aus.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bündel Berichte für einen Gelehrten im Norden.",
+            ["title"] = "Eine Bekanntschaft in Southshore",
+            ["zone"] = "Schlingendorntal",
+        },
         [95789] = {
             ["narrative"] = "Krazek in Booty Bay hält für Baron Revilgaz die Ohren offen, und in letzter Zeit hört er nur Klagen über die Salzseherpiraten. Vor der Küste ist eine alte Trollstadt aus den Wellen aufgetaucht, die Versunkene Stadt, und die Salzseher waren als Erste dort und schleppen ihre voodoogetränkten Schätze fort. Krazek hat eine Mannschaft bereit, die die Ruinen erkunden soll, sobald die Piraten verschwunden sind. Vertreib sie und bring zehn voodooerfüllte Artefakte mit.",
             ["review"] = "checked",
@@ -29782,6 +30477,22 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Prügelprobe",
             ["zone"] = "Flusslanden",
         },
+        [96075] = {
+            ["narrative"] = "Pix Xizzix hat Kunden mit ausgefallenem Geschmack, und gerade fragen sie nach Schriftstücken aus dem Blackrock. Gesucht werden Nefarians Vollmacht von General Drakkisath und eine Lizenz des Vorarbeiters von Oberanführer Wyrmthalak, beide in der Blackrockspitze. Dazu kommt Bronzebeards Ehevertrag, den Imperator Thaurissan in den Blackrocktiefen verwahrt. Hol alle drei Dokumente und bring sie Pix nach Booty Bay.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Seltene Dokumente für Kunden mit tiefen Taschen.",
+            ["title"] = "Gefragt: Akten vom Blackrock",
+            ["zone"] = "Schlingendorntal",
+        },
+        [96076] = {
+            ["narrative"] = "Die Kunden von Pix Xizzix sammeln Kuriositäten aus alter Elfenzeit, und die Spur führt nach Düsterbruch. Gesucht werden ein Teufelsrankensamen von Alzzin dem Wildformer, ein uraltes Andenken von Prinz Tortheldrin und ein Erdsteindiamantring für den kleinen Finger von König Gordok. Keiner der drei wird sich freiwillig davon trennen. Reise nach Düsterbruch, beschaffe die Stücke und bring sie Pix nach Booty Bay.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Elfische Raritäten aus einer verfallenen Stadt.",
+            ["title"] = "Gefragt: Uralte Elfenkuriositäten",
+            ["zone"] = "Schlingendorntal",
+        },
         [96077] = {
             ["chain"] = {
                 ["prev"] = 94832,
@@ -29862,6 +30573,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Irgendwo flussaufwärts lauert die Ursache der Krankheit.",
             ["title"] = "Kontamination im Fluss",
             ["zone"] = "Flusslanden",
+        },
+        [96088] = {
+            ["narrative"] = "Diesmal sucht Pix Xizzix für seine Kundschaft Relikte, die man nicht auf dem Markt bekommt. Yseras Träne liegt bei Eranikus' Schemen im Versunkenen Tempel, ein Mal des Xavius bei Varrox Bleakhoof in der Schwarzschlundfeste und Freyas Siegel bei Nanaya auf der Terrasse des Formers. Jedes Stück muss einem gefährlichen Wächter abgerungen werden. Hol alle drei Relikte und bring sie Pix nach Booty Bay.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Drei Relikte, drei gefährliche Wächter.",
+            ["title"] = "Gefragt: Relikte der Titanen",
+            ["zone"] = "Schlingendorntal",
         },
         [961] = {
             ["narrative"] = "Onu versinkt im Hain der Uralten in tiefer Meditation, doch die Absichten der Kultisten in Dunkelküste sind noch immer ungeklärt. Damit du deine Suche nach Beweisen nicht unterbrechen musst, bleibt der Uralte über eine Wahrsagephiole mit dir verbunden. Mit ihr kannst du eine Wahrsageschale erschaffen und mit ihm sprechen, wann immer du ihn brauchst. So steht Onu dir zur Seite, obwohl er seinen Hain nicht verlässt.",
@@ -30557,6 +31276,41 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Werkstatt im Walde",
             ["zone"] = "Hyjal",
         },
+        [96797] = {
+            ["chain"] = {
+                ["next"] = 96798,
+            },
+            ["narrative"] = "Waisenmatrone Aria kümmert sich in Dalaran um Kinder, die niemanden mehr haben. Für eines von ihnen sucht sie einen bestimmten Menschen: Sergeant Danneth, der in der Burg Nethergarde in den Verwüsteten Landen dienen soll. Von Dalaran aus kann die Matrone nur wenig ausrichten, und das Kind wartet auf eine Antwort. Reise nach Nethergarde und frag dort nach dem Sergeant.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Waisenkind wartet auf eine Antwort.",
+            ["title"] = "Die Waise",
+            ["zone"] = "Verwüstete Lande",
+        },
+        [96798] = {
+            ["chain"] = {
+                ["next"] = 96811,
+                ["prev"] = 96797,
+            },
+            ["narrative"] = "In der Burg Nethergarde empfängt dich Leutnant Connar. Sergeant Danneth ist nicht hier, sondern irgendwo in den Höhlen der Schlangenschlinge südöstlich der Burg, und seit einer Weile kam von dort keine Nachricht mehr. Die Botschaft aus Dalaran kann nur der Sergeant selbst entgegennehmen. Steig in die dunklen Höhlen hinab und finde Danneth, bevor es dafür zu spät ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Gesuchte ist in der Dunkelheit verschollen.",
+            ["title"] = "In die Finsternis",
+            ["zone"] = "Verwüstete Lande",
+        },
+        [96799] = {
+            ["chain"] = {
+                ["next"] = 96812,
+                ["prev"] = 96811,
+            },
+            ["narrative"] = "Zurück in der Burg Nethergarde hat sich Sergeant Danneth ein wenig erholt. Nun ist der Moment gekommen, die Nachricht aus Dalaran zu überbringen. Leutnant Connar ahnt, dass sie für den Sergeant viel verändern könnte, und überlässt dir das Gespräch. Sprich mit Sergeant Danneth und erzähl von Waisenmatrone Aria und dem Kind in ihrer Obhut. Die Entscheidung liegt beim Sergeant.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Nachricht, die ein Leben verändern kann.",
+            ["title"] = "Eine schwere Verantwortung",
+            ["zone"] = "Verwüstete Lande",
+        },
         [968] = {
             ["narrative"] = "Bei den Kultisten in Dunkelküste hast du ein abgegriffenes Buch gefunden: „Die Macht in der Tiefe“. Seine Seiten enthalten Anleitungen für finstere Andachten und Opferrituale. Eine Inschrift nennt einen Laden in Ironforge. Vielleicht stammt das Buch von dort, und vielleicht hat dort jemand Interesse daran. Bring es zu Gerrig Bonegrip im düsteren Viertel von Ironforge.",
             ["review"] = "checked",
@@ -30564,6 +31318,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein unheimliches Buch trägt den Namen eines Ladens in Ironforge.",
             ["title"] = "Die Macht in der Tiefe",
             ["zone"] = "Dunkelküste",
+        },
+        [96811] = {
+            ["chain"] = {
+                ["next"] = 96799,
+                ["prev"] = 96798,
+            },
+            ["narrative"] = "Sergeant Danneth lebt, doch tief in den Höhlen der Schlangenschlinge ist der Rückweg alles andere als sicher. In der Dunkelheit lauert, was auch immer den Sergeant hier unten festgehalten hat, und allein schafft es Danneth nicht hinaus. Bleib in der Nähe, schütze den Sergeant auf dem Weg durch die Höhlen und bring Danneth zurück zur Burg Nethergarde, wo Leutnant Connar wartet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gefährlicher Rückweg aus der Finsternis.",
+            ["title"] = "Den Schatten entkommen",
+            ["zone"] = "Verwüstete Lande",
         },
         [96821] = {
             ["narrative"] = "Aus Klingenhügel kommen immer seltener Reisende in den Süden. Vel'rin Fang hat gehört, warum: Spinnen haben neben der Straße durch das südliche Durotar ihre Nester gesponnen und lauern jedem auf, der vorbeikommt. Von selbst verschwinden die Kammschattenkrabbler und Kammschattenlauerer nicht. Führt dich dein Weg nach Norden, dünne ihre Reihen aus und melde dann Gar'Thok in Klingenhügel, dass der Weg wieder sicherer ist.",
@@ -31602,6 +32368,22 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Das Los der Matriarchinnen",
             ["zone"] = "Winterspring",
         },
+        [97405] = {
+            ["narrative"] = "Über die Oger vom Ogerberg der Mosh'Ogg hört man nur Klagen: zu laut, zu grob, zu gefährlich. Knaz Blunderflame hat endgültig genug davon. Da Beschwerden bei Ogern wenig bringen, setzt Blunderflame auf deutlichere Mittel. Zieh zum Ogerberg und bring die Zauberkundigen, Kriegstreiber, Raufer und Schamanen der Mosh'Ogg zum Schweigen, von jeder Sorte drei. Danach herrscht hoffentlich Ruhe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Goblin, der endlich Ruhe will.",
+            ["title"] = "Lärmbeschwerden",
+            ["zone"] = "Schlingendorntal",
+        },
+        [97420] = {
+            ["narrative"] = "Gnaz Blunderflame baut an einem neuen Gefährt für die Rennen in Tausend Nadeln, doch dem Motor fehlt es an Kraft. Die Lösung sieht er bei der Venture Co., die am Nazferitisee Rohöl fördert. Um Erlaubnis fragen will er dort lieber nicht, denn die Antwort kennt er schon. Hol vier Fässer mit Rohöl aus den Anlagen am See und bring sie zu Blunderflame. Den Rest erledigt sein Schraubenschlüssel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Rennwagen braucht mehr Kraft.",
+            ["title"] = "Verringerung, Verwertung, Versöhnung",
+            ["zone"] = "Schlingendorntal",
+        },
         [97446] = {
             ["narrative"] = "Tylana Clawhoof begrüßt dich wie jemanden, den die Winde hergetragen haben. Seit Generationen tragen Kodos die Tauren über die Ebenen: geduldig, treu und verlässlich. Nun soll einer von ihnen dich tragen. Vier Reitkodos stehen in Tylanas Obhut bereit, ein grauer, ein brauner, ein weißer und ein fliederfarbener. Sieh sie dir an und wähle den, der zu dir spricht.",
             ["review"] = "checked",
@@ -32557,6 +33339,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Unerwiderte Liebe",
             ["zone"] = "Sumpfland",
         },
+        [98463] = {
+            ["narrative"] = "Unter Wirtsleuten spricht sich herum, wo am meisten los ist, und Barkeeper Kelly hat eine klare Empfehlung: die Taverne Zum Salzigen Seemann in Booty Bay. Dort schenkt Nixxrax Fillamug aus, und angeblich wird nirgends so ausgelassen gefeiert, gefeilscht und geprahlt. Wenn du ohnehin in die Hafenstadt der Goblins kommst, schau dort vorbei und erlebe selbst, wie die Stadt ihre Abende verbringt. Kelly lässt Nixxrax herzlich grüßen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Tipp unter Wirtsleuten.",
+            ["title"] = "Empfehlung des Hauses",
+            ["zone"] = "Schlingendorntal",
+        },
         [98477] = {
             ["chain"] = {
                 ["next"] = 98476,
@@ -32679,6 +33469,62 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Theramore verstärkt sich auf den Inseln, die Horde antwortet.",
             ["title"] = "Konflikt auf den Darkspear-Inseln",
+            ["zone"] = "Darkspear-Inseln",
+        },
+        [98895] = {
+            ["narrative"] = "Die Kämpfe gegen die Darkspear-Plünderer auf den Darkspear-Inseln werden immer heftiger, und Theramore fürchtet, die Inseln zu verlieren. Die Allianz denkt nicht daran, ihre Stellung aufzugeben, und ein Brigadegeneral der Allianz bittet jeden Kämpfer um Hilfe. Zieh auf den Inseln in die Schlacht und bring drei Ehrenabzeichen aus diesen Kämpfen als Beweis deines Einsatzes zurück. Jeder, der an der Front steht, verdient Anerkennung.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Theramore droht die Inseln zu verlieren.",
+            ["title"] = "Kampf um die Darkspear-Inseln",
+            ["zone"] = "Darkspear-Inseln",
+        },
+        [98897] = {
+            ["narrative"] = "Die Kämpfe gegen die Darkspear-Plünderer auf den Darkspear-Inseln werden immer heftiger, und Theramore fürchtet, die Inseln zu verlieren. Die Allianz denkt nicht daran, ihre Stellung aufzugeben, und ein Brigadegeneral der Allianz bittet jeden Kämpfer um Hilfe. Zieh auf den Inseln in die Schlacht und bring drei Ehrenabzeichen aus diesen Kämpfen als Beweis deines Einsatzes zurück. Jeder, der an der Front steht, verdient Anerkennung.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Theramore droht die Inseln zu verlieren.",
+            ["title"] = "Kampf um die Darkspear-Inseln",
+            ["zone"] = "Darkspear-Inseln",
+        },
+        [98899] = {
+            ["narrative"] = "Die Kämpfe gegen die Darkspear-Plünderer auf den Darkspear-Inseln werden immer heftiger, und Theramore fürchtet, die Inseln zu verlieren. Die Allianz denkt nicht daran, ihre Stellung aufzugeben, und ein Brigadegeneral der Allianz bittet jeden Kämpfer um Hilfe. Zieh auf den Inseln in die Schlacht und bring drei Ehrenabzeichen aus diesen Kämpfen als Beweis deines Einsatzes zurück. Jeder, der an der Front steht, verdient Anerkennung.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Theramore droht die Inseln zu verlieren.",
+            ["title"] = "Kampf um die Darkspear-Inseln",
+            ["zone"] = "Darkspear-Inseln",
+        },
+        [98901] = {
+            ["narrative"] = "Die Kämpfe gegen die Darkspear-Plünderer auf den Darkspear-Inseln werden immer heftiger, und Theramore fürchtet, die Inseln zu verlieren. Die Allianz denkt nicht daran, ihre Stellung aufzugeben, und ein Brigadegeneral der Allianz bittet jeden Kämpfer um Hilfe. Zieh auf den Inseln in die Schlacht und bring drei Ehrenabzeichen aus diesen Kämpfen als Beweis deines Einsatzes zurück. Jeder, der an der Front steht, verdient Anerkennung.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Theramore droht die Inseln zu verlieren.",
+            ["title"] = "Kampf um die Darkspear-Inseln",
+            ["zone"] = "Darkspear-Inseln",
+        },
+        [98903] = {
+            ["narrative"] = "Die Expedition aus Theramore sucht Kämpfer, die in ihrem Namen auf den Darkspear-Inseln antreten. Brelinda McFarry in der Feste Northwatch wirbt für die Sache: Die Allianz soll zeigen, dass ihre Truppen stärker sind als die Horde, die sich auf den Inseln breitmacht. Zieh in die Schlacht, erringe einen Sieg für die Allianz und kehr danach zu Brelinda zurück, um davon zu berichten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Theramore will auf den Inseln Stärke zeigen.",
+            ["title"] = "Die Schlacht um die Darkspear-Inseln!",
+            ["zone"] = "Darkspear-Inseln",
+        },
+        [98904] = {
+            ["narrative"] = "Die Expedition aus Theramore sucht Kämpfer, die in ihrem Namen auf den Darkspear-Inseln antreten. Brelinda McFarry in der Feste Northwatch wirbt für die Sache: Die Allianz soll zeigen, dass ihre Truppen stärker sind als die Horde, die sich auf den Inseln breitmacht. Zieh in die Schlacht, erringe einen Sieg für die Allianz und kehr danach zu Brelinda zurück, um davon zu berichten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Theramore will auf den Inseln Stärke zeigen.",
+            ["title"] = "Die Schlacht um die Darkspear-Inseln!",
+            ["zone"] = "Darkspear-Inseln",
+        },
+        [98905] = {
+            ["narrative"] = "Die Expedition aus Theramore sucht Kämpfer, die in ihrem Namen auf den Darkspear-Inseln antreten. Brelinda McFarry in der Feste Northwatch wirbt für die Sache: Die Allianz soll zeigen, dass ihre Truppen stärker sind als die Horde, die sich auf den Inseln breitmacht. Zieh in die Schlacht, erringe einen Sieg für die Allianz und kehr danach zu Brelinda zurück, um davon zu berichten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Theramore will auf den Inseln Stärke zeigen.",
+            ["title"] = "Die Schlacht um die Darkspear-Inseln!",
             ["zone"] = "Darkspear-Inseln",
         },
         [98906] = {
@@ -33246,6 +34092,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein altes Herz, ein unberechenbarer Riss.",
             ["title"] = "Manamanie",
             ["zone"] = "Shen'dralas",
+        },
+        [99260] = {
+            ["chain"] = {
+                ["next"] = 92840,
+                ["prev"] = 92850,
+            },
+            ["narrative"] = "Fillion sollte Messdaten über die Elementarenergien der Insel sammeln. Ohne sie können die Himmelssegler nicht sicher zwischen dem Reich der Winde und Azeroth navigieren. Die Daten sind verloren, und Fillion kann sie nicht zurückholen. Fillion Flamebreeze schickt dich deshalb zu Elaadrin Evengale, der dich nach deiner Rettungstat ohnehin kennenlernen möchte. Sprich mit ihm in Valanaar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Verlorene Daten und ein Magister, der dich sehen will.",
+            ["title"] = "Fillions Mission",
+            ["zone"] = "Insel Zephras",
         },
         [99267] = {
             ["narrative"] = "Ein Nachtwächter hat seine letzte Runde nicht überlebt. Krallen und Zähne einer großen Bestie haben ihn niedergestreckt, und seine Hand umklammert eine Fackel, die er nicht mehr anzünden konnte. Für Rache ist es zu spät, doch sein Werkzeug muss nicht mit ihm verloren gehen. Nimm die Fackel an dich. Sie könnte ans Licht bringen, was der finstere Wald vor deinen Augen verbirgt.",
