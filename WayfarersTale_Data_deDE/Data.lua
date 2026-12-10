@@ -94,6 +94,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:1939"] = "Schlauch mit süßem Rum",
         ["item:1941"] = "Fässlein mit Merlot",
         ["item:1942"] = "Flasche mit Fusel",
+        ["item:1946"] = "Marys Handspiegel",
+        ["item:1968"] = "Ogermonokel",
         ["item:2004"] = "Grelin Whitebeards Tagebuch",
         ["item:20407"] = "Twilightkultistenrobe",
         ["item:20466"] = "Vyrals Siegelring",
@@ -156,6 +158,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:264360"] = "Dimetrodonfleisch",
         ["item:264361"] = "Pterrordaxfleisch",
         ["item:265105"] = "Damentränenmoos",
+        ["item:2665"] = "Würzkräuter aus Stormwind",
         ["item:267073"] = "Twilightfingerknochen",
         ["item:268346"] = "Pulverfässchen der östlichen See",
         ["item:268573"] = "Amulett des Wiedererweckers",
@@ -197,6 +200,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:280686"] = "Rute der Tiefenherrschaft",
         ["item:281038"] = "Feder von Jai'vhanel",
         ["item:281048"] = "Mechanoroderschlüssel",
+        ["item:281146"] = "Grants Streitkolben",
         ["item:281300"] = "Blasenkraut",
         ["item:282712"] = "Buchband der Bindung",
         ["item:2842"] = "Silberbarren",
@@ -206,6 +210,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:3477"] = "Krabblersekret",
         ["item:3496"] = "Berglöwenblut",
         ["item:3502"] = "Morastschnauzenkappen",
+        ["item:3514"] = "Mor'Ladims Schädel",
         ["item:3517"] = "Fässchen Shindigger-Starkbier",
         ["item:3550"] = "Targs Kopf",
         ["item:3551"] = "Muckrakes Kopf",
@@ -218,6 +223,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:3614"] = "Jaulers Tatze",
         ["item:3616"] = "Gedankenauge",
         ["item:3626"] = "Kopf von Baron Vardus",
+        ["item:3629"] = "Ring der Familie Mistmantle",
         ["item:3631"] = "Stopfwansts Hauer",
         ["item:3657"] = "Stadtverzeichnis von Hillsbrad",
         ["item:3693"] = "Humberts Schwert",
@@ -236,6 +242,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:3926"] = "Chuckys gewaltiger Ring",
         ["item:3932"] = "Smotts' Truhe",
         ["item:4103"] = "Fesselschlüssel",
+        ["item:4371"] = "Bronzeröhre",
         ["item:4389"] = "Gyrochronatom",
         ["item:4392"] = "Hochentwickelte Zielattrappe",
         ["item:4440"] = "Siegelzeichen von Strom",
@@ -454,10 +461,13 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11943"] = "Magga",
         ["npc:11944"] = "Vorn Skyseer",
         ["npc:11945"] = "Claire Willower",
+        ["npc:1200"] = "Morbent Fel",
         ["npc:12031"] = "Mail'Lahii",
         ["npc:1205"] = "Grawmug",
         ["npc:1206"] = "Knirscher",
         ["npc:1207"] = "Muskelprotz",
+        ["npc:1212"] = "Bischof Farthing",
+        ["npc:1217"] = "Glorin Steelbrow",
         ["npc:12201"] = "Prinzessin Theradras",
         ["npc:12238"] = "Zaetars Geist",
         ["npc:1226"] = "Maxan Anvol",
@@ -521,6 +531,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:1377"] = "Pilot Stonegear",
         ["npc:1378"] = "Pilot Bellowfiz",
         ["npc:1379"] = "Miran",
+        ["npc:1416"] = "Grimand Elmore",
         ["npc:14242"] = "Sulhasa",
         ["npc:14322"] = "Stampfer Kreeg",
         ["npc:14325"] = "Captain Kromcrush",
@@ -530,8 +541,10 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:14368"] = "Hüter des Wissens Lydros",
         ["npc:14373"] = "Sage Korolusk",
         ["npc:14387"] = "Lothos Riftwaker",
+        ["npc:1440"] = "Milton Sheaf",
         ["npc:1442"] = "Helgrum der Hurtige",
         ["npc:1443"] = "Fel'zerul",
+        ["npc:14450"] = "Waisenmatrone Nightingale",
         ["npc:1449"] = "Hexendoktor Unbagwa",
         ["npc:14508"] = "Short John Mithril",
         ["npc:14524"] = "Vartrus der Uralte",
@@ -695,6 +708,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2254"] = "Crushridge-Raufer",
         ["npc:2274"] = "Stanley",
         ["npc:2278"] = "Melisara",
+        ["npc:228"] = "Avette Felwood",
         ["npc:228216"] = "Nami",
         ["npc:228956"] = "Sebastian Jürgens",
         ["npc:2304"] = "Captain Eisenberg",
@@ -957,6 +971,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:263440"] = "Hamur",
         ["npc:263445"] = "Mayena Earthseeker",
         ["npc:263757"] = "Felflick",
+        ["npc:264"] = "Kommandantin Althea Ebonlocke",
         ["npc:264072"] = "Yorn Grimmtotem",
         ["npc:264074"] = "Mazu'kon",
         ["npc:264078"] = "Sutara Plainstalker",
@@ -965,6 +980,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:264795"] = "Marn Euhorn",
         ["npc:264867"] = "Ghansurok",
         ["npc:264936"] = "Erdseher Farsen",
+        ["npc:265"] = "Madame Eva",
         ["npc:265003"] = "Thom Filch",
         ["npc:265375"] = "Veteran des Dritten Krieges",
         ["npc:265586"] = "Thylaen",
@@ -983,6 +999,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:266850"] = "Kammschattenkrabbler",
         ["npc:266881"] = "Pa'zula",
         ["npc:266940"] = "Turroc",
+        ["npc:267"] = "Amtmann Daltry",
         ["npc:267008"] = "Leonid Barthalomew der Geachtete",
         ["npc:267009"] = "Hadric Harlson",
         ["npc:267097"] = "Maerion Thaelemaches",
@@ -997,6 +1014,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:267357"] = "Rotes Skelettpferd",
         ["npc:267358"] = "Blaues Skelettpferd",
         ["npc:267364"] = "Braunes Skelettpferd",
+        ["npc:268"] = "Sirra Von'Indi",
         ["npc:268168"] = "Lisbael Highfeather",
         ["npc:268557"] = "Olana Brighthoof",
         ["npc:268592"] = "Olariaan Swiftburn",
@@ -1023,9 +1041,12 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:270780"] = "Qujo",
         ["npc:271546"] = "Gebirgsjägerin Gretchen",
         ["npc:271613"] = "Unfertige Monstrosität",
+        ["npc:271866"] = "Nachtwächter",
+        ["npc:272"] = "Küchenchef Grual",
         ["npc:272203"] = "Perith Stormhoof",
         ["npc:272526"] = "Glix Xizzix",
         ["npc:272633"] = "Nuara Tremorhoof",
+        ["npc:273"] = "Schankwart Smitts",
         ["npc:273017"] = "Fendaal Windstone",
         ["npc:275276"] = "Nizook Boof",
         ["npc:275657"] = "Heglan Shadeeye",
@@ -1034,6 +1055,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:275789"] = "Malah Longwind",
         ["npc:275811"] = "Pal'juh",
         ["npc:275954"] = "Bareth Dämmerstein",
+        ["npc:276"] = "Viktori Prism'Antras",
         ["npc:2766"] = "Lolo der Ausguck",
         ["npc:2767"] = "Erster Maat Nilzlix",
         ["npc:276793"] = "Ockerfarbenes Skelettschlachtross",
@@ -1057,6 +1079,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:279"] = "Morgan Pestle",
         ["npc:2792"] = "Gor'mul",
         ["npc:2817"] = "Rigglefuzz",
+        ["npc:288"] = "Jitters",
+        ["npc:289"] = "Calvinius",
         ["npc:2911"] = "Archäologe Flagongut",
         ["npc:2912"] = "Chefarchäologe Greywhisker",
         ["npc:2913"] = "Archäologin Hollee",
@@ -1065,9 +1089,11 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2921"] = "Lotwil Veriatus",
         ["npc:2930"] = "Schildwache Glynda Nal'Shea",
         ["npc:2934"] = "Bewahrer Bel'dugur",
+        ["npc:294"] = "Marshal Haggard",
         ["npc:2947"] = "Harken Windtotem",
         ["npc:2948"] = "Mull Thunderhorn",
         ["npc:295"] = "Gastwirt Farley",
+        ["npc:297"] = "Verwalter Folsom",
         ["npc:2980"] = "Grull Hawkwind",
         ["npc:2981"] = "Häuptling Hawkwind",
         ["npc:2982"] = "Seher Graytongue",
@@ -1081,6 +1107,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2994"] = "Vorfahrengeist",
         ["npc:2995"] = "Tal",
         ["npc:3009"] = "Bena Winterhoof",
+        ["npc:302"] = "Die blinde Mary",
         ["npc:3024"] = "Tah Winterhoof",
         ["npc:3032"] = "Beram Skychaser",
         ["npc:3038"] = "Kary Thunderhorn",
@@ -1095,6 +1122,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3063"] = "Krang Stonehoof",
         ["npc:3065"] = "Yaw Sharpmane",
         ["npc:3066"] = "Narm Skychaser",
+        ["npc:311"] = "Sven Yorgen",
         ["npc:313"] = "Theocritus",
         ["npc:3139"] = "Gar'Thok",
         ["npc:3140"] = "Lar Prowltusk",
@@ -1295,6 +1323,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:523"] = "Thor",
         ["npc:5353"] = "Itharius",
         ["npc:5391"] = "Galen Goodward",
+        ["npc:5393"] = "Rüstmeister Lungertz",
         ["npc:5394"] = "Neeka Bloodscar",
         ["npc:5395"] = "Felgur Twocuts",
         ["npc:5397"] = "Uthek die Weise",
@@ -1302,6 +1331,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:5411"] = "Krinkle Goodsteel",
         ["npc:5412"] = "Gurda Wildmane",
         ["npc:5413"] = "Furen Longbeard",
+        ["npc:5464"] = "Wachhauptmann Sorigal",
         ["npc:5543"] = "Clarice Foster",
         ["npc:5591"] = "Dar",
         ["npc:5592"] = "Tok'Kar",
@@ -1311,6 +1341,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:5641"] = "Takata Steelblade",
         ["npc:5651"] = "Patrick Garrett",
         ["npc:5688"] = "Gastwirtin Renee",
+        ["npc:576"] = "Behüterin Ladimore",
         ["npc:5760"] = "Lord Azrethoc",
         ["npc:5767"] = "Nalpak",
         ["npc:5768"] = "Ebru",
@@ -1342,12 +1373,15 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:6176"] = "Bath'rah der Windbehüter",
         ["npc:6301"] = "Gorbold Steelhand",
         ["npc:6306"] = "Helene Peltskinner",
+        ["npc:633"] = "Elaine Carevin",
         ["npc:6389"] = "Todeswache Podrig",
         ["npc:6522"] = "Andron Gant",
         ["npc:6546"] = "Tabetha",
         ["npc:6548"] = "Magus Tirth",
         ["npc:6577"] = "Bingles Blastenheimer",
         ["npc:658"] = "Sten Stoutarm",
+        ["npc:661"] = "Jonathan Carevin",
+        ["npc:663"] = "Calor",
         ["npc:6667"] = "Gelkak Gyromast",
         ["npc:6669"] = "Der Dreschonator 4100",
         ["npc:6736"] = "Gastwirt Keldamyr",
@@ -1462,8 +1496,10 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:8659"] = "Jes'rimon",
         ["npc:8737"] = "Linken",
         ["npc:878"] = "Späher Galiaan",
+        ["npc:888"] = "Behüter Dodds",
         ["npc:8888"] = "Franclorn Forgewright",
         ["npc:8929"] = "Prinzessin Moira Bronzebeard",
+        ["npc:893"] = "Lars",
         ["npc:8962"] = "Hilary",
         ["npc:8965"] = "Shawn",
         ["npc:900"] = "Büttel Conacher",
@@ -1724,6 +1760,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Zirkel des Cenarius ruft nach Freiwilligen.",
             ["title"] = "Die neue Grenze",
             ["zone"] = "Undercity",
+        },
+        [101] = {
+            ["narrative"] = "Madame Eva spürt, wie die Verderbnis sich durch den Wald frisst, und fürchtet, dass eine Gefahr näher rückt. Sie will ein schützendes Totem fertigen, doch der Zauber verlangt Teile genau jener Kreaturen, die die Gegend bedrohen. Bring ihr zehn Ghulfangzähne, zehn Skelettfinger und fünf Phiolen Spinnengift. Dann kann sie das Totem verzaubern und gegen die Finsternis wenden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Madame Eva braucht für einen Schutzzauber grausige Zutaten.",
+            ["title"] = "Das Totem des Gegenschlages",
+            ["zone"] = "Dämmerwald",
         },
         [1013] = {
             ["narrative"] = "Ur war ein großer Magier Dalarans, lange bevor die Geißel kam, und seine Studien über andere Welten sind bei manchen Verlassenen begehrt. Bewahrer Bel'dugur sammelt Schriften über sein Werk. Ur besaß großes Wissen, meint der Bewahrer, doch sein Gewissen hielt ihn von wahrer Macht ab – eine Schwäche, die sich die Verlassenen nicht leisten können. Hol das Buch von Ur aus der Burg Schattenfang.",
@@ -3424,6 +3468,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Schwarze Schild",
             ["zone"] = "Marschen von Dustwallow",
         },
+        [133] = {
+            ["chain"] = {
+                ["next"] = 134,
+                ["prev"] = 159,
+            },
+            ["narrative"] = "Calvinius lebt weit vom Schutz der Stadt entfernt, und nachts schleichen Ghule um seine Hütte. Er will ein Bildnis bauen, das die Kreaturen abschreckt, und braucht dafür ausgerechnet ihre eigenen Knochen. Sammle sieben Ghulrippen bei den Untoten in der Umgebung und bring sie ihm. Mit etwas Geschick, meint der Alte, wird daraus schon etwas, das ihm die Ghule vom Leib hält.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Einsiedler will Ghule mit ihren eigenen Knochen vertreiben.",
+            ["title"] = "Ein Ghulbildnis",
+            ["zone"] = "Dämmerwald",
+        },
         [1338] = {
             ["chain"] = {
                 ["prev"] = 1339,
@@ -3445,6 +3501,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Am nördlichen Wachturm sucht jemand einen zuverlässigen Läufer.",
             ["title"] = "Gebirgsjäger Stormpikes Aufgabe",
             ["zone"] = "Loch Modan",
+        },
+        [134] = {
+            ["chain"] = {
+                ["next"] = 160,
+                ["prev"] = 133,
+            },
+            ["narrative"] = "Oger haben Calvinius überfallen, und bei seiner Flucht musste er eine Kiste mit wertvollen Werkzeugen und Kräutern zurücklassen. Er glaubt, dass sie noch irgendwo in der Nähe ihres Lagers liegt. Schleich dich hinein, find die Kiste und bring sie ihm zurück. Für einen alten Mann wie ihn wäre der Verlust kaum zu ersetzen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Oger haben einem Einsiedler sein Hab und Gut abgenommen.",
+            ["title"] = "Ogerdiebe",
+            ["zone"] = "Dämmerwald",
         },
         [135] = {
             ["chain"] = {
@@ -3706,6 +3774,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Zurück an den Anfang deiner Prüfungen.",
             ["title"] = "Letzte Überfahrt",
             ["zone"] = "Tausend Nadeln",
+        },
+        [1395] = {
+            ["chain"] = {
+                ["prev"] = 1477,
+            },
+            ["narrative"] = "Wachhauptmann Sorigal hat eine Kiste mit Kraftsteinen für die Burg Nethergarde in den Verwüsteten Landen. Das Problem: Die Steine verlieren ihre Kraft, lange bevor die nächste Karawane aufbricht. Ein schneller Bote muss her. Bring die Kiste zu Rüstmeister Lungertz, solange die Steine noch geladen sind. Der Weg führt durch gefährliches Land, also halte dich nicht unnötig auf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine eilige Lieferung muss die Verwüsteten Lande erreichen, bevor sie wertlos wird.",
+            ["title"] = "Vorräte für Nethergarde",
+            ["zone"] = "Dämmerwald",
         },
         [14] = {
             ["chain"] = {
@@ -3971,6 +4050,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Menschenjagd",
             ["zone"] = "Wald von Elwynn",
         },
+        [148] = {
+            ["chain"] = {
+                ["next"] = 149,
+                ["prev"] = 165,
+            },
+            ["narrative"] = "Calvinius behauptet, er sei zu gebrechlich für den Weg nach Dunkelhain. Dabei braucht er dringend einen ganz besonderen Faden, wie man ihn bei keinem gewöhnlichen Händler bekommt. Nur Madame Eva wisse, wo man solches Material findet. Geh für den alten Mann in die Stadt und frag die Wahrsagerin um Rat. Er wird dir für deine Mühe sicher dankbar sein.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gebrechlicher Einsiedler bittet dich um einen Botengang nach Dunkelhain.",
+            ["title"] = "Lieferung aus Dunkelhain",
+            ["zone"] = "Dämmerwald",
+        },
         [1480] = {
             ["chain"] = {
                 ["next"] = 1481,
@@ -4065,6 +4156,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Makel, den selbst ein Druide nicht kennt.",
             ["title"] = "Hamuul Runetotem",
             ["zone"] = "Höhlen des Wehklagens",
+        },
+        [149] = {
+            ["chain"] = {
+                ["next"] = 154,
+                ["prev"] = 148,
+            },
+            ["narrative"] = "Madame Eva kann den Faden spinnen, aber dafür braucht sie das Haar eines Geistes. Sie reicht dir einen spektralen Kamm und schickt dich zu einem verfallenen Bauernhaus, in dem eine blinde Frau namens Mary lebt. Bring ihr den Kamm, denn so gelangt das seltene Haar in deine Hände. Sei vorsichtig: Um das Spukhaus treibt sich so manches herum, das den Lebenden nicht wohlgesonnen ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Madame Eva braucht für ihren Faden eine höchst ungewöhnliche Zutat.",
+            ["title"] = "Geisterhaarfaden",
+            ["zone"] = "Dämmerwald",
         },
         [1490] = {
             ["chain"] = {
@@ -4364,6 +4467,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ruf des Wassers",
             ["zone"] = "Brachland",
         },
+        [154] = {
+            ["chain"] = {
+                ["next"] = 157,
+                ["prev"] = 149,
+            },
+            ["narrative"] = "Die blinde Mary fährt sich mit dem Kamm durchs Haar und erstarrt. Was ihre Finger dabei ertasten, stürzt sie in tiefe Verzweiflung, und sie stößt den Kamm von sich. Zwischen den Zinken hängen nun feine, schimmernde Strähnen. Bring den Geisterhaarkamm zurück zu Madame Eva nach Dunkelhain, damit sie aus diesem traurigen Fund endlich ihren Faden spinnen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Kamm hat seinen Zweck erfüllt, doch nicht ohne Kummer.",
+            ["title"] = "Rückkehr mit dem Kamm",
+            ["zone"] = "Dämmerwald",
+        },
         [155] = {
             ["chain"] = {
                 ["next"] = 166,
@@ -4376,6 +4491,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Bruderschaft der Defias",
             ["zone"] = "Westfall",
         },
+        [156] = {
+            ["chain"] = {
+                ["next"] = 159,
+                ["prev"] = 158,
+            },
+            ["narrative"] = "Schankwart Smitts kennt das Rezept für den Zombiesaft, doch ihm fehlt die wichtigste Zutat: Faulblüten. Diese Blumen wachsen ausgerechnet dort, wo Skelette umgehen, zwischen Knochen und alten Gräbern auf den Friedhöfen. Sammle acht Faulblüten und bring sie ihm nach Dunkelhain. Wenn du dabei ein paar Untote zurück in ihre Gräber schickst, umso besser.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Für ein berüchtigtes Getränk braucht der Schankwart Blumen von den Friedhöfen.",
+            ["title"] = "Das Sammeln von Faulblüten",
+            ["zone"] = "Dämmerwald",
+        },
         [1560] = {
             ["narrative"] = "Tooga wollte nur das Abendessen für seine Frau holen und hat sich dabei hoffnungslos verlaufen. Nun findet die Schildkröte den Weg zurück zu Torta nicht mehr, die bei Steamwheedle auf ihn wartet. Führ ihn sicher nach Hause.",
             ["review"] = "checked",
@@ -4383,6 +4510,54 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine verirrte Schildkröte will heim.",
             ["title"] = "Toogas Bitte",
             ["zone"] = "Tanaris",
+        },
+        [157] = {
+            ["chain"] = {
+                ["next"] = 158,
+                ["prev"] = 154,
+            },
+            ["narrative"] = "Der Geisterhaarfaden ist fertig und glänzt in einem blassen, fast lebendigen Licht. Madame Eva erzählt dir, wozu er taugt: Man kann damit Geister binden und sogar leblosen Dingen Leben einhauchen. Ein seltsamer Wunsch für einen alten Einsiedler. Bring den Faden zu Calvinius in seine Hütte nördlich des Friedhofs von Rabenflucht, so wie er es erbeten hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Faden mit unheimlichen Kräften ist bereit zur Auslieferung.",
+            ["title"] = "Abliefern des Fadens",
+            ["zone"] = "Dämmerwald",
+        },
+        [158] = {
+            ["chain"] = {
+                ["next"] = 156,
+                ["prev"] = 157,
+            },
+            ["narrative"] = "Die Nächte in der Hütte am Friedhof sind kalt, klagt Calvinius, und seine alten Knochen vertragen den Frost immer schlechter. Ein kräftiger Schluck würde ihn wärmen. In Dunkelhain braut Schankwart Smitts ein Getränk, das selbst hartgesottene Behüter umhaut. Geh in die Taverne und sprich mit dem Schankwart, damit der alte Mann sich den weiten Weg sparen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein frierender Einsiedler wünscht sich etwas Starkes zum Aufwärmen.",
+            ["title"] = "Zombiesaft",
+            ["zone"] = "Dämmerwald",
+        },
+        [159] = {
+            ["chain"] = {
+                ["next"] = 133,
+                ["prev"] = 156,
+            },
+            ["narrative"] = "Der Zombiesaft ist gebraut, und Schankwart Smitts füllt ihn mit einem warnenden Blick ab. Das Zeug ist so stark, dass ein unvorsichtiger Trinker tagelang nicht mehr geradeaus laufen kann. Bring die Flasche zu Calvinius in seine Hütte. Gegen die kalten Nächte am Friedhof sollte dieser Trank mehr als genug helfen, solange der Alte ihn in kleinen Schlucken genießt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gefährlich starkes Getränk muss zu seinem Empfänger.",
+            ["title"] = "Saftlieferung",
+            ["zone"] = "Dämmerwald",
+        },
+        [160] = {
+            ["chain"] = {
+                ["next"] = 251,
+                ["prev"] = 134,
+            },
+            ["narrative"] = "Calvinius reicht dir einen versiegelten Brief für Lord Ello Ebonlocke, den Bürgermeister von Dunkelhain. Der Lord werde sich freuen zu erfahren, wie hilfsbereit du warst, versichert der Alte mit einem schiefen Lächeln. Bring den Brief in die Stadt und übergib ihn persönlich. Was genau darin steht, verrät der Einsiedler nicht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Einsiedler schickt dich mit einem Brief zum Bürgermeister.",
+            ["title"] = "Ein Brief für den Bürgermeister",
+            ["zone"] = "Dämmerwald",
         },
         [161] = {
             ["chain"] = {
@@ -4395,6 +4570,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein rätselhaftes Pulver braucht das Urteil eines Fachmanns.",
             ["title"] = "Eine dunkle Bedrohung",
             ["zone"] = "Loch Modan",
+        },
+        [163] = {
+            ["narrative"] = "In Dunkelhain erzählt man sich Unheimliches über Rabenflucht. Beobachter wollen nachts Schatten zwischen den verlassenen Häusern gesehen haben und ein Licht, das hinter einem Fenster flackert, wo längst niemand mehr leben dürfte. Elaine Carevin will wissen, was dort umgeht. Geh nach Westen zu der verlassenen Siedlung und sieh dich zwischen den Gebäuden um. Ob Geist oder etwas anderes, irgendjemand muss der Sache auf den Grund gehen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "In den leeren Häusern von Rabenflucht soll es spuken.",
+            ["title"] = "Rabenflucht",
+            ["zone"] = "Dämmerwald",
+        },
+        [164] = {
+            ["narrative"] = "Sven und seine Gefährten halten ein kleines Lager an der Westgrenze des Waldes, doch sie sind so wenige, dass keiner den weiten Weg nach Dunkelhain auf sich nehmen kann, ohne die anderen zu gefährden. Elaine Carevin hat deshalb Vorräte für sie zusammengepackt. Bring die Lieferung zu Sven Yorgen. Ein paar Säcke Proviant und frische Ausrüstung helfen den Männern mehr, als es jede Botschaft könnte.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein abgelegenes Lager im Westen wartet dringend auf Nachschub.",
+            ["title"] = "Lieferung an Sven",
+            ["zone"] = "Dämmerwald",
+        },
+        [165] = {
+            ["narrative"] = "Ein alter Mann, der regelmäßig in Dunkelhain Vorräte kaufte, hat sich schon lange nicht mehr blicken lassen, und Elaine Carevin macht sich Sorgen um ihn. Er lebt allein in einer Hütte in der Nähe des Friedhofs von Rabenflucht, umgeben von Ghulen und Skeletten. Sieh nach, ob mit ihm alles in Ordnung ist. In diesem Wald kann einem Einsiedler schnell etwas zustoßen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein alter Einsiedler ist schon lange nicht mehr in die Stadt gekommen.",
+            ["title"] = "Der Einsiedler",
+            ["zone"] = "Dämmerwald",
         },
         [1656] = {
             ["narrative"] = "Antur Fallow steckt mitten im Ritus der Kraft und schafft nicht auch noch den Auftrag ihres Vaters: ein Bündel Felle für das Gasthaus in Bloodhoof. Wenn du die Lieferung übernimmst, kann sie sich ganz auf ihre Prüfung konzentrieren. Gastwirt Kauth wartet schon auf die Felle.",
@@ -4453,6 +4652,40 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Wasserbeutelkopfgeld",
             ["zone"] = "Tanaris",
         },
+        [173] = {
+            ["chain"] = {
+                ["next"] = 221,
+            },
+            ["narrative"] = "Calor sucht Kämpfer, die Jonathan Carevin im Kampf gegen das Böse im Wald unterstützen wollen. Bevor er dich weiterempfiehlt, will er sehen, was du kannst. In den Wäldern treiben die Worgs der Nachtheuler ihr Unwesen. Töte sechs Schattenwirker der Nachtheuler und kehre dann zu Calor zurück. Diese Bewährungsprobe zeigt ihm, ob du für Größeres bereit bist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Calor will wissen, ob du dich gegen die Worgs behaupten kannst.",
+            ["title"] = "Worgs in den Wäldern",
+            ["zone"] = "Dämmerwald",
+        },
+        [174] = {
+            ["chain"] = {
+                ["next"] = 175,
+            },
+            ["narrative"] = "Viktori Prism'Antras glaubt, dass die Sterne erklären könnten, warum sich der Wald so finster verwandelt hat. Er hat Pläne für ein Gerät, mit dem er den Himmel beobachten will, doch zuerst braucht er ein passendes Bauteil von der Werkbank eines Ingenieurs. Besorg ihm eine Bronzeröhre. Ob du sie selbst fertigst oder anderswo auftreibst, ist ihm gleich, solange sein Projekt endlich beginnen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Sterndeuter in Dunkelhain sucht am Himmel nach Antworten.",
+            ["title"] = "Der Blick zu den Sternen",
+            ["zone"] = "Dämmerwald",
+        },
+        [175] = {
+            ["chain"] = {
+                ["next"] = 177,
+                ["prev"] = 174,
+            },
+            ["narrative"] = "Das Gerät, an dem Viktori Prism'Antras baut, braucht eine Fläche, die das Licht zurückwirft. Viktori erinnert sich, dass die blinde Mary früher stets einen Spiegel bei sich trug. Such Mary in ihrem Haus auf und überrede sie, etwas mit einer spiegelnden Oberfläche für das Projekt beizusteuern. Ein freundliches Wort kann dabei nicht schaden, denn Mary hat schon genug Kummer erlebt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Für Viktoris Gerät fehlt noch etwas, das Licht zurückwirft.",
+            ["title"] = "Der Blick zu den Sternen",
+            ["zone"] = "Dämmerwald",
+        },
         [176] = {
             ["narrative"] = "Ein Steckbrief warnt vor Hogger. Der riesige Gnoll treibt sich im Südwesten des Waldes herum und hat bisher jeden Versuch vereitelt, ihn zu fassen. Die Armee setzt ein Kopfgeld aus, um dieser Gefahr ein Ende zu machen. Spür ihn auf, nimm ihm seine gewaltige Gnollklaue als Beweis ab und bring sie zu Marshal Dughan nach Goldhain. Allein solltest du dich ihm besser nicht stellen.",
             ["review"] = "checked",
@@ -4460,6 +4693,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Steckbrief für einen Gnoll, der bisher jedem entkommen ist.",
             ["title"] = "GESUCHT: \"Hogger\"",
             ["zone"] = "Wald von Elwynn",
+        },
+        [177] = {
+            ["chain"] = {
+                ["next"] = 181,
+                ["prev"] = 175,
+            },
+            ["narrative"] = "Die blinde Mary hat ihren Handspiegel nach dem Unglück, das ihr Leben veränderte, fortgeworfen. Wo er geblieben ist, weiß sie nicht genau, aber sie vermutet, dass ein irrsinniger Ghul, der in der Nähe umherstreift, ihn an sich genommen hat. Nimm dem Ghul Marys Handspiegel ab und bring den Spiegel zu Viktori Prism'Antras nach Dunkelhain. Dort wird er endlich einem besseren Zweck dienen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Marys verlorener Spiegel ist in die Hände eines Untoten gefallen.",
+            ["title"] = "Der Blick zu den Sternen",
+            ["zone"] = "Dämmerwald",
         },
         [178] = {
             ["narrative"] = "Als du den verblassten Schattenfellanhänger in die Hand nimmst, erklingt eine Stimme daraus. Sie gehört Theocritus, einem Magier, dem es gelungen ist, sich in die Verbindung einzuklinken, die diese Anhänger zwischen den Gnollen und Morganth knüpfen. Er will das Schmuckstück genauer untersuchen. Bring den Anhänger zu Theocritus an den Turm von Azora im Wald von Elwynn.",
@@ -4495,6 +4740,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Auf den Anführer der Gnolle ist ein Kopfgeld ausgesetzt.",
             ["title"] = "GESUCHT: Leutnant Fangor",
             ["zone"] = "Rotkammgebirge",
+        },
+        [181] = {
+            ["chain"] = {
+                ["prev"] = 177,
+            },
+            ["narrative"] = "Das Gerät, an dem Viktori Prism'Antras baut, braucht noch eine Linse, und zwar eine große. Viktori hat eine kühne Idee: das Monokel eines Ogers. Zzarc'Vul haust im südlichen Ogerhort des Waldes. Finde ihn, nimm ihm das Ogermonokel ab und bring es zu Viktori nach Dunkelhain. Rechne damit, dass der Oger sein Schmuckstück nicht freiwillig hergibt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Für Viktoris Gerät fehlt nur noch eine Linse, und die trägt ein Oger.",
+            ["title"] = "Der Blick zu den Sternen",
+            ["zone"] = "Dämmerwald",
         },
         [182] = {
             ["chain"] = {
@@ -5214,6 +5470,41 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Reagenzien-Suche im Ödland II",
             ["zone"] = "Ödland",
         },
+        [221] = {
+            ["chain"] = {
+                ["next"] = 222,
+                ["prev"] = 173,
+            },
+            ["narrative"] = "Die Dunkelläufer der Nachtheuler sind zahlreicher als ihre Artgenossen und haben den Obstgarten nahe Dunkelhain überrannt. Calor warnt dich: Diese Worgs sind zäher als alles, was du bisher bekämpft hast. Doch der Feldzug gegen die Bestien muss weitergehen, bevor sie noch näher an die Stadt heranrücken. Töte zwölf Dunkelläufer der Nachtheuler und kehre dann zu ihm zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Worgs rücken bis an den Rand von Dunkelhain vor.",
+            ["title"] = "Worgs in den Wäldern",
+            ["zone"] = "Dämmerwald",
+        },
+        [222] = {
+            ["chain"] = {
+                ["next"] = 223,
+                ["prev"] = 221,
+            },
+            ["narrative"] = "Deine bisherigen Erfolge haben Calor überzeugt: Du bist bereit für die gefährlichsten Worgs des Waldes. Die Faulreißer und die besudelten Nachtheuler haben bei den Höhlen neue Lager errichtet. Töte acht Faulreißer der Nachtheuler und acht besudelte Nachtheuler, damit der Feldzug gegen die Bestien endlich vorankommt. Danach erwartet Calor deinen Bericht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Calor schickt dich gegen die gefährlichsten Worgs des Waldes.",
+            ["title"] = "Worgs in den Wäldern",
+            ["zone"] = "Dämmerwald",
+        },
+        [223] = {
+            ["chain"] = {
+                ["prev"] = 222,
+            },
+            ["narrative"] = "Calor hat genug gesehen und schreibt eine Notiz für Jonathan Carevin, in der er von deinen Taten im Kampf gegen die Worgs berichtet. Carevin führt eine kleine Gruppe an, die sich dem Bösen in den Wäldern entgegenstellt und jede fähige Hand gebrauchen kann. Bring ihm die Notiz und stell dich vor. Wer weiß, welche Aufgaben auf eine erprobte Kämpferseele wie dich warten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Calor empfiehlt dich einem Mann, der Verbündete sucht.",
+            ["title"] = "Worgs in den Wäldern",
+            ["zone"] = "Dämmerwald",
+        },
         [224] = {
             ["narrative"] = "Ein großer Teil der Armee von Ironforge kämpft auf fernen Schlachtfeldern, und die wenigen Verteidiger von Loch Modan sind hoffnungslos überlastet. Durch neu aufgebrochene Höhlen und Spalten drängen Splittersteintroggs aus der Tiefe herauf. Gebirgsjäger Cobbleflint vom südlichen Wachturm braucht jede helfende Hand. Töte zehn Splittersteintroggs und zehn ihrer Späher, um ihren Vormarsch aufzuhalten.",
             ["review"] = "checked",
@@ -5221,6 +5512,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Verteidiger von Loch Modan sind zu wenige, und die Troggs werden immer mehr.",
             ["title"] = "Verteidigung der Länder des Königs",
             ["zone"] = "Loch Modan",
+        },
+        [225] = {
+            ["chain"] = {
+                ["next"] = 227,
+            },
+            ["narrative"] = "Auf einem verwitterten Grab ist kaum noch eine Inschrift zu erkennen, doch der Name Morgan Ladimore lässt sich entziffern. Seltsam ist die Erde ringsum: Sie wurde erst vor Kurzem aufgewühlt. Jemand oder etwas hat sich an dieser Ruhestätte zu schaffen gemacht. Geh nach Dunkelhain und sprich mit Sirra Von'Indi. Er kennt die Geschichte der Gegend und weiß vielleicht, was es damit auf sich hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Erde auf einem alten Grab wurde vor Kurzem aufgewühlt.",
+            ["title"] = "Das verwitterte Grab",
+            ["zone"] = "Dämmerwald",
         },
         [2258] = {
             ["chain"] = {
@@ -5233,6 +5535,26 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Reagenzien-Suche im Ödland",
             ["zone"] = "Ödland",
         },
+        [226] = {
+            ["narrative"] = "Lars und Sven Yorgen müssen jagen, um in ihrem kleinen Lager an der Westgrenze des Waldes über die Runden zu kommen. Doch jedes Mal, wenn sie mit Fleisch zurückkehren, fallen Terrorwölfe über sie her, und die Rudel werden immer dreister. Lichte die Reihen der ausgehungerten und der tollwütigen Terrorwölfe in der Umgebung, damit die beiden ihre Beute wieder heimbringen können, ohne die Fänge der Bestien fürchten zu müssen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Hungrige Wölfe lauern einem kleinen Lager im Westen auf.",
+            ["title"] = "Wölfe auf den Fersen",
+            ["zone"] = "Dämmerwald",
+        },
+        [227] = {
+            ["chain"] = {
+                ["next"] = 228,
+                ["prev"] = 225,
+            },
+            ["narrative"] = "Sirra Von'Indi kennt aus einem alten Buch die Geschichte von Morgan Ladimore, einem einst gefeierten Krieger, dessen Leben in einer Tragödie endete. Über die jüngsten Vorfälle weiß jedoch Kommandantin Althea Ebonlocke besser Bescheid, denn ihre Behüter hatten selbst damit zu tun. Sprich mit der Kommandantin in Dunkelhain. Sie kann dir sagen, was das aufgewühlte Grab mit den Ereignissen im Wald zu tun hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Nachtwache weiß mehr über die Unruhe rund um ein altes Grab.",
+            ["title"] = "Morgan Ladimore",
+            ["zone"] = "Dämmerwald",
+        },
         [2278] = {
             ["narrative"] = "In einer Schatzkammer tief in Uldaman stehen vier gewaltige Platinscheiben voller fremder Zeichen. Berührst du sie, erscheint ein steinerner Wächter: Die Scheiben von Norgannon bewahren, wie die Schöpfer die Irdenen erschufen. Hör dir an, was der Steinbehüter über die Irdenen, die Troggs und die Zwerge zu erzählen hat, und aktiviere dann die Scheiben.",
             ["review"] = "checked",
@@ -5240,6 +5562,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Uraltes Wissen auf Scheiben aus Platin.",
             ["title"] = "Die Platinscheiben",
             ["zone"] = "Uldaman",
+        },
+        [228] = {
+            ["chain"] = {
+                ["next"] = 229,
+                ["prev"] = 227,
+            },
+            ["narrative"] = "Kommandantin Althea Ebonlocke bestätigt das Schlimmste: Morgan Ladimore ruht nicht mehr. Als Mor'Ladim wandelt er über die Pfade zwischen den Friedhöfen, wo ihre Späher ihn gesichtet haben. Mehr als eine Wegbeschreibung kann sie dir nicht mitgeben. Stell dich dem Untoten, töte Mor'Ladim und bring Mor'Ladims Schädel zur Kommandantin nach Dunkelhain. Es ist eine düstere Aufgabe, doch jemand muss dem alten Krieger Frieden schenken.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Ein Untoter wandelt über die Pfade zwischen den Friedhöfen.",
+            ["title"] = "Mor'Ladim",
+            ["zone"] = "Dämmerwald",
         },
         [2280] = {
             ["chain"] = {
@@ -5276,6 +5610,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Wiederbeschaffung der Halskette, Teil 2",
             ["zone"] = "Uldaman",
         },
+        [229] = {
+            ["chain"] = {
+                ["next"] = 231,
+                ["prev"] = 228,
+            },
+            ["narrative"] = "Morgan Ladimore glaubte bis zuletzt, seine ganze Familie sei tot. Doch seine Tochter Sarah hat überlebt und dient heute selbst als Behüterin in Dunkelhain. Sie hat nie erfahren, wie ihr Vater wirklich starb, und diese Ungewissheit lastet schwer auf ihr. Kommandantin Althea Ebonlocke bittet dich, mit Behüterin Ladimore zu sprechen und ihr die Neuigkeiten zu überbringen, so schmerzlich sie auch sein mögen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "In Dunkelhain lebt jemand, der Morgan Ladimore sehr nahestand.",
+            ["title"] = "Die überlebende Tochter",
+            ["zone"] = "Dämmerwald",
+        },
         [23] = {
             ["chain"] = {
                 ["prev"] = 6383,
@@ -5286,6 +5632,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Tatze mit einem seltsamen Zeichen.",
             ["title"] = "Ursangus' Tatze",
             ["zone"] = "Ashenvale",
+        },
+        [230] = {
+            ["chain"] = {
+                ["next"] = 262,
+                ["prev"] = 95,
+            },
+            ["narrative"] = "Unter dem lockeren Erdhaufen hinter dem alten Baumstumpf auf Svens Hof stößt du auf ein Buch ohne Titel. Wer auch immer es hier vergraben hat, wollte nicht, dass es gefunden wird. Die Seiten wirken wichtig, auch wenn du ihren Sinn noch nicht ganz erfassen kannst. Bring das Buch zu Sven Yorgen in sein Lager an der Westgrenze des Waldes. Vielleicht erkennt er darin eine Spur.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Hinter einem alten Baumstumpf ist die Erde frisch aufgewühlt.",
+            ["title"] = "Svens Lager",
+            ["zone"] = "Dämmerwald",
+        },
+        [231] = {
+            ["chain"] = {
+                ["prev"] = 229,
+            },
+            ["narrative"] = "Behüterin Ladimore streift ihren Ring vom Finger und legt ihn dir in die Hand. Sie bittet dich, ihn auf das Grab ihres Vaters zu legen. Vielleicht erfährt er so, dass sie in Sicherheit ist und dass seine Familie ihm nicht die Schuld an dem gibt, was geschehen ist. Bring den Ring zu Morgan Ladimores Grab und erfülle Sarahs Bitte.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Tochter möchte ihrem Vater eine letzte Botschaft senden.",
+            ["title"] = "Die Liebe einer Tochter",
+            ["zone"] = "Dämmerwald",
         },
         [2318] = {
             ["chain"] = {
@@ -5451,6 +5820,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Schattumbras Kopf",
             ["zone"] = "Ashenvale",
         },
+        [240] = {
+            ["chain"] = {
+                ["prev"] = 93,
+            },
+            ["narrative"] = "Die Krebsküchlein sind fertig, duften verlockend und verraten nichts von ihrer achtbeinigen Herkunft. Küchenchef Grual wickelt sie sorgfältig ein und drückt sie dir in die Hand. Bring sie zu Jitters, der irgendwo zwischen den leeren Häusern auf dich wartet. Nach Wochen voller Maden und Wurzeln wird ihm diese Mahlzeit wie ein Festessen vorkommen, und vielleicht beruhigen sich dann auch seine Nerven ein wenig.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine warme Mahlzeit wartet darauf, ausgeliefert zu werden.",
+            ["title"] = "Rückkehr zu Jitters",
+            ["zone"] = "Dämmerwald",
+        },
         [2418] = {
             ["narrative"] = "Als Gefangener der Zwerge in Angor hat Rigglefuzz gelernt, wie man die Steine aus Uldaman stabilisiert. Kaum hatten sie ihm das Geheimnis entlockt, setzten sie ihn vor die Tür. Jetzt will er die Steine für sich selbst: Bring ihm acht Kraftsteine aus Dentrium und acht aus An'Alleum, und er bezahlt dich dafür.",
             ["review"] = "checked",
@@ -5503,6 +5883,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Gutschein für deine Mühen.",
             ["title"] = "Die Platinscheiben",
             ["zone"] = "Thunder Bluff",
+        },
+        [245] = {
+            ["narrative"] = "Behüter Dodds hält an der Westgrenze des Waldes Wache, weit weg vom Schutz der Stadt. Die Spinnen haben sich dort so stark vermehrt, dass die Behüter allein nicht mehr dagegen ankommen, und Verstärkung aus Dunkelhain bleibt aus. Hilf ihm, die Plage einzudämmen: Erledige fünfzehn Zwerggiftweberspinnen in den Wäldern ringsum und melde dich danach wieder bei ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein einsamer Behüter an der Westgrenze kommt gegen die Spinnen nicht mehr an.",
+            ["title"] = "Gefahr auf acht Beinen",
+            ["zone"] = "Dämmerwald",
         },
         [2459] = {
             ["chain"] = {
@@ -5617,6 +6005,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Reagenzien-Suche im Ödland II",
             ["zone"] = "Loch Modan",
         },
+        [251] = {
+            ["chain"] = {
+                ["prev"] = 160,
+            },
+            ["narrative"] = "Lord Ello Ebonlocke runzelt die Stirn über dem Brief von Calvinius. Die Schrift ist ihm fremd, die Zeichen sind alt und rätselhaft. Er bittet dich, den Brief zu Sirra Von'Indi zu bringen, der sich mit Sprachen und alten Künsten auskennt. Wenn jemand in Dunkelhain die Botschaft entziffern kann, dann er. Der Lord wirkt beunruhigt, auch wenn er es zu verbergen versucht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein rätselhafter Brief braucht einen kundigen Übersetzer.",
+            ["title"] = "Übersetzung von Calvinius' Notiz",
+            ["zone"] = "Dämmerwald",
+        },
+        [252] = {
+            ["chain"] = {
+                ["prev"] = 401,
+            },
+            ["narrative"] = "Die Übersetzung ist fertig, und Sirra Von'Indi ist bleich geworden. Der Brief enthält eine beunruhigende Warnung über das, was der Einsiedler in seiner Hütte treibt, und Sirra fürchtet, dass die Gefahr bereits auf dem Weg nach Dunkelhain ist. Bring den übersetzten Brief sofort zu Lord Ello Ebonlocke. Der Bürgermeister muss handeln, bevor es zu spät ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Übersetzung bringt eine beunruhigende Botschaft ans Licht.",
+            ["title"] = "Übersetzung für Ello",
+            ["zone"] = "Dämmerwald",
+        },
         [2521] = {
             ["narrative"] = "Kum'isha der Sammler sucht fehlerlose Draenethystsphären, Kristalle, die so selten sind, dass Draenei ihr ganzes Leben nach ihnen gesucht haben. Jedes Wesen in den verwüsteten Landen könnte eine bei sich tragen. Bring ihm, was du findest, und er belohnt dich großzügig.",
             ["review"] = "checked",
@@ -5624,6 +6034,25 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Draenei sucht seltene Kristalle.",
             ["title"] = "Ein Dienst für Kum'isha",
             ["zone"] = "Verwüstete Lande",
+        },
+        [253] = {
+            ["chain"] = {
+                ["prev"] = 252,
+            },
+            ["narrative"] = "Lord Ello Ebonlocke erzählt dir die alte Geschichte vom Einbalsamierer, einem Mann, der seine tote Frau Eliza mit finsteren Künsten zurück ins Leben holen wollte. Dabei legte er ihr ein Herz in den Leib, und an diesem Herzen hängt seine Macht bis heute. Finde Elizas Grab, nimm ihr das Herz des Einbalsamierers ab und bring es dem Bürgermeister. Nur so lässt sich die Kraft des Mannes brechen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Bürgermeister erzählt dir eine finstere alte Geschichte.",
+            ["title"] = "Braut des Einbalsamierers",
+            ["zone"] = "Dämmerwald",
+        },
+        [254] = {
+            ["narrative"] = "Elizas Grab liegt vor dir, und die Erde darüber wirkt unruhig. Hier soll das Herz verborgen sein, an dem die Macht des Einbalsamierers hängt, so wie Lord Ello Ebonlocke es dir erzählt hat. Grab in der Erde, leg den Sarg frei und mach dich bereit für das, was du dort findest. Wer sich an diesem Grab zu schaffen macht, sollte die Waffe griffbereit haben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Unter der Erde von Elizas Grab wartet etwas auf dich.",
+            ["title"] = "Graben in der Erde",
+            ["zone"] = "Dämmerwald",
         },
         [2541] = {
             ["chain"] = {
@@ -5748,6 +6177,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Dem guten Geschmacke",
             ["zone"] = "Tanaris",
         },
+        [262] = {
+            ["chain"] = {
+                ["next"] = 265,
+                ["prev"] = 230,
+            },
+            ["narrative"] = "Sven Yorgen will wissen, wer die Gestalt war, die er nach dem Tod seiner Familie auf dem Hof gesehen hat. Das vergrabene Buch ist die einzige Spur. Vielleicht erkennt es jemand in Dunkelhain oder weiß, wem es gehört. Nimm das Buch, geh in die Stadt und zeig es den Einwohnern. Irgendjemand dort muss den Besitzer kennen, und dann ist Sven dem Unbekannten einen großen Schritt näher.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein vergrabenes Buch könnte Sven zu dem Unbekannten führen.",
+            ["title"] = "Die Schattengestalt",
+            ["zone"] = "Dämmerwald",
+        },
         [2621] = {
             ["chain"] = {
                 ["next"] = 2622,
@@ -5813,6 +6254,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Sprinkles Geheimzutat",
             ["zone"] = "Tanaris",
         },
+        [265] = {
+            ["chain"] = {
+                ["next"] = 266,
+                ["prev"] = 262,
+            },
+            ["narrative"] = "Madame Eva betrachtet das Buch lange. Den Verfasser kennt sie nicht, er stammt nicht aus Dunkelhain. Doch das Buch selbst wurde hier in der Stadt gekauft, da ist sie sicher. Wer es erworben hat, weiß vielleicht jemand anderes in Dunkelhain. Hör dich weiter bei den Einwohnern um und finde heraus, ob sich jemand an den Käufer erinnert. Die Spur zur schattenhaften Gestalt wird wärmer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Madame Eva hat einen Hinweis, der dich zu weiteren Einwohnern führt.",
+            ["title"] = "Die Schattensuche geht weiter",
+            ["zone"] = "Dämmerwald",
+        },
+        [266] = {
+            ["chain"] = {
+                ["next"] = 453,
+                ["prev"] = 265,
+            },
+            ["narrative"] = "Amtmann Daltry kann dir selbst nicht weiterhelfen, hat aber eine Idee. Wer sich länger in Dunkelhain aufhält, kommt früher oder später im Gasthaus vorbei, meint der Amtmann. Geh hinüber und such dort nach Hinweisen auf die schattenhafte Gestalt. Vielleicht hat jemand unter den Gästen oder hinter dem Tresen den Fremden bemerkt und weiß mehr über ihn.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Im Gasthaus von Dunkelhain hat vielleicht jemand den Fremden gesehen.",
+            ["title"] = "Nachforschungen im Gasthaus",
+            ["zone"] = "Dämmerwald",
+        },
         [2661] = {
             ["chain"] = {
                 ["next"] = 2662,
@@ -5844,6 +6309,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Bedrohung durch die Troggs",
             ["zone"] = "Loch Modan",
         },
+        [268] = {
+            ["chain"] = {
+                ["next"] = 323,
+                ["prev"] = 453,
+            },
+            ["narrative"] = "Jitters drückt dir sein vollständiges Tagebuch in die Hand. Darin steht ausführlicher, was in jener Nacht auf Svens Hof geschah, als er es je über die Lippen brächte. Er trennt sich nur ungern von dem Buch, seinem einzigen Begleiter, doch noch weniger möchte er Sven selbst gegenübertreten und dessen Zorn spüren. Bring das Tagebuch zu Sven Yorgen in sein Lager.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Tagebuch soll endlich Licht auf die Ereignisse auf Svens Hof werfen.",
+            ["title"] = "Rückkehr zu Sven",
+            ["zone"] = "Dämmerwald",
+        },
         [2681] = {
             ["chain"] = {
                 ["next"] = 2702,
@@ -5855,6 +6332,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Gefangene Seelen an alten Steinen.",
             ["title"] = "Die Steine, die uns binden",
             ["zone"] = "Verwüstete Lande",
+        },
+        [269] = {
+            ["chain"] = {
+                ["next"] = 270,
+                ["prev"] = 323,
+            },
+            ["narrative"] = "Gegen Morbent Fel zu ziehen, ist kein Entschluss, den man leichtfertig fasst. Sven Yorgen möchte vorher Rat einholen, denn der Wald wird von Tag zu Tag finsterer. Bring das vollständige Tagebuch von Jitters zu Bischof Farthing in die Kathedrale des Lichts in Stormwind. Der Bischof soll es prüfen und dir sagen, wie man einem Nekromanten von solcher Macht entgegentreten kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Bevor Sven handelt, braucht er den Rat eines Geistlichen.",
+            ["title"] = "Auf der Suche nach Weisheit",
+            ["zone"] = "Dämmerwald",
+        },
+        [270] = {
+            ["chain"] = {
+                ["next"] = 321,
+                ["prev"] = 269,
+            },
+            ["narrative"] = "Bischof Farthing ist überzeugt, dass nur eine Waffe aus heiligem Eisen gegen Morbent Fel bestehen kann. Eine Ladung dieses Metalls ging verloren, als eine Flotte auf See unterging. Reise zum Hafen von Menethil im Sumpfland und sprich mit Glorin Steelbrow. Der Zwerg weiß, wo man mit der Suche nach dem versunkenen Eisen beginnen sollte, und kann dir den Weg weisen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verlorenes Schiff könnte das Metall für eine heilige Waffe bergen.",
+            ["title"] = "Die verlorene Flotte",
+            ["zone"] = "Dämmerwald",
         },
         [2701] = {
             ["chain"] = {
@@ -7074,6 +7575,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Rückkehr zu Bellowfiz",
             ["zone"] = "Dun Morogh",
         },
+        [321] = {
+            ["chain"] = {
+                ["next"] = 324,
+                ["prev"] = 270,
+            },
+            ["narrative"] = "Das heilige Eisen reiste an Bord eines Schiffes, das sich der Flotte zum Schutz angeschlossen hatte und mit ihr sank. Glorin Steelbrow kennt das Wrack: die Flying Osprey, die vor der Küste im Sumpfland liegt. Durchsuche das Schiff nach der kostbaren Fracht. Vielleicht hat das Wasser einen Teil davon verschont. Halt die Augen offen, denn ein Wrack bleibt selten lange unbewohnt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gesunkenes Schiff im Sumpfland birgt vielleicht heiliges Eisen.",
+            ["title"] = "Lichtgeschmiedetes Eisen",
+            ["zone"] = "Dämmerwald",
+        },
+        [322] = {
+            ["chain"] = {
+                ["next"] = 325,
+                ["prev"] = 324,
+            },
+            ["narrative"] = "Das geborgene Eisen ist eigenwillig und verlangt einen Schmied, der mit seinen besonderen Eigenschaften umzugehen weiß. Glorin Steelbrow kennt den richtigen Mann: Grimand Elmore im Zwergendistrikt von Stormwind. Bring ihm die Kiste mit den Lichtschmiedeblöcken und erklär ihm, wofür die Waffe gedacht ist. Dann wird er sein Bestes geben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das heilige Eisen braucht nun die Hand eines Meisterschmieds.",
+            ["title"] = "Gesegnete Waffe",
+            ["zone"] = "Dämmerwald",
+        },
         [3221] = {
             ["chain"] = {
                 ["next"] = 1359,
@@ -7085,6 +7610,42 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Apotheker will dich sprechen.",
             ["title"] = "Sprecht mit Renferrel",
             ["zone"] = "Silberwald",
+        },
+        [323] = {
+            ["chain"] = {
+                ["next"] = 269,
+                ["prev"] = 268,
+            },
+            ["narrative"] = "Sven Yorgen hat deinen Mut erkannt, doch gegen den Nekromanten Morbent Fel schickt er niemanden, der sich nicht bewährt hat. Zuerst sollst du dich mit dessen Dienern messen. Vernichte fünfzehn Skeletträuber, drei Skelettheiler und drei Skelettwärter und kehre dann zu Sven zurück. Bestehst du diese Probe, weiß er, dass du bereit bist für den Mann hinter dem Tod seiner Familie.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Sven will sehen, ob du einem mächtigen Feind gewachsen bist.",
+            ["title"] = "Bewährungsprobe",
+            ["zone"] = "Dämmerwald",
+        },
+        [324] = {
+            ["chain"] = {
+                ["next"] = 322,
+                ["prev"] = 321,
+            },
+            ["narrative"] = "In der durchnässten Truhe im Wrack liegt nur noch ein Teil der Lieferung, und schnell wird klar, dass sich Murlocs am Rest bedient haben. Die Räuber in der Nähe tragen die übrigen Lichtschmiedeblöcke wahrscheinlich noch bei sich. Sammle fünf Blöcke und kehre damit zu Glorin Steelbrow zurück, damit das heilige Eisen endlich beisammen ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine durchnässte Truhe im Wrack birgt eine unvollständige Fracht.",
+            ["title"] = "Die verlorenen Blöcke",
+            ["zone"] = "Dämmerwald",
+        },
+        [325] = {
+            ["chain"] = {
+                ["next"] = 55,
+                ["prev"] = 322,
+            },
+            ["narrative"] = "Grimand Elmore legt die fertige Waffe vor dich hin: Morbents Bann, geschmiedet aus heiligem Lichtschmiedeeisen. Sie ist dazu gemacht, die Schutzzauber eines Nekromanten zu brechen. Bring die Waffe zu Sven Yorgen in den Dämmerwald. Er und seine Gefährten bereiten sich schon lange auf diesen Kampf vor, und nun halten sie endlich ein Mittel in der Hand.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine heilige Waffe ist bereit für ihren Träger.",
+            ["title"] = "Bewaffnet und bereit",
+            ["zone"] = "Dämmerwald",
         },
         [3261] = {
             ["chain"] = {
@@ -7184,6 +7745,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Splitter voller verstörender Bilder.",
             ["title"] = "Alptraum",
             ["zone"] = "Brachland",
+        },
+        [337] = {
+            ["chain"] = {
+                ["next"] = 538,
+            },
+            ["narrative"] = "Zwischen deinen Fundstücken steckt ein altes Buch: „Die Geschichte von Stormwind“. Der Stempel auf dem Einband verrät, dass es der Bibliothek von Stormwind gehört und jemand vergessen hat, es zurückzugeben. Bring das verlorene Werk in die Hauptstadt und gib es Milton Sheaf. Die Bibliothekare werden froh sein, eine Lücke in ihrer Sammlung schließen zu können.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein altes Buch trägt den Stempel einer Bibliothek.",
+            ["title"] = "Ein altes Geschichtsbuch",
+            ["zone"] = "Dämmerwald",
         },
         [3373] = {
             ["narrative"] = "Eranikus, ein Drache des grünen Drachenschwarms und Wächter des Tempels, spricht durch einen Edelstein zu dir. Er konnte die Trolle nicht daran hindern, ihren Gott zurückzuholen, und sein Halt am Smaragdgrünen Traum zerfällt. In den Stein hat er einen Teil seiner Essenz gelegt. Bring ihn zum Essenzborn in seinem Unterschlupf, damit die Magie dort ihn reinigt und er Ruhe findet.",
@@ -8780,6 +9352,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Aquementas",
             ["zone"] = "Un'Goro Krater",
         },
+        [401] = {
+            ["chain"] = {
+                ["next"] = 252,
+                ["prev"] = 251,
+            },
+            ["narrative"] = "Sirra Von'Indi beugt sich über den Brief und murmelt vor sich hin. Die Übersetzung ist schwieriger als gedacht, und er braucht noch einen Moment. Warte geduldig, während er Zeichen um Zeichen entschlüsselt, und sprich ihn dann erneut an. Seiner Miene nach zu urteilen gefällt ihm nicht, was er da liest.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Sirra braucht noch etwas Zeit für die Übersetzung.",
+            ["title"] = "Wartet, bis Sirra fertig ist",
+            ["zone"] = "Dämmerwald",
+        },
         [4021] = {
             ["chain"] = {
                 ["prev"] = 852,
@@ -9914,6 +10498,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Wilde Wächter",
             ["zone"] = "Teufelswald",
         },
+        [453] = {
+            ["chain"] = {
+                ["next"] = 268,
+                ["prev"] = 266,
+            },
+            ["narrative"] = "Schankwart Smitts hat dir genug erzählt, um die Suche einzugrenzen. Der Mann, den du suchst, stammt nicht aus Dunkelhain, er ist nervös und schreckhaft, und er hat die Stadt in Richtung Westen verlassen. Folge seiner Spur hinaus in den Wald. Überleg dir, welchen Gefahren ein ängstlicher Fremder unterwegs begegnet sein könnte und wo er sich verkriechen würde, um ihnen zu entgehen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Drei Hinweise sollen dich zur schattenhaften Gestalt führen.",
+            ["title"] = "Auf der Suche nach der Schattengestalt",
+            ["zone"] = "Dämmerwald",
+        },
         [454] = {
             ["chain"] = {
                 ["prev"] = 273,
@@ -11018,6 +11614,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein erster Test für ein neues Elixier.",
             ["title"] = "Elixier des Leidens",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [5] = {
+            ["chain"] = {
+                ["next"] = 93,
+                ["prev"] = 163,
+            },
+            ["narrative"] = "Jitters haust seit Wochen zitternd in einem verlassenen Dorf und lebt von Maden und Unkraut. Sein Magen knurrt so laut, dass er fürchtet, die Geister könnten ihn hören. Er sehnt sich nach einer richtigen Mahlzeit und schwört, dass Küchenchef Grual in Dunkelhain genau das Richtige für ihn kocht. Geh in die Stadt und sprich mit dem Küchenchef. Vielleicht lässt sich für den ausgehungerten Mann etwas zubereiten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verängstigter Mann in einem verlassenen Dorf träumt von einer warmen Mahlzeit.",
+            ["title"] = "Jitters' knurrender Magen",
+            ["zone"] = "Dämmerwald",
         },
         [50] = {
             ["chain"] = {
@@ -12219,6 +12827,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Archivar",
             ["zone"] = "Stratholme",
         },
+        [526] = {
+            ["chain"] = {
+                ["next"] = 322,
+                ["prev"] = 324,
+            },
+            ["narrative"] = "Ein einzelner Block reicht nicht, um eine Waffe zu schmieden, die einem Nekromanten trotzen kann. Glorin Steelbrow schickt dich zurück an die Küste, denn die Murlocs rund um das Wrack haben die restlichen Lichtschmiedeblöcke an sich gerissen. Hol dir fünf Blöcke von ihnen und bring sie dem Zwerg. Erst dann ist genug heiliges Eisen beisammen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Für die heilige Waffe fehlt noch reichlich Eisen.",
+            ["title"] = "Lichtschmiedeblöcke",
+            ["zone"] = "Dämmerwald",
+        },
         [5261] = {
             ["chain"] = {
                 ["next"] = 33,
@@ -12677,6 +13297,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "GESUCHT: Syndikatspersonal",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
+        [55] = {
+            ["chain"] = {
+                ["prev"] = 325,
+            },
+            ["narrative"] = "Die Stunde der Abrechnung ist gekommen. Mit Morbents Bann lassen sich die magischen Schutzzauber von Morbent Fel brechen. Sven Yorgen bittet dich, die Waffe gegen den Nekromanten einzusetzen, solange er verwundbar ist, und ihn zu töten. Damit schützt du den Wald und verschaffst Sven die Rache, nach der er sich so lange gesehnt hat. Bring ihm danach die Waffe zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Sven hat lange auf diesen Tag gewartet.",
+            ["title"] = "Morbent Fel",
+            ["zone"] = "Dämmerwald",
+        },
         [550] = {
             ["chain"] = {
                 ["prev"] = 541,
@@ -12931,6 +13562,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Portale der Legion",
             ["zone"] = "Desolace",
         },
+        [56] = {
+            ["chain"] = {
+                ["next"] = 57,
+            },
+            ["narrative"] = "Seit Stormwind seine Truppen abgezogen hat, muss Dunkelhain sich selbst verteidigen, und die Nachtwache ist dünn besetzt. Kommandantin Althea Ebonlocke braucht jede helfende Hand. Auf dem Friedhof von Rabenflucht regen sich die Toten: Skelettkrieger und Skelettmagier streifen zwischen den Gräbern umher. Vernichte acht der Krieger und sechs der Magier, damit ihre Behüter sich wieder um die Menschen kümmern können, die sie zu schützen geschworen haben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Nachtwache von Dunkelhain braucht Verstärkung gegen die Untoten.",
+            ["title"] = "Die Nachtwache",
+            ["zone"] = "Dämmerwald",
+        },
         [5601] = {
             ["chain"] = {
                 ["next"] = 5149,
@@ -12979,6 +13621,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Oger überfallen die Karawanen nach Stonard.",
             ["title"] = "Die Verteidigung von Grom'gol",
             ["zone"] = "Schlingendorntal",
+        },
+        [57] = {
+            ["chain"] = {
+                ["next"] = 58,
+                ["prev"] = 56,
+            },
+            ["narrative"] = "Von allen Friedhöfen des Waldes kommen Meldungen über Untote, die aus ihren Gräbern steigen. Kommandantin Althea Ebonlocke will verhindern, dass die Plage ihre wenigen Behüter überrollt, bevor Dunkelhain selbst in Gefahr gerät. Zieh noch einmal los und vernichte fünfzehn Skelettsatanskreaturen und fünfzehn Skelettschrecken. Jeder Untote weniger verschafft der Nachtwache eine kleine Atempause.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Nachtwache kämpft weiter gegen die Untoten auf den Friedhöfen.",
+            ["title"] = "Die Nachtwache",
+            ["zone"] = "Dämmerwald",
         },
         [570] = {
             ["chain"] = {
@@ -13230,6 +13884,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Kinderspielzeug an einem falschen Grab.",
             ["title"] = "Von vergessenen Erinnerungen",
             ["zone"] = "Östliche Pestländer",
+        },
+        [58] = {
+            ["chain"] = {
+                ["prev"] = 57,
+            },
+            ["narrative"] = "Die Lage bleibt düster, und Kommandantin Althea Ebonlocke fehlen nach wie vor Behüter. Im östlichen Mausoleum von Rabenflucht hat sich eine neue Gefahr eingenistet: Seuchenverbreiter, die Krankheit und Fäulnis in den Wald tragen. Geh hinein und töte zwanzig von ihnen, bevor sich die Seuche weiter ausbreitet. Die Nachtwache allein kann diese Bedrohung nicht eindämmen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Im Mausoleum von Rabenflucht lauert eine neue Gefahr.",
+            ["title"] = "Die Nachtwache",
+            ["zone"] = "Dämmerwald",
         },
         [580] = {
             ["narrative"] = "Whiskey Slim hatte sich während eines Sturms an einer erbeuteten Kiste Portwein bedient, als eine Welle die Flaschen über Bord spülte. Jetzt droht ihm sein Kapitän mit der Peitsche. Die Flaschen sollen an der Küste des Hinterlands angespült worden sein, und er bittet dich, sie zurückzuholen.",
@@ -15353,6 +16018,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Prüfung der Schädel, Axtroz",
             ["zone"] = "Marschen von Dustwallow",
         },
+        [66] = {
+            ["chain"] = {
+                ["next"] = 67,
+            },
+            ["narrative"] = "Madame Eva wurde von einer Vision heimgesucht, und seither fürchtet sie um ihre Enkelin. Ein einziger Name ist alles, was sie aus den dunklen Bildern herauslesen konnte: Stalvan. Wer er ist und was er mit ihrer Familie zu tun hat, weiß sie nicht. Such Amtmann Daltry im Rathaus von Dunkelhain auf. In seinen Registern findet sich vielleicht eine Spur zu diesem Namen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Vision lässt Madame Eva um ihre Enkelin bangen.",
+            ["title"] = "Die Legende von Stalvan",
+            ["zone"] = "Dämmerwald",
+        },
         [6601] = {
             ["chain"] = {
                 ["next"] = 6602,
@@ -15556,6 +16232,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Versunkener Schatz",
             ["zone"] = "Arathihochland",
         },
+        [67] = {
+            ["chain"] = {
+                ["next"] = 68,
+                ["prev"] = 66,
+            },
+            ["narrative"] = "Im Register von Amtmann Daltry taucht Stalvan Mistmantle tatsächlich auf, doch als Adresse ist eine alte Schule in Moonbrook eingetragen, und die ist längst nicht mehr aktuell. Reise nach Westfall zur Schule in Moonbrook und sieh nach, ob sich dort neuere Hinweise auf Stalvan finden. Bring dem Amtmann alles, was du entdeckst. Vielleicht verrät es, wohin der Mann gezogen ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine alte Adresse führt dich auf der Suche nach Stalvan weit nach Westen.",
+            ["title"] = "Die Legende von Stalvan",
+            ["zone"] = "Dämmerwald",
+        },
         [670] = {
             ["chain"] = {
                 ["prev"] = 669,
@@ -15667,6 +16355,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Anführer der Oger sitzen in Stromgarde.",
             ["title"] = "Zu den Waffen",
             ["zone"] = "Arathihochland",
+        },
+        [68] = {
+            ["chain"] = {
+                ["next"] = 69,
+                ["prev"] = 67,
+            },
+            ["narrative"] = "In einer alten Schließkiste in der Schule von Moonbrook liegt ein verstaubter Brief, der nie abgeschickt wurde. Die Tinte ist verblasst, doch das Schreiben könnte verraten, wo sich Stalvan aufgehalten hat und was ihn umtrieb. Nimm es an dich und bring es zu Amtmann Daltry nach Dunkelhain. Jedes Schriftstück, das du findest, fügt der Geschichte dieses Mannes ein weiteres Stück hinzu.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine alte Kiste in Moonbrook birgt einen nie abgeschickten Brief.",
+            ["title"] = "Die Legende von Stalvan",
+            ["zone"] = "Dämmerwald",
         },
         [680] = {
             ["chain"] = {
@@ -15788,6 +16488,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Myzraels Verbündete",
             ["zone"] = "Arathihochland",
         },
+        [69] = {
+            ["chain"] = {
+                ["next"] = 70,
+                ["prev"] = 68,
+            },
+            ["narrative"] = "Amtmann Daltry entdeckt unter der ersten Adresse eine zweite, halb ausgekratzt und kaum noch lesbar. Sie führt nach Goldhain im Wald von Elwynn, ins Gasthaus Zur Höhle des Löwen. Reise dorthin und frag nach, ob sich jemand an den Namen Stalvan erinnert. Wirte und Stammgäste vergessen selten ein Gesicht, und vielleicht weiß jemand, wohin er von dort aus weitergezogen ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine halb ausgekratzte Adresse führt dich nach Goldhain.",
+            ["title"] = "Die Legende von Stalvan",
+            ["zone"] = "Dämmerwald",
+        },
         [692] = {
             ["chain"] = {
                 ["prev"] = 687,
@@ -15859,6 +16571,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Im Wald nördlich der Abtei treiben sich Kobolde herum, und der Marshal will sie loswerden.",
             ["title"] = "Säuberung im Koboldlager",
             ["zone"] = "Nordhaintal",
+        },
+        [70] = {
+            ["chain"] = {
+                ["next"] = 72,
+                ["prev"] = 69,
+            },
+            ["narrative"] = "Gastwirt Farley erinnert sich an einen Boten, der einst in Panik aus dem Gasthaus floh und seine Post zurückließ. Die Briefe liegen noch immer in einer Truhe, und einer davon stammt von Stalvan. Hol diesen niemals zugestellten Brief und überbring ihn an seinen Bestimmungsort im Kanaldistrikt von Stormwind. Dort findest du Verwalter Folsom, der dir vielleicht mehr erzählen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bote ließ einst seine Briefe in Goldhain zurück.",
+            ["title"] = "Die Legende von Stalvan",
+            ["zone"] = "Dämmerwald",
         },
         [7003] = {
             ["narrative"] = "Die Riesen, die durch Feralas ziehen, sind schlecht für die Geschäfte von Zorbin Fandazzle am Dock der Vergessenen Küste. Der Goblin hat einen Schrumpfstrahl nach Gnomenbauart mit Goblintechnik verbessert, will ihn aber nicht selbst an den Riesen erproben. Das übernimmst du, und die Schrumpf-Überreste zeigen ihm, dass sein Gerät seinen Benutzern nicht um die Ohren fliegt.",
@@ -16072,6 +16796,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Stein ist besser als Stoff",
             ["zone"] = "Ödland",
         },
+        [72] = {
+            ["chain"] = {
+                ["next"] = 74,
+                ["prev"] = 70,
+            },
+            ["narrative"] = "Verwalter Folsom verwaltet die Besitztümer einer Familie, über die einst ein Gemetzel hereinbrach. Alles ist verpackt und soll bald versteigert werden. Der Verwalter erlaubt dir, die Kisten nach Hinweisen auf Stalvan zu durchsuchen. Zwischen Erinnerungsstücken und Hausrat findet sich vielleicht etwas, das erklärt, wer dieser Mann war und welche Rolle er im Leben dieser Familie spielte.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Verpackte Besitztümer könnten ein altes Geheimnis bergen.",
+            ["title"] = "Die Legende von Stalvan",
+            ["zone"] = "Dämmerwald",
+        },
         [7201] = {
             ["narrative"] = "Schattenmagierin Vivian Lagrave hat herausgefunden, woher die Golems der Dunkeleisenzwerge ihre gewaltige Kraft nehmen: aus der Essenz der Elemente. Sie will diese Energiequelle für die Monstrositäten der Verlassenen erforschen. Bring ihr zehn Essenzen der Elemente aus den Blackrocktiefen. Such bei den Golems und ihren Erbauern, aber auch bei den Elementaren.",
             ["review"] = "checked",
@@ -16157,6 +16893,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der mächtigste Mondbrunnen des Waldes wartet auf dich.",
             ["title"] = "Krone der Erde",
             ["zone"] = "Teldrassil",
+        },
+        [74] = {
+            ["chain"] = {
+                ["next"] = 75,
+                ["prev"] = 72,
+            },
+            ["narrative"] = "In einer versiegelten Kiste zwischen Porträts und Familienandenken stößt du auf eine zerrissene Tagebuchseite. Die Zeilen sind bruchstückhaft, doch sie führen zu einem Namen, der dir weiterhilft: Marshal Haggard im Wald von Elwynn. Vielleicht kann der alte Marshal den Faden aufnehmen. Bring ihm die Seite und hör dir an, was er dazu zu sagen hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Unter alten Familienandenken verbirgt sich eine zerrissene Tagebuchseite.",
+            ["title"] = "Die Legende von Stalvan",
+            ["zone"] = "Dämmerwald",
         },
         [741] = {
             ["chain"] = {
@@ -16310,6 +17058,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Ältester der Tauren braucht Hilfe.",
             ["title"] = "Camp Mojache",
             ["zone"] = "Düsterbruch",
+        },
+        [75] = {
+            ["chain"] = {
+                ["next"] = 78,
+                ["prev"] = 74,
+            },
+            ["narrative"] = "Marshal Haggard erinnert sich an Papiere, die er damals nicht studieren konnte, weil seine Augen schon schwach waren. Sie müssten noch in der Kiste oben in seinem Haus liegen. Geh hinauf, durchsuche die Kiste und bring ihm die verblasste Tagebuchseite. Mit etwas Glück verrät sie mehr über Stalvan, als der Marshal je selbst herausfinden konnte.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Im Haus des Marshals schlummern vergessene Papiere.",
+            ["title"] = "Die Legende von Stalvan",
+            ["zone"] = "Dämmerwald",
         },
         [750] = {
             ["chain"] = {
@@ -16917,6 +17677,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Flussende",
             ["zone"] = "Östliche Pestländer",
         },
+        [78] = {
+            ["chain"] = {
+                ["next"] = 79,
+                ["prev"] = 75,
+            },
+            ["narrative"] = "Marshal Haggard kann mit der verblassten Seite allein nicht viel anfangen. Er kennt jedoch jemanden, der in der Geschichte von Dunkelhain bestens bewandert ist: Schankwart Smitts. Bring dem Schankwart die Seite. Wer so lange hinter dem Tresen steht, hat viel gehört, und vielleicht kann er erklären, was die Zeilen über Stalvan verraten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Marshal schickt dich mit einer alten Seite zurück nach Dunkelhain.",
+            ["title"] = "Die Legende von Stalvan",
+            ["zone"] = "Dämmerwald",
+        },
         [780] = {
             ["chain"] = {
                 ["prev"] = 750,
@@ -17237,6 +18009,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Stich des Skorpiden",
             ["zone"] = "Tal der Prüfungen",
         },
+        [79] = {
+            ["chain"] = {
+                ["next"] = 80,
+                ["prev"] = 78,
+            },
+            ["narrative"] = "Als Schankwart Smitts die Seite liest, wird er blass. Die Worte erinnern ihn an ein Gemetzel, das er vor Jahren selbst untersucht hat, und er zieht eine weitere, schlammverschmierte Seite hervor. Bring sie zu Kommandantin Althea Ebonlocke. Die Kommandantin muss erfahren, welche Verbindung Smitts zwischen den Seiten sieht und was das für den Verdacht gegen Stalvan bedeutet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Schankwart erinnert sich an eine alte, blutige Geschichte.",
+            ["title"] = "Die Legende von Stalvan",
+            ["zone"] = "Dämmerwald",
+        },
         [790] = {
             ["chain"] = {
                 ["next"] = 804,
@@ -17382,6 +18166,22 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Sturm, Erde und Feuer",
             ["zone"] = "Tausend Nadeln",
         },
+        [79362] = {
+            ["narrative"] = "Der Schild, den du gefunden hast, gehörte Grant, einem der einstigen Verteidiger von Rabenflucht. Es heißt, sein Geist kämpfe noch immer gegen die Untoten. Vielleicht findet er erst Ruhe, wenn das Skelett fällt, das ihn einst verwundete. Du erkennst es an Grants Streitkolben, der noch immer in ihm steckt. Such es auf dem Friedhof von Rabenflucht und bring den Streitkolben zu Sirra Von'Indi nach Dunkelhain.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein alter Schild erzählt von einem Kampf, der noch nicht zu Ende ist.",
+            ["title"] = "Grants Schild",
+            ["zone"] = "Dämmerwald",
+        },
+        [79363] = {
+            ["narrative"] = "Das Schwert gehörte Silvia, die zu Lebzeiten die Bauern und ihre Höfe beschützte. Es heißt, ihr Geist besuche noch immer die Felder südlich von Rabenflucht. Dort hat sich die Bruderschaft der Defias in Addles Siedlung eingenistet. Vertreib sie für Silvia: Besiege sieben Nachtklingen und sieben Verzauberer der Defias und kehre dann zu Sirra Von'Indi nach Dunkelhain zurück, um mehr zu erfahren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Schwert erinnert an eine Beschützerin der Höfe bei Rabenflucht.",
+            ["title"] = "Silvias Schwert",
+            ["zone"] = "Dämmerwald",
+        },
         [79364] = {
             ["chain"] = {
                 ["next"] = 79361,
@@ -17502,6 +18302,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Brief und das Versprechen einer Belohnung.",
             ["title"] = "Ein Schurkenhandel",
             ["zone"] = "Deathknell",
+        },
+        [80] = {
+            ["chain"] = {
+                ["next"] = 97,
+                ["prev"] = 79,
+            },
+            ["narrative"] = "Kommandantin Althea Ebonlocke hegt einen schweren Verdacht gegen Stalvan, doch ohne Beweis kann sie nichts tun. Zuerst muss feststehen, wer die blutbefleckte Tagebuchseite geschrieben hat. Amtmann Daltry führt das Register seit vielen Jahren und kennt die Handschriften so mancher, die sich darin eingetragen haben. Zeig ihm die Seite und lass ihn die Schrift vergleichen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Handschrift soll Klarheit über einen schweren Verdacht bringen.",
+            ["title"] = "Die Legende von Stalvan",
+            ["zone"] = "Dämmerwald",
         },
         [80001] = {
             ["narrative"] = "Auf deinem Weg durch das Steinkrallengebirge stößt du auf eine erloschene Feuerstelle. Das Holz darin ist noch trocken genug, um Feuer zu fangen. Ein Späher lässt eine solche Gelegenheit nicht ungenutzt: Mit etwas Einfaches Holz und Feuerstein und Zunder kannst du die Glut neu entfachen und dir am Rand der Wildnis einen warmen Platz schaffen.",
@@ -20417,6 +21229,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Tod auf den Feldern",
             ["zone"] = "Westfall",
         },
+        [90] = {
+            ["narrative"] = "Küchenchef Grual ist stolz auf seinen gewürzten Wolfskebab, doch in seiner Küche fehlt das Fleisch. Jag die Wölfe in den Wäldern um Dunkelhain und bring ihm zehn magere Wolfflanken. Für die Würze schwört er auf Würzkräuter aus Stormwind, also bring auch davon etwas mit. Ein satter Bauch macht die langen Nächte im Dämmerwald ein wenig erträglicher.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Küchenchef Grual will sein Lieblingsgericht kochen, braucht aber frisches Fleisch.",
+            ["title"] = "Gewürzter Wolfskebab",
+            ["zone"] = "Dämmerwald",
+        },
         [900] = {
             ["chain"] = {
                 ["next"] = 901,
@@ -22522,6 +23342,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Entzogene ephemere Essenz",
             ["zone"] = "Hyjal",
         },
+        [93] = {
+            ["chain"] = {
+                ["next"] = 240,
+                ["prev"] = 5,
+            },
+            ["narrative"] = "Küchenchef Grual hört sich die Bitte um eine Mahlzeit für Jitters an und grinst verschwörerisch. Seine berühmten schwärzlichen Krebsküchlein haben ein Geheimnis: Krebse kommen darin gar nicht vor, wohl aber Spinnenbeine. Leider ist seine Vorratskammer leer. Jag in den Spinnennestern rund um Dunkelhain und bring ihm sechs klebrige Spinnenbeine, frisch und saftig. Dann wirft er den Ofen an.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Küchenchef Grual verrät dir das Geheimnis seiner Spezialität, wenn du die Zutaten besorgst.",
+            ["title"] = "Schwärzliche Krebsküchlein",
+            ["zone"] = "Dämmerwald",
+        },
         [930] = {
             ["narrative"] = "Unter den Wedeln einer seltsam leuchtenden Pflanze hängt eine große Frucht, die ein schwaches Licht verströmt. So etwas wächst nicht an jeder Ecke von Teldrassil. Denalan, der am Al'Amethsee die Pflanzenwelt des Waldes erforscht, würde ein solches Exemplar sicher gern genauer untersuchen. Pflück die leuchtende Frucht und bring sie ihm in sein Lager am See.",
             ["review"] = "checked",
@@ -24429,6 +25261,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Bestie zähmen",
             ["zone"] = "Insel Zephras",
         },
+        [95] = {
+            ["chain"] = {
+                ["next"] = 230,
+            },
+            ["narrative"] = "Sven Yorgen hat alles verloren. Während er fort war, wurde seine Familie auf dem Hof ermordet. Als er zurückkehrte, sah er eine Gestalt, die hinter dem alten Baumstumpf etwas vergrub, bevor sie in der Dunkelheit verschwand. Sven nahm sofort die Verfolgung auf und sah nie nach. Geh zu Svens Hof und grab aus, was dort versteckt liegt. Vielleicht bringt es ihn seiner Rache näher.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Hinter einem alten Baumstumpf auf Svens Hof liegt etwas vergraben.",
+            ["title"] = "Svens Rache",
+            ["zone"] = "Dämmerwald",
+        },
         [950] = {
             ["chain"] = {
                 ["prev"] = 949,
@@ -24598,6 +25441,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Kiste, die man besser nicht schüttelt.",
             ["title"] = "Lieferung nach Übersee",
             ["zone"] = "Tanaris",
+        },
+        [95161] = {
+            ["chain"] = {
+                ["prev"] = 92415,
+            },
+            ["narrative"] = "Der blutbefleckte Brief aus den Ruinen von Lordaeron hat dich zu Waisenmatrone Nightingale geführt. Sie erkennt den Namen sofort: Jeremy Heartweaver lebte einst im Waisenhaus von Stormwind, doch inzwischen hat ihn Avette Felwood im Dämmerwald bei sich aufgenommen. Bring den Brief zu seiner neuen Mutter. Die Matrone bittet dich, dem Jungen auszurichten, dass man im Waisenhaus noch immer jeden Tag an ihn denkt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein blutbefleckter Brief sucht noch immer seinen Empfänger.",
+            ["title"] = "Denk daran, ich liebe dich",
+            ["zone"] = "Dämmerwald",
         },
         [95162] = {
             ["narrative"] = "Die Farm von Na'zok bei Bolder'ok ist eine der wenigen Nahrungsquellen weit und breit. Die Oger dulden sie, solange das Fleisch nicht ausgeht, und seit der Krieg mehr Mäuler zu stopfen hat, wird es knapp. Rog'mar braucht Vorräte, die Oger sind hungrig. Jag die Bleichhauer in der Umgebung und bring zehn Brocken Eberfleisch. Lass die Jungtiere laufen, an denen ist noch nichts dran.",
@@ -25915,6 +26769,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ruf der Luft",
             ["zone"] = "Mulgore",
         },
+        [96137] = {
+            ["narrative"] = "Der Dolch, den du gefunden hast, gehörte Ira. Zu Lebzeiten schützte sie Reisende vor den Bestien des Waldes, und noch heute soll ihr Geist über die Pfade streifen. Vielleicht findet sie Frieden, wenn jemand ihre Arbeit vollendet, denn die schwarzen Verheerer fordern weiterhin Opfer unter den Wanderern. Erlege zehn junge und sieben ausgewachsene Verheerer und berichte dann Sirra Von'Indi in Dunkelhain davon.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Dolch erinnert an eine Beschützerin, deren Geist keine Ruhe findet.",
+            ["title"] = "Iras Dolch",
+            ["zone"] = "Dämmerwald",
+        },
+        [96138] = {
+            ["narrative"] = "Der Bogen gehörte Merrick, der stolz darauf war, die Straßen rund um Rabenflucht sicher zu halten. Sein Geist wandert noch immer auf ihnen umher, als hätte er seinen Dienst nie beendet. Die Oger der Splitterfäuste bedrohen die Gegend nahe seiner alten Heimat. Besiege acht Krieger und vier Zuchtmeister der Splitterfäuste und kehre dann zu Sirra Von'Indi nach Dunkelhain zurück, um mehr zu erfahren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bogen erinnert an einen Wächter der Straßen, der keine Ruhe findet.",
+            ["title"] = "Merricks Bogen",
+            ["zone"] = "Dämmerwald",
+        },
+        [96139] = {
+            ["narrative"] = "Mit Rabenflucht ist auch die Geschichte des Ortes untergegangen, und viele seiner Bewohner sind vergessen. Sirra Von'Indi möchte das Andenken an jene bewahren, die diese Gegend einst verteidigt haben, allen voran die Familie Valor. Durchsuche die verlassene Siedlung nach allem, was von ihrem Leben und ihrem Mut erzählt, und bring es ihm nach Dunkelhain. Jede Spur hilft, ihre Geschichte wieder zusammenzusetzen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gelehrter in Dunkelhain sucht nach Spuren der einstigen Verteidiger von Rabenflucht.",
+            ["title"] = "Die Familie Valor",
+            ["zone"] = "Dämmerwald",
+        },
         [96145] = {
             ["narrative"] = "Lisbael Highfeather warnt dich vor dem Weg, der vor dir liegt: Der Schrein von Aviana ist in die Klauen der Harpyien der Wurmschwingen gefallen, die jeden angreifen, der vorbeikommt. Trotzdem hält dort noch jemand die Stellung: Phoebe Highfeather, eine Cousine von Lisbael Highfeather, schützt den Schrein mit der Kraft, die ihr geblieben ist. Wenn du an den Harpyien vorbeikommst, such sie auf, denn sie kann jede Hilfe gebrauchen.",
             ["review"] = "checked",
@@ -26743,6 +27621,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Rollenrückgabe",
             ["zone"] = "Hyjal",
         },
+        [97] = {
+            ["chain"] = {
+                ["next"] = 98,
+                ["prev"] = 80,
+            },
+            ["narrative"] = "Der Schriftvergleich ist eindeutig, und Amtmann Daltry wirkt erschüttert. Die Handschrift auf der Seite stimmt mit Stalvans Eintrag im Register überein: Der Verdacht hat sich bestätigt. Diese Nachricht darf nicht warten. Eile zu Kommandantin Althea Ebonlocke und berichte ihr, was die Untersuchung ergeben hat. Nun liegt es an der Kommandantin zu entscheiden, was als Nächstes geschehen muss.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Amtmann hat eine Nachricht, die keinen Aufschub duldet.",
+            ["title"] = "Die Legende von Stalvan",
+            ["zone"] = "Dämmerwald",
+        },
         [970] = {
             ["chain"] = {
                 ["prev"] = 967,
@@ -27564,6 +28454,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Windformer von Orgrimmar",
             ["zone"] = "Östliche Pestländer",
         },
+        [98] = {
+            ["chain"] = {
+                ["prev"] = 97,
+            },
+            ["narrative"] = "Die Untersuchung hat Stalvans Verbrechen ans Licht gebracht, und Kommandantin Althea Ebonlocke sieht in ihm eine Gefahr für ganz Dunkelhain. Es ist an der Zeit, ihn aufzuhalten, ehe er erneut Unheil anrichtet. Spür Stalvan Mistmantle auf, töte ihn und zeig Madame Eva als Beweis den Ring der Familie Mistmantle. So endet, was mit einer düsteren Vision begann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Für Stalvan Mistmantle ist die Stunde der Gerechtigkeit gekommen.",
+            ["title"] = "Die Legende von Stalvan",
+            ["zone"] = "Dämmerwald",
+        },
         [980] = {
             ["chain"] = {
                 ["next"] = 4842,
@@ -27885,6 +28786,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein dreister Dieb hat einer Fischerin aus Brewnall den Fang geraubt.",
             ["title"] = "Eisheuler",
             ["zone"] = "Dun Morogh",
+        },
+        [98372] = {
+            ["narrative"] = "Zwischen den Bäumen liegt ein Nachtwächter, tot. Die tiefen Wunden stammen von einer großen Bestie, und seine erstarrten Finger umklammern noch immer eine Fackel, die nie entzündet wurde. Für ihn kommt jede Hilfe zu spät. Doch seine Fackel könnte dir auf deinen Reisen nützen: In ihrem Licht zeigt sich vielleicht, was die Dunkelheit des Waldes sonst verbirgt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Toter im Wald hält etwas fest, das dir noch nützen könnte.",
+            ["title"] = "Ein trauriges Ende",
+            ["zone"] = "Dämmerwald",
         },
         [98386] = {
             ["chain"] = {
@@ -28689,6 +29598,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein altes Herz, ein unberechenbarer Riss.",
             ["title"] = "Manamanie",
             ["zone"] = "Shen'dralas",
+        },
+        [99267] = {
+            ["narrative"] = "Ein Nachtwächter hat seine letzte Runde nicht überlebt. Krallen und Zähne einer großen Bestie haben ihn niedergestreckt, und seine Hand umklammert eine Fackel, die er nicht mehr anzünden konnte. Für Rache ist es zu spät, doch sein Werkzeug muss nicht mit ihm verloren gehen. Nimm die Fackel an dich. Sie könnte ans Licht bringen, was der finstere Wald vor deinen Augen verbirgt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Wächter der Nacht hat seine letzte Runde nicht überlebt.",
+            ["title"] = "Ein trauriges Ende",
+            ["zone"] = "Dämmerwald",
         },
         [993] = {
             ["chain"] = {
