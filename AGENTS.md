@@ -45,5 +45,6 @@ spec/                            busted specs; spec/helpers/addons.lua imitates 
   A failing adapter must never break the core (wrap foreign calls in `ns.Call`).
 - Only `WayfarersTale` and the saved variable `WayfarersTaleCharDB` are globals.
 - Never copy RestedXP code or data (CC BY-NC-SA). Questie data only at build time, origin noted.
-- Every new behaviour gets a spec. Mark anything not tested in the real client as "not tested in game".
+- Every new behaviour gets a spec. In pull requests, mark anything not tested in the real client as "not tested in game".
+  Player-facing texts (README status, CHANGELOG, CurseForge page) carry no such notice.
 - Keep code small: no layer or option without a second real user.
