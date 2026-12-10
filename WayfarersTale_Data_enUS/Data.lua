@@ -219,9 +219,14 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:235470"] = "Satyrweed",
         ["item:235471"] = "Fel Mote",
         ["item:236631"] = "Bloodmaw's Basher",
+        ["item:238057"] = "Krellian's Head",
+        ["item:238347"] = "Staff of Archmage Selwyn",
+        ["item:238385"] = "Memory Crystal",
         ["item:238463"] = "Mosshoof Hide",
         ["item:238503"] = "Wild Honey",
         ["item:238507"] = "Mammoth Shark Steak",
+        ["item:238517"] = "Mark of the Queen",
+        ["item:2455"] = "Minor Mana Potion",
         ["item:246680"] = "Mana-Siphoning Wand",
         ["item:246684"] = "Highborne Treasure Fragment",
         ["item:246721"] = "Seal of the Warrior",
@@ -363,10 +368,13 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:279915"] = "Nord'el",
         ["item:279934"] = "Shed Dark Dragonscale",
         ["item:280092"] = "Wyrmtail",
+        ["item:280203"] = "Jameson's Training Sword",
         ["item:280330"] = "Carnage's Head",
         ["item:280375"] = "Worgen Bits",
         ["item:280417"] = "Damaged Blue Crystal",
         ["item:280459"] = "Crystal Infused Scale",
+        ["item:280608"] = "Eldarath Relic",
+        ["item:280610"] = "Lord Sarthiss' Head",
         ["item:280686"] = "Rod of Deep Dominion",
         ["item:281038"] = "Feather of Jai'vhanel",
         ["item:281048"] = "Clearcutter Key",
@@ -474,10 +482,17 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:5533"] = "Ilkrud Magthrull's Tome",
         ["item:5535"] = "Compendium of the Fallen",
         ["item:5646"] = "Vial of Blessed Water",
+        ["item:5659"] = "Smoldering Embers",
+        ["item:5664"] = "Corroded Shrapnel",
+        ["item:5669"] = "Dust Devil Debris",
+        ["item:5675"] = "Crystalized Scales",
         ["item:5739"] = "Barbaric Harness",
+        ["item:5809"] = "Highperch Venom Sac",
         ["item:5860"] = "Legacy of the Aspects",
         ["item:5861"] = "Beginnings of the Undead Threat",
         ["item:5862"] = "Seaforium Booster",
+        ["item:5883"] = "Forked Mudrock Tongue",
+        ["item:5938"] = "Pristine Crawler Leg",
         ["item:6067"] = "Centaur Ear",
         ["item:6069"] = "Crudely Dried Meat",
         ["item:6077"] = "Maraudine Key Fragment",
@@ -659,6 +674,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11286"] = "Magistrate Marduke",
         ["npc:11317"] = "Jinar'Zillen",
         ["npc:1139"] = "Magistrate Bluntnose",
+        ["npc:1141"] = "Angus Stern",
         ["npc:11438"] = "Bibbly F'utzbuckle",
         ["npc:1148"] = "Nerrist",
         ["npc:11486"] = "Prince Tortheldrin",
@@ -845,6 +861,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:14739"] = "Mystic Yayo'jin",
         ["npc:14740"] = "Katoom the Angler",
         ["npc:14741"] = "Huntsman Markhor",
+        ["npc:14743"] = "Jhordy Lapforge",
         ["npc:14753"] = "Illiyana Moonblaze",
         ["npc:14757"] = "Elder Torntusk",
         ["npc:1480"] = "Caitlin Grassman",
@@ -920,6 +937,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:16254"] = "Field Marshal Chambers",
         ["npc:16284"] = "Argent Medic",
         ["npc:16399"] = "Bloodsail Traitor",
+        ["npc:16458"] = "Innkeeper Faralia",
         ["npc:1646"] = "Baros Alexston",
         ["npc:16479"] = "Polymorph Clone",
         ["npc:1651"] = "Lee Brown",
@@ -1008,6 +1026,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2214"] = "Deathstalker Lesh",
         ["npc:2215"] = "High Executor Darthalia",
         ["npc:2216"] = "Apothecary Lydon",
+        ["npc:222478"] = "Sentinel Keldara Sunblade",
         ["npc:2226"] = "Karos Razok",
         ["npc:2227"] = "Sharlindra",
         ["npc:2229"] = "Krusk",
@@ -1047,10 +1066,13 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:237007"] = "Graal",
         ["npc:238"] = "Verna Furlbrow",
         ["npc:239"] = "Grimbooze Thunderbrew",
+        ["npc:239822"] = "Commander Truesong",
+        ["npc:239831"] = "Saria Fairmoon",
         ["npc:240"] = "Marshal Dughan",
         ["npc:2402"] = "Shara Blazen",
         ["npc:2403"] = "Farmer Getz",
         ["npc:2404"] = "Blacksmith Verringtan",
+        ["npc:240482"] = "Berdun Cliffbrew",
         ["npc:241"] = "Remy \"Two Times\"",
         ["npc:2410"] = "Magus Wordeen Voidglare",
         ["npc:2418"] = "Deathguard Samsa",
@@ -1312,7 +1334,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:260026"] = "Scout Bolain",
         ["npc:260070"] = "Bertrand Ironbrow",
         ["npc:260080"] = "Ember Bladewhisper",
+        ["npc:260146"] = "Sully McCleary",
         ["npc:260231"] = "Argo Brinewhistle",
+        ["npc:260271"] = "Sully McCleary",
         ["npc:260383"] = "Sergeant Ulka",
         ["npc:260390"] = "Captain Bentcoin",
         ["npc:260391"] = "Captain Haynes",
@@ -1437,6 +1461,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:270727"] = "Gizzix Grimegurgle",
         ["npc:270780"] = "Qujo",
         ["npc:270844"] = "Sylessa Duskwhisper",
+        ["npc:271167"] = "Guard Jameson",
         ["npc:271546"] = "Mountaineer Gretchen",
         ["npc:271613"] = "Unfinished Abomination",
         ["npc:271866"] = "Night Watch Guard",
@@ -1682,8 +1707,10 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4073"] = "XT:4",
         ["npc:4074"] = "XT:9",
         ["npc:4077"] = "Gaxim Rustfizzle",
+        ["npc:4078"] = "Collin Mauren",
         ["npc:4079"] = "Sentinel Thenysil",
         ["npc:4080"] = "Kaela Shadowspear",
+        ["npc:4081"] = "Lomac Gearstrip",
         ["npc:40833"] = "Tiala Whitemane",
         ["npc:4092"] = "Lariia",
         ["npc:415"] = "Verner Osgood",
@@ -1746,19 +1773,26 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4787"] = "Argent Guard Thaelrid",
         ["npc:4791"] = "Nazeer Bloodpike",
         ["npc:4792"] = "\"Swamp Eye\" Jarl",
+        ["npc:4794"] = "Morgan Stern",
         ["npc:4877"] = "Jandia",
         ["npc:4880"] = "\"Stinky\" Ignatz",
         ["npc:4883"] = "Krak",
         ["npc:4885"] = "Gregor MacVince",
         ["npc:491"] = "Quartermaster Lewis",
+        ["npc:4921"] = "Guard Byron",
         ["npc:4926"] = "Krog",
+        ["npc:4941"] = "Caz Twosprocket",
         ["npc:4943"] = "Mosarn",
+        ["npc:4944"] = "Captain Garran Vimes",
+        ["npc:4947"] = "Theramore Lieutenant",
+        ["npc:4948"] = "Adjutant Tesoran",
         ["npc:4949"] = "Thrall",
         ["npc:49808"] = "Grenhild Darktalon",
         ["npc:4983"] = "Ogron",
         ["npc:5082"] = "Vincent Hyal",
         ["npc:5083"] = "Clerk Lendry",
         ["npc:5087"] = "Do'gol",
+        ["npc:5089"] = "Balos Jacken",
         ["npc:514"] = "Smith Argus",
         ["npc:5204"] = "Apothecary Zinge",
         ["npc:523"] = "Thor",
@@ -1950,6 +1984,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:8390"] = "Chemist Cuely",
         ["npc:8393"] = "Thersa Windsong",
         ["npc:8395"] = "Sanath Lim-yo",
+        ["npc:8396"] = "Sentinel Dalia Sunblade",
         ["npc:8403"] = "Jeremiah Payson",
         ["npc:8405"] = "Ogtinc",
         ["npc:8416"] = "Felix Whindlebolt",
@@ -2721,11 +2756,32 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Journey to Stonetalon Peak",
             ["zone"] = "Ashenvale",
         },
+        [1057] = {
+            ["chain"] = {
+                ["next"] = 1059,
+                ["prev"] = 1056,
+            },
+            ["narrative"] = "The Charred Vale needs new life, but the Bloodfury harpies drive off anyone who tries to make something grow there. Keeper Albagorm asks you to push them back. Hunt the Bloodfury harpies, roguefeathers, slayers and ambushers until they no longer rule the vale. Only then can the hills heal from what greed and machines have done to them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Reclaiming the Charred Vale",
+            ["zone"] = "the Stonetalon Mountains",
+        },
         [1058] = {
             ["narrative"] = "Witch Doctor Jin'Zil in Malaka'jin wants to brew forest magic, and he has the elves locked in his cages in mind. For his experiment he needs sap, whiskers, eyes and a rare scale from the creatures of the forest.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Jin'Zil's Forest Magic",
+            ["zone"] = "the Stonetalon Mountains",
+        },
+        [1059] = {
+            ["chain"] = {
+                ["prev"] = 1057,
+            },
+            ["narrative"] = "The harpies have been beaten back for now, but the vale needs help before they regroup. Keeper Albagorm knows a druid who can call upon the great spirits of the forest: Falfindel Waywarder. Travel to him on the border of Thousand Needles and Feralas and tell him what the Charred Vale needs. Perhaps he will be willing to help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Reclaiming the Charred Vale",
             ["zone"] = "the Stonetalon Mountains",
         },
         [106] = {
@@ -2852,6 +2908,146 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "On Guard in Stonetalon",
             ["zone"] = "Ashenvale",
         },
+        [1071] = {
+            ["chain"] = {
+                ["prev"] = 1085,
+            },
+            ["narrative"] = "Gaxim Rustfizzle wants to prove that magic and technology can save a forest instead of destroying it. But the Venture Company is pressing him so hard that he can barely think. Buy him some breathing room: take out ten Venture Co. loggers and ten Venture Co. deforesters in the Stonetalon Mountains. Then the gnome will finally have time to plan and build his inventions.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Gnome's Respite",
+            ["zone"] = "the Stonetalon Mountains",
+        },
+        [1072] = {
+            ["chain"] = {
+                ["next"] = 1073,
+                ["prev"] = 1071,
+            },
+            ["narrative"] = "Gaxim Rustfizzle has designed a new device, but he lacks an explosive that only an old colleague can make: Lomac Gearstrip in Ironforge. While Gaxim works out where to place his machines, you are to travel to Ironforge and ask Lomac for help. Tell him what the explosive is needed for, and hear what he asks in return.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "An Old Colleague",
+            ["zone"] = "the Stonetalon Mountains",
+        },
+        [1073] = {
+            ["chain"] = {
+                ["next"] = 1074,
+                ["prev"] = 1072,
+            },
+            ["narrative"] = "Lomac Gearstrip is willing to make the explosive for Gaxim, but his stock has run out. For ingredients, he needs four Minor Mana Potions and two Elixirs of Minor Fortitude. He also wants to see whether you know anything about alchemy before he entrusts you with his dangerous creation. Bring him the potions, whether you brew them yourself or find them elsewhere.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ineptitude + Chemicals = Fun",
+            ["zone"] = "the Stonetalon Mountains",
+        },
+        [1074] = {
+            ["chain"] = {
+                ["prev"] = 1073,
+            },
+            ["narrative"] = "The Nitromirglyceronium is ready, and Lomac Gearstrip hands it over with a clear warning: the stuff is volatile, and even carrying it can be dangerous. Take it back to Gaxim Rustfizzle in the Stonetalon Mountains all the same, so he can move ahead with his plan. And on the long road, you had better avoid any hard knocks.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ineptitude + Chemicals = Fun",
+            ["zone"] = "the Stonetalon Mountains",
+        },
+        [1075] = {
+            ["chain"] = {
+                ["next"] = 1076,
+                ["prev"] = 1071,
+            },
+            ["narrative"] = "Gaxim Rustfizzle wants to set off his explosives from a distance, so you can get clear before they go off. For that, his device needs a spell, and only a mage can provide it. Collin Mauren in Stormwind City is just the man for the job. Travel to him, explain what Gaxim is planning and find out whether he can help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Scroll from Mauren",
+            ["zone"] = "the Stonetalon Mountains",
+        },
+        [1076] = {
+            ["chain"] = {
+                ["prev"] = 1075,
+            },
+            ["narrative"] = "Collin Mauren believes a messaging spell can trigger Gaxim's device. To bind it to a scroll, though, he needs the remains of an elemental. In Westfall, dust devils whirl across the fields. Defeat one of them and bring Mauren its Dust Devil Debris, while he gathers the other components for the scroll.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Devils in Westfall",
+            ["zone"] = "the Stonetalon Mountains",
+        },
+        [1077] = {
+            ["chain"] = {
+                ["prev"] = 1076,
+            },
+            ["narrative"] = "The Scroll of Messaging is ready. Collin Mauren has held up his end of the bargain, and now it is up to you to bring the magical component to Gaxim Rustfizzle. With the scroll, the gnome can continue his experiment and set off his explosives from a safe distance. Travel back to the Stonetalon Mountains and hand it over.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Special Delivery for Gaxim",
+            ["zone"] = "the Stonetalon Mountains",
+        },
+        [1078] = {
+            ["narrative"] = "Certain basilisk scales are valuable reagents for the spells of Collin Mauren. He wants fresh samples from the devastated valley in the Stonetalon Mountains, though he does not know whether the basilisks there even survived its destruction. Go and see, and if you find any, bring Mauren eight Crystalized Scales in Stormwind City.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Retrieval for Mauren",
+            ["zone"] = "the Stonetalon Mountains",
+        },
+        [1079] = {
+            ["chain"] = {
+                ["prev"] = 1077,
+            },
+            ["narrative"] = "The explosives are ready, but Gaxim Rustfizzle is not after destruction. The real target is the Venture Co. engineering plans in the lumber mill on Windshear Crag. While the distraction keeps the goblins busy, you slip inside and take the plans. Gaxim measures success not in rubble but in the documents you bring back to him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Covert Ops - Alpha",
+            ["zone"] = "the Stonetalon Mountains",
+        },
+        [1080] = {
+            ["chain"] = {
+                ["prev"] = 1074,
+            },
+            ["narrative"] = "For the second operation, Gaxim Rustfizzle is once again counting on an explosive distraction. This time you are to steal the Venture Co. letters from Windshear Mine at the east end of Windshear Crag. Gaxim insists that you come back alive, because only with the letters in hand is the whole risk worth taking. Get the correspondence and bring it to him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Covert Ops - Beta",
+            ["zone"] = "the Stonetalon Mountains",
+        },
+        [1081] = {
+            ["chain"] = {
+                ["prev"] = 1082,
+            },
+            ["narrative"] = "Sentinel Thenysil has heard what you accomplished alongside Kaela and Gaxim in the Stonetalon Mountains, and such help should not go unnoticed. She sends you to Darnassus to see Tyrande Whisperwind, the high priestess of Elune. There your efforts against the atrocities in those forests are to be recognized. Not everyone is granted such an audience.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Reception from Tyrande",
+            ["zone"] = "the Stonetalon Mountains",
+        },
+        [1082] = {
+            ["chain"] = {
+                ["next"] = 1081,
+            },
+            ["narrative"] = "Kaela Shadowspear wants the Sentinels to know that she and Gaxim Rustfizzle are still alive. Since she set out for the Stonetalon Mountains, Astranaar has heard little from her. Travel to Ashenvale and tell Sentinel Thenysil how the struggle against the Venture Company is going, and what Kaela and the gnome are doing to heal the wounded land.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Update for Sentinel Thenysil",
+            ["zone"] = "the Stonetalon Mountains",
+        },
+        [1083] = {
+            ["chain"] = {
+                ["prev"] = 1091,
+            },
+            ["narrative"] = "When the valley burned, spirits of fire and stone were unleashed, and their rage has yet to cool. Kaela Shadowspear believes the land can only heal once their numbers dwindle. Head into the Charred Vale, face the fire elementals and bring Kaela eight Smoldering Embers as proof. Every spirit you defeat gives the battered ground a little peace.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Enraged Spirits",
+            ["zone"] = "the Stonetalon Mountains",
+        },
+        [1084] = {
+            ["chain"] = {
+                ["prev"] = 1091,
+            },
+            ["narrative"] = "Even the vale's former protectors have been corrupted. Wounded ancients roam the land, and Gaxim Rustfizzle has a suspicion: goblin weapons may be behind it. To test that, he needs evidence. Defeat one of the wounded treants and bring Kaela Shadowspear a piece of Corroded Shrapnel so Gaxim can study it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Wounded Ancients",
+            ["zone"] = "the Stonetalon Mountains",
+        },
         [1085] = {
             ["chain"] = {
                 ["next"] = 1071,
@@ -2919,6 +3115,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Gerenzo's Orders",
+            ["zone"] = "the Stonetalon Mountains",
+        },
+        [1091] = {
+            ["narrative"] = "The Venture Co. letters are safe, and Gaxim Rustfizzle knows who will want to see them. For Kaela Shadowspear and the Sentinels, they might reveal what the goblins in the Stonetalon Mountains are planning next. Bring Kaela the documents and tell her how the operation went. Only in her hands will the work you did at Gaxim's side pay off.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Kaela's Update",
             ["zone"] = "the Stonetalon Mountains",
         },
         [1092] = {
@@ -3342,6 +3545,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Pridewings of Stonetalon",
             ["zone"] = "Ashenvale",
+        },
+        [1135] = {
+            ["narrative"] = "Fiora Longears knows that wyvern venom can be worth more than the beasts themselves. The Highperch wyverns of Thousand Needles carry a particularly potent poison, and she pays well for it. Fiora offers you the hunting work: travel to Highperch, track down the wyverns and bring her ten Highperch Venom Sacs in Theramore. Mind their stingers, though, because that venom works just as well outside the vial.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Highperch Venom",
+            ["zone"] = "Dustwallow Marsh",
         },
         [1136] = {
             ["chain"] = {
@@ -3939,6 +4149,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Jarl Needs a Blade",
             ["zone"] = "Dustwallow Marsh",
         },
+        [1204] = {
+            ["chain"] = {
+                ["next"] = 1258,
+                ["prev"] = 1260,
+            },
+            ["narrative"] = "Morgan Stern is working on a new dish, but he does not dare venture into the dangerous swamp himself. For the distinctive flavor of his soup, he needs the forked tongues of the mudrock turtles along the shores of Dustwallow Marsh. Only they give the broth the taste he has in mind. Bring him eight Forked Mudrock Tongues so he can keep refining his recipe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Mudrock Soup and Bugs",
+            ["zone"] = "Dustwallow Marsh",
+        },
         [1205] = {
             ["narrative"] = "Melor Stonehoof speaks of Deadmire, an ancient crocolisk in Dustwallow Marsh. It still has the strength and speed of its youth, but its aging bones torment it without end. Melor believes the great spirit in that body will only find rest when someone ends its suffering, and asks you for its tooth as proof.",
             ["review"] = "checked",
@@ -3977,6 +4198,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Soothing Spices",
             ["zone"] = "Dustwallow Marsh",
         },
+        [1219] = {
+            ["chain"] = {
+                ["next"] = 1220,
+            },
+            ["narrative"] = "In loose dirt in Dustwallow Marsh, you come across the severed hand of an orc. Its fingers still clutch a tube, and inside it is a dirt-stained parchment. The document looks important, but it is written in Orcish and you cannot read a word of it. Take it to a Theramore Lieutenant. The garrison will know what to do with it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Orc Report",
+            ["zone"] = "Dustwallow Marsh",
+        },
         [122] = {
             ["chain"] = {
                 ["prev"] = 119,
@@ -3987,12 +4218,29 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Underbelly Scales",
             ["zone"] = "the Redridge Mountains",
         },
+        [1220] = {
+            ["chain"] = {
+                ["prev"] = 1219,
+            },
+            ["narrative"] = "The Theramore Lieutenant glances at the parchment and frowns. If this is a report from Horde spies, their scouts are prowling closer to Theramore than anyone would like. He cannot read the Orcish script, though. Captain Garran Vimes understands the language better than most in the garrison. Bring the report to him so he can work out what the orcs know.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Captain Vimes",
+            ["zone"] = "Dustwallow Marsh",
+        },
         [1221] = {
             ["narrative"] = "Blueleaf tubers grow deep underground in Razorfen Kraul and are hard to find, but Mebok Mizzyrix pays well for the rare delicacy. He provides a crate with holes, a command stick and an owner's manual for Snufflenose gophers. Let a gopher sniff out the tubers in the Kraul, then bring Mebok six of them along with the crate and the stick.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Blueleaf Tubers",
             ["zone"] = "Razorfen Kraul",
+        },
+        [1222] = {
+            ["narrative"] = "\"Stinky\" Ignatz went out to gather special leaves for a recipe of Morgan Stern's and is now stuck in the middle of the marsh, surrounded by hungry creatures. On his own he dares neither finish gathering nor head back. Protect him while he picks the last of the leaves, and help him find a safe way out of the swamp. Afterward, Morgan expects you in Theramore.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stinky's Escape",
+            ["zone"] = "Dustwallow Marsh",
         },
         [123] = {
             ["chain"] = {
@@ -4060,6 +4308,47 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Black Shield",
             ["zone"] = "Dustwallow Marsh",
         },
+        [1252] = {
+            ["chain"] = {
+                ["next"] = 1259,
+            },
+            ["narrative"] = "In the ashes of the Shady Rest Inn lies a badge of the Theramore guard. As you wipe away the soot, a name appears: Lieutenant Paval Reethe. What was a member of the garrison doing here? The find ties Theramore to the ruins, and Captain Garran Vimes should hear about it as soon as possible. Bring him the badge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Lieutenant Paval Reethe",
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1253] = {
+            ["chain"] = {
+                ["next"] = 1319,
+            },
+            ["narrative"] = "After the fire, all that is left of the Shady Rest Inn are charred beams and a brick chimney. Lodged in its bricks is a blackened iron shield. With some effort, you work it loose. No one knows yet exactly what happened here, but Captain Garran Vimes in Theramore is gathering everything recovered from the ruins. Bring him the shield; perhaps it will help solve the puzzle.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Black Shield",
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1258] = {
+            ["chain"] = {
+                ["prev"] = 1204,
+            },
+            ["narrative"] = "Morgan Stern's soup finally tastes the way it should, but people eat with their eyes too. For the presentation, he needs crawler legs with pristine shells, and the local crabs simply will not do. So Morgan sends you all the way to the Swamp of Sorrows, where the right crawlers live. Bring twelve Pristine Crawler Legs back to him in Theramore.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "... and Bugs",
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1259] = {
+            ["chain"] = {
+                ["next"] = 1285,
+                ["prev"] = 1252,
+            },
+            ["narrative"] = "Captain Garran Vimes studies the badge for a long time, but the name Paval Reethe means nothing to him. The garrison is large, and the captain does not know every lieutenant personally. Adjutant Tesoran, on the other hand, keeps records of every guard and every piece of equipment. Go to him and have him check his books to find out who this Reethe is.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Lieutenant Paval Reethe",
+            ["zone"] = "Dustwallow Marsh",
+        },
         [126] = {
             ["chain"] = {
                 ["prev"] = 124,
@@ -4069,6 +4358,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Howling in the Hills",
             ["zone"] = "the Redridge Mountains",
+        },
+        [1260] = {
+            ["chain"] = {
+                ["next"] = 1204,
+            },
+            ["narrative"] = "Angus Stern is planning a swamp-themed menu for the Blue Recluse. To that end, he sent Morgan Stern to Theramore to collect recipes. Now Angus is waiting for news, but he cannot make the long journey to Kalimdor himself. Speak with Morgan in Theramore and find out what he has discovered so far.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Morgan Stern",
+            ["zone"] = "Dustwallow Marsh",
         },
         [1261] = {
             ["chain"] = {
@@ -4119,6 +4418,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Stinky's Escape",
             ["zone"] = "Dustwallow Marsh",
         },
+        [1271] = {
+            ["narrative"] = "Angus Stern has heard how you helped Morgan Stern with his research and rescued his associate from the marsh. The Stern family does not let such help go unrewarded. At the Blue Recluse in Stormwind City, a feast is being laid out in your honor, and the kitchen is doing its very best. Sit down, enjoy the meal and accept the Sterns' thanks.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Feast at the Blue Recluse",
+            ["zone"] = "Dustwallow Marsh",
+        },
         [1273] = {
             ["chain"] = {
                 ["prev"] = 1269,
@@ -4145,6 +4451,52 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Blackrock Bounty",
             ["zone"] = "the Redridge Mountains",
+        },
+        [1282] = {
+            ["narrative"] = "Guard Byron tells you about Jim, the one they call Smiling Jim. He was not always the man you see today: he once ran an inn out in the marsh. What happened after that, Byron would rather not say. He dodges your questions and sends you to someone who knows more. Captain Garran Vimes knows the story. Find him on the top floor of Foothold Citadel in Theramore.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "They Call Him Smiling Jim",
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1284] = {
+            ["narrative"] = "Hoofprints lead away from the still-smoking ruins of the Shady Rest Inn. Some are deep and clear, others barely visible in the soft mud. There are many of them, and they all head the same way. Whoever was here was in a hurry. Captain Garran Vimes in Theramore needs to hear about this before the rain washes the trail away. Report what you found beside the burned inn.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Suspicious Hoofprints",
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1285] = {
+            ["chain"] = {
+                ["next"] = 1286,
+                ["prev"] = 1259,
+            },
+            ["narrative"] = "In the books of Adjutant Tesoran, the name finally turns up: Paval Reethe, a veteran Kul Tiras marine who came to Theramore with Jaina's recruits. For some time now he has been listed as missing. The records say nothing more, but it is a start. Take these findings to Captain Garran Vimes so the search for the lieutenant can continue.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Daelin's Men",
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1286] = {
+            ["chain"] = {
+                ["next"] = 1287,
+                ["prev"] = 1285,
+            },
+            ["narrative"] = "A band of deserters has holed up in an abandoned tower at Lost Point in Dustwallow Marsh. Their leader, Balos Jacken, may know what became of Reethe. Captain Garran Vimes warns you, though: men who have turned their backs on their duty do not like talking to envoys from Theramore. You may have to fight for your answers. Find Jacken and learn what he knows about the lieutenant.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Deserters",
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [1287] = {
+            ["chain"] = {
+                ["prev"] = 1286,
+            },
+            ["narrative"] = "Balos Jacken finally gives in. Reethe spent some time with the deserters, but his raids on the ogres put the whole camp in danger, so they drove him out. Jacken will say no more. He only asks you to forget where his hideout is. Return to Theramore and tell Captain Garran Vimes what you have learned.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Deserters",
+            ["zone"] = "Dustwallow Marsh",
         },
         [129] = {
             ["chain"] = {
@@ -4198,6 +4550,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Delivering Daffodils",
             ["zone"] = "the Redridge Mountains",
         },
+        [1319] = {
+            ["chain"] = {
+                ["next"] = 1320,
+                ["prev"] = 1253,
+            },
+            ["narrative"] = "Captain Garran Vimes turns the blackened shield over in his hands, but he can make out nothing beyond soot and warped iron. He does know someone metal tells more to: Caz Twosprocket works at Theramore's forge and has examined many a piece before. Show the shield to the smith. Perhaps he will find some clue as to who it once belonged to.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Black Shield",
+            ["zone"] = "Dustwallow Marsh",
+        },
         [132] = {
             ["chain"] = {
                 ["next"] = 135,
@@ -4208,6 +4571,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Defias Brotherhood",
             ["zone"] = "Westfall",
+        },
+        [1320] = {
+            ["chain"] = {
+                ["prev"] = 1319,
+            },
+            ["narrative"] = "Caz Twosprocket has examined the shield thoroughly. The strap has burned away, but its shape shows how it was carried: its owner must have been large and strong, perhaps a tauren. That is far from certain, and the iron reveals nothing more. Take this assessment to Captain Garran Vimes, even though it is only a first lead and proves nothing yet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Black Shield",
+            ["zone"] = "Dustwallow Marsh",
         },
         [1321] = {
             ["chain"] = {
@@ -5470,6 +5843,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Dark Threat Looms",
             ["zone"] = "Loch Modan",
+        },
+        [162] = {
+            ["chain"] = {
+                ["prev"] = 113,
+            },
+            ["narrative"] = "Senior Surveyor Fizzledowser has given you a copy of the insect report. Now it needs to be read by someone who knows more about Azeroth's history and strange creatures than anyone in Gadgetzan. Gracina Spiritmight in Darnassus is the right person for that. Bring her the report. Perhaps she can explain what Tanaris is facing and how the insects might be stopped.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rise of the Silithid",
+            ["zone"] = "Tanaris",
         },
         [163] = {
             ["narrative"] = "Darkshire whispers uneasy tales about Raven Hill. Witnesses claim to have seen shadows moving among the abandoned houses at night, and a light flickering behind a window where nobody should be living anymore. Elaine Carevin wants to know what is haunting the place. Head west to the deserted village and look around its buildings. Ghost or something else, someone has to get to the bottom of it.",
@@ -8342,6 +8725,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Powder to Ironband",
             ["zone"] = "Loch Modan",
+        },
+        [3022] = {
+            ["narrative"] = "Curgle Cranklehop has carefully packed a crate of hippogryph eggs, and now they need to go to someone who knows how to care for them. With Erelas Ambersky in Rut'theran Village they will be in the best of hands: there the eggs are tended until they hatch, and the young hippogryphs are trained later on. Carry the crate there and handle it with the greatest care along the way.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Handle With Care",
+            ["zone"] = "Tanaris",
         },
         [303] = {
             ["narrative"] = "With many soldiers fighting elsewhere, the Dark Iron dwarves have overrun Dun Modr and wrecked its defenses. Motley Garmason needs a counterattack to buy time until the reserves arrive. Fight your way through the occupied town and thin the ranks of the Dark Irons, especially their tunnelers, saboteurs and demolitionists. Every fallen foe gives the defenders a moment to breathe.",
@@ -11689,6 +12079,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Pawn Captures Queen",
+            ["zone"] = "Tanaris",
+        },
+        [4508] = {
+            ["chain"] = {
+                ["next"] = 4510,
+                ["prev"] = 4507,
+            },
+            ["narrative"] = "Alchemist Pestlezugg has studied the hive queen's brain thoroughly, and what he has found is bigger than anything Gadgetzan could handle on its own. He has summed up his findings in a report on Un'Goro, and Gracina Spiritmight in Darnassus is to receive it. Through her contacts, the alchemist hopes to reach the leaders of the Alliance and win their help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Calm Before the Storm",
             ["zone"] = "Tanaris",
         },
         [4509] = {
@@ -15470,6 +15871,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Whiskey Slim's Lost Grog",
             ["zone"] = "Stranglethorn Vale",
+        },
+        [5801] = {
+            ["chain"] = {
+                ["next"] = 5803,
+                ["prev"] = 5538,
+            },
+            ["narrative"] = "Krinkle Goodsteel has made you a mold for a skeleton key. For bone and thorium to fuse into the key's stem, it takes heat only a volcano can provide. Carry the mold and two thorium bars to the top of Fire Plume Ridge in Un'Goro Crater, use it by the lava lake and forge the unfinished key. Afterward, bring it to Alchemist Arbington at Chillwind Point in the Western Plaguelands.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Fire Plume Forged",
+            ["zone"] = "Tanaris",
         },
         [5802] = {
             ["chain"] = {
@@ -21210,6 +21622,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Raptor Horns",
             ["zone"] = "the Barrens",
         },
+        [86574] = {
+            ["narrative"] = "A night elf courier did not survive the attacks of the Pridewing wyverns, and with him a shipment meant for Innkeeper Faralia was lost. The beasts seem to have carried the bundles off to their nests. Take the supplies back from the wyverns, six bundles in all, and bring them to Faralia so the interrupted delivery reaches its destination after all.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stonetalon Supply Run",
+            ["zone"] = "the Stonetalon Mountains",
+        },
         [86576] = {
             ["narrative"] = "The Bloodfury harpies of the Charred Vale hoard anything that glitters, golden sunstones among them. Maggran Earthbinder knows that Mor'rogal, who keeps watch from the hills above, has found use for such stones before. While you fight the harpies, gather whatever sunstones you find and bring fifteen of them to Mor'rogal.",
             ["review"] = "checked",
@@ -21922,6 +22341,69 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Stolen Booty",
             ["zone"] = "the Barrens",
         },
+        [88807] = {
+            ["narrative"] = "The Spitelash naga are pushing inland from the coast, and worry is growing at Talrendis Point. Commander Truesong wants to show them that the Sentinels will not give ground. Head to the shores of Azshara and thin their ranks: eight Spitelash warriors and eight Spitelash screamers must fall before the naga can gather for an attack.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Slay the Spitelash",
+            ["zone"] = "Azshara",
+        },
+        [88809] = {
+            ["chain"] = {
+                ["prev"] = 88807,
+            },
+            ["narrative"] = "The Ruins of Eldarath hold relics from the days of the ancient Highborne, and the Spitelash are looting them at will. Commander Truesong will not let that legacy vanish into naga hands. Take twelve Eldarath Relics from the Spitelash serpent guards, sirens and myrmidons, and bring the commander Lord Sarthiss' Head as well.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Preserving Eldarath",
+            ["zone"] = "Azshara",
+        },
+        [88812] = {
+            ["chain"] = {
+                ["prev"] = 88807,
+            },
+            ["narrative"] = "The Spitelash have dug in at Ravencrest Monument, an ancient kaldorei memorial, and three naga power stones bolster their strength there. Commander Truesong wants the monument back. Cut down five Spitelash battlemasters and five Spitelash enchantresses, and nullify the three power stones so the naga can no longer use this place for themselves.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Reclaiming Ravencrest",
+            ["zone"] = "Azshara",
+        },
+        [88813] = {
+            ["narrative"] = "The Spitelash have taken losses, but as long as their leader lives, they keep regrouping. Commander Truesong knows who commands them: Warlord Krellian. If he falls, it will be a heavy blow to the naga on the coast of Azshara. Track down the warlord, face him in battle and bring the commander Krellian's Head as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Head of the Serpent",
+            ["zone"] = "Azshara",
+        },
+        [88821] = {
+            ["chain"] = {
+                ["next"] = 88917,
+                ["prev"] = 88807,
+            },
+            ["narrative"] = "Commander Truesong has heard of a kaldorei woman last seen on the Shattered Strand. Alone, on a coast swarming with naga: the commander does not like it one bit. Who is this woman, and what is she looking for there? Head to the strand, find her and make contact before the Spitelash find her first.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Making Contact",
+            ["zone"] = "Azshara",
+        },
+        [88857] = {
+            ["narrative"] = "In the Haldarr Encampment you come upon Sentinel Keldara Sunblade, a prisoner of the satyrs. The Sentinel is weakened but determined to fight her way to freedom. Help her escape the encampment and keep the Haldarr off her until she is safe. Afterward, Commander Truesong expects you at Talrendis Point to hear what happened.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Saving a Sentinel",
+            ["zone"] = "Azshara",
+        },
+        [88884] = {
+            ["chain"] = {
+                ["next"] = 89037,
+                ["prev"] = 88917,
+            },
+            ["narrative"] = "The staff has put Saria Fairmoon on a new trail. Three Highborne tablets are said to lie among the ruins of Southridge Beach: the Tablets of Creation, Manipulation and Power. Together they might reveal what the ancient mages were doing on this coast. Search the ruins, find all three tablets and bring them to Saria.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Highborne Tablets",
+            ["zone"] = "Azshara",
+        },
         [889] = {
             ["chain"] = {
                 ["prev"] = 5052,
@@ -21931,6 +22413,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Spirit of the Wind",
             ["zone"] = "the Barrens",
+        },
+        [88917] = {
+            ["chain"] = {
+                ["next"] = 88884,
+                ["prev"] = 88821,
+            },
+            ["narrative"] = "Saria Fairmoon is not in Azshara by chance: she is following the trail of the Highborne who once lived along these shores. But the naga got there first and are rummaging through the Ruins of Eldarath. Somewhere among them lies the Staff of Archmage Selwyn, a piece Saria is determined to recover. Retrieve the staff before the Spitelash haul it away, and bring it to her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Slithering Looters",
+            ["zone"] = "Azshara",
         },
         [89] = {
             ["chain"] = {
@@ -21952,6 +22445,66 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Missing Shipment",
             ["zone"] = "the Barrens",
+        },
+        [89001] = {
+            ["narrative"] = "Berdun Cliffbrew runs the inn at Talrendis Point, but it is far from cozy here. Berdun wants to make the place more homey for his guests, and for that he needs sturdy, warm hides. The mosshoofs grazing in Azshara have just the right coat. Hunt some of them down and bring Berdun five Mosshoof Hides so the inn can finally feel snug.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Home on the Range",
+            ["zone"] = "Azshara",
+        },
+        [89013] = {
+            ["chain"] = {
+                ["prev"] = 89001,
+            },
+            ["narrative"] = "No sooner are the hides delivered than Berdun Cliffbrew has his next plan: wild honey. The wasp nests of Azshara are full of it, but anyone who reaches in gets stung. Berdun has a better idea and hands you his pellet gun. With it, you can get at the honey from a safe distance. Gather enough Wild Honey for him and keep the wasps off your back.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Gettin' Buzzed",
+            ["zone"] = "Azshara",
+        },
+        [89015] = {
+            ["chain"] = {
+                ["prev"] = 89228,
+            },
+            ["narrative"] = "The winter squid were only the beginning. Berdun Cliffbrew has heard of a mammoth shark circling off the coast of Azshara, and he is dying to know what such a monster tastes like. Get him a Mammoth Shark Steak and bring it to Talrendis Point. Just don't underestimate the beast: it did not earn its name for nothing.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Deadliest Catch",
+            ["zone"] = "Azshara",
+        },
+        [89037] = {
+            ["chain"] = {
+                ["next"] = 89038,
+                ["prev"] = 88884,
+            },
+            ["narrative"] = "For her research, Saria Fairmoon needs a memory crystal, but a murloc called Razorgill has snatched it. Now he squats with it near the Tower of Eldara. What is a pretty, shiny stone to him could be the key to everything Saria has found so far. Take the Memory Crystal from him and bring it to her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Murloc Thieves",
+            ["zone"] = "Azshara",
+        },
+        [89038] = {
+            ["chain"] = {
+                ["next"] = 89053,
+                ["prev"] = 89037,
+            },
+            ["narrative"] = "The memory crystal has told Saria Fairmoon what she must look for next: the Mark of the Queen. It is said to lie hidden somewhere in the ruins of Ravencrest Monument, in the middle of ground the naga claim as their own. Saria cannot show her face there herself. Search the rubble, find the mark and bring it to her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Monumental Task",
+            ["zone"] = "Azshara",
+        },
+        [89053] = {
+            ["chain"] = {
+                ["next"] = 89470,
+                ["prev"] = 89038,
+            },
+            ["narrative"] = "With the Mark of the Queen, the collection of Saria Fairmoon is complete, and she is brimming with energy. As thanks for your help in the ruins, she wants to show you something, and she seems both excited and secretive about it. Beyond promising that it will be worth your while, she reveals nothing. Stay with her and see what she has prepared.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Your Final Reward",
+            ["zone"] = "Azshara",
         },
         [891] = {
             ["narrative"] = "The guns of Northwatch Hold have sunk one of Captain Thalo'thas Brightsun's privateer ships. He wants those responsible dealt with and the garrison made to pay.",
@@ -21981,6 +22534,28 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Ectoplasmic Distiller",
             ["zone"] = "Tanaris",
+        },
+        [8922] = {
+            ["chain"] = {
+                ["next"] = 8921,
+                ["prev"] = 8905,
+            },
+            ["narrative"] = "The last hope Deliana still sees is to speak with Anthion's ghost. That cannot be done without the help of technology, and in Gadgetzan an engineer named Mux Manascrambler claims he can build the machine it takes. As payment, he is to receive the sealed blood container you are carrying for Deliana. Take it to Mux and hear what he has in mind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Supernatural Device",
+            ["zone"] = "Tanaris",
+        },
+        [89228] = {
+            ["chain"] = {
+                ["next"] = 89015,
+                ["prev"] = 89001,
+            },
+            ["narrative"] = "Winter squid teem off the coast of Azshara, and Berdun Cliffbrew has had enough of the same old camp fare. Grab a fishing pole, find a quiet spot by the water and catch ten Winter Squid for him. Berdun promises it will be worth the effort once the pan is hot. Bring your catch to him at Talrendis Point.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Winter Frontier Fishery",
+            ["zone"] = "Azshara",
         },
         [8923] = {
             ["chain"] = {
@@ -22096,6 +22671,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Anthion's Strange Request",
             ["zone"] = "the Eastern Plaguelands",
+        },
+        [89470] = {
+            ["chain"] = {
+                ["prev"] = 89053,
+            },
+            ["narrative"] = "All that remains of Saria Fairmoon is her knapsack. You can hardly make sense of what just happened, but Commander Truesong must hear of it. Take the knapsack and carry it back to Talrendis Point. Perhaps its contents will tell the commander more about Saria's work and what she found in the ruins.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "Ill Tidings",
+            ["zone"] = "Azshara",
         },
         [8948] = {
             ["chain"] = {
@@ -22565,6 +23150,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Scalebeard",
+            ["zone"] = "Azshara",
+        },
+        [90813] = {
+            ["narrative"] = "On your travels through Azshara, a humongous crystal has fallen into your hands, glittering suspiciously like wealth in the light. But what is it really worth? You need someone to give you an honest appraisal before you sell it for a pittance. Perhaps Berdun Cliffbrew at Talrendis Point can help. Show him what you found.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Pay Dirt!",
             ["zone"] = "Azshara",
         },
         [90854] = {
@@ -23467,6 +24059,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Get to the Roots of It",
             ["zone"] = "Blackmaw Hold",
+        },
+        [92345] = {
+            ["chain"] = {
+                ["next"] = 92344,
+            },
+            ["narrative"] = "Commander Truesong has received troubling reports: somewhere, tunnels are said to reach deep into the earth, perhaps even beneath Nordrassil, the World Tree. No one knows who or what is digging down there. This is not a matter for the Sentinels alone. Travel to Darnassus and tell Mathrengyl Bearwalker in the Cenarion Enclave what the commander has heard.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Beneath Nordrassil",
+            ["zone"] = "Azshara",
         },
         [92346] = {
             ["chain"] = {
@@ -27212,6 +27814,38 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Sharpest of Blades",
             ["zone"] = "Riverglades",
         },
+        [95194] = {
+            ["chain"] = {
+                ["next"] = 95196,
+            },
+            ["narrative"] = "Master Mathias Shaw, the head of SI:7, has a task for you that he will not discuss openly. One of his agents, Sully McCleary, is stationed on Theramore Isle, keeping his eyes and ears open. Travel quietly to Theramore and seek him out. What exactly is on Shaw's mind, you will learn from his man on the ground. Until then, keep a low profile.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Our Man in Theramore",
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [95196] = {
+            ["chain"] = {
+                ["next"] = 95198,
+                ["prev"] = 95194,
+            },
+            ["narrative"] = "Sully McCleary will not talk openly in Theramore; there are too many ears in town. He would rather meet you out in Dustwallow Marsh, where no one is listening. Leave the city without drawing attention, meet Sully at the agreed spot and let him explain what your mission is really about. And make sure no one follows you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Watch Yer Back",
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [95198] = {
+            ["chain"] = {
+                ["next"] = 95262,
+                ["prev"] = 95196,
+            },
+            ["narrative"] = "What Sully McCleary has to tell you is delicate: Stormwind wants to know what Lady Jaina Proudmoore discusses with her inner circle. Asking openly is out of the question. Using the SI:7 disguise kit, you slip unnoticed among the people in the Theramore Mage Tower and listen in on the gathering. Keep your ears open, remember every word and do not get caught.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Return of the King?",
+            ["zone"] = "Dustwallow Marsh",
+        },
         [95204] = {
             ["narrative"] = "Among the rubble of the Ruins of Lordaeron you find a weathered crest that still bears the emblem of Lordaeron. Few relics of the old kingdom survived its fall, and fewer still are whole. Someone in Undercity, deep beneath the ruined capital, would surely treasure this reminder of what once stood above. Take the crest to the city and bring it to Oran Snakewrithe.",
             ["review"] = "checked",
@@ -30330,6 +30964,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Gritty Business",
             ["zone"] = "Tanaris",
         },
+        [97536] = {
+            ["narrative"] = "Jhordy Lapforge has a problem nobody in Gadgetzan likes to talk about: a crate of radioactive refuse from his workshop. It cannot stay in town, and it cannot go on the junk heap either, since who knows what else out there might react with it. Haul the crate out into the desert of Tanaris, a safe distance from Gadgetzan and any other trash, dump it and then return to Jhordy.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Gnomish Garbage",
+            ["zone"] = "Tanaris",
+        },
         [97538] = {
             ["narrative"] = "Old Tah Winterhoof has run out of red pigment for his paints, and he needs help with the journey to the Stonetalon Mountains. Mirkweed grows at Mirkfallon Lake, and its pods turn a deep red once dried; he knows of no richer red. Gather thirty Mirkweed Pods there and bring them back to him in Thunder Bluff.",
             ["review"] = "checked",
@@ -30624,6 +31265,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Valuable Vantages",
             ["zone"] = "Hillsbrad Foothills",
         },
+        [98096] = {
+            ["chain"] = {
+                ["prev"] = 98067,
+            },
+            ["narrative"] = "Sentinel Dalia Sunblade has not heard from her sister Keldara in a long time. Both serve as Sentinels, but Keldara is stationed in Azshara, and for some time now no word from her has arrived. Dalia cannot leave her own post. Travel to Talrendis Point on her behalf and ask Commander Truesong what has become of Keldara.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Sisters In Duty",
+            ["zone"] = "Azshara",
+        },
         [981] = {
             ["chain"] = {
                 ["prev"] = 1143,
@@ -30787,6 +31438,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Active Ingredient",
+            ["zone"] = "Dustwallow Marsh",
+        },
+        [98233] = {
+            ["narrative"] = "Guard Jameson is plainly embarrassed. He lost his training sword out in Dustwallow Marsh, and now it is most likely stuck inside one of the oozes that creep through the swamp. Without it he cannot practice. Track down the slime, recover Jameson's Training Sword and bring it back to Jameson before anyone starts asking awkward questions.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Sword in the Slime",
             ["zone"] = "Dustwallow Marsh",
         },
         [98240] = {
