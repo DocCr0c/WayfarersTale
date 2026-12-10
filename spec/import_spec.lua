@@ -32,9 +32,15 @@ local function fakeQuestieDB()
         '[20] = {"Orc start",nil,nil,1,1,0,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,363,nil,nil,nil,nil,22},',
         '[21] = {"Troll start",nil,nil,1,1,0,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,363,nil,nil,nil,nil,22},',
         '[22] = {"Shared follow-up",nil,nil,1,1,0,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,363},',
+        '[30] = {"Horde giver",{{40}},nil,1,1,0,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,363},',
+        '[31] = {"Mixed givers",{{40,41}},nil,1,1,0,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,363},',
+        '[32] = {"Shaman only",nil,nil,1,1,2,64,nil,nil,nil,nil,nil,nil,nil,nil,{33,0},363,{164,1},nil,nil,nil,nil,'
+            .. 'nil,1,nil,nil,35},',
     }, "\n")))
     write(q .. "foreverNpcDB.lua", db("npcData",
-        "[10176] = {'Kaltunk'},\n[3143] = {'Gornek'},\n[3098] = {'Mottled Boar'},\n[1] = {'Other'},"))
+        "[10176] = {'Kaltunk'},\n[3143] = {'Gornek'},\n[3098] = {'Mottled Boar'},\n[1] = {'Other'},\n"
+            .. "[40] = {'Grunt',nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,'H'},\n"
+            .. "[41] = {'Guard',nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,'A'},"))
     write(q .. "foreverItemDB.lua", db("itemData", ""))
     write(q .. "foreverObjectDB.lua", db("objectData", ""))
     local l = root .. "/l10n/Forever/"
@@ -111,9 +117,22 @@ describe("QuestieDB import", function()
 
     it("takes givers, enders, chain and objectives", function()
         assert.same({ area = "valley-of-trials", givers = { 10176 }, enders = { 3143 }, next = 788,
-            npcs = {}, items = {}, objects = {} }, data.quests[4641])
+            npcs = {}, items = {}, objects = {}, races = 130 }, data.quests[4641])
         assert.equals(4641, data.quests[788].prev) -- completed from 4641's next
         assert.same({ 3098 }, data.quests[788].npcs)
+    end)
+
+    it("takes who may do a quest, guessing the faction from the givers like Questie", function()
+        assert.equals(2 + 16 + 32 + 128, data.quests[30].races) -- Horde giver
+        assert.is_nil(data.quests[31].races)                    -- givers of both factions: everyone
+        assert.is_nil(data.quests[788].races)                   -- giver without a faction: everyone
+        local shaman = data.quests[32]
+        assert.equals(2, shaman.races)
+        assert.equals(64, shaman.classes)
+        assert.same({ 33 }, shaman.exclusive)
+        assert.is_true(shaman.breadcrumb)
+        assert.is_true(shaman.repeatable)
+        assert.is_true(shaman.skill)
     end)
 
     it("leaves the previous quest empty when several quests lead to the same one", function()

@@ -18823,6 +18823,7 @@ return {
         },
         [100] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5895 },
             ["givers"] = {},
             ["items"] = {},
@@ -18830,15 +18831,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 63,
+            ["races"] = 8589934770,
         },
         [1000] = {
             ["area"] = "thunder-bluff",
             ["enders"] = { 5769 },
+            ["exclusive"] = { 1004, 1018 },
             ["givers"] = { 10881 },
             ["items"] = {},
             ["next"] = 1123,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1001] = {
             ["area"] = "darkshore",
@@ -18849,6 +18853,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 983,
+            ["races"] = 4294967373,
         },
         [1002] = {
             ["area"] = "darkshore",
@@ -18859,6 +18864,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1001,
+            ["races"] = 4294967373,
         },
         [1003] = {
             ["area"] = "darkshore",
@@ -18868,15 +18874,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1002,
+            ["races"] = 4294967373,
         },
         [1004] = {
             ["area"] = "undercity",
             ["enders"] = { 5769 },
+            ["exclusive"] = { 1000, 1018 },
             ["givers"] = { 10879 },
             ["items"] = {},
             ["next"] = 1123,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1007] = {
             ["area"] = "ashenvale",
@@ -18885,6 +18894,7 @@ return {
             ["items"] = { 5424 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1008] = {
             ["area"] = "ashenvale",
@@ -18893,6 +18903,7 @@ return {
             ["items"] = { 5490 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1009] = {
             ["area"] = "ashenvale",
@@ -18902,6 +18913,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1007,
+            ["races"] = 4294967373,
         },
         [101] = {
             ["area"] = "duskwood",
@@ -18910,6 +18922,7 @@ return {
             ["items"] = { 1129, 1130, 2378 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1010] = {
             ["area"] = "ashenvale",
@@ -18918,6 +18931,7 @@ return {
             ["items"] = { 5437 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1011] = {
             ["area"] = "ashenvale",
@@ -18927,6 +18941,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4581,
+            ["races"] = 4294967373,
         },
         [1012] = {
             ["area"] = "ashenvale",
@@ -18936,6 +18951,7 @@ return {
             ["npcs"] = { 3940, 3941, 3942 },
             ["objects"] = {},
             ["prev"] = 1011,
+            ["races"] = 4294967373,
         },
         [1013] = {
             ["area"] = "shadowfang-keep",
@@ -18944,6 +18960,7 @@ return {
             ["items"] = { 6283 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1014] = {
             ["area"] = "shadowfang-keep",
@@ -18952,15 +18969,18 @@ return {
             ["items"] = { 5442 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1015] = {
             ["area"] = "stormwind-city",
             ["enders"] = { 3516 },
+            ["exclusive"] = { 1019, 1047 },
             ["givers"] = { 2198 },
             ["items"] = {},
             ["next"] = 6761,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1016] = {
             ["area"] = "ashenvale",
@@ -18970,6 +18990,7 @@ return {
             ["next"] = 1017,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1017] = {
             ["area"] = "ashenvale",
@@ -18979,24 +19000,29 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1016,
+            ["races"] = 4294967373,
         },
         [1018] = {
             ["area"] = "orgrimmar",
             ["enders"] = { 5769 },
+            ["exclusive"] = { 1000, 1004 },
             ["givers"] = { 10880 },
             ["items"] = {},
             ["next"] = 1123,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1019] = {
             ["area"] = "ironforge",
             ["enders"] = { 3516 },
+            ["exclusive"] = { 1015, 1047 },
             ["givers"] = { 10877 },
             ["items"] = {},
             ["next"] = 6761,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [102] = {
             ["area"] = "westfall",
@@ -19005,6 +19031,7 @@ return {
             ["items"] = { 725 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1020] = {
             ["area"] = "ashenvale",
@@ -19014,6 +19041,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1010,
+            ["races"] = 4294967373,
         },
         [1021] = {
             ["area"] = "ashenvale",
@@ -19023,6 +19051,7 @@ return {
             ["next"] = 1031,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1022] = {
             ["area"] = "ashenvale",
@@ -19032,6 +19061,7 @@ return {
             ["next"] = 1037,
             ["npcs"] = {},
             ["objects"] = { 19027 },
+            ["races"] = 4294967373,
         },
         [1023] = {
             ["area"] = "ashenvale",
@@ -19041,6 +19071,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 991,
+            ["races"] = 4294967373,
         },
         [1024] = {
             ["area"] = "ashenvale",
@@ -19051,6 +19082,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1023,
+            ["races"] = 4294967373,
         },
         [1025] = {
             ["area"] = "ashenvale",
@@ -19060,6 +19092,7 @@ return {
             ["npcs"] = { 3743, 3746, 3749, 3750 },
             ["objects"] = {},
             ["prev"] = 1023,
+            ["races"] = 4294967373,
         },
         [1026] = {
             ["area"] = "ashenvale",
@@ -19070,6 +19103,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1024,
+            ["races"] = 4294967373,
         },
         [1027] = {
             ["area"] = "ashenvale",
@@ -19080,6 +19114,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1026,
+            ["races"] = 4294967373,
         },
         [1028] = {
             ["area"] = "ashenvale",
@@ -19090,6 +19125,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1027,
+            ["races"] = 4294967373,
         },
         [1029] = {
             ["area"] = "ashenvale",
@@ -19100,6 +19136,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1055,
+            ["races"] = 4294967373,
         },
         [103] = {
             ["area"] = "westfall",
@@ -19118,6 +19155,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1029,
+            ["races"] = 4294967373,
         },
         [1031] = {
             ["area"] = "ashenvale",
@@ -19127,6 +19165,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1021,
+            ["races"] = 4294967373,
         },
         [1032] = {
             ["area"] = "ashenvale",
@@ -19136,6 +19175,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1031,
+            ["races"] = 4294967373,
         },
         [1033] = {
             ["area"] = "ashenvale",
@@ -19145,6 +19185,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1020,
+            ["races"] = 4294967373,
         },
         [1034] = {
             ["area"] = "ashenvale",
@@ -19154,6 +19195,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1033,
+            ["races"] = 4294967373,
         },
         [1035] = {
             ["area"] = "ashenvale",
@@ -19163,6 +19205,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1034,
+            ["races"] = 4294967373,
         },
         [1036] = {
             ["area"] = "stranglethorn-vale",
@@ -19182,6 +19225,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1022,
+            ["races"] = 4294967373,
         },
         [1038] = {
             ["area"] = "ashenvale",
@@ -19192,6 +19236,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1037,
+            ["races"] = 4294967373,
         },
         [1039] = {
             ["area"] = "ashenvale",
@@ -19202,6 +19247,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1038,
+            ["races"] = 4294967373,
         },
         [104] = {
             ["area"] = "westfall",
@@ -19220,6 +19266,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1039,
+            ["races"] = 4294967373,
         },
         [1041] = {
             ["area"] = "ashenvale",
@@ -19230,6 +19277,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1040,
+            ["races"] = 4294967373,
         },
         [1042] = {
             ["area"] = "ashenvale",
@@ -19240,6 +19288,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1041,
+            ["races"] = 4294967373,
         },
         [1043] = {
             ["area"] = "ashenvale",
@@ -19250,6 +19299,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 19030 },
             ["prev"] = 1042,
+            ["races"] = 4294967373,
         },
         [1044] = {
             ["area"] = "ashenvale",
@@ -19259,6 +19309,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1043,
+            ["races"] = 4294967373,
         },
         [1045] = {
             ["area"] = "ashenvale",
@@ -19269,6 +19320,7 @@ return {
             ["npcs"] = { 3696, 3932 },
             ["objects"] = {},
             ["prev"] = 1030,
+            ["races"] = 4294967373,
         },
         [1046] = {
             ["area"] = "ashenvale",
@@ -19278,15 +19330,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1045,
+            ["races"] = 4294967373,
         },
         [1047] = {
             ["area"] = "darnassus",
             ["enders"] = { 3516 },
+            ["exclusive"] = { 1015, 1019 },
             ["givers"] = { 10878 },
             ["items"] = {},
             ["next"] = 6761,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1048] = {
             ["area"] = "scarlet-monastery",
@@ -19295,6 +19350,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 3974, 3975, 3976, 3977 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1049] = {
             ["area"] = "scarlet-monastery",
@@ -19303,6 +19359,7 @@ return {
             ["items"] = { 5535 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 162,
         },
         [105] = {
             ["area"] = "western-plaguelands",
@@ -19312,6 +19369,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5098,
+            ["races"] = 8589934770,
         },
         [1050] = {
             ["area"] = "scarlet-monastery",
@@ -19320,6 +19378,7 @@ return {
             ["items"] = { 5536 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1051] = {
             ["area"] = "scarlet-monastery",
@@ -19328,6 +19387,7 @@ return {
             ["items"] = { 5538 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1052] = {
             ["area"] = "desolace",
@@ -19337,6 +19397,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 261,
+            ["races"] = 4294967373,
         },
         [1053] = {
             ["area"] = "scarlet-monastery",
@@ -19346,6 +19407,7 @@ return {
             ["npcs"] = { 3974, 3975, 3976, 3977 },
             ["objects"] = {},
             ["prev"] = 1052,
+            ["races"] = 4294967373,
         },
         [1054] = {
             ["area"] = "ashenvale",
@@ -19354,6 +19416,7 @@ return {
             ["items"] = { 5544 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1055] = {
             ["area"] = "ashenvale",
@@ -19364,6 +19427,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1028,
+            ["races"] = 4294967373,
         },
         [1056] = {
             ["area"] = "ashenvale",
@@ -19373,6 +19437,7 @@ return {
             ["next"] = 1057,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1057] = {
             ["area"] = "stonetalon-mountains",
@@ -19383,6 +19448,7 @@ return {
             ["npcs"] = { 4022, 4023, 4024, 4025 },
             ["objects"] = {},
             ["prev"] = 1056,
+            ["races"] = 4294967373,
         },
         [1058] = {
             ["area"] = "stonetalon-mountains",
@@ -19391,6 +19457,7 @@ return {
             ["items"] = { 5582, 5583, 5584, 5585 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1059] = {
             ["area"] = "stonetalon-mountains",
@@ -19400,6 +19467,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1057,
+            ["races"] = 4294967373,
         },
         [106] = {
             ["area"] = "elwynn-forest",
@@ -19409,6 +19477,7 @@ return {
             ["next"] = 111,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1060] = {
             ["area"] = "the-barrens",
@@ -19418,6 +19487,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 876,
+            ["races"] = 8589934770,
         },
         [1061] = {
             ["area"] = "stonetalon-mountains",
@@ -19426,6 +19496,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1062] = {
             ["area"] = "stonetalon-mountains",
@@ -19434,6 +19505,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 3989 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1063] = {
             ["area"] = "stonetalon-mountains",
@@ -19443,6 +19515,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1062,
+            ["races"] = 8589934770,
         },
         [1064] = {
             ["area"] = "thunder-bluff",
@@ -19453,6 +19526,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1063,
+            ["races"] = 8589934770,
         },
         [1065] = {
             ["area"] = "thunder-bluff",
@@ -19463,6 +19537,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1064,
+            ["races"] = 8589934770,
         },
         [1066] = {
             ["area"] = "thunder-bluff",
@@ -19472,6 +19547,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1065,
+            ["races"] = 8589934770,
         },
         [1067] = {
             ["area"] = "thunder-bluff",
@@ -19481,6 +19557,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1066,
+            ["races"] = 8589934770,
         },
         [1068] = {
             ["area"] = "stonetalon-mountains",
@@ -19490,6 +19567,7 @@ return {
             ["npcs"] = { 4073, 4074 },
             ["objects"] = {},
             ["prev"] = 1062,
+            ["races"] = 8589934770,
         },
         [1069] = {
             ["area"] = "the-barrens",
@@ -19508,6 +19586,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 111,
+            ["races"] = 4294967373,
         },
         [1070] = {
             ["area"] = "ashenvale",
@@ -19517,6 +19596,7 @@ return {
             ["next"] = 1085,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1071] = {
             ["area"] = "stonetalon-mountains",
@@ -19526,6 +19606,7 @@ return {
             ["npcs"] = { 3989, 3991 },
             ["objects"] = {},
             ["prev"] = 1085,
+            ["races"] = 4294967373,
         },
         [1072] = {
             ["area"] = "stonetalon-mountains",
@@ -19536,6 +19617,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1071,
+            ["races"] = 4294967373,
         },
         [1073] = {
             ["area"] = "stonetalon-mountains",
@@ -19546,6 +19628,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1072,
+            ["races"] = 4294967373,
         },
         [1074] = {
             ["area"] = "stonetalon-mountains",
@@ -19555,6 +19638,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1073,
+            ["races"] = 4294967373,
         },
         [1075] = {
             ["area"] = "stonetalon-mountains",
@@ -19565,6 +19649,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1071,
+            ["races"] = 4294967373,
         },
         [1076] = {
             ["area"] = "stonetalon-mountains",
@@ -19574,6 +19659,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1075,
+            ["races"] = 4294967373,
         },
         [1077] = {
             ["area"] = "stonetalon-mountains",
@@ -19583,6 +19669,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1076,
+            ["races"] = 4294967373,
         },
         [1078] = {
             ["area"] = "stonetalon-mountains",
@@ -19591,6 +19678,7 @@ return {
             ["items"] = { 5675 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1079] = {
             ["area"] = "stonetalon-mountains",
@@ -19600,6 +19688,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1077,
+            ["races"] = 4294967373,
         },
         [1080] = {
             ["area"] = "stonetalon-mountains",
@@ -19609,6 +19698,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1074,
+            ["races"] = 4294967373,
         },
         [1081] = {
             ["area"] = "stonetalon-mountains",
@@ -19618,6 +19708,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1082,
+            ["races"] = 4294967373,
         },
         [1082] = {
             ["area"] = "stonetalon-mountains",
@@ -19627,6 +19718,7 @@ return {
             ["next"] = 1081,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1083] = {
             ["area"] = "stonetalon-mountains",
@@ -19636,6 +19728,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1091,
+            ["races"] = 4294967373,
         },
         [1084] = {
             ["area"] = "stonetalon-mountains",
@@ -19645,6 +19738,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1091,
+            ["races"] = 4294967373,
         },
         [1085] = {
             ["area"] = "ashenvale",
@@ -19655,6 +19749,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1070,
+            ["races"] = 4294967373,
         },
         [1086] = {
             ["area"] = "thunder-bluff",
@@ -19664,6 +19759,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1067,
+            ["races"] = 8589934770,
         },
         [1087] = {
             ["area"] = "stonetalon-mountains",
@@ -19673,6 +19769,7 @@ return {
             ["next"] = 1088,
             ["npcs"] = { 4051, 4053, 4057 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1088] = {
             ["area"] = "stonetalon-mountains",
@@ -19683,6 +19780,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1087,
+            ["races"] = 8589934770,
         },
         [1089] = {
             ["area"] = "stonetalon-mountains",
@@ -19692,6 +19790,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1088,
+            ["races"] = 8589934770,
         },
         [109] = {
             ["area"] = "elwynn-forest",
@@ -19700,6 +19799,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1090] = {
             ["area"] = "stonetalon-mountains",
@@ -19717,6 +19817,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1092] = {
             ["area"] = "stonetalon-mountains",
@@ -19774,6 +19875,7 @@ return {
             ["next"] = 353,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1098] = {
             ["area"] = "shadowfang-keep",
@@ -19782,6 +19884,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [11] = {
             ["area"] = "elwynn-forest",
@@ -19791,6 +19894,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 239,
+            ["races"] = 4294967373,
         },
         [110] = {
             ["area"] = "tanaris",
@@ -19810,6 +19914,7 @@ return {
             ["next"] = 1101,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1101] = {
             ["area"] = "razorfen-kraul",
@@ -19819,6 +19924,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1100,
+            ["races"] = 4294967373,
         },
         [1102] = {
             ["area"] = "razorfen-kraul",
@@ -19827,15 +19933,18 @@ return {
             ["items"] = { 5793 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1103] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 7007 },
             ["givers"] = { 7007 },
             ["items"] = { 6637 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 100,
+            ["races"] = 8589934770,
         },
         [1104] = {
             ["area"] = "thousand-needles",
@@ -19888,6 +19997,7 @@ return {
             ["next"] = 1113,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [111] = {
             ["area"] = "elwynn-forest",
@@ -19898,6 +20008,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 106,
+            ["races"] = 4294967373,
         },
         [1110] = {
             ["area"] = "thousand-needles",
@@ -19933,6 +20044,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1109,
+            ["races"] = 8589934770,
         },
         [1114] = {
             ["area"] = "thousand-needles",
@@ -19997,10 +20109,12 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 107,
+            ["races"] = 4294967373,
         },
         [1120] = {
             ["area"] = "thousand-needles",
             ["enders"] = { 4495 },
+            ["exclusive"] = { 1121 },
             ["givers"] = { 4452 },
             ["items"] = {},
             ["npcs"] = {},
@@ -20010,6 +20124,7 @@ return {
         [1121] = {
             ["area"] = "thousand-needles",
             ["enders"] = { 4496 },
+            ["exclusive"] = { 1120 },
             ["givers"] = { 4452 },
             ["items"] = {},
             ["npcs"] = {},
@@ -20033,6 +20148,7 @@ return {
             ["next"] = 1124,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1124] = {
             ["area"] = "moonglade",
@@ -20072,6 +20188,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1122,
+            ["repeatable"] = true,
         },
         [113] = {
             ["area"] = "tanaris",
@@ -20090,6 +20207,7 @@ return {
             ["next"] = 1131,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1131] = {
             ["area"] = "thunder-bluff",
@@ -20099,6 +20217,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1130,
+            ["races"] = 8589934770,
         },
         [1132] = {
             ["area"] = "wetlands",
@@ -20108,6 +20227,7 @@ return {
             ["next"] = 1133,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1133] = {
             ["area"] = "darkshore",
@@ -20117,6 +20237,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1132,
+            ["races"] = 4294967373,
         },
         [1134] = {
             ["area"] = "ashenvale",
@@ -20126,6 +20247,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1008,
+            ["races"] = 4294967373,
         },
         [1135] = {
             ["area"] = "dustwallow-marsh",
@@ -20134,6 +20256,7 @@ return {
             ["items"] = { 5809 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1136] = {
             ["area"] = "thunder-bluff",
@@ -20143,6 +20266,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1131,
+            ["races"] = 8589934770,
         },
         [1137] = {
             ["area"] = "thousand-needles",
@@ -20160,6 +20284,7 @@ return {
             ["items"] = { 12237 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1139] = {
             ["area"] = "uldaman",
@@ -20169,6 +20294,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 762,
+            ["races"] = 4294967373,
         },
         [114] = {
             ["area"] = "elwynn-forest",
@@ -20178,6 +20304,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 112,
+            ["races"] = 4294967373,
         },
         [1140] = {
             ["area"] = "darkshore",
@@ -20188,6 +20315,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 19901, 20352 },
             ["prev"] = 973,
+            ["races"] = 4294967373,
         },
         [1141] = {
             ["area"] = "darkshore",
@@ -20196,6 +20324,7 @@ return {
             ["items"] = { 12238 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1142] = {
             ["area"] = "razorfen-kraul",
@@ -20204,6 +20333,7 @@ return {
             ["items"] = { 5825 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1143] = {
             ["area"] = "darkshore",
@@ -20214,6 +20344,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1167,
+            ["races"] = 4294967373,
         },
         [1144] = {
             ["area"] = "razorfen-kraul",
@@ -20231,6 +20362,7 @@ return {
             ["next"] = 1146,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1146] = {
             ["area"] = "orgrimmar",
@@ -20241,6 +20373,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1145,
+            ["races"] = 8589934770,
         },
         [1147] = {
             ["area"] = "thousand-needles",
@@ -20250,6 +20383,7 @@ return {
             ["npcs"] = { 4130, 4131, 4133 },
             ["objects"] = {},
             ["prev"] = 1146,
+            ["races"] = 8589934770,
         },
         [1148] = {
             ["area"] = "thousand-needles",
@@ -20259,6 +20393,7 @@ return {
             ["next"] = 1184,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1149] = {
             ["area"] = "thousand-needles",
@@ -20268,6 +20403,7 @@ return {
             ["next"] = 1150,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [115] = {
             ["area"] = "redridge-mountains",
@@ -20277,6 +20413,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 20,
+            ["races"] = 4294967373,
         },
         [1150] = {
             ["area"] = "thousand-needles",
@@ -20287,6 +20424,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1149,
+            ["races"] = 8589934770,
         },
         [1151] = {
             ["area"] = "thousand-needles",
@@ -20297,6 +20435,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1150,
+            ["races"] = 8589934770,
         },
         [1152] = {
             ["area"] = "thousand-needles",
@@ -20307,6 +20446,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1151,
+            ["races"] = 8589934770,
         },
         [1153] = {
             ["area"] = "the-barrens",
@@ -20316,6 +20456,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 893,
+            ["races"] = 8589934770,
         },
         [1154] = {
             ["area"] = "thousand-needles",
@@ -20326,6 +20467,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1152,
+            ["races"] = 8589934770,
         },
         [1159] = {
             ["area"] = "thousand-needles",
@@ -20336,6 +20478,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6627,
+            ["races"] = 8589934770,
         },
         [116] = {
             ["area"] = "redridge-mountains",
@@ -20344,6 +20487,7 @@ return {
             ["items"] = { 1262, 1939, 1941, 1942 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1160] = {
             ["area"] = "scarlet-monastery",
@@ -20354,6 +20498,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1159,
+            ["races"] = 8589934770,
         },
         [1164] = {
             ["area"] = "undercity",
@@ -20362,6 +20507,7 @@ return {
             ["items"] = { 5830, 5831, 5832 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1166] = {
             ["area"] = "dustwallow-marsh",
@@ -20370,6 +20516,7 @@ return {
             ["items"] = { 5834, 5835, 5836 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1167] = {
             ["area"] = "darkshore",
@@ -20380,6 +20527,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1140,
+            ["races"] = 4294967373,
         },
         [1168] = {
             ["area"] = "dustwallow-marsh",
@@ -20388,6 +20536,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 4328, 4329, 4331 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1169] = {
             ["area"] = "dustwallow-marsh",
@@ -20397,6 +20546,7 @@ return {
             ["next"] = 1170,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [117] = {
             ["area"] = "westfall",
@@ -20405,6 +20555,8 @@ return {
             ["items"] = { 1274 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [1170] = {
             ["area"] = "dustwallow-marsh",
@@ -20415,6 +20567,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1169,
+            ["races"] = 8589934770,
         },
         [1171] = {
             ["area"] = "dustwallow-marsh",
@@ -20425,6 +20578,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1170,
+            ["races"] = 8589934770,
         },
         [1172] = {
             ["area"] = "dustwallow-marsh",
@@ -20434,6 +20588,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 20359 },
             ["prev"] = 1171,
+            ["races"] = 8589934770,
         },
         [1173] = {
             ["area"] = "dustwallow-marsh",
@@ -20443,6 +20598,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1172,
+            ["races"] = 8589934770,
         },
         [1175] = {
             ["area"] = "thousand-needles",
@@ -20486,6 +20642,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [118] = {
             ["area"] = "redridge-mountains",
@@ -20495,6 +20652,7 @@ return {
             ["next"] = 119,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1180] = {
             ["area"] = "thousand-needles",
@@ -20544,6 +20702,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1148,
+            ["races"] = 8589934770,
         },
         [1185] = {
             ["area"] = "moonglade",
@@ -20601,6 +20760,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 118,
+            ["races"] = 4294967373,
         },
         [1190] = {
             ["area"] = "thousand-needles",
@@ -20619,6 +20779,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [1192] = {
             ["area"] = "thousand-needles",
@@ -20628,6 +20789,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1194,
+            ["repeatable"] = true,
         },
         [1193] = {
             ["area"] = "dire-maul",
@@ -20654,6 +20816,7 @@ return {
             ["next"] = 1196,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1196] = {
             ["area"] = "thunder-bluff",
@@ -20664,6 +20827,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1195,
+            ["races"] = 8589934770,
         },
         [1197] = {
             ["area"] = "thunder-bluff",
@@ -20673,6 +20837,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1196,
+            ["races"] = 8589934770,
         },
         [1198] = {
             ["area"] = "blackfathom-deeps",
@@ -20682,6 +20847,7 @@ return {
             ["next"] = 1200,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1199] = {
             ["area"] = "blackfathom-deeps",
@@ -20690,6 +20856,7 @@ return {
             ["items"] = { 5879 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [12] = {
             ["area"] = "westfall",
@@ -20699,6 +20866,7 @@ return {
             ["next"] = 13,
             ["npcs"] = { 95, 504 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [120] = {
             ["area"] = "redridge-mountains",
@@ -20708,6 +20876,7 @@ return {
             ["next"] = 121,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1200] = {
             ["area"] = "blackfathom-deeps",
@@ -20717,6 +20886,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1198,
+            ["races"] = 4294967373,
         },
         [1201] = {
             ["area"] = "dustwallow-marsh",
@@ -20726,6 +20896,7 @@ return {
             ["next"] = 1202,
             ["npcs"] = { 4834 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1202] = {
             ["area"] = "dustwallow-marsh",
@@ -20735,6 +20906,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1201,
+            ["races"] = 8589934770,
         },
         [1203] = {
             ["area"] = "dustwallow-marsh",
@@ -20754,6 +20926,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1260,
+            ["races"] = 4294967373,
         },
         [1205] = {
             ["area"] = "dustwallow-marsh",
@@ -20762,6 +20935,7 @@ return {
             ["items"] = { 5945 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1206] = {
             ["area"] = "dustwallow-marsh",
@@ -20781,6 +20955,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 120,
+            ["races"] = 4294967373,
         },
         [1218] = {
             ["area"] = "dustwallow-marsh",
@@ -20799,6 +20974,7 @@ return {
             ["next"] = 1220,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [122] = {
             ["area"] = "redridge-mountains",
@@ -20808,6 +20984,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 119,
+            ["races"] = 4294967373,
         },
         [1220] = {
             ["area"] = "dustwallow-marsh",
@@ -20817,6 +20994,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1219,
+            ["races"] = 4294967373,
         },
         [1221] = {
             ["area"] = "razorfen-kraul",
@@ -20833,6 +21011,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [123] = {
             ["area"] = "elwynn-forest",
@@ -20842,6 +21021,7 @@ return {
             ["next"] = 147,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1238] = {
             ["area"] = "dustwallow-marsh",
@@ -20850,6 +21030,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1239] = {
             ["area"] = "dustwallow-marsh",
@@ -20860,6 +21041,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1238,
+            ["races"] = 8589934770,
         },
         [124] = {
             ["area"] = "redridge-mountains",
@@ -20870,6 +21052,7 @@ return {
             ["npcs"] = { 426, 430 },
             ["objects"] = {},
             ["prev"] = 119,
+            ["races"] = 4294967373,
         },
         [1240] = {
             ["area"] = "dustwallow-marsh",
@@ -20879,6 +21062,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1239,
+            ["races"] = 8589934770,
         },
         [1241] = {
             ["area"] = "stormwind-city",
@@ -20889,6 +21073,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1274,
+            ["races"] = 4294967373,
         },
         [1242] = {
             ["area"] = "stormwind-city",
@@ -20899,6 +21084,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1241,
+            ["races"] = 4294967373,
         },
         [1243] = {
             ["area"] = "stormwind-city",
@@ -20909,6 +21095,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1242,
+            ["races"] = 4294967373,
         },
         [1244] = {
             ["area"] = "stormwind-city",
@@ -20919,6 +21106,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1243,
+            ["races"] = 4294967373,
         },
         [1245] = {
             ["area"] = "stormwind-city",
@@ -20929,6 +21117,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1244,
+            ["races"] = 4294967373,
         },
         [1246] = {
             ["area"] = "stormwind-city",
@@ -20939,6 +21128,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1245,
+            ["races"] = 4294967373,
         },
         [1247] = {
             ["area"] = "stormwind-city",
@@ -20949,6 +21139,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1447,
+            ["races"] = 4294967373,
         },
         [1248] = {
             ["area"] = "stormwind-city",
@@ -20959,6 +21150,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1247,
+            ["races"] = 4294967373,
         },
         [1249] = {
             ["area"] = "stormwind-city",
@@ -20968,6 +21160,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1248,
+            ["races"] = 4294967373,
         },
         [125] = {
             ["area"] = "redridge-mountains",
@@ -20976,6 +21169,7 @@ return {
             ["items"] = { 1309 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1250] = {
             ["area"] = "stormwind-city",
@@ -20986,6 +21180,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1249,
+            ["races"] = 4294967373,
         },
         [1251] = {
             ["area"] = "dustwallow-marsh",
@@ -20995,6 +21190,7 @@ return {
             ["next"] = 1321,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1252] = {
             ["area"] = "dustwallow-marsh",
@@ -21004,6 +21200,7 @@ return {
             ["next"] = 1259,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1253] = {
             ["area"] = "dustwallow-marsh",
@@ -21013,6 +21210,7 @@ return {
             ["next"] = 1319,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1258] = {
             ["area"] = "dustwallow-marsh",
@@ -21022,6 +21220,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1204,
+            ["races"] = 4294967373,
         },
         [1259] = {
             ["area"] = "dustwallow-marsh",
@@ -21032,6 +21231,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1252,
+            ["races"] = 4294967373,
         },
         [126] = {
             ["area"] = "redridge-mountains",
@@ -21041,6 +21241,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 124,
+            ["races"] = 4294967373,
         },
         [1260] = {
             ["area"] = "dustwallow-marsh",
@@ -21050,6 +21251,7 @@ return {
             ["next"] = 1204,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1261] = {
             ["area"] = "dustwallow-marsh",
@@ -21060,6 +21262,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1240,
+            ["races"] = 8589934770,
         },
         [1262] = {
             ["area"] = "dustwallow-marsh",
@@ -21069,6 +21272,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1261,
+            ["races"] = 8589934770,
         },
         [1264] = {
             ["area"] = "stormwind-city",
@@ -21079,6 +21283,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1250,
+            ["races"] = 4294967373,
         },
         [1265] = {
             ["area"] = "stormwind-city",
@@ -21089,6 +21294,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1264,
+            ["races"] = 4294967373,
         },
         [1266] = {
             ["area"] = "stormwind-city",
@@ -21099,6 +21305,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1265,
+            ["races"] = 4294967373,
         },
         [1267] = {
             ["area"] = "stormwind-city",
@@ -21108,6 +21315,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1324,
+            ["races"] = 4294967373,
         },
         [1268] = {
             ["area"] = "dustwallow-marsh",
@@ -21116,6 +21324,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1269] = {
             ["area"] = "dustwallow-marsh",
@@ -21124,6 +21333,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [127] = {
             ["area"] = "redridge-mountains",
@@ -21132,6 +21342,7 @@ return {
             ["items"] = { 1467 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1270] = {
             ["area"] = "dustwallow-marsh",
@@ -21140,6 +21351,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1271] = {
             ["area"] = "dustwallow-marsh",
@@ -21148,6 +21360,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1273] = {
             ["area"] = "dustwallow-marsh",
@@ -21157,6 +21370,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1269,
+            ["races"] = 8589934770,
         },
         [1274] = {
             ["area"] = "stormwind-city",
@@ -21166,6 +21380,7 @@ return {
             ["next"] = 1241,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1275] = {
             ["area"] = "blackfathom-deeps",
@@ -21175,6 +21390,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3765,
+            ["races"] = 4294967373,
         },
         [1276] = {
             ["area"] = "dustwallow-marsh",
@@ -21184,6 +21400,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1323,
+            ["races"] = 8589934770,
         },
         [128] = {
             ["area"] = "redridge-mountains",
@@ -21192,14 +21409,17 @@ return {
             ["items"] = {},
             ["npcs"] = { 435 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1282] = {
             ["area"] = "dustwallow-marsh",
             ["enders"] = { 4944 },
+            ["exclusive"] = { 1302 },
             ["givers"] = { 4921 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1284] = {
             ["area"] = "dustwallow-marsh",
@@ -21208,6 +21428,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1285] = {
             ["area"] = "dustwallow-marsh",
@@ -21218,6 +21439,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1259,
+            ["races"] = 4294967373,
         },
         [1286] = {
             ["area"] = "dustwallow-marsh",
@@ -21228,6 +21450,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1285,
+            ["races"] = 4294967373,
         },
         [1287] = {
             ["area"] = "dustwallow-marsh",
@@ -21237,6 +21460,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1286,
+            ["races"] = 4294967373,
         },
         [129] = {
             ["area"] = "redridge-mountains",
@@ -21246,6 +21470,7 @@ return {
             ["next"] = 130,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [13] = {
             ["area"] = "westfall",
@@ -21256,6 +21481,7 @@ return {
             ["npcs"] = { 589, 590 },
             ["objects"] = {},
             ["prev"] = 12,
+            ["races"] = 4294967373,
         },
         [130] = {
             ["area"] = "redridge-mountains",
@@ -21266,6 +21492,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 129,
+            ["races"] = 4294967373,
         },
         [1301] = {
             ["area"] = "stormwind-city",
@@ -21275,15 +21502,18 @@ return {
             ["next"] = 1302,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1302] = {
             ["area"] = "wetlands",
             ["enders"] = { 5083 },
+            ["exclusive"] = { 1282 },
             ["givers"] = { 5082 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1301,
+            ["races"] = 4294967373,
         },
         [131] = {
             ["area"] = "redridge-mountains",
@@ -21293,6 +21523,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 130,
+            ["races"] = 4294967373,
         },
         [1318] = {
             ["area"] = "dire-maul",
@@ -21311,6 +21542,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1253,
+            ["races"] = 4294967373,
         },
         [132] = {
             ["area"] = "westfall",
@@ -21321,6 +21553,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 65,
+            ["races"] = 4294967373,
         },
         [1320] = {
             ["area"] = "dustwallow-marsh",
@@ -21330,6 +21563,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1319,
+            ["races"] = 4294967373,
         },
         [1321] = {
             ["area"] = "dustwallow-marsh",
@@ -21340,6 +21574,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1251,
+            ["races"] = 8589934770,
         },
         [1322] = {
             ["area"] = "dustwallow-marsh",
@@ -21350,6 +21585,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1321,
+            ["races"] = 8589934770,
         },
         [1323] = {
             ["area"] = "dustwallow-marsh",
@@ -21359,6 +21595,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1322,
+            ["races"] = 8589934770,
         },
         [1324] = {
             ["area"] = "stormwind-city",
@@ -21369,6 +21606,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1266,
+            ["races"] = 4294967373,
         },
         [133] = {
             ["area"] = "duskwood",
@@ -21379,6 +21617,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 159,
+            ["races"] = 4294967373,
         },
         [1338] = {
             ["area"] = "loch-modan",
@@ -21388,6 +21627,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1339,
+            ["races"] = 4294967373,
         },
         [1339] = {
             ["area"] = "loch-modan",
@@ -21397,6 +21637,7 @@ return {
             ["next"] = 1338,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [134] = {
             ["area"] = "duskwood",
@@ -21407,6 +21648,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 133,
+            ["races"] = 4294967373,
         },
         [135] = {
             ["area"] = "westfall",
@@ -21417,6 +21659,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 132,
+            ["races"] = 4294967373,
         },
         [1358] = {
             ["area"] = "undercity",
@@ -21426,6 +21669,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1359,
+            ["races"] = 8589934770,
         },
         [1359] = {
             ["area"] = "undercity",
@@ -21436,6 +21680,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3221,
+            ["races"] = 8589934770,
         },
         [136] = {
             ["area"] = "westfall",
@@ -21453,6 +21698,7 @@ return {
             ["items"] = { 8027 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1361] = {
             ["area"] = "desolace",
@@ -21462,6 +21708,7 @@ return {
             ["next"] = 1362,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1362] = {
             ["area"] = "desolace",
@@ -21471,6 +21718,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1361,
+            ["races"] = 8589934770,
         },
         [1363] = {
             ["area"] = "stormwind-city",
@@ -21480,6 +21728,7 @@ return {
             ["next"] = 1364,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1364] = {
             ["area"] = "stormwind-city",
@@ -21489,6 +21738,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1363,
+            ["races"] = 4294967373,
         },
         [1365] = {
             ["area"] = "desolace",
@@ -21497,6 +21747,7 @@ return {
             ["items"] = { 6066 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1366] = {
             ["area"] = "desolace",
@@ -21506,6 +21757,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1365,
+            ["races"] = 8589934770,
         },
         [1367] = {
             ["area"] = "desolace",
@@ -21515,6 +21767,7 @@ return {
             ["next"] = 1369,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1368] = {
             ["area"] = "desolace",
@@ -21524,6 +21777,7 @@ return {
             ["next"] = 1370,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1369] = {
             ["area"] = "desolace",
@@ -21562,6 +21816,7 @@ return {
             ["next"] = 1383,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1373] = {
             ["area"] = "desolace",
@@ -21629,6 +21884,7 @@ return {
             ["next"] = 1384,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1383] = {
             ["area"] = "duskwood",
@@ -21638,6 +21894,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1372,
+            ["races"] = 8589934770,
         },
         [1384] = {
             ["area"] = "desolace",
@@ -21648,6 +21905,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1382,
+            ["races"] = 4294967373,
         },
         [1385] = {
             ["area"] = "desolace",
@@ -21657,6 +21915,7 @@ return {
             ["next"] = 1386,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1386] = {
             ["area"] = "desolace",
@@ -21667,6 +21926,7 @@ return {
             ["npcs"] = { 4632, 4633, 4634 },
             ["objects"] = {},
             ["prev"] = 1385,
+            ["races"] = 4294967373,
         },
         [1387] = {
             ["area"] = "desolace",
@@ -21675,6 +21935,7 @@ return {
             ["items"] = { 6067 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1388] = {
             ["area"] = "duskwood",
@@ -21685,6 +21946,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1383,
+            ["races"] = 8589934770,
         },
         [1389] = {
             ["area"] = "swamp-of-sorrows",
@@ -21712,6 +21974,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1388,
+            ["races"] = 8589934770,
         },
         [1392] = {
             ["area"] = "swamp-of-sorrows",
@@ -21737,6 +22000,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6628,
+            ["races"] = 8589934770,
         },
         [1395] = {
             ["area"] = "duskwood",
@@ -21746,6 +22010,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1477,
+            ["races"] = 4294967373,
         },
         [1396] = {
             ["area"] = "swamp-of-sorrows",
@@ -21755,6 +22020,7 @@ return {
             ["next"] = 1421,
             ["npcs"] = { 767, 858, 1084 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1398] = {
             ["area"] = "swamp-of-sorrows",
@@ -21765,6 +22031,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1421,
+            ["races"] = 4294967373,
         },
         [14] = {
             ["area"] = "westfall",
@@ -21774,6 +22041,7 @@ return {
             ["npcs"] = { 121, 122, 449 },
             ["objects"] = {},
             ["prev"] = 13,
+            ["races"] = 4294967373,
         },
         [140] = {
             ["area"] = "westfall",
@@ -21793,6 +22061,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 135,
+            ["races"] = 4294967373,
         },
         [1418] = {
             ["area"] = "swamp-of-sorrows",
@@ -21802,6 +22071,7 @@ return {
             ["next"] = 1420,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1419] = {
             ["area"] = "badlands",
@@ -21810,6 +22080,7 @@ return {
             ["items"] = { 6166 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [142] = {
             ["area"] = "westfall",
@@ -21819,6 +22090,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 141,
+            ["races"] = 4294967373,
         },
         [1420] = {
             ["area"] = "badlands",
@@ -21828,6 +22100,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1418,
+            ["races"] = 8589934770,
         },
         [1421] = {
             ["area"] = "swamp-of-sorrows",
@@ -21838,6 +22111,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1396,
+            ["races"] = 4294967373,
         },
         [1422] = {
             ["area"] = "swamp-of-sorrows",
@@ -21848,6 +22122,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 699,
+            ["races"] = 8589934770,
         },
         [1423] = {
             ["area"] = "swamp-of-sorrows",
@@ -21856,6 +22131,8 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [1424] = {
             ["area"] = "swamp-of-sorrows",
@@ -21865,6 +22142,7 @@ return {
             ["next"] = 1429,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1425] = {
             ["area"] = "swamp-of-sorrows",
@@ -21874,6 +22152,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1398,
+            ["races"] = 4294967373,
         },
         [1426] = {
             ["area"] = "swamp-of-sorrows",
@@ -21884,6 +22163,7 @@ return {
             ["npcs"] = { 747, 750, 751 },
             ["objects"] = {},
             ["prev"] = 1422,
+            ["races"] = 8589934770,
         },
         [1427] = {
             ["area"] = "swamp-of-sorrows",
@@ -21893,6 +22173,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1426,
+            ["races"] = 8589934770,
         },
         [1428] = {
             ["area"] = "swamp-of-sorrows",
@@ -21902,6 +22183,7 @@ return {
             ["npcs"] = { 750, 751, 752 },
             ["objects"] = {},
             ["prev"] = 1427,
+            ["races"] = 8589934770,
         },
         [1429] = {
             ["area"] = "swamp-of-sorrows",
@@ -21912,6 +22194,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1424,
+            ["races"] = 8589934770,
         },
         [143] = {
             ["area"] = "redridge-mountains",
@@ -21922,6 +22205,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 121,
+            ["races"] = 4294967373,
         },
         [1430] = {
             ["area"] = "swamp-of-sorrows",
@@ -21930,6 +22214,7 @@ return {
             ["items"] = { 6184 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1431] = {
             ["area"] = "orgrimmar",
@@ -21939,6 +22224,7 @@ return {
             ["next"] = 1432,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1432] = {
             ["area"] = "orgrimmar",
@@ -21948,6 +22234,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1431,
+            ["races"] = 8589934770,
         },
         [1433] = {
             ["area"] = "orgrimmar",
@@ -21958,6 +22245,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1432,
+            ["races"] = 8589934770,
         },
         [1434] = {
             ["area"] = "orgrimmar",
@@ -21966,6 +22254,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 4670, 4672, 4673, 4675 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1435] = {
             ["area"] = "orgrimmar",
@@ -21975,6 +22264,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1433,
+            ["races"] = 8589934770,
         },
         [1436] = {
             ["area"] = "orgrimmar",
@@ -21984,6 +22274,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1435,
+            ["races"] = 8589934770,
         },
         [1437] = {
             ["area"] = "desolace",
@@ -21993,6 +22284,7 @@ return {
             ["next"] = 1465,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1438] = {
             ["area"] = "desolace",
@@ -22003,6 +22295,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1465,
+            ["races"] = 4294967373,
         },
         [1439] = {
             ["area"] = "desolace",
@@ -22012,6 +22305,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1438,
+            ["races"] = 4294967373,
         },
         [144] = {
             ["area"] = "redridge-mountains",
@@ -22021,6 +22315,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 143,
+            ["races"] = 4294967373,
         },
         [1440] = {
             ["area"] = "desolace",
@@ -22030,6 +22325,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1439,
+            ["races"] = 4294967373,
         },
         [1444] = {
             ["area"] = "the-hinterlands",
@@ -22040,6 +22336,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1429,
+            ["races"] = 8589934770,
         },
         [1445] = {
             ["area"] = "sunken-temple",
@@ -22049,6 +22346,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1444,
+            ["races"] = 8589934770,
         },
         [1446] = {
             ["area"] = "sunken-temple",
@@ -22067,6 +22365,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1246,
+            ["races"] = 4294967373,
         },
         [1448] = {
             ["area"] = "stormwind-city",
@@ -22076,6 +22375,7 @@ return {
             ["next"] = 1449,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1449] = {
             ["area"] = "stormwind-city",
@@ -22086,6 +22386,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1448,
+            ["races"] = 4294967373,
         },
         [145] = {
             ["area"] = "redridge-mountains",
@@ -22096,6 +22397,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 144,
+            ["races"] = 4294967373,
         },
         [1450] = {
             ["area"] = "the-hinterlands",
@@ -22106,6 +22408,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1449,
+            ["races"] = 4294967373,
         },
         [1451] = {
             ["area"] = "the-hinterlands",
@@ -22116,6 +22419,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1450,
+            ["races"] = 4294967373,
         },
         [1452] = {
             ["area"] = "the-hinterlands",
@@ -22125,6 +22429,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1451,
+            ["races"] = 4294967373,
         },
         [1453] = {
             ["area"] = "ironforge",
@@ -22133,6 +22438,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1454] = {
             ["area"] = "desolace",
@@ -22143,6 +22449,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1453,
+            ["races"] = 4294967373,
         },
         [1455] = {
             ["area"] = "desolace",
@@ -22153,6 +22460,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1454,
+            ["races"] = 4294967373,
         },
         [1456] = {
             ["area"] = "desolace",
@@ -22163,6 +22471,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1455,
+            ["races"] = 4294967373,
         },
         [1457] = {
             ["area"] = "desolace",
@@ -22172,6 +22481,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1456,
+            ["races"] = 4294967373,
         },
         [1458] = {
             ["area"] = "desolace",
@@ -22182,6 +22492,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1453,
+            ["races"] = 4294967373,
         },
         [1459] = {
             ["area"] = "desolace",
@@ -22192,6 +22503,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1458,
+            ["races"] = 4294967373,
         },
         [146] = {
             ["area"] = "redridge-mountains",
@@ -22201,30 +22513,40 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 145,
+            ["races"] = 4294967373,
         },
         [1462] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5888 },
             ["givers"] = { 5888 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [1463] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5887 },
             ["givers"] = { 5887 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [1464] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5900 },
             ["givers"] = { 5900 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [1465] = {
             ["area"] = "desolace",
@@ -22235,6 +22557,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1437,
+            ["races"] = 4294967373,
         },
         [1466] = {
             ["area"] = "desolace",
@@ -22245,6 +22568,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1459,
+            ["races"] = 4294967373,
         },
         [1467] = {
             ["area"] = "desolace",
@@ -22254,6 +22578,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1466,
+            ["races"] = 4294967373,
         },
         [1469] = {
             ["area"] = "the-hinterlands",
@@ -22264,6 +22589,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1452,
+            ["races"] = 4294967373,
         },
         [147] = {
             ["area"] = "elwynn-forest",
@@ -22273,6 +22599,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 123,
+            ["races"] = 4294967373,
         },
         [1475] = {
             ["area"] = "sunken-temple",
@@ -22282,6 +22609,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1469,
+            ["races"] = 4294967373,
         },
         [1477] = {
             ["area"] = "stormwind-city",
@@ -22291,6 +22619,7 @@ return {
             ["next"] = 1395,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [148] = {
             ["area"] = "duskwood",
@@ -22301,6 +22630,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 165,
+            ["races"] = 4294967373,
         },
         [1480] = {
             ["area"] = "desolace",
@@ -22310,6 +22640,7 @@ return {
             ["next"] = 1481,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1481] = {
             ["area"] = "desolace",
@@ -22320,6 +22651,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1480,
+            ["races"] = 8589934770,
         },
         [1482] = {
             ["area"] = "desolace",
@@ -22329,6 +22661,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1481,
+            ["races"] = 8589934770,
         },
         [1483] = {
             ["area"] = "the-barrens",
@@ -22347,6 +22680,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1482,
+            ["races"] = 8589934770,
         },
         [1486] = {
             ["area"] = "wailing-caverns",
@@ -22372,6 +22706,7 @@ return {
             ["npcs"] = { 5760, 5771 },
             ["objects"] = {},
             ["prev"] = 1484,
+            ["races"] = 8589934770,
         },
         [1489] = {
             ["area"] = "wailing-caverns",
@@ -22382,6 +22717,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 880,
+            ["races"] = 8589934770,
         },
         [149] = {
             ["area"] = "duskwood",
@@ -22392,6 +22728,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 148,
+            ["races"] = 4294967373,
         },
         [1490] = {
             ["area"] = "wailing-caverns",
@@ -22402,6 +22739,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1489,
+            ["races"] = 8589934770,
         },
         [1491] = {
             ["area"] = "wailing-caverns",
@@ -22419,6 +22757,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [15] = {
             ["area"] = "northshire-valley",
@@ -22429,6 +22768,7 @@ return {
             ["npcs"] = { 257 },
             ["objects"] = {},
             ["prev"] = 7,
+            ["races"] = 4294967373,
         },
         [150] = {
             ["area"] = "redridge-mountains",
@@ -22437,6 +22777,7 @@ return {
             ["items"] = { 1468 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [151] = {
             ["area"] = "westfall",
@@ -22445,6 +22786,7 @@ return {
             ["items"] = { 1528 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1514] = {
             ["area"] = "felwood",
@@ -22453,18 +22795,22 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [1516] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5887 },
             ["givers"] = { 5887 },
             ["items"] = { 6640 },
             ["next"] = 1517,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1517] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5891 },
             ["givers"] = { 5887 },
             ["items"] = {},
@@ -22472,24 +22818,29 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1516,
+            ["races"] = 8589934770,
         },
         [1518] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5887 },
             ["givers"] = { 5891 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1517,
+            ["races"] = 8589934770,
         },
         [1519] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5888 },
             ["givers"] = { 5888 },
             ["items"] = { 6634 },
             ["next"] = 1520,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 32,
         },
         [152] = {
             ["area"] = "westfall",
@@ -22501,6 +22852,7 @@ return {
         },
         [1520] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5891 },
             ["givers"] = { 5888 },
             ["items"] = {},
@@ -22508,36 +22860,46 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1519,
+            ["races"] = 8589934770,
         },
         [1521] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5888 },
             ["givers"] = { 5891 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1520,
+            ["races"] = 8589934770,
         },
         [1522] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5907 },
+            ["exclusive"] = { 1523, 2983, 2984 },
             ["givers"] = { 5892 },
             ["items"] = {},
             ["next"] = 1524,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1523] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5907 },
+            ["exclusive"] = { 1522, 2983, 2984 },
             ["givers"] = { 3032 },
             ["items"] = {},
             ["next"] = 1524,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1524] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5900 },
             ["givers"] = { 5907 },
             ["items"] = {},
@@ -22545,9 +22907,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1522,
+            ["races"] = 8589934770,
         },
         [1525] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5900 },
             ["givers"] = { 5900 },
             ["items"] = { 5026, 6652 },
@@ -22555,9 +22919,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1524,
+            ["races"] = 8589934770,
         },
         [1526] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = {},
             ["givers"] = { 5900 },
             ["items"] = { 6655 },
@@ -22565,33 +22931,42 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1525,
+            ["races"] = 8589934770,
         },
         [1527] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5907 },
             ["givers"] = {},
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1526,
+            ["races"] = 8589934770,
         },
         [1528] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5901 },
+            ["exclusive"] = { 1529, 2985, 2986 },
             ["givers"] = { 5892 },
             ["items"] = {},
             ["next"] = 1530,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1529] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5901 },
+            ["exclusive"] = { 1528, 2985, 2986 },
             ["givers"] = { 5906 },
             ["items"] = {},
             ["next"] = 1530,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [153] = {
             ["area"] = "westfall",
@@ -22600,9 +22975,11 @@ return {
             ["items"] = { 829 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1530] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5899 },
             ["givers"] = { 5901 },
             ["items"] = {},
@@ -22610,25 +22987,33 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1528,
+            ["races"] = 8589934770,
         },
         [1531] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5905 },
+            ["exclusive"] = { 1532 },
             ["givers"] = { 5892 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1532] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5905 },
+            ["exclusive"] = { 1531 },
             ["givers"] = { 5906 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1534] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5899 },
             ["givers"] = { 5899 },
             ["items"] = { 7770 },
@@ -22636,9 +23021,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1536,
+            ["races"] = 8589934770,
         },
         [1535] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5899 },
             ["givers"] = { 5899 },
             ["items"] = { 7769 },
@@ -22646,9 +23033,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1530,
+            ["races"] = 8589934770,
         },
         [1536] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5899 },
             ["givers"] = { 5899 },
             ["items"] = { 7771 },
@@ -22656,6 +23045,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1535,
+            ["races"] = 8589934770,
         },
         [154] = {
             ["area"] = "duskwood",
@@ -22666,6 +23056,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 149,
+            ["races"] = 4294967373,
         },
         [155] = {
             ["area"] = "westfall",
@@ -22676,6 +23067,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 142,
+            ["races"] = 4294967373,
         },
         [156] = {
             ["area"] = "duskwood",
@@ -22686,6 +23078,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 158,
+            ["races"] = 4294967373,
         },
         [1560] = {
             ["area"] = "tanaris",
@@ -22704,6 +23097,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 154,
+            ["races"] = 4294967373,
         },
         [158] = {
             ["area"] = "duskwood",
@@ -22714,6 +23108,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 157,
+            ["races"] = 4294967373,
         },
         [159] = {
             ["area"] = "duskwood",
@@ -22724,6 +23119,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 156,
+            ["races"] = 4294967373,
         },
         [16] = {
             ["area"] = "elwynn-forest",
@@ -22732,6 +23128,8 @@ return {
             ["items"] = { 159 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [160] = {
             ["area"] = "duskwood",
@@ -22742,6 +23140,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 134,
+            ["races"] = 4294967373,
         },
         [161] = {
             ["area"] = "loch-modan",
@@ -22752,6 +23151,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 199,
+            ["races"] = 4294967373,
         },
         [162] = {
             ["area"] = "tanaris",
@@ -22761,6 +23161,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 113,
+            ["races"] = 4294967373,
         },
         [163] = {
             ["area"] = "duskwood",
@@ -22769,6 +23170,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [164] = {
             ["area"] = "duskwood",
@@ -22777,6 +23179,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [165] = {
             ["area"] = "duskwood",
@@ -22785,6 +23188,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1656] = {
             ["area"] = "red-cloud-mesa",
@@ -22793,6 +23197,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [169] = {
             ["area"] = "redridge-mountains",
@@ -22801,6 +23206,7 @@ return {
             ["items"] = { 3633 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [1690] = {
             ["area"] = "tanaris",
@@ -22828,6 +23234,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2500,
+            ["races"] = 4294967373,
         },
         [170] = {
             ["area"] = "coldridge-valley",
@@ -22837,6 +23244,7 @@ return {
             ["npcs"] = { 707, 724 },
             ["objects"] = {},
             ["prev"] = 179,
+            ["races"] = 4294967373,
         },
         [1707] = {
             ["area"] = "tanaris",
@@ -22854,6 +23262,7 @@ return {
             ["next"] = 221,
             ["npcs"] = { 533 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [174] = {
             ["area"] = "duskwood",
@@ -22863,6 +23272,7 @@ return {
             ["next"] = 175,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [175] = {
             ["area"] = "duskwood",
@@ -22873,6 +23283,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 174,
+            ["races"] = 4294967373,
         },
         [176] = {
             ["area"] = "elwynn-forest",
@@ -22881,6 +23292,7 @@ return {
             ["items"] = { 1931 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [177] = {
             ["area"] = "duskwood",
@@ -22891,6 +23303,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 175,
+            ["races"] = 4294967373,
         },
         [178] = {
             ["area"] = "redridge-mountains",
@@ -22899,6 +23312,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [179] = {
             ["area"] = "coldridge-valley",
@@ -22907,6 +23321,7 @@ return {
             ["items"] = { 750 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [18] = {
             ["area"] = "northshire-valley",
@@ -22916,6 +23331,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 783,
+            ["races"] = 4294967373,
         },
         [180] = {
             ["area"] = "redridge-mountains",
@@ -22924,6 +23340,7 @@ return {
             ["items"] = { 3632 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [181] = {
             ["area"] = "duskwood",
@@ -22933,6 +23350,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 177,
+            ["races"] = 4294967373,
         },
         [182] = {
             ["area"] = "coldridge-valley",
@@ -22942,6 +23360,7 @@ return {
             ["next"] = 218,
             ["npcs"] = { 706 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [183] = {
             ["area"] = "coldridge-valley",
@@ -22950,6 +23369,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 708 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [184] = {
             ["area"] = "westfall",
@@ -22958,6 +23378,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [185] = {
             ["area"] = "stranglethorn-vale",
@@ -22981,21 +23402,26 @@ return {
         },
         [1860] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 5497 },
+            ["exclusive"] = { 1879 },
             ["givers"] = { 328 },
             ["items"] = {},
             ["next"] = 1861,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 65,
         },
         [1861] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 5497 },
             ["givers"] = { 5497 },
             ["items"] = { 7206 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1860,
+            ["races"] = 65,
         },
         [187] = {
             ["area"] = "stranglethorn-vale",
@@ -23015,15 +23441,19 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1707,
+            ["repeatable"] = true,
         },
         [1879] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 5144 },
+            ["exclusive"] = { 1860 },
             ["givers"] = { 1228 },
             ["items"] = {},
             ["next"] = 1880,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 65,
         },
         [188] = {
             ["area"] = "stranglethorn-vale",
@@ -23036,48 +23466,60 @@ return {
         },
         [1880] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 5144 },
             ["givers"] = { 5144 },
             ["items"] = { 7226 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1879,
+            ["races"] = 65,
         },
         [1881] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 4568 },
+            ["exclusive"] = { 1883 },
             ["givers"] = { 2128 },
             ["items"] = {},
             ["next"] = 1882,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 144,
         },
         [1882] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 4568 },
             ["givers"] = { 4568 },
             ["items"] = { 7227 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1881,
+            ["races"] = 144,
         },
         [1883] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 5880 },
+            ["exclusive"] = { 1881 },
             ["givers"] = { 7311 },
             ["items"] = {},
             ["next"] = 1884,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 144,
         },
         [1884] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 5880 },
             ["givers"] = { 5880 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = { 102986 },
             ["prev"] = 1883,
+            ["races"] = 144,
         },
         [189] = {
             ["area"] = "stranglethorn-vale",
@@ -23095,6 +23537,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 20,
+            ["races"] = 4294967373,
         },
         [190] = {
             ["area"] = "stranglethorn-vale",
@@ -23124,15 +23567,18 @@ return {
             ["next"] = 824,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [1919] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 5497 },
             ["givers"] = { 7312 },
             ["items"] = {},
             ["next"] = 1920,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 65,
         },
         [192] = {
             ["area"] = "stranglethorn-vale",
@@ -23146,6 +23592,7 @@ return {
         },
         [1920] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 5497 },
             ["givers"] = { 5497 },
             ["items"] = { 7247, 7292, 7308 },
@@ -23153,15 +23600,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1919,
+            ["races"] = 65,
         },
         [1921] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 1309 },
             ["givers"] = { 5497 },
             ["items"] = { 2589, 7249 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1920,
+            ["races"] = 65,
         },
         [193] = {
             ["area"] = "stranglethorn-vale",
@@ -23174,6 +23624,7 @@ return {
         },
         [1938] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 5694 },
             ["givers"] = { 5694 },
             ["items"] = { 7266 },
@@ -23181,15 +23632,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1939,
+            ["races"] = 65,
         },
         [1939] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 5694 },
             ["givers"] = { 5497 },
             ["items"] = {},
             ["next"] = 1938,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 65,
         },
         [194] = {
             ["area"] = "stranglethorn-vale",
@@ -23203,42 +23657,51 @@ return {
         },
         [1940] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 1309 },
             ["givers"] = { 5694 },
             ["items"] = { 7267 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1938,
+            ["races"] = 65,
         },
         [1941] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 1309 },
             ["givers"] = { 1309 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1921,
+            ["races"] = 65,
         },
         [1942] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 1309 },
             ["givers"] = { 1309 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1940,
+            ["races"] = 65,
         },
         [1943] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 5885 },
             ["givers"] = { 4568 },
             ["items"] = {},
             ["next"] = 1944,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 144,
         },
         [1944] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 5885 },
             ["givers"] = { 5885 },
             ["items"] = { 7268 },
@@ -23246,27 +23709,33 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1943,
+            ["races"] = 144,
         },
         [1945] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 3484 },
             ["givers"] = { 5885 },
             ["items"] = { 7270 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1944,
+            ["races"] = 144,
         },
         [1946] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 3484 },
             ["givers"] = { 3484 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1945,
+            ["races"] = 144,
         },
         [1947] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 6546 },
             ["givers"] = { 5497, 5885 },
             ["items"] = {},
@@ -23275,6 +23744,7 @@ return {
         },
         [1948] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 6546 },
             ["givers"] = { 6546 },
             ["items"] = { 1529, 7272 },
@@ -23283,6 +23753,7 @@ return {
         },
         [1949] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 6548 },
             ["givers"] = { 6546 },
             ["items"] = {},
@@ -23303,6 +23774,7 @@ return {
         },
         [1950] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 6548 },
             ["givers"] = { 6548 },
             ["items"] = {},
@@ -23313,6 +23785,7 @@ return {
         },
         [1951] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 6546 },
             ["givers"] = { 6548 },
             ["items"] = { 7274 },
@@ -23322,6 +23795,7 @@ return {
         },
         [1952] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 6546 },
             ["givers"] = { 6546 },
             ["items"] = {},
@@ -23331,6 +23805,7 @@ return {
         },
         [1953] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 6546 },
             ["givers"] = { 4568, 5144, 5497, 7311 },
             ["items"] = {},
@@ -23340,6 +23815,7 @@ return {
         },
         [1954] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 6546 },
             ["givers"] = { 6546 },
             ["items"] = { 7291 },
@@ -23350,6 +23826,7 @@ return {
         },
         [1955] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 6546 },
             ["givers"] = { 6546 },
             ["items"] = {},
@@ -23360,6 +23837,7 @@ return {
         },
         [1956] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 6546 },
             ["givers"] = { 6546 },
             ["items"] = { 8053 },
@@ -23370,6 +23848,7 @@ return {
         },
         [1957] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 6546 },
             ["givers"] = { 6546 },
             ["items"] = {},
@@ -23379,6 +23858,7 @@ return {
         },
         [1958] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 6546 },
             ["givers"] = { 6546 },
             ["items"] = {},
@@ -23388,12 +23868,14 @@ return {
         },
         [1959] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 4568 },
             ["givers"] = { 7311 },
             ["items"] = {},
             ["next"] = 1960,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 144,
         },
         [196] = {
             ["area"] = "stranglethorn-vale",
@@ -23407,6 +23889,7 @@ return {
         },
         [1960] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 4568 },
             ["givers"] = { 4568 },
             ["items"] = { 7247, 7292, 7308 },
@@ -23414,24 +23897,29 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1959,
+            ["races"] = 144,
         },
         [1961] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 4576 },
             ["givers"] = { 4568 },
             ["items"] = { 2589, 7293 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1960,
+            ["races"] = 144,
         },
         [1962] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 4576 },
             ["givers"] = { 4576 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1961,
+            ["races"] = 144,
         },
         [197] = {
             ["area"] = "stranglethorn-vale",
@@ -23449,6 +23937,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [199] = {
             ["area"] = "loch-modan",
@@ -23459,6 +23948,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 250,
+            ["races"] = 4294967373,
         },
         [2] = {
             ["area"] = "ashenvale",
@@ -23468,6 +23958,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6383,
+            ["races"] = 8589934770,
         },
         [20] = {
             ["area"] = "redridge-mountains",
@@ -23477,6 +23968,7 @@ return {
             ["next"] = 19,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [200] = {
             ["area"] = "stranglethorn-vale",
@@ -23487,6 +23979,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 215,
+            ["races"] = 4294967373,
         },
         [201] = {
             ["area"] = "stranglethorn-vale",
@@ -23504,6 +23997,7 @@ return {
             ["npcs"] = { 939, 978 },
             ["objects"] = {},
             ["prev"] = 574,
+            ["races"] = 4294967373,
         },
         [203] = {
             ["area"] = "stranglethorn-vale",
@@ -23512,6 +24006,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 937 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2038] = {
             ["area"] = "loch-modan",
@@ -23521,6 +24016,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2039,
+            ["races"] = 4294967373,
         },
         [2039] = {
             ["area"] = "ironforge",
@@ -23530,6 +24026,7 @@ return {
             ["next"] = 2038,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [204] = {
             ["area"] = "stranglethorn-vale",
@@ -23538,6 +24035,7 @@ return {
             ["items"] = { 2633, 2634 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2041] = {
             ["area"] = "ironforge",
@@ -23547,6 +24045,7 @@ return {
             ["next"] = 2040,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [205] = {
             ["area"] = "stranglethorn-vale",
@@ -23556,6 +24055,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 207,
+            ["races"] = 4294967373,
         },
         [206] = {
             ["area"] = "stranglethorn-vale",
@@ -23564,6 +24064,7 @@ return {
             ["items"] = { 3616 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [207] = {
             ["area"] = "stranglethorn-vale",
@@ -23573,6 +24074,7 @@ return {
             ["next"] = 205,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2078] = {
             ["area"] = "darkshore",
@@ -23582,6 +24084,7 @@ return {
             ["npcs"] = { 6669 },
             ["objects"] = {},
             ["prev"] = 2098,
+            ["races"] = 4294967373,
         },
         [208] = {
             ["area"] = "stranglethorn-vale",
@@ -23608,6 +24111,7 @@ return {
             ["next"] = 2078,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [21] = {
             ["area"] = "northshire-valley",
@@ -23617,6 +24121,7 @@ return {
             ["npcs"] = { 80 },
             ["objects"] = {},
             ["prev"] = 15,
+            ["races"] = 4294967373,
         },
         [210] = {
             ["area"] = "stranglethorn-vale",
@@ -23626,6 +24131,7 @@ return {
             ["next"] = 627,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [211] = {
             ["area"] = "western-plaguelands",
@@ -23635,6 +24141,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5097,
+            ["races"] = 4294967373,
         },
         [2118] = {
             ["area"] = "darkshore",
@@ -23644,6 +24151,7 @@ return {
             ["next"] = 2138,
             ["npcs"] = { 11836 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [212] = {
             ["area"] = "stormwind-city",
@@ -23652,6 +24160,7 @@ return {
             ["items"] = { 2476 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [213] = {
             ["area"] = "stranglethorn-vale",
@@ -23669,6 +24178,7 @@ return {
             ["npcs"] = { 2164 },
             ["objects"] = {},
             ["prev"] = 2118,
+            ["races"] = 4294967373,
         },
         [2139] = {
             ["area"] = "darkshore",
@@ -23678,6 +24188,7 @@ return {
             ["npcs"] = { 6788 },
             ["objects"] = {},
             ["prev"] = 2138,
+            ["races"] = 4294967373,
         },
         [215] = {
             ["area"] = "stranglethorn-vale",
@@ -23687,6 +24198,7 @@ return {
             ["next"] = 200,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2158] = {
             ["area"] = "elwynn-forest",
@@ -23695,6 +24207,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2159] = {
             ["area"] = "teldrassil",
@@ -23703,6 +24216,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [216] = {
             ["area"] = "ashenvale",
@@ -23711,6 +24225,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 3924, 3925 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2160] = {
             ["area"] = "dun-morogh",
@@ -23719,6 +24234,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2161] = {
             ["area"] = "durotar",
@@ -23727,6 +24243,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [217] = {
             ["area"] = "loch-modan",
@@ -23736,6 +24253,7 @@ return {
             ["npcs"] = { 1205, 1206, 1207 },
             ["objects"] = {},
             ["prev"] = 263,
+            ["races"] = 4294967373,
         },
         [218] = {
             ["area"] = "coldridge-valley",
@@ -23746,6 +24264,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 182,
+            ["races"] = 4294967373,
         },
         [219] = {
             ["area"] = "redridge-mountains",
@@ -23754,6 +24273,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2198] = {
             ["area"] = "uldaman",
@@ -23763,6 +24283,7 @@ return {
             ["next"] = 2199,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2199] = {
             ["area"] = "uldaman",
@@ -23773,6 +24294,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2198,
+            ["races"] = 4294967373,
         },
         [22] = {
             ["area"] = "westfall",
@@ -23781,15 +24303,18 @@ return {
             ["items"] = { 723 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [220] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5901 },
             ["givers"] = { 5899 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1534,
+            ["races"] = 8589934770,
         },
         [2200] = {
             ["area"] = "uldaman",
@@ -23800,6 +24325,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2199,
+            ["races"] = 4294967373,
         },
         [2201] = {
             ["area"] = "uldaman",
@@ -23810,6 +24336,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2200,
+            ["races"] = 4294967373,
         },
         [2202] = {
             ["area"] = "uldaman",
@@ -23819,6 +24346,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2258,
+            ["races"] = 8589934770,
         },
         [2203] = {
             ["area"] = "badlands",
@@ -23828,6 +24356,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2202,
+            ["races"] = 8589934770,
+            ["skill"] = true,
         },
         [2204] = {
             ["area"] = "uldaman",
@@ -23837,6 +24367,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2201,
+            ["races"] = 4294967373,
         },
         [221] = {
             ["area"] = "duskwood",
@@ -23847,6 +24378,7 @@ return {
             ["npcs"] = { 205 },
             ["objects"] = {},
             ["prev"] = 173,
+            ["races"] = 4294967373,
         },
         [222] = {
             ["area"] = "duskwood",
@@ -23857,6 +24389,7 @@ return {
             ["npcs"] = { 206, 920 },
             ["objects"] = {},
             ["prev"] = 221,
+            ["races"] = 4294967373,
         },
         [223] = {
             ["area"] = "duskwood",
@@ -23866,6 +24399,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 222,
+            ["races"] = 4294967373,
         },
         [224] = {
             ["area"] = "loch-modan",
@@ -23874,6 +24408,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 1161, 1162 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2240] = {
             ["area"] = "uldaman",
@@ -23883,6 +24418,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2398,
+            ["races"] = 4294967373,
         },
         [225] = {
             ["area"] = "duskwood",
@@ -23892,6 +24428,7 @@ return {
             ["next"] = 227,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2258] = {
             ["area"] = "badlands",
@@ -23901,6 +24438,7 @@ return {
             ["next"] = 2202,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [226] = {
             ["area"] = "duskwood",
@@ -23909,6 +24447,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 213, 565 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [227] = {
             ["area"] = "duskwood",
@@ -23919,6 +24458,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 225,
+            ["races"] = 4294967373,
         },
         [2278] = {
             ["area"] = "uldaman",
@@ -23937,6 +24477,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2278,
+            ["races"] = 4294967373,
         },
         [228] = {
             ["area"] = "duskwood",
@@ -23947,6 +24488,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 227,
+            ["races"] = 4294967373,
         },
         [2280] = {
             ["area"] = "uldaman",
@@ -23957,6 +24499,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2278,
+            ["races"] = 8589934770,
         },
         [2283] = {
             ["area"] = "uldaman",
@@ -23966,6 +24509,7 @@ return {
             ["next"] = 2284,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2284] = {
             ["area"] = "uldaman",
@@ -23976,6 +24520,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2283,
+            ["races"] = 8589934770,
         },
         [229] = {
             ["area"] = "duskwood",
@@ -23986,6 +24531,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 228,
+            ["races"] = 4294967373,
         },
         [23] = {
             ["area"] = "ashenvale",
@@ -23995,6 +24541,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6383,
+            ["races"] = 8589934770,
         },
         [230] = {
             ["area"] = "duskwood",
@@ -24005,6 +24552,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95,
+            ["races"] = 4294967373,
         },
         [231] = {
             ["area"] = "duskwood",
@@ -24014,6 +24562,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 229,
+            ["races"] = 4294967373,
         },
         [2318] = {
             ["area"] = "uldaman",
@@ -24024,6 +24573,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2284,
+            ["races"] = 8589934770,
         },
         [232] = {
             ["area"] = "undercity",
@@ -24033,6 +24583,7 @@ return {
             ["next"] = 238,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [233] = {
             ["area"] = "coldridge-valley",
@@ -24043,6 +24594,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 179,
+            ["races"] = 4294967373,
         },
         [2338] = {
             ["area"] = "uldaman",
@@ -24052,6 +24604,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2318,
+            ["races"] = 8589934770,
         },
         [2339] = {
             ["area"] = "uldaman",
@@ -24061,6 +24614,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2338,
+            ["races"] = 8589934770,
         },
         [234] = {
             ["area"] = "coldridge-valley",
@@ -24070,6 +24624,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 233,
+            ["races"] = 4294967373,
         },
         [2340] = {
             ["area"] = "uldaman",
@@ -24080,6 +24635,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2339,
+            ["races"] = 8589934770,
         },
         [2341] = {
             ["area"] = "uldaman",
@@ -24089,6 +24645,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2340,
+            ["races"] = 8589934770,
         },
         [2342] = {
             ["area"] = "uldaman",
@@ -24097,14 +24654,17 @@ return {
             ["items"] = { 8026 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [235] = {
             ["area"] = "orgrimmar",
             ["enders"] = { 12696 },
+            ["exclusive"] = { 742, 6382 },
             ["givers"] = { 10880 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2361] = {
             ["area"] = "uldaman",
@@ -24114,6 +24674,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2204,
+            ["races"] = 4294967373,
         },
         [237] = {
             ["area"] = "loch-modan",
@@ -24123,6 +24684,7 @@ return {
             ["npcs"] = { 1163, 1166 },
             ["objects"] = {},
             ["prev"] = 224,
+            ["races"] = 4294967373,
         },
         [238] = {
             ["area"] = "undercity",
@@ -24133,6 +24695,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 232,
+            ["races"] = 8589934770,
         },
         [239] = {
             ["area"] = "elwynn-forest",
@@ -24143,6 +24706,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 76,
+            ["races"] = 4294967373,
         },
         [2398] = {
             ["area"] = "uldaman",
@@ -24152,6 +24716,7 @@ return {
             ["next"] = 2240,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2399] = {
             ["area"] = "teldrassil",
@@ -24161,6 +24726,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 931,
+            ["races"] = 4294967373,
         },
         [24] = {
             ["area"] = "ashenvale",
@@ -24170,6 +24736,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6383,
+            ["races"] = 8589934770,
         },
         [240] = {
             ["area"] = "duskwood",
@@ -24179,6 +24746,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93,
+            ["races"] = 4294967373,
         },
         [2418] = {
             ["area"] = "uldaman",
@@ -24197,6 +24765,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 238,
+            ["races"] = 8589934770,
         },
         [2438] = {
             ["area"] = "teldrassil",
@@ -24206,6 +24775,7 @@ return {
             ["next"] = 2459,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2439] = {
             ["area"] = "ironforge",
@@ -24215,6 +24785,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2279,
+            ["races"] = 4294967373,
         },
         [244] = {
             ["area"] = "redridge-mountains",
@@ -24224,6 +24795,7 @@ return {
             ["next"] = 246,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2440] = {
             ["area"] = "thunder-bluff",
@@ -24233,6 +24805,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2280,
+            ["races"] = 8589934770,
         },
         [245] = {
             ["area"] = "duskwood",
@@ -24241,6 +24814,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 539 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2459] = {
             ["area"] = "teldrassil",
@@ -24250,6 +24824,7 @@ return {
             ["npcs"] = { 7235 },
             ["objects"] = {},
             ["prev"] = 2438,
+            ["races"] = 4294967373,
         },
         [246] = {
             ["area"] = "redridge-mountains",
@@ -24259,6 +24834,7 @@ return {
             ["npcs"] = { 423, 424 },
             ["objects"] = {},
             ["prev"] = 244,
+            ["races"] = 4294967373,
         },
         [247] = {
             ["area"] = "ashenvale",
@@ -24267,6 +24843,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [248] = {
             ["area"] = "redridge-mountains",
@@ -24276,6 +24853,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94,
+            ["races"] = 4294967373,
         },
         [249] = {
             ["area"] = "redridge-mountains",
@@ -24285,6 +24863,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 248,
+            ["races"] = 4294967373,
         },
         [2498] = {
             ["area"] = "teldrassil",
@@ -24295,6 +24874,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 923,
+            ["races"] = 4294967373,
         },
         [2499] = {
             ["area"] = "teldrassil",
@@ -24304,6 +24884,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2498,
+            ["races"] = 4294967373,
         },
         [25] = {
             ["area"] = "ashenvale",
@@ -24312,6 +24893,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 3917 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [250] = {
             ["area"] = "loch-modan",
@@ -24321,6 +24903,7 @@ return {
             ["next"] = 199,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2500] = {
             ["area"] = "loch-modan",
@@ -24329,6 +24912,7 @@ return {
             ["items"] = { 7846, 7847, 7848 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2501] = {
             ["area"] = "loch-modan",
@@ -24338,6 +24922,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2500,
+            ["races"] = 4294967373,
+            ["skill"] = true,
         },
         [251] = {
             ["area"] = "duskwood",
@@ -24347,6 +24933,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 160,
+            ["races"] = 4294967373,
         },
         [2518] = {
             ["area"] = "darnassus",
@@ -24357,6 +24944,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2519,
+            ["races"] = 4294967373,
         },
         [2519] = {
             ["area"] = "darnassus",
@@ -24367,6 +24955,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98391,
+            ["races"] = 4294967373,
         },
         [252] = {
             ["area"] = "duskwood",
@@ -24376,6 +24965,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 401,
+            ["races"] = 4294967373,
         },
         [2520] = {
             ["area"] = "darnassus",
@@ -24385,6 +24975,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2518,
+            ["races"] = 4294967373,
         },
         [2521] = {
             ["area"] = "blasted-lands",
@@ -24402,6 +24993,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2521,
+            ["repeatable"] = true,
         },
         [2523] = {
             ["area"] = "felwood",
@@ -24410,6 +25002,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [253] = {
             ["area"] = "duskwood",
@@ -24419,6 +25012,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 252,
+            ["races"] = 4294967373,
         },
         [254] = {
             ["area"] = "duskwood",
@@ -24427,6 +25021,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2541] = {
             ["area"] = "teldrassil",
@@ -24436,6 +25031,7 @@ return {
             ["next"] = 2561,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [255] = {
             ["area"] = "loch-modan",
@@ -24444,6 +25040,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 1178, 1179, 1180 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [256] = {
             ["area"] = "loch-modan",
@@ -24452,6 +25049,7 @@ return {
             ["items"] = { 2561 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2561] = {
             ["area"] = "teldrassil",
@@ -24461,6 +25059,7 @@ return {
             ["npcs"] = { 7318 },
             ["objects"] = {},
             ["prev"] = 2541,
+            ["races"] = 4294967373,
         },
         [257] = {
             ["area"] = "loch-modan",
@@ -24470,6 +25069,7 @@ return {
             ["next"] = 258,
             ["npcs"] = { 1194 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [258] = {
             ["area"] = "loch-modan",
@@ -24479,6 +25079,7 @@ return {
             ["npcs"] = { 1192 },
             ["objects"] = {},
             ["prev"] = 257,
+            ["races"] = 4294967373,
         },
         [2581] = {
             ["area"] = "blasted-lands",
@@ -24496,6 +25097,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2581,
+            ["repeatable"] = true,
         },
         [2583] = {
             ["area"] = "blasted-lands",
@@ -24513,6 +25115,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2583,
+            ["repeatable"] = true,
         },
         [2585] = {
             ["area"] = "blasted-lands",
@@ -24530,6 +25133,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2585,
+            ["repeatable"] = true,
         },
         [2601] = {
             ["area"] = "blasted-lands",
@@ -24547,6 +25151,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2601,
+            ["repeatable"] = true,
         },
         [2603] = {
             ["area"] = "blasted-lands",
@@ -24564,6 +25169,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2603,
+            ["repeatable"] = true,
         },
         [2605] = {
             ["area"] = "tanaris",
@@ -24593,6 +25199,7 @@ return {
             ["npcs"] = { 11561 },
             ["objects"] = {},
             ["prev"] = 6141,
+            ["races"] = 4294967373,
         },
         [262] = {
             ["area"] = "duskwood",
@@ -24603,6 +25210,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 230,
+            ["races"] = 4294967373,
         },
         [2621] = {
             ["area"] = "blasted-lands",
@@ -24613,6 +25221,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2784,
+            ["races"] = 8589934770,
         },
         [2622] = {
             ["area"] = "swamp-of-sorrows",
@@ -24623,6 +25232,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2621,
+            ["races"] = 8589934770,
         },
         [2623] = {
             ["area"] = "swamp-of-sorrows",
@@ -24632,6 +25242,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2622,
+            ["races"] = 8589934770,
         },
         [263] = {
             ["area"] = "loch-modan",
@@ -24641,6 +25252,7 @@ return {
             ["npcs"] = { 1164, 1197 },
             ["objects"] = {},
             ["prev"] = 237,
+            ["races"] = 4294967373,
         },
         [264] = {
             ["area"] = "thunder-bluff",
@@ -24649,6 +25261,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2641] = {
             ["area"] = "tanaris",
@@ -24668,6 +25281,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 262,
+            ["races"] = 4294967373,
         },
         [266] = {
             ["area"] = "duskwood",
@@ -24678,6 +25292,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 265,
+            ["races"] = 4294967373,
         },
         [2661] = {
             ["area"] = "tanaris",
@@ -24705,6 +25320,7 @@ return {
             ["items"] = { 2536 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [268] = {
             ["area"] = "duskwood",
@@ -24715,6 +25331,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 453,
+            ["races"] = 4294967373,
         },
         [2681] = {
             ["area"] = "blasted-lands",
@@ -24735,6 +25352,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 323,
+            ["races"] = 4294967373,
         },
         [270] = {
             ["area"] = "duskwood",
@@ -24745,6 +25363,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 269,
+            ["races"] = 4294967373,
         },
         [2701] = {
             ["area"] = "blasted-lands",
@@ -24774,6 +25393,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 258,
+            ["races"] = 4294967373,
         },
         [2721] = {
             ["area"] = "blasted-lands",
@@ -24794,6 +25414,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 302,
+            ["races"] = 4294967373,
         },
         [274] = {
             ["area"] = "loch-modan",
@@ -24804,6 +25425,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 161,
+            ["races"] = 4294967373,
         },
         [2741] = {
             ["area"] = "tanaris",
@@ -24821,6 +25443,7 @@ return {
             ["next"] = 2782,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2743] = {
             ["area"] = "blasted-lands",
@@ -24851,6 +25474,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 350,
+            ["races"] = 4294967373,
         },
         [2746] = {
             ["area"] = "stormwind-city",
@@ -24860,6 +25484,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2745,
+            ["races"] = 4294967373,
         },
         [2747] = {
             ["area"] = "tanaris",
@@ -24869,6 +25494,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2741,
+            ["repeatable"] = true,
         },
         [2748] = {
             ["area"] = "tanaris",
@@ -24878,6 +25504,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2741,
+            ["repeatable"] = true,
         },
         [2749] = {
             ["area"] = "tanaris",
@@ -24887,6 +25514,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2741,
+            ["repeatable"] = true,
         },
         [275] = {
             ["area"] = "wetlands",
@@ -24896,6 +25524,7 @@ return {
             ["npcs"] = { 1040 },
             ["objects"] = {},
             ["prev"] = 277,
+            ["races"] = 4294967373,
         },
         [2750] = {
             ["area"] = "tanaris",
@@ -24905,6 +25534,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2741,
+            ["repeatable"] = true,
         },
         [276] = {
             ["area"] = "wetlands",
@@ -24915,6 +25545,7 @@ return {
             ["npcs"] = { 1007, 1008 },
             ["objects"] = {},
             ["prev"] = 463,
+            ["races"] = 4294967373,
         },
         [2766] = {
             ["area"] = "feralas",
@@ -24950,6 +25581,7 @@ return {
             ["next"] = 2770,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [277] = {
             ["area"] = "wetlands",
@@ -24960,6 +25592,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 276,
+            ["races"] = 4294967373,
         },
         [2770] = {
             ["area"] = "zulfarrak",
@@ -24979,6 +25612,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 274,
+            ["races"] = 4294967373,
         },
         [2781] = {
             ["area"] = "tanaris",
@@ -24996,6 +25630,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2742,
+            ["races"] = 8589934770,
         },
         [2783] = {
             ["area"] = "blasted-lands",
@@ -25005,6 +25640,7 @@ return {
             ["next"] = 2801,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2784] = {
             ["area"] = "blasted-lands",
@@ -25014,6 +25650,7 @@ return {
             ["next"] = 2621,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [279] = {
             ["area"] = "wetlands",
@@ -25023,6 +25660,7 @@ return {
             ["next"] = 281,
             ["npcs"] = { 1024 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [280] = {
             ["area"] = "loch-modan",
@@ -25033,6 +25671,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 278,
+            ["races"] = 4294967373,
         },
         [2801] = {
             ["area"] = "blasted-lands",
@@ -25053,6 +25692,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 279,
+            ["races"] = 4294967373,
         },
         [282] = {
             ["area"] = "coldridge-valley",
@@ -25063,6 +25703,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 218,
+            ["races"] = 4294967373,
         },
         [2821] = {
             ["area"] = "feralas",
@@ -25071,6 +25712,7 @@ return {
             ["items"] = { 8973 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2822] = {
             ["area"] = "feralas",
@@ -25079,6 +25721,7 @@ return {
             ["items"] = { 8973 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [283] = {
             ["area"] = "loch-modan",
@@ -25088,6 +25731,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 280,
+            ["races"] = 4294967373,
         },
         [284] = {
             ["area"] = "wetlands",
@@ -25098,6 +25742,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 281,
+            ["races"] = 4294967373,
         },
         [2841] = {
             ["area"] = "gnomeregan",
@@ -25106,6 +25751,7 @@ return {
             ["items"] = { 9153, 9299 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2842] = {
             ["area"] = "gnomeregan",
@@ -25115,6 +25761,7 @@ return {
             ["next"] = 2843,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2843] = {
             ["area"] = "gnomeregan",
@@ -25124,6 +25771,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2842,
+            ["races"] = 8589934770,
         },
         [2844] = {
             ["area"] = "feralas",
@@ -25133,6 +25781,7 @@ return {
             ["next"] = 2845,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2845] = {
             ["area"] = "feralas",
@@ -25142,6 +25791,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2844,
+            ["races"] = 4294967373,
         },
         [2846] = {
             ["area"] = "zulfarrak",
@@ -25161,6 +25811,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 284,
+            ["races"] = 4294967373,
         },
         [286] = {
             ["area"] = "wetlands",
@@ -25170,6 +25821,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 285,
+            ["races"] = 4294967373,
         },
         [2861] = {
             ["area"] = "zulfarrak",
@@ -25188,6 +25840,7 @@ return {
             ["next"] = 2863,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2863] = {
             ["area"] = "feralas",
@@ -25198,6 +25851,7 @@ return {
             ["npcs"] = { 5258 },
             ["objects"] = {},
             ["prev"] = 2862,
+            ["races"] = 8589934770,
         },
         [2864] = {
             ["area"] = "zulfarrak",
@@ -25225,6 +25879,7 @@ return {
             ["next"] = 2867,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2867] = {
             ["area"] = "feralas",
@@ -25234,6 +25889,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2866,
+            ["races"] = 4294967373,
         },
         [2869] = {
             ["area"] = "feralas",
@@ -25244,6 +25900,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3130,
+            ["races"] = 4294967373,
         },
         [287] = {
             ["area"] = "dun-morogh",
@@ -25254,6 +25911,7 @@ return {
             ["npcs"] = { 1123 },
             ["objects"] = {},
             ["prev"] = 420,
+            ["races"] = 4294967373,
         },
         [2870] = {
             ["area"] = "feralas",
@@ -25264,6 +25922,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2869,
+            ["races"] = 4294967373,
         },
         [2871] = {
             ["area"] = "feralas",
@@ -25273,6 +25932,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2870,
+            ["races"] = 4294967373,
         },
         [2872] = {
             ["area"] = "tanaris",
@@ -25325,6 +25985,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 2655, 2656 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2878] = {
             ["area"] = "felwood",
@@ -25333,6 +25994,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [2879] = {
             ["area"] = "feralas",
@@ -25343,6 +26005,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2943,
+            ["races"] = 4294967373,
         },
         [288] = {
             ["area"] = "wetlands",
@@ -25352,6 +26015,7 @@ return {
             ["next"] = 289,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2880] = {
             ["area"] = "the-hinterlands",
@@ -25360,6 +26024,7 @@ return {
             ["items"] = { 9259 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2881] = {
             ["area"] = "the-hinterlands",
@@ -25369,6 +26034,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2880,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [289] = {
             ["area"] = "wetlands",
@@ -25379,6 +26046,7 @@ return {
             ["npcs"] = { 1157, 1158 },
             ["objects"] = {},
             ["prev"] = 288,
+            ["races"] = 4294967373,
         },
         [290] = {
             ["area"] = "wetlands",
@@ -25389,6 +26057,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 289,
+            ["races"] = 4294967373,
         },
         [2902] = {
             ["area"] = "feralas",
@@ -25399,6 +26068,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2863,
+            ["races"] = 8589934770,
         },
         [2903] = {
             ["area"] = "feralas",
@@ -25408,6 +26078,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2902,
+            ["races"] = 8589934770,
         },
         [2904] = {
             ["area"] = "gnomeregan",
@@ -25425,6 +26096,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 287,
+            ["races"] = 4294967373,
         },
         [292] = {
             ["area"] = "wetlands",
@@ -25435,6 +26107,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 290,
+            ["races"] = 4294967373,
         },
         [2922] = {
             ["area"] = "gnomeregan",
@@ -25444,6 +26117,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2923,
+            ["races"] = 4294967373,
         },
         [2923] = {
             ["area"] = "gnomeregan",
@@ -25453,6 +26127,7 @@ return {
             ["next"] = 2922,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2924] = {
             ["area"] = "gnomeregan",
@@ -25462,6 +26137,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2925,
+            ["races"] = 4294967373,
         },
         [2925] = {
             ["area"] = "gnomeregan",
@@ -25471,6 +26147,7 @@ return {
             ["next"] = 2924,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2926] = {
             ["area"] = "gnomeregan",
@@ -25481,6 +26158,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2927,
+            ["races"] = 4294967373,
         },
         [2927] = {
             ["area"] = "gnomeregan",
@@ -25490,6 +26168,7 @@ return {
             ["next"] = 2926,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2928] = {
             ["area"] = "gnomeregan",
@@ -25498,6 +26177,7 @@ return {
             ["items"] = { 9309 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2929] = {
             ["area"] = "gnomeregan",
@@ -25506,6 +26186,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 7800 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [293] = {
             ["area"] = "wetlands",
@@ -25515,6 +26196,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 292,
+            ["races"] = 4294967373,
         },
         [2930] = {
             ["area"] = "gnomeregan",
@@ -25524,6 +26206,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2931,
+            ["races"] = 4294967373,
         },
         [2931] = {
             ["area"] = "gnomeregan",
@@ -25533,6 +26216,7 @@ return {
             ["next"] = 2930,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2932] = {
             ["area"] = "the-hinterlands",
@@ -25541,6 +26225,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2933] = {
             ["area"] = "the-hinterlands",
@@ -25550,6 +26235,7 @@ return {
             ["next"] = 2934,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2934] = {
             ["area"] = "the-hinterlands",
@@ -25560,6 +26246,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2933,
+            ["races"] = 8589934770,
         },
         [2935] = {
             ["area"] = "the-hinterlands",
@@ -25570,6 +26257,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2934,
+            ["races"] = 8589934770,
         },
         [2936] = {
             ["area"] = "zulfarrak",
@@ -25580,6 +26268,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2935,
+            ["races"] = 8589934770,
         },
         [2937] = {
             ["area"] = "the-hinterlands",
@@ -25589,6 +26278,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2936,
+            ["races"] = 8589934770,
         },
         [2938] = {
             ["area"] = "the-hinterlands",
@@ -25598,6 +26288,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2937,
+            ["races"] = 8589934770,
         },
         [2939] = {
             ["area"] = "feralas",
@@ -25606,6 +26297,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [294] = {
             ["area"] = "wetlands",
@@ -25615,6 +26307,7 @@ return {
             ["next"] = 295,
             ["npcs"] = { 1020, 1021 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2940] = {
             ["area"] = "feralas",
@@ -25625,6 +26318,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2939,
+            ["races"] = 4294967373,
         },
         [2941] = {
             ["area"] = "feralas",
@@ -25635,6 +26329,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2940,
+            ["races"] = 4294967373,
         },
         [2942] = {
             ["area"] = "feralas",
@@ -25644,6 +26339,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2879,
+            ["races"] = 4294967373,
         },
         [2943] = {
             ["area"] = "feralas",
@@ -25653,6 +26349,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2944,
+            ["races"] = 4294967373,
         },
         [2944] = {
             ["area"] = "feralas",
@@ -25663,6 +26360,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2941,
+            ["races"] = 4294967373,
         },
         [2945] = {
             ["area"] = "gnomeregan",
@@ -25680,6 +26378,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2963,
+            ["races"] = 4294967373,
         },
         [2947] = {
             ["area"] = "gnomeregan",
@@ -25690,6 +26389,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2945,
+            ["races"] = 4294967373,
         },
         [2948] = {
             ["area"] = "ironforge",
@@ -25699,6 +26399,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2947,
+            ["races"] = 4294967373,
         },
         [2949] = {
             ["area"] = "gnomeregan",
@@ -25709,6 +26410,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2945,
+            ["races"] = 8589934770,
         },
         [295] = {
             ["area"] = "wetlands",
@@ -25719,6 +26421,7 @@ return {
             ["npcs"] = { 1022, 1023 },
             ["objects"] = {},
             ["prev"] = 294,
+            ["races"] = 4294967373,
         },
         [2950] = {
             ["area"] = "orgrimmar",
@@ -25728,6 +26431,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2949,
+            ["races"] = 8589934770,
         },
         [2951] = {
             ["area"] = "gnomeregan",
@@ -25754,6 +26458,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2952,
+            ["repeatable"] = true,
         },
         [2954] = {
             ["area"] = "tanaris",
@@ -25772,6 +26477,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 295,
+            ["races"] = 4294967373,
         },
         [2962] = {
             ["area"] = "gnomeregan",
@@ -25781,6 +26487,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2926,
+            ["races"] = 4294967373,
         },
         [2963] = {
             ["area"] = "ironforge",
@@ -25791,6 +26498,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2439,
+            ["races"] = 4294967373,
         },
         [2964] = {
             ["area"] = "ironforge",
@@ -25800,6 +26508,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2977,
+            ["races"] = 4294967373,
         },
         [2965] = {
             ["area"] = "thunder-bluff",
@@ -25810,6 +26519,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2440,
+            ["races"] = 8589934770,
         },
         [2966] = {
             ["area"] = "thunder-bluff",
@@ -25819,6 +26529,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2965,
+            ["races"] = 8589934770,
         },
         [2967] = {
             ["area"] = "thunder-bluff",
@@ -25829,6 +26540,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2954,
+            ["races"] = 8589934770,
         },
         [2968] = {
             ["area"] = "thunder-bluff",
@@ -25838,6 +26550,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2967,
+            ["races"] = 8589934770,
         },
         [2969] = {
             ["area"] = "feralas",
@@ -25846,6 +26559,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [297] = {
             ["area"] = "loch-modan",
@@ -25855,6 +26569,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 436,
+            ["races"] = 4294967373,
         },
         [2970] = {
             ["area"] = "feralas",
@@ -25864,6 +26579,7 @@ return {
             ["npcs"] = { 7725, 7726, 7727 },
             ["objects"] = {},
             ["prev"] = 2969,
+            ["races"] = 4294967373,
         },
         [2972] = {
             ["area"] = "feralas",
@@ -25873,6 +26589,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2970,
+            ["races"] = 4294967373,
         },
         [2973] = {
             ["area"] = "feralas",
@@ -25882,6 +26599,7 @@ return {
             ["next"] = 2974,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2974] = {
             ["area"] = "feralas",
@@ -25892,6 +26610,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2973,
+            ["races"] = 8589934770,
         },
         [2975] = {
             ["area"] = "feralas",
@@ -25902,6 +26621,7 @@ return {
             ["npcs"] = { 5229, 5232, 5237 },
             ["objects"] = {},
             ["prev"] = 2981,
+            ["races"] = 8589934770,
         },
         [2976] = {
             ["area"] = "feralas",
@@ -25911,6 +26631,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2974,
+            ["races"] = 8589934770,
         },
         [2977] = {
             ["area"] = "ironforge",
@@ -25921,6 +26642,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2954,
+            ["races"] = 4294967373,
         },
         [2978] = {
             ["area"] = "feralas",
@@ -25930,6 +26652,7 @@ return {
             ["next"] = 2979,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2979] = {
             ["area"] = "feralas",
@@ -25940,6 +26663,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2978,
+            ["races"] = 8589934770,
         },
         [298] = {
             ["area"] = "loch-modan",
@@ -25949,6 +26673,7 @@ return {
             ["next"] = 301,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2980] = {
             ["area"] = "feralas",
@@ -25958,6 +26683,7 @@ return {
             ["npcs"] = { 5234, 5236, 5240 },
             ["objects"] = {},
             ["prev"] = 2975,
+            ["races"] = 8589934770,
         },
         [2981] = {
             ["area"] = "orgrimmar",
@@ -25967,6 +26693,7 @@ return {
             ["next"] = 2975,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2982] = {
             ["area"] = "feralas",
@@ -25975,42 +26702,55 @@ return {
             ["items"] = {},
             ["npcs"] = { 5232, 5236, 5240 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2983] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5907 },
+            ["exclusive"] = { 1522, 1523, 2984 },
             ["givers"] = { 3173 },
             ["items"] = {},
             ["next"] = 1524,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2984] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5907 },
+            ["exclusive"] = { 1522, 1523, 2983 },
             ["givers"] = { 3066 },
             ["items"] = {},
             ["next"] = 1524,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2985] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5901 },
+            ["exclusive"] = { 1528, 1529, 2986 },
             ["givers"] = { 3173 },
             ["items"] = {},
             ["next"] = 1530,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2986] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5901 },
+            ["exclusive"] = { 1528, 1529, 2985 },
             ["givers"] = { 3066 },
             ["items"] = {},
             ["next"] = 1530,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2987] = {
             ["area"] = "feralas",
@@ -26019,6 +26759,7 @@ return {
             ["items"] = { 9463 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [2988] = {
             ["area"] = "the-hinterlands",
@@ -26028,6 +26769,7 @@ return {
             ["next"] = 2989,
             ["npcs"] = {},
             ["objects"] = { 144066, 144067, 144068 },
+            ["races"] = 4294967373,
         },
         [2989] = {
             ["area"] = "the-hinterlands",
@@ -26038,6 +26780,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2988,
+            ["races"] = 4294967373,
         },
         [299] = {
             ["area"] = "wetlands",
@@ -26046,6 +26789,7 @@ return {
             ["items"] = { 2658, 2659, 2660, 2661 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [2990] = {
             ["area"] = "the-hinterlands",
@@ -26056,6 +26800,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2989,
+            ["races"] = 4294967373,
         },
         [2991] = {
             ["area"] = "zulfarrak",
@@ -26066,6 +26811,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2990,
+            ["races"] = 4294967373,
         },
         [2992] = {
             ["area"] = "the-hinterlands",
@@ -26076,6 +26822,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2991,
+            ["races"] = 4294967373,
         },
         [2993] = {
             ["area"] = "the-hinterlands",
@@ -26086,6 +26833,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2992,
+            ["races"] = 4294967373,
         },
         [2994] = {
             ["area"] = "the-hinterlands",
@@ -26095,6 +26843,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 144070 },
             ["prev"] = 2993,
+            ["races"] = 4294967373,
         },
         [2995] = {
             ["area"] = "undercity",
@@ -26103,6 +26852,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = { 144071, 144072, 144073 },
+            ["races"] = 8589934770,
         },
         [3002] = {
             ["area"] = "feralas",
@@ -26112,6 +26862,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2979,
+            ["races"] = 8589934770,
         },
         [301] = {
             ["area"] = "loch-modan",
@@ -26122,6 +26873,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 298,
+            ["races"] = 4294967373,
         },
         [302] = {
             ["area"] = "loch-modan",
@@ -26132,6 +26884,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 301,
+            ["races"] = 4294967373,
         },
         [3022] = {
             ["area"] = "tanaris",
@@ -26140,6 +26893,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [303] = {
             ["area"] = "wetlands",
@@ -26148,6 +26902,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 1051, 1052, 1053, 1054 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [304] = {
             ["area"] = "wetlands",
@@ -26156,6 +26911,7 @@ return {
             ["items"] = { 3639 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3042] = {
             ["area"] = "zulfarrak",
@@ -26174,6 +26930,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98461,
+            ["races"] = 4294967373,
         },
         [306] = {
             ["area"] = "wetlands",
@@ -26183,6 +26940,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 305,
+            ["races"] = 4294967373,
         },
         [3062] = {
             ["area"] = "feralas",
@@ -26191,6 +26949,7 @@ return {
             ["items"] = { 9528 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3063] = {
             ["area"] = "feralas",
@@ -26199,6 +26958,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 5362, 5363, 5364, 5366 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [307] = {
             ["area"] = "loch-modan",
@@ -26207,6 +26967,7 @@ return {
             ["items"] = { 2640 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [308] = {
             ["area"] = "dun-morogh",
@@ -26216,51 +26977,63 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 403,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [3082] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3154 },
             ["givers"] = { 3143 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 788,
+            ["races"] = 128,
         },
         [3084] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 3157 },
             ["givers"] = { 3143 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 788,
+            ["races"] = 128,
         },
         [3086] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 5884 },
             ["givers"] = { 3143 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 788,
+            ["races"] = 128,
         },
         [3087] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3154 },
             ["givers"] = { 3143 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 788,
+            ["races"] = 2,
         },
         [3089] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 3157 },
             ["givers"] = { 3143 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 788,
+            ["races"] = 2,
         },
         [309] = {
             ["area"] = "loch-modan",
@@ -26270,33 +27043,40 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 454,
+            ["races"] = 4294967373,
         },
         [3092] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3061 },
             ["givers"] = { 2980 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 747,
+            ["races"] = 32,
         },
         [3093] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 3062 },
             ["givers"] = { 2980 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 747,
+            ["races"] = 32,
         },
         [3098] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 2124 },
             ["givers"] = { 1569 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 364,
+            ["races"] = 16,
         },
         [310] = {
             ["area"] = "dun-morogh",
@@ -26306,24 +27086,29 @@ return {
             ["next"] = 311,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3104] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 198 },
             ["givers"] = { 197 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7,
+            ["races"] = 1,
         },
         [3108] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 895 },
             ["givers"] = { 658 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 179,
+            ["races"] = 4,
         },
         [311] = {
             ["area"] = "dun-morogh",
@@ -26333,24 +27118,29 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 310,
+            ["races"] = 4294967373,
         },
         [3114] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 944 },
             ["givers"] = { 658 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 179,
+            ["races"] = 64,
         },
         [3117] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3596 },
             ["givers"] = { 2079 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 456,
+            ["races"] = 8,
         },
         [312] = {
             ["area"] = "dun-morogh",
@@ -26359,6 +27149,7 @@ return {
             ["items"] = { 2667 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3121] = {
             ["area"] = "feralas",
@@ -26368,6 +27159,7 @@ return {
             ["next"] = 3122,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3122] = {
             ["area"] = "feralas",
@@ -26377,6 +27169,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3121,
+            ["races"] = 8589934770,
         },
         [3123] = {
             ["area"] = "feralas",
@@ -26387,6 +27180,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3122,
+            ["races"] = 8589934770,
         },
         [3124] = {
             ["area"] = "feralas",
@@ -26397,6 +27191,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3123,
+            ["races"] = 8589934770,
         },
         [3125] = {
             ["area"] = "feralas",
@@ -26407,6 +27202,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3124,
+            ["races"] = 8589934770,
         },
         [3126] = {
             ["area"] = "feralas",
@@ -26417,6 +27213,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3125,
+            ["races"] = 8589934770,
         },
         [3127] = {
             ["area"] = "feralas",
@@ -26426,6 +27223,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3126,
+            ["races"] = 8589934770,
         },
         [3128] = {
             ["area"] = "feralas",
@@ -26434,6 +27232,7 @@ return {
             ["items"] = { 9589, 9590, 9591, 9592 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3129] = {
             ["area"] = "feralas",
@@ -26442,6 +27241,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [313] = {
             ["area"] = "dun-morogh",
@@ -26450,6 +27250,7 @@ return {
             ["items"] = { 2671 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3130] = {
             ["area"] = "feralas",
@@ -26460,6 +27261,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2867,
+            ["races"] = 4294967373,
         },
         [314] = {
             ["area"] = "dun-morogh",
@@ -26468,6 +27270,7 @@ return {
             ["items"] = { 3627 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3141] = {
             ["area"] = "azshara",
@@ -26487,6 +27290,7 @@ return {
             ["next"] = 413,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3161] = {
             ["area"] = "tanaris",
@@ -26504,6 +27308,7 @@ return {
             ["next"] = 318,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [318] = {
             ["area"] = "dun-morogh",
@@ -26514,6 +27319,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 317,
+            ["races"] = 4294967373,
         },
         [3181] = {
             ["area"] = "searing-gorge",
@@ -26523,6 +27329,7 @@ return {
             ["next"] = 3182,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3182] = {
             ["area"] = "loch-modan",
@@ -26532,6 +27339,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3181,
+            ["races"] = 4294967373,
         },
         [319] = {
             ["area"] = "dun-morogh",
@@ -26542,6 +27350,7 @@ return {
             ["npcs"] = { 1127, 1196, 1201 },
             ["objects"] = {},
             ["prev"] = 318,
+            ["races"] = 4294967373,
         },
         [32] = {
             ["area"] = "tanaris",
@@ -26551,6 +27360,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 113,
+            ["races"] = 8589934770,
         },
         [320] = {
             ["area"] = "dun-morogh",
@@ -26560,6 +27370,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 319,
+            ["races"] = 4294967373,
         },
         [3201] = {
             ["area"] = "ironforge",
@@ -26569,6 +27380,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3182,
+            ["races"] = 4294967373,
         },
         [321] = {
             ["area"] = "duskwood",
@@ -26579,6 +27391,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 270,
+            ["races"] = 4294967373,
         },
         [322] = {
             ["area"] = "duskwood",
@@ -26589,6 +27402,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 324,
+            ["races"] = 4294967373,
         },
         [3221] = {
             ["area"] = "silverpine-forest",
@@ -26599,6 +27413,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 449,
+            ["races"] = 8589934770,
         },
         [323] = {
             ["area"] = "duskwood",
@@ -26609,6 +27424,7 @@ return {
             ["npcs"] = { 785, 787, 1110 },
             ["objects"] = {},
             ["prev"] = 268,
+            ["races"] = 4294967373,
         },
         [324] = {
             ["area"] = "duskwood",
@@ -26619,6 +27435,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 321,
+            ["races"] = 4294967373,
         },
         [325] = {
             ["area"] = "duskwood",
@@ -26629,6 +27446,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 322,
+            ["races"] = 4294967373,
         },
         [3261] = {
             ["area"] = "the-barrens",
@@ -26639,6 +27457,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 905,
+            ["races"] = 8589934770,
         },
         [328] = {
             ["area"] = "stranglethorn-vale",
@@ -26649,6 +27468,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 200,
+            ["races"] = 4294967373,
         },
         [3281] = {
             ["area"] = "the-barrens",
@@ -26658,6 +27478,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 869,
+            ["races"] = 8589934770,
         },
         [329] = {
             ["area"] = "stranglethorn-vale",
@@ -26668,6 +27489,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 328,
+            ["races"] = 4294967373,
         },
         [33] = {
             ["area"] = "northshire-valley",
@@ -26677,6 +27499,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5261,
+            ["races"] = 4294967373,
         },
         [330] = {
             ["area"] = "stranglethorn-vale",
@@ -26687,6 +27510,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 329,
+            ["races"] = 4294967373,
         },
         [3301] = {
             ["area"] = "the-barrens",
@@ -26696,6 +27520,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 880,
+            ["races"] = 8589934770,
         },
         [331] = {
             ["area"] = "stranglethorn-vale",
@@ -26705,6 +27530,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 330,
+            ["races"] = 4294967373,
         },
         [332] = {
             ["area"] = "stormwind-city",
@@ -26713,6 +27539,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [333] = {
             ["area"] = "stormwind-city",
@@ -26721,6 +27548,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [334] = {
             ["area"] = "stormwind-city",
@@ -26729,6 +27557,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3341] = {
             ["area"] = "razorfen-downs",
@@ -26737,6 +27566,7 @@ return {
             ["items"] = { 10420 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [335] = {
             ["area"] = "stormwind-city",
@@ -26746,6 +27576,7 @@ return {
             ["next"] = 336,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [336] = {
             ["area"] = "stormwind-city",
@@ -26755,6 +27586,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 335,
+            ["races"] = 4294967373,
         },
         [3361] = {
             ["area"] = "coldridge-valley",
@@ -26763,6 +27595,7 @@ return {
             ["items"] = { 10438, 16313, 16314 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3362] = {
             ["area"] = "tanaris",
@@ -26779,6 +27612,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [3364] = {
             ["area"] = "coldridge-valley",
@@ -26787,6 +27621,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3365] = {
             ["area"] = "coldridge-valley",
@@ -26796,6 +27631,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3364,
+            ["races"] = 4294967373,
         },
         [3367] = {
             ["area"] = "searing-gorge",
@@ -26805,6 +27641,7 @@ return {
             ["next"] = 3368,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3368] = {
             ["area"] = "searing-gorge",
@@ -26815,6 +27652,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3367,
+            ["races"] = 4294967373,
         },
         [3369] = {
             ["area"] = "the-barrens",
@@ -26824,6 +27662,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6981,
+            ["races"] = 8589934770,
         },
         [337] = {
             ["area"] = "duskwood",
@@ -26833,6 +27672,7 @@ return {
             ["next"] = 538,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3370] = {
             ["area"] = "the-barrens",
@@ -26842,6 +27682,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6981,
+            ["races"] = 4294967373,
         },
         [3371] = {
             ["area"] = "ironforge",
@@ -26852,6 +27693,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3368,
+            ["races"] = 4294967373,
         },
         [3372] = {
             ["area"] = "searing-gorge",
@@ -26861,6 +27703,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3371,
+            ["races"] = 4294967373,
         },
         [3373] = {
             ["area"] = "sunken-temple",
@@ -26886,6 +27729,8 @@ return {
             ["items"] = { 1708, 3827, 3857 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [3376] = {
             ["area"] = "red-cloud-mesa",
@@ -26894,6 +27739,7 @@ return {
             ["items"] = { 10459 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3377] = {
             ["area"] = "searing-gorge",
@@ -26903,6 +27749,7 @@ return {
             ["next"] = 3378,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3378] = {
             ["area"] = "searing-gorge",
@@ -26912,6 +27759,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3377,
+            ["races"] = 4294967373,
         },
         [338] = {
             ["area"] = "stranglethorn-vale",
@@ -26930,6 +27778,7 @@ return {
             ["next"] = 3444,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3382] = {
             ["area"] = "azshara",
@@ -26938,6 +27787,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [339] = {
             ["area"] = "stranglethorn-vale",
@@ -26954,6 +27804,7 @@ return {
             ["items"] = { 3631 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [340] = {
             ["area"] = "stranglethorn-vale",
@@ -26986,6 +27837,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [343] = {
             ["area"] = "stormwind-city",
@@ -26995,6 +27847,7 @@ return {
             ["next"] = 344,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [344] = {
             ["area"] = "stormwind-city",
@@ -27005,6 +27858,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 343,
+            ["races"] = 4294967373,
         },
         [3441] = {
             ["area"] = "searing-gorge",
@@ -27051,6 +27905,7 @@ return {
             ["next"] = 3444,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3446] = {
             ["area"] = "sunken-temple",
@@ -27078,6 +27933,7 @@ return {
             ["next"] = 3449,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3449] = {
             ["area"] = "ironforge",
@@ -27088,6 +27944,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3448,
+            ["races"] = 4294967373,
         },
         [345] = {
             ["area"] = "stormwind-city",
@@ -27098,6 +27955,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 344,
+            ["races"] = 4294967373,
         },
         [3450] = {
             ["area"] = "ironforge",
@@ -27108,6 +27966,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3448,
+            ["races"] = 4294967373,
         },
         [3451] = {
             ["area"] = "ironforge",
@@ -27117,6 +27976,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3450,
+            ["races"] = 4294967373,
         },
         [3452] = {
             ["area"] = "searing-gorge",
@@ -27155,6 +28015,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 347,
+            ["races"] = 4294967373,
         },
         [3461] = {
             ["area"] = "ironforge",
@@ -27164,6 +28025,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3449,
+            ["races"] = 4294967373,
         },
         [3462] = {
             ["area"] = "searing-gorge",
@@ -27193,6 +28055,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 345,
+            ["races"] = 4294967373,
         },
         [348] = {
             ["area"] = "stranglethorn-vale",
@@ -27219,6 +28082,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3451,
+            ["races"] = 4294967373,
         },
         [349] = {
             ["area"] = "stranglethorn-vale",
@@ -27227,6 +28091,7 @@ return {
             ["items"] = { 2799 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [35] = {
             ["area"] = "elwynn-forest",
@@ -27237,6 +28102,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 40,
+            ["races"] = 4294967373,
         },
         [350] = {
             ["area"] = "stormwind-city",
@@ -27247,6 +28113,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 393,
+            ["races"] = 4294967373,
         },
         [3501] = {
             ["area"] = "blasted-lands",
@@ -27265,6 +28132,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3501,
+            ["repeatable"] = true,
         },
         [3503] = {
             ["area"] = "azshara",
@@ -27273,6 +28141,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [3504] = {
             ["area"] = "orgrimmar",
@@ -27282,6 +28151,7 @@ return {
             ["next"] = 3505,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3505] = {
             ["area"] = "orgrimmar",
@@ -27292,6 +28162,7 @@ return {
             ["npcs"] = { 6198, 6199 },
             ["objects"] = {},
             ["prev"] = 3504,
+            ["races"] = 8589934770,
         },
         [3506] = {
             ["area"] = "orgrimmar",
@@ -27302,6 +28173,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3505,
+            ["races"] = 8589934770,
         },
         [3507] = {
             ["area"] = "orgrimmar",
@@ -27311,6 +28183,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3506,
+            ["races"] = 8589934770,
         },
         [3508] = {
             ["area"] = "azshara",
@@ -27378,6 +28251,7 @@ return {
             ["next"] = 3514,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3514] = {
             ["area"] = "the-barrens",
@@ -27387,6 +28261,7 @@ return {
             ["npcs"] = { 8518 },
             ["objects"] = {},
             ["prev"] = 3513,
+            ["races"] = 8589934770,
         },
         [3517] = {
             ["area"] = "azshara",
@@ -27395,6 +28270,7 @@ return {
             ["items"] = { 10538, 10539, 10540, 10541 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3518] = {
             ["area"] = "azshara",
@@ -27405,6 +28281,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3517,
+            ["races"] = 8589934770,
         },
         [3519] = {
             ["area"] = "shadowglen",
@@ -27415,6 +28292,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4495,
+            ["races"] = 4294967373,
         },
         [3520] = {
             ["area"] = "tanaris",
@@ -27434,6 +28312,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3519,
+            ["races"] = 4294967373,
         },
         [3522] = {
             ["area"] = "shadowglen",
@@ -27443,6 +28322,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3521,
+            ["races"] = 4294967373,
         },
         [3523] = {
             ["area"] = "razorfen-downs",
@@ -27461,6 +28341,7 @@ return {
             ["next"] = 4681,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3525] = {
             ["area"] = "razorfen-downs",
@@ -27498,6 +28379,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1097,
+            ["races"] = 4294967373,
         },
         [354] = {
             ["area"] = "tirisfal-glades",
@@ -27506,6 +28388,7 @@ return {
             ["items"] = { 2828, 2829, 2830 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3541] = {
             ["area"] = "azshara",
@@ -27516,6 +28399,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3517,
+            ["races"] = 8589934770,
         },
         [3542] = {
             ["area"] = "azshara",
@@ -27526,6 +28410,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3517,
+            ["races"] = 8589934770,
         },
         [355] = {
             ["area"] = "tirisfal-glades",
@@ -27536,6 +28421,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 354,
+            ["races"] = 8589934770,
         },
         [356] = {
             ["area"] = "tirisfal-glades",
@@ -27544,6 +28430,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 1529, 1532 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3561] = {
             ["area"] = "azshara",
@@ -27554,6 +28441,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3517,
+            ["races"] = 8589934770,
         },
         [3562] = {
             ["area"] = "azshara",
@@ -27563,6 +28451,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3518,
+            ["races"] = 8589934770,
         },
         [3563] = {
             ["area"] = "azshara",
@@ -27572,6 +28461,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3541,
+            ["races"] = 8589934770,
         },
         [3564] = {
             ["area"] = "azshara",
@@ -27581,6 +28471,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3542,
+            ["races"] = 8589934770,
         },
         [3565] = {
             ["area"] = "azshara",
@@ -27590,6 +28481,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3561,
+            ["races"] = 8589934770,
         },
         [3566] = {
             ["area"] = "searing-gorge",
@@ -27599,6 +28491,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3372,
+            ["races"] = 4294967373,
         },
         [3567] = {
             ["area"] = "feralas",
@@ -27607,6 +28500,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [3568] = {
             ["area"] = "undercity",
@@ -27615,6 +28509,7 @@ return {
             ["items"] = { 10691, 10692, 10693, 10694 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3569] = {
             ["area"] = "undercity",
@@ -27624,6 +28519,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3568,
+            ["races"] = 8589934770,
         },
         [357] = {
             ["area"] = "undercity",
@@ -27634,6 +28530,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 405,
+            ["races"] = 8589934770,
         },
         [3570] = {
             ["area"] = "undercity",
@@ -27643,6 +28540,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3569,
+            ["races"] = 8589934770,
         },
         [358] = {
             ["area"] = "tirisfal-glades",
@@ -27651,6 +28549,7 @@ return {
             ["items"] = { 2834 },
             ["npcs"] = { 1675, 1941 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [359] = {
             ["area"] = "tirisfal-glades",
@@ -27661,6 +28560,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 358,
+            ["races"] = 8589934770,
         },
         [36] = {
             ["area"] = "westfall",
@@ -27670,6 +28570,7 @@ return {
             ["next"] = 38,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [360] = {
             ["area"] = "tirisfal-glades",
@@ -27679,6 +28580,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 359,
+            ["races"] = 8589934770,
         },
         [3601] = {
             ["area"] = "azshara",
@@ -27704,6 +28606,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [362] = {
             ["area"] = "tirisfal-glades",
@@ -27712,6 +28615,7 @@ return {
             ["items"] = { 2831 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3621] = {
             ["area"] = "azshara",
@@ -27770,6 +28674,7 @@ return {
             ["next"] = 364,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 16,
         },
         [3636] = {
             ["area"] = "razorfen-downs",
@@ -27778,6 +28683,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 7358 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [364] = {
             ["area"] = "deathknell",
@@ -27787,6 +28693,7 @@ return {
             ["npcs"] = { 1501, 1502 },
             ["objects"] = {},
             ["prev"] = 363,
+            ["races"] = 8589934770,
         },
         [365] = {
             ["area"] = "tirisfal-glades",
@@ -27796,6 +28703,7 @@ return {
             ["next"] = 407,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [366] = {
             ["area"] = "tirisfal-glades",
@@ -27806,6 +28714,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 357,
+            ["races"] = 8589934770,
         },
         [367] = {
             ["area"] = "tirisfal-glades",
@@ -27815,6 +28724,7 @@ return {
             ["next"] = 368,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 16,
         },
         [368] = {
             ["area"] = "tirisfal-glades",
@@ -27825,6 +28735,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 367,
+            ["races"] = 16,
         },
         [369] = {
             ["area"] = "tirisfal-glades",
@@ -27835,6 +28746,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 368,
+            ["races"] = 16,
         },
         [37] = {
             ["area"] = "elwynn-forest",
@@ -27845,6 +28757,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 35,
+            ["races"] = 4294967373,
         },
         [370] = {
             ["area"] = "tirisfal-glades",
@@ -27855,6 +28768,7 @@ return {
             ["npcs"] = { 1536, 1537, 1662 },
             ["objects"] = {},
             ["prev"] = 427,
+            ["races"] = 8589934770,
         },
         [3701] = {
             ["area"] = "ironforge",
@@ -27864,6 +28778,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 153556 },
             ["prev"] = 3702,
+            ["races"] = 4294967373,
         },
         [3702] = {
             ["area"] = "ironforge",
@@ -27873,6 +28788,7 @@ return {
             ["next"] = 3701,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [371] = {
             ["area"] = "tirisfal-glades",
@@ -27883,6 +28799,7 @@ return {
             ["npcs"] = { 1538, 1664 },
             ["objects"] = {},
             ["prev"] = 370,
+            ["races"] = 8589934770,
         },
         [372] = {
             ["area"] = "tirisfal-glades",
@@ -27892,6 +28809,7 @@ return {
             ["npcs"] = { 1660, 1665 },
             ["objects"] = {},
             ["prev"] = 371,
+            ["races"] = 8589934770,
         },
         [373] = {
             ["area"] = "stormwind-city",
@@ -27901,6 +28819,7 @@ return {
             ["next"] = 389,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [374] = {
             ["area"] = "tirisfal-glades",
@@ -27910,6 +28829,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 427,
+            ["races"] = 8589934770,
         },
         [3741] = {
             ["area"] = "redridge-mountains",
@@ -27926,6 +28846,7 @@ return {
             ["items"] = { 2320, 2876 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [376] = {
             ["area"] = "deathknell",
@@ -27934,6 +28855,7 @@ return {
             ["items"] = { 3264, 3265 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3761] = {
             ["area"] = "thunder-bluff",
@@ -27942,24 +28864,29 @@ return {
             ["items"] = { 11018 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3762] = {
             ["area"] = "thunder-bluff",
             ["enders"] = { 5769 },
+            ["exclusive"] = { 936, 3784 },
             ["givers"] = { 6746 },
             ["items"] = {},
             ["next"] = 3761,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3763] = {
             ["area"] = "darnassus",
             ["enders"] = { 3516 },
+            ["exclusive"] = { 3789, 3790 },
             ["givers"] = { 6735 },
             ["items"] = {},
             ["next"] = 3764,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3764] = {
             ["area"] = "darnassus",
@@ -27968,6 +28895,7 @@ return {
             ["items"] = { 11018 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3765] = {
             ["area"] = "stormwind-city",
@@ -27977,6 +28905,7 @@ return {
             ["next"] = 1275,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3781] = {
             ["area"] = "darnassus",
@@ -27987,6 +28916,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3764,
+            ["races"] = 4294967373,
         },
         [3782] = {
             ["area"] = "thunder-bluff",
@@ -27997,6 +28927,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3761,
+            ["races"] = 8589934770,
         },
         [3783] = {
             ["area"] = "winterspring",
@@ -28010,11 +28941,13 @@ return {
         [3784] = {
             ["area"] = "undercity",
             ["enders"] = { 5769 },
+            ["exclusive"] = { 936, 3762 },
             ["givers"] = { 6741 },
             ["items"] = {},
             ["next"] = 3761,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3785] = {
             ["area"] = "darnassus",
@@ -28024,6 +28957,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3781,
+            ["races"] = 4294967373,
         },
         [3786] = {
             ["area"] = "thunder-bluff",
@@ -28033,25 +28967,30 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3782,
+            ["races"] = 8589934770,
         },
         [3787] = {
             ["area"] = "stormwind-city",
             ["enders"] = { 7879 },
+            ["exclusive"] = { 3788 },
             ["givers"] = { 5566 },
             ["items"] = {},
             ["next"] = 3791,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3785,
+            ["races"] = 4294967373,
         },
         [3789] = {
             ["area"] = "stormwind-city",
             ["enders"] = { 3516 },
+            ["exclusive"] = { 3763, 3790 },
             ["givers"] = { 6740 },
             ["items"] = {},
             ["next"] = 3764,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [379] = {
             ["area"] = "tanaris",
@@ -28061,15 +29000,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 243,
+            ["races"] = 8589934770,
         },
         [3790] = {
             ["area"] = "ironforge",
             ["enders"] = { 3516 },
+            ["exclusive"] = { 3763, 3789 },
             ["givers"] = { 5111 },
             ["items"] = {},
             ["next"] = 3764,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [38] = {
             ["area"] = "westfall",
@@ -28079,6 +29021,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 36,
+            ["races"] = 4294967373,
         },
         [380] = {
             ["area"] = "deathknell",
@@ -28089,6 +29032,7 @@ return {
             ["npcs"] = { 1504, 1505 },
             ["objects"] = {},
             ["prev"] = 376,
+            ["races"] = 8589934770,
         },
         [3801] = {
             ["area"] = "blackrock-depths",
@@ -28116,6 +29060,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3785,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [3804] = {
             ["area"] = "thunder-bluff",
@@ -28125,6 +29071,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3786,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [381] = {
             ["area"] = "deathknell",
@@ -28135,6 +29083,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 380,
+            ["races"] = 8589934770,
         },
         [382] = {
             ["area"] = "deathknell",
@@ -28145,6 +29094,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 381,
+            ["races"] = 8589934770,
         },
         [3821] = {
             ["area"] = "badlands",
@@ -28154,6 +29104,7 @@ return {
             ["next"] = 3822,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3822] = {
             ["area"] = "burning-steppes",
@@ -28163,6 +29114,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3821,
+            ["races"] = 8589934770,
         },
         [3823] = {
             ["area"] = "burning-steppes",
@@ -28172,6 +29124,7 @@ return {
             ["next"] = 3824,
             ["npcs"] = { 7033, 7034, 7035 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3824] = {
             ["area"] = "burning-steppes",
@@ -28182,6 +29135,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3823,
+            ["races"] = 4294967373,
         },
         [3825] = {
             ["area"] = "burning-steppes",
@@ -28191,6 +29145,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 160840 },
             ["prev"] = 3824,
+            ["races"] = 4294967373,
         },
         [383] = {
             ["area"] = "deathknell",
@@ -28200,6 +29155,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 382,
+            ["races"] = 8589934770,
         },
         [384] = {
             ["area"] = "dun-morogh",
@@ -28208,6 +29164,7 @@ return {
             ["items"] = { 2886, 2894 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3841] = {
             ["area"] = "feralas",
@@ -28218,6 +29175,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2972,
+            ["races"] = 4294967373,
         },
         [3842] = {
             ["area"] = "feralas",
@@ -28227,6 +29185,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3841,
+            ["races"] = 4294967373,
         },
         [3843] = {
             ["area"] = "feralas",
@@ -28237,6 +29196,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3842,
+            ["races"] = 4294967373,
         },
         [3844] = {
             ["area"] = "ungoro-crater",
@@ -28264,6 +29224,7 @@ return {
             ["items"] = { 2924, 2925 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [3881] = {
             ["area"] = "ungoro-crater",
@@ -28306,6 +29267,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 373,
+            ["races"] = 4294967373,
         },
         [39] = {
             ["area"] = "elwynn-forest",
@@ -28316,6 +29278,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 71,
+            ["races"] = 4294967373,
         },
         [3901] = {
             ["area"] = "deathknell",
@@ -28325,6 +29288,7 @@ return {
             ["npcs"] = { 1890 },
             ["objects"] = {},
             ["prev"] = 364,
+            ["races"] = 8589934770,
         },
         [3902] = {
             ["area"] = "deathknell",
@@ -28334,6 +29298,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 376,
+            ["races"] = 8589934770,
         },
         [3903] = {
             ["area"] = "northshire-valley",
@@ -28344,6 +29309,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 33,
+            ["races"] = 4294967373,
         },
         [3904] = {
             ["area"] = "northshire-valley",
@@ -28354,6 +29320,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3903,
+            ["races"] = 4294967373,
         },
         [3905] = {
             ["area"] = "northshire-valley",
@@ -28363,6 +29330,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3904,
+            ["races"] = 4294967373,
         },
         [3906] = {
             ["area"] = "blackrock-mountain",
@@ -28372,6 +29340,7 @@ return {
             ["next"] = 3907,
             ["npcs"] = { 9026 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3907] = {
             ["area"] = "blackrock-depths",
@@ -28381,6 +29350,7 @@ return {
             ["npcs"] = { 9017 },
             ["objects"] = {},
             ["prev"] = 3906,
+            ["races"] = 8589934770,
         },
         [3908] = {
             ["area"] = "ungoro-crater",
@@ -28441,6 +29411,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 391,
+            ["races"] = 4294967373,
         },
         [3921] = {
             ["area"] = "the-barrens",
@@ -28451,6 +29422,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 902,
+            ["races"] = 8589934770,
         },
         [3922] = {
             ["area"] = "the-barrens",
@@ -28460,6 +29432,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3921,
+            ["races"] = 8589934770,
         },
         [3923] = {
             ["area"] = "the-barrens",
@@ -28470,6 +29443,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3922,
+            ["races"] = 8589934770,
         },
         [3924] = {
             ["area"] = "the-barrens",
@@ -28479,6 +29453,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3923,
+            ["races"] = 8589934770,
         },
         [393] = {
             ["area"] = "stormwind-city",
@@ -28489,6 +29464,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 392,
+            ["races"] = 4294967373,
         },
         [394] = {
             ["area"] = "stormwind-city",
@@ -28499,6 +29475,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 434,
+            ["races"] = 4294967373,
         },
         [3941] = {
             ["area"] = "ungoro-crater",
@@ -28529,6 +29506,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 394,
+            ["races"] = 4294967373,
         },
         [396] = {
             ["area"] = "stormwind-city",
@@ -28538,6 +29516,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 395,
+            ["races"] = 4294967373,
         },
         [3961] = {
             ["area"] = "ungoro-crater",
@@ -28560,12 +29539,14 @@ return {
         },
         [397] = {
             ["area"] = "stormwind-city",
+            ["classes"] = 256,
             ["enders"] = { 1733 },
             ["givers"] = { 1435 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 336,
+            ["races"] = 65,
         },
         [398] = {
             ["area"] = "tirisfal-glades",
@@ -28574,6 +29555,7 @@ return {
             ["items"] = { 3635 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [3981] = {
             ["area"] = "blackrock-depths",
@@ -28584,6 +29566,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3906,
+            ["races"] = 8589934770,
         },
         [3982] = {
             ["area"] = "blackrock-depths",
@@ -28594,6 +29577,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3981,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [399] = {
             ["area"] = "stormwind-city",
@@ -28602,6 +29587,7 @@ return {
             ["items"] = { 2998 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [40] = {
             ["area"] = "elwynn-forest",
@@ -28611,6 +29597,7 @@ return {
             ["next"] = 35,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [400] = {
             ["area"] = "dun-morogh",
@@ -28619,6 +29606,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4001] = {
             ["area"] = "blackrock-depths",
@@ -28629,6 +29617,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3982,
+            ["races"] = 8589934770,
         },
         [4002] = {
             ["area"] = "blackrock-depths",
@@ -28639,6 +29628,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4001,
+            ["races"] = 8589934770,
         },
         [4003] = {
             ["area"] = "blackrock-depths",
@@ -28649,6 +29639,7 @@ return {
             ["npcs"] = { 9019 },
             ["objects"] = {},
             ["prev"] = 4002,
+            ["races"] = 8589934770,
         },
         [4004] = {
             ["area"] = "blackrock-depths",
@@ -28658,6 +29649,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4003,
+            ["races"] = 8589934770,
         },
         [4005] = {
             ["area"] = "ungoro-crater",
@@ -28678,6 +29670,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 251,
+            ["races"] = 4294967373,
         },
         [4021] = {
             ["area"] = "the-barrens",
@@ -28687,10 +29680,12 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 852,
+            ["races"] = 8589934770,
         },
         [4022] = {
             ["area"] = "burning-steppes",
             ["enders"] = { 9459 },
+            ["exclusive"] = { 4023 },
             ["givers"] = { 9459 },
             ["items"] = { 10575 },
             ["next"] = 4024,
@@ -28701,6 +29696,7 @@ return {
         [4023] = {
             ["area"] = "burning-steppes",
             ["enders"] = { 9459 },
+            ["exclusive"] = { 4022 },
             ["givers"] = { 9459 },
             ["items"] = { 10575 },
             ["next"] = 4024,
@@ -28723,6 +29719,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [404] = {
             ["area"] = "tirisfal-glades",
@@ -28731,6 +29728,7 @@ return {
             ["items"] = { 2855 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4041] = {
             ["area"] = "feralas",
@@ -28739,6 +29737,7 @@ return {
             ["items"] = { 11242 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [405] = {
             ["area"] = "tirisfal-glades",
@@ -28749,6 +29748,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 358,
+            ["races"] = 8589934770,
         },
         [4061] = {
             ["area"] = "burning-steppes",
@@ -28758,6 +29758,7 @@ return {
             ["next"] = 4062,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4062] = {
             ["area"] = "badlands",
@@ -28768,6 +29769,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4061,
+            ["races"] = 8589934770,
         },
         [4063] = {
             ["area"] = "blackrock-depths",
@@ -28777,6 +29779,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4062,
+            ["races"] = 8589934770,
         },
         [407] = {
             ["area"] = "tirisfal-glades",
@@ -28786,6 +29789,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 365,
+            ["races"] = 8589934770,
         },
         [408] = {
             ["area"] = "tirisfal-glades",
@@ -28795,6 +29799,7 @@ return {
             ["npcs"] = { 1530, 1534 },
             ["objects"] = {},
             ["prev"] = 355,
+            ["races"] = 8589934770,
         },
         [4081] = {
             ["area"] = "blackrock-depths",
@@ -28803,6 +29808,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 8890, 8891, 8892 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4082] = {
             ["area"] = "blackrock-depths",
@@ -28812,6 +29818,7 @@ return {
             ["npcs"] = { 8893, 8894, 8895 },
             ["objects"] = {},
             ["prev"] = 4081,
+            ["races"] = 8589934770,
         },
         [4083] = {
             ["area"] = "blackrock-depths",
@@ -28840,6 +29847,7 @@ return {
             ["npcs"] = { 1946 },
             ["objects"] = {},
             ["prev"] = 366,
+            ["races"] = 8589934770,
         },
         [410] = {
             ["area"] = "tirisfal-glades",
@@ -28848,6 +29856,8 @@ return {
             ["items"] = { 3080 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [4101] = {
             ["area"] = "felwood",
@@ -28856,6 +29866,7 @@ return {
             ["items"] = { 11503 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4102] = {
             ["area"] = "felwood",
@@ -28864,6 +29875,7 @@ return {
             ["items"] = { 11503 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4103] = {
             ["area"] = "felwood",
@@ -28873,6 +29885,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4101,
+            ["races"] = 4294967373,
         },
         [4104] = {
             ["area"] = "felwood",
@@ -28882,6 +29895,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4101,
+            ["races"] = 4294967373,
+            ["skill"] = true,
         },
         [4105] = {
             ["area"] = "felwood",
@@ -28891,6 +29906,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4101,
+            ["races"] = 4294967373,
+            ["skill"] = true,
         },
         [4106] = {
             ["area"] = "felwood",
@@ -28900,6 +29917,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4101,
+            ["races"] = 4294967373,
+            ["skill"] = true,
         },
         [4107] = {
             ["area"] = "felwood",
@@ -28909,6 +29928,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4101,
+            ["races"] = 4294967373,
+            ["skill"] = true,
         },
         [4108] = {
             ["area"] = "felwood",
@@ -28918,6 +29939,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4103,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [4109] = {
             ["area"] = "felwood",
@@ -28927,6 +29950,9 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4104,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
+            ["skill"] = true,
         },
         [411] = {
             ["area"] = "tirisfal-glades",
@@ -28936,6 +29962,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 409,
+            ["races"] = 8589934770,
         },
         [4110] = {
             ["area"] = "felwood",
@@ -28945,6 +29972,9 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4105,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
+            ["skill"] = true,
         },
         [4111] = {
             ["area"] = "felwood",
@@ -28954,6 +29984,9 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4106,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
+            ["skill"] = true,
         },
         [4112] = {
             ["area"] = "felwood",
@@ -28963,6 +29996,9 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4107,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
+            ["skill"] = true,
         },
         [4113] = {
             ["area"] = "felwood",
@@ -28971,6 +30007,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4114] = {
             ["area"] = "felwood",
@@ -28979,6 +30016,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4115] = {
             ["area"] = "felwood",
@@ -28987,6 +30025,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4116] = {
             ["area"] = "felwood",
@@ -28995,6 +30034,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4117] = {
             ["area"] = "felwood",
@@ -29003,6 +30043,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4118] = {
             ["area"] = "felwood",
@@ -29011,6 +30052,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4119] = {
             ["area"] = "felwood",
@@ -29019,6 +30061,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [412] = {
             ["area"] = "dun-morogh",
@@ -29027,6 +30070,7 @@ return {
             ["items"] = { 3083, 3084 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4120] = {
             ["area"] = "feralas",
@@ -29035,6 +30079,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 8957, 8961 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4121] = {
             ["area"] = "blackrock-depths",
@@ -29044,6 +30089,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4122,
+            ["races"] = 8589934770,
         },
         [4122] = {
             ["area"] = "blackrock-depths",
@@ -29052,6 +30098,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4123] = {
             ["area"] = "blackrock-depths",
@@ -29069,6 +30116,7 @@ return {
             ["next"] = 4125,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4125] = {
             ["area"] = "feralas",
@@ -29079,6 +30127,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4124,
+            ["races"] = 4294967373,
         },
         [4126] = {
             ["area"] = "blackrock-depths",
@@ -29088,6 +30137,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4128,
+            ["races"] = 4294967373,
         },
         [4127] = {
             ["area"] = "feralas",
@@ -29098,6 +30148,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4125,
+            ["races"] = 4294967373,
         },
         [4128] = {
             ["area"] = "blackrock-depths",
@@ -29107,6 +30158,7 @@ return {
             ["next"] = 4126,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4129] = {
             ["area"] = "feralas",
@@ -29117,6 +30169,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4127,
+            ["races"] = 4294967373,
         },
         [413] = {
             ["area"] = "dun-morogh",
@@ -29127,6 +30180,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 315,
+            ["races"] = 4294967373,
         },
         [4130] = {
             ["area"] = "feralas",
@@ -29137,6 +30191,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4129,
+            ["races"] = 4294967373,
         },
         [4131] = {
             ["area"] = "feralas",
@@ -29147,6 +30202,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4130,
+            ["races"] = 4294967373,
         },
         [4132] = {
             ["area"] = "blackrock-depths",
@@ -29156,6 +30212,7 @@ return {
             ["npcs"] = { 9033 },
             ["objects"] = {},
             ["prev"] = 4121,
+            ["races"] = 8589934770,
         },
         [4133] = {
             ["area"] = "blackrock-depths",
@@ -29165,6 +30222,7 @@ return {
             ["next"] = 4134,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4134] = {
             ["area"] = "blackrock-depths",
@@ -29174,6 +30232,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4133,
+            ["races"] = 8589934770,
         },
         [4135] = {
             ["area"] = "feralas",
@@ -29184,6 +30243,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4131,
+            ["races"] = 4294967373,
         },
         [4136] = {
             ["area"] = "blackrock-depths",
@@ -29202,6 +30262,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 413,
+            ["races"] = 4294967373,
         },
         [4141] = {
             ["area"] = "ungoro-crater",
@@ -29211,6 +30272,7 @@ return {
             ["next"] = 4142,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4142] = {
             ["area"] = "ungoro-crater",
@@ -29221,6 +30283,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4141,
+            ["races"] = 4294967373,
         },
         [4143] = {
             ["area"] = "ungoro-crater",
@@ -29230,6 +30293,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4142,
+            ["races"] = 4294967373,
         },
         [4144] = {
             ["area"] = "ungoro-crater",
@@ -29239,6 +30303,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4143,
+            ["races"] = 4294967373,
         },
         [4145] = {
             ["area"] = "ungoro-crater",
@@ -29248,6 +30313,7 @@ return {
             ["next"] = 4147,
             ["npcs"] = { 6509, 6510, 6511, 6512 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4146] = {
             ["area"] = "sunken-temple",
@@ -29257,6 +30323,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4147,
+            ["races"] = 8589934770,
         },
         [4147] = {
             ["area"] = "ungoro-crater",
@@ -29267,6 +30334,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4145,
+            ["races"] = 8589934770,
         },
         [4148] = {
             ["area"] = "ungoro-crater",
@@ -29276,6 +30344,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4146,
+            ["races"] = 8589934770,
         },
         [415] = {
             ["area"] = "dun-morogh",
@@ -29286,6 +30355,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 315,
+            ["races"] = 4294967373,
         },
         [416] = {
             ["area"] = "loch-modan",
@@ -29294,6 +30364,7 @@ return {
             ["items"] = { 3110 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [417] = {
             ["area"] = "dun-morogh",
@@ -29303,6 +30374,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 419,
+            ["races"] = 4294967373,
         },
         [418] = {
             ["area"] = "loch-modan",
@@ -29311,6 +30383,7 @@ return {
             ["items"] = { 3172, 3173, 3174 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4182] = {
             ["area"] = "burning-steppes",
@@ -29320,6 +30393,7 @@ return {
             ["next"] = 4183,
             ["npcs"] = { 7040, 7041, 7044, 7047 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4183] = {
             ["area"] = "burning-steppes",
@@ -29330,6 +30404,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4182,
+            ["races"] = 4294967373,
         },
         [4184] = {
             ["area"] = "burning-steppes",
@@ -29340,6 +30415,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4183,
+            ["races"] = 4294967373,
         },
         [4185] = {
             ["area"] = "burning-steppes",
@@ -29350,6 +30426,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4184,
+            ["races"] = 4294967373,
         },
         [4186] = {
             ["area"] = "burning-steppes",
@@ -29360,6 +30437,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4185,
+            ["races"] = 4294967373,
         },
         [419] = {
             ["area"] = "dun-morogh",
@@ -29369,6 +30447,7 @@ return {
             ["next"] = 417,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [420] = {
             ["area"] = "coldridge-valley",
@@ -29378,6 +30457,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 282,
+            ["races"] = 4294967373,
         },
         [4201] = {
             ["area"] = "blackrock-depths",
@@ -29395,6 +30475,7 @@ return {
             ["next"] = 422,
             ["npcs"] = { 1769 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [422] = {
             ["area"] = "silverpine-forest",
@@ -29405,6 +30486,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 421,
+            ["races"] = 8589934770,
         },
         [4221] = {
             ["area"] = "felwood",
@@ -29413,6 +30495,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4222] = {
             ["area"] = "felwood",
@@ -29421,6 +30504,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4223] = {
             ["area"] = "burning-steppes",
@@ -29431,6 +30515,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4186,
+            ["races"] = 4294967373,
         },
         [4224] = {
             ["area"] = "burning-steppes",
@@ -29441,6 +30526,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4223,
+            ["races"] = 4294967373,
         },
         [423] = {
             ["area"] = "silverpine-forest",
@@ -29451,6 +30537,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 422,
+            ["races"] = 8589934770,
         },
         [424] = {
             ["area"] = "silverpine-forest",
@@ -29461,6 +30548,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 423,
+            ["races"] = 8589934770,
         },
         [4241] = {
             ["area"] = "blackrock-depths",
@@ -29471,6 +30559,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4224,
+            ["races"] = 4294967373,
         },
         [4242] = {
             ["area"] = "blackrock-depths",
@@ -29480,6 +30569,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4241,
+            ["races"] = 4294967373,
         },
         [4243] = {
             ["area"] = "ungoro-crater",
@@ -29516,6 +30606,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 430,
+            ["races"] = 8589934770,
         },
         [426] = {
             ["area"] = "tirisfal-glades",
@@ -29525,6 +30616,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 404,
+            ["races"] = 8589934770,
         },
         [4261] = {
             ["area"] = "felwood",
@@ -29534,6 +30626,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4442,
+            ["races"] = 4294967373,
         },
         [4262] = {
             ["area"] = "blackrock-mountain",
@@ -29543,6 +30636,7 @@ return {
             ["next"] = 4263,
             ["npcs"] = { 9026 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4263] = {
             ["area"] = "blackrock-depths",
@@ -29552,6 +30646,7 @@ return {
             ["npcs"] = { 9017 },
             ["objects"] = {},
             ["prev"] = 4262,
+            ["races"] = 4294967373,
         },
         [4264] = {
             ["area"] = "blackrock-depths",
@@ -29562,6 +30657,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4242,
+            ["races"] = 4294967373,
         },
         [4265] = {
             ["area"] = "feralas",
@@ -29572,6 +30668,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4135,
+            ["races"] = 4294967373,
         },
         [4266] = {
             ["area"] = "feralas",
@@ -29582,6 +30679,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4265,
+            ["races"] = 4294967373,
         },
         [4267] = {
             ["area"] = "feralas",
@@ -29591,6 +30689,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4266,
+            ["races"] = 4294967373,
         },
         [427] = {
             ["area"] = "tirisfal-glades",
@@ -29601,6 +30700,7 @@ return {
             ["npcs"] = { 1535 },
             ["objects"] = {},
             ["prev"] = 383,
+            ["races"] = 8589934770,
         },
         [428] = {
             ["area"] = "silverpine-forest",
@@ -29610,6 +30710,7 @@ return {
             ["next"] = 429,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4281] = {
             ["area"] = "feralas",
@@ -29618,6 +30719,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4282] = {
             ["area"] = "blackrock-depths",
@@ -29627,6 +30729,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4264,
+            ["races"] = 4294967373,
         },
         [4283] = {
             ["area"] = "burning-steppes",
@@ -29635,6 +30738,7 @@ return {
             ["items"] = { 11467 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4284] = {
             ["area"] = "ungoro-crater",
@@ -29660,6 +30764,7 @@ return {
             ["items"] = { 11468 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4287] = {
             ["area"] = "ungoro-crater",
@@ -29696,6 +30801,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 428,
+            ["races"] = 8589934770,
         },
         [4290] = {
             ["area"] = "ungoro-crater",
@@ -29732,6 +30838,7 @@ return {
             ["items"] = { 12234 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4294] = {
             ["area"] = "undercity",
@@ -29740,6 +30847,7 @@ return {
             ["items"] = { 12236 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4295] = {
             ["area"] = "blackrock-depths",
@@ -29748,6 +30856,7 @@ return {
             ["items"] = { 11325 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4296] = {
             ["area"] = "burning-steppes",
@@ -29766,6 +30875,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3843,
+            ["races"] = 4294967373,
         },
         [4298] = {
             ["area"] = "feralas",
@@ -29775,6 +30885,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4297,
+            ["races"] = 4294967373,
         },
         [430] = {
             ["area"] = "silverpine-forest",
@@ -29784,6 +30895,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 429,
+            ["races"] = 8589934770,
         },
         [4300] = {
             ["area"] = "orgrimmar",
@@ -29792,6 +30904,7 @@ return {
             ["items"] = { 11477 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4301] = {
             ["area"] = "ungoro-crater",
@@ -29809,6 +30922,8 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [432] = {
             ["area"] = "dun-morogh",
@@ -29817,6 +30932,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 1115 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4321] = {
             ["area"] = "ungoro-crater",
@@ -29835,6 +30951,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4282,
+            ["races"] = 4294967373,
         },
         [4324] = {
             ["area"] = "blackrock-depths",
@@ -29852,6 +30969,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 1117 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [434] = {
             ["area"] = "stormwind-city",
@@ -29862,6 +30980,7 @@ return {
             ["npcs"] = { 1754, 1755 },
             ["objects"] = {},
             ["prev"] = 2746,
+            ["races"] = 4294967373,
         },
         [4341] = {
             ["area"] = "blackrock-depths",
@@ -29871,6 +30990,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3701,
+            ["races"] = 4294967373,
         },
         [4342] = {
             ["area"] = "blackrock-depths",
@@ -29880,6 +31000,7 @@ return {
             ["next"] = 4361,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4343] = {
             ["area"] = "felwood",
@@ -29888,6 +31009,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [435] = {
             ["area"] = "silverpine-forest",
@@ -29897,6 +31019,7 @@ return {
             ["next"] = 449,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [436] = {
             ["area"] = "loch-modan",
@@ -29906,6 +31029,7 @@ return {
             ["next"] = 297,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4361] = {
             ["area"] = "blackrock-depths",
@@ -29916,6 +31040,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4341,
+            ["races"] = 4294967373,
         },
         [4362] = {
             ["area"] = "blackrock-depths",
@@ -29926,6 +31051,7 @@ return {
             ["npcs"] = { 9019 },
             ["objects"] = {},
             ["prev"] = 4361,
+            ["races"] = 4294967373,
         },
         [4363] = {
             ["area"] = "blackrock-depths",
@@ -29935,6 +31061,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4362,
+            ["races"] = 4294967373,
         },
         [437] = {
             ["area"] = "silverpine-forest",
@@ -29944,6 +31071,7 @@ return {
             ["next"] = 438,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [438] = {
             ["area"] = "silverpine-forest",
@@ -29954,6 +31082,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 437,
+            ["races"] = 8589934770,
         },
         [4381] = {
             ["area"] = "ungoro-crater",
@@ -29963,6 +31092,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4321,
+            ["repeatable"] = true,
         },
         [4382] = {
             ["area"] = "ungoro-crater",
@@ -29972,6 +31102,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4321,
+            ["repeatable"] = true,
         },
         [4383] = {
             ["area"] = "ungoro-crater",
@@ -29981,6 +31112,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4321,
+            ["repeatable"] = true,
         },
         [4384] = {
             ["area"] = "ungoro-crater",
@@ -29990,6 +31122,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4321,
+            ["repeatable"] = true,
         },
         [4385] = {
             ["area"] = "ungoro-crater",
@@ -29999,6 +31132,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4321,
+            ["repeatable"] = true,
         },
         [4386] = {
             ["area"] = "ungoro-crater",
@@ -30008,6 +31142,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4321,
+            ["repeatable"] = true,
         },
         [439] = {
             ["area"] = "silverpine-forest",
@@ -30018,6 +31153,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 438,
+            ["races"] = 8589934770,
         },
         [440] = {
             ["area"] = "silverpine-forest",
@@ -30028,6 +31164,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 439,
+            ["races"] = 8589934770,
         },
         [4401] = {
             ["area"] = "felwood",
@@ -30036,6 +31173,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4402] = {
             ["area"] = "valley-of-trials",
@@ -30045,6 +31183,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 788,
+            ["races"] = 8589934770,
         },
         [4403] = {
             ["area"] = "felwood",
@@ -30053,6 +31192,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [441] = {
             ["area"] = "silverpine-forest",
@@ -30063,6 +31203,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 440,
+            ["races"] = 8589934770,
         },
         [442] = {
             ["area"] = "silverpine-forest",
@@ -30072,6 +31213,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 448,
+            ["races"] = 8589934770,
         },
         [4421] = {
             ["area"] = "felwood",
@@ -30080,6 +31222,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 7106, 7109, 7110, 9454 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [443] = {
             ["area"] = "silverpine-forest",
@@ -30090,6 +31233,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 438,
+            ["races"] = 8589934770,
         },
         [444] = {
             ["area"] = "silverpine-forest",
@@ -30099,6 +31243,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 443,
+            ["races"] = 8589934770,
         },
         [4441] = {
             ["area"] = "felwood",
@@ -30108,6 +31253,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 939,
+            ["races"] = 4294967373,
         },
         [4442] = {
             ["area"] = "felwood",
@@ -30117,6 +31263,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4441,
+            ["races"] = 4294967373,
         },
         [4443] = {
             ["area"] = "felwood",
@@ -30125,6 +31272,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4444] = {
             ["area"] = "felwood",
@@ -30133,6 +31281,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4445] = {
             ["area"] = "felwood",
@@ -30141,6 +31290,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4446] = {
             ["area"] = "felwood",
@@ -30149,6 +31299,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4447] = {
             ["area"] = "felwood",
@@ -30157,6 +31308,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4448] = {
             ["area"] = "felwood",
@@ -30165,6 +31317,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4449] = {
             ["area"] = "searing-gorge",
@@ -30182,6 +31335,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4450] = {
             ["area"] = "searing-gorge",
@@ -30209,6 +31363,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 444,
+            ["races"] = 8589934770,
         },
         [4461] = {
             ["area"] = "felwood",
@@ -30217,6 +31372,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4462] = {
             ["area"] = "felwood",
@@ -30225,6 +31381,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4463] = {
             ["area"] = "burning-steppes",
@@ -30233,6 +31390,7 @@ return {
             ["items"] = { 8424, 11732, 11752, 11754 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4464] = {
             ["area"] = "felwood",
@@ -30241,6 +31399,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4465] = {
             ["area"] = "felwood",
@@ -30249,6 +31408,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4466] = {
             ["area"] = "felwood",
@@ -30257,6 +31417,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4467] = {
             ["area"] = "felwood",
@@ -30265,6 +31426,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [447] = {
             ["area"] = "silverpine-forest",
@@ -30274,6 +31436,7 @@ return {
             ["next"] = 450,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [448] = {
             ["area"] = "silverpine-forest",
@@ -30284,6 +31447,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 446,
+            ["races"] = 8589934770,
         },
         [4481] = {
             ["area"] = "burning-steppes",
@@ -30292,6 +31456,7 @@ return {
             ["items"] = { 8411, 11733, 11754, 11952 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4482] = {
             ["area"] = "burning-steppes",
@@ -30300,6 +31465,7 @@ return {
             ["items"] = { 11564, 11734, 11753, 11754 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4483] = {
             ["area"] = "burning-steppes",
@@ -30308,6 +31474,7 @@ return {
             ["items"] = { 11567, 11736, 11751, 11754 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [4484] = {
             ["area"] = "burning-steppes",
@@ -30316,6 +31483,7 @@ return {
             ["items"] = { 11563, 11737, 11754, 11951 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [449] = {
             ["area"] = "silverpine-forest",
@@ -30326,6 +31494,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 435,
+            ["races"] = 8589934770,
         },
         [4491] = {
             ["area"] = "ungoro-crater",
@@ -30352,6 +31521,7 @@ return {
             ["next"] = 4496,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4494] = {
             ["area"] = "orgrimmar",
@@ -30361,6 +31531,7 @@ return {
             ["next"] = 4496,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4495] = {
             ["area"] = "shadowglen",
@@ -30369,6 +31540,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4496] = {
             ["area"] = "tanaris",
@@ -30387,6 +31559,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 37,
+            ["races"] = 4294967373,
         },
         [450] = {
             ["area"] = "silverpine-forest",
@@ -30397,6 +31570,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 447,
+            ["races"] = 8589934770,
         },
         [4501] = {
             ["area"] = "ungoro-crater",
@@ -30438,6 +31612,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6605,
+            ["races"] = 8589934770,
         },
         [4506] = {
             ["area"] = "felwood",
@@ -30447,6 +31622,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4505,
+            ["races"] = 8589934770,
         },
         [4507] = {
             ["area"] = "tanaris",
@@ -30466,6 +31642,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4507,
+            ["races"] = 4294967373,
         },
         [4509] = {
             ["area"] = "tanaris",
@@ -30476,6 +31653,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4507,
+            ["races"] = 8589934770,
         },
         [451] = {
             ["area"] = "silverpine-forest",
@@ -30485,6 +31663,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 450,
+            ["races"] = 8589934770,
         },
         [4510] = {
             ["area"] = "darnassus",
@@ -30494,6 +31673,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4508,
+            ["races"] = 4294967373,
         },
         [4511] = {
             ["area"] = "orgrimmar",
@@ -30503,6 +31683,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4509,
+            ["races"] = 8589934770,
         },
         [4512] = {
             ["area"] = "ironforge",
@@ -30511,6 +31692,7 @@ return {
             ["items"] = { 11947, 11949 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4513] = {
             ["area"] = "ironforge",
@@ -30520,6 +31702,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4512,
+            ["races"] = 4294967373,
         },
         [452] = {
             ["area"] = "silverpine-forest",
@@ -30528,6 +31711,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4521] = {
             ["area"] = "felwood",
@@ -30537,6 +31721,7 @@ return {
             ["next"] = 4741,
             ["npcs"] = { 7450, 7451 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [453] = {
             ["area"] = "duskwood",
@@ -30547,6 +31732,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 266,
+            ["races"] = 4294967373,
         },
         [454] = {
             ["area"] = "loch-modan",
@@ -30556,6 +31742,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 273,
+            ["races"] = 4294967373,
         },
         [4542] = {
             ["area"] = "thousand-needles",
@@ -30565,6 +31752,7 @@ return {
             ["next"] = 4841,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [455] = {
             ["area"] = "wetlands",
@@ -30574,6 +31762,7 @@ return {
             ["npcs"] = { 2102, 2103 },
             ["objects"] = {},
             ["prev"] = 468,
+            ["races"] = 4294967373,
         },
         [456] = {
             ["area"] = "shadowglen",
@@ -30582,6 +31771,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 1984, 2031 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4561] = {
             ["area"] = "undercity",
@@ -30590,6 +31780,8 @@ return {
             ["items"] = { 12235 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [457] = {
             ["area"] = "shadowglen",
@@ -30599,6 +31791,7 @@ return {
             ["npcs"] = { 1985, 2032 },
             ["objects"] = {},
             ["prev"] = 456,
+            ["races"] = 4294967373,
         },
         [458] = {
             ["area"] = "shadowglen",
@@ -30608,6 +31801,7 @@ return {
             ["next"] = 459,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4581] = {
             ["area"] = "ashenvale",
@@ -30616,6 +31810,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [459] = {
             ["area"] = "shadowglen",
@@ -30625,6 +31820,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 458,
+            ["races"] = 4294967373,
         },
         [46] = {
             ["area"] = "elwynn-forest",
@@ -30633,6 +31829,7 @@ return {
             ["items"] = { 780 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [460] = {
             ["area"] = "silverpine-forest",
@@ -30642,6 +31839,7 @@ return {
             ["next"] = 461,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4601] = {
             ["area"] = "gnomeregan",
@@ -30667,6 +31865,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4605,
+            ["repeatable"] = true,
         },
         [4604] = {
             ["area"] = "gnomeregan",
@@ -30676,6 +31875,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4606,
+            ["repeatable"] = true,
         },
         [4605] = {
             ["area"] = "gnomeregan",
@@ -30704,6 +31904,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 460,
+            ["races"] = 8589934770,
         },
         [4621] = {
             ["area"] = "stranglethorn-vale",
@@ -30722,6 +31923,7 @@ return {
             ["next"] = 276,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [464] = {
             ["area"] = "wetlands",
@@ -30732,6 +31934,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 473,
+            ["races"] = 4294967373,
         },
         [4641] = {
             ["area"] = "valley-of-trials",
@@ -30741,6 +31944,7 @@ return {
             ["next"] = 788,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 130,
         },
         [4642] = {
             ["area"] = "undercity",
@@ -30749,6 +31953,7 @@ return {
             ["items"] = { 12291 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [465] = {
             ["area"] = "wetlands",
@@ -30759,6 +31964,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 464,
+            ["races"] = 4294967373,
         },
         [466] = {
             ["area"] = "dun-morogh",
@@ -30768,6 +31974,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 467,
+            ["races"] = 4294967373,
         },
         [4661] = {
             ["area"] = "undercity",
@@ -30776,6 +31983,8 @@ return {
             ["items"] = { 12230 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [467] = {
             ["area"] = "dun-morogh",
@@ -30785,6 +31994,7 @@ return {
             ["next"] = 466,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [468] = {
             ["area"] = "wetlands",
@@ -30794,6 +32004,7 @@ return {
             ["next"] = 455,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4681] = {
             ["area"] = "darkshore",
@@ -30803,6 +32014,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3524,
+            ["races"] = 4294967373,
         },
         [469] = {
             ["area"] = "wetlands",
@@ -30811,6 +32023,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [47] = {
             ["area"] = "elwynn-forest",
@@ -30819,6 +32032,7 @@ return {
             ["items"] = { 773 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [470] = {
             ["area"] = "wetlands",
@@ -30827,6 +32041,7 @@ return {
             ["items"] = { 3349 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4701] = {
             ["area"] = "blackrock-spire",
@@ -30835,6 +32050,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 10220 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [471] = {
             ["area"] = "wetlands",
@@ -30844,6 +32060,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 484,
+            ["races"] = 4294967373,
         },
         [472] = {
             ["area"] = "wetlands",
@@ -30852,6 +32069,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4721] = {
             ["area"] = "felwood",
@@ -30861,6 +32079,7 @@ return {
             ["npcs"] = { 7454 },
             ["objects"] = {},
             ["prev"] = 4741,
+            ["races"] = 8589934770,
         },
         [4722] = {
             ["area"] = "darkshore",
@@ -30870,6 +32089,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4681,
+            ["races"] = 4294967373,
         },
         [4723] = {
             ["area"] = "darkshore",
@@ -30879,6 +32099,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4681,
+            ["races"] = 4294967373,
         },
         [4724] = {
             ["area"] = "blackrock-spire",
@@ -30887,6 +32108,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 10220 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4725] = {
             ["area"] = "darkshore",
@@ -30896,6 +32118,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4681,
+            ["races"] = 4294967373,
         },
         [4726] = {
             ["area"] = "burning-steppes",
@@ -30914,6 +32137,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4681,
+            ["races"] = 4294967373,
         },
         [4728] = {
             ["area"] = "darkshore",
@@ -30923,6 +32147,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4681,
+            ["races"] = 4294967373,
         },
         [4729] = {
             ["area"] = "blackrock-spire",
@@ -30940,6 +32165,7 @@ return {
             ["next"] = 464,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4730] = {
             ["area"] = "darkshore",
@@ -30949,6 +32175,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4681,
+            ["races"] = 4294967373,
         },
         [4731] = {
             ["area"] = "darkshore",
@@ -30958,6 +32185,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4681,
+            ["races"] = 4294967373,
         },
         [4732] = {
             ["area"] = "darkshore",
@@ -30967,6 +32195,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4681,
+            ["races"] = 4294967373,
         },
         [4733] = {
             ["area"] = "darkshore",
@@ -30976,6 +32205,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4681,
+            ["races"] = 4294967373,
         },
         [4734] = {
             ["area"] = "blackrock-spire",
@@ -31003,6 +32233,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 465,
+            ["races"] = 4294967373,
         },
         [4740] = {
             ["area"] = "darkshore",
@@ -31011,6 +32242,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 10323 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4741] = {
             ["area"] = "felwood",
@@ -31021,6 +32253,7 @@ return {
             ["npcs"] = { 7453 },
             ["objects"] = {},
             ["prev"] = 4521,
+            ["races"] = 8589934770,
         },
         [4742] = {
             ["area"] = "blackrock-spire",
@@ -31048,6 +32281,7 @@ return {
             ["next"] = 476,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [476] = {
             ["area"] = "teldrassil",
@@ -31058,6 +32292,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 475,
+            ["races"] = 4294967373,
         },
         [4761] = {
             ["area"] = "darkshore",
@@ -31068,6 +32303,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 984,
+            ["races"] = 4294967373,
         },
         [4762] = {
             ["area"] = "darkshore",
@@ -31077,6 +32313,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4761,
+            ["races"] = 4294967373,
         },
         [4763] = {
             ["area"] = "darkshore",
@@ -31086,6 +32323,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4762,
+            ["races"] = 4294967373,
         },
         [4764] = {
             ["area"] = "blackrock-spire",
@@ -31096,6 +32334,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4766,
+            ["races"] = 4294967373,
         },
         [4765] = {
             ["area"] = "blackrock-spire",
@@ -31105,6 +32344,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4764,
+            ["races"] = 4294967373,
         },
         [4766] = {
             ["area"] = "blackrock-spire",
@@ -31114,6 +32354,7 @@ return {
             ["next"] = 4764,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4767] = {
             ["area"] = "thousand-needles",
@@ -31122,6 +32363,7 @@ return {
             ["items"] = { 12356 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4768] = {
             ["area"] = "blackrock-spire",
@@ -31131,6 +32373,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4769,
+            ["races"] = 8589934770,
         },
         [4769] = {
             ["area"] = "blackrock-spire",
@@ -31140,6 +32383,7 @@ return {
             ["next"] = 4768,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [477] = {
             ["area"] = "silverpine-forest",
@@ -31149,6 +32393,7 @@ return {
             ["next"] = 478,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4770] = {
             ["area"] = "thousand-needles",
@@ -31157,6 +32402,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4771] = {
             ["area"] = "scholomance",
@@ -31176,6 +32422,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 477,
+            ["races"] = 8589934770,
         },
         [4787] = {
             ["area"] = "the-hinterlands",
@@ -31205,6 +32452,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 482,
+            ["races"] = 8589934770,
         },
         [48] = {
             ["area"] = "westfall",
@@ -31214,6 +32462,7 @@ return {
             ["next"] = 49,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [480] = {
             ["area"] = "silverpine-forest",
@@ -31223,6 +32472,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 479,
+            ["races"] = 8589934770,
         },
         [4801] = {
             ["area"] = "winterspring",
@@ -31232,6 +32482,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 975,
+            ["repeatable"] = true,
         },
         [4802] = {
             ["area"] = "winterspring",
@@ -31241,6 +32492,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 975,
+            ["repeatable"] = true,
         },
         [4803] = {
             ["area"] = "winterspring",
@@ -31250,6 +32502,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 975,
+            ["repeatable"] = true,
         },
         [4804] = {
             ["area"] = "winterspring",
@@ -31259,6 +32512,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 975,
+            ["repeatable"] = true,
         },
         [4805] = {
             ["area"] = "winterspring",
@@ -31268,6 +32522,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 975,
+            ["repeatable"] = true,
         },
         [4806] = {
             ["area"] = "winterspring",
@@ -31277,6 +32532,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 975,
+            ["repeatable"] = true,
         },
         [4807] = {
             ["area"] = "winterspring",
@@ -31286,6 +32542,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 975,
+            ["repeatable"] = true,
         },
         [4808] = {
             ["area"] = "burning-steppes",
@@ -31316,6 +32573,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 478,
+            ["races"] = 8589934770,
         },
         [4810] = {
             ["area"] = "winterspring",
@@ -31334,6 +32592,7 @@ return {
             ["next"] = 4812,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4812] = {
             ["area"] = "darkshore",
@@ -31344,6 +32603,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4811,
+            ["races"] = 4294967373,
         },
         [4813] = {
             ["area"] = "darkshore",
@@ -31353,6 +32613,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4812,
+            ["races"] = 4294967373,
         },
         [482] = {
             ["area"] = "silverpine-forest",
@@ -31363,6 +32624,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 481,
+            ["races"] = 8589934770,
         },
         [4821] = {
             ["area"] = "thousand-needles",
@@ -31371,6 +32633,7 @@ return {
             ["items"] = { 12467 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [483] = {
             ["area"] = "teldrassil",
@@ -31381,6 +32644,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 476,
+            ["races"] = 4294967373,
         },
         [484] = {
             ["area"] = "wetlands",
@@ -31390,6 +32654,7 @@ return {
             ["next"] = 471,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4841] = {
             ["area"] = "thousand-needles",
@@ -31400,6 +32665,7 @@ return {
             ["npcs"] = { 4093, 4094, 4096 },
             ["objects"] = {},
             ["prev"] = 4542,
+            ["races"] = 8589934770,
         },
         [4842] = {
             ["area"] = "winterspring",
@@ -31427,6 +32693,7 @@ return {
             ["npcs"] = { 2039 },
             ["objects"] = {},
             ["prev"] = 483,
+            ["races"] = 4294967373,
         },
         [4861] = {
             ["area"] = "winterspring",
@@ -31437,6 +32704,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6604,
+            ["races"] = 4294967373,
         },
         [4862] = {
             ["area"] = "blackrock-spire",
@@ -31455,6 +32723,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4861,
+            ["races"] = 4294967373,
         },
         [4864] = {
             ["area"] = "winterspring",
@@ -31464,6 +32733,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4863,
+            ["races"] = 4294967373,
         },
         [4865] = {
             ["area"] = "thousand-needles",
@@ -31474,6 +32744,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4821,
+            ["races"] = 8589934770,
         },
         [4866] = {
             ["area"] = "blackrock-spire",
@@ -31498,6 +32769,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 2152 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [488] = {
             ["area"] = "teldrassil",
@@ -31506,6 +32778,7 @@ return {
             ["items"] = { 3409, 3411, 3412 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4881] = {
             ["area"] = "thousand-needles",
@@ -31515,6 +32788,7 @@ return {
             ["next"] = 4966,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4882] = {
             ["area"] = "winterspring",
@@ -31524,6 +32798,7 @@ return {
             ["next"] = 4883,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4883] = {
             ["area"] = "winterspring",
@@ -31533,6 +32808,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4882,
+            ["races"] = 8589934770,
         },
         [489] = {
             ["area"] = "teldrassil",
@@ -31542,6 +32818,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 488,
+            ["races"] = 4294967373,
         },
         [49] = {
             ["area"] = "westfall",
@@ -31552,6 +32829,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 48,
+            ["races"] = 4294967373,
         },
         [490] = {
             ["area"] = "teldrassil",
@@ -31560,6 +32838,7 @@ return {
             ["items"] = { 5220 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [4901] = {
             ["area"] = "winterspring",
@@ -31569,6 +32848,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 979,
+            ["races"] = 4294967373,
         },
         [4902] = {
             ["area"] = "winterspring",
@@ -31578,6 +32858,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4901,
+            ["races"] = 4294967373,
         },
         [4903] = {
             ["area"] = "blackrock-spire",
@@ -31587,6 +32868,7 @@ return {
             ["next"] = 4941,
             ["npcs"] = { 9196, 9237, 9568 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4904] = {
             ["area"] = "thousand-needles",
@@ -31595,6 +32877,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4906] = {
             ["area"] = "felwood",
@@ -31604,6 +32887,7 @@ return {
             ["npcs"] = { 7107, 7108, 7111, 10648 },
             ["objects"] = {},
             ["prev"] = 4421,
+            ["races"] = 4294967373,
         },
         [4907] = {
             ["area"] = "blackrock-spire",
@@ -31623,6 +32907,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 461,
+            ["races"] = 8589934770,
         },
         [492] = {
             ["area"] = "tirisfal-glades",
@@ -31632,6 +32917,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 369,
+            ["races"] = 8589934770,
         },
         [4921] = {
             ["area"] = "the-barrens",
@@ -31640,6 +32926,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 10668 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [493] = {
             ["area"] = "silverpine-forest",
@@ -31648,6 +32935,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [494] = {
             ["area"] = "hillsbrad-foothills",
@@ -31656,6 +32944,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4941] = {
             ["area"] = "orgrimmar",
@@ -31666,6 +32955,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4903,
+            ["races"] = 8589934770,
         },
         [495] = {
             ["area"] = "undercity",
@@ -31675,6 +32965,7 @@ return {
             ["next"] = 518,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [496] = {
             ["area"] = "hillsbrad-foothills",
@@ -31684,6 +32975,7 @@ return {
             ["next"] = 499,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4966] = {
             ["area"] = "thousand-needles",
@@ -31693,6 +32985,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4881,
+            ["races"] = 8589934770,
         },
         [4970] = {
             ["area"] = "winterspring",
@@ -31701,6 +32994,8 @@ return {
             ["items"] = { 12622, 12623 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [4971] = {
             ["area"] = "western-plaguelands",
@@ -31727,6 +33022,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4972,
+            ["repeatable"] = true,
         },
         [4974] = {
             ["area"] = "blackrock-spire",
@@ -31736,6 +33032,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4941,
+            ["races"] = 8589934770,
         },
         [498] = {
             ["area"] = "hillsbrad-foothills",
@@ -31745,6 +33042,7 @@ return {
             ["next"] = 533,
             ["npcs"] = {},
             ["objects"] = { 1721, 1722 },
+            ["races"] = 8589934770,
         },
         [4981] = {
             ["area"] = "blackrock-spire",
@@ -31754,6 +33052,7 @@ return {
             ["next"] = 4982,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [4982] = {
             ["area"] = "blackrock-spire",
@@ -31764,6 +33063,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4981,
+            ["races"] = 8589934770,
         },
         [4983] = {
             ["area"] = "blackrock-spire",
@@ -31773,6 +33073,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4982,
+            ["races"] = 8589934770,
         },
         [4984] = {
             ["area"] = "western-plaguelands",
@@ -31800,6 +33101,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4985,
+            ["races"] = 4294967373,
         },
         [4987] = {
             ["area"] = "western-plaguelands",
@@ -31809,6 +33111,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4985,
+            ["races"] = 8589934770,
         },
         [499] = {
             ["area"] = "hillsbrad-foothills",
@@ -31818,6 +33121,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 496,
+            ["races"] = 8589934770,
         },
         [5] = {
             ["area"] = "duskwood",
@@ -31828,6 +33132,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 163,
+            ["races"] = 4294967373,
         },
         [50] = {
             ["area"] = "westfall",
@@ -31838,6 +33143,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 49,
+            ["races"] = 4294967373,
         },
         [500] = {
             ["area"] = "alterac-mountains",
@@ -31847,6 +33153,7 @@ return {
             ["next"] = 504,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [5001] = {
             ["area"] = "blackrock-spire",
@@ -31856,6 +33163,7 @@ return {
             ["next"] = 5002,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [5002] = {
             ["area"] = "blackrock-spire",
@@ -31866,6 +33174,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5001,
+            ["races"] = 4294967373,
         },
         [501] = {
             ["area"] = "hillsbrad-foothills",
@@ -31875,6 +33184,7 @@ return {
             ["next"] = 502,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [502] = {
             ["area"] = "hillsbrad-foothills",
@@ -31884,6 +33194,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 501,
+            ["races"] = 8589934770,
         },
         [5021] = {
             ["area"] = "western-plaguelands",
@@ -31902,6 +33213,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5021,
+            ["races"] = 4294967373,
         },
         [5023] = {
             ["area"] = "western-plaguelands",
@@ -31912,6 +33224,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5021,
+            ["races"] = 8589934770,
         },
         [503] = {
             ["area"] = "hillsbrad-foothills",
@@ -31922,6 +33235,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 533,
+            ["races"] = 8589934770,
         },
         [504] = {
             ["area"] = "alterac-mountains",
@@ -31931,6 +33245,7 @@ return {
             ["npcs"] = { 2287 },
             ["objects"] = {},
             ["prev"] = 500,
+            ["races"] = 4294967373,
         },
         [5041] = {
             ["area"] = "the-barrens",
@@ -31940,6 +33255,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 871,
+            ["races"] = 8589934770,
         },
         [5042] = {
             ["area"] = "the-barrens",
@@ -31949,6 +33265,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5052,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [5043] = {
             ["area"] = "the-barrens",
@@ -31958,6 +33276,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5052,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [5044] = {
             ["area"] = "the-barrens",
@@ -31967,6 +33287,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5052,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [5045] = {
             ["area"] = "the-barrens",
@@ -31976,6 +33298,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5052,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [5046] = {
             ["area"] = "the-barrens",
@@ -31985,6 +33309,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5052,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [5047] = {
             ["area"] = "blackrock-spire",
@@ -32003,6 +33329,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5022,
+            ["races"] = 4294967373,
         },
         [5049] = {
             ["area"] = "undercity",
@@ -32013,6 +33340,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5023,
+            ["races"] = 8589934770,
         },
         [505] = {
             ["area"] = "alterac-mountains",
@@ -32021,6 +33349,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 2240, 2241 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [5050] = {
             ["area"] = "western-plaguelands",
@@ -32049,6 +33378,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 878,
+            ["races"] = 8589934770,
         },
         [5054] = {
             ["area"] = "winterspring",
@@ -32058,6 +33388,7 @@ return {
             ["next"] = 5055,
             ["npcs"] = { 10806 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5055] = {
             ["area"] = "winterspring",
@@ -32068,6 +33399,7 @@ return {
             ["npcs"] = { 10807 },
             ["objects"] = {},
             ["prev"] = 5054,
+            ["races"] = 8589934770,
         },
         [5056] = {
             ["area"] = "winterspring",
@@ -32077,6 +33409,7 @@ return {
             ["npcs"] = { 10737 },
             ["objects"] = {},
             ["prev"] = 5055,
+            ["races"] = 8589934770,
         },
         [5057] = {
             ["area"] = "winterspring",
@@ -32102,6 +33435,7 @@ return {
             ["items"] = { 12738 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [506] = {
             ["area"] = "hillsbrad-foothills",
@@ -32112,6 +33446,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 503,
+            ["races"] = 8589934770,
         },
         [5060] = {
             ["area"] = "western-plaguelands",
@@ -32129,6 +33464,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4865,
+            ["races"] = 8589934770,
         },
         [5063] = {
             ["area"] = "winterspring",
@@ -32147,6 +33483,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4841,
+            ["races"] = 8589934770,
         },
         [5065] = {
             ["area"] = "eastern-plaguelands",
@@ -32161,11 +33498,13 @@ return {
         [5066] = {
             ["area"] = "stormwind-city",
             ["enders"] = { 10838 },
+            ["exclusive"] = { 5090, 5091 },
             ["givers"] = { 2198 },
             ["items"] = {},
             ["next"] = 5092,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [5067] = {
             ["area"] = "winterspring",
@@ -32194,6 +33533,7 @@ return {
             ["npcs"] = { 2423 },
             ["objects"] = {},
             ["prev"] = 506,
+            ["races"] = 8589934770,
         },
         [508] = {
             ["area"] = "hillsbrad-foothills",
@@ -32203,6 +33543,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 507,
+            ["races"] = 8589934770,
         },
         [5081] = {
             ["area"] = "blackrock-spire",
@@ -32212,6 +33553,7 @@ return {
             ["npcs"] = { 9196, 9237, 9568 },
             ["objects"] = {},
             ["prev"] = 5002,
+            ["races"] = 4294967373,
         },
         [5082] = {
             ["area"] = "winterspring",
@@ -32279,6 +33621,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5062,
+            ["races"] = 8589934770,
         },
         [5089] = {
             ["area"] = "blackrock-spire",
@@ -32288,6 +33631,7 @@ return {
             ["next"] = 5102,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [509] = {
             ["area"] = "hillsbrad-foothills",
@@ -32297,24 +33641,29 @@ return {
             ["next"] = 513,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5090] = {
             ["area"] = "ironforge",
             ["enders"] = { 10838 },
+            ["exclusive"] = { 5066, 5091 },
             ["givers"] = { 10877 },
             ["items"] = {},
             ["next"] = 5092,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [5091] = {
             ["area"] = "darnassus",
             ["enders"] = { 10838 },
+            ["exclusive"] = { 5066, 5090 },
             ["givers"] = { 10878 },
             ["items"] = {},
             ["next"] = 5092,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [5092] = {
             ["area"] = "western-plaguelands",
@@ -32324,33 +33673,40 @@ return {
             ["npcs"] = { 1783, 1791 },
             ["objects"] = {},
             ["prev"] = 5066,
+            ["races"] = 4294967373,
         },
         [5093] = {
             ["area"] = "western-plaguelands",
             ["enders"] = { 10837 },
+            ["exclusive"] = { 5094, 5095 },
             ["givers"] = { 10880 },
             ["items"] = {},
             ["next"] = 5096,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5094] = {
             ["area"] = "western-plaguelands",
             ["enders"] = { 10837 },
+            ["exclusive"] = { 5093, 5095 },
             ["givers"] = { 10879 },
             ["items"] = {},
             ["next"] = 5096,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5095] = {
             ["area"] = "western-plaguelands",
             ["enders"] = { 10837 },
+            ["exclusive"] = { 5093, 5094 },
             ["givers"] = { 10881 },
             ["items"] = {},
             ["next"] = 5096,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5096] = {
             ["area"] = "western-plaguelands",
@@ -32360,6 +33716,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5093,
+            ["races"] = 8589934770,
         },
         [5097] = {
             ["area"] = "western-plaguelands",
@@ -32369,6 +33726,7 @@ return {
             ["npcs"] = { 10902, 10903, 10904, 10905 },
             ["objects"] = {},
             ["prev"] = 5092,
+            ["races"] = 4294967373,
         },
         [5098] = {
             ["area"] = "western-plaguelands",
@@ -32378,6 +33736,7 @@ return {
             ["npcs"] = { 10902, 10903, 10904, 10905 },
             ["objects"] = {},
             ["prev"] = 5096,
+            ["races"] = 8589934770,
         },
         [51] = {
             ["area"] = "westfall",
@@ -32388,6 +33747,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 50,
+            ["races"] = 4294967373,
         },
         [510] = {
             ["area"] = "alterac-mountains",
@@ -32397,6 +33757,7 @@ return {
             ["next"] = 512,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [5102] = {
             ["area"] = "blackrock-spire",
@@ -32406,6 +33767,7 @@ return {
             ["npcs"] = { 10363 },
             ["objects"] = {},
             ["prev"] = 5089,
+            ["races"] = 4294967373,
         },
         [511] = {
             ["area"] = "alterac-mountains",
@@ -32415,6 +33777,7 @@ return {
             ["next"] = 514,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [512] = {
             ["area"] = "alterac-mountains",
@@ -32424,6 +33787,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 510,
+            ["races"] = 4294967373,
         },
         [5121] = {
             ["area"] = "winterspring",
@@ -32441,6 +33805,7 @@ return {
             ["items"] = { 12845 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [5123] = {
             ["area"] = "winterspring",
@@ -32476,6 +33841,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["skill"] = true,
         },
         [5127] = {
             ["area"] = "blackrock-spire",
@@ -32485,6 +33851,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5126,
+            ["skill"] = true,
         },
         [5128] = {
             ["area"] = "winterspring",
@@ -32504,6 +33871,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 509,
+            ["races"] = 8589934770,
         },
         [514] = {
             ["area"] = "alterac-mountains",
@@ -32514,10 +33882,12 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 511,
+            ["races"] = 4294967373,
         },
         [5142] = {
             ["area"] = "eastern-plaguelands",
             ["enders"] = { 10926 },
+            ["exclusive"] = { 5601 },
             ["givers"] = { 10927 },
             ["items"] = {},
             ["next"] = 5149,
@@ -32531,6 +33901,7 @@ return {
             ["items"] = { 12884 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5149] = {
             ["area"] = "eastern-plaguelands",
@@ -32550,6 +33921,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 513,
+            ["races"] = 8589934770,
         },
         [5150] = {
             ["area"] = "ungoro-crater",
@@ -32558,6 +33930,7 @@ return {
             ["items"] = { 11315 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [5151] = {
             ["area"] = "thousand-needles",
@@ -32566,6 +33939,7 @@ return {
             ["items"] = { 12946 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5152] = {
             ["area"] = "eastern-plaguelands",
@@ -32649,6 +34023,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 1973, 1974 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5160] = {
             ["area"] = "blackrock-spire",
@@ -32742,6 +34117,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 515,
+            ["races"] = 8589934770,
         },
         [518] = {
             ["area"] = "hillsbrad-foothills",
@@ -32752,6 +34128,7 @@ return {
             ["npcs"] = { 2254 },
             ["objects"] = {},
             ["prev"] = 495,
+            ["races"] = 8589934770,
         },
         [5181] = {
             ["area"] = "eastern-plaguelands",
@@ -32771,6 +34148,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 518,
+            ["races"] = 8589934770,
         },
         [52] = {
             ["area"] = "elwynn-forest",
@@ -32779,6 +34157,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 118, 822 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [520] = {
             ["area"] = "hillsbrad-foothills",
@@ -32789,6 +34168,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 519,
+            ["races"] = 8589934770,
         },
         [5201] = {
             ["area"] = "winterspring",
@@ -32797,6 +34177,8 @@ return {
             ["items"] = {},
             ["npcs"] = { 7438, 7439 },
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [5202] = {
             ["area"] = "felwood",
@@ -32843,6 +34225,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 520,
+            ["races"] = 8589934770,
         },
         [5210] = {
             ["area"] = "eastern-plaguelands",
@@ -32898,6 +34281,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5092,
+            ["races"] = 4294967373,
         },
         [5216] = {
             ["area"] = "western-plaguelands",
@@ -32908,6 +34292,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5215,
+            ["races"] = 4294967373,
         },
         [5217] = {
             ["area"] = "western-plaguelands",
@@ -32918,6 +34303,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5216,
+            ["races"] = 4294967373,
         },
         [5218] = {
             ["area"] = "western-plaguelands",
@@ -32927,6 +34313,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5216,
+            ["repeatable"] = true,
         },
         [5219] = {
             ["area"] = "western-plaguelands",
@@ -32937,6 +34324,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5217,
+            ["races"] = 4294967373,
         },
         [522] = {
             ["area"] = "alterac-mountains",
@@ -32946,6 +34334,7 @@ return {
             ["next"] = 523,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [5220] = {
             ["area"] = "western-plaguelands",
@@ -32956,6 +34345,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5219,
+            ["races"] = 4294967373,
         },
         [5221] = {
             ["area"] = "western-plaguelands",
@@ -32965,6 +34355,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5237,
+            ["repeatable"] = true,
         },
         [5222] = {
             ["area"] = "western-plaguelands",
@@ -32975,6 +34366,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5220,
+            ["races"] = 4294967373,
         },
         [5223] = {
             ["area"] = "western-plaguelands",
@@ -32985,6 +34377,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5222,
+            ["races"] = 4294967373,
         },
         [5224] = {
             ["area"] = "western-plaguelands",
@@ -32994,6 +34387,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5237,
+            ["repeatable"] = true,
         },
         [5225] = {
             ["area"] = "western-plaguelands",
@@ -33004,6 +34398,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5223,
+            ["races"] = 4294967373,
         },
         [5226] = {
             ["area"] = "western-plaguelands",
@@ -33013,6 +34408,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5225,
+            ["races"] = 4294967373,
         },
         [5227] = {
             ["area"] = "western-plaguelands",
@@ -33022,6 +34418,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5225,
+            ["repeatable"] = true,
         },
         [5228] = {
             ["area"] = "western-plaguelands",
@@ -33032,6 +34429,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5096,
+            ["races"] = 8589934770,
         },
         [5229] = {
             ["area"] = "western-plaguelands",
@@ -33042,6 +34440,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5228,
+            ["races"] = 8589934770,
         },
         [523] = {
             ["area"] = "alterac-mountains",
@@ -33051,6 +34450,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 522,
+            ["races"] = 4294967373,
         },
         [5230] = {
             ["area"] = "western-plaguelands",
@@ -33061,6 +34461,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5229,
+            ["races"] = 8589934770,
         },
         [5231] = {
             ["area"] = "western-plaguelands",
@@ -33071,6 +34472,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5230,
+            ["races"] = 8589934770,
         },
         [5232] = {
             ["area"] = "western-plaguelands",
@@ -33081,6 +34483,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5231,
+            ["races"] = 8589934770,
         },
         [5233] = {
             ["area"] = "western-plaguelands",
@@ -33091,6 +34494,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5232,
+            ["races"] = 8589934770,
         },
         [5234] = {
             ["area"] = "western-plaguelands",
@@ -33111,6 +34515,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5234,
+            ["races"] = 8589934770,
         },
         [5236] = {
             ["area"] = "western-plaguelands",
@@ -33120,24 +34525,29 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5235,
+            ["races"] = 8589934770,
         },
         [5237] = {
             ["area"] = "western-plaguelands",
             ["enders"] = { 10837 },
+            ["exclusive"] = { 5238 },
             ["givers"] = { 10837 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5236,
+            ["races"] = 8589934770,
         },
         [5238] = {
             ["area"] = "western-plaguelands",
             ["enders"] = { 10838 },
+            ["exclusive"] = { 5237 },
             ["givers"] = { 10838 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5226,
+            ["races"] = 4294967373,
         },
         [524] = {
             ["area"] = "hillsbrad-foothills",
@@ -33147,6 +34557,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 517,
+            ["races"] = 8589934770,
         },
         [5241] = {
             ["area"] = "eastern-plaguelands",
@@ -33184,6 +34595,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5249,
+            ["races"] = 4294967373,
         },
         [5245] = {
             ["area"] = "winterspring",
@@ -33194,6 +34606,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5244,
+            ["races"] = 4294967373,
         },
         [5246] = {
             ["area"] = "eastern-plaguelands",
@@ -33204,6 +34617,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5245,
+            ["races"] = 4294967373,
         },
         [5247] = {
             ["area"] = "eastern-plaguelands",
@@ -33213,6 +34627,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5246,
+            ["races"] = 4294967373,
         },
         [5248] = {
             ["area"] = "eastern-plaguelands",
@@ -33223,15 +34638,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5247,
+            ["races"] = 4294967373,
         },
         [5249] = {
             ["area"] = "felwood",
             ["enders"] = { 11079 },
+            ["exclusive"] = { 5250 },
             ["givers"] = { 10924 },
             ["items"] = {},
             ["next"] = 5244,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [525] = {
             ["area"] = "alterac-mountains",
@@ -33242,6 +34660,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 514,
+            ["races"] = 4294967373,
         },
         [5251] = {
             ["area"] = "stratholme",
@@ -33260,6 +34679,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5248,
+            ["races"] = 4294967373,
         },
         [5253] = {
             ["area"] = "winterspring",
@@ -33269,6 +34689,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5252,
+            ["races"] = 4294967373,
         },
         [526] = {
             ["area"] = "duskwood",
@@ -33279,6 +34700,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 324,
+            ["races"] = 4294967373,
         },
         [5261] = {
             ["area"] = "northshire-valley",
@@ -33289,6 +34711,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 783,
+            ["races"] = 4294967373,
         },
         [5262] = {
             ["area"] = "stratholme",
@@ -33336,6 +34759,7 @@ return {
             ["next"] = 528,
             ["npcs"] = { 232, 2266, 2360, 2403 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [528] = {
             ["area"] = "hillsbrad-foothills",
@@ -33346,6 +34770,7 @@ return {
             ["npcs"] = { 2267 },
             ["objects"] = {},
             ["prev"] = 527,
+            ["races"] = 8589934770,
         },
         [5281] = {
             ["area"] = "eastern-plaguelands",
@@ -33374,6 +34799,7 @@ return {
             ["npcs"] = { 2265, 2404 },
             ["objects"] = {},
             ["prev"] = 528,
+            ["races"] = 8589934770,
         },
         [53] = {
             ["area"] = "westfall",
@@ -33383,6 +34809,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 51,
+            ["races"] = 4294967373,
         },
         [530] = {
             ["area"] = "silverpine-forest",
@@ -33392,6 +34819,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 441,
+            ["races"] = 8589934770,
         },
         [531] = {
             ["area"] = "loch-modan",
@@ -33401,6 +34829,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 271,
+            ["races"] = 4294967373,
         },
         [532] = {
             ["area"] = "hillsbrad-foothills",
@@ -33411,6 +34840,7 @@ return {
             ["npcs"] = { 2335, 2387 },
             ["objects"] = { 1761 },
             ["prev"] = 529,
+            ["races"] = 8589934770,
         },
         [5321] = {
             ["area"] = "darkshore",
@@ -33419,6 +34849,7 @@ return {
             ["items"] = { 13536 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [533] = {
             ["area"] = "hillsbrad-foothills",
@@ -33429,6 +34860,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 498,
+            ["races"] = 8589934770,
         },
         [5341] = {
             ["area"] = "scholomance",
@@ -33438,6 +34870,7 @@ return {
             ["next"] = 5342,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5342] = {
             ["area"] = "western-plaguelands",
@@ -33447,6 +34880,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5341,
+            ["races"] = 8589934770,
         },
         [5343] = {
             ["area"] = "scholomance",
@@ -33456,6 +34890,7 @@ return {
             ["next"] = 5344,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [5344] = {
             ["area"] = "western-plaguelands",
@@ -33465,6 +34900,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5343,
+            ["races"] = 4294967373,
         },
         [535] = {
             ["area"] = "alterac-mountains",
@@ -33473,6 +34909,7 @@ return {
             ["items"] = { 3703 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [536] = {
             ["area"] = "hillsbrad-foothills",
@@ -33483,6 +34920,7 @@ return {
             ["npcs"] = { 2376, 2377 },
             ["objects"] = {},
             ["prev"] = 98219,
+            ["races"] = 4294967373,
         },
         [5361] = {
             ["area"] = "thousand-needles",
@@ -33491,6 +34929,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [537] = {
             ["area"] = "alterac-mountains",
@@ -33500,6 +34939,7 @@ return {
             ["npcs"] = { 2318 },
             ["objects"] = {},
             ["prev"] = 525,
+            ["races"] = 4294967373,
         },
         [538] = {
             ["area"] = "stormwind-city",
@@ -33510,6 +34950,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 337,
+            ["races"] = 4294967373,
         },
         [5381] = {
             ["area"] = "desolace",
@@ -33519,6 +34960,7 @@ return {
             ["next"] = 5581,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5382] = {
             ["area"] = "scholomance",
@@ -33554,6 +34996,7 @@ return {
             ["items"] = { 13546 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [539] = {
             ["area"] = "hillsbrad-foothills",
@@ -33564,6 +35007,7 @@ return {
             ["npcs"] = { 2269, 2305 },
             ["objects"] = {},
             ["prev"] = 532,
+            ["races"] = 8589934770,
         },
         [54] = {
             ["area"] = "northshire-valley",
@@ -33573,6 +35017,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 21,
+            ["races"] = 4294967373,
         },
         [540] = {
             ["area"] = "stormwind-city",
@@ -33583,14 +35028,17 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 538,
+            ["races"] = 4294967373,
         },
         [5401] = {
             ["area"] = "western-plaguelands",
             ["enders"] = { 10840 },
+            ["exclusive"] = { 5405, 5503 },
             ["givers"] = { 10840 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [5402] = {
             ["area"] = "western-plaguelands",
@@ -33599,6 +35047,8 @@ return {
             ["items"] = { 12840 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [5403] = {
             ["area"] = "western-plaguelands",
@@ -33607,6 +35057,8 @@ return {
             ["items"] = { 12841 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [5404] = {
             ["area"] = "western-plaguelands",
@@ -33615,14 +35067,18 @@ return {
             ["items"] = { 12843 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [5405] = {
             ["area"] = "western-plaguelands",
             ["enders"] = { 10839 },
+            ["exclusive"] = { 5401, 5503 },
             ["givers"] = { 10839 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5406] = {
             ["area"] = "western-plaguelands",
@@ -33631,6 +35087,8 @@ return {
             ["items"] = { 12843 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [5407] = {
             ["area"] = "western-plaguelands",
@@ -33639,6 +35097,8 @@ return {
             ["items"] = { 12841 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [5408] = {
             ["area"] = "western-plaguelands",
@@ -33647,6 +35107,8 @@ return {
             ["items"] = { 12840 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [541] = {
             ["area"] = "hillsbrad-foothills",
@@ -33657,6 +35119,7 @@ return {
             ["npcs"] = { 2304, 2344, 2345, 2346 },
             ["objects"] = {},
             ["prev"] = 539,
+            ["races"] = 8589934770,
         },
         [542] = {
             ["area"] = "stormwind-city",
@@ -33666,6 +35129,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 540,
+            ["races"] = 4294967373,
         },
         [5421] = {
             ["area"] = "desolace",
@@ -33674,6 +35138,8 @@ return {
             ["items"] = { 13545 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [543] = {
             ["area"] = "stormwind-city",
@@ -33682,6 +35148,7 @@ return {
             ["items"] = { 3684 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [544] = {
             ["area"] = "hillsbrad-foothills",
@@ -33691,6 +35158,7 @@ return {
             ["next"] = 545,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5441] = {
             ["area"] = "valley-of-trials",
@@ -33700,6 +35168,7 @@ return {
             ["next"] = 6394,
             ["npcs"] = { 10556 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [545] = {
             ["area"] = "hillsbrad-foothills",
@@ -33709,6 +35178,7 @@ return {
             ["npcs"] = { 2358, 2359 },
             ["objects"] = {},
             ["prev"] = 544,
+            ["races"] = 8589934770,
         },
         [546] = {
             ["area"] = "hillsbrad-foothills",
@@ -33718,6 +35188,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 527,
+            ["races"] = 8589934770,
         },
         [5461] = {
             ["area"] = "western-plaguelands",
@@ -33785,6 +35256,7 @@ return {
             ["items"] = { 3693 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5481] = {
             ["area"] = "tirisfal-glades",
@@ -33794,6 +35266,7 @@ return {
             ["next"] = 5482,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5482] = {
             ["area"] = "tirisfal-glades",
@@ -33803,6 +35276,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5481,
+            ["races"] = 8589934770,
         },
         [549] = {
             ["area"] = "hillsbrad-foothills",
@@ -33811,6 +35285,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 2260, 2261 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [55] = {
             ["area"] = "duskwood",
@@ -33820,6 +35295,7 @@ return {
             ["npcs"] = { 1200 },
             ["objects"] = {},
             ["prev"] = 325,
+            ["races"] = 4294967373,
         },
         [550] = {
             ["area"] = "hillsbrad-foothills",
@@ -33829,6 +35305,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 541,
+            ["races"] = 8589934770,
         },
         [5501] = {
             ["area"] = "desolace",
@@ -33841,6 +35318,7 @@ return {
         [5503] = {
             ["area"] = "eastern-plaguelands",
             ["enders"] = { 11039 },
+            ["exclusive"] = { 5401, 5405 },
             ["givers"] = { 11039 },
             ["items"] = {},
             ["npcs"] = {},
@@ -33849,10 +35327,12 @@ return {
         [5504] = {
             ["area"] = "western-plaguelands",
             ["enders"] = { 10856 },
+            ["exclusive"] = { 5507, 5513 },
             ["givers"] = { 10856 },
             ["items"] = { 12844 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5505] = {
             ["area"] = "western-plaguelands",
@@ -33862,14 +35342,17 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5803,
+            ["races"] = 4294967373,
         },
         [5507] = {
             ["area"] = "western-plaguelands",
             ["enders"] = { 10857 },
+            ["exclusive"] = { 5504, 5513 },
             ["givers"] = { 10857 },
             ["items"] = { 12844 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [5508] = {
             ["area"] = "eastern-plaguelands",
@@ -33878,6 +35361,7 @@ return {
             ["items"] = { 12843 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [5509] = {
             ["area"] = "eastern-plaguelands",
@@ -33886,6 +35370,7 @@ return {
             ["items"] = { 12841 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [551] = {
             ["area"] = "alterac-mountains",
@@ -33895,6 +35380,7 @@ return {
             ["next"] = 554,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [5510] = {
             ["area"] = "eastern-plaguelands",
@@ -33903,6 +35389,7 @@ return {
             ["items"] = { 12840 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [5511] = {
             ["area"] = "western-plaguelands",
@@ -33912,10 +35399,12 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5804,
+            ["races"] = 8589934770,
         },
         [5513] = {
             ["area"] = "eastern-plaguelands",
             ["enders"] = { 11536 },
+            ["exclusive"] = { 5504, 5507 },
             ["givers"] = { 11536 },
             ["items"] = { 12844 },
             ["npcs"] = {},
@@ -33930,6 +35419,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 964,
+            ["races"] = 8589934770,
         },
         [5515] = {
             ["area"] = "scholomance",
@@ -33944,6 +35434,7 @@ return {
         [5517] = {
             ["area"] = "eastern-plaguelands",
             ["enders"] = { 11536 },
+            ["exclusive"] = { 5521, 5524 },
             ["givers"] = { 11536 },
             ["items"] = { 12844 },
             ["npcs"] = {},
@@ -33965,6 +35456,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5518,
+            ["repeatable"] = true,
         },
         [552] = {
             ["area"] = "hillsbrad-foothills",
@@ -33974,14 +35466,17 @@ return {
             ["next"] = 553,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5521] = {
             ["area"] = "western-plaguelands",
             ["enders"] = { 10857 },
+            ["exclusive"] = { 5517, 5524 },
             ["givers"] = { 10857 },
             ["items"] = { 12844 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [5522] = {
             ["area"] = "burning-steppes",
@@ -33996,10 +35491,12 @@ return {
         [5524] = {
             ["area"] = "western-plaguelands",
             ["enders"] = { 10856 },
+            ["exclusive"] = { 5517, 5521 },
             ["givers"] = { 10856 },
             ["items"] = { 12844 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5525] = {
             ["area"] = "dire-maul",
@@ -34051,6 +35548,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 1768, 1769, 1770 },
             ["prev"] = 552,
+            ["races"] = 8589934770,
         },
         [5531] = {
             ["area"] = "scholomance",
@@ -34071,6 +35569,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5097,
+            ["races"] = 4294967373,
         },
         [5534] = {
             ["area"] = "azshara",
@@ -34106,6 +35605,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5533,
+            ["races"] = 4294967373,
         },
         [5538] = {
             ["area"] = "western-plaguelands",
@@ -34116,6 +35616,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5537,
+            ["races"] = 4294967373,
         },
         [554] = {
             ["area"] = "alterac-mountains",
@@ -34125,6 +35626,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 551,
+            ["races"] = 4294967373,
         },
         [5541] = {
             ["area"] = "dun-morogh",
@@ -34133,6 +35635,7 @@ return {
             ["items"] = { 13850 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [5542] = {
             ["area"] = "eastern-plaguelands",
@@ -34168,6 +35671,7 @@ return {
             ["items"] = { 13872 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [555] = {
             ["area"] = "hillsbrad-foothills",
@@ -34176,6 +35680,7 @@ return {
             ["items"] = { 3712, 3713 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [556] = {
             ["area"] = "hillsbrad-foothills",
@@ -34184,6 +35689,7 @@ return {
             ["items"] = { 3714 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5561] = {
             ["area"] = "desolace",
@@ -34201,6 +35707,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 556,
+            ["races"] = 8589934770,
         },
         [5581] = {
             ["area"] = "desolace",
@@ -34210,6 +35717,7 @@ return {
             ["npcs"] = { 11937 },
             ["objects"] = {},
             ["prev"] = 5381,
+            ["races"] = 8589934770,
         },
         [5582] = {
             ["area"] = "scholomance",
@@ -34219,6 +35727,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5529,
+            ["repeatable"] = true,
         },
         [559] = {
             ["area"] = "hillsbrad-foothills",
@@ -34229,6 +35738,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 536,
+            ["races"] = 4294967373,
         },
         [56] = {
             ["area"] = "duskwood",
@@ -34238,6 +35748,7 @@ return {
             ["next"] = 57,
             ["npcs"] = { 48, 203 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [560] = {
             ["area"] = "hillsbrad-foothills",
@@ -34248,10 +35759,12 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 559,
+            ["races"] = 4294967373,
         },
         [5601] = {
             ["area"] = "eastern-plaguelands",
             ["enders"] = { 10926 },
+            ["exclusive"] = { 5142 },
             ["givers"] = { 11629 },
             ["items"] = {},
             ["next"] = 5149,
@@ -34267,6 +35780,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 560,
+            ["races"] = 4294967373,
         },
         [562] = {
             ["area"] = "hillsbrad-foothills",
@@ -34277,6 +35791,7 @@ return {
             ["npcs"] = { 2369, 2371 },
             ["objects"] = {},
             ["prev"] = 561,
+            ["races"] = 4294967373,
         },
         [563] = {
             ["area"] = "hillsbrad-foothills",
@@ -34286,6 +35801,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 562,
+            ["races"] = 4294967373,
         },
         [564] = {
             ["area"] = "hillsbrad-foothills",
@@ -34294,6 +35810,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 2406, 2407 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [565] = {
             ["area"] = "hillsbrad-foothills",
@@ -34302,6 +35819,7 @@ return {
             ["items"] = { 2321, 2997, 3719, 3720 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [566] = {
             ["area"] = "hillsbrad-foothills",
@@ -34310,6 +35828,7 @@ return {
             ["items"] = { 3626 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [567] = {
             ["area"] = "hillsbrad-foothills",
@@ -34318,6 +35837,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 2448, 2449, 2450, 2451 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [568] = {
             ["area"] = "stranglethorn-vale",
@@ -34327,6 +35847,7 @@ return {
             ["next"] = 569,
             ["npcs"] = { 686 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [569] = {
             ["area"] = "stranglethorn-vale",
@@ -34336,6 +35857,7 @@ return {
             ["npcs"] = { 1142, 1144 },
             ["objects"] = {},
             ["prev"] = 568,
+            ["races"] = 8589934770,
         },
         [57] = {
             ["area"] = "duskwood",
@@ -34346,6 +35868,7 @@ return {
             ["npcs"] = { 202, 531 },
             ["objects"] = {},
             ["prev"] = 56,
+            ["races"] = 4294967373,
         },
         [570] = {
             ["area"] = "stranglethorn-vale",
@@ -34355,6 +35878,7 @@ return {
             ["next"] = 572,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [571] = {
             ["area"] = "stranglethorn-vale",
@@ -34365,6 +35889,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 572,
+            ["races"] = 8589934770,
         },
         [5713] = {
             ["area"] = "darkshore",
@@ -34373,6 +35898,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [572] = {
             ["area"] = "stranglethorn-vale",
@@ -34383,6 +35909,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 570,
+            ["races"] = 8589934770,
         },
         [5721] = {
             ["area"] = "eastern-plaguelands",
@@ -34402,6 +35929,7 @@ return {
             ["next"] = 5724,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5723] = {
             ["area"] = "ragefire-chasm",
@@ -34410,6 +35938,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 11318, 11319 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5724] = {
             ["area"] = "ragefire-chasm",
@@ -34419,6 +35948,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5722,
+            ["races"] = 8589934770,
         },
         [5725] = {
             ["area"] = "ragefire-chasm",
@@ -34427,6 +35957,7 @@ return {
             ["items"] = { 14395, 14396 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5726] = {
             ["area"] = "orgrimmar",
@@ -34436,6 +35967,7 @@ return {
             ["next"] = 5727,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5727] = {
             ["area"] = "orgrimmar",
@@ -34446,6 +35978,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5726,
+            ["races"] = 8589934770,
         },
         [5728] = {
             ["area"] = "ragefire-chasm",
@@ -34456,6 +35989,7 @@ return {
             ["npcs"] = { 11518, 11519 },
             ["objects"] = {},
             ["prev"] = 5727,
+            ["races"] = 8589934770,
         },
         [5729] = {
             ["area"] = "orgrimmar",
@@ -34466,6 +36000,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5728,
+            ["races"] = 8589934770,
         },
         [573] = {
             ["area"] = "stranglethorn-vale",
@@ -34475,6 +36010,7 @@ return {
             ["npcs"] = { 1907 },
             ["objects"] = {},
             ["prev"] = 571,
+            ["races"] = 8589934770,
         },
         [5730] = {
             ["area"] = "orgrimmar",
@@ -34484,6 +36020,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5729,
+            ["races"] = 8589934770,
         },
         [574] = {
             ["area"] = "stranglethorn-vale",
@@ -34493,6 +36030,7 @@ return {
             ["next"] = 202,
             ["npcs"] = { 938, 941 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [5741] = {
             ["area"] = "desolace",
@@ -34536,6 +36074,7 @@ return {
             ["items"] = { 14540 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5762] = {
             ["area"] = "thousand-needles",
@@ -34552,6 +36091,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [577] = {
             ["area"] = "stranglethorn-vale",
@@ -34572,6 +36112,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 616,
+            ["races"] = 4294967373,
         },
         [5781] = {
             ["area"] = "eastern-plaguelands",
@@ -34590,6 +36131,8 @@ return {
             ["items"] = { 3898 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [58] = {
             ["area"] = "duskwood",
@@ -34599,6 +36142,7 @@ return {
             ["npcs"] = { 604 },
             ["objects"] = {},
             ["prev"] = 57,
+            ["races"] = 4294967373,
         },
         [580] = {
             ["area"] = "stranglethorn-vale",
@@ -34617,6 +36161,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5538,
+            ["races"] = 4294967373,
         },
         [5802] = {
             ["area"] = "tanaris",
@@ -34627,6 +36172,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5514,
+            ["races"] = 8589934770,
         },
         [5803] = {
             ["area"] = "western-plaguelands",
@@ -34636,6 +36182,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5801,
+            ["races"] = 4294967373,
         },
         [5804] = {
             ["area"] = "western-plaguelands",
@@ -34645,6 +36192,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5802,
+            ["races"] = 8589934770,
         },
         [581] = {
             ["area"] = "stranglethorn-vale",
@@ -34654,6 +36202,7 @@ return {
             ["next"] = 582,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [582] = {
             ["area"] = "stranglethorn-vale",
@@ -34663,6 +36212,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 581,
+            ["races"] = 8589934770,
         },
         [5821] = {
             ["area"] = "desolace",
@@ -34688,6 +36238,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 582,
+            ["races"] = 8589934770,
         },
         [5841] = {
             ["area"] = "coldridge-valley",
@@ -34696,6 +36247,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 68,
         },
         [5842] = {
             ["area"] = "shadowglen",
@@ -34704,6 +36256,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8,
         },
         [5843] = {
             ["area"] = "valley-of-trials",
@@ -34712,6 +36265,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 130,
         },
         [5844] = {
             ["area"] = "red-cloud-mesa",
@@ -34720,6 +36274,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 32,
         },
         [5845] = {
             ["area"] = "eastern-plaguelands",
@@ -34748,6 +36303,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 16,
         },
         [5848] = {
             ["area"] = "stratholme",
@@ -34767,6 +36323,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 584,
+            ["races"] = 8589934770,
         },
         [586] = {
             ["area"] = "stranglethorn-vale",
@@ -34776,6 +36333,7 @@ return {
             ["npcs"] = { 669, 781, 783 },
             ["objects"] = {},
             ["prev"] = 584,
+            ["races"] = 8589934770,
         },
         [5861] = {
             ["area"] = "western-plaguelands",
@@ -34821,6 +36379,7 @@ return {
             ["next"] = 589,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5881] = {
             ["area"] = "stonetalon-mountains",
@@ -34829,6 +36388,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5882] = {
             ["area"] = "felwood",
@@ -34838,6 +36398,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4102,
+            ["races"] = 8589934770,
         },
         [5883] = {
             ["area"] = "felwood",
@@ -34847,6 +36408,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4102,
+            ["races"] = 8589934770,
+            ["skill"] = true,
         },
         [5884] = {
             ["area"] = "felwood",
@@ -34856,6 +36419,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4102,
+            ["races"] = 8589934770,
+            ["skill"] = true,
         },
         [5885] = {
             ["area"] = "felwood",
@@ -34865,6 +36430,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4102,
+            ["races"] = 8589934770,
+            ["skill"] = true,
         },
         [5886] = {
             ["area"] = "felwood",
@@ -34874,6 +36441,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4102,
+            ["races"] = 8589934770,
+            ["skill"] = true,
         },
         [5887] = {
             ["area"] = "felwood",
@@ -34883,6 +36452,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5882,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [5888] = {
             ["area"] = "felwood",
@@ -34892,6 +36463,9 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5883,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
+            ["skill"] = true,
         },
         [5889] = {
             ["area"] = "felwood",
@@ -34901,6 +36475,9 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5884,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
+            ["skill"] = true,
         },
         [589] = {
             ["area"] = "stranglethorn-vale",
@@ -34911,6 +36488,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 588,
+            ["races"] = 8589934770,
         },
         [5890] = {
             ["area"] = "felwood",
@@ -34920,6 +36498,9 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5885,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
+            ["skill"] = true,
         },
         [5891] = {
             ["area"] = "felwood",
@@ -34929,6 +36510,9 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5886,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
+            ["skill"] = true,
         },
         [59] = {
             ["area"] = "elwynn-forest",
@@ -34938,6 +36522,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 39,
+            ["races"] = 4294967373,
         },
         [590] = {
             ["area"] = "deathknell",
@@ -34947,6 +36532,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8,
+            ["races"] = 8589934770,
         },
         [5901] = {
             ["area"] = "tirisfal-glades",
@@ -34956,6 +36542,7 @@ return {
             ["next"] = 5902,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5902] = {
             ["area"] = "tirisfal-glades",
@@ -34966,6 +36553,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5901,
+            ["races"] = 8589934770,
         },
         [5903] = {
             ["area"] = "western-plaguelands",
@@ -34975,6 +36563,7 @@ return {
             ["next"] = 5904,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [5904] = {
             ["area"] = "western-plaguelands",
@@ -34985,6 +36574,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5903,
+            ["races"] = 4294967373,
         },
         [591] = {
             ["area"] = "stranglethorn-vale",
@@ -34994,6 +36584,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 589,
+            ["races"] = 8589934770,
         },
         [592] = {
             ["area"] = "stranglethorn-vale",
@@ -35003,6 +36594,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 591,
+            ["races"] = 8589934770,
         },
         [593] = {
             ["area"] = "stranglethorn-vale",
@@ -35011,6 +36603,8 @@ return {
             ["items"] = { 3912 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [594] = {
             ["area"] = "stranglethorn-vale",
@@ -35073,6 +36667,7 @@ return {
             ["items"] = { 3915 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [5961] = {
             ["area"] = "undercity",
@@ -35081,6 +36676,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [597] = {
             ["area"] = "stranglethorn-vale",
@@ -35100,6 +36696,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 596,
+            ["races"] = 8589934770,
         },
         [5981] = {
             ["area"] = "winterspring",
@@ -35108,6 +36705,8 @@ return {
             ["items"] = {},
             ["npcs"] = { 7428, 7429 },
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [599] = {
             ["area"] = "stranglethorn-vale",
@@ -35127,6 +36726,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 18,
+            ["races"] = 4294967373,
         },
         [60] = {
             ["area"] = "elwynn-forest",
@@ -35136,6 +36736,7 @@ return {
             ["next"] = 61,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [600] = {
             ["area"] = "stranglethorn-vale",
@@ -35164,6 +36765,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 578,
+            ["races"] = 4294967373,
         },
         [602] = {
             ["area"] = "stranglethorn-vale",
@@ -35173,6 +36775,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 601,
+            ["races"] = 4294967373,
         },
         [6021] = {
             ["area"] = "eastern-plaguelands",
@@ -35189,6 +36792,7 @@ return {
             ["items"] = { 15448 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6023] = {
             ["area"] = "western-plaguelands",
@@ -35242,6 +36846,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [6029] = {
             ["area"] = "winterspring",
@@ -35250,6 +36855,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [603] = {
             ["area"] = "stranglethorn-vale",
@@ -35260,6 +36866,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 602,
+            ["races"] = 4294967373,
         },
         [6030] = {
             ["area"] = "winterspring",
@@ -35295,6 +36902,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 8601, 8602 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [605] = {
             ["area"] = "stranglethorn-vale",
@@ -35316,84 +36924,107 @@ return {
         },
         [6061] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3065 },
             ["givers"] = { 3065 },
             ["items"] = {},
             ["next"] = 6087,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 32,
         },
         [6062] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3171 },
             ["givers"] = { 3171 },
             ["items"] = {},
             ["next"] = 6083,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 130,
         },
         [6063] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3601 },
             ["givers"] = { 3601 },
             ["items"] = {},
             ["next"] = 6101,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8,
         },
         [6064] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 1231 },
             ["givers"] = { 1231 },
             ["items"] = {},
             ["next"] = 6084,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4,
         },
         [6065] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3065 },
+            ["exclusive"] = { 6066, 6067 },
             ["givers"] = { 3038 },
             ["items"] = {},
             ["next"] = 6061,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 32,
         },
         [6066] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3065 },
+            ["exclusive"] = { 6065, 6067 },
             ["givers"] = { 3061 },
             ["items"] = {},
             ["next"] = 6061,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 32,
         },
         [6067] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3065 },
+            ["exclusive"] = { 6065, 6066 },
             ["givers"] = { 3171 },
             ["items"] = {},
             ["next"] = 6061,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 32,
         },
         [6068] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3171 },
+            ["exclusive"] = { 6069, 6070 },
             ["givers"] = { 3154 },
             ["items"] = {},
             ["next"] = 6062,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 130,
         },
         [6069] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3171 },
+            ["exclusive"] = { 6068, 6070 },
             ["givers"] = { 3407 },
             ["items"] = {},
             ["next"] = 6062,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 130,
         },
         [607] = {
             ["area"] = "stranglethorn-vale",
@@ -35407,66 +37038,87 @@ return {
         },
         [6070] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3171 },
+            ["exclusive"] = { 6068, 6069 },
             ["givers"] = { 3407 },
             ["items"] = {},
             ["next"] = 6062,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 130,
         },
         [6071] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3601 },
+            ["exclusive"] = { 6072, 6073, 6721, 6722 },
             ["givers"] = { 4146 },
             ["items"] = {},
             ["next"] = 6063,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8,
         },
         [6072] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3601 },
+            ["exclusive"] = { 6071, 6073, 6721, 6722 },
             ["givers"] = { 3596 },
             ["items"] = {},
             ["next"] = 6063,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8,
         },
         [6073] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3601 },
+            ["exclusive"] = { 6071, 6072, 6721, 6722 },
             ["givers"] = { 4205 },
             ["items"] = {},
             ["next"] = 6063,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8,
         },
         [6074] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 1231 },
+            ["exclusive"] = { 6075, 6076 },
             ["givers"] = { 895 },
             ["items"] = {},
             ["next"] = 6064,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4,
         },
         [6075] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 1231 },
+            ["exclusive"] = { 6074, 6076 },
             ["givers"] = { 5117 },
             ["items"] = {},
             ["next"] = 6064,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4,
         },
         [6076] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 1231 },
+            ["exclusive"] = { 6074, 6075 },
             ["givers"] = { 5515 },
             ["items"] = {},
             ["next"] = 6064,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4,
         },
         [608] = {
             ["area"] = "stranglethorn-vale",
@@ -35479,15 +37131,18 @@ return {
         },
         [6081] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3352 },
             ["givers"] = { 3171 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6082,
+            ["races"] = 130,
         },
         [6082] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3171 },
             ["givers"] = { 3171 },
             ["items"] = {},
@@ -35495,9 +37150,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6083,
+            ["races"] = 130,
         },
         [6083] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3171 },
             ["givers"] = { 3171 },
             ["items"] = {},
@@ -35505,9 +37162,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6062,
+            ["races"] = 130,
         },
         [6084] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 1231 },
             ["givers"] = { 1231 },
             ["items"] = {},
@@ -35515,9 +37174,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6064,
+            ["races"] = 4,
         },
         [6085] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 1231 },
             ["givers"] = { 1231 },
             ["items"] = {},
@@ -35525,18 +37186,22 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6084,
+            ["races"] = 4,
         },
         [6086] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 10090 },
             ["givers"] = { 1231 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6085,
+            ["races"] = 4,
         },
         [6087] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3065 },
             ["givers"] = { 3065 },
             ["items"] = {},
@@ -35544,9 +37209,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6061,
+            ["races"] = 32,
         },
         [6088] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3065 },
             ["givers"] = { 3065 },
             ["items"] = {},
@@ -35554,15 +37221,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6087,
+            ["races"] = 32,
         },
         [6089] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3039 },
             ["givers"] = { 3065 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6088,
+            ["races"] = 32,
         },
         [609] = {
             ["area"] = "stranglethorn-vale",
@@ -35582,6 +37252,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 60,
+            ["races"] = 4294967373,
         },
         [610] = {
             ["area"] = "stranglethorn-vale",
@@ -35592,9 +37263,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 603,
+            ["races"] = 4294967373,
         },
         [6101] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3601 },
             ["givers"] = { 3601 },
             ["items"] = {},
@@ -35602,9 +37275,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6063,
+            ["races"] = 8,
         },
         [6102] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3601 },
             ["givers"] = { 3601 },
             ["items"] = {},
@@ -35612,15 +37287,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6101,
+            ["races"] = 8,
         },
         [6103] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 4146 },
             ["givers"] = { 3601 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6102,
+            ["races"] = 8,
         },
         [611] = {
             ["area"] = "stranglethorn-vale",
@@ -35630,6 +37308,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 610,
+            ["races"] = 4294967373,
         },
         [613] = {
             ["area"] = "stranglethorn-vale",
@@ -35655,6 +37334,7 @@ return {
             ["items"] = { 15847 },
             ["npcs"] = { 8563, 8564, 8565 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6134] = {
             ["area"] = "desolace",
@@ -35672,6 +37352,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6133,
+            ["races"] = 8589934770,
         },
         [6136] = {
             ["area"] = "eastern-plaguelands",
@@ -35680,6 +37361,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 11896 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [614] = {
             ["area"] = "stranglethorn-vale",
@@ -35688,6 +37370,7 @@ return {
             ["items"] = { 3932 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [6141] = {
             ["area"] = "desolace",
@@ -35697,6 +37380,7 @@ return {
             ["next"] = 261,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [6142] = {
             ["area"] = "desolace",
@@ -35705,6 +37389,7 @@ return {
             ["items"] = { 15924 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6143] = {
             ["area"] = "desolace",
@@ -35713,6 +37398,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 4711, 4712, 4714 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6144] = {
             ["area"] = "eastern-plaguelands",
@@ -35722,6 +37408,7 @@ return {
             ["next"] = 6145,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6145] = {
             ["area"] = "eastern-plaguelands",
@@ -35732,6 +37419,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6144,
+            ["races"] = 8589934770,
         },
         [6146] = {
             ["area"] = "eastern-plaguelands",
@@ -35742,6 +37430,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6145,
+            ["races"] = 8589934770,
         },
         [6147] = {
             ["area"] = "eastern-plaguelands",
@@ -35752,6 +37441,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6146,
+            ["races"] = 8589934770,
         },
         [6148] = {
             ["area"] = "eastern-plaguelands",
@@ -35761,6 +37451,7 @@ return {
             ["npcs"] = { 12339 },
             ["objects"] = {},
             ["prev"] = 6147,
+            ["races"] = 8589934770,
         },
         [615] = {
             ["area"] = "stranglethorn-vale",
@@ -35779,6 +37470,7 @@ return {
             ["next"] = 578,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [6161] = {
             ["area"] = "desolace",
@@ -35795,6 +37487,7 @@ return {
             ["items"] = { 15879 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6163] = {
             ["area"] = "stratholme",
@@ -35804,6 +37497,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6135,
+            ["races"] = 8589934770,
         },
         [6164] = {
             ["area"] = "eastern-plaguelands",
@@ -35837,6 +37531,7 @@ return {
             ["next"] = 6281,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 1,
         },
         [6182] = {
             ["area"] = "stormwind-city",
@@ -35846,6 +37541,7 @@ return {
             ["next"] = 6183,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [6183] = {
             ["area"] = "stormwind-city",
@@ -35856,6 +37552,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6182,
+            ["races"] = 4294967373,
         },
         [6184] = {
             ["area"] = "western-plaguelands",
@@ -35866,6 +37563,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6183,
+            ["races"] = 4294967373,
         },
         [6185] = {
             ["area"] = "eastern-plaguelands",
@@ -35876,6 +37574,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6184,
+            ["races"] = 4294967373,
         },
         [6186] = {
             ["area"] = "stormwind-city",
@@ -35886,6 +37585,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6185,
+            ["races"] = 4294967373,
         },
         [6187] = {
             ["area"] = "eastern-plaguelands",
@@ -35895,6 +37595,7 @@ return {
             ["npcs"] = { 11878 },
             ["objects"] = {},
             ["prev"] = 6186,
+            ["races"] = 4294967373,
         },
         [619] = {
             ["area"] = "stranglethorn-vale",
@@ -35903,6 +37604,7 @@ return {
             ["items"] = { 4457, 4595 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [62] = {
             ["area"] = "elwynn-forest",
@@ -35912,6 +37614,7 @@ return {
             ["next"] = 76,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [621] = {
             ["area"] = "stranglethorn-vale",
@@ -35929,6 +37632,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 627,
+            ["races"] = 4294967373,
         },
         [623] = {
             ["area"] = "stranglethorn-vale",
@@ -35938,6 +37642,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 617,
+            ["races"] = 4294967373,
         },
         [624] = {
             ["area"] = "stranglethorn-vale",
@@ -35976,6 +37681,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6281,
+            ["races"] = 1,
         },
         [627] = {
             ["area"] = "stranglethorn-vale",
@@ -35986,6 +37692,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 210,
+            ["races"] = 4294967373,
         },
         [628] = {
             ["area"] = "stranglethorn-vale",
@@ -36005,6 +37712,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6181,
+            ["races"] = 1,
         },
         [6282] = {
             ["area"] = "stonetalon-mountains",
@@ -36014,6 +37722,7 @@ return {
             ["next"] = 6283,
             ["npcs"] = { 4022, 4023, 4024, 4025 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6283] = {
             ["area"] = "stonetalon-mountains",
@@ -36023,6 +37732,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6282,
+            ["races"] = 8589934770,
         },
         [6284] = {
             ["area"] = "stonetalon-mountains",
@@ -36031,6 +37741,7 @@ return {
             ["items"] = { 16192 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6285] = {
             ["area"] = "westfall",
@@ -36040,6 +37751,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6261,
+            ["races"] = 1,
         },
         [629] = {
             ["area"] = "stranglethorn-vale",
@@ -36048,9 +37760,11 @@ return {
             ["items"] = { 4094 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [63] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = {},
             ["givers"] = { 5901 },
             ["items"] = { 7812 },
@@ -36058,6 +37772,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 220,
+            ["races"] = 8589934770,
         },
         [630] = {
             ["area"] = "stranglethorn-vale",
@@ -36075,6 +37790,7 @@ return {
             ["items"] = { 16205 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [631] = {
             ["area"] = "wetlands",
@@ -36084,6 +37800,7 @@ return {
             ["next"] = 632,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [632] = {
             ["area"] = "wetlands",
@@ -36094,6 +37811,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 631,
+            ["races"] = 4294967373,
         },
         [6321] = {
             ["area"] = "silverpine-forest",
@@ -36103,6 +37821,7 @@ return {
             ["next"] = 6323,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 16,
         },
         [6322] = {
             ["area"] = "silverpine-forest",
@@ -36113,6 +37832,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6323,
+            ["races"] = 16,
         },
         [6323] = {
             ["area"] = "silverpine-forest",
@@ -36123,6 +37843,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6321,
+            ["races"] = 16,
         },
         [6324] = {
             ["area"] = "silverpine-forest",
@@ -36132,6 +37853,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6322,
+            ["races"] = 16,
         },
         [633] = {
             ["area"] = "wetlands",
@@ -36142,6 +37864,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 2704 },
             ["prev"] = 632,
+            ["races"] = 4294967373,
         },
         [634] = {
             ["area"] = "wetlands",
@@ -36151,6 +37874,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 633,
+            ["races"] = 4294967373,
         },
         [6341] = {
             ["area"] = "darkshore",
@@ -36161,6 +37885,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6344,
+            ["races"] = 8,
         },
         [6342] = {
             ["area"] = "darkshore",
@@ -36171,6 +37896,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6341,
+            ["races"] = 8,
         },
         [6343] = {
             ["area"] = "darkshore",
@@ -36180,6 +37906,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6342,
+            ["races"] = 8,
         },
         [6344] = {
             ["area"] = "darnassus",
@@ -36189,6 +37916,7 @@ return {
             ["next"] = 6341,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8,
         },
         [635] = {
             ["area"] = "arathi-highlands",
@@ -36214,6 +37942,7 @@ return {
             ["next"] = 6362,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 32,
         },
         [6362] = {
             ["area"] = "the-barrens",
@@ -36224,6 +37953,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6361,
+            ["races"] = 32,
         },
         [6363] = {
             ["area"] = "the-barrens",
@@ -36234,6 +37964,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6362,
+            ["races"] = 32,
         },
         [6364] = {
             ["area"] = "the-barrens",
@@ -36243,6 +37974,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6363,
+            ["races"] = 32,
         },
         [6365] = {
             ["area"] = "the-barrens",
@@ -36252,6 +37984,7 @@ return {
             ["next"] = 6384,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 130,
         },
         [637] = {
             ["area"] = "ironforge",
@@ -36260,6 +37993,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [638] = {
             ["area"] = "stranglethorn-vale",
@@ -36269,6 +38003,7 @@ return {
             ["next"] = 639,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6381] = {
             ["area"] = "stonetalon-mountains",
@@ -36278,14 +38013,17 @@ return {
             ["npcs"] = {},
             ["objects"] = { 177929 },
             ["prev"] = 6301,
+            ["races"] = 8589934770,
         },
         [6382] = {
             ["area"] = "the-barrens",
             ["enders"] = { 12696 },
+            ["exclusive"] = { 235, 742 },
             ["givers"] = { 3387 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6383] = {
             ["area"] = "ashenvale",
@@ -36295,6 +38033,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 235,
+            ["races"] = 8589934770,
         },
         [6384] = {
             ["area"] = "the-barrens",
@@ -36305,6 +38044,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6365,
+            ["races"] = 130,
         },
         [6385] = {
             ["area"] = "the-barrens",
@@ -36315,6 +38055,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6384,
+            ["races"] = 130,
         },
         [6386] = {
             ["area"] = "the-barrens",
@@ -36324,6 +38065,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6385,
+            ["races"] = 130,
         },
         [6387] = {
             ["area"] = "loch-modan",
@@ -36333,6 +38075,7 @@ return {
             ["next"] = 6391,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 68,
         },
         [6388] = {
             ["area"] = "loch-modan",
@@ -36343,6 +38086,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6391,
+            ["races"] = 68,
         },
         [6389] = {
             ["area"] = "western-plaguelands",
@@ -36352,6 +38096,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5904,
+            ["races"] = 4294967373,
         },
         [639] = {
             ["area"] = "arathi-highlands",
@@ -36362,6 +38107,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 638,
+            ["races"] = 8589934770,
         },
         [6390] = {
             ["area"] = "western-plaguelands",
@@ -36371,6 +38117,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5902,
+            ["races"] = 8589934770,
         },
         [6391] = {
             ["area"] = "loch-modan",
@@ -36381,6 +38128,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6387,
+            ["races"] = 68,
         },
         [6392] = {
             ["area"] = "loch-modan",
@@ -36390,6 +38138,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6388,
+            ["races"] = 68,
         },
         [6393] = {
             ["area"] = "stonetalon-mountains",
@@ -36398,6 +38147,7 @@ return {
             ["items"] = { 16312 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6394] = {
             ["area"] = "valley-of-trials",
@@ -36407,6 +38157,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5441,
+            ["races"] = 8589934770,
         },
         [6395] = {
             ["area"] = "deathknell",
@@ -36416,6 +38167,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 178090 },
             ["prev"] = 376,
+            ["races"] = 8589934770,
         },
         [64] = {
             ["area"] = "westfall",
@@ -36424,6 +38176,7 @@ return {
             ["items"] = { 841 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [640] = {
             ["area"] = "arathi-highlands",
@@ -36433,6 +38186,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 639,
+            ["races"] = 8589934770,
         },
         [6401] = {
             ["area"] = "stonetalon-mountains",
@@ -36442,6 +38196,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6523,
+            ["races"] = 8589934770,
         },
         [6402] = {
             ["area"] = "stormwind-city",
@@ -36452,6 +38207,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4322,
+            ["races"] = 4294967373,
         },
         [6403] = {
             ["area"] = "stormwind-city",
@@ -36462,6 +38218,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6402,
+            ["races"] = 4294967373,
         },
         [641] = {
             ["area"] = "arathi-highlands",
@@ -36472,6 +38229,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 640,
+            ["races"] = 8589934770,
         },
         [642] = {
             ["area"] = "arathi-highlands",
@@ -36489,6 +38247,7 @@ return {
             ["items"] = { 16581 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [643] = {
             ["area"] = "arathi-highlands",
@@ -36499,6 +38258,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 641,
+            ["races"] = 8589934770,
         },
         [644] = {
             ["area"] = "arathi-highlands",
@@ -36509,6 +38269,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 643,
+            ["races"] = 8589934770,
         },
         [6441] = {
             ["area"] = "ashenvale",
@@ -36517,6 +38278,7 @@ return {
             ["items"] = { 5481 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6442] = {
             ["area"] = "ashenvale",
@@ -36525,6 +38287,7 @@ return {
             ["items"] = { 5490 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [645] = {
             ["area"] = "arathi-highlands",
@@ -36535,6 +38298,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 644,
+            ["races"] = 8589934770,
         },
         [646] = {
             ["area"] = "arathi-highlands",
@@ -36544,6 +38308,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 645,
+            ["races"] = 8589934770,
         },
         [6461] = {
             ["area"] = "stonetalon-mountains",
@@ -36552,6 +38317,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 4005, 4007 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6462] = {
             ["area"] = "ashenvale",
@@ -36560,6 +38326,7 @@ return {
             ["items"] = { 16602 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [647] = {
             ["area"] = "wetlands",
@@ -36568,6 +38335,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [648] = {
             ["area"] = "tanaris",
@@ -36586,6 +38354,7 @@ return {
             ["npcs"] = { 11920 },
             ["objects"] = {},
             ["prev"] = 6421,
+            ["races"] = 8589934770,
         },
         [6482] = {
             ["area"] = "ashenvale",
@@ -36594,6 +38363,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [649] = {
             ["area"] = "orgrimmar",
@@ -36603,6 +38373,7 @@ return {
             ["next"] = 650,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [65] = {
             ["area"] = "westfall",
@@ -36612,6 +38383,7 @@ return {
             ["next"] = 132,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [650] = {
             ["area"] = "orgrimmar",
@@ -36622,6 +38394,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 649,
+            ["races"] = 8589934770,
         },
         [6501] = {
             ["area"] = "stormwind-city",
@@ -36632,6 +38405,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6403,
+            ["races"] = 4294967373,
         },
         [6502] = {
             ["area"] = "blackrock-spire",
@@ -36641,6 +38415,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6501,
+            ["races"] = 4294967373,
         },
         [6503] = {
             ["area"] = "ashenvale",
@@ -36649,6 +38424,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 12856 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6504] = {
             ["area"] = "ashenvale",
@@ -36657,6 +38433,7 @@ return {
             ["items"] = { 16642, 16643, 16644 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [651] = {
             ["area"] = "arathi-highlands",
@@ -36685,6 +38462,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6522,
+            ["races"] = 8589934770,
         },
         [6522] = {
             ["area"] = "razorfen-downs",
@@ -36694,6 +38472,7 @@ return {
             ["next"] = 6521,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6523] = {
             ["area"] = "stonetalon-mountains",
@@ -36703,6 +38482,7 @@ return {
             ["next"] = 6401,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [653] = {
             ["area"] = "arathi-highlands",
@@ -36713,6 +38493,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 652,
+            ["races"] = 4294967373,
         },
         [654] = {
             ["area"] = "tanaris",
@@ -36723,24 +38504,29 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 379,
+            ["races"] = 8589934770,
         },
         [6541] = {
             ["area"] = "the-barrens",
             ["enders"] = { 8582 },
+            ["exclusive"] = { 6542 },
             ["givers"] = { 3429 },
             ["items"] = {},
             ["next"] = 6543,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6542] = {
             ["area"] = "stonetalon-mountains",
             ["enders"] = { 8582 },
+            ["exclusive"] = { 6541 },
             ["givers"] = { 11821 },
             ["items"] = {},
             ["next"] = 6543,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6543] = {
             ["area"] = "the-barrens",
@@ -36749,6 +38535,7 @@ return {
             ["items"] = { 16763, 16764, 16765 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6544] = {
             ["area"] = "ashenvale",
@@ -36757,6 +38544,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6545] = {
             ["area"] = "ashenvale",
@@ -36765,6 +38553,8 @@ return {
             ["items"] = { 16746 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [6546] = {
             ["area"] = "ashenvale",
@@ -36773,6 +38563,8 @@ return {
             ["items"] = { 16746 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [6547] = {
             ["area"] = "ashenvale",
@@ -36781,6 +38573,8 @@ return {
             ["items"] = { 16746 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [6548] = {
             ["area"] = "stonetalon-mountains",
@@ -36790,6 +38584,7 @@ return {
             ["next"] = 6629,
             ["npcs"] = { 11910, 11911 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [655] = {
             ["area"] = "arathi-highlands",
@@ -36799,6 +38594,7 @@ return {
             ["next"] = 672,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [656] = {
             ["area"] = "arathi-highlands",
@@ -36816,6 +38612,7 @@ return {
             ["items"] = { 5881 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6562] = {
             ["area"] = "blackfathom-deeps",
@@ -36825,6 +38622,7 @@ return {
             ["next"] = 6563,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6563] = {
             ["area"] = "blackfathom-deeps",
@@ -36834,6 +38632,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6562,
+            ["races"] = 8589934770,
         },
         [6564] = {
             ["area"] = "blackfathom-deeps",
@@ -36843,6 +38642,7 @@ return {
             ["next"] = 6565,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6565] = {
             ["area"] = "blackfathom-deeps",
@@ -36852,6 +38652,7 @@ return {
             ["npcs"] = { 12902 },
             ["objects"] = {},
             ["prev"] = 6564,
+            ["races"] = 8589934770,
         },
         [6566] = {
             ["area"] = "orgrimmar",
@@ -36862,6 +38663,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4974,
+            ["races"] = 8589934770,
         },
         [6567] = {
             ["area"] = "orgrimmar",
@@ -36872,6 +38674,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6566,
+            ["races"] = 8589934770,
         },
         [6568] = {
             ["area"] = "desolace",
@@ -36882,6 +38685,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6567,
+            ["races"] = 8589934770,
         },
         [6569] = {
             ["area"] = "blackrock-spire",
@@ -36892,6 +38696,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6568,
+            ["races"] = 8589934770,
         },
         [657] = {
             ["area"] = "hillsbrad-foothills",
@@ -36901,6 +38706,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 658,
+            ["races"] = 4294967373,
         },
         [6570] = {
             ["area"] = "dustwallow-marsh",
@@ -36910,6 +38716,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6569,
+            ["races"] = 8589934770,
         },
         [6571] = {
             ["area"] = "ashenvale",
@@ -36918,6 +38725,7 @@ return {
             ["items"] = { 16742, 16743, 16744, 16745 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [658] = {
             ["area"] = "hillsbrad-foothills",
@@ -36928,6 +38736,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 659,
+            ["races"] = 4294967373,
         },
         [6581] = {
             ["area"] = "ashenvale",
@@ -36936,6 +38745,8 @@ return {
             ["items"] = { 4369 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [6582] = {
             ["area"] = "dustwallow-marsh",
@@ -36945,6 +38756,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6570,
+            ["races"] = 8589934770,
         },
         [6583] = {
             ["area"] = "dustwallow-marsh",
@@ -36954,6 +38766,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6570,
+            ["races"] = 8589934770,
         },
         [6584] = {
             ["area"] = "dustwallow-marsh",
@@ -36963,6 +38776,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6570,
+            ["races"] = 8589934770,
         },
         [6585] = {
             ["area"] = "dustwallow-marsh",
@@ -36972,6 +38786,7 @@ return {
             ["next"] = 6601,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [659] = {
             ["area"] = "hillsbrad-foothills",
@@ -36981,6 +38796,7 @@ return {
             ["next"] = 658,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [66] = {
             ["area"] = "duskwood",
@@ -36990,6 +38806,7 @@ return {
             ["next"] = 67,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [660] = {
             ["area"] = "hillsbrad-foothills",
@@ -37000,6 +38817,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 657,
+            ["races"] = 4294967373,
         },
         [6601] = {
             ["area"] = "dustwallow-marsh",
@@ -37010,6 +38828,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6585,
+            ["races"] = 8589934770,
         },
         [6602] = {
             ["area"] = "blackrock-spire",
@@ -37019,6 +38838,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6601,
+            ["races"] = 8589934770,
         },
         [6603] = {
             ["area"] = "winterspring",
@@ -37037,6 +38857,7 @@ return {
             ["next"] = 4861,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [6605] = {
             ["area"] = "winterspring",
@@ -37046,6 +38867,7 @@ return {
             ["next"] = 4505,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6606] = {
             ["area"] = "winterspring",
@@ -37064,6 +38886,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 660,
+            ["races"] = 4294967373,
         },
         [662] = {
             ["area"] = "arathi-highlands",
@@ -37082,6 +38905,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 216,
+            ["races"] = 8589934770,
         },
         [6626] = {
             ["area"] = "razorfen-downs",
@@ -37100,6 +38924,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1154,
+            ["races"] = 8589934770,
         },
         [6628] = {
             ["area"] = "thousand-needles",
@@ -37110,6 +38935,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1160,
+            ["races"] = 8589934770,
         },
         [6629] = {
             ["area"] = "stonetalon-mountains",
@@ -37119,6 +38945,7 @@ return {
             ["npcs"] = { 11858, 11912 },
             ["objects"] = {},
             ["prev"] = 6548,
+            ["races"] = 8589934770,
         },
         [663] = {
             ["area"] = "arathi-highlands",
@@ -37143,6 +38970,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6642] = {
             ["area"] = "molten-core",
@@ -37151,6 +38979,7 @@ return {
             ["items"] = { 11370 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [6643] = {
             ["area"] = "molten-core",
@@ -37159,6 +38988,7 @@ return {
             ["items"] = { 17010 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [6644] = {
             ["area"] = "molten-core",
@@ -37167,6 +38997,7 @@ return {
             ["items"] = { 17011 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [6645] = {
             ["area"] = "molten-core",
@@ -37175,6 +39006,7 @@ return {
             ["items"] = { 17012 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [6646] = {
             ["area"] = "molten-core",
@@ -37183,6 +39015,7 @@ return {
             ["items"] = { 11382 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [665] = {
             ["area"] = "arathi-highlands",
@@ -37241,6 +39074,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 66,
+            ["races"] = 4294967373,
         },
         [670] = {
             ["area"] = "arathi-highlands",
@@ -37258,6 +39092,7 @@ return {
             ["items"] = { 4495 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [672] = {
             ["area"] = "arathi-highlands",
@@ -37268,24 +39103,31 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 655,
+            ["races"] = 8589934770,
         },
         [6721] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3601 },
+            ["exclusive"] = { 6071, 6072, 6073, 6722 },
             ["givers"] = { 5117 },
             ["items"] = {},
             ["next"] = 6063,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8,
         },
         [6722] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 3601 },
+            ["exclusive"] = { 6071, 6072, 6073, 6721 },
             ["givers"] = { 5515 },
             ["items"] = {},
             ["next"] = 6063,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8,
         },
         [673] = {
             ["area"] = "arathi-highlands",
@@ -37295,6 +39137,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 671,
+            ["races"] = 8589934770,
         },
         [674] = {
             ["area"] = "arathi-highlands",
@@ -37305,6 +39148,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 672,
+            ["races"] = 8589934770,
         },
         [675] = {
             ["area"] = "arathi-highlands",
@@ -37315,6 +39159,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 674,
+            ["races"] = 8589934770,
         },
         [676] = {
             ["area"] = "hillsbrad-foothills",
@@ -37324,6 +39169,7 @@ return {
             ["next"] = 677,
             ["npcs"] = { 2562, 2564 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6761] = {
             ["area"] = "darnassus",
@@ -37334,6 +39180,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1015,
+            ["races"] = 4294967373,
         },
         [6762] = {
             ["area"] = "darnassus",
@@ -37344,6 +39191,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6761,
+            ["races"] = 4294967373,
         },
         [677] = {
             ["area"] = "arathi-highlands",
@@ -37354,6 +39202,7 @@ return {
             ["npcs"] = { 2554, 2555, 2556 },
             ["objects"] = {},
             ["prev"] = 676,
+            ["races"] = 8589934770,
         },
         [678] = {
             ["area"] = "arathi-highlands",
@@ -37364,6 +39213,7 @@ return {
             ["npcs"] = { 2566, 2567 },
             ["objects"] = {},
             ["prev"] = 677,
+            ["races"] = 8589934770,
         },
         [679] = {
             ["area"] = "arathi-highlands",
@@ -37373,6 +39223,7 @@ return {
             ["npcs"] = { 2570, 2571 },
             ["objects"] = {},
             ["prev"] = 678,
+            ["races"] = 8589934770,
         },
         [68] = {
             ["area"] = "duskwood",
@@ -37383,6 +39234,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 67,
+            ["races"] = 4294967373,
         },
         [680] = {
             ["area"] = "arathi-highlands",
@@ -37392,6 +39244,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 678,
+            ["races"] = 8589934770,
         },
         [6804] = {
             ["area"] = "azshara",
@@ -37416,6 +39269,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 2586, 2589 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [682] = {
             ["area"] = "arathi-highlands",
@@ -37425,6 +39279,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 681,
+            ["races"] = 4294967373,
         },
         [6821] = {
             ["area"] = "azshara",
@@ -37472,6 +39327,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 637,
+            ["races"] = 4294967373,
         },
         [684] = {
             ["area"] = "arathi-highlands",
@@ -37480,6 +39336,7 @@ return {
             ["items"] = { 4515 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [6844] = {
             ["area"] = "silithus",
@@ -37507,6 +39364,7 @@ return {
             ["items"] = { 4516, 4517 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [686] = {
             ["area"] = "ironforge",
@@ -37517,6 +39375,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 683,
+            ["races"] = 4294967373,
         },
         [687] = {
             ["area"] = "arathi-highlands",
@@ -37537,6 +39396,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 652,
+            ["races"] = 8589934770,
         },
         [689] = {
             ["area"] = "ironforge",
@@ -37546,6 +39406,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 686,
+            ["races"] = 4294967373,
         },
         [69] = {
             ["area"] = "duskwood",
@@ -37556,6 +39417,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 68,
+            ["races"] = 4294967373,
         },
         [690] = {
             ["area"] = "stormwind-city",
@@ -37564,6 +39426,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [691] = {
             ["area"] = "arathi-highlands",
@@ -37573,6 +39436,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 690,
+            ["races"] = 4294967373,
         },
         [692] = {
             ["area"] = "badlands",
@@ -37590,6 +39454,7 @@ return {
             ["items"] = { 16762 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6922] = {
             ["area"] = "ashenvale",
@@ -37598,6 +39463,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [693] = {
             ["area"] = "arathi-highlands",
@@ -37607,6 +39473,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 691,
+            ["races"] = 4294967373,
         },
         [694] = {
             ["area"] = "arathi-highlands",
@@ -37617,6 +39484,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 693,
+            ["races"] = 4294967373,
         },
         [695] = {
             ["area"] = "arathi-highlands",
@@ -37627,6 +39495,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 694,
+            ["races"] = 4294967373,
         },
         [696] = {
             ["area"] = "arathi-highlands",
@@ -37637,6 +39506,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 695,
+            ["races"] = 4294967373,
         },
         [697] = {
             ["area"] = "arathi-highlands",
@@ -37646,6 +39516,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 696,
+            ["races"] = 4294967373,
         },
         [698] = {
             ["area"] = "swamp-of-sorrows",
@@ -37655,6 +39526,7 @@ return {
             ["next"] = 699,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [6981] = {
             ["area"] = "wailing-caverns",
@@ -37673,6 +39545,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 698,
+            ["races"] = 8589934770,
         },
         [7] = {
             ["area"] = "northshire-valley",
@@ -37682,6 +39555,7 @@ return {
             ["npcs"] = { 6 },
             ["objects"] = {},
             ["prev"] = 783,
+            ["races"] = 4294967373,
         },
         [70] = {
             ["area"] = "duskwood",
@@ -37692,6 +39566,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 69,
+            ["races"] = 4294967373,
         },
         [700] = {
             ["area"] = "ironforge",
@@ -37701,6 +39576,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 689,
+            ["races"] = 4294967373,
         },
         [7003] = {
             ["area"] = "feralas",
@@ -37719,6 +39595,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 675,
+            ["races"] = 8589934770,
         },
         [702] = {
             ["area"] = "arathi-highlands",
@@ -37728,6 +39605,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 701,
+            ["races"] = 8589934770,
         },
         [7028] = {
             ["area"] = "maraudon",
@@ -37744,6 +39622,7 @@ return {
             ["items"] = { 17696 },
             ["npcs"] = { 13696 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [703] = {
             ["area"] = "badlands",
@@ -37761,6 +39640,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 739,
+            ["races"] = 4294967373,
         },
         [7041] = {
             ["area"] = "maraudon",
@@ -37769,6 +39649,7 @@ return {
             ["items"] = { 17696 },
             ["npcs"] = { 13696 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7044] = {
             ["area"] = "maraudon",
@@ -37802,6 +39683,7 @@ return {
             ["items"] = { 4612 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7064] = {
             ["area"] = "maraudon",
@@ -37810,6 +39692,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 12201 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7065] = {
             ["area"] = "maraudon",
@@ -37818,6 +39701,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 12201 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7066] = {
             ["area"] = "maraudon",
@@ -37842,6 +39726,7 @@ return {
             ["items"] = { 17756 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [707] = {
             ["area"] = "ironforge",
@@ -37851,6 +39736,7 @@ return {
             ["next"] = 738,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7070] = {
             ["area"] = "maraudon",
@@ -37859,6 +39745,7 @@ return {
             ["items"] = { 17756 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [708] = {
             ["area"] = "badlands",
@@ -37867,6 +39754,8 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [709] = {
             ["area"] = "uldaman",
@@ -37885,6 +39774,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 45,
+            ["races"] = 4294967373,
         },
         [710] = {
             ["area"] = "badlands",
@@ -37940,6 +39830,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 714,
+            ["skill"] = true,
         },
         [716] = {
             ["area"] = "badlands",
@@ -37958,6 +39849,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 732,
+            ["races"] = 4294967373,
         },
         [718] = {
             ["area"] = "badlands",
@@ -37967,6 +39859,7 @@ return {
             ["next"] = 733,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [719] = {
             ["area"] = "badlands",
@@ -37975,6 +39868,7 @@ return {
             ["items"] = { 4616 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [72] = {
             ["area"] = "duskwood",
@@ -37985,6 +39879,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 70,
+            ["races"] = 4294967373,
         },
         [720] = {
             ["area"] = "badlands",
@@ -37994,6 +39889,7 @@ return {
             ["next"] = 721,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7201] = {
             ["area"] = "blackrock-depths",
@@ -38002,6 +39898,7 @@ return {
             ["items"] = { 11129 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [721] = {
             ["area"] = "uldaman",
@@ -38012,6 +39909,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 720,
+            ["races"] = 4294967373,
         },
         [722] = {
             ["area"] = "uldaman",
@@ -38022,6 +39920,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 721,
+            ["races"] = 4294967373,
         },
         [723] = {
             ["area"] = "badlands",
@@ -38032,6 +39931,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 722,
+            ["races"] = 4294967373,
         },
         [724] = {
             ["area"] = "badlands",
@@ -38041,6 +39941,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 723,
+            ["races"] = 4294967373,
         },
         [725] = {
             ["area"] = "badlands",
@@ -38051,6 +39952,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 724,
+            ["races"] = 4294967373,
         },
         [726] = {
             ["area"] = "badlands",
@@ -38061,6 +39963,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 725,
+            ["races"] = 4294967373,
         },
         [727] = {
             ["area"] = "badlands",
@@ -38071,6 +39974,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 709,
+            ["races"] = 4294967373,
         },
         [728] = {
             ["area"] = "badlands",
@@ -38081,6 +39985,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 709,
+            ["races"] = 8589934770,
         },
         [729] = {
             ["area"] = "darkshore",
@@ -38090,6 +39995,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 730,
+            ["races"] = 4294967373,
         },
         [730] = {
             ["area"] = "darnassus",
@@ -38099,6 +40005,7 @@ return {
             ["next"] = 729,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [731] = {
             ["area"] = "darkshore",
@@ -38109,6 +40016,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 729,
+            ["races"] = 4294967373,
         },
         [732] = {
             ["area"] = "badlands",
@@ -38119,6 +40027,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 718,
+            ["races"] = 4294967373,
         },
         [733] = {
             ["area"] = "badlands",
@@ -38128,6 +40037,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 718,
+            ["races"] = 4294967373,
         },
         [734] = {
             ["area"] = "badlands",
@@ -38145,6 +40055,8 @@ return {
             ["items"] = { 15997 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [7342] = {
             ["area"] = "ironforge",
@@ -38153,6 +40065,8 @@ return {
             ["items"] = { 15997 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [735] = {
             ["area"] = "badlands",
@@ -38163,6 +40077,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 727,
+            ["races"] = 4294967373,
         },
         [736] = {
             ["area"] = "undercity",
@@ -38173,6 +40088,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 728,
+            ["races"] = 8589934770,
         },
         [737] = {
             ["area"] = "badlands",
@@ -38192,6 +40108,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 707,
+            ["races"] = 4294967373,
         },
         [7383] = {
             ["area"] = "teldrassil",
@@ -38202,6 +40119,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 933,
+            ["races"] = 4294967373,
         },
         [739] = {
             ["area"] = "badlands",
@@ -38212,6 +40130,7 @@ return {
             ["npcs"] = { 2893, 2945 },
             ["objects"] = {},
             ["prev"] = 738,
+            ["races"] = 4294967373,
         },
         [74] = {
             ["area"] = "duskwood",
@@ -38222,6 +40141,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 72,
+            ["races"] = 4294967373,
         },
         [741] = {
             ["area"] = "darkshore",
@@ -38232,14 +40152,17 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 731,
+            ["races"] = 4294967373,
         },
         [742] = {
             ["area"] = "thunder-bluff",
             ["enders"] = { 12696 },
+            ["exclusive"] = { 235, 6382 },
             ["givers"] = { 10881 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7429] = {
             ["area"] = "dire-maul",
@@ -38249,6 +40172,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5525,
+            ["repeatable"] = true,
         },
         [743] = {
             ["area"] = "mulgore",
@@ -38257,6 +40181,7 @@ return {
             ["items"] = { 4751 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [744] = {
             ["area"] = "thunder-bluff",
@@ -38265,6 +40190,7 @@ return {
             ["items"] = { 4752, 4753 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7441] = {
             ["area"] = "dire-maul",
@@ -38281,6 +40207,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 2949, 2950, 2951 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [746] = {
             ["area"] = "mulgore",
@@ -38289,6 +40216,7 @@ return {
             ["items"] = { 4703 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7461] = {
             ["area"] = "dire-maul",
@@ -38307,9 +40235,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7461,
+            ["races"] = 4294967373,
         },
         [7463] = {
             ["area"] = "dire-maul",
+            ["classes"] = 128,
             ["enders"] = { 14368 },
             ["givers"] = { 14368 },
             ["items"] = { 18299 },
@@ -38323,6 +40253,7 @@ return {
             ["items"] = { 4739, 4740 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [748] = {
             ["area"] = "mulgore",
@@ -38331,6 +40262,7 @@ return {
             ["items"] = { 4758, 4759 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 32,
         },
         [7481] = {
             ["area"] = "dire-maul",
@@ -38339,6 +40271,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7482] = {
             ["area"] = "dire-maul",
@@ -38347,6 +40280,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7483] = {
             ["area"] = "dire-maul",
@@ -38355,6 +40289,7 @@ return {
             ["items"] = { 12938, 14344, 18332, 18335 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [7484] = {
             ["area"] = "dire-maul",
@@ -38363,6 +40298,7 @@ return {
             ["items"] = { 12753, 14344, 18333, 18335 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [7485] = {
             ["area"] = "dire-maul",
@@ -38371,6 +40307,7 @@ return {
             ["items"] = { 12735, 14344, 18334, 18335 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [7486] = {
             ["area"] = "azshara",
@@ -38389,6 +40326,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7494,
+            ["races"] = 4294967373,
         },
         [7489] = {
             ["area"] = "dire-maul",
@@ -38398,6 +40336,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7492,
+            ["races"] = 8589934770,
         },
         [749] = {
             ["area"] = "mulgore",
@@ -38407,6 +40346,7 @@ return {
             ["next"] = 751,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7490] = {
             ["area"] = "orgrimmar",
@@ -38416,6 +40356,7 @@ return {
             ["next"] = 7491,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7491] = {
             ["area"] = "orgrimmar",
@@ -38425,6 +40366,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7490,
+            ["races"] = 8589934770,
         },
         [7492] = {
             ["area"] = "dire-maul",
@@ -38434,6 +40376,7 @@ return {
             ["next"] = 7489,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7493] = {
             ["area"] = "orgrimmar",
@@ -38443,6 +40386,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7491,
+            ["races"] = 8589934770,
+            ["skill"] = true,
         },
         [7494] = {
             ["area"] = "dire-maul",
@@ -38452,6 +40397,7 @@ return {
             ["next"] = 7488,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7495] = {
             ["area"] = "stormwind-city",
@@ -38461,6 +40407,7 @@ return {
             ["next"] = 7496,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7496] = {
             ["area"] = "stormwind-city",
@@ -38470,6 +40417,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7495,
+            ["races"] = 4294967373,
         },
         [7497] = {
             ["area"] = "stormwind-city",
@@ -38479,9 +40427,12 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7496,
+            ["races"] = 4294967373,
+            ["skill"] = true,
         },
         [7498] = {
             ["area"] = "dire-maul",
+            ["classes"] = 8,
             ["enders"] = { 14383 },
             ["givers"] = {},
             ["items"] = {},
@@ -38490,6 +40441,7 @@ return {
         },
         [7499] = {
             ["area"] = "dire-maul",
+            ["classes"] = 1,
             ["enders"] = { 14383 },
             ["givers"] = {},
             ["items"] = {},
@@ -38505,6 +40457,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 74,
+            ["races"] = 4294967373,
         },
         [750] = {
             ["area"] = "red-cloud-mesa",
@@ -38515,9 +40468,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 747,
+            ["races"] = 8589934770,
         },
         [7500] = {
             ["area"] = "dire-maul",
+            ["classes"] = 128,
             ["enders"] = { 14383 },
             ["givers"] = {},
             ["items"] = {},
@@ -38526,6 +40481,7 @@ return {
         },
         [7501] = {
             ["area"] = "dire-maul",
+            ["classes"] = 2,
             ["enders"] = { 14382 },
             ["givers"] = {},
             ["items"] = {},
@@ -38534,6 +40490,7 @@ return {
         },
         [7502] = {
             ["area"] = "dire-maul",
+            ["classes"] = 256,
             ["enders"] = { 14382 },
             ["givers"] = {},
             ["items"] = {},
@@ -38542,6 +40499,7 @@ return {
         },
         [7503] = {
             ["area"] = "dire-maul",
+            ["classes"] = 4,
             ["enders"] = { 14382 },
             ["givers"] = {},
             ["items"] = {},
@@ -38550,6 +40508,7 @@ return {
         },
         [7504] = {
             ["area"] = "dire-maul",
+            ["classes"] = 16,
             ["enders"] = { 14381 },
             ["givers"] = {},
             ["items"] = {},
@@ -38558,6 +40517,7 @@ return {
         },
         [7505] = {
             ["area"] = "dire-maul",
+            ["classes"] = 64,
             ["enders"] = { 14381 },
             ["givers"] = {},
             ["items"] = {},
@@ -38566,6 +40526,7 @@ return {
         },
         [7506] = {
             ["area"] = "dire-maul",
+            ["classes"] = 1024,
             ["enders"] = { 14381 },
             ["givers"] = {},
             ["items"] = {},
@@ -38598,6 +40559,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7508,
+            ["repeatable"] = true,
         },
         [751] = {
             ["area"] = "mulgore",
@@ -38607,6 +40569,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 749,
+            ["races"] = 8589934770,
         },
         [752] = {
             ["area"] = "red-cloud-mesa",
@@ -38616,6 +40579,7 @@ return {
             ["next"] = 753,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [753] = {
             ["area"] = "red-cloud-mesa",
@@ -38626,6 +40590,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 752,
+            ["races"] = 8589934770,
         },
         [754] = {
             ["area"] = "mulgore",
@@ -38635,6 +40600,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 748,
+            ["races"] = 32,
         },
         [7541] = {
             ["area"] = "dustwallow-marsh",
@@ -38644,6 +40610,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1262,
+            ["races"] = 8589934770,
         },
         [755] = {
             ["area"] = "red-cloud-mesa",
@@ -38654,6 +40621,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 753,
+            ["races"] = 8589934770,
         },
         [756] = {
             ["area"] = "mulgore",
@@ -38663,6 +40631,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 754,
+            ["races"] = 32,
         },
         [757] = {
             ["area"] = "red-cloud-mesa",
@@ -38673,6 +40642,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 755,
+            ["races"] = 8589934770,
         },
         [758] = {
             ["area"] = "mulgore",
@@ -38682,6 +40652,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 756,
+            ["races"] = 32,
         },
         [759] = {
             ["area"] = "mulgore",
@@ -38691,6 +40662,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 758,
+            ["races"] = 32,
         },
         [76] = {
             ["area"] = "elwynn-forest",
@@ -38700,6 +40672,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 62,
+            ["races"] = 4294967373,
         },
         [760] = {
             ["area"] = "mulgore",
@@ -38709,6 +40682,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 759,
+            ["races"] = 32,
         },
         [7604] = {
             ["area"] = "blackrock-depths",
@@ -38717,6 +40691,7 @@ return {
             ["items"] = { 17203 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [761] = {
             ["area"] = "mulgore",
@@ -38725,18 +40700,22 @@ return {
             ["items"] = { 4769 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [76156] = {
             ["area"] = "mulgore",
+            ["classes"] = 1093,
             ["enders"] = { 205729 },
             ["givers"] = { 205729 },
             ["items"] = { 206157 },
             ["next"] = 76160,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 32,
         },
         [76160] = {
             ["area"] = "mulgore",
+            ["classes"] = 1093,
             ["enders"] = { 205729 },
             ["givers"] = { 205729 },
             ["items"] = { 206175 },
@@ -38744,6 +40723,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 76156,
+            ["races"] = 32,
         },
         [762] = {
             ["area"] = "badlands",
@@ -38754,15 +40734,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 726,
+            ["races"] = 4294967373,
         },
         [76240] = {
             ["area"] = "mulgore",
+            ["classes"] = 1093,
             ["enders"] = { 205729 },
             ["givers"] = { 205729 },
             ["items"] = { 206345 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 76160,
+            ["races"] = 32,
         },
         [763] = {
             ["area"] = "red-cloud-mesa",
@@ -38772,9 +40755,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 757,
+            ["races"] = 8589934770,
         },
         [7632] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 14524 },
             ["givers"] = {},
             ["items"] = {},
@@ -38783,6 +40768,7 @@ return {
         },
         [7633] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 14524 },
             ["givers"] = { 14524 },
             ["items"] = {},
@@ -38791,6 +40777,7 @@ return {
         },
         [7634] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 14526 },
             ["givers"] = { 14526 },
             ["items"] = { 18704 },
@@ -38800,6 +40787,7 @@ return {
         },
         [7635] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 14525 },
             ["givers"] = { 14525 },
             ["items"] = { 18705 },
@@ -38809,6 +40797,7 @@ return {
         },
         [7636] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 14524 },
             ["givers"] = { 14524 },
             ["items"] = { 18952, 18953, 18954, 18955 },
@@ -38824,6 +40813,7 @@ return {
             ["npcs"] = { 2978, 2979 },
             ["objects"] = {},
             ["prev"] = 751,
+            ["races"] = 8589934770,
         },
         [765] = {
             ["area"] = "mulgore",
@@ -38833,6 +40823,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 751,
+            ["races"] = 8589934770,
         },
         [766] = {
             ["area"] = "mulgore",
@@ -38841,6 +40832,7 @@ return {
             ["items"] = { 4804, 4805, 4806, 4807 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7660] = {
             ["area"] = "orgrimmar",
@@ -38849,6 +40841,8 @@ return {
             ["items"] = { 12351 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [7661] = {
             ["area"] = "orgrimmar",
@@ -38857,6 +40851,8 @@ return {
             ["items"] = { 12330 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [7662] = {
             ["area"] = "thunder-bluff",
@@ -38865,6 +40861,8 @@ return {
             ["items"] = { 15293 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [7663] = {
             ["area"] = "thunder-bluff",
@@ -38873,6 +40871,8 @@ return {
             ["items"] = { 15292 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [7664] = {
             ["area"] = "durotar",
@@ -38881,6 +40881,8 @@ return {
             ["items"] = { 13317 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [7665] = {
             ["area"] = "durotar",
@@ -38889,15 +40891,19 @@ return {
             ["items"] = { 8586 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [7667] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 13417 },
             ["givers"] = { 13417 },
             ["items"] = { 12800, 18335 },
             ["next"] = 8258,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [767] = {
             ["area"] = "mulgore",
@@ -38908,6 +40914,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 763,
+            ["races"] = 8589934770,
         },
         [7671] = {
             ["area"] = "darnassus",
@@ -38916,6 +40923,8 @@ return {
             ["items"] = { 12302 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [7672] = {
             ["area"] = "darnassus",
@@ -38924,6 +40933,8 @@ return {
             ["items"] = { 12303 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [7673] = {
             ["area"] = "dun-morogh",
@@ -38932,6 +40943,8 @@ return {
             ["items"] = { 13329 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [7674] = {
             ["area"] = "dun-morogh",
@@ -38940,6 +40953,8 @@ return {
             ["items"] = { 13328 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [7675] = {
             ["area"] = "dun-morogh",
@@ -38948,6 +40963,8 @@ return {
             ["items"] = { 13327 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [7676] = {
             ["area"] = "dun-morogh",
@@ -38956,6 +40973,8 @@ return {
             ["items"] = { 13326 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [7677] = {
             ["area"] = "elwynn-forest",
@@ -38964,6 +40983,8 @@ return {
             ["items"] = { 12353 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [7678] = {
             ["area"] = "elwynn-forest",
@@ -38972,6 +40993,8 @@ return {
             ["items"] = { 12354 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [768] = {
             ["area"] = "thunder-bluff",
@@ -38980,6 +41003,8 @@ return {
             ["items"] = { 2318 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["skill"] = true,
         },
         [769] = {
             ["area"] = "thunder-bluff",
@@ -38989,6 +41014,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 768,
+            ["races"] = 8589934770,
         },
         [77] = {
             ["area"] = "the-hinterlands",
@@ -38998,6 +41024,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 650,
+            ["races"] = 8589934770,
         },
         [770] = {
             ["area"] = "mulgore",
@@ -39006,6 +41033,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7701] = {
             ["area"] = "searing-gorge",
@@ -39039,6 +41067,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 767,
+            ["races"] = 8589934770,
         },
         [772] = {
             ["area"] = "mulgore",
@@ -39049,6 +41078,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 771,
+            ["races"] = 8589934770,
         },
         [7721] = {
             ["area"] = "feralas",
@@ -39090,6 +41120,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7003,
+            ["repeatable"] = true,
         },
         [7726] = {
             ["area"] = "feralas",
@@ -39099,6 +41130,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7721,
+            ["repeatable"] = true,
         },
         [7727] = {
             ["area"] = "searing-gorge",
@@ -39133,6 +41165,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 772,
+            ["races"] = 8589934770,
         },
         [7730] = {
             ["area"] = "feralas",
@@ -39142,6 +41175,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2903,
+            ["races"] = 8589934770,
         },
         [7731] = {
             ["area"] = "feralas",
@@ -39151,6 +41185,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2903,
+            ["races"] = 8589934770,
         },
         [7732] = {
             ["area"] = "feralas",
@@ -39159,6 +41194,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7733] = {
             ["area"] = "feralas",
@@ -39168,6 +41204,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2821,
+            ["races"] = 4294967373,
         },
         [7734] = {
             ["area"] = "feralas",
@@ -39177,6 +41214,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2822,
+            ["races"] = 8589934770,
         },
         [7735] = {
             ["area"] = "feralas",
@@ -39185,6 +41223,8 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [7736] = {
             ["area"] = "searing-gorge",
@@ -39194,6 +41234,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7722,
+            ["repeatable"] = true,
         },
         [7737] = {
             ["area"] = "searing-gorge",
@@ -39203,6 +41244,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7722,
+            ["repeatable"] = true,
         },
         [7738] = {
             ["area"] = "feralas",
@@ -39211,6 +41253,8 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [775] = {
             ["area"] = "mulgore",
@@ -39221,6 +41265,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 773,
+            ["races"] = 8589934770,
         },
         [776] = {
             ["area"] = "mulgore",
@@ -39230,6 +41275,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 775,
+            ["races"] = 8589934770,
         },
         [7761] = {
             ["area"] = "blackrock-spire",
@@ -39266,6 +41312,7 @@ return {
             ["next"] = 7782,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7782] = {
             ["area"] = "stormwind-city",
@@ -39275,6 +41322,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7781,
+            ["races"] = 4294967373,
         },
         [7783] = {
             ["area"] = "orgrimmar",
@@ -39284,6 +41332,7 @@ return {
             ["next"] = 7784,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7784] = {
             ["area"] = "orgrimmar",
@@ -39293,6 +41342,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7783,
+            ["races"] = 8589934770,
         },
         [779] = {
             ["area"] = "badlands",
@@ -39301,6 +41351,7 @@ return {
             ["items"] = { 4843, 4844, 4845 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [7790] = {
             ["area"] = "eastern-plaguelands",
@@ -39318,6 +41369,7 @@ return {
             ["items"] = { 2592 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7792] = {
             ["area"] = "darnassus",
@@ -39326,6 +41378,7 @@ return {
             ["items"] = { 2592 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7793] = {
             ["area"] = "stormwind-city",
@@ -39334,6 +41387,7 @@ return {
             ["items"] = { 4306 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7794] = {
             ["area"] = "stormwind-city",
@@ -39342,6 +41396,7 @@ return {
             ["items"] = { 4338 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7795] = {
             ["area"] = "stormwind-city",
@@ -39350,6 +41405,7 @@ return {
             ["items"] = { 14047 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7796] = {
             ["area"] = "stormwind-city",
@@ -39359,6 +41415,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7795,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [7798] = {
             ["area"] = "darnassus",
@@ -39367,6 +41425,7 @@ return {
             ["items"] = { 4306 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7799] = {
             ["area"] = "darnassus",
@@ -39375,6 +41434,7 @@ return {
             ["items"] = { 4338 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [78] = {
             ["area"] = "duskwood",
@@ -39385,6 +41445,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 75,
+            ["races"] = 4294967373,
         },
         [780] = {
             ["area"] = "red-cloud-mesa",
@@ -39394,6 +41455,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 750,
+            ["races"] = 8589934770,
         },
         [7800] = {
             ["area"] = "darnassus",
@@ -39402,6 +41464,7 @@ return {
             ["items"] = { 14047 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7801] = {
             ["area"] = "darnassus",
@@ -39411,6 +41474,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7800,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [7802] = {
             ["area"] = "ironforge",
@@ -39419,6 +41484,7 @@ return {
             ["items"] = { 2592 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7803] = {
             ["area"] = "ironforge",
@@ -39427,6 +41493,7 @@ return {
             ["items"] = { 4306 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7804] = {
             ["area"] = "ironforge",
@@ -39435,6 +41502,7 @@ return {
             ["items"] = { 4338 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7805] = {
             ["area"] = "ironforge",
@@ -39443,6 +41511,7 @@ return {
             ["items"] = { 14047 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7806] = {
             ["area"] = "ironforge",
@@ -39452,6 +41521,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7805,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [7807] = {
             ["area"] = "ironforge",
@@ -39460,6 +41531,7 @@ return {
             ["items"] = { 2592 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7808] = {
             ["area"] = "ironforge",
@@ -39468,6 +41540,7 @@ return {
             ["items"] = { 4306 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7809] = {
             ["area"] = "ironforge",
@@ -39476,6 +41549,7 @@ return {
             ["items"] = { 4338 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [781] = {
             ["area"] = "red-cloud-mesa",
@@ -39484,6 +41558,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7810] = {
             ["area"] = "stranglethorn-vale",
@@ -39500,6 +41575,7 @@ return {
             ["items"] = { 14047 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7812] = {
             ["area"] = "ironforge",
@@ -39509,6 +41585,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7811,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [78124] = {
             ["area"] = "undercity",
@@ -39517,6 +41595,7 @@ return {
             ["items"] = { 209843 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [78127] = {
             ["area"] = "undercity",
@@ -39525,6 +41604,7 @@ return {
             ["items"] = { 209844 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [7813] = {
             ["area"] = "undercity",
@@ -39533,6 +41613,7 @@ return {
             ["items"] = { 2592 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7814] = {
             ["area"] = "undercity",
@@ -39541,6 +41622,7 @@ return {
             ["items"] = { 4306 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [78142] = {
             ["area"] = "undercity",
@@ -39549,6 +41631,7 @@ return {
             ["items"] = { 209845 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [78143] = {
             ["area"] = "undercity",
@@ -39557,6 +41640,7 @@ return {
             ["items"] = { 209846 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [78145] = {
             ["area"] = "undercity",
@@ -39565,6 +41649,7 @@ return {
             ["items"] = { 209847 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [78146] = {
             ["area"] = "undercity",
@@ -39573,6 +41658,7 @@ return {
             ["items"] = { 209848 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [78147] = {
             ["area"] = "undercity",
@@ -39581,6 +41667,7 @@ return {
             ["items"] = { 209849 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [78148] = {
             ["area"] = "undercity",
@@ -39589,6 +41676,7 @@ return {
             ["items"] = { 209850 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [78149] = {
             ["area"] = "undercity",
@@ -39597,6 +41685,7 @@ return {
             ["items"] = { 209851 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [7815] = {
             ["area"] = "the-hinterlands",
@@ -39605,6 +41694,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 2505 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [78150] = {
             ["area"] = "undercity",
@@ -39613,6 +41703,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [7816] = {
             ["area"] = "the-hinterlands",
@@ -39622,6 +41713,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7815,
+            ["races"] = 8589934770,
         },
         [7817] = {
             ["area"] = "undercity",
@@ -39630,6 +41722,7 @@ return {
             ["items"] = { 4338 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7818] = {
             ["area"] = "undercity",
@@ -39638,6 +41731,7 @@ return {
             ["items"] = { 14047 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7819] = {
             ["area"] = "undercity",
@@ -39647,6 +41741,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7818,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [782] = {
             ["area"] = "badlands",
@@ -39656,6 +41752,7 @@ return {
             ["next"] = 793,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7820] = {
             ["area"] = "thunder-bluff",
@@ -39664,6 +41761,7 @@ return {
             ["items"] = { 2592 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7821] = {
             ["area"] = "thunder-bluff",
@@ -39672,6 +41770,7 @@ return {
             ["items"] = { 4306 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7822] = {
             ["area"] = "thunder-bluff",
@@ -39680,6 +41779,7 @@ return {
             ["items"] = { 4338 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7823] = {
             ["area"] = "thunder-bluff",
@@ -39688,6 +41788,7 @@ return {
             ["items"] = { 14047 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7824] = {
             ["area"] = "orgrimmar",
@@ -39696,6 +41797,7 @@ return {
             ["items"] = { 14047 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7825] = {
             ["area"] = "thunder-bluff",
@@ -39705,6 +41807,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7823,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [7826] = {
             ["area"] = "orgrimmar",
@@ -39713,6 +41817,7 @@ return {
             ["items"] = { 2592 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7827] = {
             ["area"] = "orgrimmar",
@@ -39721,6 +41826,7 @@ return {
             ["items"] = { 4306 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7828] = {
             ["area"] = "the-hinterlands",
@@ -39729,6 +41835,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 2925, 2926 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7829] = {
             ["area"] = "the-hinterlands",
@@ -39737,6 +41844,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 2929 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [783] = {
             ["area"] = "northshire-valley",
@@ -39746,6 +41854,7 @@ return {
             ["next"] = 7,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7830] = {
             ["area"] = "the-hinterlands",
@@ -39754,6 +41863,7 @@ return {
             ["items"] = { 19025 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7831] = {
             ["area"] = "orgrimmar",
@@ -39762,6 +41872,7 @@ return {
             ["items"] = { 4338 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7832] = {
             ["area"] = "orgrimmar",
@@ -39771,6 +41882,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7824,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [7833] = {
             ["area"] = "orgrimmar",
@@ -39779,6 +41892,7 @@ return {
             ["items"] = { 2592 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7834] = {
             ["area"] = "orgrimmar",
@@ -39787,6 +41901,7 @@ return {
             ["items"] = { 4306 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7835] = {
             ["area"] = "orgrimmar",
@@ -39795,6 +41910,7 @@ return {
             ["items"] = { 4338 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7836] = {
             ["area"] = "orgrimmar",
@@ -39803,6 +41919,7 @@ return {
             ["items"] = { 14047 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7837] = {
             ["area"] = "orgrimmar",
@@ -39812,6 +41929,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7836,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [7838] = {
             ["area"] = "stranglethorn-vale",
@@ -39821,6 +41940,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7810,
+            ["repeatable"] = true,
         },
         [7839] = {
             ["area"] = "the-hinterlands",
@@ -39829,6 +41949,7 @@ return {
             ["items"] = { 19033 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [784] = {
             ["area"] = "durotar",
@@ -39838,6 +41959,7 @@ return {
             ["next"] = 825,
             ["npcs"] = { 3128, 3129, 3192 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7840] = {
             ["area"] = "the-hinterlands",
@@ -39846,6 +41968,7 @@ return {
             ["items"] = { 19034 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7841] = {
             ["area"] = "the-hinterlands",
@@ -39855,6 +41978,7 @@ return {
             ["next"] = 7842,
             ["npcs"] = { 2691, 2692, 2693, 2694 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7842] = {
             ["area"] = "the-hinterlands",
@@ -39865,6 +41989,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7841,
+            ["races"] = 8589934770,
         },
         [7843] = {
             ["area"] = "the-hinterlands",
@@ -39874,6 +41999,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7842,
+            ["races"] = 8589934770,
         },
         [7844] = {
             ["area"] = "the-hinterlands",
@@ -39882,6 +42008,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 4466, 4467 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7845] = {
             ["area"] = "the-hinterlands",
@@ -39891,6 +42018,7 @@ return {
             ["next"] = 7846,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7846] = {
             ["area"] = "the-hinterlands",
@@ -39901,6 +42029,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7845,
+            ["races"] = 8589934770,
         },
         [7847] = {
             ["area"] = "the-hinterlands",
@@ -39910,6 +42039,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7846,
+            ["races"] = 8589934770,
         },
         [7848] = {
             ["area"] = "molten-core",
@@ -39926,6 +42056,7 @@ return {
             ["items"] = { 19069, 19070 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7850] = {
             ["area"] = "the-hinterlands",
@@ -39934,6 +42065,7 @@ return {
             ["items"] = { 19071 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [786] = {
             ["area"] = "durotar",
@@ -39942,6 +42074,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = { 3189, 3190, 3192 },
+            ["races"] = 8589934770,
         },
         [7861] = {
             ["area"] = "the-hinterlands",
@@ -39950,6 +42083,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 2648, 7995 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7862] = {
             ["area"] = "the-hinterlands",
@@ -39958,54 +42092,67 @@ return {
             ["items"] = {},
             ["npcs"] = { 2643, 2645, 2646, 2647 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7863] = {
             ["area"] = "ashenvale",
             ["enders"] = { 14753 },
+            ["exclusive"] = { 7864, 7865 },
             ["givers"] = { 14753 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7864] = {
             ["area"] = "ashenvale",
             ["enders"] = { 14753 },
+            ["exclusive"] = { 7863, 7865 },
             ["givers"] = { 14753 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7865] = {
             ["area"] = "ashenvale",
             ["enders"] = { 14753 },
+            ["exclusive"] = { 7863, 7864 },
             ["givers"] = { 14753 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7866] = {
             ["area"] = "ashenvale",
             ["enders"] = { 14754 },
+            ["exclusive"] = { 7867, 7868 },
             ["givers"] = { 14754 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7867] = {
             ["area"] = "ashenvale",
             ["enders"] = { 14754 },
+            ["exclusive"] = { 7866, 7868 },
             ["givers"] = { 14754 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7868] = {
             ["area"] = "ashenvale",
             ["enders"] = { 14754 },
+            ["exclusive"] = { 7866, 7867 },
             ["givers"] = { 14754 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [787] = {
             ["area"] = "valley-of-trials",
@@ -40015,6 +42162,7 @@ return {
             ["next"] = 788,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [7877] = {
             ["area"] = "dire-maul",
@@ -40024,6 +42172,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7461,
+            ["races"] = 8589934770,
         },
         [788] = {
             ["area"] = "valley-of-trials",
@@ -40032,6 +42181,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 3098 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [78823] = {
             ["area"] = "badlands",
@@ -40059,6 +42209,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 788,
+            ["races"] = 8589934770,
         },
         [78916] = {
             ["area"] = "blackfathom-deeps",
@@ -40067,6 +42218,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [78917] = {
             ["area"] = "blackfathom-deeps",
@@ -40075,6 +42227,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [79] = {
             ["area"] = "duskwood",
@@ -40085,6 +42238,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 78,
+            ["races"] = 4294967373,
         },
         [790] = {
             ["area"] = "valley-of-trials",
@@ -40094,6 +42248,7 @@ return {
             ["next"] = 804,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [79007] = {
             ["area"] = "the-barrens",
@@ -40103,6 +42258,7 @@ return {
             ["next"] = 79192,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [79008] = {
             ["area"] = "westfall",
@@ -40112,6 +42268,7 @@ return {
             ["next"] = 79192,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [7905] = {
             ["area"] = "ironforge",
@@ -40120,6 +42277,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [79090] = {
             ["area"] = "ashenvale",
@@ -40128,6 +42286,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [79091] = {
             ["area"] = "undercity",
@@ -40136,6 +42295,7 @@ return {
             ["items"] = { 203754 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [79092] = {
             ["area"] = "undercity",
@@ -40144,6 +42304,7 @@ return {
             ["items"] = { 203755 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [79093] = {
             ["area"] = "undercity",
@@ -40152,6 +42313,7 @@ return {
             ["items"] = { 208860 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [79094] = {
             ["area"] = "undercity",
@@ -40160,6 +42322,7 @@ return {
             ["items"] = { 207972 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [79095] = {
             ["area"] = "undercity",
@@ -40168,6 +42331,7 @@ return {
             ["items"] = { 208185 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [79096] = {
             ["area"] = "undercity",
@@ -40176,6 +42340,7 @@ return {
             ["items"] = { 210177 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [79097] = {
             ["area"] = "undercity",
@@ -40184,6 +42349,7 @@ return {
             ["items"] = { 208800 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [79098] = {
             ["area"] = "ashenvale",
@@ -40192,6 +42358,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [791] = {
             ["area"] = "durotar",
@@ -40200,6 +42367,7 @@ return {
             ["items"] = { 4870 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [79192] = {
             ["area"] = "the-barrens",
@@ -40213,12 +42381,14 @@ return {
         },
         [792] = {
             ["area"] = "valley-of-trials",
+            ["classes"] = 1247,
             ["enders"] = { 3145 },
             ["givers"] = { 3145 },
             ["items"] = {},
             ["next"] = 794,
             ["npcs"] = { 3101 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [79229] = {
             ["area"] = "desolace",
@@ -40265,6 +42435,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [793] = {
             ["area"] = "badlands",
@@ -40274,9 +42445,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 782,
+            ["races"] = 8589934770,
         },
         [79358] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 4722, 259023 },
             ["givers"] = { 259023 },
             ["items"] = { 274044, 274045, 274046, 274047 },
@@ -40284,9 +42457,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96264,
+            ["races"] = 4294967373,
         },
         [79360] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 4722, 6176 },
             ["givers"] = { 4722, 5905 },
             ["items"] = { 274463 },
@@ -40294,9 +42469,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1531,
+            ["races"] = 8589934770,
         },
         [79361] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5905, 6176 },
             ["givers"] = { 5905, 6176 },
             ["items"] = { 274044, 274045, 274046, 274047 },
@@ -40304,6 +42481,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 79364,
+            ["races"] = 8589934770,
         },
         [79362] = {
             ["area"] = "duskwood",
@@ -40312,6 +42490,7 @@ return {
             ["items"] = { 281146 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [79363] = {
             ["area"] = "duskwood",
@@ -40320,34 +42499,43 @@ return {
             ["items"] = {},
             ["npcs"] = { 909, 910 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [79364] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5905, 6176 },
+            ["exclusive"] = { 98338 },
             ["givers"] = { 4722, 6176 },
             ["items"] = {},
             ["next"] = 79361,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 79360,
+            ["races"] = 8589934770,
         },
         [79365] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 4722 },
             ["givers"] = { 6176 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 34,
         },
         [79366] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 4722 },
+            ["exclusive"] = { 96135 },
             ["givers"] = { 4722, 5905 },
             ["items"] = { 212792 },
             ["next"] = 79442,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 79361,
+            ["races"] = 8589934770,
         },
         [794] = {
             ["area"] = "valley-of-trials",
@@ -40358,15 +42546,19 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 792,
+            ["races"] = 8589934770,
         },
         [79442] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 6176 },
+            ["exclusive"] = { 96016 },
             ["givers"] = { 4722 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 79366,
+            ["races"] = 8589934770,
         },
         [795] = {
             ["area"] = "badlands",
@@ -40375,6 +42567,8 @@ return {
             ["items"] = { 4843, 4844, 4845 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [79535] = {
             ["area"] = "undercity",
@@ -40383,6 +42577,7 @@ return {
             ["items"] = { 213165 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [79536] = {
             ["area"] = "undercity",
@@ -40392,6 +42587,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 78150,
+            ["races"] = 178,
         },
         [79624] = {
             ["area"] = "arathi-highlands",
@@ -40428,6 +42624,7 @@ return {
             ["items"] = { 215683 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [79948] = {
             ["area"] = "undercity",
@@ -40436,6 +42633,7 @@ return {
             ["items"] = { 215815 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [79949] = {
             ["area"] = "undercity",
@@ -40444,6 +42642,7 @@ return {
             ["items"] = { 215816 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [79950] = {
             ["area"] = "undercity",
@@ -40452,6 +42651,7 @@ return {
             ["items"] = { 215817 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [79951] = {
             ["area"] = "undercity",
@@ -40460,6 +42660,7 @@ return {
             ["items"] = { 215820 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [79952] = {
             ["area"] = "undercity",
@@ -40468,6 +42669,7 @@ return {
             ["items"] = { 215822 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [79953] = {
             ["area"] = "undercity",
@@ -40476,6 +42678,7 @@ return {
             ["items"] = { 215824 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [79974] = {
             ["area"] = "stonetalon-mountains",
@@ -40504,6 +42707,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [80] = {
             ["area"] = "duskwood",
@@ -40514,6 +42718,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 79,
+            ["races"] = 4294967373,
         },
         [80001] = {
             ["area"] = "stonetalon-mountains",
@@ -40531,9 +42736,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 790,
+            ["races"] = 8589934770,
         },
         [8041] = {
             ["area"] = "zulgurub",
+            ["classes"] = 1,
             ["enders"] = { 14902 },
             ["givers"] = { 14902 },
             ["items"] = {},
@@ -40542,6 +42749,7 @@ return {
         },
         [8042] = {
             ["area"] = "zulgurub",
+            ["classes"] = 1,
             ["enders"] = { 14902 },
             ["givers"] = { 14902 },
             ["items"] = { 19574 },
@@ -40551,6 +42759,7 @@ return {
         },
         [8043] = {
             ["area"] = "zulgurub",
+            ["classes"] = 1,
             ["enders"] = { 14902 },
             ["givers"] = { 14902 },
             ["items"] = { 19575 },
@@ -40560,6 +42769,7 @@ return {
         },
         [8044] = {
             ["area"] = "zulgurub",
+            ["classes"] = 1,
             ["enders"] = { 14902 },
             ["givers"] = { 14902 },
             ["items"] = { 19576 },
@@ -40569,41 +42779,50 @@ return {
         },
         [8045] = {
             ["area"] = "zulgurub",
+            ["classes"] = 2,
             ["enders"] = { 14902 },
             ["givers"] = { 14902 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8046] = {
             ["area"] = "zulgurub",
+            ["classes"] = 2,
             ["enders"] = { 14902 },
             ["givers"] = { 14902 },
             ["items"] = { 19579 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8045,
+            ["races"] = 4294967373,
         },
         [8047] = {
             ["area"] = "zulgurub",
+            ["classes"] = 2,
             ["enders"] = { 14902 },
             ["givers"] = { 14902 },
             ["items"] = { 19585 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8046,
+            ["races"] = 4294967373,
         },
         [8048] = {
             ["area"] = "zulgurub",
+            ["classes"] = 2,
             ["enders"] = { 14902 },
             ["givers"] = { 14902 },
             ["items"] = { 19586 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8047,
+            ["races"] = 4294967373,
         },
         [8049] = {
             ["area"] = "zulgurub",
+            ["classes"] = 16,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = {},
@@ -40618,9 +42837,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 794,
+            ["races"] = 8589934770,
         },
         [8050] = {
             ["area"] = "zulgurub",
+            ["classes"] = 16,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19591 },
@@ -40630,6 +42851,7 @@ return {
         },
         [8051] = {
             ["area"] = "zulgurub",
+            ["classes"] = 16,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19592 },
@@ -40639,6 +42861,7 @@ return {
         },
         [8052] = {
             ["area"] = "zulgurub",
+            ["classes"] = 16,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19593 },
@@ -40648,6 +42871,7 @@ return {
         },
         [8053] = {
             ["area"] = "zulgurub",
+            ["classes"] = 2,
             ["enders"] = { 14902 },
             ["givers"] = { 14902 },
             ["items"] = { 19716 },
@@ -40656,6 +42880,7 @@ return {
         },
         [8054] = {
             ["area"] = "zulgurub",
+            ["classes"] = 2,
             ["enders"] = { 14902 },
             ["givers"] = { 14902 },
             ["items"] = { 19721 },
@@ -40664,6 +42889,7 @@ return {
         },
         [8055] = {
             ["area"] = "zulgurub",
+            ["classes"] = 2,
             ["enders"] = { 14902 },
             ["givers"] = { 14902 },
             ["items"] = { 19722 },
@@ -40672,6 +42898,7 @@ return {
         },
         [8056] = {
             ["area"] = "zulgurub",
+            ["classes"] = 64,
             ["enders"] = { 14904 },
             ["givers"] = { 14904 },
             ["items"] = { 19717 },
@@ -40680,6 +42907,7 @@ return {
         },
         [8057] = {
             ["area"] = "zulgurub",
+            ["classes"] = 1024,
             ["enders"] = { 14904 },
             ["givers"] = { 14904 },
             ["items"] = { 19718 },
@@ -40688,6 +42916,7 @@ return {
         },
         [8058] = {
             ["area"] = "zulgurub",
+            ["classes"] = 1,
             ["enders"] = { 14902 },
             ["givers"] = { 14902 },
             ["items"] = { 19717 },
@@ -40696,6 +42925,7 @@ return {
         },
         [8059] = {
             ["area"] = "zulgurub",
+            ["classes"] = 256,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19718 },
@@ -40710,9 +42940,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 823,
+            ["races"] = 8589934770,
         },
         [8060] = {
             ["area"] = "zulgurub",
+            ["classes"] = 128,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19716 },
@@ -40721,6 +42953,7 @@ return {
         },
         [8061] = {
             ["area"] = "zulgurub",
+            ["classes"] = 16,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19718 },
@@ -40729,6 +42962,7 @@ return {
         },
         [8062] = {
             ["area"] = "zulgurub",
+            ["classes"] = 4,
             ["enders"] = { 14905 },
             ["givers"] = { 14905 },
             ["items"] = { 19716 },
@@ -40737,6 +42971,7 @@ return {
         },
         [8063] = {
             ["area"] = "zulgurub",
+            ["classes"] = 8,
             ["enders"] = { 14905 },
             ["givers"] = { 14905 },
             ["items"] = { 19717 },
@@ -40745,6 +42980,7 @@ return {
         },
         [8064] = {
             ["area"] = "zulgurub",
+            ["classes"] = 1024,
             ["enders"] = { 14904 },
             ["givers"] = { 14904 },
             ["items"] = { 19720 },
@@ -40753,6 +42989,7 @@ return {
         },
         [8065] = {
             ["area"] = "zulgurub",
+            ["classes"] = 1024,
             ["enders"] = { 14904 },
             ["givers"] = { 14904 },
             ["items"] = { 19722 },
@@ -40761,6 +42998,7 @@ return {
         },
         [8066] = {
             ["area"] = "zulgurub",
+            ["classes"] = 4,
             ["enders"] = { 14905 },
             ["givers"] = { 14905 },
             ["items"] = { 19721 },
@@ -40769,6 +43007,7 @@ return {
         },
         [8067] = {
             ["area"] = "zulgurub",
+            ["classes"] = 4,
             ["enders"] = { 14905 },
             ["givers"] = { 14905 },
             ["items"] = { 19724 },
@@ -40777,6 +43016,7 @@ return {
         },
         [8068] = {
             ["area"] = "zulgurub",
+            ["classes"] = 128,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19721 },
@@ -40785,6 +43025,7 @@ return {
         },
         [8069] = {
             ["area"] = "zulgurub",
+            ["classes"] = 128,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19723 },
@@ -40793,6 +43034,7 @@ return {
         },
         [8070] = {
             ["area"] = "zulgurub",
+            ["classes"] = 16,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19720 },
@@ -40801,6 +43043,7 @@ return {
         },
         [8071] = {
             ["area"] = "zulgurub",
+            ["classes"] = 16,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19724 },
@@ -40809,6 +43052,7 @@ return {
         },
         [8072] = {
             ["area"] = "zulgurub",
+            ["classes"] = 8,
             ["enders"] = { 14905 },
             ["givers"] = { 14905 },
             ["items"] = { 19719 },
@@ -40817,6 +43061,7 @@ return {
         },
         [8073] = {
             ["area"] = "zulgurub",
+            ["classes"] = 8,
             ["enders"] = { 14905 },
             ["givers"] = { 14905 },
             ["items"] = { 19724 },
@@ -40825,6 +43070,7 @@ return {
         },
         [8074] = {
             ["area"] = "zulgurub",
+            ["classes"] = 64,
             ["enders"] = { 14904 },
             ["givers"] = { 14904 },
             ["items"] = { 19719 },
@@ -40833,6 +43079,7 @@ return {
         },
         [8075] = {
             ["area"] = "zulgurub",
+            ["classes"] = 64,
             ["enders"] = { 14904 },
             ["givers"] = { 14904 },
             ["items"] = { 19722 },
@@ -40841,6 +43088,7 @@ return {
         },
         [8076] = {
             ["area"] = "zulgurub",
+            ["classes"] = 256,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19720 },
@@ -40849,6 +43097,7 @@ return {
         },
         [8077] = {
             ["area"] = "zulgurub",
+            ["classes"] = 256,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19723 },
@@ -40857,6 +43106,7 @@ return {
         },
         [8078] = {
             ["area"] = "zulgurub",
+            ["classes"] = 1,
             ["enders"] = { 14902 },
             ["givers"] = { 14902 },
             ["items"] = { 19719 },
@@ -40865,6 +43115,7 @@ return {
         },
         [8079] = {
             ["area"] = "zulgurub",
+            ["classes"] = 1,
             ["enders"] = { 14902 },
             ["givers"] = { 14902 },
             ["items"] = { 19723 },
@@ -40878,6 +43129,7 @@ return {
             ["items"] = { 4864 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [809] = {
             ["area"] = "durotar",
@@ -40888,6 +43140,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 829,
+            ["races"] = 8589934770,
         },
         [81] = {
             ["area"] = "orgrimmar",
@@ -40897,9 +43150,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 77,
+            ["races"] = 8589934770,
         },
         [8101] = {
             ["area"] = "zulgurub",
+            ["classes"] = 128,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = {},
@@ -40908,6 +43163,7 @@ return {
         },
         [8102] = {
             ["area"] = "zulgurub",
+            ["classes"] = 128,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19598 },
@@ -40917,6 +43173,7 @@ return {
         },
         [8103] = {
             ["area"] = "zulgurub",
+            ["classes"] = 128,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19599 },
@@ -40926,6 +43183,7 @@ return {
         },
         [8104] = {
             ["area"] = "zulgurub",
+            ["classes"] = 128,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19600 },
@@ -40935,6 +43193,7 @@ return {
         },
         [8106] = {
             ["area"] = "zulgurub",
+            ["classes"] = 256,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = {},
@@ -40943,6 +43202,7 @@ return {
         },
         [8107] = {
             ["area"] = "zulgurub",
+            ["classes"] = 256,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19602 },
@@ -40952,6 +43212,7 @@ return {
         },
         [8108] = {
             ["area"] = "zulgurub",
+            ["classes"] = 256,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19603 },
@@ -40961,6 +43222,7 @@ return {
         },
         [8109] = {
             ["area"] = "zulgurub",
+            ["classes"] = 256,
             ["enders"] = { 14903 },
             ["givers"] = { 14903 },
             ["items"] = { 19604 },
@@ -40970,6 +43232,7 @@ return {
         },
         [8110] = {
             ["area"] = "zulgurub",
+            ["classes"] = 1024,
             ["enders"] = { 14904 },
             ["givers"] = { 14904 },
             ["items"] = {},
@@ -40978,6 +43241,7 @@ return {
         },
         [8111] = {
             ["area"] = "zulgurub",
+            ["classes"] = 1024,
             ["enders"] = { 14904 },
             ["givers"] = { 14904 },
             ["items"] = { 19610 },
@@ -40987,6 +43251,7 @@ return {
         },
         [8112] = {
             ["area"] = "zulgurub",
+            ["classes"] = 1024,
             ["enders"] = { 14904 },
             ["givers"] = { 14904 },
             ["items"] = { 19611 },
@@ -40996,6 +43261,7 @@ return {
         },
         [8113] = {
             ["area"] = "zulgurub",
+            ["classes"] = 1024,
             ["enders"] = { 14904 },
             ["givers"] = { 14904 },
             ["items"] = { 19612 },
@@ -41005,38 +43271,46 @@ return {
         },
         [8116] = {
             ["area"] = "zulgurub",
+            ["classes"] = 64,
             ["enders"] = { 14904 },
             ["givers"] = { 14904 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8117] = {
             ["area"] = "zulgurub",
+            ["classes"] = 64,
             ["enders"] = { 14904 },
             ["givers"] = { 14904 },
             ["items"] = { 19606 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8116,
+            ["races"] = 8589934770,
         },
         [8118] = {
             ["area"] = "zulgurub",
+            ["classes"] = 64,
             ["enders"] = { 14904 },
             ["givers"] = { 14904 },
             ["items"] = { 19607 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8117,
+            ["races"] = 8589934770,
         },
         [8119] = {
             ["area"] = "zulgurub",
+            ["classes"] = 64,
             ["enders"] = { 14904 },
             ["givers"] = { 14904 },
             ["items"] = { 19608 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8118,
+            ["races"] = 8589934770,
         },
         [812] = {
             ["area"] = "durotar",
@@ -41045,6 +43319,7 @@ return {
             ["items"] = { 4904 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [813] = {
             ["area"] = "durotar",
@@ -41053,9 +43328,12 @@ return {
             ["items"] = { 4886 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [8141] = {
             ["area"] = "zulgurub",
+            ["classes"] = 8,
             ["enders"] = { 14905 },
             ["givers"] = { 14905 },
             ["items"] = {},
@@ -41064,6 +43342,7 @@ return {
         },
         [8142] = {
             ["area"] = "zulgurub",
+            ["classes"] = 8,
             ["enders"] = { 14905 },
             ["givers"] = { 14905 },
             ["items"] = { 19614 },
@@ -41073,6 +43352,7 @@ return {
         },
         [8143] = {
             ["area"] = "zulgurub",
+            ["classes"] = 8,
             ["enders"] = { 14905 },
             ["givers"] = { 14905 },
             ["items"] = { 19615 },
@@ -41082,6 +43362,7 @@ return {
         },
         [8144] = {
             ["area"] = "zulgurub",
+            ["classes"] = 8,
             ["enders"] = { 14905 },
             ["givers"] = { 14905 },
             ["items"] = { 19616 },
@@ -41091,6 +43372,7 @@ return {
         },
         [8145] = {
             ["area"] = "zulgurub",
+            ["classes"] = 4,
             ["enders"] = { 14905 },
             ["givers"] = { 14905 },
             ["items"] = {},
@@ -41099,6 +43381,7 @@ return {
         },
         [8146] = {
             ["area"] = "zulgurub",
+            ["classes"] = 4,
             ["enders"] = { 14905 },
             ["givers"] = { 14905 },
             ["items"] = { 19618 },
@@ -41108,6 +43391,7 @@ return {
         },
         [8147] = {
             ["area"] = "zulgurub",
+            ["classes"] = 4,
             ["enders"] = { 14905 },
             ["givers"] = { 14905 },
             ["items"] = { 19619 },
@@ -41117,6 +43401,7 @@ return {
         },
         [8148] = {
             ["area"] = "zulgurub",
+            ["classes"] = 4,
             ["enders"] = { 14905 },
             ["givers"] = { 14905 },
             ["items"] = { 19620 },
@@ -41131,9 +43416,11 @@ return {
             ["items"] = { 4890 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8151] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 8405 },
             ["givers"] = { 3038, 3406, 4205, 5116, 5516 },
             ["items"] = {},
@@ -41153,6 +43440,7 @@ return {
         },
         [8153] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 8405 },
             ["givers"] = { 8405 },
             ["items"] = { 20017 },
@@ -41164,6 +43452,7 @@ return {
         [81570] = {
             ["area"] = "dustwallow-marsh",
             ["enders"] = { 4792 },
+            ["exclusive"] = { 1203 },
             ["givers"] = { 4792 },
             ["items"] = {},
             ["npcs"] = {},
@@ -41177,6 +43466,7 @@ return {
             ["items"] = { 4891 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [817] = {
             ["area"] = "durotar",
@@ -41185,6 +43475,7 @@ return {
             ["items"] = { 4892 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [81730] = {
             ["area"] = "duskwood",
@@ -41369,6 +43660,7 @@ return {
             ["items"] = { 4887, 4888 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8181] = {
             ["area"] = "zulgurub",
@@ -41491,6 +43783,7 @@ return {
             ["items"] = { 19813, 22637 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8185] = {
             ["area"] = "zulgurub",
@@ -41499,6 +43792,8 @@ return {
             ["items"] = { 19815, 22637 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [81850] = {
             ["area"] = "the-hinterlands",
@@ -41571,6 +43866,7 @@ return {
             ["items"] = { 19814, 22637 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [81860] = {
             ["area"] = "feralas",
@@ -41643,6 +43939,7 @@ return {
             ["items"] = { 19816, 22637 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [81870] = {
             ["area"] = "feralas",
@@ -41691,6 +43988,8 @@ return {
             ["items"] = { 19817, 22637 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [8189] = {
             ["area"] = "zulgurub",
@@ -41699,6 +43998,7 @@ return {
             ["items"] = { 19818, 22637 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [819] = {
             ["area"] = "the-barrens",
@@ -41708,6 +44008,7 @@ return {
             ["next"] = 821,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8190] = {
             ["area"] = "zulgurub",
@@ -41716,6 +44017,7 @@ return {
             ["items"] = { 19819, 22637 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [81900] = {
             ["area"] = "badlands",
@@ -41733,6 +44035,7 @@ return {
             ["items"] = { 19820, 22637 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [81917] = {
             ["area"] = "blasted-lands",
@@ -41759,6 +44062,7 @@ return {
             ["items"] = { 19821, 22637 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [81947] = {
             ["area"] = "undercity",
@@ -41767,6 +44071,7 @@ return {
             ["items"] = { 220345 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [81949] = {
             ["area"] = "undercity",
@@ -41775,6 +44080,7 @@ return {
             ["items"] = { 220346 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [8195] = {
             ["area"] = "zulgurub",
@@ -41783,6 +44089,7 @@ return {
             ["items"] = { 19698, 19699, 19700 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [81951] = {
             ["area"] = "undercity",
@@ -41791,6 +44098,7 @@ return {
             ["items"] = { 220347 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [81952] = {
             ["area"] = "undercity",
@@ -41799,6 +44107,7 @@ return {
             ["items"] = { 220348 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [81953] = {
             ["area"] = "undercity",
@@ -41807,6 +44116,7 @@ return {
             ["items"] = { 220349 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [81954] = {
             ["area"] = "undercity",
@@ -41815,6 +44125,7 @@ return {
             ["items"] = { 220350 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [81955] = {
             ["area"] = "undercity",
@@ -41823,6 +44134,7 @@ return {
             ["items"] = { 220352 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [81956] = {
             ["area"] = "undercity",
@@ -41831,6 +44143,7 @@ return {
             ["items"] = { 220353 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [8196] = {
             ["area"] = "zulgurub",
@@ -41839,6 +44152,7 @@ return {
             ["items"] = { 19858 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [82] = {
             ["area"] = "tanaris",
@@ -41867,11 +44181,13 @@ return {
         },
         [82084] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 211022 },
             ["givers"] = { 211022 },
             ["items"] = { 221359, 221360, 221361 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [821] = {
             ["area"] = "the-barrens",
@@ -41882,6 +44198,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 819,
+            ["races"] = 8589934770,
         },
         [822] = {
             ["area"] = "the-barrens",
@@ -41891,6 +44208,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 821,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [82208] = {
             ["area"] = "undercity",
@@ -41900,6 +44219,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 79536,
+            ["races"] = 178,
         },
         [8227] = {
             ["area"] = "zulgurub",
@@ -41916,9 +44236,11 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8231] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 8405 },
             ["givers"] = { 8405 },
             ["items"] = { 20087 },
@@ -41929,6 +44251,7 @@ return {
         },
         [8232] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 8405 },
             ["givers"] = { 8405 },
             ["items"] = { 20019 },
@@ -41943,6 +44266,7 @@ return {
             ["items"] = { 19701, 19702, 19703 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8239] = {
             ["area"] = "zulgurub",
@@ -41951,6 +44275,7 @@ return {
             ["items"] = { 19704, 19705, 19706 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [824] = {
             ["area"] = "ashenvale",
@@ -41960,6 +44285,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1918,
+            ["races"] = 8589934770,
         },
         [8240] = {
             ["area"] = "zulgurub",
@@ -41977,6 +44303,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7722,
+            ["repeatable"] = true,
         },
         [8242] = {
             ["area"] = "searing-gorge",
@@ -41986,6 +44313,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7722,
+            ["repeatable"] = true,
         },
         [8243] = {
             ["area"] = "zulgurub",
@@ -41994,6 +44322,7 @@ return {
             ["items"] = { 19858 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8246] = {
             ["area"] = "zulgurub",
@@ -42002,6 +44331,7 @@ return {
             ["items"] = { 19858 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [825] = {
             ["area"] = "durotar",
@@ -42011,9 +44341,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 784,
+            ["races"] = 8589934770,
         },
         [8250] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 8395 },
             ["givers"] = { 3049, 4567, 5145, 5498, 5883 },
             ["items"] = {},
@@ -42022,6 +44354,7 @@ return {
         },
         [8251] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 8379 },
             ["givers"] = { 8379 },
             ["items"] = { 20028 },
@@ -42032,6 +44365,7 @@ return {
         },
         [8252] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 8379 },
             ["givers"] = { 8379 },
             ["items"] = { 20029 },
@@ -42042,6 +44376,7 @@ return {
         },
         [8253] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 8379 },
             ["givers"] = { 8379 },
             ["items"] = { 20085 },
@@ -42051,12 +44386,14 @@ return {
         },
         [8258] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 13417 },
             ["givers"] = { 13417 },
             ["items"] = { 18880 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7667,
+            ["races"] = 8589934770,
         },
         [826] = {
             ["area"] = "durotar",
@@ -42065,6 +44402,7 @@ return {
             ["items"] = { 4866 },
             ["npcs"] = { 3206, 3207 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [827] = {
             ["area"] = "durotar",
@@ -42074,6 +44412,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 828,
+            ["races"] = 8589934770,
         },
         [8273] = {
             ["area"] = "the-hinterlands",
@@ -42083,24 +44422,29 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2782,
+            ["races"] = 8589934770,
         },
         [8275] = {
             ["area"] = "ironforge",
             ["enders"] = { 15191 },
+            ["exclusive"] = { 8276, 8280 },
             ["givers"] = { 15187 },
             ["items"] = {},
             ["next"] = 8280,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8276] = {
             ["area"] = "orgrimmar",
             ["enders"] = { 15191 },
+            ["exclusive"] = { 8275, 8280 },
             ["givers"] = { 15188 },
             ["items"] = {},
             ["next"] = 8280,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8277] = {
             ["area"] = "silithus",
@@ -42138,10 +44482,12 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 806,
+            ["races"] = 8589934770,
         },
         [8280] = {
             ["area"] = "silithus",
             ["enders"] = { 15191 },
+            ["exclusive"] = { 8275, 8276 },
             ["givers"] = { 15191 },
             ["items"] = {},
             ["next"] = 8281,
@@ -42229,6 +44575,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 827,
+            ["races"] = 8589934770,
         },
         [83] = {
             ["area"] = "elwynn-forest",
@@ -42237,6 +44584,7 @@ return {
             ["items"] = { 1019 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [830] = {
             ["area"] = "durotar",
@@ -42246,6 +44594,7 @@ return {
             ["next"] = 831,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8301] = {
             ["area"] = "silithus",
@@ -42264,6 +44613,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8301,
+            ["repeatable"] = true,
         },
         [8303] = {
             ["area"] = "silithus",
@@ -42328,6 +44678,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 830,
+            ["races"] = 8589934770,
         },
         [8310] = {
             ["area"] = "silithus",
@@ -42346,6 +44697,7 @@ return {
             ["next"] = 8315,
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8315] = {
             ["area"] = "silithus",
@@ -42358,6 +44710,7 @@ return {
         },
         [8316] = {
             ["area"] = "silithus",
+            ["classes"] = 1,
             ["enders"] = { 15183 },
             ["givers"] = { 15183 },
             ["items"] = {},
@@ -42381,6 +44734,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8318,
+            ["repeatable"] = true,
         },
         [832] = {
             ["area"] = "durotar",
@@ -42389,6 +44743,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8320] = {
             ["area"] = "silithus",
@@ -42425,6 +44780,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8323,
+            ["repeatable"] = true,
         },
         [833] = {
             ["area"] = "mulgore",
@@ -42433,6 +44789,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 3232 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8331] = {
             ["area"] = "silithus",
@@ -42461,6 +44818,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8332,
+            ["repeatable"] = true,
         },
         [834] = {
             ["area"] = "durotar",
@@ -42470,6 +44828,7 @@ return {
             ["next"] = 835,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8341] = {
             ["area"] = "silithus",
@@ -42489,6 +44848,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8341,
+            ["repeatable"] = true,
         },
         [8343] = {
             ["area"] = "silithus",
@@ -42526,6 +44886,7 @@ return {
             ["npcs"] = { 3117, 3118 },
             ["objects"] = {},
             ["prev"] = 834,
+            ["races"] = 8589934770,
         },
         [8351] = {
             ["area"] = "silithus",
@@ -42571,6 +44932,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8361,
+            ["repeatable"] = true,
         },
         [8363] = {
             ["area"] = "silithus",
@@ -42580,6 +44942,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8348,
+            ["repeatable"] = true,
         },
         [8364] = {
             ["area"] = "silithus",
@@ -42589,6 +44952,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8352,
+            ["repeatable"] = true,
         },
         [8365] = {
             ["area"] = "tanaris",
@@ -42613,6 +44977,7 @@ return {
             ["items"] = { 20558, 20559, 20560 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [837] = {
             ["area"] = "durotar",
@@ -42621,6 +44986,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 3111, 3112, 3113, 3114 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8371] = {
             ["area"] = "ironforge",
@@ -42629,18 +44995,22 @@ return {
             ["items"] = { 20558, 20559, 20560 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8376] = {
             ["area"] = "silithus",
+            ["classes"] = 2,
             ["enders"] = { 15183 },
             ["givers"] = { 15183 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8315,
+            ["races"] = 4294967373,
         },
         [8377] = {
             ["area"] = "silithus",
+            ["classes"] = 4,
             ["enders"] = { 15183 },
             ["givers"] = { 15183 },
             ["items"] = {},
@@ -42650,6 +45020,7 @@ return {
         },
         [8378] = {
             ["area"] = "silithus",
+            ["classes"] = 8,
             ["enders"] = { 15183 },
             ["givers"] = { 15183 },
             ["items"] = {},
@@ -42659,6 +45030,7 @@ return {
         },
         [8379] = {
             ["area"] = "silithus",
+            ["classes"] = 16,
             ["enders"] = { 15183 },
             ["givers"] = { 15183 },
             ["items"] = {},
@@ -42675,18 +45047,22 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5098,
+            ["races"] = 8589934770,
         },
         [8380] = {
             ["area"] = "silithus",
+            ["classes"] = 64,
             ["enders"] = { 15183 },
             ["givers"] = { 15183 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8315,
+            ["races"] = 8589934770,
         },
         [8381] = {
             ["area"] = "silithus",
+            ["classes"] = 384,
             ["enders"] = { 15183 },
             ["givers"] = { 15183 },
             ["items"] = {},
@@ -42696,6 +45072,7 @@ return {
         },
         [8382] = {
             ["area"] = "silithus",
+            ["classes"] = 1024,
             ["enders"] = { 15183 },
             ["givers"] = { 15183 },
             ["items"] = {},
@@ -42711,6 +45088,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8371,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [8388] = {
             ["area"] = "orgrimmar",
@@ -42720,6 +45099,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8367,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [83934] = {
             ["area"] = "stranglethorn-vale",
@@ -42738,6 +45119,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 86,
+            ["races"] = 4294967373,
         },
         [840] = {
             ["area"] = "durotar",
@@ -42747,6 +45129,7 @@ return {
             ["next"] = 842,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [841] = {
             ["area"] = "tanaris",
@@ -42756,42 +45139,51 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 379,
+            ["races"] = 8589934770,
         },
         [8410] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 6176 },
             ["givers"] = { 986, 3030, 3031, 3032, 3344, 3403, 13417 },
             ["items"] = { 7067, 7068, 7069, 7070 },
             ["next"] = 8412,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8411] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 6176 },
             ["givers"] = { 6176 },
             ["items"] = { 7067, 7068, 7069, 7070 },
             ["next"] = 8412,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8412] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 6176 },
             ["givers"] = { 6176 },
             ["items"] = { 20610, 20611 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8410,
+            ["races"] = 8589934770,
         },
         [8413] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 6176 },
             ["givers"] = { 6176 },
             ["items"] = { 20606, 20607, 20608 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8412,
+            ["races"] = 8589934770,
         },
         [84146] = {
             ["area"] = "winterspring",
@@ -42805,370 +45197,485 @@ return {
         },
         [84147] = {
             ["area"] = "ironforge",
+            ["classes"] = 1024,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 8905, 8906, 8907, 8908, 8909, 8910, 8911, 8912, 84148, 84149, 84150, 84151, 84152, 84153, 84154, 97447 },
             ["givers"] = { 230319 },
             ["items"] = { 16714, 21928 },
             ["next"] = 8922,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [84148] = {
             ["area"] = "ironforge",
+            ["classes"] = 4,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 8905, 8906, 8907, 8908, 8909, 8910, 8911, 8912, 84147, 84149, 84150, 84151, 84152, 84153, 84154, 97447 },
             ["givers"] = { 230319 },
             ["items"] = { 16681, 21928 },
             ["next"] = 8922,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [84149] = {
             ["area"] = "ironforge",
+            ["classes"] = 128,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 8905, 8906, 8907, 8908, 8909, 8910, 8911, 8912, 84147, 84148, 84150, 84151, 84152, 84153, 84154, 97447 },
             ["givers"] = { 230319 },
             ["items"] = { 16683, 21928 },
             ["next"] = 8922,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [84150] = {
             ["area"] = "ironforge",
+            ["classes"] = 2,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 8905, 8906, 8907, 8908, 8909, 8910, 8911, 8912, 84147, 84148, 84149, 84151, 84152, 84153, 84154, 97447 },
             ["givers"] = { 230319 },
             ["items"] = { 16722, 21928 },
             ["next"] = 8922,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [84151] = {
             ["area"] = "ironforge",
+            ["classes"] = 16,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 8905, 8906, 8907, 8908, 8909, 8910, 8911, 8912, 84147, 84148, 84149, 84150, 84152, 84153, 84154, 97447 },
             ["givers"] = { 230319 },
             ["items"] = { 16697, 21928 },
             ["next"] = 8922,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [84152] = {
             ["area"] = "ironforge",
+            ["classes"] = 8,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 8905, 8906, 8907, 8908, 8909, 8910, 8911, 8912, 84147, 84148, 84149, 84150, 84151, 84153, 84154, 97447 },
             ["givers"] = { 230319 },
             ["items"] = { 16710, 21928 },
             ["next"] = 8922,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [84153] = {
             ["area"] = "ironforge",
+            ["classes"] = 256,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 8905, 8906, 8907, 8908, 8909, 8910, 8911, 8912, 84147, 84148, 84149, 84150, 84151, 84152, 84154, 97447 },
             ["givers"] = { 230319 },
             ["items"] = { 16703, 21928 },
             ["next"] = 8922,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [84154] = {
             ["area"] = "ironforge",
+            ["classes"] = 1,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 8905, 8906, 8907, 8908, 8909, 8910, 8911, 8912, 84147, 84148, 84149, 84150, 84151, 84152, 84153, 97447 },
             ["givers"] = { 230319 },
             ["items"] = { 16735, 21928 },
             ["next"] = 8922,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [84155] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 1024,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 8913, 8914, 8915, 8916, 8917, 8918, 8919, 8920, 84156, 84157, 84158, 84159, 84160, 84161, 84162, 97411 },
             ["givers"] = { 230317 },
             ["items"] = { 16714, 22381 },
             ["next"] = 8923,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [84156] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 4,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 8913, 8914, 8915, 8916, 8917, 8918, 8919, 8920, 84155, 84157, 84158, 84159, 84160, 84161, 84162, 97411 },
             ["givers"] = { 230317 },
             ["items"] = { 16681, 22381 },
             ["next"] = 8923,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [84157] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 128,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 8913, 8914, 8915, 8916, 8917, 8918, 8919, 8920, 84155, 84156, 84158, 84159, 84160, 84161, 84162, 97411 },
             ["givers"] = { 230317 },
             ["items"] = { 16683, 22381 },
             ["next"] = 8923,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [84158] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 16,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 8913, 8914, 8915, 8916, 8917, 8918, 8919, 8920, 84155, 84156, 84157, 84159, 84160, 84161, 84162, 97411 },
             ["givers"] = { 230317 },
             ["items"] = { 16697, 22381 },
             ["next"] = 8923,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [84159] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 8,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 8913, 8914, 8915, 8916, 8917, 8918, 8919, 8920, 84155, 84156, 84157, 84158, 84160, 84161, 84162, 97411 },
             ["givers"] = { 230317 },
             ["items"] = { 16710, 22381 },
             ["next"] = 8923,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [84160] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 64,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 8913, 8914, 8915, 8916, 8917, 8918, 8919, 8920, 84155, 84156, 84157, 84158, 84159, 84161, 84162, 97411 },
             ["givers"] = { 230317 },
             ["items"] = { 16671, 22381 },
             ["next"] = 8923,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [84161] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 256,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 8913, 8914, 8915, 8916, 8917, 8918, 8919, 8920, 84155, 84156, 84157, 84158, 84159, 84160, 84162, 97411 },
             ["givers"] = { 230317 },
             ["items"] = { 16703, 22381 },
             ["next"] = 8923,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [84162] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 1,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 8913, 8914, 8915, 8916, 8917, 8918, 8919, 8920, 84155, 84156, 84157, 84158, 84159, 84160, 84161, 97411 },
             ["givers"] = { 230317 },
             ["items"] = { 16735, 22381 },
             ["next"] = 8923,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [84163] = {
             ["area"] = "ironforge",
+            ["classes"] = 1024,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 84164, 84165, 84166, 84167, 84168, 84169, 84170, 97448 },
             ["givers"] = { 230319 },
             ["items"] = { 16716, 16717 },
             ["next"] = 8929,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8977,
+            ["races"] = 4294967373,
         },
         [84164] = {
             ["area"] = "ironforge",
+            ["classes"] = 4,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 84163, 84165, 84166, 84167, 84168, 84169, 84170, 97448 },
             ["givers"] = { 230319 },
             ["items"] = { 16676, 16680 },
             ["next"] = 8929,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8977,
+            ["races"] = 4294967373,
         },
         [84165] = {
             ["area"] = "ironforge",
+            ["classes"] = 128,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 84163, 84164, 84166, 84167, 84168, 84169, 84170, 97448 },
             ["givers"] = { 230319 },
             ["items"] = { 16684, 16685 },
             ["next"] = 8929,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8977,
+            ["races"] = 4294967373,
         },
         [84166] = {
             ["area"] = "ironforge",
+            ["classes"] = 2,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 84163, 84164, 84165, 84167, 84168, 84169, 84170, 97448 },
             ["givers"] = { 230319 },
             ["items"] = { 16723, 16724 },
             ["next"] = 8929,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8977,
+            ["races"] = 4294967373,
         },
         [84167] = {
             ["area"] = "ironforge",
+            ["classes"] = 16,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 84163, 84164, 84165, 84166, 84168, 84169, 84170, 97448 },
             ["givers"] = { 230319 },
             ["items"] = { 16692, 16696 },
             ["next"] = 8929,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8977,
+            ["races"] = 4294967373,
         },
         [84168] = {
             ["area"] = "ironforge",
+            ["classes"] = 8,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 84163, 84164, 84165, 84166, 84167, 84169, 84170, 97448 },
             ["givers"] = { 230319 },
             ["items"] = { 16712, 16713 },
             ["next"] = 8929,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8977,
+            ["races"] = 4294967373,
         },
         [84169] = {
             ["area"] = "ironforge",
+            ["classes"] = 256,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 84163, 84164, 84165, 84166, 84167, 84168, 84170, 97448 },
             ["givers"] = { 230319 },
             ["items"] = { 16702, 16705 },
             ["next"] = 8929,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8977,
+            ["races"] = 4294967373,
         },
         [84170] = {
             ["area"] = "ironforge",
+            ["classes"] = 1,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 84163, 84164, 84165, 84166, 84167, 84168, 84169, 97448 },
             ["givers"] = { 230319 },
             ["items"] = { 16736, 16737 },
             ["next"] = 8929,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8977,
+            ["races"] = 4294967373,
         },
         [84171] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 1024,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 84172, 84173, 84174, 84175, 84176, 84177, 84178, 97412 },
             ["givers"] = { 230317 },
             ["items"] = { 16716, 16717 },
             ["next"] = 8930,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8978,
+            ["races"] = 8589934770,
         },
         [84172] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 4,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 84171, 84173, 84174, 84175, 84176, 84177, 84178, 97412 },
             ["givers"] = { 230317 },
             ["items"] = { 16676, 16680 },
             ["next"] = 8930,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8978,
+            ["races"] = 8589934770,
         },
         [84173] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 128,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 84171, 84172, 84174, 84175, 84176, 84177, 84178, 97412 },
             ["givers"] = { 230317 },
             ["items"] = { 16684, 16685 },
             ["next"] = 8930,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8978,
+            ["races"] = 8589934770,
         },
         [84174] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 16,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 84171, 84172, 84173, 84175, 84176, 84177, 84178, 97412 },
             ["givers"] = { 230317 },
             ["items"] = { 16692, 16696 },
             ["next"] = 8930,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8978,
+            ["races"] = 8589934770,
         },
         [84175] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 8,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 84171, 84172, 84173, 84174, 84176, 84177, 84178, 97412 },
             ["givers"] = { 230317 },
             ["items"] = { 16712, 16713 },
             ["next"] = 8930,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8978,
+            ["races"] = 8589934770,
         },
         [84176] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 64,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 84171, 84172, 84173, 84174, 84175, 84177, 84178, 97412 },
             ["givers"] = { 230317 },
             ["items"] = { 16672, 16673 },
             ["next"] = 8930,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8978,
+            ["races"] = 8589934770,
         },
         [84177] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 256,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 84171, 84172, 84173, 84174, 84175, 84176, 84178, 97412 },
             ["givers"] = { 230317 },
             ["items"] = { 16702, 16705 },
             ["next"] = 8930,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8978,
+            ["races"] = 8589934770,
         },
         [84178] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 1,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 84171, 84172, 84173, 84174, 84175, 84176, 84177, 97412 },
             ["givers"] = { 230317 },
             ["items"] = { 16736, 16737 },
             ["next"] = 8930,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8978,
+            ["races"] = 8589934770,
         },
         [84179] = {
             ["area"] = "ironforge",
+            ["classes"] = 1024,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 84180, 84181, 84182, 84183, 84184, 84186, 84187, 84188, 84189, 84190, 84191, 84192, 84194, 97413, 97449 },
             ["givers"] = { 16016 },
             ["items"] = { 16715, 16718, 16719 },
             ["next"] = 8960,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 4294967373,
         },
         [84180] = {
             ["area"] = "ironforge",
+            ["classes"] = 4,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 84179, 84181, 84182, 84183, 84184, 84186, 84187, 84188, 84189, 84190, 84191, 84192, 84194, 97413, 97449 },
             ["givers"] = { 16016 },
             ["items"] = { 16675, 16678, 16679 },
             ["next"] = 8960,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 4294967373,
         },
         [84181] = {
             ["area"] = "ironforge",
+            ["classes"] = 128,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 84179, 84180, 84182, 84183, 84184, 84186, 84187, 84188, 84189, 84190, 84191, 84192, 84194, 97413, 97449 },
             ["givers"] = { 16016 },
             ["items"] = { 16682, 16687, 16689 },
             ["next"] = 8960,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 4294967373,
         },
         [84182] = {
             ["area"] = "ironforge",
+            ["classes"] = 2,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 84179, 84180, 84181, 84183, 84184, 84186, 84187, 84188, 84189, 84190, 84191, 84192, 84194, 97413, 97449 },
             ["givers"] = { 16016 },
             ["items"] = { 16725, 16728, 16729 },
             ["next"] = 8960,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 4294967373,
         },
         [84183] = {
             ["area"] = "ironforge",
+            ["classes"] = 16,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 84179, 84180, 84181, 84182, 84184, 84186, 84187, 84188, 84189, 84190, 84191, 84192, 84194, 97413, 97449 },
             ["givers"] = { 16016 },
             ["items"] = { 16691, 16694, 16695 },
             ["next"] = 8960,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 4294967373,
         },
         [84184] = {
             ["area"] = "ironforge",
+            ["classes"] = 8,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 84179, 84180, 84181, 84182, 84183, 84186, 84187, 84188, 84189, 84190, 84191, 84192, 84194, 97413, 97449 },
             ["givers"] = { 16016 },
             ["items"] = { 16708, 16709, 16711 },
             ["next"] = 8960,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 4294967373,
         },
         [84185] = {
             ["area"] = "ironforge",
+            ["classes"] = 256,
             ["enders"] = { 230319 },
             ["givers"] = { 16016 },
             ["items"] = { 16699, 16701, 16704 },
@@ -43176,79 +45683,102 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 4294967373,
         },
         [84186] = {
             ["area"] = "ironforge",
+            ["classes"] = 1,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 84179, 84180, 84181, 84182, 84183, 84184, 84187, 84188, 84189, 84190, 84191, 84192, 84194, 97413, 97449 },
             ["givers"] = { 16016 },
             ["items"] = { 16732, 16733, 16734 },
             ["next"] = 8960,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 4294967373,
         },
         [84187] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 1024,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 84179, 84180, 84181, 84182, 84183, 84184, 84186, 84188, 84189, 84190, 84191, 84192, 84194, 97413, 97449 },
             ["givers"] = { 16016 },
             ["items"] = { 16715, 16718, 16719 },
             ["next"] = 8960,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 8589934770,
         },
         [84188] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 4,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 84179, 84180, 84181, 84182, 84183, 84184, 84186, 84187, 84189, 84190, 84191, 84192, 84194, 97413, 97449 },
             ["givers"] = { 16016 },
             ["items"] = { 16675, 16678, 16679 },
             ["next"] = 8960,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 8589934770,
         },
         [84189] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 128,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 84179, 84180, 84181, 84182, 84183, 84184, 84186, 84187, 84188, 84190, 84191, 84192, 84194, 97413, 97449 },
             ["givers"] = { 16016 },
             ["items"] = { 16682, 16687, 16689 },
             ["next"] = 8960,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 8589934770,
         },
         [84190] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 16,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 84179, 84180, 84181, 84182, 84183, 84184, 84186, 84187, 84188, 84189, 84191, 84192, 84194, 97413, 97449 },
             ["givers"] = { 16016 },
             ["items"] = { 16691, 16694, 16695 },
             ["next"] = 8960,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 8589934770,
         },
         [84191] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 8,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 84179, 84180, 84181, 84182, 84183, 84184, 84186, 84187, 84188, 84189, 84190, 84192, 84194, 97413, 97449 },
             ["givers"] = { 16016 },
             ["items"] = { 16708, 16709, 16711 },
             ["next"] = 8960,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 8589934770,
         },
         [84192] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 64,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 84179, 84180, 84181, 84182, 84183, 84184, 84186, 84187, 84188, 84189, 84190, 84191, 84194, 97413, 97449 },
             ["givers"] = { 16016 },
             ["items"] = { 16668, 16669, 16670 },
             ["next"] = 8960,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 8589934770,
         },
         [84193] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 256,
             ["enders"] = { 230317 },
             ["givers"] = { 16016 },
             ["items"] = { 16699, 16701, 16704 },
@@ -43256,61 +45786,75 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 8589934770,
         },
         [84194] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 1,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 84179, 84180, 84181, 84182, 84183, 84184, 84186, 84187, 84188, 84189, 84190, 84191, 84192, 97413, 97449 },
             ["givers"] = { 16016 },
             ["items"] = { 16732, 16733, 16734 },
             ["next"] = 8960,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 8589934770,
         },
         [84195] = {
             ["area"] = "ironforge",
+            ["classes"] = 1024,
             ["enders"] = { 230319 },
             ["givers"] = { 230319 },
             ["items"] = { 16706, 16720 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8997,
+            ["races"] = 4294967373,
         },
         [84196] = {
             ["area"] = "ironforge",
+            ["classes"] = 4,
             ["enders"] = { 230319 },
             ["givers"] = { 230319 },
             ["items"] = { 16674, 16677 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8997,
+            ["races"] = 4294967373,
         },
         [84197] = {
             ["area"] = "ironforge",
+            ["classes"] = 128,
             ["enders"] = { 230319 },
             ["givers"] = { 230319 },
             ["items"] = { 16686, 16688 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8997,
+            ["races"] = 4294967373,
         },
         [84198] = {
             ["area"] = "ironforge",
+            ["classes"] = 2,
             ["enders"] = { 230319 },
             ["givers"] = { 230319 },
             ["items"] = { 16726, 16727 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8997,
+            ["races"] = 4294967373,
         },
         [84199] = {
             ["area"] = "ironforge",
+            ["classes"] = 16,
             ["enders"] = { 230319 },
             ["givers"] = { 230319 },
             ["items"] = { 16690, 16693 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8997,
+            ["races"] = 4294967373,
         },
         [842] = {
             ["area"] = "durotar",
@@ -43320,105 +45864,128 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 840,
+            ["races"] = 8589934770,
         },
         [84200] = {
             ["area"] = "ironforge",
+            ["classes"] = 8,
             ["enders"] = { 230319 },
             ["givers"] = { 230319 },
             ["items"] = { 16707, 16721 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8997,
+            ["races"] = 4294967373,
         },
         [84201] = {
             ["area"] = "ironforge",
+            ["classes"] = 256,
             ["enders"] = { 230319 },
             ["givers"] = { 230319 },
             ["items"] = { 16698, 16700 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8997,
+            ["races"] = 4294967373,
         },
         [84202] = {
             ["area"] = "ironforge",
+            ["classes"] = 1,
             ["enders"] = { 230319 },
             ["givers"] = { 230319 },
             ["items"] = { 16730, 16731 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8997,
+            ["races"] = 4294967373,
         },
         [84203] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 1024,
             ["enders"] = { 230317 },
             ["givers"] = { 230317 },
             ["items"] = { 16706, 16720 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8998,
+            ["races"] = 8589934770,
         },
         [84204] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 4,
             ["enders"] = { 230317 },
             ["givers"] = { 230317 },
             ["items"] = { 16674, 16677 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8998,
+            ["races"] = 8589934770,
         },
         [84205] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 128,
             ["enders"] = { 230317 },
             ["givers"] = { 230317 },
             ["items"] = { 16686, 16688 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8998,
+            ["races"] = 8589934770,
         },
         [84206] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 16,
             ["enders"] = { 230317 },
             ["givers"] = { 230317 },
             ["items"] = { 16690, 16693 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8998,
+            ["races"] = 8589934770,
         },
         [84207] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 8,
             ["enders"] = { 230317 },
             ["givers"] = { 230317 },
             ["items"] = { 16707, 16721 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8998,
+            ["races"] = 8589934770,
         },
         [84208] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 64,
             ["enders"] = { 230317 },
             ["givers"] = { 230317 },
             ["items"] = { 16666, 16667 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8998,
+            ["races"] = 8589934770,
         },
         [84209] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 256,
             ["enders"] = { 230317 },
             ["givers"] = { 230317 },
             ["items"] = { 16698, 16700 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8998,
+            ["races"] = 8589934770,
         },
         [84210] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 1,
             ["enders"] = { 230317 },
             ["givers"] = { 230317 },
             ["items"] = { 16730, 16731 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8998,
+            ["races"] = 8589934770,
         },
         [84211] = {
             ["area"] = "burning-steppes",
@@ -43448,6 +46015,7 @@ return {
             ["next"] = 846,
             ["npcs"] = { 3374, 3375 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [84377] = {
             ["area"] = "stormwind-city",
@@ -43457,6 +46025,7 @@ return {
             ["next"] = 97883,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [84395] = {
             ["area"] = "undercity",
@@ -43465,6 +46034,7 @@ return {
             ["items"] = { 228132 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [84396] = {
             ["area"] = "undercity",
@@ -43473,6 +46043,7 @@ return {
             ["items"] = { 228133 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [84397] = {
             ["area"] = "undercity",
@@ -43481,6 +46052,7 @@ return {
             ["items"] = { 228134 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [84398] = {
             ["area"] = "undercity",
@@ -43489,6 +46061,7 @@ return {
             ["items"] = { 228135 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [84399] = {
             ["area"] = "undercity",
@@ -43497,6 +46070,7 @@ return {
             ["items"] = { 228136 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [844] = {
             ["area"] = "the-barrens",
@@ -43507,6 +46081,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 860,
+            ["races"] = 8589934770,
         },
         [84400] = {
             ["area"] = "undercity",
@@ -43515,6 +46090,7 @@ return {
             ["items"] = { 228138 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [84401] = {
             ["area"] = "undercity",
@@ -43523,6 +46099,7 @@ return {
             ["items"] = { 228140 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [84402] = {
             ["area"] = "undercity",
@@ -43531,6 +46108,7 @@ return {
             ["items"] = { 228141 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [845] = {
             ["area"] = "the-barrens",
@@ -43541,6 +46119,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 844,
+            ["races"] = 8589934770,
         },
         [84555] = {
             ["area"] = "dire-maul",
@@ -43559,6 +46138,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 843,
+            ["races"] = 8589934770,
         },
         [8460] = {
             ["area"] = "felwood",
@@ -43594,6 +46174,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8460,
+            ["repeatable"] = true,
         },
         [8467] = {
             ["area"] = "felwood",
@@ -43603,6 +46184,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8461,
+            ["repeatable"] = true,
         },
         [8469] = {
             ["area"] = "felwood",
@@ -43612,6 +46194,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8464,
+            ["repeatable"] = true,
         },
         [847] = {
             ["area"] = "arathi-highlands",
@@ -43621,6 +46204,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 702,
+            ["races"] = 8589934770,
         },
         [8470] = {
             ["area"] = "felwood",
@@ -43645,6 +46229,7 @@ return {
             ["items"] = { 5012 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [849] = {
             ["area"] = "the-barrens",
@@ -43654,6 +46239,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 3644 },
             ["prev"] = 846,
+            ["races"] = 8589934770,
         },
         [8496] = {
             ["area"] = "silithus",
@@ -43662,6 +46248,8 @@ return {
             ["items"] = { 6451, 8545, 14530 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [8497] = {
             ["area"] = "silithus",
@@ -43670,6 +46258,8 @@ return {
             ["items"] = { 7079, 19440, 20452 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [8498] = {
             ["area"] = "silithus",
@@ -43687,6 +46277,7 @@ return {
             ["next"] = 86,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [850] = {
             ["area"] = "the-barrens",
@@ -43695,6 +46286,7 @@ return {
             ["items"] = { 5022 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8501] = {
             ["area"] = "silithus",
@@ -43703,6 +46295,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 11698 },
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8502] = {
             ["area"] = "silithus",
@@ -43711,6 +46304,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 11721 },
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8507] = {
             ["area"] = "silithus",
@@ -43719,6 +46313,8 @@ return {
             ["items"] = { 20810 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [8508] = {
             ["area"] = "silithus",
@@ -43727,6 +46323,8 @@ return {
             ["items"] = { 23024 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [851] = {
             ["area"] = "the-barrens",
@@ -43737,6 +46335,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 850,
+            ["races"] = 8589934770,
         },
         [8519] = {
             ["area"] = "silithus",
@@ -43755,6 +46354,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 851,
+            ["races"] = 8589934770,
         },
         [853] = {
             ["area"] = "the-barrens",
@@ -43764,6 +46364,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 848,
+            ["races"] = 8589934770,
         },
         [8534] = {
             ["area"] = "silithus",
@@ -43772,6 +46373,7 @@ return {
             ["items"] = { 21158 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8535] = {
             ["area"] = "silithus",
@@ -43780,6 +46382,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 15212 },
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8536] = {
             ["area"] = "silithus",
@@ -43796,6 +46399,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 15209 },
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8538] = {
             ["area"] = "silithus",
@@ -43804,6 +46408,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 15206, 15207, 15208, 15220 },
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8539] = {
             ["area"] = "silithus",
@@ -43812,6 +46417,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 11729 },
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [854] = {
             ["area"] = "mulgore",
@@ -43820,6 +46426,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 32,
         },
         [8540] = {
             ["area"] = "silithus",
@@ -43828,6 +46435,8 @@ return {
             ["items"] = { 7936 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [8541] = {
             ["area"] = "silithus",
@@ -43836,15 +46445,19 @@ return {
             ["items"] = { 3486, 7966, 12644 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [8544] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 1,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20858, 20863, 20875, 20928 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8548] = {
             ["area"] = "silithus",
@@ -43853,6 +46466,7 @@ return {
             ["items"] = { 20800, 20801, 20802 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [855] = {
             ["area"] = "the-barrens",
@@ -43861,6 +46475,7 @@ return {
             ["items"] = { 5030 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8551] = {
             ["area"] = "stranglethorn-vale",
@@ -43908,6 +46523,7 @@ return {
         },
         [8556] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 1,
             ["enders"] = { 15498 },
             ["givers"] = { 15498 },
             ["items"] = { 20861, 20865, 20868, 20884 },
@@ -43916,6 +46532,7 @@ return {
         },
         [8557] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 1,
             ["enders"] = { 15500 },
             ["givers"] = { 15500 },
             ["items"] = { 20860, 20864, 20867, 20885 },
@@ -43924,6 +46541,7 @@ return {
         },
         [8558] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 1,
             ["enders"] = { 15499 },
             ["givers"] = { 15499 },
             ["items"] = { 20858, 20862, 20873, 20886 },
@@ -43932,39 +46550,47 @@ return {
         },
         [8559] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 1,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20859, 20865, 20882, 20928 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8560] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 1,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20861, 20865, 20876, 20927 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8561] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 1,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20858, 20862, 20874, 20926 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8562] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 1,
             ["enders"] = { 15504 },
             ["givers"] = { 15504 },
             ["items"] = { 20860, 20864, 20882, 20929 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [857] = {
             ["area"] = "the-barrens",
@@ -43973,6 +46599,7 @@ return {
             ["items"] = { 5038 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8572] = {
             ["area"] = "silithus",
@@ -43981,6 +46608,7 @@ return {
             ["items"] = { 20800, 20801, 20802 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8573] = {
             ["area"] = "silithus",
@@ -43989,6 +46617,7 @@ return {
             ["items"] = { 20800, 20801, 20802, 21508 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8574] = {
             ["area"] = "silithus",
@@ -43998,6 +46627,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8800,
+            ["repeatable"] = true,
         },
         [8575] = {
             ["area"] = "azshara",
@@ -44092,30 +46722,36 @@ return {
         },
         [8592] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 16,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20860, 20864, 20877, 20926 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8593] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 16,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20859, 20863, 20879, 20927 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8594] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 16,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20860, 20865, 20878, 20928 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8595] = {
             ["area"] = "temple-of-ahnqiraj",
@@ -44125,15 +46761,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8596] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 16,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20859, 20861, 20876, 20928 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8597] = {
             ["area"] = "tanaris",
@@ -44172,6 +46811,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 85,
+            ["races"] = 4294967373,
         },
         [860] = {
             ["area"] = "the-barrens",
@@ -44182,24 +46822,30 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 861,
+            ["races"] = 8589934770,
         },
         [8602] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 64,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20859, 20862, 20879, 20932 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [8603] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 16,
             ["enders"] = { 15504 },
             ["givers"] = { 15504 },
             ["items"] = { 20858, 20862, 20876, 20933 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8606] = {
             ["area"] = "tanaris",
@@ -44218,6 +46864,7 @@ return {
             ["items"] = { 5203 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8620] = {
             ["area"] = "tanaris",
@@ -44230,84 +46877,109 @@ return {
         },
         [8621] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 64,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20861, 20863, 20877, 20932 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [8622] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 64,
             ["enders"] = { 15504 },
             ["givers"] = { 15504 },
             ["items"] = { 20860, 20864, 20877, 20929 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [8623] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 64,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20858, 20862, 20878, 20930 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [8624] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 64,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20861, 20865, 20881, 20931 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [8625] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 128,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20858, 20861, 20876, 20932 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8626] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 4,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20858, 20864, 20879, 20928 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8627] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 2,
             ["enders"] = { 15504 },
             ["givers"] = { 15504 },
             ["items"] = { 20860, 20864, 20877, 20929 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [8628] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 2,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20858, 20862, 20878, 20930 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [8629] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 2,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20861, 20865, 20881, 20931 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [863] = {
             ["area"] = "the-barrens",
@@ -44320,75 +46992,92 @@ return {
         },
         [8630] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 2,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20859, 20862, 20879, 20932 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [8631] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 128,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20860, 20864, 20877, 20927 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8632] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 128,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20861, 20865, 20875, 20926 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8633] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 128,
             ["enders"] = { 15504 },
             ["givers"] = { 15504 },
             ["items"] = { 20859, 20863, 20874, 20933 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8634] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 128,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20860, 20862, 20874, 20932 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8637] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 8,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20862, 20864, 20881, 20928 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8638] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 8,
             ["enders"] = { 15504 },
             ["givers"] = { 15504 },
             ["items"] = { 20861, 20865, 20881, 20929 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8639] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 8,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20859, 20863, 20882, 20930 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [864] = {
             ["area"] = "undercity",
@@ -44398,24 +47087,29 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 654,
+            ["races"] = 8589934770,
         },
         [8640] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 8,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20858, 20862, 20875, 20927 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8641] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 8,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20860, 20863, 20874, 20928 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [865] = {
             ["area"] = "the-barrens",
@@ -44427,30 +47121,37 @@ return {
         },
         [8655] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 2,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20861, 20863, 20877, 20932 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [8656] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 4,
             ["enders"] = { 15504 },
             ["givers"] = { 15504 },
             ["items"] = { 20859, 20863, 20879, 20929 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8657] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 4,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20861, 20865, 20881, 20930 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [86574] = {
             ["area"] = "stonetalon-mountains",
@@ -44459,6 +47160,7 @@ return {
             ["items"] = { 277917 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [86576] = {
             ["area"] = "stonetalon-mountains",
@@ -44467,6 +47169,7 @@ return {
             ["items"] = { 277936 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [86577] = {
             ["area"] = "felwood",
@@ -44478,12 +47181,14 @@ return {
         },
         [8658] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 4,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20860, 20864, 20874, 20931 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [86585] = {
             ["area"] = "loch-modan",
@@ -44492,49 +47197,60 @@ return {
             ["items"] = {},
             ["npcs"] = { 269185 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8659] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 4,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20862, 20865, 20882, 20928 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8660] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 256,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20863, 20865, 20875, 20932 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8661] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 256,
             ["enders"] = { 15504 },
             ["givers"] = { 15504 },
             ["items"] = { 20858, 20862, 20875, 20933 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [86611] = {
             ["area"] = "felwood",
             ["enders"] = { 9465 },
+            ["exclusive"] = { 86612 },
             ["givers"] = {},
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [86612] = {
             ["area"] = "felwood",
             ["enders"] = { 9996 },
+            ["exclusive"] = { 86611 },
             ["givers"] = {},
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [86613] = {
             ["area"] = "loch-modan",
@@ -44543,6 +47259,7 @@ return {
             ["items"] = { 278398 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [86614] = {
             ["area"] = "loch-modan",
@@ -44551,6 +47268,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [86616] = {
             ["area"] = "the-hinterlands",
@@ -44559,51 +47277,62 @@ return {
             ["items"] = { 279225 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8662] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 256,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20860, 20864, 20876, 20926 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8663] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 256,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20859, 20863, 20878, 20931 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8664] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 256,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20861, 20864, 20877, 20932 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8665] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 1024,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20858, 20860, 20878, 20932 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8666] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 1024,
             ["enders"] = { 15504 },
             ["givers"] = { 15504 },
             ["items"] = { 20861, 20865, 20878, 20933 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [86667] = {
             ["area"] = "loch-modan",
@@ -44612,33 +47341,40 @@ return {
             ["items"] = { 279379 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8667] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 1024,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20859, 20863, 20879, 20930 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8668] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 1024,
             ["enders"] = { 15503 },
             ["givers"] = { 15503 },
             ["items"] = { 20858, 20862, 20882, 20931 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [8669] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 1024,
             ["enders"] = { 15502 },
             ["givers"] = { 15502 },
             ["items"] = { 20859, 20864, 20881, 20932 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8579,
+            ["repeatable"] = true,
         },
         [867] = {
             ["area"] = "the-barrens",
@@ -44648,6 +47384,7 @@ return {
             ["next"] = 875,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [86746] = {
             ["area"] = "azshara",
@@ -44666,6 +47403,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 86746,
+            ["repeatable"] = true,
         },
         [86752] = {
             ["area"] = "azshara",
@@ -44684,6 +47422,7 @@ return {
             ["items"] = { 279505, 279507 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [86758] = {
             ["area"] = "loch-modan",
@@ -44692,6 +47431,7 @@ return {
             ["items"] = { 279591 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [86776] = {
             ["area"] = "loch-modan",
@@ -44700,6 +47440,8 @@ return {
             ["items"] = { 2841 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["skill"] = true,
         },
         [86777] = {
             ["area"] = "azshara",
@@ -44717,6 +47459,7 @@ return {
             ["items"] = { 279991 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [86791] = {
             ["area"] = "azshara",
@@ -44769,6 +47512,7 @@ return {
             ["items"] = { 5058 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [86804] = {
             ["area"] = "azshara",
@@ -44816,9 +47560,11 @@ return {
             ["items"] = {},
             ["npcs"] = { 11726 },
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8689] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 16,
             ["enders"] = { 15500 },
             ["givers"] = { 15500 },
             ["items"] = { 20859, 20863, 20870, 20885 },
@@ -44833,17 +47579,21 @@ return {
             ["next"] = 3281,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8690] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 64,
             ["enders"] = { 15500 },
             ["givers"] = { 15500 },
             ["items"] = { 20859, 20863, 20871, 20889 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8691] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 128,
             ["enders"] = { 15500 },
             ["givers"] = { 15500 },
             ["items"] = { 20858, 20862, 20873, 20885 },
@@ -44852,6 +47602,7 @@ return {
         },
         [8692] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 1024,
             ["enders"] = { 15500 },
             ["givers"] = { 15500 },
             ["items"] = { 20860, 20864, 20872, 20889 },
@@ -44890,6 +47641,7 @@ return {
         },
         [8693] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 8,
             ["enders"] = { 15500 },
             ["givers"] = { 15500 },
             ["items"] = { 20861, 20865, 20866, 20885 },
@@ -44898,6 +47650,7 @@ return {
         },
         [8694] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 256,
             ["enders"] = { 15500 },
             ["givers"] = { 15500 },
             ["items"] = { 20861, 20865, 20869, 20889 },
@@ -44906,14 +47659,17 @@ return {
         },
         [8695] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 2,
             ["enders"] = { 15500 },
             ["givers"] = { 15500 },
             ["items"] = { 20859, 20863, 20871, 20889 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8696] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 4,
             ["enders"] = { 15500 },
             ["givers"] = { 15500 },
             ["items"] = { 20858, 20862, 20868, 20889 },
@@ -44922,6 +47678,7 @@ return {
         },
         [8697] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 16,
             ["enders"] = { 15498 },
             ["givers"] = { 15498 },
             ["items"] = { 20860, 20864, 20871, 20888 },
@@ -44930,14 +47687,17 @@ return {
         },
         [8698] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 64,
             ["enders"] = { 15498 },
             ["givers"] = { 15498 },
             ["items"] = { 20860, 20864, 20872, 20884 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8699] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 128,
             ["enders"] = { 15498 },
             ["givers"] = { 15498 },
             ["items"] = { 20859, 20863, 20866, 20884 },
@@ -44952,6 +47712,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 84,
+            ["races"] = 4294967373,
         },
         [870] = {
             ["area"] = "the-barrens",
@@ -44962,9 +47723,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 886,
+            ["races"] = 8589934770,
         },
         [8700] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 1024,
             ["enders"] = { 15498 },
             ["givers"] = { 15498 },
             ["items"] = { 20861, 20865, 20873, 20884 },
@@ -44973,6 +47736,7 @@ return {
         },
         [8701] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 8,
             ["enders"] = { 15498 },
             ["givers"] = { 15498 },
             ["items"] = { 20858, 20862, 20867, 20888 },
@@ -44981,6 +47745,7 @@ return {
         },
         [8702] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 256,
             ["enders"] = { 15498 },
             ["givers"] = { 15498 },
             ["items"] = { 20858, 20862, 20870, 20888 },
@@ -44989,14 +47754,17 @@ return {
         },
         [8703] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 2,
             ["enders"] = { 15498 },
             ["givers"] = { 15498 },
             ["items"] = { 20860, 20864, 20872, 20884 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8704] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 4,
             ["enders"] = { 15498 },
             ["givers"] = { 15498 },
             ["items"] = { 20859, 20863, 20869, 20888 },
@@ -45005,6 +47773,7 @@ return {
         },
         [8705] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 16,
             ["enders"] = { 15499 },
             ["givers"] = { 15499 },
             ["items"] = { 20861, 20865, 20868, 20890 },
@@ -45013,14 +47782,17 @@ return {
         },
         [8706] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 64,
             ["enders"] = { 15499 },
             ["givers"] = { 15499 },
             ["items"] = { 20861, 20865, 20869, 20886 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8707] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 128,
             ["enders"] = { 15499 },
             ["givers"] = { 15499 },
             ["items"] = { 20860, 20864, 20871, 20890 },
@@ -45029,6 +47801,7 @@ return {
         },
         [8708] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 1024,
             ["enders"] = { 15499 },
             ["givers"] = { 15499 },
             ["items"] = { 20858, 20862, 20870, 20890 },
@@ -45037,6 +47810,7 @@ return {
         },
         [8709] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 8,
             ["enders"] = { 15499 },
             ["givers"] = { 15499 },
             ["items"] = { 20859, 20863, 20872, 20886 },
@@ -45050,9 +47824,11 @@ return {
             ["items"] = {},
             ["npcs"] = { 3265, 3267, 3268 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8710] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 256,
             ["enders"] = { 15499 },
             ["givers"] = { 15499 },
             ["items"] = { 20859, 20863, 20867, 20890 },
@@ -45061,14 +47837,17 @@ return {
         },
         [8711] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 2,
             ["enders"] = { 15499 },
             ["givers"] = { 15499 },
             ["items"] = { 20861, 20865, 20869, 20886 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8712] = {
             ["area"] = "temple-of-ahnqiraj",
+            ["classes"] = 4,
             ["enders"] = { 15499 },
             ["givers"] = { 15499 },
             ["items"] = { 20860, 20864, 20866, 20886 },
@@ -45083,6 +47862,7 @@ return {
             ["npcs"] = { 3266, 3269 },
             ["objects"] = {},
             ["prev"] = 871,
+            ["races"] = 8589934770,
         },
         [8728] = {
             ["area"] = "tanaris",
@@ -45101,6 +47881,7 @@ return {
             ["items"] = { 280087 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8729] = {
             ["area"] = "azshara",
@@ -45118,6 +47899,7 @@ return {
             ["items"] = { 280181 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [873] = {
             ["area"] = "the-barrens",
@@ -45127,6 +47909,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 874,
+            ["races"] = 8589934770,
         },
         [8730] = {
             ["area"] = "blackwing-lair",
@@ -45144,14 +47927,18 @@ return {
             ["items"] = { 20810 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [87318] = {
             ["area"] = "wetlands",
+            ["classes"] = 199,
             ["enders"] = { 271322 },
             ["givers"] = { 5683 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8732] = {
             ["area"] = "silithus",
@@ -45160,6 +47947,8 @@ return {
             ["items"] = { 23024 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [8733] = {
             ["area"] = "sunken-temple",
@@ -45215,6 +48004,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 15211 },
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8738] = {
             ["area"] = "silithus",
@@ -45223,6 +48013,7 @@ return {
             ["items"] = { 21160 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8739] = {
             ["area"] = "silithus",
@@ -45231,6 +48022,7 @@ return {
             ["items"] = { 21161 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [874] = {
             ["area"] = "the-barrens",
@@ -45241,6 +48033,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 913,
+            ["races"] = 8589934770,
         },
         [8740] = {
             ["area"] = "silithus",
@@ -45249,6 +48042,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 15541, 15542 },
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8741] = {
             ["area"] = "moonglade",
@@ -45292,10 +48086,12 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8747] = {
             ["area"] = "tanaris",
             ["enders"] = { 15192 },
+            ["exclusive"] = { 8752, 8757 },
             ["givers"] = { 15192 },
             ["items"] = {},
             ["npcs"] = {},
@@ -45304,6 +48100,7 @@ return {
         [8748] = {
             ["area"] = "tanaris",
             ["enders"] = { 15192 },
+            ["exclusive"] = { 8753, 8758 },
             ["givers"] = { 15192 },
             ["items"] = { 21196 },
             ["npcs"] = {},
@@ -45313,6 +48110,7 @@ return {
         [8749] = {
             ["area"] = "tanaris",
             ["enders"] = { 15192 },
+            ["exclusive"] = { 8754, 8759 },
             ["givers"] = { 15192 },
             ["items"] = { 21197 },
             ["npcs"] = {},
@@ -45326,6 +48124,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [87492] = {
             ["area"] = "ungoro-crater",
@@ -45352,10 +48151,12 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 867,
+            ["races"] = 8589934770,
         },
         [8750] = {
             ["area"] = "tanaris",
             ["enders"] = { 15192 },
+            ["exclusive"] = { 8755, 8760 },
             ["givers"] = { 15192 },
             ["items"] = { 21198 },
             ["npcs"] = {},
@@ -45365,6 +48166,7 @@ return {
         [8751] = {
             ["area"] = "tanaris",
             ["enders"] = { 15192 },
+            ["exclusive"] = { 8756, 8761 },
             ["givers"] = { 15192 },
             ["items"] = { 21199 },
             ["npcs"] = {},
@@ -45374,6 +48176,7 @@ return {
         [8752] = {
             ["area"] = "tanaris",
             ["enders"] = { 15192 },
+            ["exclusive"] = { 8747, 8757 },
             ["givers"] = { 15192 },
             ["items"] = {},
             ["npcs"] = {},
@@ -45382,6 +48185,7 @@ return {
         [8753] = {
             ["area"] = "tanaris",
             ["enders"] = { 15192 },
+            ["exclusive"] = { 8748, 8758 },
             ["givers"] = { 15192 },
             ["items"] = { 21201 },
             ["npcs"] = {},
@@ -45391,6 +48195,7 @@ return {
         [8754] = {
             ["area"] = "tanaris",
             ["enders"] = { 15192 },
+            ["exclusive"] = { 8749, 8759 },
             ["givers"] = { 15192 },
             ["items"] = { 21202 },
             ["npcs"] = {},
@@ -45400,6 +48205,7 @@ return {
         [8755] = {
             ["area"] = "tanaris",
             ["enders"] = { 15192 },
+            ["exclusive"] = { 8750, 8760 },
             ["givers"] = { 15192 },
             ["items"] = { 21203 },
             ["npcs"] = {},
@@ -45409,6 +48215,7 @@ return {
         [8756] = {
             ["area"] = "tanaris",
             ["enders"] = { 15192 },
+            ["exclusive"] = { 8751, 8761 },
             ["givers"] = { 15192 },
             ["items"] = { 21204 },
             ["npcs"] = {},
@@ -45418,6 +48225,7 @@ return {
         [8757] = {
             ["area"] = "tanaris",
             ["enders"] = { 15192 },
+            ["exclusive"] = { 8747, 8752 },
             ["givers"] = { 15192 },
             ["items"] = {},
             ["npcs"] = {},
@@ -45426,6 +48234,7 @@ return {
         [8758] = {
             ["area"] = "tanaris",
             ["enders"] = { 15192 },
+            ["exclusive"] = { 8748, 8753 },
             ["givers"] = { 15192 },
             ["items"] = { 21206 },
             ["npcs"] = {},
@@ -45435,6 +48244,7 @@ return {
         [8759] = {
             ["area"] = "tanaris",
             ["enders"] = { 15192 },
+            ["exclusive"] = { 8749, 8754 },
             ["givers"] = { 15192 },
             ["items"] = { 21207 },
             ["npcs"] = {},
@@ -45449,10 +48259,12 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 875,
+            ["races"] = 8589934770,
         },
         [8760] = {
             ["area"] = "tanaris",
             ["enders"] = { 15192 },
+            ["exclusive"] = { 8750, 8755 },
             ["givers"] = { 15192 },
             ["items"] = { 21208 },
             ["npcs"] = {},
@@ -45462,6 +48274,7 @@ return {
         [8761] = {
             ["area"] = "tanaris",
             ["enders"] = { 15192 },
+            ["exclusive"] = { 8751, 8756 },
             ["givers"] = { 15192 },
             ["items"] = { 21209 },
             ["npcs"] = {},
@@ -45475,6 +48288,7 @@ return {
             ["items"] = { 20858, 20859, 20860, 21200 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8765] = {
             ["area"] = "tanaris",
@@ -45483,6 +48297,7 @@ return {
             ["items"] = { 20861, 20862, 20863, 21210 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8766] = {
             ["area"] = "tanaris",
@@ -45491,6 +48306,7 @@ return {
             ["items"] = { 20858, 20864, 20865, 21205 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [877] = {
             ["area"] = "the-barrens",
@@ -45501,6 +48317,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 3737 },
             ["prev"] = 870,
+            ["races"] = 8589934770,
         },
         [8770] = {
             ["area"] = "silithus",
@@ -45509,6 +48326,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 11722 },
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8771] = {
             ["area"] = "silithus",
@@ -45517,6 +48335,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 11723 },
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8772] = {
             ["area"] = "silithus",
@@ -45525,6 +48344,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 11725 },
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8773] = {
             ["area"] = "silithus",
@@ -45533,6 +48353,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 11728 },
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8774] = {
             ["area"] = "silithus",
@@ -45541,6 +48362,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 11730 },
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8775] = {
             ["area"] = "silithus",
@@ -45549,6 +48371,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 11732 },
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8776] = {
             ["area"] = "silithus",
@@ -45557,6 +48380,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 11733 },
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [87760] = {
             ["area"] = "darkshore",
@@ -45565,6 +48389,7 @@ return {
             ["items"] = { 280686 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8777] = {
             ["area"] = "silithus",
@@ -45573,6 +48398,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 11731 },
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8778] = {
             ["area"] = "silithus",
@@ -45581,6 +48407,8 @@ return {
             ["items"] = { 8956, 9061, 15992 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [8779] = {
             ["area"] = "silithus",
@@ -45589,6 +48417,8 @@ return {
             ["items"] = { 11178, 12364, 14344 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [878] = {
             ["area"] = "the-barrens",
@@ -45597,6 +48427,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 3260, 3261, 3263 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8780] = {
             ["area"] = "silithus",
@@ -45605,6 +48436,8 @@ return {
             ["items"] = { 4265, 15564 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [8781] = {
             ["area"] = "silithus",
@@ -45613,6 +48446,8 @@ return {
             ["items"] = { 3853 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [8782] = {
             ["area"] = "silithus",
@@ -45621,6 +48456,8 @@ return {
             ["items"] = { 14048, 14227, 14342 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [8783] = {
             ["area"] = "silithus",
@@ -45629,6 +48466,8 @@ return {
             ["items"] = { 12655, 12810 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [8784] = {
             ["area"] = "temple-of-ahnqiraj",
@@ -45637,6 +48476,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8785] = {
             ["area"] = "silithus",
@@ -45645,6 +48485,8 @@ return {
             ["items"] = { 8152, 8956, 12804 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [8786] = {
             ["area"] = "silithus",
@@ -45653,6 +48495,8 @@ return {
             ["items"] = { 3855 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [8787] = {
             ["area"] = "silithus",
@@ -45661,6 +48505,8 @@ return {
             ["items"] = { 4265, 15564 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [8789] = {
             ["area"] = "temple-of-ahnqiraj",
@@ -45669,6 +48515,7 @@ return {
             ["items"] = { 18562, 21232 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [879] = {
             ["area"] = "the-barrens",
@@ -45679,6 +48526,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5052,
+            ["races"] = 8589934770,
         },
         [8790] = {
             ["area"] = "temple-of-ahnqiraj",
@@ -45687,6 +48535,7 @@ return {
             ["items"] = { 18562, 21237 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [8791] = {
             ["area"] = "ruins-of-ahnqiraj",
@@ -45704,6 +48553,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5163,
+            ["skill"] = true,
         },
         [88] = {
             ["area"] = "elwynn-forest",
@@ -45712,6 +48562,7 @@ return {
             ["items"] = { 1006 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [880] = {
             ["area"] = "the-barrens",
@@ -45721,6 +48572,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 877,
+            ["races"] = 8589934770,
         },
         [8800] = {
             ["area"] = "silithus",
@@ -45755,6 +48607,7 @@ return {
             ["items"] = { 7079, 19440, 20452 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8805] = {
             ["area"] = "silithus",
@@ -45763,6 +48616,7 @@ return {
             ["items"] = { 7936 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8806] = {
             ["area"] = "silithus",
@@ -45771,6 +48625,7 @@ return {
             ["items"] = { 3486, 7966, 12644 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8807] = {
             ["area"] = "silithus",
@@ -45779,6 +48634,7 @@ return {
             ["items"] = { 11178, 12364, 14344 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8808] = {
             ["area"] = "silithus",
@@ -45787,6 +48643,8 @@ return {
             ["items"] = { 14048, 14227, 14342 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [8809] = {
             ["area"] = "silithus",
@@ -45795,6 +48653,8 @@ return {
             ["items"] = { 12655, 12810 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [881] = {
             ["area"] = "the-barrens",
@@ -45805,6 +48665,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 903,
+            ["races"] = 8589934770,
         },
         [8810] = {
             ["area"] = "silithus",
@@ -45813,6 +48674,8 @@ return {
             ["items"] = { 6451, 8545, 14530 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [882] = {
             ["area"] = "the-barrens",
@@ -45823,6 +48686,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3261,
+            ["races"] = 8589934770,
         },
         [8829] = {
             ["area"] = "silithus",
@@ -45839,6 +48703,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [884] = {
             ["area"] = "the-barrens",
@@ -45847,6 +48712,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [885] = {
             ["area"] = "the-barrens",
@@ -45855,6 +48721,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8856] = {
             ["area"] = "silithus",
@@ -45896,6 +48763,7 @@ return {
             ["next"] = 870,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [887] = {
             ["area"] = "the-barrens",
@@ -45913,24 +48781,29 @@ return {
             ["items"] = { 280806 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [88757] = {
             ["area"] = "wetlands",
+            ["classes"] = 6,
             ["enders"] = { 271322 },
             ["givers"] = { 271322 },
             ["items"] = { 284146, 284150, 284705 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 87318,
+            ["races"] = 4294967373,
         },
         [88758] = {
             ["area"] = "wetlands",
+            ["classes"] = 6,
             ["enders"] = { 5683 },
             ["givers"] = { 271322 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 88757,
+            ["races"] = 4294967373,
         },
         [888] = {
             ["area"] = "the-barrens",
@@ -45948,6 +48821,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 6190, 6193 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [88809] = {
             ["area"] = "azshara",
@@ -45957,6 +48831,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 88807,
+            ["races"] = 4294967373,
         },
         [88812] = {
             ["area"] = "azshara",
@@ -45966,6 +48841,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 88807,
+            ["races"] = 4294967373,
         },
         [88813] = {
             ["area"] = "azshara",
@@ -45974,6 +48850,7 @@ return {
             ["items"] = { 238057 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [88821] = {
             ["area"] = "azshara",
@@ -45984,6 +48861,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 88807,
+            ["races"] = 4294967373,
         },
         [88857] = {
             ["area"] = "azshara",
@@ -45992,6 +48870,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [88884] = {
             ["area"] = "azshara",
@@ -46002,6 +48881,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 88917,
+            ["races"] = 4294967373,
         },
         [889] = {
             ["area"] = "the-barrens",
@@ -46011,6 +48891,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5052,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [88917] = {
             ["area"] = "azshara",
@@ -46021,6 +48903,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 88821,
+            ["races"] = 4294967373,
         },
         [8893] = {
             ["area"] = "tanaris",
@@ -46030,6 +48913,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 2741,
+            ["repeatable"] = true,
         },
         [89] = {
             ["area"] = "redridge-mountains",
@@ -46039,6 +48923,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 125,
+            ["races"] = 4294967373,
         },
         [890] = {
             ["area"] = "the-barrens",
@@ -46053,28 +48938,34 @@ return {
         [89001] = {
             ["area"] = "azshara",
             ["enders"] = { 240482 },
+            ["exclusive"] = { 91488 },
             ["givers"] = { 240482 },
             ["items"] = { 238463 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [89013] = {
             ["area"] = "azshara",
             ["enders"] = { 240482 },
+            ["exclusive"] = { 91608 },
             ["givers"] = { 240482 },
             ["items"] = { 238503 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 89001,
+            ["races"] = 4294967373,
         },
         [89015] = {
             ["area"] = "azshara",
             ["enders"] = { 240482 },
+            ["exclusive"] = { 91611 },
             ["givers"] = { 240482 },
             ["items"] = { 238507 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 89228,
+            ["races"] = 4294967373,
         },
         [89037] = {
             ["area"] = "azshara",
@@ -46085,6 +48976,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 88884,
+            ["races"] = 4294967373,
         },
         [89038] = {
             ["area"] = "azshara",
@@ -46095,14 +48987,17 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 89037,
+            ["races"] = 4294967373,
         },
         [8905] = {
             ["area"] = "ironforge",
+            ["classes"] = 1024,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16714, 21928 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [89053] = {
             ["area"] = "azshara",
@@ -46113,38 +49008,47 @@ return {
             ["npcs"] = { 239831 },
             ["objects"] = {},
             ["prev"] = 89038,
+            ["races"] = 4294967373,
         },
         [8906] = {
             ["area"] = "ironforge",
+            ["classes"] = 4,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16681, 21928 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8907] = {
             ["area"] = "ironforge",
+            ["classes"] = 128,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16683, 21928 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8908] = {
             ["area"] = "ironforge",
+            ["classes"] = 2,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16722, 21928 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8909] = {
             ["area"] = "ironforge",
+            ["classes"] = 16,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16697, 21928 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [891] = {
             ["area"] = "the-barrens",
@@ -46153,86 +49057,107 @@ return {
             ["items"] = { 5078 },
             ["npcs"] = { 3393, 3454, 3455 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8910] = {
             ["area"] = "ironforge",
+            ["classes"] = 8,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16710, 21928 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8911] = {
             ["area"] = "ironforge",
+            ["classes"] = 256,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16703, 21928 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8912] = {
             ["area"] = "ironforge",
+            ["classes"] = 1,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16735, 21928 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [8913] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 1024,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16714, 22381 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8914] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 4,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16681, 22381 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8915] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 128,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16683, 22381 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8916] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 16,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16697, 22381 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8917] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 8,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16710, 22381 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8918] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 64,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16671, 22381 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8919] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 256,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16703, 22381 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [892] = {
             ["area"] = "the-barrens",
@@ -46246,11 +49171,13 @@ return {
         },
         [8920] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 1,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16735, 22381 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8921] = {
             ["area"] = "tanaris",
@@ -46271,16 +49198,19 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8905,
+            ["races"] = 4294967373,
         },
         [89228] = {
             ["area"] = "azshara",
             ["enders"] = { 240482 },
+            ["exclusive"] = { 91610 },
             ["givers"] = { 240482 },
             ["items"] = { 13755 },
             ["next"] = 89015,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 89001,
+            ["races"] = 4294967373,
         },
         [8923] = {
             ["area"] = "tanaris",
@@ -46291,6 +49221,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8913,
+            ["races"] = 8589934770,
         },
         [8924] = {
             ["area"] = "tanaris",
@@ -46314,6 +49245,7 @@ return {
         },
         [8926] = {
             ["area"] = "ironforge",
+            ["classes"] = 1024,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16716, 16717 },
@@ -46321,9 +49253,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8977,
+            ["races"] = 4294967373,
         },
         [8927] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 1024,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16716, 16717 },
@@ -46331,6 +49265,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8978,
+            ["races"] = 8589934770,
         },
         [8928] = {
             ["area"] = "tanaris",
@@ -46350,6 +49285,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8926,
+            ["races"] = 4294967373,
         },
         [893] = {
             ["area"] = "the-barrens",
@@ -46358,6 +49294,7 @@ return {
             ["items"] = { 5092, 5093, 5094 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8930] = {
             ["area"] = "eastern-plaguelands",
@@ -46368,9 +49305,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8927,
+            ["races"] = 8589934770,
         },
         [8931] = {
             ["area"] = "ironforge",
+            ["classes"] = 4,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16676, 16680 },
@@ -46378,9 +49317,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8977,
+            ["races"] = 4294967373,
         },
         [8932] = {
             ["area"] = "ironforge",
+            ["classes"] = 128,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16684, 16685 },
@@ -46388,9 +49329,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8977,
+            ["races"] = 4294967373,
         },
         [8933] = {
             ["area"] = "ironforge",
+            ["classes"] = 2,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16723, 16724 },
@@ -46398,9 +49341,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8977,
+            ["races"] = 4294967373,
         },
         [8934] = {
             ["area"] = "ironforge",
+            ["classes"] = 16,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16692, 16696 },
@@ -46408,9 +49353,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8977,
+            ["races"] = 4294967373,
         },
         [8935] = {
             ["area"] = "ironforge",
+            ["classes"] = 8,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16712, 16713 },
@@ -46418,9 +49365,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8977,
+            ["races"] = 4294967373,
         },
         [8936] = {
             ["area"] = "ironforge",
+            ["classes"] = 256,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16702, 16705 },
@@ -46428,9 +49377,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8977,
+            ["races"] = 4294967373,
         },
         [8937] = {
             ["area"] = "ironforge",
+            ["classes"] = 1,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16736, 16737 },
@@ -46438,9 +49389,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8977,
+            ["races"] = 4294967373,
         },
         [8938] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 4,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16676, 16680 },
@@ -46448,9 +49401,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8978,
+            ["races"] = 8589934770,
         },
         [8939] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 128,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16684, 16685 },
@@ -46458,6 +49413,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8978,
+            ["races"] = 8589934770,
         },
         [894] = {
             ["area"] = "the-barrens",
@@ -46470,6 +49426,7 @@ return {
         },
         [8940] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 16,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16692, 16696 },
@@ -46477,9 +49434,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8978,
+            ["races"] = 8589934770,
         },
         [8941] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 8,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16712, 16713 },
@@ -46487,9 +49446,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8978,
+            ["races"] = 8589934770,
         },
         [8942] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 64,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16672, 16673 },
@@ -46497,9 +49458,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8978,
+            ["races"] = 8589934770,
         },
         [8943] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 256,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16702, 16705 },
@@ -46507,9 +49470,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8978,
+            ["races"] = 8589934770,
         },
         [8944] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 1,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16736, 16737 },
@@ -46517,6 +49482,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8978,
+            ["races"] = 8589934770,
         },
         [8945] = {
             ["area"] = "stratholme",
@@ -46556,6 +49522,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 89053,
+            ["races"] = 4294967373,
         },
         [8948] = {
             ["area"] = "dire-maul",
@@ -46596,6 +49563,7 @@ return {
         },
         [8951] = {
             ["area"] = "ironforge",
+            ["classes"] = 1024,
             ["enders"] = { 16013 },
             ["givers"] = { 16016 },
             ["items"] = { 16715, 16718, 16719 },
@@ -46603,9 +49571,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 4294967373,
         },
         [8952] = {
             ["area"] = "ironforge",
+            ["classes"] = 4,
             ["enders"] = { 16013 },
             ["givers"] = { 16016 },
             ["items"] = { 16675, 16678, 16679 },
@@ -46613,9 +49583,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 4294967373,
         },
         [8953] = {
             ["area"] = "ironforge",
+            ["classes"] = 128,
             ["enders"] = { 16013 },
             ["givers"] = { 16016 },
             ["items"] = { 16682, 16687, 16689 },
@@ -46623,9 +49595,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 4294967373,
         },
         [8954] = {
             ["area"] = "ironforge",
+            ["classes"] = 2,
             ["enders"] = { 16013 },
             ["givers"] = { 16016 },
             ["items"] = { 16725, 16728, 16729 },
@@ -46633,9 +49607,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 4294967373,
         },
         [8955] = {
             ["area"] = "ironforge",
+            ["classes"] = 16,
             ["enders"] = { 16013 },
             ["givers"] = { 16016 },
             ["items"] = { 16691, 16694, 16695 },
@@ -46643,9 +49619,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 4294967373,
         },
         [8956] = {
             ["area"] = "ironforge",
+            ["classes"] = 8,
             ["enders"] = { 16013 },
             ["givers"] = { 16016 },
             ["items"] = { 16708, 16709, 16711 },
@@ -46653,9 +49631,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 4294967373,
         },
         [8957] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 64,
             ["enders"] = { 16012 },
             ["givers"] = { 16016 },
             ["items"] = { 16668, 16669, 16670 },
@@ -46663,9 +49643,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 8589934770,
         },
         [8958] = {
             ["area"] = "ironforge",
+            ["classes"] = 256,
             ["enders"] = { 16013 },
             ["givers"] = { 16016 },
             ["items"] = { 16699, 16701, 16704 },
@@ -46673,9 +49655,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 4294967373,
         },
         [8959] = {
             ["area"] = "ironforge",
+            ["classes"] = 1,
             ["enders"] = { 16013 },
             ["givers"] = { 16016 },
             ["items"] = { 16732, 16733, 16734 },
@@ -46683,6 +49667,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 4294967373,
         },
         [896] = {
             ["area"] = "the-barrens",
@@ -46701,6 +49686,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8951,
+            ["races"] = 4294967373,
         },
         [8961] = {
             ["area"] = "blackrock-mountain",
@@ -46714,6 +49700,7 @@ return {
         [8962] = {
             ["area"] = "blackrock-mountain",
             ["enders"] = { 16033 },
+            ["exclusive"] = { 8963, 8964, 8965 },
             ["givers"] = { 16033 },
             ["items"] = { 22226 },
             ["next"] = 8966,
@@ -46724,6 +49711,7 @@ return {
         [8963] = {
             ["area"] = "blackrock-mountain",
             ["enders"] = { 16033 },
+            ["exclusive"] = { 8962, 8964, 8965 },
             ["givers"] = { 16033 },
             ["items"] = { 22227 },
             ["next"] = 8967,
@@ -46734,6 +49722,7 @@ return {
         [8964] = {
             ["area"] = "blackrock-mountain",
             ["enders"] = { 16033 },
+            ["exclusive"] = { 8962, 8963, 8965 },
             ["givers"] = { 16033 },
             ["items"] = { 22228 },
             ["next"] = 8968,
@@ -46744,6 +49733,7 @@ return {
         [8965] = {
             ["area"] = "blackrock-mountain",
             ["enders"] = { 16033 },
+            ["exclusive"] = { 8962, 8963, 8964 },
             ["givers"] = { 16033 },
             ["items"] = { 22229 },
             ["next"] = 8969,
@@ -46798,6 +49788,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8977] = {
             ["area"] = "ironforge",
@@ -46807,6 +49798,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8928,
+            ["races"] = 4294967373,
         },
         [8978] = {
             ["area"] = "orgrimmar",
@@ -46816,6 +49808,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8928,
+            ["races"] = 8589934770,
         },
         [898] = {
             ["area"] = "the-barrens",
@@ -46824,6 +49817,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8985] = {
             ["area"] = "blackrock-mountain",
@@ -46882,6 +49876,7 @@ return {
             ["items"] = { 5085 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [8990] = {
             ["area"] = "dire-maul",
@@ -46950,6 +49945,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8996,
+            ["races"] = 4294967373,
         },
         [8998] = {
             ["area"] = "orgrimmar",
@@ -46959,15 +49955,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8996,
+            ["races"] = 8589934770,
         },
         [8999] = {
             ["area"] = "ironforge",
+            ["classes"] = 1024,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16706, 16720 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8997,
+            ["races"] = 4294967373,
         },
         [9] = {
             ["area"] = "westfall",
@@ -46976,6 +49975,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 114 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [90] = {
             ["area"] = "duskwood",
@@ -46984,6 +49984,7 @@ return {
             ["items"] = { 1015, 2665 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [900] = {
             ["area"] = "the-barrens",
@@ -46997,93 +49998,113 @@ return {
         },
         [9000] = {
             ["area"] = "ironforge",
+            ["classes"] = 4,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16674, 16677 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8997,
+            ["races"] = 4294967373,
         },
         [9001] = {
             ["area"] = "ironforge",
+            ["classes"] = 128,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16686, 16688 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8997,
+            ["races"] = 4294967373,
         },
         [9002] = {
             ["area"] = "ironforge",
+            ["classes"] = 2,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16726, 16727 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8997,
+            ["races"] = 4294967373,
         },
         [9003] = {
             ["area"] = "ironforge",
+            ["classes"] = 16,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16690, 16693 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8997,
+            ["races"] = 4294967373,
         },
         [9004] = {
             ["area"] = "ironforge",
+            ["classes"] = 8,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16707, 16721 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8997,
+            ["races"] = 4294967373,
         },
         [9005] = {
             ["area"] = "ironforge",
+            ["classes"] = 256,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16698, 16700 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8997,
+            ["races"] = 4294967373,
         },
         [9006] = {
             ["area"] = "ironforge",
+            ["classes"] = 1,
             ["enders"] = { 16013 },
             ["givers"] = { 16013 },
             ["items"] = { 16730, 16731 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8997,
+            ["races"] = 4294967373,
         },
         [9007] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 1024,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16706, 16720 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8998,
+            ["races"] = 8589934770,
         },
         [9008] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 4,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16674, 16677 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8998,
+            ["races"] = 8589934770,
         },
         [9009] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 16,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16690, 16693 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8998,
+            ["races"] = 8589934770,
         },
         [901] = {
             ["area"] = "the-barrens",
@@ -47097,48 +50118,58 @@ return {
         },
         [9010] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 8,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16707, 16721 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8998,
+            ["races"] = 8589934770,
         },
         [9011] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 64,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16666, 16667 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8998,
+            ["races"] = 8589934770,
         },
         [9012] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 256,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16698, 16700 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8998,
+            ["races"] = 8589934770,
         },
         [9013] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 1,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16730, 16731 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8998,
+            ["races"] = 8589934770,
         },
         [9014] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 128,
             ["enders"] = { 16012 },
             ["givers"] = { 16012 },
             ["items"] = { 16686, 16688 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8998,
+            ["races"] = 8589934770,
         },
         [9015] = {
             ["area"] = "blackrock-depths",
@@ -47151,6 +50182,7 @@ return {
         },
         [9016] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 1024,
             ["enders"] = { 16012 },
             ["givers"] = { 16016 },
             ["items"] = { 16715, 16718, 16719 },
@@ -47158,9 +50190,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 8589934770,
         },
         [9017] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 4,
             ["enders"] = { 16012 },
             ["givers"] = { 16016 },
             ["items"] = { 16675, 16678, 16679 },
@@ -47168,9 +50202,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 8589934770,
         },
         [9018] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 128,
             ["enders"] = { 16012 },
             ["givers"] = { 16016 },
             ["items"] = { 16682, 16687, 16689 },
@@ -47178,9 +50214,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 8589934770,
         },
         [9019] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 16,
             ["enders"] = { 16012 },
             ["givers"] = { 16016 },
             ["items"] = { 16691, 16694, 16695 },
@@ -47188,6 +50226,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 8589934770,
         },
         [902] = {
             ["area"] = "the-barrens",
@@ -47200,6 +50239,7 @@ return {
         },
         [9020] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 8,
             ["enders"] = { 16012 },
             ["givers"] = { 16016 },
             ["items"] = { 16708, 16709, 16711 },
@@ -47207,9 +50247,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 8589934770,
         },
         [9021] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 256,
             ["enders"] = { 16012 },
             ["givers"] = { 16016 },
             ["items"] = { 16699, 16701, 16704 },
@@ -47217,9 +50259,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 8589934770,
         },
         [9022] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 1,
             ["enders"] = { 16012 },
             ["givers"] = { 16016 },
             ["items"] = { 16732, 16733, 16734 },
@@ -47227,6 +50271,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 8589934770,
         },
         [9023] = {
             ["area"] = "silithus",
@@ -47245,6 +50290,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 845,
+            ["races"] = 8589934770,
         },
         [9032] = {
             ["area"] = "blackrock-mountain",
@@ -47255,6 +50301,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8957,
+            ["races"] = 8589934770,
         },
         [90487] = {
             ["area"] = "mount-hyjal",
@@ -47263,6 +50310,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 77,
         },
         [905] = {
             ["area"] = "the-barrens",
@@ -47273,6 +50321,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 6906, 6907, 6908 },
             ["prev"] = 881,
+            ["races"] = 8589934770,
         },
         [906] = {
             ["area"] = "the-barrens",
@@ -47282,6 +50331,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 879,
+            ["races"] = 8589934770,
         },
         [90647] = {
             ["area"] = "mount-hyjal",
@@ -47291,6 +50341,7 @@ return {
             ["next"] = 92169,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 77,
         },
         [907] = {
             ["area"] = "the-barrens",
@@ -47301,6 +50352,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 882,
+            ["races"] = 8589934770,
         },
         [90702] = {
             ["area"] = "mount-hyjal",
@@ -47309,6 +50361,7 @@ return {
             ["items"] = { 273642 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [90750] = {
             ["area"] = "mount-hyjal",
@@ -47319,9 +50372,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92449,
+            ["races"] = 4294967373,
         },
         [90789] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 8379 },
             ["givers"] = { 8379 },
             ["items"] = { 23250 },
@@ -47331,10 +50386,12 @@ return {
         [90813] = {
             ["area"] = "azshara",
             ["enders"] = { 240482 },
+            ["exclusive"] = { 91607 },
             ["givers"] = {},
             ["items"] = { 243203 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [90854] = {
             ["area"] = "mount-hyjal",
@@ -47344,6 +50401,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92449,
+            ["races"] = 8589934770,
+            ["skill"] = true,
         },
         [90865] = {
             ["area"] = "mount-hyjal",
@@ -47360,10 +50419,12 @@ return {
             ["items"] = { 1075 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [9121] = {
             ["area"] = "eastern-plaguelands",
             ["enders"] = { 16116 },
+            ["exclusive"] = { 9122, 9123 },
             ["givers"] = { 16116 },
             ["items"] = { 12363, 12811, 20725 },
             ["npcs"] = {},
@@ -47372,6 +50433,7 @@ return {
         [9122] = {
             ["area"] = "eastern-plaguelands",
             ["enders"] = { 16116 },
+            ["exclusive"] = { 9121, 9123 },
             ["givers"] = { 16116 },
             ["items"] = { 12363, 20725 },
             ["npcs"] = {},
@@ -47380,6 +50442,7 @@ return {
         [9123] = {
             ["area"] = "eastern-plaguelands",
             ["enders"] = { 16116 },
+            ["exclusive"] = { 9121, 9122 },
             ["givers"] = { 16116 },
             ["items"] = {},
             ["npcs"] = {},
@@ -47401,6 +50464,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9124,
+            ["repeatable"] = true,
         },
         [9126] = {
             ["area"] = "eastern-plaguelands",
@@ -47418,6 +50482,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9126,
+            ["repeatable"] = true,
         },
         [9128] = {
             ["area"] = "eastern-plaguelands",
@@ -47435,6 +50500,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9128,
+            ["repeatable"] = true,
         },
         [913] = {
             ["area"] = "the-barrens",
@@ -47445,6 +50511,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 907,
+            ["races"] = 8589934770,
         },
         [9131] = {
             ["area"] = "eastern-plaguelands",
@@ -47462,6 +50529,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9131,
+            ["repeatable"] = true,
         },
         [9136] = {
             ["area"] = "eastern-plaguelands",
@@ -47479,6 +50547,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9136,
+            ["repeatable"] = true,
         },
         [914] = {
             ["area"] = "wailing-caverns",
@@ -47488,6 +50557,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1490,
+            ["races"] = 8589934770,
         },
         [9141] = {
             ["area"] = "eastern-plaguelands",
@@ -47505,14 +50575,17 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9141,
+            ["repeatable"] = true,
         },
         [91488] = {
             ["area"] = "azshara",
             ["enders"] = { 3621 },
+            ["exclusive"] = { 89001 },
             ["givers"] = { 3621 },
             ["items"] = { 238463 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [91497] = {
             ["area"] = "azshara",
@@ -47523,6 +50596,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 3505,
+            ["races"] = 8589934770,
         },
         [91500] = {
             ["area"] = "azshara",
@@ -47533,6 +50607,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 91497,
+            ["races"] = 8589934770,
         },
         [91531] = {
             ["area"] = "orgrimmar",
@@ -47542,6 +50617,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 91500,
+            ["races"] = 8589934770,
         },
         [91538] = {
             ["area"] = "azshara",
@@ -47552,6 +50628,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 91497,
+            ["races"] = 8589934770,
         },
         [91547] = {
             ["area"] = "azshara",
@@ -47562,6 +50639,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 91538,
+            ["races"] = 8589934770,
         },
         [91548] = {
             ["area"] = "blasted-lands",
@@ -47571,6 +50649,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 91547,
+            ["races"] = 8589934770,
         },
         [91564] = {
             ["area"] = "mount-hyjal",
@@ -47579,6 +50658,7 @@ return {
             ["items"] = { 10561, 11590 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [91568] = {
             ["area"] = "azshara",
@@ -47587,6 +50667,7 @@ return {
             ["items"] = { 246684 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [91569] = {
             ["area"] = "azshara",
@@ -47596,6 +50677,7 @@ return {
             ["next"] = 91685,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [916] = {
             ["area"] = "shadowglen",
@@ -47605,41 +50687,50 @@ return {
             ["next"] = 917,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [91607] = {
             ["area"] = "azshara",
             ["enders"] = { 247473 },
+            ["exclusive"] = { 90813 },
             ["givers"] = {},
             ["items"] = { 246888 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [91608] = {
             ["area"] = "azshara",
             ["enders"] = { 3621 },
+            ["exclusive"] = { 89013 },
             ["givers"] = { 3621 },
             ["items"] = { 238503 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 89001,
+            ["races"] = 8589934770,
         },
         [91610] = {
             ["area"] = "azshara",
             ["enders"] = { 3621 },
+            ["exclusive"] = { 89228 },
             ["givers"] = { 3621 },
             ["items"] = { 13755 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 89001,
+            ["races"] = 8589934770,
         },
         [91611] = {
             ["area"] = "azshara",
             ["enders"] = { 3621 },
+            ["exclusive"] = { 89015 },
             ["givers"] = { 3621 },
             ["items"] = { 238507 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 91610,
+            ["races"] = 8589934770,
         },
         [9165] = {
             ["area"] = "eastern-plaguelands",
@@ -47657,14 +50748,17 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 91569,
+            ["races"] = 8589934770,
         },
         [91688] = {
             ["area"] = "mount-hyjal",
             ["enders"] = { 254915 },
+            ["exclusive"] = { 95248 },
             ["givers"] = { 244517 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [91696] = {
             ["area"] = "mount-hyjal",
@@ -47701,6 +50795,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 916,
+            ["races"] = 4294967373,
         },
         [91723] = {
             ["area"] = "elwynn-forest",
@@ -47710,6 +50805,7 @@ return {
             ["next"] = 91724,
             ["npcs"] = { 476 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [91724] = {
             ["area"] = "elwynn-forest",
@@ -47719,6 +50815,7 @@ return {
             ["npcs"] = { 474 },
             ["objects"] = {},
             ["prev"] = 91723,
+            ["races"] = 4294967373,
         },
         [91725] = {
             ["area"] = "elwynn-forest",
@@ -47727,6 +50824,7 @@ return {
             ["items"] = { 247805 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [91732] = {
             ["area"] = "elwynn-forest",
@@ -47735,6 +50833,7 @@ return {
             ["items"] = { 247816 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [91733] = {
             ["area"] = "elwynn-forest",
@@ -47743,22 +50842,27 @@ return {
             ["items"] = { 247813, 247817, 247818 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [91734] = {
             ["area"] = "azshara",
             ["enders"] = { 8587 },
+            ["exclusive"] = { 91735, 91737 },
             ["givers"] = { 6522 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [91735] = {
             ["area"] = "azshara",
             ["enders"] = { 8587 },
+            ["exclusive"] = { 91734, 91737 },
             ["givers"] = { 8659 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [91736] = {
             ["area"] = "elwynn-forest",
@@ -47767,14 +50871,17 @@ return {
             ["items"] = { 4536 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [91737] = {
             ["area"] = "azshara",
             ["enders"] = { 8587 },
+            ["exclusive"] = { 91734, 91735 },
             ["givers"] = { 4046 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [91738] = {
             ["area"] = "elwynn-forest",
@@ -47783,6 +50890,7 @@ return {
             ["items"] = { 247824 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [91740] = {
             ["area"] = "elwynn-forest",
@@ -47791,6 +50899,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [91741] = {
             ["area"] = "elwynn-forest",
@@ -47800,6 +50909,7 @@ return {
             ["next"] = 92124,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [91743] = {
             ["area"] = "elwynn-forest",
@@ -47810,6 +50920,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92124,
+            ["races"] = 4294967373,
         },
         [91745] = {
             ["area"] = "elwynn-forest",
@@ -47820,6 +50931,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 91743,
+            ["races"] = 4294967373,
         },
         [91746] = {
             ["area"] = "elwynn-forest",
@@ -47828,6 +50940,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [91751] = {
             ["area"] = "elwynn-forest",
@@ -47836,6 +50949,8 @@ return {
             ["items"] = { 247877 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["skill"] = true,
         },
         [91752] = {
             ["area"] = "elwynn-forest",
@@ -47846,6 +50961,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 91745,
+            ["races"] = 4294967373,
         },
         [91753] = {
             ["area"] = "elwynn-forest",
@@ -47854,6 +50970,8 @@ return {
             ["items"] = { 247884 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["skill"] = true,
         },
         [91754] = {
             ["area"] = "mount-hyjal",
@@ -47880,6 +50998,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 91752,
+            ["races"] = 4294967373,
         },
         [91770] = {
             ["area"] = "mount-hyjal",
@@ -47898,6 +51017,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 563442 },
             ["prev"] = 91758,
+            ["races"] = 4294967373,
         },
         [91775] = {
             ["area"] = "elwynn-forest",
@@ -47908,6 +51028,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 91772,
+            ["races"] = 4294967373,
         },
         [91777] = {
             ["area"] = "elwynn-forest",
@@ -47917,6 +51038,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 91775,
+            ["races"] = 4294967373,
         },
         [9178] = {
             ["area"] = "eastern-plaguelands",
@@ -47925,6 +51047,7 @@ return {
             ["items"] = { 12643 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9179] = {
             ["area"] = "eastern-plaguelands",
@@ -47933,6 +51056,7 @@ return {
             ["items"] = { 12422 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [91794] = {
             ["area"] = "mount-hyjal",
@@ -47941,6 +51065,7 @@ return {
             ["items"] = { 253249, 274949 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [918] = {
             ["area"] = "teldrassil",
@@ -47951,6 +51076,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 997,
+            ["races"] = 4294967373,
         },
         [9181] = {
             ["area"] = "eastern-plaguelands",
@@ -47959,6 +51085,7 @@ return {
             ["items"] = { 12792 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9182] = {
             ["area"] = "eastern-plaguelands",
@@ -47967,6 +51094,7 @@ return {
             ["items"] = { 12775 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9183] = {
             ["area"] = "eastern-plaguelands",
@@ -47975,6 +51103,7 @@ return {
             ["items"] = { 12417 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9184] = {
             ["area"] = "eastern-plaguelands",
@@ -47983,6 +51112,7 @@ return {
             ["items"] = { 15086 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9185] = {
             ["area"] = "eastern-plaguelands",
@@ -47991,6 +51121,7 @@ return {
             ["items"] = { 15564 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9186] = {
             ["area"] = "eastern-plaguelands",
@@ -47999,6 +51130,7 @@ return {
             ["items"] = { 15088 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9187] = {
             ["area"] = "eastern-plaguelands",
@@ -48007,6 +51139,7 @@ return {
             ["items"] = { 15095 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [91877] = {
             ["area"] = "azshara",
@@ -48023,15 +51156,18 @@ return {
             ["items"] = { 14104 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [91881] = {
             ["area"] = "mount-hyjal",
             ["enders"] = { 244517 },
+            ["exclusive"] = { 94782 },
             ["givers"] = { 257753 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95316,
+            ["races"] = 4294967373,
         },
         [91882] = {
             ["area"] = "blasted-lands",
@@ -48040,6 +51176,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [91883] = {
             ["area"] = "mount-hyjal",
@@ -48056,6 +51193,8 @@ return {
             ["items"] = { 248765 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
+            ["repeatable"] = true,
         },
         [919] = {
             ["area"] = "teldrassil",
@@ -48064,6 +51203,7 @@ return {
             ["items"] = { 5169 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [9190] = {
             ["area"] = "eastern-plaguelands",
@@ -48072,6 +51212,7 @@ return {
             ["items"] = { 13864 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [91900] = {
             ["area"] = "the-barrens",
@@ -48080,6 +51221,8 @@ return {
             ["items"] = { 248766 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
+            ["repeatable"] = true,
         },
         [91901] = {
             ["area"] = "the-barrens",
@@ -48088,6 +51231,8 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
+            ["repeatable"] = true,
         },
         [91902] = {
             ["area"] = "the-barrens",
@@ -48096,6 +51241,8 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
+            ["repeatable"] = true,
         },
         [91903] = {
             ["area"] = "the-barrens",
@@ -48104,6 +51251,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [91904] = {
             ["area"] = "the-barrens",
@@ -48112,6 +51260,8 @@ return {
             ["items"] = { 248770 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
+            ["repeatable"] = true,
         },
         [91905] = {
             ["area"] = "the-barrens",
@@ -48120,6 +51270,8 @@ return {
             ["items"] = { 248771 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
+            ["repeatable"] = true,
         },
         [91906] = {
             ["area"] = "the-barrens",
@@ -48128,6 +51280,8 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
+            ["repeatable"] = true,
         },
         [91907] = {
             ["area"] = "the-barrens",
@@ -48136,6 +51290,8 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
+            ["repeatable"] = true,
         },
         [9191] = {
             ["area"] = "eastern-plaguelands",
@@ -48144,6 +51300,7 @@ return {
             ["items"] = { 14046 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [91920] = {
             ["area"] = "silverpine-forest",
@@ -48154,6 +51311,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 430,
+            ["races"] = 8589934770,
         },
         [91921] = {
             ["area"] = "silverpine-forest",
@@ -48164,6 +51322,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 91920,
+            ["races"] = 8589934770,
         },
         [91923] = {
             ["area"] = "mount-hyjal",
@@ -48180,6 +51339,7 @@ return {
             ["items"] = { 13858 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9195] = {
             ["area"] = "eastern-plaguelands",
@@ -48188,6 +51348,7 @@ return {
             ["items"] = { 10646 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [91952] = {
             ["area"] = "felwood",
@@ -48204,6 +51365,7 @@ return {
             ["items"] = { 15993 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9197] = {
             ["area"] = "eastern-plaguelands",
@@ -48212,6 +51374,7 @@ return {
             ["items"] = { 10725 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9198] = {
             ["area"] = "eastern-plaguelands",
@@ -48220,6 +51383,7 @@ return {
             ["items"] = { 16000 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [92] = {
             ["area"] = "redridge-mountains",
@@ -48228,6 +51392,7 @@ return {
             ["items"] = { 1080, 1081, 2296 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [920] = {
             ["area"] = "shadowglen",
@@ -48238,6 +51403,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 917,
+            ["races"] = 4294967373,
         },
         [9200] = {
             ["area"] = "eastern-plaguelands",
@@ -48246,6 +51412,7 @@ return {
             ["items"] = { 13444 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [92008] = {
             ["area"] = "mount-hyjal",
@@ -48273,6 +51440,7 @@ return {
             ["items"] = { 13461 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [92011] = {
             ["area"] = "mount-hyjal",
@@ -48293,6 +51461,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92015,
+            ["races"] = 4294967373,
         },
         [92015] = {
             ["area"] = "mount-hyjal",
@@ -48302,6 +51471,7 @@ return {
             ["next"] = 92014,
             ["npcs"] = { 249746 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92016] = {
             ["area"] = "mount-hyjal",
@@ -48327,6 +51497,7 @@ return {
             ["items"] = { 13446 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [92020] = {
             ["area"] = "ungoro-crater",
@@ -48343,6 +51514,7 @@ return {
             ["items"] = { 13506 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9204] = {
             ["area"] = "eastern-plaguelands",
@@ -48351,6 +51523,7 @@ return {
             ["items"] = { 13422 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9205] = {
             ["area"] = "eastern-plaguelands",
@@ -48359,6 +51532,7 @@ return {
             ["items"] = { 13890 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9206] = {
             ["area"] = "eastern-plaguelands",
@@ -48367,6 +51541,7 @@ return {
             ["items"] = { 13757 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [92064] = {
             ["area"] = "mount-hyjal",
@@ -48377,6 +51552,7 @@ return {
             ["npcs"] = { 254501 },
             ["objects"] = {},
             ["prev"] = 92702,
+            ["races"] = 4294967373,
         },
         [92065] = {
             ["area"] = "blackmaw-hold",
@@ -48426,6 +51602,7 @@ return {
             ["items"] = { 18331 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9209] = {
             ["area"] = "zulgurub",
@@ -48434,6 +51611,7 @@ return {
             ["items"] = { 18329 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [92094] = {
             ["area"] = "mount-hyjal",
@@ -48442,6 +51620,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [921] = {
             ["area"] = "shadowglen",
@@ -48452,6 +51631,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 920,
+            ["races"] = 4294967373,
         },
         [9210] = {
             ["area"] = "zulgurub",
@@ -48460,6 +51640,7 @@ return {
             ["items"] = { 18330 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [92100] = {
             ["area"] = "mount-hyjal",
@@ -48477,6 +51658,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96550,
+            ["races"] = 8589934762,
         },
         [92102] = {
             ["area"] = "mount-hyjal",
@@ -48487,6 +51669,7 @@ return {
             ["npcs"] = { 265375 },
             ["objects"] = {},
             ["prev"] = 92101,
+            ["races"] = 8589934762,
         },
         [92109] = {
             ["area"] = "westfall",
@@ -48496,6 +51679,8 @@ return {
             ["next"] = 92110,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["skill"] = true,
         },
         [9211] = {
             ["area"] = "eastern-plaguelands",
@@ -48504,6 +51689,7 @@ return {
             ["items"] = { 22524 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [92110] = {
             ["area"] = "westfall",
@@ -48513,6 +51699,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92109,
+            ["races"] = 4294967373,
+            ["skill"] = true,
         },
         [92111] = {
             ["area"] = "mount-hyjal",
@@ -48533,6 +51721,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 91741,
+            ["races"] = 4294967373,
         },
         [9213] = {
             ["area"] = "eastern-plaguelands",
@@ -48541,6 +51730,7 @@ return {
             ["items"] = { 22524 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [92147] = {
             ["area"] = "mount-hyjal",
@@ -48569,6 +51759,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93773,
+            ["races"] = 77,
         },
         [92189] = {
             ["area"] = "mount-hyjal",
@@ -48577,6 +51768,7 @@ return {
             ["items"] = { 12404, 12644 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [922] = {
             ["area"] = "teldrassil",
@@ -48587,6 +51779,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 918,
+            ["races"] = 4294967373,
         },
         [9221] = {
             ["area"] = "eastern-plaguelands",
@@ -48595,6 +51788,7 @@ return {
             ["items"] = { 22523, 22524 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9222] = {
             ["area"] = "eastern-plaguelands",
@@ -48603,6 +51797,7 @@ return {
             ["items"] = { 22523, 22524 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9223] = {
             ["area"] = "eastern-plaguelands",
@@ -48619,6 +51814,7 @@ return {
             ["items"] = { 22523, 22524 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9225] = {
             ["area"] = "eastern-plaguelands",
@@ -48627,6 +51823,7 @@ return {
             ["items"] = { 22523, 22524 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9226] = {
             ["area"] = "eastern-plaguelands",
@@ -48635,6 +51832,7 @@ return {
             ["items"] = { 22523, 22524 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9227] = {
             ["area"] = "eastern-plaguelands",
@@ -48643,6 +51841,7 @@ return {
             ["items"] = { 22523, 22524 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9228] = {
             ["area"] = "eastern-plaguelands",
@@ -48651,6 +51850,7 @@ return {
             ["items"] = { 22523, 22524 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [923] = {
             ["area"] = "teldrassil",
@@ -48660,6 +51860,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 922,
+            ["races"] = 4294967373,
         },
         [92317] = {
             ["area"] = "mount-hyjal",
@@ -48706,6 +51907,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92345,
+            ["races"] = 8589934770,
         },
         [92344] = {
             ["area"] = "blackmaw-hold",
@@ -48715,24 +51917,29 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92345,
+            ["races"] = 4294967373,
         },
         [92345] = {
             ["area"] = "azshara",
             ["enders"] = { 4217 },
+            ["exclusive"] = { 92346 },
             ["givers"] = { 239822 },
             ["items"] = {},
             ["next"] = 92344,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92346] = {
             ["area"] = "azshara",
             ["enders"] = { 5770 },
+            ["exclusive"] = { 92345 },
             ["givers"] = { 8587 },
             ["items"] = {},
             ["next"] = 92343,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [924] = {
             ["area"] = "durotar",
@@ -48742,6 +51949,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 3525 },
             ["prev"] = 809,
+            ["races"] = 8589934770,
         },
         [92401] = {
             ["area"] = "ruins-of-lordaeron",
@@ -48750,6 +51958,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [92415] = {
             ["area"] = "ruins-of-lordaeron",
@@ -48759,6 +51968,7 @@ return {
             ["next"] = 95161,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92421] = {
             ["area"] = "ruins-of-lordaeron",
@@ -48767,6 +51977,7 @@ return {
             ["items"] = { 268580 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [92422] = {
             ["area"] = "ruins-of-lordaeron",
@@ -48776,6 +51987,7 @@ return {
             ["npcs"] = { 250657 },
             ["objects"] = {},
             ["prev"] = 99156,
+            ["races"] = 8589934770,
         },
         [92432] = {
             ["area"] = "alterac-mountains",
@@ -48785,14 +51997,17 @@ return {
             ["next"] = 92458,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92433] = {
             ["area"] = "mount-hyjal",
             ["enders"] = { 249968 },
+            ["exclusive"] = { 97119 },
             ["givers"] = { 249968 },
             ["items"] = { 250065 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92434] = {
             ["area"] = "alterac-mountains",
@@ -48803,6 +52018,7 @@ return {
             ["npcs"] = { 269127 },
             ["objects"] = {},
             ["prev"] = 545,
+            ["races"] = 8589934770,
         },
         [92446] = {
             ["area"] = "mount-hyjal",
@@ -48812,14 +52028,17 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92609,
+            ["races"] = 8589934770,
         },
         [92449] = {
             ["area"] = "mount-hyjal",
             ["enders"] = { 244517 },
+            ["exclusive"] = { 95026 },
             ["givers"] = { 244517 },
             ["items"] = {},
             ["npcs"] = { 249228, 249247 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92456] = {
             ["area"] = "city-of-dalaran",
@@ -48828,6 +52047,7 @@ return {
             ["items"] = { 251983 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92457] = {
             ["area"] = "city-of-dalaran",
@@ -48837,16 +52057,19 @@ return {
             ["npcs"] = { 246600, 247001, 247003 },
             ["objects"] = {},
             ["prev"] = 92432,
+            ["races"] = 4294967373,
         },
         [92458] = {
             ["area"] = "city-of-dalaran",
             ["enders"] = { 269127 },
+            ["exclusive"] = { 96984 },
             ["givers"] = { 269127 },
             ["items"] = { 251961 },
             ["next"] = 92459,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92432,
+            ["races"] = 4294967373,
         },
         [92459] = {
             ["area"] = "alterac-mountains",
@@ -48856,6 +52079,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92458,
+            ["races"] = 4294967373,
         },
         [92460] = {
             ["area"] = "zephras-isle",
@@ -48913,31 +52137,40 @@ return {
         },
         [92466] = {
             ["area"] = "zephras-isle",
+            ["classes"] = 64,
             ["enders"] = { 251374 },
+            ["exclusive"] = { 1516, 1519, 94373 },
             ["givers"] = { 251374 },
             ["items"] = { 251924 },
             ["next"] = 92467,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [92467] = {
             ["area"] = "zephras-isle",
+            ["classes"] = 64,
             ["enders"] = { 251166 },
+            ["exclusive"] = { 1517, 1520, 94374 },
             ["givers"] = { 251374 },
             ["items"] = {},
             ["next"] = 92468,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1516,
+            ["races"] = 8589934770,
         },
         [92468] = {
             ["area"] = "zephras-isle",
+            ["classes"] = 64,
             ["enders"] = { 251374 },
+            ["exclusive"] = { 1518, 1521, 94375 },
             ["givers"] = { 251166 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1517,
+            ["races"] = 8589934770,
         },
         [92469] = {
             ["area"] = "zephras-isle",
@@ -48992,6 +52225,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 12884901888,
         },
         [9248] = {
             ["area"] = "silithus",
@@ -49003,6 +52237,7 @@ return {
         },
         [92481] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 251379 },
             ["givers"] = { 251361 },
             ["items"] = {},
@@ -49012,6 +52247,7 @@ return {
         },
         [92482] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 251376 },
             ["givers"] = { 251361 },
             ["items"] = {},
@@ -49021,6 +52257,7 @@ return {
         },
         [92484] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 251374 },
             ["givers"] = { 251361 },
             ["items"] = {},
@@ -49035,6 +52272,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 246016 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92500] = {
             ["area"] = "mount-hyjal",
@@ -49052,6 +52290,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 251902, 254089 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [92515] = {
             ["area"] = "zephras-isle",
@@ -49089,6 +52328,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97539,
+            ["races"] = 8589934770,
         },
         [92528] = {
             ["area"] = "zephras-isle",
@@ -49161,6 +52401,7 @@ return {
             ["next"] = 92700,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [9259] = {
             ["area"] = "stranglethorn-vale",
@@ -49169,6 +52410,7 @@ return {
             ["items"] = { 2604, 4306 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [92591] = {
             ["area"] = "mount-hyjal",
@@ -49177,6 +52419,7 @@ return {
             ["items"] = { 268573 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92592] = {
             ["area"] = "mount-hyjal",
@@ -49185,6 +52428,7 @@ return {
             ["items"] = { 268573 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [92593] = {
             ["area"] = "mount-hyjal",
@@ -49195,6 +52439,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96992,
+            ["races"] = 4294967373,
         },
         [92594] = {
             ["area"] = "mount-hyjal",
@@ -49212,6 +52457,7 @@ return {
             ["next"] = 94411,
             ["npcs"] = { 251902 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [92596] = {
             ["area"] = "zephras-isle",
@@ -49221,23 +52467,28 @@ return {
             ["next"] = 94413,
             ["npcs"] = { 251903 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92597] = {
             ["area"] = "zephras-isle",
+            ["classes"] = 1165,
             ["enders"] = { 251371 },
             ["givers"] = { 251371 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = { 460002 },
             ["prev"] = 92461,
+            ["races"] = 4294967296,
         },
         [92598] = {
             ["area"] = "zephras-isle",
+            ["classes"] = 1101,
             ["enders"] = { 251487 },
             ["givers"] = { 251487 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = { 460001 },
+            ["races"] = 8589934592,
         },
         [926] = {
             ["area"] = "durotar",
@@ -49246,14 +52497,18 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [92609] = {
             ["area"] = "mount-hyjal",
             ["enders"] = { 244511 },
+            ["exclusive"] = { 95027 },
             ["givers"] = { 244511 },
             ["items"] = { 253341 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [92612] = {
             ["area"] = "moonglade",
@@ -49264,6 +52519,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96131,
+            ["races"] = 77,
         },
         [92640] = {
             ["area"] = "zephras-isle",
@@ -49316,12 +52572,14 @@ return {
         [92646] = {
             ["area"] = "zephras-isle",
             ["enders"] = { 251968 },
+            ["exclusive"] = { 93835 },
             ["givers"] = { 253590 },
             ["items"] = {},
             ["next"] = 93836,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93958,
+            ["races"] = 8589934770,
         },
         [9266] = {
             ["area"] = "winterspring",
@@ -49330,6 +52588,7 @@ return {
             ["items"] = { 3857, 14047 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [9267] = {
             ["area"] = "the-barrens",
@@ -49338,6 +52597,7 @@ return {
             ["items"] = { 2589, 3371 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [92679] = {
             ["area"] = "zephras-isle",
@@ -49354,6 +52614,7 @@ return {
             ["items"] = { 3466, 4338 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [92682] = {
             ["area"] = "zephras-isle",
@@ -49418,6 +52679,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92701,
+            ["races"] = 4294967373,
         },
         [927] = {
             ["area"] = "teldrassil",
@@ -49426,6 +52688,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92700] = {
             ["area"] = "zephras-isle",
@@ -49435,6 +52698,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92579,
+            ["races"] = 8589934770,
         },
         [92701] = {
             ["area"] = "zephras-isle",
@@ -49444,6 +52708,7 @@ return {
             ["next"] = 92699,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92702] = {
             ["area"] = "mount-hyjal",
@@ -49453,6 +52718,7 @@ return {
             ["next"] = 92064,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92703] = {
             ["area"] = "zephras-isle",
@@ -49478,6 +52744,7 @@ return {
             ["items"] = { 253711 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [92708] = {
             ["area"] = "zephras-isle",
@@ -49487,6 +52754,7 @@ return {
             ["npcs"] = { 251968 },
             ["objects"] = {},
             ["prev"] = 92700,
+            ["races"] = 8589934770,
         },
         [92709] = {
             ["area"] = "zephras-isle",
@@ -49496,6 +52764,7 @@ return {
             ["npcs"] = { 252475 },
             ["objects"] = {},
             ["prev"] = 92699,
+            ["races"] = 4294967373,
         },
         [9272] = {
             ["area"] = "stranglethorn-vale",
@@ -49514,6 +52783,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92699,
+            ["races"] = 4294967373,
         },
         [92741] = {
             ["area"] = "zephras-isle",
@@ -49523,6 +52793,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92699,
+            ["races"] = 4294967373,
         },
         [92742] = {
             ["area"] = "westfall",
@@ -49531,6 +52802,7 @@ return {
             ["items"] = { 254546, 254547 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92743] = {
             ["area"] = "desolace",
@@ -49549,6 +52821,7 @@ return {
             ["items"] = { 254548 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92745] = {
             ["area"] = "westfall",
@@ -49558,6 +52831,7 @@ return {
             ["next"] = 92747,
             ["npcs"] = { 1236, 1426 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92747] = {
             ["area"] = "westfall",
@@ -49568,6 +52842,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92745,
+            ["races"] = 4294967373,
         },
         [92748] = {
             ["area"] = "westfall",
@@ -49577,6 +52852,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92747,
+            ["races"] = 4294967373,
         },
         [92749] = {
             ["area"] = "westfall",
@@ -49586,6 +52862,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92748,
+            ["races"] = 4294967373,
         },
         [92750] = {
             ["area"] = "westfall",
@@ -49596,6 +52873,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92748,
+            ["races"] = 4294967373,
         },
         [92751] = {
             ["area"] = "westfall",
@@ -49605,6 +52883,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92750,
+            ["races"] = 4294967373,
         },
         [92752] = {
             ["area"] = "westfall",
@@ -49614,6 +52893,7 @@ return {
             ["next"] = 92753,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92754] = {
             ["area"] = "desolace",
@@ -49642,6 +52922,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 921,
+            ["races"] = 4294967373,
         },
         [92811] = {
             ["area"] = "desolace",
@@ -49651,6 +52932,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93226,
+            ["repeatable"] = true,
         },
         [92812] = {
             ["area"] = "desolace",
@@ -49660,6 +52942,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93227,
+            ["repeatable"] = true,
         },
         [92814] = {
             ["area"] = "desolace",
@@ -49696,6 +52979,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 581792 },
             ["prev"] = 92753,
+            ["races"] = 4294967373,
         },
         [92833] = {
             ["area"] = "mount-hyjal",
@@ -49715,6 +52999,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92840,
+            ["races"] = 4294967373,
         },
         [92840] = {
             ["area"] = "zephras-isle",
@@ -49724,6 +53009,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 697118 },
             ["prev"] = 99260,
+            ["races"] = 4294967373,
         },
         [92841] = {
             ["area"] = "shen-dralas",
@@ -49738,6 +53024,7 @@ return {
         [92842] = {
             ["area"] = "western-plaguelands",
             ["enders"] = { 266803 },
+            ["exclusive"] = { 97319 },
             ["givers"] = { 10840 },
             ["items"] = {},
             ["npcs"] = {},
@@ -49751,6 +53038,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92841,
+            ["races"] = 178,
         },
         [92846] = {
             ["area"] = "shen-dralas",
@@ -49760,6 +53048,7 @@ return {
             ["npcs"] = { 11559 },
             ["objects"] = {},
             ["prev"] = 92841,
+            ["races"] = 178,
         },
         [92847] = {
             ["area"] = "shen-dralas",
@@ -49769,6 +53058,7 @@ return {
             ["next"] = 92873,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [92849] = {
             ["area"] = "zephras-isle",
@@ -49779,6 +53069,7 @@ return {
             ["npcs"] = { 253002 },
             ["objects"] = { 581820 },
             ["prev"] = 92727,
+            ["races"] = 4294967373,
         },
         [92850] = {
             ["area"] = "zephras-isle",
@@ -49789,6 +53080,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92849,
+            ["races"] = 4294967373,
         },
         [92858] = {
             ["area"] = "feralas",
@@ -49797,6 +53089,7 @@ return {
             ["items"] = { 254692 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92859] = {
             ["area"] = "winterspring",
@@ -49816,14 +53109,17 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92840,
+            ["races"] = 4294967373,
         },
         [92867] = {
             ["area"] = "arathi-highlands",
+            ["classes"] = 8,
             ["enders"] = { 219 },
             ["givers"] = { 219 },
             ["items"] = {},
             ["npcs"] = { 2558, 2569, 2588, 2590 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [92871] = {
             ["area"] = "zephras-isle",
@@ -49834,6 +53130,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93746,
+            ["races"] = 8589934770,
         },
         [92872] = {
             ["area"] = "arathi-highlands",
@@ -49842,6 +53139,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92873] = {
             ["area"] = "shen-dralas",
@@ -49852,6 +53150,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92847,
+            ["races"] = 178,
         },
         [92878] = {
             ["area"] = "feralas",
@@ -49860,6 +53159,7 @@ return {
             ["items"] = { 254877 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [92880] = {
             ["area"] = "zephras-isle",
@@ -49888,6 +53188,7 @@ return {
             ["npcs"] = { 253431 },
             ["objects"] = {},
             ["prev"] = 92873,
+            ["races"] = 178,
         },
         [92894] = {
             ["area"] = "shen-dralas",
@@ -49897,6 +53198,7 @@ return {
             ["npcs"] = { 253446 },
             ["objects"] = {},
             ["prev"] = 92873,
+            ["races"] = 178,
         },
         [929] = {
             ["area"] = "teldrassil",
@@ -49907,6 +53209,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 928,
+            ["races"] = 4294967373,
         },
         [92909] = {
             ["area"] = "westfall",
@@ -49915,6 +53218,7 @@ return {
             ["items"] = { 255007, 255010 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [92910] = {
             ["area"] = "westfall",
@@ -49924,6 +53228,8 @@ return {
             ["next"] = 92911,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["skill"] = true,
         },
         [92911] = {
             ["area"] = "westfall",
@@ -49933,6 +53239,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92910,
+            ["races"] = 4294967373,
+            ["skill"] = true,
         },
         [92914] = {
             ["area"] = "shen-dralas",
@@ -49980,6 +53288,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5,
+            ["races"] = 4294967373,
         },
         [930] = {
             ["area"] = "teldrassil",
@@ -49988,6 +53297,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [93016] = {
             ["area"] = "shen-dralas",
@@ -50001,11 +53311,13 @@ return {
         },
         [93030] = {
             ["area"] = "tirisfal-glades",
+            ["classes"] = 2,
             ["enders"] = { 276110 },
             ["givers"] = { 276110 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [93034] = {
             ["area"] = "shen-dralas",
@@ -50109,6 +53421,7 @@ return {
             ["next"] = 93072,
             ["npcs"] = { 253524, 253525, 253526 },
             ["objects"] = {},
+            ["races"] = 178,
         },
         [93072] = {
             ["area"] = "shen-dralas",
@@ -50128,6 +53441,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94369,
+            ["races"] = 4294967373,
         },
         [93090] = {
             ["area"] = "zephras-isle",
@@ -50138,6 +53452,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93836,
+            ["races"] = 8589934770,
         },
         [931] = {
             ["area"] = "teldrassil",
@@ -50146,6 +53461,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [93122] = {
             ["area"] = "shen-dralas",
@@ -50224,6 +53540,7 @@ return {
             ["items"] = { 221256, 221257, 221258, 221259 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [93165] = {
             ["area"] = "zephras-isle",
@@ -50269,6 +53586,7 @@ return {
             ["npcs"] = { 254357 },
             ["objects"] = {},
             ["prev"] = 93188,
+            ["races"] = 178,
         },
         [93197] = {
             ["area"] = "mount-hyjal",
@@ -50286,26 +53604,32 @@ return {
             ["items"] = { 5221 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [93224] = {
             ["area"] = "desolace",
             ["enders"] = { 5396 },
+            ["exclusive"] = { 93225 },
             ["givers"] = { 5396 },
             ["items"] = { 254432 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [93225] = {
             ["area"] = "desolace",
             ["enders"] = { 5412 },
+            ["exclusive"] = { 93224 },
             ["givers"] = { 5412 },
             ["items"] = { 254432 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [93226] = {
             ["area"] = "desolace",
             ["enders"] = { 253139 },
+            ["exclusive"] = { 93227, 94872, 94873 },
             ["givers"] = { 253139 },
             ["items"] = {},
             ["next"] = 92811,
@@ -50316,6 +53640,7 @@ return {
         [93227] = {
             ["area"] = "desolace",
             ["enders"] = { 253140 },
+            ["exclusive"] = { 93226, 94872, 94873 },
             ["givers"] = { 253140 },
             ["items"] = {},
             ["next"] = 92812,
@@ -50341,6 +53666,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 929,
+            ["races"] = 4294967373,
         },
         [93317] = {
             ["area"] = "zephras-isle",
@@ -50402,6 +53728,7 @@ return {
             ["items"] = { 20800, 20801, 20802 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [93383] = {
             ["area"] = "mount-hyjal",
@@ -50411,6 +53738,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96559,
+            ["races"] = 4294967373,
         },
         [93394] = {
             ["area"] = "shen-dralas",
@@ -50429,6 +53757,7 @@ return {
             ["next"] = 935,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [93404] = {
             ["area"] = "maraudon",
@@ -50466,6 +53795,7 @@ return {
             ["items"] = { 273772 },
             ["npcs"] = { 264508 },
             ["objects"] = {},
+            ["races"] = 77,
         },
         [93429] = {
             ["area"] = "swamp-of-sorrows",
@@ -50486,10 +53816,12 @@ return {
         [93443] = {
             ["area"] = "stranglethorn-vale",
             ["enders"] = { 255897 },
+            ["exclusive"] = { 94841, 94895, 94930 },
             ["givers"] = {},
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [93444] = {
             ["area"] = "mount-hyjal",
@@ -50517,6 +53849,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93165,
+            ["repeatable"] = true,
         },
         [93461] = {
             ["area"] = "zephras-isle",
@@ -50525,6 +53858,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 251903, 254089 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [93464] = {
             ["area"] = "swamp-of-sorrows",
@@ -50554,6 +53888,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 7383,
+            ["races"] = 4294967373,
         },
         [93510] = {
             ["area"] = "mount-hyjal",
@@ -50563,6 +53898,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96550,
+            ["races"] = 4294967381,
         },
         [93521] = {
             ["area"] = "mount-hyjal",
@@ -50600,6 +53936,7 @@ return {
             ["npcs"] = { 265375 },
             ["objects"] = {},
             ["prev"] = 93510,
+            ["races"] = 4294967381,
         },
         [93552] = {
             ["area"] = "zephras-isle",
@@ -50660,6 +53997,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [93594] = {
             ["area"] = "shen-dralas",
@@ -50674,11 +54012,13 @@ return {
         [936] = {
             ["area"] = "orgrimmar",
             ["enders"] = { 5769 },
+            ["exclusive"] = { 3762, 3784 },
             ["givers"] = { 6929 },
             ["items"] = {},
             ["next"] = 3761,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [93601] = {
             ["area"] = "shen-dralas",
@@ -50738,6 +54078,7 @@ return {
         },
         [9362] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 8379 },
             ["givers"] = { 8379 },
             ["items"] = { 23250 },
@@ -50747,6 +54088,7 @@ return {
         },
         [9364] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 8379 },
             ["givers"] = { 8379 },
             ["items"] = {},
@@ -50769,6 +54111,7 @@ return {
             ["items"] = { 260452 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [93678] = {
             ["area"] = "desolace",
@@ -50797,6 +54140,7 @@ return {
             ["items"] = { 279469 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [93684] = {
             ["area"] = "blasted-lands",
@@ -50826,6 +54170,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93685,
+            ["repeatable"] = true,
         },
         [937] = {
             ["area"] = "teldrassil",
@@ -50834,6 +54179,7 @@ return {
             ["items"] = { 5204 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [93735] = {
             ["area"] = "zephras-isle",
@@ -50844,6 +54190,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92700,
+            ["races"] = 8589934770,
         },
         [93736] = {
             ["area"] = "zephras-isle",
@@ -50853,6 +54200,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92700,
+            ["races"] = 8589934770,
         },
         [93737] = {
             ["area"] = "zephras-isle",
@@ -50863,6 +54211,7 @@ return {
             ["npcs"] = { 256083 },
             ["objects"] = {},
             ["prev"] = 93735,
+            ["races"] = 8589934770,
         },
         [93738] = {
             ["area"] = "zephras-isle",
@@ -50873,6 +54222,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93737,
+            ["races"] = 8589934770,
         },
         [93739] = {
             ["area"] = "orgrimmar",
@@ -50882,6 +54232,7 @@ return {
             ["npcs"] = { 3057, 3230, 10181, 10540 },
             ["objects"] = {},
             ["prev"] = 95350,
+            ["races"] = 8589934592,
         },
         [93740] = {
             ["area"] = "zephras-isle",
@@ -50891,6 +54242,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93746,
+            ["races"] = 8589934770,
         },
         [93746] = {
             ["area"] = "zephras-isle",
@@ -50900,6 +54252,7 @@ return {
             ["npcs"] = { 256247 },
             ["objects"] = {},
             ["prev"] = 93738,
+            ["races"] = 8589934770,
         },
         [93747] = {
             ["area"] = "mount-hyjal",
@@ -50909,6 +54262,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95568,
+            ["races"] = 77,
         },
         [93759] = {
             ["area"] = "mount-hyjal",
@@ -50917,6 +54271,7 @@ return {
             ["items"] = { 251641, 267289 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 77,
         },
         [93773] = {
             ["area"] = "mount-hyjal",
@@ -50943,6 +54298,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 256383 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [93787] = {
             ["area"] = "riverglades",
@@ -50951,6 +54307,7 @@ return {
             ["items"] = { 262640 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [93788] = {
             ["area"] = "riverglades",
@@ -50959,24 +54316,29 @@ return {
             ["items"] = { 263972 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [93791] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 256507 },
             ["givers"] = { 252373, 256507 },
             ["items"] = {},
             ["next"] = 93797,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [93797] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 256507 },
             ["givers"] = { 256507 },
             ["items"] = { 262668 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93791,
+            ["races"] = 4294967373,
         },
         [938] = {
             ["area"] = "teldrassil",
@@ -50985,6 +54347,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [93825] = {
             ["area"] = "mount-hyjal",
@@ -51065,12 +54428,14 @@ return {
         [93835] = {
             ["area"] = "zephras-isle",
             ["enders"] = { 252475 },
+            ["exclusive"] = { 92646 },
             ["givers"] = { 253590 },
             ["items"] = {},
             ["next"] = 94369,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93958,
+            ["races"] = 4294967373,
         },
         [93836] = {
             ["area"] = "zephras-isle",
@@ -51081,6 +54446,7 @@ return {
             ["npcs"] = { 252476 },
             ["objects"] = {},
             ["prev"] = 92646,
+            ["races"] = 8589934770,
         },
         [93848] = {
             ["area"] = "mount-hyjal",
@@ -51098,6 +54464,7 @@ return {
             ["items"] = { 262917 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 178,
         },
         [939] = {
             ["area"] = "felwood",
@@ -51107,6 +54474,7 @@ return {
             ["next"] = 4441,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [93925] = {
             ["area"] = "felwood",
@@ -51116,6 +54484,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93952,
+            ["repeatable"] = true,
         },
         [93926] = {
             ["area"] = "zephras-isle",
@@ -51138,11 +54507,13 @@ return {
         },
         [93928] = {
             ["area"] = "westfall",
+            ["classes"] = 80,
             ["enders"] = { 715 },
             ["givers"] = { 6271 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [93948] = {
             ["area"] = "zephras-isle",
@@ -51196,6 +54567,7 @@ return {
             ["npcs"] = { 2784, 7937, 7999, 275491 },
             ["objects"] = {},
             ["prev"] = 94947,
+            ["races"] = 4294967296,
         },
         [93971] = {
             ["area"] = "riverglades",
@@ -51204,6 +54576,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [93976] = {
             ["area"] = "riverglades",
@@ -51214,6 +54587,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93788,
+            ["races"] = 8589934770,
         },
         [94] = {
             ["area"] = "redridge-mountains",
@@ -51223,6 +54597,7 @@ return {
             ["next"] = 248,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [940] = {
             ["area"] = "teldrassil",
@@ -51233,33 +54608,41 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 937,
+            ["races"] = 4294967373,
         },
         [94007] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 252389 },
             ["givers"] = { 254084 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 12884901888,
         },
         [94013] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 252389 },
+            ["exclusive"] = { 6063 },
             ["givers"] = { 252389 },
             ["items"] = {},
             ["next"] = 94050,
             ["npcs"] = { 250874 },
             ["objects"] = {},
             ["prev"] = 94979,
+            ["races"] = 12884901888,
         },
         [94050] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 254411 },
             ["givers"] = { 252389 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94013,
+            ["races"] = 12884901888,
         },
         [941] = {
             ["area"] = "teldrassil",
@@ -51269,6 +54652,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 927,
+            ["races"] = 4294967373,
         },
         [9415] = {
             ["area"] = "silithus",
@@ -51278,6 +54662,7 @@ return {
             ["next"] = 9419,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [9416] = {
             ["area"] = "silithus",
@@ -51287,6 +54672,7 @@ return {
             ["next"] = 9422,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [9419] = {
             ["area"] = "silithus",
@@ -51296,6 +54682,7 @@ return {
             ["npcs"] = { 17090 },
             ["objects"] = {},
             ["prev"] = 9415,
+            ["races"] = 4294967373,
         },
         [942] = {
             ["area"] = "darkshore",
@@ -51306,6 +54693,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 741,
+            ["races"] = 4294967373,
         },
         [9422] = {
             ["area"] = "silithus",
@@ -51315,6 +54703,7 @@ return {
             ["npcs"] = { 18199 },
             ["objects"] = {},
             ["prev"] = 9416,
+            ["races"] = 8589934770,
         },
         [943] = {
             ["area"] = "darkshore",
@@ -51324,6 +54713,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 942,
+            ["races"] = 4294967373,
         },
         [94369] = {
             ["area"] = "zephras-isle",
@@ -51334,34 +54724,44 @@ return {
             ["npcs"] = { 252476 },
             ["objects"] = {},
             ["prev"] = 93835,
+            ["races"] = 4294967373,
         },
         [94373] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 257446 },
+            ["exclusive"] = { 1516, 1519, 92466 },
             ["givers"] = { 257446 },
             ["items"] = { 264356 },
             ["next"] = 94374,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94374] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5891 },
+            ["exclusive"] = { 1517, 1520, 92467 },
             ["givers"] = { 257446 },
             ["items"] = {},
             ["next"] = 94375,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1516,
+            ["races"] = 4294967373,
         },
         [94375] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 257446 },
+            ["exclusive"] = { 1518, 1521, 92468 },
             ["givers"] = { 5891, 257446 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1517,
+            ["races"] = 4294967373,
         },
         [94399] = {
             ["area"] = "ungoro-crater",
@@ -51370,6 +54770,7 @@ return {
             ["items"] = { 264360, 264361 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [944] = {
             ["area"] = "darkshore",
@@ -51380,6 +54781,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 948,
+            ["races"] = 4294967373,
         },
         [94411] = {
             ["area"] = "zephras-isle",
@@ -51389,6 +54791,7 @@ return {
             ["npcs"] = { 257521 },
             ["objects"] = {},
             ["prev"] = 92595,
+            ["races"] = 8589934770,
         },
         [94413] = {
             ["area"] = "zephras-isle",
@@ -51398,6 +54801,7 @@ return {
             ["npcs"] = { 257532 },
             ["objects"] = {},
             ["prev"] = 92596,
+            ["races"] = 4294967373,
         },
         [94414] = {
             ["area"] = "zephras-isle",
@@ -51409,23 +54813,28 @@ return {
         },
         [94449] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 257597 },
             ["givers"] = { 257446, 258098, 258113 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94465] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 257808 },
             ["givers"] = { 257597 },
             ["items"] = {},
             ["next"] = 94466,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94466] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 257808 },
             ["givers"] = { 257808 },
             ["items"] = { 5026, 6652 },
@@ -51433,9 +54842,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94465,
+            ["races"] = 4294967373,
         },
         [94467] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = {},
             ["givers"] = { 257808 },
             ["items"] = { 6655 },
@@ -51443,33 +54854,42 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94466,
+            ["races"] = 4294967373,
         },
         [94468] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 257597 },
             ["givers"] = {},
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94467,
+            ["races"] = 4294967373,
         },
         [94472] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 257446 },
             ["givers"] = { 257446 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94373,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [94473] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 257808 },
             ["givers"] = { 257808 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94466,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [94479] = {
             ["area"] = "mount-hyjal",
@@ -51489,6 +54909,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93787,
+            ["races"] = 8589934770,
         },
         [94481] = {
             ["area"] = "riverglades",
@@ -51498,6 +54919,7 @@ return {
             ["npcs"] = { 256749 },
             ["objects"] = {},
             ["prev"] = 94480,
+            ["races"] = 8589934770,
         },
         [94483] = {
             ["area"] = "riverglades",
@@ -51506,10 +54928,12 @@ return {
             ["items"] = {},
             ["npcs"] = { 257926, 270667 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [94484] = {
             ["area"] = "zephras-isle",
             ["enders"] = { 257944 },
+            ["exclusive"] = { 94493 },
             ["givers"] = { 252359 },
             ["items"] = {},
             ["npcs"] = {},
@@ -51579,6 +55003,7 @@ return {
         [94493] = {
             ["area"] = "zephras-isle",
             ["enders"] = { 257944 },
+            ["exclusive"] = { 94484 },
             ["givers"] = { 257944 },
             ["items"] = {},
             ["npcs"] = {},
@@ -51586,15 +55011,18 @@ return {
         },
         [94494] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 258043 },
             ["givers"] = { 258098, 258113 },
             ["items"] = {},
             ["next"] = 94495,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94495] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 258203 },
             ["givers"] = { 258043 },
             ["items"] = {},
@@ -51602,9 +55030,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94494,
+            ["races"] = 4294967373,
         },
         [94497] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 258203 },
             ["givers"] = { 258203 },
             ["items"] = { 265734 },
@@ -51612,9 +55042,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94495,
+            ["races"] = 4294967373,
         },
         [94499] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 258203 },
             ["givers"] = { 258203 },
             ["items"] = { 265748 },
@@ -51622,6 +55054,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94497,
+            ["races"] = 4294967373,
         },
         [945] = {
             ["area"] = "darkshore",
@@ -51630,9 +55063,11 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94500] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 258203 },
             ["givers"] = { 258203 },
             ["items"] = { 265773 },
@@ -51640,9 +55075,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94499,
+            ["races"] = 4294967373,
         },
         [94501] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 258043 },
             ["givers"] = { 258203 },
             ["items"] = {},
@@ -51650,9 +55087,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94500,
+            ["races"] = 4294967373,
         },
         [94502] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = {},
             ["givers"] = { 258043 },
             ["items"] = { 7812 },
@@ -51660,9 +55099,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94501,
+            ["races"] = 4294967373,
         },
         [94503] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5895 },
             ["givers"] = {},
             ["items"] = {},
@@ -51670,6 +55111,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94502,
+            ["races"] = 4294967373,
         },
         [94504] = {
             ["area"] = "mount-hyjal",
@@ -51682,30 +55124,36 @@ return {
         },
         [94505] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 258043 },
             ["givers"] = { 5895 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94503,
+            ["races"] = 4294967373,
         },
         [94532] = {
             ["area"] = "riverglades",
             ["enders"] = { 258031 },
+            ["exclusive"] = { 94678 },
             ["givers"] = { 258031 },
             ["items"] = {},
             ["npcs"] = { 255769, 255770, 255772 },
             ["objects"] = {},
             ["prev"] = 96109,
+            ["races"] = 8589934770,
         },
         [94533] = {
             ["area"] = "riverglades",
             ["enders"] = { 258031 },
+            ["exclusive"] = { 94679 },
             ["givers"] = { 258031 },
             ["items"] = { 265357 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96109,
+            ["races"] = 8589934770,
         },
         [94535] = {
             ["area"] = "riverglades",
@@ -51715,6 +55163,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96109,
+            ["races"] = 8589934770,
         },
         [94556] = {
             ["area"] = "riverglades",
@@ -51723,6 +55172,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [94568] = {
             ["area"] = "zephras-isle",
@@ -51742,6 +55192,7 @@ return {
             ["next"] = 94615,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94614] = {
             ["area"] = "riverglades",
@@ -51750,6 +55201,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 258573, 258574 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94615] = {
             ["area"] = "riverglades",
@@ -51760,15 +55212,19 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94613,
+            ["races"] = 4294967373,
         },
         [94616] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 258043 },
             ["givers"] = { 258043 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94501,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [94617] = {
             ["area"] = "riverglades",
@@ -51778,6 +55234,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94615,
+            ["races"] = 4294967373,
         },
         [94618] = {
             ["area"] = "riverglades",
@@ -51788,6 +55245,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94615,
+            ["races"] = 4294967373,
         },
         [94668] = {
             ["area"] = "riverglades",
@@ -51797,6 +55255,7 @@ return {
             ["next"] = 94669,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [94669] = {
             ["area"] = "riverglades",
@@ -51807,6 +55266,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94668,
+            ["races"] = 8589934770,
         },
         [94670] = {
             ["area"] = "riverglades",
@@ -51817,6 +55277,7 @@ return {
             ["npcs"] = { 257056 },
             ["objects"] = {},
             ["prev"] = 94669,
+            ["races"] = 8589934770,
         },
         [94672] = {
             ["area"] = "riverglades",
@@ -51826,22 +55287,27 @@ return {
             ["npcs"] = { 254560, 256798, 256952 },
             ["objects"] = {},
             ["prev"] = 94483,
+            ["races"] = 8589934770,
         },
         [94678] = {
             ["area"] = "riverglades",
             ["enders"] = { 259353 },
+            ["exclusive"] = { 94532 },
             ["givers"] = { 259353 },
             ["items"] = {},
             ["npcs"] = { 255769, 255770, 255772 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94679] = {
             ["area"] = "riverglades",
             ["enders"] = { 259353 },
+            ["exclusive"] = { 94533 },
             ["givers"] = { 259353 },
             ["items"] = { 265357 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94680] = {
             ["area"] = "riverglades",
@@ -51851,6 +55317,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94483,
+            ["races"] = 8589934770,
         },
         [947] = {
             ["area"] = "darkshore",
@@ -51860,6 +55327,7 @@ return {
             ["next"] = 948,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94727] = {
             ["area"] = "riverglades",
@@ -51868,6 +55336,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 260931 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [94733] = {
             ["area"] = "riverglades",
@@ -51878,6 +55347,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94964,
+            ["races"] = 8589934770,
         },
         [94734] = {
             ["area"] = "riverglades",
@@ -51888,6 +55358,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94733,
+            ["races"] = 8589934770,
         },
         [94737] = {
             ["area"] = "riverglades",
@@ -51898,6 +55369,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94734,
+            ["races"] = 8589934770,
         },
         [94739] = {
             ["area"] = "riverglades",
@@ -51908,6 +55380,7 @@ return {
             ["npcs"] = { 258491 },
             ["objects"] = {},
             ["prev"] = 94670,
+            ["races"] = 8589934770,
         },
         [94744] = {
             ["area"] = "riverglades",
@@ -51917,6 +55390,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95428,
+            ["races"] = 8589934770,
         },
         [94745] = {
             ["area"] = "riverglades",
@@ -51926,6 +55400,7 @@ return {
             ["npcs"] = { 256795, 256797, 256799 },
             ["objects"] = {},
             ["prev"] = 94744,
+            ["races"] = 8589934770,
         },
         [94748] = {
             ["area"] = "riverglades",
@@ -51935,6 +55410,7 @@ return {
             ["npcs"] = { 257450 },
             ["objects"] = {},
             ["prev"] = 94744,
+            ["races"] = 8589934770,
         },
         [94768] = {
             ["area"] = "riverglades",
@@ -51943,42 +55419,51 @@ return {
             ["items"] = { 265837 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [94782] = {
             ["area"] = "mount-hyjal",
             ["enders"] = { 244511 },
+            ["exclusive"] = { 91881 },
             ["givers"] = { 257753 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95316,
+            ["races"] = 8589934770,
         },
         [94789] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 259023 },
             ["givers"] = { 258098 },
             ["items"] = {},
             ["next"] = 96264,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94792] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 251507 },
             ["givers"] = { 251507 },
             ["items"] = {},
             ["next"] = 94863,
             ["npcs"] = { 524 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94793] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 258930 },
             ["givers"] = { 251507 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94864,
+            ["races"] = 4294967373,
         },
         [948] = {
             ["area"] = "darkshore",
@@ -51989,6 +55474,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 947,
+            ["races"] = 4294967373,
         },
         [94829] = {
             ["area"] = "riverglades",
@@ -51998,6 +55484,7 @@ return {
             ["next"] = 94858,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94832] = {
             ["area"] = "riverglades",
@@ -52008,14 +55495,17 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95218,
+            ["races"] = 4294967373,
         },
         [94841] = {
             ["area"] = "desolace",
             ["enders"] = { 255897 },
+            ["exclusive"] = { 93443, 94895, 94930 },
             ["givers"] = {},
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94842] = {
             ["area"] = "riverglades",
@@ -52025,6 +55515,7 @@ return {
             ["next"] = 94843,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94843] = {
             ["area"] = "riverglades",
@@ -52034,6 +55525,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94842,
+            ["races"] = 4294967373,
         },
         [94857] = {
             ["area"] = "riverglades",
@@ -52043,6 +55535,7 @@ return {
             ["next"] = 94861,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94858] = {
             ["area"] = "riverglades",
@@ -52052,6 +55545,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94829,
+            ["races"] = 4294967373,
         },
         [94861] = {
             ["area"] = "riverglades",
@@ -52061,9 +55555,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94857,
+            ["races"] = 4294967373,
         },
         [94863] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 251507 },
             ["givers"] = { 251507 },
             ["items"] = {},
@@ -52071,9 +55567,11 @@ return {
             ["npcs"] = { 1922 },
             ["objects"] = {},
             ["prev"] = 94792,
+            ["races"] = 4294967373,
         },
         [94864] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 251507 },
             ["givers"] = { 251507 },
             ["items"] = {},
@@ -52081,26 +55579,31 @@ return {
             ["npcs"] = { 822 },
             ["objects"] = {},
             ["prev"] = 94863,
+            ["races"] = 4294967373,
         },
         [94872] = {
             ["area"] = "desolace",
             ["enders"] = { 253139 },
+            ["exclusive"] = { 93226, 93227, 94873 },
             ["givers"] = { 5412 },
             ["items"] = {},
             ["next"] = 92811,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93224,
+            ["races"] = 8589934770,
         },
         [94873] = {
             ["area"] = "desolace",
             ["enders"] = { 253140 },
+            ["exclusive"] = { 93226, 93227, 94872 },
             ["givers"] = { 5412 },
             ["items"] = {},
             ["next"] = 92812,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93224,
+            ["races"] = 8589934770,
         },
         [94877] = {
             ["area"] = "riverglades",
@@ -52110,6 +55613,7 @@ return {
             ["next"] = 95329,
             ["npcs"] = { 254560, 256798, 256952 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94879] = {
             ["area"] = "riverglades",
@@ -52118,6 +55622,7 @@ return {
             ["items"] = { 266424 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94881] = {
             ["area"] = "riverglades",
@@ -52126,6 +55631,7 @@ return {
             ["items"] = { 266425 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94884] = {
             ["area"] = "riverglades",
@@ -52135,6 +55641,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95562,
+            ["races"] = 4294967373,
         },
         [94885] = {
             ["area"] = "riverglades",
@@ -52144,6 +55651,7 @@ return {
             ["next"] = 94887,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94886] = {
             ["area"] = "riverglades",
@@ -52153,6 +55661,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94879,
+            ["races"] = 4294967373,
         },
         [94887] = {
             ["area"] = "riverglades",
@@ -52163,6 +55672,7 @@ return {
             ["npcs"] = { 257250 },
             ["objects"] = {},
             ["prev"] = 94885,
+            ["races"] = 4294967373,
         },
         [94888] = {
             ["area"] = "riverglades",
@@ -52172,6 +55682,7 @@ return {
             ["npcs"] = { 256904 },
             ["objects"] = {},
             ["prev"] = 94886,
+            ["races"] = 4294967373,
         },
         [94889] = {
             ["area"] = "riverglades",
@@ -52181,6 +55692,7 @@ return {
             ["npcs"] = { 256795, 256797, 256799 },
             ["objects"] = {},
             ["prev"] = 94886,
+            ["races"] = 4294967373,
         },
         [94890] = {
             ["area"] = "riverglades",
@@ -52190,6 +55702,7 @@ return {
             ["next"] = 94891,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94891] = {
             ["area"] = "riverglades",
@@ -52199,6 +55712,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94890,
+            ["races"] = 4294967373,
         },
         [94892] = {
             ["area"] = "riverglades",
@@ -52209,6 +55723,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94887,
+            ["races"] = 4294967373,
         },
         [94893] = {
             ["area"] = "riverglades",
@@ -52218,6 +55733,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94892,
+            ["races"] = 4294967373,
         },
         [94894] = {
             ["area"] = "riverglades",
@@ -52227,14 +55743,17 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94891,
+            ["races"] = 4294967373,
         },
         [94895] = {
             ["area"] = "desolace",
             ["enders"] = { 255897 },
+            ["exclusive"] = { 93443, 94841, 94930 },
             ["givers"] = {},
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [94896] = {
             ["area"] = "zephras-isle",
@@ -52261,6 +55780,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 944,
+            ["races"] = 4294967373,
         },
         [94907] = {
             ["area"] = "riverglades",
@@ -52271,6 +55791,7 @@ return {
             ["npcs"] = { 258652 },
             ["objects"] = {},
             ["prev"] = 94881,
+            ["races"] = 4294967373,
         },
         [94923] = {
             ["area"] = "riverglades",
@@ -52279,6 +55800,7 @@ return {
             ["items"] = { 266884 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94924] = {
             ["area"] = "riverglades",
@@ -52287,6 +55809,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 259052 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94925] = {
             ["area"] = "riverglades",
@@ -52296,6 +55819,7 @@ return {
             ["next"] = 94928,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94926] = {
             ["area"] = "riverglades",
@@ -52304,6 +55828,7 @@ return {
             ["items"] = { 266889 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94927] = {
             ["area"] = "riverglades",
@@ -52313,6 +55838,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96126,
+            ["races"] = 4294967373,
         },
         [94928] = {
             ["area"] = "riverglades",
@@ -52323,6 +55849,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94925,
+            ["races"] = 4294967373,
         },
         [94929] = {
             ["area"] = "swamp-of-sorrows",
@@ -52332,14 +55859,17 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1398,
+            ["races"] = 4294967373,
         },
         [94930] = {
             ["area"] = "thousand-needles",
             ["enders"] = { 255897 },
+            ["exclusive"] = { 93443, 94841, 94895 },
             ["givers"] = {},
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [94931] = {
             ["area"] = "riverglades",
@@ -52348,6 +55878,7 @@ return {
             ["items"] = { 266897 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94946] = {
             ["area"] = "zephras-isle",
@@ -52357,6 +55888,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93089,
+            ["races"] = 4294967373,
         },
         [94947] = {
             ["area"] = "stormwind-city",
@@ -52366,6 +55898,7 @@ return {
             ["next"] = 93963,
             ["npcs"] = {},
             ["objects"] = { 631299 },
+            ["races"] = 4294967296,
         },
         [94961] = {
             ["area"] = "riverglades",
@@ -52385,6 +55918,7 @@ return {
             ["npcs"] = { 255892 },
             ["objects"] = {},
             ["prev"] = 94739,
+            ["races"] = 8589934770,
         },
         [94963] = {
             ["area"] = "riverglades",
@@ -52404,6 +55938,7 @@ return {
             ["npcs"] = { 258626 },
             ["objects"] = {},
             ["prev"] = 94962,
+            ["races"] = 8589934770,
         },
         [94965] = {
             ["area"] = "riverglades",
@@ -52414,6 +55949,7 @@ return {
             ["npcs"] = { 258595 },
             ["objects"] = {},
             ["prev"] = 94737,
+            ["races"] = 8589934770,
         },
         [94968] = {
             ["area"] = "kroldok-stronghold",
@@ -52423,6 +55959,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95278,
+            ["races"] = 8589934770,
         },
         [94969] = {
             ["area"] = "kroldok-stronghold",
@@ -52431,6 +55968,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94972] = {
             ["area"] = "kroldok-stronghold",
@@ -52440,6 +55978,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95278,
+            ["races"] = 8589934770,
         },
         [94973] = {
             ["area"] = "kroldok-stronghold",
@@ -52449,6 +55988,7 @@ return {
             ["next"] = 94974,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [94974] = {
             ["area"] = "kroldok-stronghold",
@@ -52458,6 +55998,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94973,
+            ["races"] = 8589934770,
         },
         [94975] = {
             ["area"] = "kroldok-stronghold",
@@ -52467,18 +56008,22 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94768,
+            ["races"] = 8589934770,
         },
         [94978] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 252389 },
             ["givers"] = { 252389 },
             ["items"] = {},
             ["next"] = 94979,
             ["npcs"] = { 254588 },
             ["objects"] = {},
+            ["races"] = 12884901888,
         },
         [94979] = {
             ["area"] = "class-hunter",
+            ["classes"] = 4,
             ["enders"] = { 252389 },
             ["givers"] = { 252389 },
             ["items"] = {},
@@ -52486,6 +56031,7 @@ return {
             ["npcs"] = { 251707 },
             ["objects"] = {},
             ["prev"] = 94978,
+            ["races"] = 12884901888,
         },
         [94980] = {
             ["area"] = "kroldok-stronghold",
@@ -52495,6 +56041,7 @@ return {
             ["next"] = 94981,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [94981] = {
             ["area"] = "kroldok-stronghold",
@@ -52504,6 +56051,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94980,
+            ["races"] = 4294967373,
         },
         [94982] = {
             ["area"] = "kroldok-stronghold",
@@ -52513,6 +56061,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94890,
+            ["races"] = 4294967373,
         },
         [94983] = {
             ["area"] = "kroldok-stronghold",
@@ -52523,6 +56072,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94890,
+            ["races"] = 4294967373,
         },
         [94984] = {
             ["area"] = "kroldok-stronghold",
@@ -52532,6 +56082,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94907,
+            ["races"] = 4294967373,
         },
         [94992] = {
             ["area"] = "riverglades",
@@ -52541,6 +56092,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94618,
+            ["races"] = 4294967373,
         },
         [94997] = {
             ["area"] = "kroldok-stronghold",
@@ -52551,6 +56103,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94983,
+            ["races"] = 4294967373,
         },
         [94998] = {
             ["area"] = "kroldok-stronghold",
@@ -52560,6 +56113,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94997,
+            ["races"] = 4294967373,
         },
         [94999] = {
             ["area"] = "riverglades",
@@ -52568,6 +56122,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95] = {
             ["area"] = "duskwood",
@@ -52577,6 +56132,7 @@ return {
             ["next"] = 230,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [950] = {
             ["area"] = "darkshore",
@@ -52586,22 +56142,27 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 949,
+            ["races"] = 4294967373,
         },
         [95026] = {
             ["area"] = "mount-hyjal",
             ["enders"] = { 244511 },
+            ["exclusive"] = { 92449 },
             ["givers"] = { 244511 },
             ["items"] = {},
             ["npcs"] = { 249228, 249247 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95027] = {
             ["area"] = "mount-hyjal",
             ["enders"] = { 249968 },
+            ["exclusive"] = { 92609 },
             ["givers"] = { 249968 },
             ["items"] = { 253341 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95033] = {
             ["area"] = "riverglades",
@@ -52610,6 +56171,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95041] = {
             ["area"] = "dun-morogh",
@@ -52618,6 +56180,7 @@ return {
             ["items"] = { 267413 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95056] = {
             ["area"] = "kroldok-stronghold",
@@ -52626,6 +56189,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95059] = {
             ["area"] = "riverglades",
@@ -52634,6 +56198,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95062] = {
             ["area"] = "riverglades",
@@ -52642,6 +56207,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95063] = {
             ["area"] = "riverglades",
@@ -52651,6 +56217,7 @@ return {
             ["npcs"] = { 257059 },
             ["objects"] = {},
             ["prev"] = 94965,
+            ["races"] = 8589934770,
         },
         [95064] = {
             ["area"] = "riverglades",
@@ -52660,6 +56227,7 @@ return {
             ["npcs"] = { 256749 },
             ["objects"] = {},
             ["prev"] = 94924,
+            ["races"] = 4294967373,
         },
         [95065] = {
             ["area"] = "stormwind-city",
@@ -52668,6 +56236,7 @@ return {
             ["items"] = { 6529, 6530 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95066] = {
             ["area"] = "riverglades",
@@ -52676,6 +56245,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [951] = {
             ["area"] = "darkshore",
@@ -52685,6 +56255,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 950,
+            ["races"] = 4294967373,
         },
         [95107] = {
             ["area"] = "mount-hyjal",
@@ -52768,6 +56339,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95143] = {
             ["area"] = "arathi-highlands",
@@ -52776,6 +56348,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95144] = {
             ["area"] = "tanaris",
@@ -52793,6 +56366,7 @@ return {
             ["next"] = 95148,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95148] = {
             ["area"] = "riverglades",
@@ -52802,6 +56376,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95147,
+            ["races"] = 4294967373,
         },
         [95156] = {
             ["area"] = "riverglades",
@@ -52811,6 +56386,7 @@ return {
             ["next"] = 95184,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95161] = {
             ["area"] = "duskwood",
@@ -52820,6 +56396,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92415,
+            ["races"] = 4294967373,
         },
         [95162] = {
             ["area"] = "riverglades",
@@ -52828,6 +56405,7 @@ return {
             ["items"] = { 769 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95163] = {
             ["area"] = "riverglades",
@@ -52836,6 +56414,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 258331 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95165] = {
             ["area"] = "riverglades",
@@ -52853,6 +56432,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95183] = {
             ["area"] = "riverglades",
@@ -52862,6 +56442,7 @@ return {
             ["next"] = 96026,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95184] = {
             ["area"] = "riverglades",
@@ -52871,14 +56452,17 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95156,
+            ["races"] = 4294967373,
         },
         [95189] = {
             ["area"] = "ruins-of-lordaeron",
             ["enders"] = { 15991 },
+            ["exclusive"] = { 95204 },
             ["givers"] = {},
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95194] = {
             ["area"] = "dustwallow-marsh",
@@ -52888,6 +56472,7 @@ return {
             ["next"] = 95196,
             ["npcs"] = { 260146 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95195] = {
             ["area"] = "ruins-of-lordaeron",
@@ -52896,6 +56481,7 @@ return {
             ["items"] = { 268540 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95196] = {
             ["area"] = "dustwallow-marsh",
@@ -52906,6 +56492,7 @@ return {
             ["npcs"] = { 260271 },
             ["objects"] = {},
             ["prev"] = 95194,
+            ["races"] = 4294967373,
         },
         [95198] = {
             ["area"] = "dustwallow-marsh",
@@ -52916,6 +56503,7 @@ return {
             ["npcs"] = { 261485 },
             ["objects"] = {},
             ["prev"] = 95196,
+            ["races"] = 4294967373,
         },
         [952] = {
             ["area"] = "darnassus",
@@ -52925,14 +56513,17 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 940,
+            ["races"] = 4294967373,
         },
         [95204] = {
             ["area"] = "ruins-of-lordaeron",
             ["enders"] = { 7825 },
+            ["exclusive"] = { 95189 },
             ["givers"] = {},
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95212] = {
             ["area"] = "dun-morogh",
@@ -52941,6 +56532,7 @@ return {
             ["items"] = { 267414 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95213] = {
             ["area"] = "dun-morogh",
@@ -52950,6 +56542,7 @@ return {
             ["next"] = 95214,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95214] = {
             ["area"] = "dun-morogh",
@@ -52959,6 +56552,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95213,
+            ["races"] = 4294967373,
         },
         [95216] = {
             ["area"] = "ruins-of-lordaeron",
@@ -52968,6 +56562,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 451,
+            ["races"] = 8589934770,
         },
         [95217] = {
             ["area"] = "dun-morogh",
@@ -52976,6 +56571,8 @@ return {
             ["items"] = { 2840, 267416 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
+            ["skill"] = true,
         },
         [95218] = {
             ["area"] = "mount-hyjal",
@@ -52986,6 +56583,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 90750,
+            ["races"] = 4294967373,
         },
         [95219] = {
             ["area"] = "riverglades",
@@ -52994,14 +56592,17 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95248] = {
             ["area"] = "mount-hyjal",
             ["enders"] = { 254915 },
+            ["exclusive"] = { 91688 },
             ["givers"] = { 244511 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95250] = {
             ["area"] = "ruins-of-lordaeron",
@@ -53010,6 +56611,7 @@ return {
             ["items"] = { 268518 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95254] = {
             ["area"] = "riverglades",
@@ -53047,6 +56649,7 @@ return {
             ["npcs"] = { 255702, 264770 },
             ["objects"] = {},
             ["prev"] = 95198,
+            ["races"] = 4294967373,
         },
         [95263] = {
             ["area"] = "alcaz-prison",
@@ -53056,6 +56659,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95262,
+            ["races"] = 4294967373,
         },
         [95264] = {
             ["area"] = "stormwind-city",
@@ -53065,6 +56669,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95263,
+            ["races"] = 4294967373,
         },
         [95267] = {
             ["area"] = "riverglades",
@@ -53093,6 +56698,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94768,
+            ["races"] = 8589934770,
         },
         [95283] = {
             ["area"] = "dustwallow-marsh",
@@ -53101,6 +56707,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95284] = {
             ["area"] = "dustwallow-marsh",
@@ -53110,6 +56717,7 @@ return {
             ["next"] = 95285,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95285] = {
             ["area"] = "dustwallow-marsh",
@@ -53120,6 +56728,7 @@ return {
             ["npcs"] = { 260383 },
             ["objects"] = {},
             ["prev"] = 95284,
+            ["races"] = 8589934770,
         },
         [95288] = {
             ["area"] = "riverglades",
@@ -53178,6 +56787,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = { 17188, 17189 },
+            ["races"] = 4294967373,
         },
         [95309] = {
             ["area"] = "alcaz-prison",
@@ -53188,6 +56798,7 @@ return {
             ["npcs"] = { 257016 },
             ["objects"] = {},
             ["prev"] = 95285,
+            ["races"] = 8589934770,
         },
         [95312] = {
             ["area"] = "riverglades",
@@ -53206,6 +56817,7 @@ return {
             ["items"] = { 268801 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95315] = {
             ["area"] = "arathi-highlands",
@@ -53214,6 +56826,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95316] = {
             ["area"] = "mount-hyjal",
@@ -53314,6 +56927,7 @@ return {
             ["items"] = { 268812 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95329] = {
             ["area"] = "riverglades",
@@ -53323,6 +56937,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94877,
+            ["races"] = 4294967373,
         },
         [95330] = {
             ["area"] = "riverglades",
@@ -53331,6 +56946,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95349] = {
             ["area"] = "zephras-isle",
@@ -53340,6 +56956,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93090,
+            ["races"] = 8589934770,
         },
         [95350] = {
             ["area"] = "orgrimmar",
@@ -53349,6 +56966,7 @@ return {
             ["next"] = 93739,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934592,
         },
         [95378] = {
             ["area"] = "mount-hyjal",
@@ -53411,6 +57029,7 @@ return {
             ["next"] = 955,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95417] = {
             ["area"] = "riverglades",
@@ -53421,6 +57040,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94727,
+            ["races"] = 8589934770,
         },
         [95418] = {
             ["area"] = "riverglades",
@@ -53431,6 +57051,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95427,
+            ["races"] = 8589934770,
         },
         [95420] = {
             ["area"] = "riverglades",
@@ -53440,6 +57061,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95418,
+            ["races"] = 8589934770,
         },
         [95424] = {
             ["area"] = "riverglades",
@@ -53449,6 +57071,7 @@ return {
             ["npcs"] = { 260968, 261497 },
             ["objects"] = {},
             ["prev"] = 95420,
+            ["races"] = 8589934770,
         },
         [95425] = {
             ["area"] = "riverglades",
@@ -53458,6 +57081,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95420,
+            ["races"] = 8589934770,
         },
         [95426] = {
             ["area"] = "riverglades",
@@ -53467,6 +57091,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94924,
+            ["races"] = 4294967373,
         },
         [95427] = {
             ["area"] = "riverglades",
@@ -53476,6 +57101,7 @@ return {
             ["next"] = 95418,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95428] = {
             ["area"] = "riverglades",
@@ -53485,6 +57111,7 @@ return {
             ["next"] = 94744,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95431] = {
             ["area"] = "riverglades",
@@ -53495,6 +57122,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94744,
+            ["races"] = 8589934770,
         },
         [95432] = {
             ["area"] = "riverglades",
@@ -53505,6 +57133,7 @@ return {
             ["npcs"] = { 260995 },
             ["objects"] = {},
             ["prev"] = 95431,
+            ["races"] = 8589934770,
         },
         [95433] = {
             ["area"] = "riverglades",
@@ -53514,6 +57143,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95432,
+            ["races"] = 8589934770,
         },
         [95454] = {
             ["area"] = "alcaz-prison",
@@ -53524,6 +57154,7 @@ return {
             ["npcs"] = { 255702 },
             ["objects"] = { 630604 },
             ["prev"] = 95309,
+            ["races"] = 8589934770,
         },
         [95472] = {
             ["area"] = "riverglades",
@@ -53542,6 +57173,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96369,
+            ["races"] = 8589934770,
         },
         [95494] = {
             ["area"] = "the-barrens",
@@ -53550,6 +57182,7 @@ return {
             ["items"] = { 269715 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95495] = {
             ["area"] = "the-barrens",
@@ -53559,6 +57192,7 @@ return {
             ["next"] = 95621,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [955] = {
             ["area"] = "darkshore",
@@ -53569,6 +57203,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 954,
+            ["races"] = 4294967373,
         },
         [95507] = {
             ["area"] = "the-barrens",
@@ -53577,6 +57212,7 @@ return {
             ["items"] = { 269719 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95508] = {
             ["area"] = "the-barrens",
@@ -53586,15 +57222,18 @@ return {
             ["npcs"] = { 261367 },
             ["objects"] = {},
             ["prev"] = 95621,
+            ["races"] = 8589934770,
         },
         [95511] = {
             ["area"] = "darnassus",
             ["enders"] = { 4730 },
+            ["exclusive"] = { 96982, 96989, 96994, 96996, 96997, 97017, 97045, 97046, 97171, 97446, 98166, 99326 },
             ["givers"] = { 4730 },
             ["items"] = {},
             ["npcs"] = { 261529, 261578, 261579, 265472 },
             ["objects"] = {},
             ["prev"] = 97074,
+            ["races"] = 8,
         },
         [95534] = {
             ["area"] = "alterac-mountains",
@@ -53613,6 +57252,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94877,
+            ["races"] = 4294967373,
         },
         [95562] = {
             ["area"] = "riverglades",
@@ -53622,6 +57262,7 @@ return {
             ["next"] = 94884,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95568] = {
             ["area"] = "mount-hyjal",
@@ -53630,6 +57271,7 @@ return {
             ["items"] = { 260176 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 77,
         },
         [95569] = {
             ["area"] = "mount-hyjal",
@@ -53638,6 +57280,7 @@ return {
             ["items"] = { 269920 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 77,
         },
         [95599] = {
             ["area"] = "feralas",
@@ -53656,6 +57299,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 955,
+            ["races"] = 4294967373,
         },
         [95601] = {
             ["area"] = "riverglades",
@@ -53665,6 +57309,7 @@ return {
             ["npcs"] = { 261711, 262169 },
             ["objects"] = {},
             ["prev"] = 95417,
+            ["races"] = 8589934770,
         },
         [95602] = {
             ["area"] = "riverglades",
@@ -53674,6 +57319,7 @@ return {
             ["npcs"] = { 262006 },
             ["objects"] = {},
             ["prev"] = 94727,
+            ["races"] = 8589934770,
         },
         [95603] = {
             ["area"] = "riverglades",
@@ -53683,6 +57329,7 @@ return {
             ["next"] = 95613,
             ["npcs"] = { 262037 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95611] = {
             ["area"] = "mount-hyjal",
@@ -53692,6 +57339,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93759,
+            ["races"] = 77,
         },
         [95613] = {
             ["area"] = "riverglades",
@@ -53702,6 +57350,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95603,
+            ["races"] = 4294967373,
         },
         [95615] = {
             ["area"] = "riverglades",
@@ -53711,6 +57360,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95613,
+            ["races"] = 4294967373,
         },
         [95621] = {
             ["area"] = "the-barrens",
@@ -53721,6 +57371,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95495,
+            ["races"] = 8589934770,
         },
         [95642] = {
             ["area"] = "riverglades",
@@ -53729,6 +57380,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95643] = {
             ["area"] = "riverglades",
@@ -53737,6 +57389,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 261711, 262169 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95646] = {
             ["area"] = "excavation-site",
@@ -53746,6 +57399,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 275,
+            ["races"] = 4294967373,
         },
         [95647] = {
             ["area"] = "excavation-site",
@@ -53756,6 +57410,7 @@ return {
             ["npcs"] = { 262681 },
             ["objects"] = {},
             ["prev"] = 95737,
+            ["races"] = 4294967373,
         },
         [95663] = {
             ["area"] = "excavation-site",
@@ -53765,6 +57420,7 @@ return {
             ["next"] = 95682,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95664] = {
             ["area"] = "excavation-site",
@@ -53774,6 +57430,7 @@ return {
             ["next"] = 98823,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95682] = {
             ["area"] = "excavation-site",
@@ -53783,6 +57440,7 @@ return {
             ["npcs"] = { 275044, 275045 },
             ["objects"] = {},
             ["prev"] = 95663,
+            ["races"] = 8589934770,
         },
         [95697] = {
             ["area"] = "excavation-site",
@@ -53791,6 +57449,7 @@ return {
             ["items"] = { 271100 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [957] = {
             ["area"] = "darkshore",
@@ -53800,15 +57459,18 @@ return {
             ["npcs"] = {},
             ["objects"] = { 16393 },
             ["prev"] = 956,
+            ["races"] = 4294967373,
         },
         [95737] = {
             ["area"] = "excavation-site",
+            ["breadcrumb"] = true,
             ["enders"] = { 1480 },
             ["givers"] = { 3970 },
             ["items"] = {},
             ["next"] = 95647,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95748] = {
             ["area"] = "stranglethorn-vale",
@@ -53818,9 +57480,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 629,
+            ["races"] = 8589934770,
         },
         [95753] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 222857 },
             ["givers"] = { 222856 },
             ["items"] = {},
@@ -53843,6 +57507,8 @@ return {
             ["items"] = { 14048 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 146,
+            ["skill"] = true,
         },
         [95770] = {
             ["area"] = "stranglethorn-vale",
@@ -53852,14 +57518,17 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95748,
+            ["races"] = 8589934770,
         },
         [95771] = {
             ["area"] = "elwynn-forest",
+            ["classes"] = 2,
             ["enders"] = { 205153 },
             ["givers"] = { 205153 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95772] = {
             ["area"] = "excavation-site",
@@ -53869,6 +57538,7 @@ return {
             ["next"] = 95795,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95773] = {
             ["area"] = "stranglethorn-vale",
@@ -53878,6 +57548,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95748,
+            ["races"] = 8589934770,
         },
         [95774] = {
             ["area"] = "the-barrens",
@@ -53887,6 +57558,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 4921,
+            ["races"] = 8589934770,
         },
         [95775] = {
             ["area"] = "the-drowned-city",
@@ -53896,6 +57568,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95770,
+            ["races"] = 8589934770,
         },
         [95776] = {
             ["area"] = "the-drowned-city",
@@ -53904,6 +57577,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 258924 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95786] = {
             ["area"] = "stranglethorn-vale",
@@ -53913,6 +57587,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 205,
+            ["races"] = 4294967373,
         },
         [95787] = {
             ["area"] = "the-drowned-city",
@@ -53922,6 +57597,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95786,
+            ["races"] = 4294967373,
         },
         [95788] = {
             ["area"] = "the-drowned-city",
@@ -53931,6 +57607,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95786,
+            ["races"] = 4294967373,
         },
         [95789] = {
             ["area"] = "the-drowned-city",
@@ -53947,6 +57624,7 @@ return {
             ["items"] = { 271972 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95791] = {
             ["area"] = "the-drowned-city",
@@ -53971,6 +57649,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 249229 },
             ["objects"] = {},
+            ["races"] = 77,
         },
         [95795] = {
             ["area"] = "excavation-site",
@@ -53980,6 +57659,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95772,
+            ["races"] = 4294967373,
         },
         [95798] = {
             ["area"] = "alterac-mountains",
@@ -53989,6 +57669,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95788,
+            ["races"] = 4294967373,
         },
         [95799] = {
             ["area"] = "ironforge",
@@ -53998,6 +57679,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95787,
+            ["races"] = 4294967373,
         },
         [958] = {
             ["area"] = "darkshore",
@@ -54006,6 +57688,7 @@ return {
             ["items"] = { 5360 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95805] = {
             ["area"] = "mulgore",
@@ -54015,6 +57698,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 755,
+            ["races"] = 8589934770,
         },
         [95809] = {
             ["area"] = "excavation-site",
@@ -54024,6 +57708,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95647,
+            ["races"] = 4294967373,
         },
         [95810] = {
             ["area"] = "excavation-site",
@@ -54033,6 +57718,7 @@ return {
             ["next"] = 98824,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95816] = {
             ["area"] = "redridge-mountains",
@@ -54042,6 +57728,7 @@ return {
             ["next"] = 95817,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95817] = {
             ["area"] = "ironforge",
@@ -54052,6 +57739,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95816,
+            ["races"] = 4294967373,
         },
         [95818] = {
             ["area"] = "ironforge",
@@ -54061,6 +57749,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95817,
+            ["races"] = 4294967373,
         },
         [95819] = {
             ["area"] = "the-barrens",
@@ -54070,6 +57759,7 @@ return {
             ["next"] = 95820,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95820] = {
             ["area"] = "orgrimmar",
@@ -54080,6 +57770,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95819,
+            ["races"] = 8589934770,
         },
         [95821] = {
             ["area"] = "orgrimmar",
@@ -54089,6 +57780,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95820,
+            ["races"] = 8589934770,
         },
         [95882] = {
             ["area"] = "riverglades",
@@ -54097,6 +57789,7 @@ return {
             ["items"] = { 268581 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95883] = {
             ["area"] = "silverpine-forest",
@@ -54141,6 +57834,7 @@ return {
             ["items"] = { 271425 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95913] = {
             ["area"] = "riverglades",
@@ -54151,6 +57845,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95561,
+            ["races"] = 4294967373,
         },
         [95924] = {
             ["area"] = "the-shapers-terrace",
@@ -54159,6 +57854,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 253215, 261786, 261813 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95925] = {
             ["area"] = "the-shapers-terrace",
@@ -54167,6 +57863,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 263277, 263458, 263460, 263461, 263462 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95926] = {
             ["area"] = "the-shapers-terrace",
@@ -54175,6 +57872,7 @@ return {
             ["items"] = { 271771 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95928] = {
             ["area"] = "the-shapers-terrace",
@@ -54183,6 +57881,7 @@ return {
             ["items"] = { 271894, 271898, 271902, 271912 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95934] = {
             ["area"] = "riverglades",
@@ -54199,6 +57898,7 @@ return {
             ["items"] = { 271612 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95936] = {
             ["area"] = "riverglades",
@@ -54207,6 +57907,7 @@ return {
             ["items"] = { 271613 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95943] = {
             ["area"] = "riverglades",
@@ -54216,6 +57917,7 @@ return {
             ["next"] = 96009,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95951] = {
             ["area"] = "riverglades",
@@ -54225,6 +57927,7 @@ return {
             ["next"] = 95955,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95955] = {
             ["area"] = "riverglades",
@@ -54234,6 +57937,7 @@ return {
             ["npcs"] = { 259046 },
             ["objects"] = {},
             ["prev"] = 95951,
+            ["races"] = 8589934770,
         },
         [95957] = {
             ["area"] = "riverglades",
@@ -54244,6 +57948,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95988,
+            ["races"] = 4294967373,
         },
         [95961] = {
             ["area"] = "riverglades",
@@ -54253,6 +57958,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95913,
+            ["races"] = 4294967373,
         },
         [95975] = {
             ["area"] = "riverglades",
@@ -54262,6 +57968,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95957,
+            ["races"] = 4294967373,
         },
         [95981] = {
             ["area"] = "silverpine-forest",
@@ -54271,6 +57978,7 @@ return {
             ["npcs"] = { 1888, 1889 },
             ["objects"] = {},
             ["prev"] = 482,
+            ["races"] = 8589934770,
         },
         [95982] = {
             ["area"] = "riverglades",
@@ -54288,6 +57996,7 @@ return {
             ["next"] = 95984,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95984] = {
             ["area"] = "riverglades",
@@ -54298,6 +58007,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95983,
+            ["races"] = 4294967373,
         },
         [95986] = {
             ["area"] = "riverglades",
@@ -54307,6 +58017,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95984,
+            ["races"] = 4294967373,
         },
         [95988] = {
             ["area"] = "riverglades",
@@ -54317,6 +58028,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95961,
+            ["races"] = 4294967373,
         },
         [95991] = {
             ["area"] = "riverglades",
@@ -54325,6 +58037,7 @@ return {
             ["items"] = { 271828 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [95992] = {
             ["area"] = "riverglades",
@@ -54333,6 +58046,7 @@ return {
             ["items"] = { 271828 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [95999] = {
             ["area"] = "redridge-mountains",
@@ -54341,15 +58055,19 @@ return {
             ["items"] = { 271872 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5901 },
+            ["exclusive"] = { 972 },
             ["givers"] = { 5895 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 100,
+            ["races"] = 8589934770,
         },
         [96003] = {
             ["area"] = "mount-hyjal",
@@ -54369,6 +58087,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95943,
+            ["races"] = 4294967373,
         },
         [96010] = {
             ["area"] = "shen-dralas",
@@ -54388,15 +58107,19 @@ return {
             ["npcs"] = { 260995, 260996 },
             ["objects"] = {},
             ["prev"] = 94886,
+            ["races"] = 4294967373,
         },
         [96016] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 6176 },
+            ["exclusive"] = { 79442 },
             ["givers"] = { 259023 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 79366,
+            ["races"] = 4294967373,
         },
         [96018] = {
             ["area"] = "shen-dralas",
@@ -54425,6 +58148,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95183,
+            ["races"] = 8589934770,
         },
         [96027] = {
             ["area"] = "riverglades",
@@ -54433,6 +58157,7 @@ return {
             ["items"] = { 271892 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96028] = {
             ["area"] = "riverglades",
@@ -54441,6 +58166,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 268831 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96060] = {
             ["area"] = "shen-dralas",
@@ -54493,6 +58219,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94832,
+            ["races"] = 4294967373,
         },
         [96078] = {
             ["area"] = "stranglethorn-vale",
@@ -54502,6 +58229,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95775,
+            ["races"] = 8589934770,
         },
         [96081] = {
             ["area"] = "riverglades",
@@ -54512,6 +58240,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94877,
+            ["races"] = 4294967373,
         },
         [96082] = {
             ["area"] = "riverglades",
@@ -54522,6 +58251,7 @@ return {
             ["npcs"] = { 263614 },
             ["objects"] = {},
             ["prev"] = 96081,
+            ["races"] = 4294967373,
         },
         [96083] = {
             ["area"] = "riverglades",
@@ -54532,6 +58262,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96082,
+            ["races"] = 4294967373,
         },
         [96084] = {
             ["area"] = "riverglades",
@@ -54542,6 +58273,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96083,
+            ["races"] = 4294967373,
         },
         [96085] = {
             ["area"] = "riverglades",
@@ -54551,6 +58283,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96084,
+            ["races"] = 4294967373,
         },
         [96088] = {
             ["area"] = "stranglethorn-vale",
@@ -54567,6 +58300,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96103] = {
             ["area"] = "riverglades",
@@ -54576,6 +58310,7 @@ return {
             ["next"] = 96104,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96104] = {
             ["area"] = "riverglades",
@@ -54586,6 +58321,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96103,
+            ["races"] = 8589934770,
         },
         [96105] = {
             ["area"] = "riverglades",
@@ -54595,6 +58331,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96104,
+            ["races"] = 8589934770,
         },
         [96107] = {
             ["area"] = "riverglades",
@@ -54604,6 +58341,7 @@ return {
             ["next"] = 96108,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96108] = {
             ["area"] = "riverglades",
@@ -54614,6 +58352,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96107,
+            ["races"] = 8589934770,
         },
         [96109] = {
             ["area"] = "riverglades",
@@ -54623,6 +58362,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96108,
+            ["races"] = 8589934770,
         },
         [96125] = {
             ["area"] = "riverglades",
@@ -54632,6 +58372,7 @@ return {
             ["next"] = 96126,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96126] = {
             ["area"] = "riverglades",
@@ -54642,6 +58383,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96125,
+            ["races"] = 4294967373,
         },
         [96130] = {
             ["area"] = "mulgore",
@@ -54651,6 +58393,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 757,
+            ["races"] = 8589934770,
         },
         [96131] = {
             ["area"] = "mount-hyjal",
@@ -54664,22 +58407,28 @@ return {
         },
         [96135] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 259023 },
+            ["exclusive"] = { 79366 },
             ["givers"] = { 259023 },
             ["items"] = { 212792 },
             ["next"] = 96016,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 79358,
+            ["races"] = 4294967373,
         },
         [96136] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5905 },
+            ["exclusive"] = { 1531, 1532 },
             ["givers"] = { 259119 },
             ["items"] = {},
             ["next"] = 79360,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96137] = {
             ["area"] = "duskwood",
@@ -54688,6 +58437,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 628, 923 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96138] = {
             ["area"] = "duskwood",
@@ -54696,6 +58446,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 212, 892 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96139] = {
             ["area"] = "duskwood",
@@ -54704,6 +58455,7 @@ return {
             ["items"] = { 281046 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96145] = {
             ["area"] = "mount-hyjal",
@@ -54720,6 +58472,7 @@ return {
             ["items"] = { 5339 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96222] = {
             ["area"] = "desolace",
@@ -54736,14 +58489,17 @@ return {
             ["items"] = { 273001 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96243] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 257446 },
             ["givers"] = { 258098, 258113 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4,
         },
         [96246] = {
             ["area"] = "blackmaw-hold",
@@ -54780,6 +58536,7 @@ return {
             ["next"] = 96261,
             ["npcs"] = { 264079, 264083 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96260] = {
             ["area"] = "mulgore",
@@ -54788,6 +58545,7 @@ return {
             ["items"] = { 273181 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96261] = {
             ["area"] = "mulgore",
@@ -54797,6 +58555,7 @@ return {
             ["npcs"] = { 264082 },
             ["objects"] = {},
             ["prev"] = 96259,
+            ["races"] = 8589934770,
         },
         [96262] = {
             ["area"] = "mount-hyjal",
@@ -54809,6 +58568,7 @@ return {
         },
         [96264] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 259023 },
             ["givers"] = { 259023 },
             ["items"] = { 274463 },
@@ -54816,6 +58576,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94789,
+            ["races"] = 4294967373,
         },
         [96294] = {
             ["area"] = "mulgore",
@@ -54824,6 +58585,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96296] = {
             ["area"] = "mount-hyjal",
@@ -54840,6 +58602,7 @@ return {
             ["items"] = { 5382 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96301] = {
             ["area"] = "mount-hyjal",
@@ -54894,6 +58657,7 @@ return {
             ["npcs"] = { 255373, 255995 },
             ["objects"] = {},
             ["prev"] = 95285,
+            ["races"] = 8589934770,
         },
         [96334] = {
             ["area"] = "alcaz-prison",
@@ -54903,6 +58667,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95285,
+            ["races"] = 8589934770,
         },
         [96335] = {
             ["area"] = "alcaz-prison",
@@ -54939,28 +58704,34 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95454,
+            ["races"] = 8589934770,
         },
         [96376] = {
             ["area"] = "alcaz-prison",
             ["enders"] = { 3230 },
+            ["exclusive"] = { 96377, 96379 },
             ["givers"] = { 3230 },
             ["items"] = { 274041 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96337,
+            ["races"] = 8589934770,
         },
         [96377] = {
             ["area"] = "alcaz-prison",
             ["enders"] = { 6946 },
+            ["exclusive"] = { 96376, 96379 },
             ["givers"] = { 6946 },
             ["items"] = { 274041 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96337,
+            ["races"] = 4294967373,
         },
         [96379] = {
             ["area"] = "alcaz-prison",
             ["enders"] = { 214954 },
+            ["exclusive"] = { 96376, 96377 },
             ["givers"] = { 214954 },
             ["items"] = {},
             ["npcs"] = {},
@@ -54975,6 +58746,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95198,
+            ["races"] = 4294967373,
         },
         [96383] = {
             ["area"] = "the-barrens",
@@ -54992,6 +58764,7 @@ return {
             ["npcs"] = { 6123 },
             ["objects"] = {},
             ["prev"] = 96392,
+            ["races"] = 4294967373,
         },
         [96391] = {
             ["area"] = "dun-morogh",
@@ -55001,6 +58774,7 @@ return {
             ["next"] = 96393,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96392] = {
             ["area"] = "dun-morogh",
@@ -55011,6 +58785,7 @@ return {
             ["npcs"] = { 264936 },
             ["objects"] = {},
             ["prev"] = 96408,
+            ["races"] = 4294967373,
         },
         [96393] = {
             ["area"] = "hall-of-thanes",
@@ -55020,6 +58795,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96391,
+            ["races"] = 4294967373,
         },
         [96394] = {
             ["area"] = "hall-of-thanes",
@@ -55028,6 +58804,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 263389, 263390 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96395] = {
             ["area"] = "hall-of-thanes",
@@ -55046,6 +58823,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 838,
+            ["races"] = 8589934770,
         },
         [96403] = {
             ["area"] = "hall-of-thanes",
@@ -55057,12 +58835,14 @@ return {
         },
         [96408] = {
             ["area"] = "dun-morogh",
+            ["breadcrumb"] = true,
             ["enders"] = { 264936 },
             ["givers"] = { 1376 },
             ["items"] = {},
             ["next"] = 96392,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96435] = {
             ["area"] = "mount-hyjal",
@@ -55082,6 +58862,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92593,
+            ["races"] = 4294967373,
         },
         [965] = {
             ["area"] = "darkshore",
@@ -55091,6 +58872,7 @@ return {
             ["next"] = 966,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96529] = {
             ["area"] = "mount-hyjal",
@@ -55100,6 +58882,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96494,
+            ["races"] = 4294967373,
         },
         [96550] = {
             ["area"] = "mount-hyjal",
@@ -55128,6 +58911,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92064,
+            ["races"] = 4294967373,
         },
         [96561] = {
             ["area"] = "mount-hyjal",
@@ -55147,6 +58931,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 965,
+            ["races"] = 4294967373,
         },
         [96601] = {
             ["area"] = "mount-hyjal",
@@ -55163,6 +58948,7 @@ return {
             ["items"] = { 274979 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96622] = {
             ["area"] = "mount-hyjal",
@@ -55172,6 +58958,7 @@ return {
             ["npcs"] = { 265862, 265895 },
             ["objects"] = {},
             ["prev"] = 96616,
+            ["races"] = 8589934770,
         },
         [9664] = {
             ["area"] = "eastern-plaguelands",
@@ -55180,6 +58967,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 17689, 17690, 17696, 17698 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [9665] = {
             ["area"] = "eastern-plaguelands",
@@ -55188,6 +58976,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 17689, 17690, 17696, 17698 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96666] = {
             ["area"] = "mount-hyjal",
@@ -55204,6 +58993,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 265962 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96676] = {
             ["area"] = "mount-hyjal",
@@ -55213,6 +59003,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96529,
+            ["races"] = 4294967373,
         },
         [967] = {
             ["area"] = "darkshore",
@@ -55223,6 +59014,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 966,
+            ["races"] = 4294967373,
         },
         [96771] = {
             ["area"] = "kroldok-stronghold",
@@ -55231,6 +59023,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 268423 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96772] = {
             ["area"] = "alcaz-prison",
@@ -55239,6 +59032,7 @@ return {
             ["items"] = { 276890 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96773] = {
             ["area"] = "razorfen-downs",
@@ -55247,6 +59041,7 @@ return {
             ["items"] = { 276916 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96774] = {
             ["area"] = "the-drowned-city",
@@ -55255,6 +59050,7 @@ return {
             ["items"] = { 276894 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96776] = {
             ["area"] = "maraudon",
@@ -55263,6 +59059,7 @@ return {
             ["items"] = { 277140 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96796] = {
             ["area"] = "mount-hyjal",
@@ -55272,6 +59069,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94479,
+            ["races"] = 77,
         },
         [96797] = {
             ["area"] = "blasted-lands",
@@ -55281,6 +59079,7 @@ return {
             ["next"] = 96798,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96798] = {
             ["area"] = "blasted-lands",
@@ -55291,6 +59090,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96797,
+            ["races"] = 4294967373,
         },
         [96799] = {
             ["area"] = "blasted-lands",
@@ -55301,6 +59101,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96811,
+            ["races"] = 4294967373,
         },
         [968] = {
             ["area"] = "darkshore",
@@ -55309,6 +59110,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96800] = {
             ["area"] = "scarlet-monastery",
@@ -55317,6 +59119,7 @@ return {
             ["items"] = { 273169 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96811] = {
             ["area"] = "blasted-lands",
@@ -55327,6 +59130,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96798,
+            ["races"] = 4294967373,
         },
         [96821] = {
             ["area"] = "durotar",
@@ -55335,6 +59139,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 266849, 266850 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96822] = {
             ["area"] = "durotar",
@@ -55343,6 +59148,7 @@ return {
             ["items"] = { 275713, 275716, 275717 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96825] = {
             ["area"] = "durotar",
@@ -55351,22 +59157,27 @@ return {
             ["items"] = { 275718 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96830] = {
             ["area"] = "mount-hyjal",
             ["enders"] = { 244512 },
+            ["exclusive"] = { 96833 },
             ["givers"] = { 266802 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96833] = {
             ["area"] = "mount-hyjal",
             ["enders"] = { 256222 },
+            ["exclusive"] = { 96830 },
             ["givers"] = { 266803 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [96873] = {
             ["area"] = "durotar",
@@ -55375,6 +59186,8 @@ return {
             ["items"] = { 247884 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["skill"] = true,
         },
         [96874] = {
             ["area"] = "durotar",
@@ -55383,6 +59196,8 @@ return {
             ["items"] = { 3470, 275719 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["skill"] = true,
         },
         [96875] = {
             ["area"] = "durotar",
@@ -55391,6 +59206,8 @@ return {
             ["items"] = { 4231, 275720 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["skill"] = true,
         },
         [96876] = {
             ["area"] = "durotar",
@@ -55399,6 +59216,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96877] = {
             ["area"] = "durotar",
@@ -55407,6 +59225,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96895] = {
             ["area"] = "tirisfal-glades",
@@ -55415,6 +59234,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96896] = {
             ["area"] = "tirisfal-glades",
@@ -55425,6 +59245,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96899,
+            ["races"] = 8589934770,
         },
         [96897] = {
             ["area"] = "tirisfal-glades",
@@ -55434,6 +59255,7 @@ return {
             ["npcs"] = { 267006, 275437 },
             ["objects"] = {},
             ["prev"] = 96895,
+            ["races"] = 8589934770,
         },
         [96898] = {
             ["area"] = "tirisfal-glades",
@@ -55443,6 +59265,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96895,
+            ["races"] = 8589934770,
         },
         [96899] = {
             ["area"] = "tirisfal-glades",
@@ -55452,6 +59275,7 @@ return {
             ["next"] = 96896,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [969] = {
             ["area"] = "winterspring",
@@ -55472,6 +59296,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 93773,
+            ["races"] = 77,
         },
         [96931] = {
             ["area"] = "mount-hyjal",
@@ -55550,10 +59375,12 @@ return {
         [96982] = {
             ["area"] = "mulgore",
             ["enders"] = { 3685 },
+            ["exclusive"] = { 95511, 96989, 96994, 96996, 96997, 97017, 97045, 97046, 97171, 97446, 98166, 99326 },
             ["givers"] = { 3685 },
             ["items"] = {},
             ["npcs"] = { 267216, 267226, 267227 },
             ["objects"] = {},
+            ["races"] = 32,
         },
         [96983] = {
             ["area"] = "mount-hyjal",
@@ -55567,12 +59394,14 @@ return {
         [96984] = {
             ["area"] = "city-of-dalaran",
             ["enders"] = { 2410 },
+            ["exclusive"] = { 92458 },
             ["givers"] = { 269127 },
             ["items"] = { 251961 },
             ["next"] = 97287,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92434,
+            ["races"] = 8589934770,
         },
         [96986] = {
             ["area"] = "city-of-dalaran",
@@ -55581,6 +59410,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 247126 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96987] = {
             ["area"] = "city-of-dalaran",
@@ -55589,6 +59419,7 @@ return {
             ["items"] = { 275996 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96988] = {
             ["area"] = "city-of-dalaran",
@@ -55597,14 +59428,17 @@ return {
             ["items"] = { 275997 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96989] = {
             ["area"] = "durotar",
             ["enders"] = { 7952 },
+            ["exclusive"] = { 95511, 96982, 96994, 96996, 96997, 97017, 97045, 97046, 97171, 97446, 98166, 99326 },
             ["givers"] = { 7952 },
             ["items"] = {},
             ["npcs"] = { 267291, 267297, 267298 },
             ["objects"] = {},
+            ["races"] = 128,
         },
         [96991] = {
             ["area"] = "mount-hyjal",
@@ -55624,30 +59458,37 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92014,
+            ["races"] = 4294967373,
         },
         [96994] = {
             ["area"] = "orgrimmar",
             ["enders"] = { 3362 },
+            ["exclusive"] = { 95511, 96982, 96989, 96996, 96997, 97017, 97045, 97046, 97171, 97446, 98166, 99326 },
             ["givers"] = { 3362 },
             ["items"] = {},
             ["npcs"] = { 267299, 267300, 267301, 267302 },
             ["objects"] = {},
+            ["races"] = 2,
         },
         [96996] = {
             ["area"] = "zephras-isle",
             ["enders"] = { 265756 },
+            ["exclusive"] = { 95511, 96982, 96989, 96994, 96997, 97017, 97045, 97046, 97171, 97446, 98166, 99326 },
             ["givers"] = { 265756 },
             ["items"] = {},
             ["npcs"] = { 267304, 267305, 267306 },
             ["objects"] = {},
+            ["races"] = 12884901888,
         },
         [96997] = {
             ["area"] = "tirisfal-glades",
             ["enders"] = { 4731 },
+            ["exclusive"] = { 95511, 96982, 96989, 96994, 96996, 97017, 97045, 97046, 97171, 97446, 98166, 99326 },
             ["givers"] = { 4731 },
             ["items"] = {},
             ["npcs"] = { 267354, 267357, 267358, 267364 },
             ["objects"] = {},
+            ["races"] = 16,
         },
         [96998] = {
             ["area"] = "mount-hyjal",
@@ -55657,6 +59498,7 @@ return {
             ["next"] = 96999,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [96999] = {
             ["area"] = "mount-hyjal",
@@ -55666,6 +59508,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96998,
+            ["races"] = 8589934770,
         },
         [97] = {
             ["area"] = "duskwood",
@@ -55676,6 +59519,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 80,
+            ["races"] = 4294967373,
         },
         [970] = {
             ["area"] = "darkshore",
@@ -55685,6 +59529,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 967,
+            ["races"] = 4294967373,
         },
         [97000] = {
             ["area"] = "mount-hyjal",
@@ -55694,6 +59539,7 @@ return {
             ["next"] = 97001,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97001] = {
             ["area"] = "mount-hyjal",
@@ -55703,6 +59549,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97000,
+            ["races"] = 8589934770,
         },
         [97003] = {
             ["area"] = "the-barrens",
@@ -55711,6 +59558,7 @@ return {
             ["items"] = { 276070 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97005] = {
             ["area"] = "the-barrens",
@@ -55719,6 +59567,7 @@ return {
             ["items"] = { 276070 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [97006] = {
             ["area"] = "mount-hyjal",
@@ -55728,6 +59577,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97001,
+            ["races"] = 8589934770,
         },
         [97007] = {
             ["area"] = "mount-hyjal",
@@ -55737,6 +59587,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97006,
+            ["races"] = 8589934770,
         },
         [97009] = {
             ["area"] = "mount-hyjal",
@@ -55759,18 +59610,22 @@ return {
         [97017] = {
             ["area"] = "dun-morogh",
             ["enders"] = { 1261 },
+            ["exclusive"] = { 95511, 96982, 96989, 96994, 96996, 96997, 97045, 97046, 97171, 97446, 98166, 99326 },
             ["givers"] = { 1261 },
             ["items"] = {},
             ["npcs"] = { 267473, 267474, 267475 },
             ["objects"] = {},
+            ["races"] = 4,
         },
         [97018] = {
             ["area"] = "dun-morogh",
             ["enders"] = { 1261 },
+            ["exclusive"] = { 97074, 97170, 97188, 97194, 97200, 97203, 97204, 97205 },
             ["givers"] = { 4772 },
             ["items"] = {},
             ["npcs"] = { 4772 },
             ["objects"] = {},
+            ["races"] = 4,
         },
         [97029] = {
             ["area"] = "zephras-isle",
@@ -55784,18 +59639,22 @@ return {
         [97045] = {
             ["area"] = "elwynn-forest",
             ["enders"] = { 384 },
+            ["exclusive"] = { 95511, 96982, 96989, 96994, 96996, 96997, 97017, 97046, 97171, 97446, 98166, 99326 },
             ["givers"] = { 384 },
             ["items"] = {},
             ["npcs"] = { 267674, 267677, 267678 },
             ["objects"] = {},
+            ["races"] = 1,
         },
         [97046] = {
             ["area"] = "dun-morogh",
             ["enders"] = { 7955 },
+            ["exclusive"] = { 95511, 96982, 96989, 96994, 96996, 96997, 97017, 97045, 97171, 97446, 98166, 99326 },
             ["givers"] = { 7955 },
             ["items"] = {},
             ["npcs"] = { 267683, 267684, 267687, 267688 },
             ["objects"] = {},
+            ["races"] = 64,
         },
         [97047] = {
             ["area"] = "stranglethorn-vale",
@@ -55822,14 +59681,17 @@ return {
             ["items"] = { 276235 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97074] = {
             ["area"] = "darnassus",
             ["enders"] = { 4730 },
+            ["exclusive"] = { 97018, 97170, 97188, 97194, 97200, 97203, 97204, 97205 },
             ["givers"] = { 4753 },
             ["items"] = {},
             ["npcs"] = { 4753 },
             ["objects"] = {},
+            ["races"] = 8,
         },
         [971] = {
             ["area"] = "blackfathom-deeps",
@@ -55838,14 +59700,17 @@ return {
             ["items"] = { 5359 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [97119] = {
             ["area"] = "mount-hyjal",
             ["enders"] = { 244512 },
+            ["exclusive"] = { 92433 },
             ["givers"] = { 244512 },
             ["items"] = { 250065 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97130] = {
             ["area"] = "the-drowned-city",
@@ -55854,39 +59719,49 @@ return {
             ["items"] = { 276894 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [97168] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 258098 },
             ["givers"] = { 258098 },
             ["items"] = { 12800, 18335 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [97169] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 258098 },
+            ["exclusive"] = { 8258 },
             ["givers"] = { 258098 },
             ["items"] = { 18880 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97168,
+            ["races"] = 77,
         },
         [97170] = {
             ["area"] = "elwynn-forest",
             ["enders"] = { 384 },
+            ["exclusive"] = { 97018, 97074, 97188, 97194, 97200, 97203, 97204, 97205 },
             ["givers"] = { 4732 },
             ["items"] = {},
             ["npcs"] = { 4732 },
             ["objects"] = {},
+            ["races"] = 1,
         },
         [97171] = {
             ["area"] = "wetlands",
             ["enders"] = { 1460 },
+            ["exclusive"] = { 95511, 96982, 96989, 96994, 96996, 96997, 97017, 97045, 97046, 97446, 98166, 99326 },
             ["givers"] = { 1460 },
             ["items"] = {},
             ["npcs"] = { 268313, 268314, 268316, 268318 },
             ["objects"] = {},
+            ["races"] = 1,
         },
         [97173] = {
             ["area"] = "blackmaw-hold",
@@ -55895,22 +59770,27 @@ return {
             ["items"] = { 276893 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [97188] = {
             ["area"] = "dun-morogh",
             ["enders"] = { 7955 },
+            ["exclusive"] = { 97018, 97074, 97170, 97194, 97200, 97203, 97204, 97205 },
             ["givers"] = { 7954 },
             ["items"] = {},
             ["npcs"] = { 7954 },
             ["objects"] = {},
+            ["races"] = 64,
         },
         [97194] = {
             ["area"] = "orgrimmar",
             ["enders"] = { 3362 },
+            ["exclusive"] = { 97018, 97074, 97170, 97188, 97200, 97203, 97204, 97205 },
             ["givers"] = { 4752 },
             ["items"] = {},
             ["npcs"] = { 4752 },
             ["objects"] = {},
+            ["races"] = 2,
         },
         [97196] = {
             ["area"] = "razorfen-downs",
@@ -55919,6 +59799,7 @@ return {
             ["items"] = { 276916 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97197] = {
             ["area"] = "blackrock-depths",
@@ -55927,6 +59808,7 @@ return {
             ["items"] = { 277129 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97198] = {
             ["area"] = "blackmaw-hold",
@@ -55935,46 +59817,59 @@ return {
             ["items"] = { 276893 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [972] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 5901 },
+            ["exclusive"] = { 96 },
             ["givers"] = { 5901 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [97200] = {
             ["area"] = "orgrimmar",
             ["enders"] = { 7952 },
+            ["exclusive"] = { 97018, 97074, 97170, 97188, 97194, 97203, 97204, 97205 },
             ["givers"] = { 7953 },
             ["items"] = {},
             ["npcs"] = { 7953 },
             ["objects"] = {},
+            ["races"] = 128,
         },
         [97203] = {
             ["area"] = "tirisfal-glades",
             ["enders"] = { 4731 },
+            ["exclusive"] = { 97018, 97074, 97170, 97188, 97194, 97200, 97204, 97205 },
             ["givers"] = { 4773 },
             ["items"] = {},
             ["npcs"] = { 4773 },
             ["objects"] = {},
+            ["races"] = 16,
         },
         [97204] = {
             ["area"] = "mulgore",
             ["enders"] = { 3685 },
+            ["exclusive"] = { 97018, 97074, 97170, 97188, 97194, 97200, 97203, 97205 },
             ["givers"] = { 3690 },
             ["items"] = {},
             ["npcs"] = { 3690 },
             ["objects"] = {},
+            ["races"] = 32,
         },
         [97205] = {
             ["area"] = "zephras-isle",
             ["enders"] = { 265756 },
+            ["exclusive"] = { 97018, 97074, 97170, 97188, 97194, 97200, 97203, 97204 },
             ["givers"] = { 265756 },
             ["items"] = {},
             ["npcs"] = { 265756 },
             ["objects"] = {},
+            ["races"] = 12884901888,
         },
         [97220] = {
             ["area"] = "stormwind-city",
@@ -55984,6 +59879,7 @@ return {
             ["next"] = 97222,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [97222] = {
             ["area"] = "stormwind-city",
@@ -55993,6 +59889,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 460004 },
             ["prev"] = 97220,
+            ["races"] = 4294967373,
         },
         [97223] = {
             ["area"] = "durotar",
@@ -56001,6 +59898,7 @@ return {
             ["items"] = { 277128 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97225] = {
             ["area"] = "durotar",
@@ -56009,6 +59907,7 @@ return {
             ["items"] = { 277135 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97234] = {
             ["area"] = "stormwind-city",
@@ -56018,6 +59917,7 @@ return {
             ["next"] = 97237,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [97236] = {
             ["area"] = "teldrassil",
@@ -56026,6 +59926,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [97237] = {
             ["area"] = "stormwind-city",
@@ -56035,6 +59936,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97234,
+            ["races"] = 4294967373,
         },
         [97242] = {
             ["area"] = "orgrimmar",
@@ -56044,19 +59946,24 @@ return {
             ["next"] = 97275,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97243] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 268592 },
+            ["exclusive"] = { 1524 },
             ["givers"] = { 252382, 254082 },
             ["items"] = {},
             ["next"] = 97244,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98517,
+            ["races"] = 8589934592,
         },
         [97244] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 268592 },
             ["givers"] = { 268592 },
             ["items"] = { 277267 },
@@ -56064,9 +59971,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97243,
+            ["races"] = 8589934592,
         },
         [97245] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 268592 },
             ["givers"] = { 268592 },
             ["items"] = { 277269 },
@@ -56074,6 +59983,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97244,
+            ["races"] = 8589934592,
         },
         [97246] = {
             ["area"] = "orgrimmar",
@@ -56083,6 +59993,7 @@ return {
             ["next"] = 97249,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97249] = {
             ["area"] = "orgrimmar",
@@ -56093,6 +60004,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97246,
+            ["races"] = 8589934770,
         },
         [97250] = {
             ["area"] = "the-barrens",
@@ -56101,6 +60013,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 268622, 268623 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97253] = {
             ["area"] = "the-barrens",
@@ -56112,12 +60025,14 @@ return {
         },
         [97257] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 252382 },
             ["givers"] = { 268592 },
             ["items"] = {},
             ["npcs"] = { 268679, 268762 },
             ["objects"] = {},
             ["prev"] = 97245,
+            ["races"] = 8589934592,
         },
         [97263] = {
             ["area"] = "ironforge",
@@ -56126,6 +60041,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [97264] = {
             ["area"] = "winterspring",
@@ -56134,6 +60050,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 7445 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97265] = {
             ["area"] = "desolace",
@@ -56142,6 +60059,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 4670, 4671, 4672, 4674, 4675 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97275] = {
             ["area"] = "orgrimmar",
@@ -56151,6 +60069,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97242,
+            ["races"] = 8589934770,
         },
         [97279] = {
             ["area"] = "durotar",
@@ -56159,6 +60078,7 @@ return {
             ["items"] = { 277653 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97281] = {
             ["area"] = "durotar",
@@ -56186,15 +60106,18 @@ return {
             ["npcs"] = { 4663, 4664, 4665, 4666 },
             ["objects"] = {},
             ["prev"] = 1465,
+            ["races"] = 4294967373,
         },
         [97286] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 211022 },
             ["givers"] = { 211022 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 78124,
+            ["races"] = 178,
         },
         [97287] = {
             ["area"] = "alterac-mountains",
@@ -56204,6 +60127,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92458,
+            ["races"] = 8589934770,
         },
         [97288] = {
             ["area"] = "ruins-of-lordaeron",
@@ -56213,6 +60137,7 @@ return {
             ["next"] = 97289,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97289] = {
             ["area"] = "ruins-of-lordaeron",
@@ -56223,6 +60148,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97288,
+            ["races"] = 8589934770,
         },
         [97290] = {
             ["area"] = "undercity",
@@ -56233,6 +60159,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97289,
+            ["races"] = 8589934770,
         },
         [97291] = {
             ["area"] = "ruins-of-lordaeron",
@@ -56243,6 +60170,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97290,
+            ["races"] = 8589934770,
         },
         [97292] = {
             ["area"] = "ruins-of-lordaeron",
@@ -56252,6 +60180,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 460007 },
             ["prev"] = 97291,
+            ["races"] = 8589934770,
         },
         [973] = {
             ["area"] = "darkshore",
@@ -56262,14 +60191,17 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 970,
+            ["races"] = 4294967373,
         },
         [97319] = {
             ["area"] = "western-plaguelands",
             ["enders"] = { 266802 },
+            ["exclusive"] = { 92842 },
             ["givers"] = { 10839 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97326] = {
             ["area"] = "orgrimmar",
@@ -56279,6 +60211,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97249,
+            ["races"] = 8589934770,
         },
         [97327] = {
             ["area"] = "blackmaw-hold",
@@ -56330,6 +60263,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1205,
+            ["races"] = 8589934770,
         },
         [97386] = {
             ["area"] = "stranglethorn-vale",
@@ -56339,6 +60273,7 @@ return {
             ["npcs"] = { 678, 679, 709, 710 },
             ["objects"] = {},
             ["prev"] = 569,
+            ["races"] = 8589934770,
         },
         [974] = {
             ["area"] = "ungoro-crater",
@@ -56356,6 +60291,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 7449 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97404] = {
             ["area"] = "winterspring",
@@ -56365,6 +60301,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97264,
+            ["races"] = 8589934770,
         },
         [97405] = {
             ["area"] = "stranglethorn-vale",
@@ -56373,44 +60310,56 @@ return {
             ["items"] = {},
             ["npcs"] = { 678, 679, 709, 710 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [97411] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 2,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 8913, 8914, 8915, 8916, 8917, 8918, 8919, 8920, 84155, 84156, 84157, 84158, 84159, 84160, 84161, 84162 },
             ["givers"] = { 230317 },
             ["items"] = { 16722, 22381 },
             ["next"] = 8923,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97412] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 2,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 84171, 84172, 84173, 84174, 84175, 84176, 84177, 84178 },
             ["givers"] = { 230317 },
             ["items"] = { 16723, 16724 },
             ["next"] = 8930,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8978,
+            ["races"] = 8589934770,
         },
         [97413] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 2,
             ["enders"] = { 230317 },
+            ["exclusive"] = { 84179, 84180, 84181, 84182, 84183, 84184, 84186, 84187, 84188, 84189, 84190, 84191, 84192, 84194, 97449 },
             ["givers"] = { 16016 },
             ["items"] = { 16725, 16728, 16729 },
             ["next"] = 8960,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 8589934770,
         },
         [97414] = {
             ["area"] = "orgrimmar",
+            ["classes"] = 2,
             ["enders"] = { 230317 },
             ["givers"] = { 230317 },
             ["items"] = { 16726, 16727 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8998,
+            ["races"] = 8589934770,
         },
         [97420] = {
             ["area"] = "stranglethorn-vale",
@@ -56419,52 +60368,66 @@ return {
             ["items"] = { 277986 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [97446] = {
             ["area"] = "stonetalon-mountains",
             ["enders"] = { 269152 },
+            ["exclusive"] = { 95511, 96982, 96989, 96994, 96996, 96997, 97017, 97045, 97046, 97171, 98166, 99326 },
             ["givers"] = { 269152 },
             ["items"] = {},
             ["npcs"] = { 269138, 269139, 269140, 269141 },
             ["objects"] = {},
+            ["races"] = 32,
         },
         [97447] = {
             ["area"] = "ironforge",
+            ["classes"] = 64,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 8905, 8906, 8907, 8908, 8909, 8910, 8911, 8912, 84147, 84148, 84149, 84150, 84151, 84152, 84153, 84154 },
             ["givers"] = { 230319 },
             ["items"] = { 16671, 21928 },
             ["next"] = 8922,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [97448] = {
             ["area"] = "ironforge",
+            ["classes"] = 64,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 84163, 84164, 84165, 84166, 84167, 84168, 84169, 84170 },
             ["givers"] = { 230319 },
             ["items"] = { 16672, 16673 },
             ["next"] = 8929,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8977,
+            ["races"] = 4294967373,
         },
         [97449] = {
             ["area"] = "ironforge",
+            ["classes"] = 64,
             ["enders"] = { 230319 },
+            ["exclusive"] = { 84179, 84180, 84181, 84182, 84183, 84184, 84186, 84187, 84188, 84189, 84190, 84191, 84192, 84194, 97413 },
             ["givers"] = { 16016 },
             ["items"] = { 16668, 16669, 16670 },
             ["next"] = 8960,
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 9015,
+            ["races"] = 4294967373,
         },
         [97450] = {
             ["area"] = "ironforge",
+            ["classes"] = 64,
             ["enders"] = { 230319 },
             ["givers"] = { 230319 },
             ["items"] = { 16666, 16667 },
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 8997,
+            ["races"] = 4294967373,
         },
         [97453] = {
             ["area"] = "stranglethorn-vale",
@@ -56473,6 +60436,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 269175 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97485] = {
             ["area"] = "thunder-bluff",
@@ -56481,6 +60445,7 @@ return {
             ["items"] = { 278078 },
             ["npcs"] = {},
             ["objects"] = { 665373 },
+            ["races"] = 8589934770,
         },
         [97490] = {
             ["area"] = "mount-hyjal",
@@ -56510,18 +60475,22 @@ return {
         [97534] = {
             ["area"] = "tanaris",
             ["enders"] = { 11756 },
+            ["exclusive"] = { 97536 },
             ["givers"] = { 11756 },
             ["items"] = { 278191 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97536] = {
             ["area"] = "tanaris",
             ["enders"] = { 14743 },
+            ["exclusive"] = { 97534 },
             ["givers"] = { 14743 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [97538] = {
             ["area"] = "stonetalon-mountains",
@@ -56530,6 +60499,7 @@ return {
             ["items"] = { 278201 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97539] = {
             ["area"] = "arathi-highlands",
@@ -56539,6 +60509,7 @@ return {
             ["next"] = 92519,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97540] = {
             ["area"] = "tanaris",
@@ -56555,6 +60526,7 @@ return {
             ["items"] = { 278242, 278243, 278244 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [976] = {
             ["area"] = "ashenvale",
@@ -56564,6 +60536,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 973,
+            ["races"] = 4294967373,
         },
         [97617] = {
             ["area"] = "badlands",
@@ -56572,6 +60545,7 @@ return {
             ["items"] = { 278402, 278403, 278404 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [97663] = {
             ["area"] = "badlands",
@@ -56580,6 +60554,7 @@ return {
             ["items"] = { 278515 },
             ["npcs"] = {},
             ["objects"] = { 668003, 668004 },
+            ["races"] = 8589934770,
         },
         [977] = {
             ["area"] = "winterspring",
@@ -56607,6 +60582,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 84377,
+            ["races"] = 4294967373,
         },
         [97884] = {
             ["area"] = "riverglades",
@@ -56615,6 +60591,7 @@ return {
             ["items"] = { 278868 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97891] = {
             ["area"] = "undercity",
@@ -56623,15 +60600,18 @@ return {
             ["items"] = {},
             ["npcs"] = { 11044 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97894] = {
             ["area"] = "darkshore",
+            ["breadcrumb"] = true,
             ["enders"] = { 6301 },
             ["givers"] = { 7232 },
             ["items"] = {},
             ["next"] = 982,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [97914] = {
             ["area"] = "stormwind-city",
@@ -56641,6 +60621,7 @@ return {
             ["next"] = 97926,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [97926] = {
             ["area"] = "darkshore",
@@ -56650,6 +60631,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97914,
+            ["races"] = 4294967373,
         },
         [97977] = {
             ["area"] = "teldrassil",
@@ -56659,6 +60641,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 458,
+            ["races"] = 4294967373,
         },
         [97985] = {
             ["area"] = "undercity",
@@ -56667,6 +60650,7 @@ return {
             ["items"] = { 279186 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [97986] = {
             ["area"] = "eastern-plaguelands",
@@ -56681,20 +60665,24 @@ return {
         [97987] = {
             ["area"] = "eastern-plaguelands",
             ["enders"] = { 270112 },
+            ["exclusive"] = { 97988 },
             ["givers"] = { 11706 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98109,
+            ["races"] = 4294967373,
         },
         [97988] = {
             ["area"] = "eastern-plaguelands",
             ["enders"] = { 255679 },
+            ["exclusive"] = { 97987 },
             ["givers"] = { 11706 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98109,
+            ["races"] = 8589934770,
         },
         [98] = {
             ["area"] = "duskwood",
@@ -56704,6 +60692,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97,
+            ["races"] = 4294967373,
         },
         [980] = {
             ["area"] = "ungoro-crater",
@@ -56723,6 +60712,7 @@ return {
             ["npcs"] = { 2181, 2182, 2183 },
             ["objects"] = {},
             ["prev"] = 950,
+            ["races"] = 4294967373,
         },
         [98021] = {
             ["area"] = "westfall",
@@ -56732,6 +60722,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 94947,
+            ["races"] = 4294967296,
         },
         [98024] = {
             ["area"] = "the-barrens",
@@ -56741,6 +60732,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95350,
+            ["races"] = 8589934592,
         },
         [98025] = {
             ["area"] = "darkshore",
@@ -56749,6 +60741,7 @@ return {
             ["items"] = { 281038 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98027] = {
             ["area"] = "ashenvale",
@@ -56757,6 +60750,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98028] = {
             ["area"] = "darkshore",
@@ -56765,6 +60759,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98042] = {
             ["area"] = "darkshore",
@@ -56774,6 +60769,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 949,
+            ["races"] = 4294967373,
         },
         [98046] = {
             ["area"] = "teldrassil",
@@ -56784,6 +60780,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 935,
+            ["races"] = 4294967373,
         },
         [98059] = {
             ["area"] = "hillsbrad-foothills",
@@ -56792,6 +60789,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98065] = {
             ["area"] = "teldrassil",
@@ -56801,6 +60799,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98046,
+            ["races"] = 4294967373,
         },
         [98067] = {
             ["area"] = "darnassus",
@@ -56809,6 +60808,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 270418, 270419, 270420, 270421 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98069] = {
             ["area"] = "thousand-needles",
@@ -56817,6 +60817,7 @@ return {
             ["items"] = { 279383 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98070] = {
             ["area"] = "thousand-needles",
@@ -56825,6 +60826,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 4100, 4101, 4104 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98071] = {
             ["area"] = "hillsbrad-foothills",
@@ -56833,6 +60835,7 @@ return {
             ["items"] = { 279389 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98072] = {
             ["area"] = "wetlands",
@@ -56843,6 +60846,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 471,
+            ["races"] = 4294967373,
         },
         [98093] = {
             ["area"] = "the-barrens",
@@ -56851,6 +60855,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 3238, 4128 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98094] = {
             ["area"] = "hillsbrad-foothills",
@@ -56861,6 +60866,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 528,
+            ["races"] = 8589934770,
         },
         [98095] = {
             ["area"] = "hillsbrad-foothills",
@@ -56870,6 +60876,7 @@ return {
             ["npcs"] = { 270573, 270574, 270575 },
             ["objects"] = {},
             ["prev"] = 98094,
+            ["races"] = 8589934770,
         },
         [98096] = {
             ["area"] = "azshara",
@@ -56879,6 +60886,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98067,
+            ["races"] = 4294967373,
         },
         [981] = {
             ["area"] = "darkshore",
@@ -56888,6 +60896,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 1143,
+            ["races"] = 4294967373,
         },
         [98109] = {
             ["area"] = "eastern-plaguelands",
@@ -56906,6 +60915,7 @@ return {
             ["next"] = 98156,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98156] = {
             ["area"] = "thousand-needles",
@@ -56915,14 +60925,17 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98155,
+            ["races"] = 4294967373,
         },
         [98166] = {
             ["area"] = "wetlands",
             ["enders"] = { 4885 },
+            ["exclusive"] = { 95511, 96982, 96989, 96994, 96996, 96997, 97017, 97045, 97046, 97171, 97446, 99326 },
             ["givers"] = { 4885 },
             ["items"] = {},
             ["npcs"] = { 270542, 270543, 270544 },
             ["objects"] = {},
+            ["races"] = 1,
         },
         [98189] = {
             ["area"] = "wetlands",
@@ -56933,6 +60946,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 286,
+            ["races"] = 4294967373,
         },
         [98190] = {
             ["area"] = "stormwind-city",
@@ -56943,6 +60957,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98189,
+            ["races"] = 4294967373,
         },
         [98191] = {
             ["area"] = "stormwind-city",
@@ -56952,6 +60967,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98190,
+            ["races"] = 4294967373,
         },
         [98192] = {
             ["area"] = "dustwallow-marsh",
@@ -56960,6 +60976,7 @@ return {
             ["items"] = { 279601 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98197] = {
             ["area"] = "wetlands",
@@ -56968,6 +60985,7 @@ return {
             ["items"] = { 279821, 279822 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [982] = {
             ["area"] = "darkshore",
@@ -56977,6 +60995,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 97894,
+            ["races"] = 4294967373,
         },
         [98203] = {
             ["area"] = "the-hinterlands",
@@ -56985,6 +61004,7 @@ return {
             ["items"] = { 279913 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98205] = {
             ["area"] = "dustwallow-marsh",
@@ -57002,6 +61022,7 @@ return {
             ["next"] = 98209,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98209] = {
             ["area"] = "wetlands",
@@ -57011,6 +61032,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98208,
+            ["races"] = 4294967373,
         },
         [98215] = {
             ["area"] = "dustwallow-marsh",
@@ -57029,9 +61051,11 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 299,
+            ["races"] = 4294967373,
         },
         [98219] = {
             ["area"] = "stormwind-city",
+            ["breadcrumb"] = true,
             ["enders"] = { 2228 },
             ["givers"] = { 928 },
             ["items"] = {},
@@ -57039,6 +61063,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98191,
+            ["races"] = 4294967373,
         },
         [98221] = {
             ["area"] = "wetlands",
@@ -57047,6 +61072,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98223] = {
             ["area"] = "wetlands",
@@ -57056,6 +61082,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98221,
+            ["races"] = 4294967373,
         },
         [98230] = {
             ["area"] = "wetlands",
@@ -57064,6 +61091,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98231] = {
             ["area"] = "dustwallow-marsh",
@@ -57080,9 +61108,11 @@ return {
             ["items"] = { 280203 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98240] = {
             ["area"] = "wetlands",
+            ["breadcrumb"] = true,
             ["enders"] = { 270637 },
             ["givers"] = { 2094 },
             ["items"] = {},
@@ -57090,6 +61120,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98072,
+            ["races"] = 4294967373,
         },
         [98245] = {
             ["area"] = "wetlands",
@@ -57099,6 +61130,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98240,
+            ["races"] = 4294967373,
         },
         [98246] = {
             ["area"] = "wetlands",
@@ -57107,22 +61139,27 @@ return {
             ["items"] = { 280132 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98247] = {
             ["area"] = "redridge-mountains",
             ["enders"] = { 256390 },
+            ["exclusive"] = { 98248 },
             ["givers"] = {},
             ["items"] = { 280179 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98248] = {
             ["area"] = "the-barrens",
             ["enders"] = { 256386 },
+            ["exclusive"] = { 98247 },
             ["givers"] = {},
             ["items"] = { 280180 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98251] = {
             ["area"] = "thunder-bluff",
@@ -57132,6 +61169,7 @@ return {
             ["next"] = 98252,
             ["npcs"] = { 3809, 3817 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98282] = {
             ["area"] = "wetlands",
@@ -57140,6 +61178,7 @@ return {
             ["items"] = { 280319 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98283] = {
             ["area"] = "wetlands",
@@ -57149,6 +61188,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 275,
+            ["races"] = 4294967373,
         },
         [98291] = {
             ["area"] = "wetlands",
@@ -57158,6 +61198,7 @@ return {
             ["next"] = 98297,
             ["npcs"] = { 271346, 271348, 271351 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98293] = {
             ["area"] = "wetlands",
@@ -57166,6 +61207,7 @@ return {
             ["items"] = { 280369 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98297] = {
             ["area"] = "wetlands",
@@ -57176,6 +61218,7 @@ return {
             ["npcs"] = { 271373 },
             ["objects"] = {},
             ["prev"] = 98291,
+            ["races"] = 4294967373,
         },
         [98298] = {
             ["area"] = "silverpine-forest",
@@ -57185,6 +61228,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99,
+            ["races"] = 8589934770,
         },
         [98299] = {
             ["area"] = "silverpine-forest",
@@ -57194,6 +61238,7 @@ return {
             ["npcs"] = { 2053, 2054 },
             ["objects"] = {},
             ["prev"] = 99,
+            ["races"] = 8589934770,
         },
         [983] = {
             ["area"] = "darkshore",
@@ -57203,6 +61248,7 @@ return {
             ["next"] = 1001,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98300] = {
             ["area"] = "ironforge",
@@ -57212,6 +61258,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98297,
+            ["races"] = 4294967373,
         },
         [98310] = {
             ["area"] = "wetlands",
@@ -57222,6 +61269,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98216,
+            ["races"] = 4294967373,
         },
         [98313] = {
             ["area"] = "ironforge",
@@ -57231,6 +61279,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98310,
+            ["races"] = 4294967373,
         },
         [98319] = {
             ["area"] = "dun-morogh",
@@ -57241,6 +61290,7 @@ return {
             ["npcs"] = { 278166 },
             ["objects"] = {},
             ["prev"] = 98322,
+            ["races"] = 4294967373,
         },
         [98321] = {
             ["area"] = "dun-morogh",
@@ -57249,6 +61299,7 @@ return {
             ["items"] = { 280413 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98322] = {
             ["area"] = "dun-morogh",
@@ -57258,6 +61309,7 @@ return {
             ["next"] = 98319,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98323] = {
             ["area"] = "dun-morogh",
@@ -57267,6 +61319,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98319,
+            ["races"] = 4294967373,
         },
         [98325] = {
             ["area"] = "blackrock-spire",
@@ -57275,6 +61328,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 9077 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98326] = {
             ["area"] = "dun-morogh",
@@ -57283,6 +61337,7 @@ return {
             ["items"] = { 280426 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98372] = {
             ["area"] = "duskwood",
@@ -57300,6 +61355,7 @@ return {
             ["npcs"] = {},
             ["objects"] = { 673101 },
             ["prev"] = 89,
+            ["races"] = 4294967373,
         },
         [98387] = {
             ["area"] = "redridge-mountains",
@@ -57308,6 +61364,7 @@ return {
             ["items"] = { 280839, 280841 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98389] = {
             ["area"] = "tirisfal-glades",
@@ -57317,15 +61374,19 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 376,
+            ["races"] = 8589934770,
         },
         [98391] = {
             ["area"] = "darnassus",
+            ["breadcrumb"] = true,
             ["enders"] = { 7316 },
+            ["exclusive"] = { 2518 },
             ["givers"] = { 3600 },
             ["items"] = {},
             ["next"] = 2519,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98392] = {
             ["area"] = "teldrassil",
@@ -57336,6 +61397,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 937,
+            ["races"] = 4294967373,
         },
         [98398] = {
             ["area"] = "teldrassil",
@@ -57346,6 +61408,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98392,
+            ["races"] = 4294967373,
         },
         [984] = {
             ["area"] = "darkshore",
@@ -57355,6 +61418,7 @@ return {
             ["next"] = 985,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98403] = {
             ["area"] = "teldrassil",
@@ -57364,6 +61428,7 @@ return {
             ["npcs"] = { 272096 },
             ["objects"] = {},
             ["prev"] = 932,
+            ["races"] = 4294967373,
         },
         [98407] = {
             ["area"] = "redridge-mountains",
@@ -57373,6 +61438,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 244,
+            ["races"] = 4294967373,
         },
         [98417] = {
             ["area"] = "ashenvale",
@@ -57382,6 +61448,7 @@ return {
             ["next"] = 98418,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98418] = {
             ["area"] = "ashenvale",
@@ -57391,6 +61458,7 @@ return {
             ["npcs"] = { 3752, 3754, 3755, 3757 },
             ["objects"] = {},
             ["prev"] = 98417,
+            ["races"] = 4294967373,
         },
         [98423] = {
             ["area"] = "dun-morogh",
@@ -57399,6 +61467,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98424] = {
             ["area"] = "mulgore",
@@ -57408,6 +61477,7 @@ return {
             ["next"] = 98427,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98426] = {
             ["area"] = "riverglades",
@@ -57416,6 +61486,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98427] = {
             ["area"] = "mulgore",
@@ -57425,6 +61496,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98424,
+            ["races"] = 8589934770,
         },
         [98430] = {
             ["area"] = "mulgore",
@@ -57433,6 +61505,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98435] = {
             ["area"] = "mulgore",
@@ -57442,6 +61515,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 760,
+            ["races"] = 32,
         },
         [98459] = {
             ["area"] = "wetlands",
@@ -57450,15 +61524,18 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98461] = {
             ["area"] = "wetlands",
+            ["breadcrumb"] = true,
             ["enders"] = { 2096 },
             ["givers"] = { 2913 },
             ["items"] = {},
             ["next"] = 305,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98462] = {
             ["area"] = "winterspring",
@@ -57468,6 +61545,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92859,
+            ["repeatable"] = true,
         },
         [98463] = {
             ["area"] = "stranglethorn-vale",
@@ -57476,6 +61554,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98476] = {
             ["area"] = "mulgore",
@@ -57485,6 +61564,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98477,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [98477] = {
             ["area"] = "mulgore",
@@ -57494,6 +61575,7 @@ return {
             ["next"] = 98476,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [985] = {
             ["area"] = "darkshore",
@@ -57503,6 +61585,7 @@ return {
             ["npcs"] = { 2167, 2324 },
             ["objects"] = {},
             ["prev"] = 984,
+            ["races"] = 4294967373,
         },
         [98512] = {
             ["area"] = "zephras-isle",
@@ -57514,15 +61597,19 @@ return {
         },
         [98517] = {
             ["area"] = "class-shaman",
+            ["breadcrumb"] = true,
+            ["classes"] = 64,
             ["enders"] = { 252382 },
             ["givers"] = { 3173, 3344 },
             ["items"] = {},
             ["next"] = 97243,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934592,
         },
         [98529] = {
             ["area"] = "alterac-mountains",
+            ["classes"] = 8,
             ["enders"] = { 6707 },
             ["givers"] = { 6707 },
             ["items"] = {},
@@ -57537,24 +61624,29 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96896,
+            ["races"] = 8589934770,
         },
         [98576] = {
             ["area"] = "class-mage",
+            ["classes"] = 128,
             ["enders"] = { 5884 },
             ["givers"] = { 3143 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 788,
+            ["races"] = 2,
         },
         [98581] = {
             ["area"] = "class-shaman",
+            ["classes"] = 64,
             ["enders"] = { 257446 },
             ["givers"] = { 658 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 179,
+            ["races"] = 4294967373,
         },
         [986] = {
             ["area"] = "darkshore",
@@ -57564,6 +61656,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 985,
+            ["races"] = 4294967373,
         },
         [98685] = {
             ["area"] = "dire-maul",
@@ -57581,6 +61674,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 484,
+            ["races"] = 4294967373,
         },
         [98823] = {
             ["area"] = "excavation-site",
@@ -57590,6 +61684,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95664,
+            ["races"] = 8589934770,
         },
         [98824] = {
             ["area"] = "excavation-site",
@@ -57599,14 +61694,17 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 95810,
+            ["races"] = 4294967373,
         },
         [98887] = {
             ["area"] = "darkspear-islands",
             ["enders"] = { 15350 },
+            ["exclusive"] = { 98889, 98891, 98893 },
             ["givers"] = { 15350 },
             ["items"] = { 274895 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98888] = {
             ["area"] = "darkspear-islands",
@@ -57616,14 +61714,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98887,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [98889] = {
             ["area"] = "darkspear-islands",
             ["enders"] = { 15350 },
+            ["exclusive"] = { 98887, 98891, 98893 },
             ["givers"] = { 15350 },
             ["items"] = { 274895 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98890] = {
             ["area"] = "darkspear-islands",
@@ -57633,14 +61735,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98887,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [98891] = {
             ["area"] = "darkspear-islands",
             ["enders"] = { 15350 },
+            ["exclusive"] = { 98887, 98889, 98893 },
             ["givers"] = { 15350 },
             ["items"] = { 274895 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98892] = {
             ["area"] = "darkspear-islands",
@@ -57650,14 +61756,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98887,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [98893] = {
             ["area"] = "darkspear-islands",
             ["enders"] = { 15350 },
+            ["exclusive"] = { 98887, 98889, 98891 },
             ["givers"] = { 15350 },
             ["items"] = { 274895 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98894] = {
             ["area"] = "darkspear-islands",
@@ -57667,14 +61777,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98887,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [98895] = {
             ["area"] = "darkspear-islands",
             ["enders"] = { 15351 },
+            ["exclusive"] = { 98897, 98899, 98901 },
             ["givers"] = { 15351 },
             ["items"] = { 274895 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98896] = {
             ["area"] = "darkspear-islands",
@@ -57684,14 +61798,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98895,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [98897] = {
             ["area"] = "darkspear-islands",
             ["enders"] = { 15351 },
+            ["exclusive"] = { 98895, 98899, 98901 },
             ["givers"] = { 15351 },
             ["items"] = { 274895 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98898] = {
             ["area"] = "darkspear-islands",
@@ -57701,14 +61819,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98895,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [98899] = {
             ["area"] = "darkspear-islands",
             ["enders"] = { 15351 },
+            ["exclusive"] = { 98895, 98897, 98901 },
             ["givers"] = { 15351 },
             ["items"] = { 274895 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98900] = {
             ["area"] = "darkspear-islands",
@@ -57718,14 +61840,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98895,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [98901] = {
             ["area"] = "darkspear-islands",
             ["enders"] = { 15351 },
+            ["exclusive"] = { 98895, 98897, 98899 },
             ["givers"] = { 15351 },
             ["items"] = { 274895 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98902] = {
             ["area"] = "darkspear-islands",
@@ -57735,102 +61861,128 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 98895,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [98903] = {
             ["area"] = "darkspear-islands",
             ["enders"] = { 275273 },
+            ["exclusive"] = { 98904, 98905 },
             ["givers"] = { 275273 },
             ["items"] = {},
             ["npcs"] = { 275188 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98904] = {
             ["area"] = "darkspear-islands",
             ["enders"] = { 275273 },
+            ["exclusive"] = { 98903, 98905 },
             ["givers"] = { 275273 },
             ["items"] = {},
             ["npcs"] = { 275188 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98905] = {
             ["area"] = "darkspear-islands",
             ["enders"] = { 275273 },
+            ["exclusive"] = { 98903, 98904 },
             ["givers"] = { 275273 },
             ["items"] = {},
             ["npcs"] = { 275188 },
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98906] = {
             ["area"] = "darkspear-islands",
             ["enders"] = { 275276 },
+            ["exclusive"] = { 98907, 98908 },
             ["givers"] = { 275276 },
             ["items"] = {},
             ["npcs"] = { 275188 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98907] = {
             ["area"] = "darkspear-islands",
             ["enders"] = { 275276 },
+            ["exclusive"] = { 98906, 98908 },
             ["givers"] = { 275276 },
             ["items"] = {},
             ["npcs"] = { 275188 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98908] = {
             ["area"] = "darkspear-islands",
             ["enders"] = { 275276 },
+            ["exclusive"] = { 98906, 98907 },
             ["givers"] = { 275276 },
             ["items"] = {},
             ["npcs"] = { 275188 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98910] = {
             ["area"] = "darkspear-islands",
             ["enders"] = {},
+            ["exclusive"] = { 98911, 98912 },
             ["givers"] = {},
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98911] = {
             ["area"] = "darkspear-islands",
             ["enders"] = { 263570 },
+            ["exclusive"] = { 98910, 98912 },
             ["givers"] = { 263570 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98912] = {
             ["area"] = "darkspear-islands",
             ["enders"] = {},
+            ["exclusive"] = { 98910, 98911 },
             ["givers"] = {},
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [98913] = {
             ["area"] = "darkspear-islands",
             ["enders"] = {},
+            ["exclusive"] = { 98914, 98915 },
             ["givers"] = {},
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98914] = {
             ["area"] = "darkspear-islands",
             ["enders"] = {},
+            ["exclusive"] = { 98913, 98915 },
             ["givers"] = {},
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98915] = {
             ["area"] = "darkspear-islands",
             ["enders"] = {},
+            ["exclusive"] = { 98913, 98914 },
             ["givers"] = {},
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98918] = {
             ["area"] = "darkspear-islands",
@@ -57839,6 +61991,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [98919] = {
             ["area"] = "darkspear-islands",
@@ -57847,6 +62000,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [99] = {
             ["area"] = "silverpine-forest",
@@ -57856,6 +62010,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 424,
+            ["races"] = 8589934770,
         },
         [990] = {
             ["area"] = "ashenvale",
@@ -57865,15 +62020,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 994,
+            ["races"] = 4294967373,
         },
         [99046] = {
             ["area"] = "teldrassil",
+            ["breadcrumb"] = true,
             ["enders"] = { 275683 },
             ["givers"] = { 2081 },
             ["items"] = {},
             ["next"] = 99047,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [99047] = {
             ["area"] = "teldrassil",
@@ -57884,6 +62042,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99046,
+            ["races"] = 4294967373,
         },
         [99048] = {
             ["area"] = "durotar",
@@ -57893,6 +62052,7 @@ return {
             ["next"] = 99049,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [99049] = {
             ["area"] = "durotar",
@@ -57903,6 +62063,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99048,
+            ["races"] = 8589934770,
         },
         [99050] = {
             ["area"] = "teldrassil",
@@ -57913,6 +62074,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99047,
+            ["races"] = 4294967373,
         },
         [99051] = {
             ["area"] = "durotar",
@@ -57923,6 +62085,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99049,
+            ["races"] = 8589934770,
         },
         [99052] = {
             ["area"] = "durotar",
@@ -57932,6 +62095,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99051,
+            ["races"] = 8589934770,
         },
         [99053] = {
             ["area"] = "teldrassil",
@@ -57940,6 +62104,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [99073] = {
             ["area"] = "teldrassil",
@@ -57949,6 +62114,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99050,
+            ["races"] = 4294967373,
         },
         [99079] = {
             ["area"] = "mulgore",
@@ -57958,6 +62124,7 @@ return {
             ["next"] = 99081,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [99080] = {
             ["area"] = "mulgore",
@@ -57968,6 +62135,7 @@ return {
             ["npcs"] = { 2967, 2968 },
             ["objects"] = {},
             ["prev"] = 99101,
+            ["races"] = 8589934770,
         },
         [99081] = {
             ["area"] = "mulgore",
@@ -57978,6 +62146,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99079,
+            ["races"] = 8589934770,
         },
         [99082] = {
             ["area"] = "mulgore",
@@ -57987,6 +62156,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99080,
+            ["races"] = 8589934770,
         },
         [991] = {
             ["area"] = "ashenvale",
@@ -57996,6 +62166,7 @@ return {
             ["next"] = 1023,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [99101] = {
             ["area"] = "mulgore",
@@ -58006,6 +62177,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99081,
+            ["races"] = 8589934770,
         },
         [99108] = {
             ["area"] = "mulgore",
@@ -58014,6 +62186,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 10721 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [99123] = {
             ["area"] = "durotar",
@@ -58022,6 +62195,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [99127] = {
             ["area"] = "elwynn-forest",
@@ -58031,6 +62205,7 @@ return {
             ["next"] = 99128,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [99128] = {
             ["area"] = "elwynn-forest",
@@ -58041,6 +62216,7 @@ return {
             ["npcs"] = { 285, 735 },
             ["objects"] = {},
             ["prev"] = 99127,
+            ["races"] = 4294967373,
         },
         [99129] = {
             ["area"] = "elwynn-forest",
@@ -58051,6 +62227,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99128,
+            ["races"] = 4294967373,
         },
         [99130] = {
             ["area"] = "elwynn-forest",
@@ -58061,6 +62238,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99129,
+            ["races"] = 4294967373,
         },
         [99131] = {
             ["area"] = "elwynn-forest",
@@ -58070,6 +62248,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99130,
+            ["races"] = 4294967373,
         },
         [99134] = {
             ["area"] = "tirisfal-glades",
@@ -58078,6 +62257,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [99141] = {
             ["area"] = "tirisfal-glades",
@@ -58086,6 +62266,7 @@ return {
             ["items"] = { 286200, 286201, 286202 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [99142] = {
             ["area"] = "tirisfal-glades",
@@ -58095,6 +62276,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 5482,
+            ["races"] = 8589934770,
         },
         [99143] = {
             ["area"] = "elwynn-forest",
@@ -58103,6 +62285,7 @@ return {
             ["items"] = { 286209 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [99144] = {
             ["area"] = "tirisfal-glades",
@@ -58111,6 +62294,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [99152] = {
             ["area"] = "tirisfal-glades",
@@ -58120,6 +62304,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96896,
+            ["races"] = 8589934770,
         },
         [99153] = {
             ["area"] = "tirisfal-glades",
@@ -58129,6 +62314,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 96896,
+            ["races"] = 8589934770,
         },
         [99156] = {
             ["area"] = "tirisfal-glades",
@@ -58139,15 +62325,18 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 356,
+            ["races"] = 8589934770,
         },
         [99158] = {
             ["area"] = "dun-morogh",
+            ["breadcrumb"] = true,
             ["enders"] = { 1253 },
             ["givers"] = { 1226 },
             ["items"] = {},
             ["next"] = 99159,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [99159] = {
             ["area"] = "dun-morogh",
@@ -58157,6 +62346,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99158,
+            ["races"] = 4294967373,
         },
         [99160] = {
             ["area"] = "dun-morogh",
@@ -58167,6 +62357,7 @@ return {
             ["npcs"] = { 276003 },
             ["objects"] = {},
             ["prev"] = 99159,
+            ["races"] = 4294967373,
         },
         [99161] = {
             ["area"] = "dun-morogh",
@@ -58176,6 +62367,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99160,
+            ["races"] = 4294967373,
         },
         [99162] = {
             ["area"] = "dun-morogh",
@@ -58185,6 +62377,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99159,
+            ["races"] = 4294967373,
         },
         [99191] = {
             ["area"] = "alterac-mountains",
@@ -58193,6 +62386,7 @@ return {
             ["items"] = { 2592 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [99192] = {
             ["area"] = "alterac-mountains",
@@ -58201,6 +62395,7 @@ return {
             ["items"] = { 4306 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [99193] = {
             ["area"] = "alterac-mountains",
@@ -58209,6 +62404,7 @@ return {
             ["items"] = { 4338 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [99194] = {
             ["area"] = "alterac-mountains",
@@ -58218,6 +62414,7 @@ return {
             ["next"] = 99195,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [99195] = {
             ["area"] = "alterac-mountains",
@@ -58227,6 +62424,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99194,
+            ["races"] = 4294967373,
+            ["repeatable"] = true,
         },
         [99196] = {
             ["area"] = "mulgore",
@@ -58235,6 +62434,7 @@ return {
             ["items"] = { 2592 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [99197] = {
             ["area"] = "mulgore",
@@ -58243,6 +62443,7 @@ return {
             ["items"] = { 4306 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [99198] = {
             ["area"] = "mulgore",
@@ -58251,6 +62452,7 @@ return {
             ["items"] = { 4338 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [99199] = {
             ["area"] = "mulgore",
@@ -58260,6 +62462,7 @@ return {
             ["next"] = 99200,
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [992] = {
             ["area"] = "tanaris",
@@ -58278,6 +62481,8 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 99199,
+            ["races"] = 8589934770,
+            ["repeatable"] = true,
         },
         [99201] = {
             ["area"] = "orgrimmar",
@@ -58286,6 +62491,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 7953 },
             ["objects"] = {},
+            ["races"] = 128,
         },
         [99202] = {
             ["area"] = "mulgore",
@@ -58294,6 +62500,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 3690 },
             ["objects"] = {},
+            ["races"] = 32,
         },
         [99203] = {
             ["area"] = "zephras-isle",
@@ -58302,6 +62509,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 265756 },
             ["objects"] = {},
+            ["races"] = 12884901888,
         },
         [99204] = {
             ["area"] = "orgrimmar",
@@ -58310,6 +62518,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 4752 },
             ["objects"] = {},
+            ["races"] = 2,
         },
         [99205] = {
             ["area"] = "darnassus",
@@ -58318,6 +62527,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 4753 },
             ["objects"] = {},
+            ["races"] = 8,
         },
         [99206] = {
             ["area"] = "elwynn-forest",
@@ -58326,6 +62536,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 4732 },
             ["objects"] = {},
+            ["races"] = 1,
         },
         [99207] = {
             ["area"] = "dun-morogh",
@@ -58334,6 +62545,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 7954 },
             ["objects"] = {},
+            ["races"] = 64,
         },
         [99208] = {
             ["area"] = "tirisfal-glades",
@@ -58342,6 +62554,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 4773 },
             ["objects"] = {},
+            ["races"] = 16,
         },
         [99209] = {
             ["area"] = "dun-morogh",
@@ -58350,6 +62563,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 4772 },
             ["objects"] = {},
+            ["races"] = 4,
         },
         [99210] = {
             ["area"] = "dun-morogh",
@@ -58358,6 +62572,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 276737, 276779, 276783 },
             ["objects"] = {},
+            ["races"] = 4,
         },
         [99211] = {
             ["area"] = "tirisfal-glades",
@@ -58366,6 +62581,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 276793, 276796, 276797 },
             ["objects"] = {},
+            ["races"] = 16,
         },
         [99212] = {
             ["area"] = "dun-morogh",
@@ -58374,14 +62590,17 @@ return {
             ["items"] = {},
             ["npcs"] = { 276734, 276735, 276736 },
             ["objects"] = {},
+            ["races"] = 64,
         },
         [99213] = {
             ["area"] = "elwynn-forest",
             ["enders"] = { 384 },
+            ["exclusive"] = { 99366, 99367 },
             ["givers"] = { 384 },
             ["items"] = {},
             ["npcs"] = { 276785, 276786, 276787 },
             ["objects"] = {},
+            ["races"] = 1,
         },
         [99214] = {
             ["area"] = "darnassus",
@@ -58390,6 +62609,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 276730, 276731, 276732 },
             ["objects"] = {},
+            ["races"] = 8,
         },
         [99215] = {
             ["area"] = "orgrimmar",
@@ -58398,6 +62618,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 276805, 276832, 276833 },
             ["objects"] = {},
+            ["races"] = 2,
         },
         [99216] = {
             ["area"] = "zephras-isle",
@@ -58406,6 +62627,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 265760, 265761, 265762 },
             ["objects"] = {},
+            ["races"] = 12884901888,
         },
         [99217] = {
             ["area"] = "mulgore",
@@ -58414,6 +62636,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 276876, 276877, 276879 },
             ["objects"] = {},
+            ["races"] = 32,
         },
         [99218] = {
             ["area"] = "durotar",
@@ -58422,6 +62645,7 @@ return {
             ["items"] = {},
             ["npcs"] = { 276800, 276801, 276803 },
             ["objects"] = {},
+            ["races"] = 128,
         },
         [99257] = {
             ["area"] = "shen-dralas",
@@ -58451,6 +62675,7 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 92850,
+            ["races"] = 4294967373,
         },
         [99267] = {
             ["area"] = "duskwood",
@@ -58459,6 +62684,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [993] = {
             ["area"] = "darkshore",
@@ -58468,39 +62694,48 @@ return {
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 986,
+            ["races"] = 4294967373,
         },
         [99326] = {
             ["area"] = "hillsbrad-foothills",
             ["enders"] = {},
+            ["exclusive"] = { 95511, 96982, 96989, 96994, 96996, 96997, 97017, 97045, 97046, 97171, 97446, 98166 },
             ["givers"] = { 2357 },
             ["items"] = {},
             ["npcs"] = { 276788, 276789, 276790 },
             ["objects"] = {},
+            ["races"] = 1,
         },
         [99366] = {
             ["area"] = "elwynn-forest",
             ["enders"] = {},
+            ["exclusive"] = { 99213, 99367 },
             ["givers"] = {},
             ["items"] = {},
             ["npcs"] = { 276888, 276889, 276890 },
             ["objects"] = {},
+            ["races"] = 1,
         },
         [99367] = {
             ["area"] = "elwynn-forest",
             ["enders"] = {},
+            ["exclusive"] = { 99213, 99366 },
             ["givers"] = {},
             ["items"] = {},
             ["npcs"] = { 276891, 276892, 276893 },
             ["objects"] = {},
+            ["races"] = 1,
         },
         [994] = {
             ["area"] = "darkshore",
             ["enders"] = { 3693 },
+            ["exclusive"] = { 995 },
             ["givers"] = { 3692 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 993,
+            ["races"] = 4294967373,
         },
         [99411] = {
             ["area"] = "mulgore",
@@ -58509,24 +62744,29 @@ return {
             ["items"] = {},
             ["npcs"] = { 277154 },
             ["objects"] = {},
+            ["races"] = 8589934770,
         },
         [99435] = {
             ["area"] = "stormwind-city",
             ["enders"] = { 1748 },
+            ["exclusive"] = { 6403 },
             ["givers"] = { 17804 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 6402,
+            ["races"] = 4294967373,
         },
         [995] = {
             ["area"] = "darkshore",
             ["enders"] = { 3693 },
+            ["exclusive"] = { 994 },
             ["givers"] = { 3692 },
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
             ["prev"] = 993,
+            ["races"] = 4294967373,
         },
         [996] = {
             ["area"] = "felwood",
@@ -58535,6 +62775,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
         [99670] = {
             ["area"] = "mount-hyjal",
@@ -58552,6 +62793,7 @@ return {
             ["items"] = {},
             ["npcs"] = {},
             ["objects"] = {},
+            ["races"] = 4294967373,
         },
         [998] = {
             ["area"] = "felwood",
@@ -58560,6 +62802,7 @@ return {
             ["items"] = { 11516 },
             ["npcs"] = {},
             ["objects"] = {},
+            ["repeatable"] = true,
         },
     },
 }

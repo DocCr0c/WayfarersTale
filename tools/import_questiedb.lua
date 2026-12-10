@@ -12,8 +12,12 @@
 local Import = {}
 
 local LOCALES = { deDE = "deDE" }
-local Q = { name = 1, startedBy = 2, finishedBy = 3, objectives = 10, preQuestSingle = 13, zoneOrSort = 17,
-    nextQuestInChain = 22 }
+local Q = { name = 1, startedBy = 2, finishedBy = 3, requiredRaces = 6, requiredClasses = 7, objectives = 10,
+    preQuestSingle = 13, exclusiveTo = 16, zoneOrSort = 17, requiredSkill = 18, nextQuestInChain = 22,
+    specialFlags = 24, breadcrumbForQuestId = 27 }
+local NPC_FRIENDLY = 13 -- npcKeys.friendlyToFaction: "A", "H" or "AH"
+-- QuestieDB's classic faction masks (raceMaskById of human, dwarf, night elf, gnome / orc, undead, tauren, troll).
+local ALLIANCE_MASK, HORDE_MASK = 1 + 4 + 8 + 64, 2 + 16 + 32 + 128
 
 -- Every module the file imports is one table that records what gets assigned.
 local function stubEnv(locale, store)
@@ -55,6 +59,21 @@ local function lookup(root, dir, field, locale)
         end
     end
     return result
+end
+
+-- Who may take a quest, as a race bit mask (0 = everyone). QuestieDB leaves many masks at 0 and Questie guesses
+-- the faction from the quest givers (src/derived/requiredRaces.lua, ApplyQuestieCompatibility); the same guess here.
+local function raceMask(row, npcs)
+    local mask = tonumber(row[Q.requiredRaces]) or 0
+    if mask ~= 0 then return mask end
+    local alliance, horde = false, false
+    for _, id in pairs((row[Q.startedBy] or {})[1] or {}) do
+        local friendly = npcs[id] and npcs[id][NPC_FRIENDLY]
+        if friendly == "A" or friendly == "AH" then alliance = true end
+        if friendly == "H" or friendly == "AH" then horde = true end
+    end
+    if alliance ~= horde then return alliance and ALLIANCE_MASK or HORDE_MASK end
+    return 0
 end
 
 -- QuestieDB writes 0 for "no quest" in some Forever rows.
@@ -280,7 +299,17 @@ function Import.Collect(root, areas)
                 enders = sortedUnique(ids(finished[1], {})),
                 prev = nonzero(first(row[Q.preQuestSingle])),
                 next = nonzero(row[Q.nextQuestInChain]),
+                races = nonzero(raceMask(row, npcs)),
+                classes = nonzero(tonumber(row[Q.requiredClasses]) or 0),
+                breadcrumb = nonzero(tonumber(row[Q.breadcrumbForQuestId]) or 0) and true or nil,
+                repeatable = (tonumber(row[Q.specialFlags]) or 0) % 2 == 1 or nil,
+                skill = type(row[Q.requiredSkill]) == "table" and row[Q.requiredSkill][1] ~= nil or nil,
             }
+            local exclusive = {}
+            for _, id in ipairs(type(row[Q.exclusiveTo]) == "table" and row[Q.exclusiveTo] or {}) do
+                if nonzero(id) then exclusive[#exclusive + 1] = id end
+            end
+            if #exclusive > 0 then entry.exclusive = sortedUnique(exclusive) end
             local mobs, loot, things = {}, {}, {}
             for _, objective in ipairs(objectives[1] or {}) do mobs[#mobs + 1] = objective[1] end
             for _, objective in ipairs(objectives[2] or {}) do things[#things + 1] = objective[1] end

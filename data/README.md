@@ -73,7 +73,12 @@ Official names (enUS, deDE), quest givers and enders, previous/next quest and ob
 listed in `import.lua`, taken from QuestieDB's Forever data. Quests, NPCs, items and objects that only exist in WoW: Forever
 (Mount Hyjal, Riverglades, Zephras Isle, ...) come from QuestieDB's Forever correction providers, which the import
 runs in a sandbox; rows the raw tables already have are never changed by them. Hand-written names in `names/<locale>.lua` win;
-a source without `chain` gets previous/next from here. Refresh it only when the area list changes:
+a source without `chain` gets previous/next from here.
+
+For achievements the import also keeps who may take a quest: `races` (QuestieDB race bit mask; when QuestieDB has none,
+the faction is guessed from the quest givers as Questie does), `classes` (class bit mask), `exclusive` (quests that
+rule this one out), and the flags `breadcrumb`, `repeatable` and `skill` (needs a profession). Missing fields mean
+"everyone" or "no". Refresh it only when the area list changes:
 
 ```bash
 git clone --depth 1 https://github.com/Questie/QuestieDB.git /tmp/qdb
