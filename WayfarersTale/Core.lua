@@ -4,8 +4,22 @@ local E = ns.Events
 local frame = CreateFrame("Frame")
 local hooked = {}
 local onTaxi = false
+local logNoted = false
 
 local function refresh() ns.Focus:QueueRefresh() end
+
+-- Quests already in the log when the addon was installed join the journal as active, once the log has loaded.
+-- fromLog: not a fresh accept, so the "recent" focus source passes them by.
+local function noteQuestLog()
+    if logNoted then return end
+    local active = ns.Quest.Active()
+    for _, questID in ipairs(active) do
+        if not ns.History:Get(questID) then
+            ns.History:Record(questID, "active", { title = ns.Quest.Title(questID), fromLog = true })
+        end
+    end
+    logNoted = #active > 0
+end
 
 -- Hooks are idempotent: quest log frames may appear after a load-on-demand addon.
 local function installHooks()
@@ -51,6 +65,7 @@ local function initialise()
     installHooks()
     ns.Adapters:TryEnable()
     ns.Focus:Refresh()
+    noteQuestLog()
 end
 
 -- QUEST_ACCEPTED passes (questID) on the modern Forever client; older clients passed (index, questID).
@@ -67,7 +82,8 @@ local handlers = {
     QUEST_ACCEPTED = function(a, b)
         local questID = acceptedID(a, b)
         if not questID then return end
-        ns.History:Record(questID, "active", { title = ns.Quest.Title(questID), zone = ns.Quest.Zone() })
+        local entry = ns.History:Record(questID, "active", { title = ns.Quest.Title(questID), zone = ns.Quest.Zone() })
+        entry.fromLog = nil -- accepted again after it was found in the log
         ns.Companions:Queue()
         ns.Fire(E.QUEST_ACCEPTED, questID)
         refresh()
@@ -104,6 +120,7 @@ for _, event in ipairs({ "PLAYER_ENTERING_WORLD", "QUEST_REMOVED", "QUEST_WATCH_
 end
 local function sample() ns.Companions:Queue() end
 handlers.QUEST_LOG_UPDATE = function()
+    noteQuestLog()
     refresh()
     sample()
 end
