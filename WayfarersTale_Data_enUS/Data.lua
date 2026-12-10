@@ -236,6 +236,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:246722"] = "Seal of the Ranger",
         ["item:246725"] = "Seal of the Warden",
         ["item:246888"] = "Humongous Crystal",
+        ["item:2476"] = "Chilled Basilisk Haunch",
         ["item:247805"] = "Stolen Enchanting Supplies",
         ["item:247813"] = "Waterlogged Saw",
         ["item:247816"] = "Mining Tools",
@@ -356,12 +357,18 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:276894"] = "Ancient Gurubashi Idol",
         ["item:277129"] = "Fragment of the Firelands",
         ["item:277140"] = "An'she's Radiance",
+        ["item:277194"] = "Trollbane Conquests",
+        ["item:277195"] = "The Forsaken Ally",
+        ["item:277196"] = "Field Accounts of Horde Razings",
+        ["item:277197"] = "Cycles of Morality",
+        ["item:2779"] = "Tear of Tilloa",
         ["item:277958"] = "Putrescent Bear Organs",
         ["item:277959"] = "Putrescent Wolf Organs",
         ["item:278097"] = "Kuroma's Head",
         ["item:278098"] = "Kamuro's Head",
         ["item:278191"] = "Desert Debris",
         ["item:278201"] = "Mirkweed Pods",
+        ["item:2784"] = "Musquash Root",
         ["item:278403"] = "Explorers' League Mining Helmet",
         ["item:278404"] = "Pristine Mattock",
         ["item:278515"] = "Mus'hale's Stolen Supplies",
@@ -369,6 +376,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:279279"] = "Peerless Eye",
         ["item:279591"] = "Marek's Croc-Hunting Knife",
         ["item:279601"] = "Intact Raptor Hide",
+        ["item:2798"] = "Rethban Ore",
         ["item:279913"] = "Ti'ik's Head",
         ["item:279915"] = "Nord'el",
         ["item:279934"] = "Shed Dark Dragonscale",
@@ -425,7 +433,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:3638"] = "Sarltooth's Talon",
         ["item:3639"] = "Ear of Balgaras",
         ["item:3657"] = "Hillsbrad Town Registry",
+        ["item:3659"] = "Worn Leather Book",
         ["item:3672"] = "Head of Nagaz",
+        ["item:3684"] = "Perenolde Tiara",
         ["item:3692"] = "Hillsbrad Human Skull",
         ["item:3693"] = "Humbert's Sword",
         ["item:3708"] = "Helcular's Rod",
@@ -455,6 +465,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:4034"] = "Stone of the Tides",
         ["item:4103"] = "Shackle Key",
         ["item:4304"] = "Thick Leather",
+        ["item:4306"] = "Silk Cloth",
         ["item:4371"] = "Bronze Tube",
         ["item:4389"] = "Gyrochronatom",
         ["item:4392"] = "Advanced Target Dummy",
@@ -517,6 +528,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:5862"] = "Seaforium Booster",
         ["item:5883"] = "Forked Mudrock Tongue",
         ["item:5938"] = "Pristine Crawler Leg",
+        ["item:5947"] = "Defias Docket",
+        ["item:6065"] = "Khadgar's Essays on Dimensional Convergence",
         ["item:6067"] = "Centaur Ear",
         ["item:6069"] = "Crudely Dried Meat",
         ["item:6077"] = "Maraudine Key Fragment",
@@ -526,6 +539,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:6245"] = "Karnitol's Satchel",
         ["item:6441"] = "Shadowstalker Scalp",
         ["item:6442"] = "Oracle Crystal",
+        ["item:6529"] = "Shiny Bauble",
+        ["item:6530"] = "Nightcrawlers",
         ["item:6637"] = "Water Sapta",
         ["item:6652"] = "Reagent Pouch",
         ["item:6655"] = "Glowing Ember",
@@ -796,6 +811,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:1254"] = "Foreman Stonebrow",
         ["npc:1256"] = "Quarrymaster Thesten",
         ["npc:12576"] = "Grish Longrunner",
+        ["npc:12580"] = "Reginald Windsor",
         ["npc:1261"] = "Veron Amberstill",
         ["npc:1265"] = "Rudra Amberstill",
         ["npc:1266"] = "Tundra MacGrann",
@@ -852,17 +868,26 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:1416"] = "Grimand Elmore",
         ["npc:1422"] = "Corporal Sethman",
         ["npc:14242"] = "Sulhasa",
+        ["npc:1427"] = "Harlan Bagley",
+        ["npc:1428"] = "Rema Schneider",
+        ["npc:1429"] = "Thurman Schneider",
+        ["npc:1431"] = "Suzetta Gallina",
+        ["npc:1432"] = "Renato Gallina",
         ["npc:14322"] = "Stomper Kreeg",
         ["npc:14325"] = "Captain Kromcrush",
         ["npc:14338"] = "Knot Thimblejack",
+        ["npc:1435"] = "Zardeth of the Black Claw",
         ["npc:14355"] = "Azj'Tordin",
         ["npc:14358"] = "Shen'dralar Ancient",
         ["npc:14368"] = "Lorekeeper Lydros",
         ["npc:14373"] = "Sage Korolusk",
         ["npc:14387"] = "Lothos Riftwaker",
+        ["npc:1439"] = "Lord Baurles K. Wishock",
+        ["npc:14394"] = "Major Mattingly",
         ["npc:1440"] = "Milton Sheaf",
         ["npc:1442"] = "Helgrum the Swift",
         ["npc:1443"] = "Fel'zerul",
+        ["npc:1444"] = "Brother Kristoff",
         ["npc:14450"] = "Orphan Matron Nightingale",
         ["npc:1449"] = "Witch Doctor Unbagwa",
         ["npc:14508"] = "Short John Mithril",
@@ -878,6 +903,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:14634"] = "Lookout Captain Lolo Longstriker",
         ["npc:14637"] = "Zorbin Fandazzle",
         ["npc:1470"] = "Ghak Healtouch",
+        ["npc:14721"] = "Field Marshal Afrasiabi",
         ["npc:14731"] = "Lard",
         ["npc:14736"] = "Primal Torntusk",
         ["npc:14737"] = "Smith Slagtree",
@@ -981,11 +1007,15 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:17080"] = "Marshal Bluewall",
         ["npc:17081"] = "Scout Bloodfist",
         ["npc:17082"] = "Rifleman Torrig",
+        ["npc:1719"] = "Warden Thelwater",
         ["npc:1738"] = "Deathguard Terrence",
         ["npc:1740"] = "Deathguard Saltain",
         ["npc:1742"] = "Deathguard Bartholomew",
         ["npc:1748"] = "Highlord Bolvar Fordragon",
+        ["npc:1754"] = "Lord Gregor Lescovar",
+        ["npc:1755"] = "Marzon the Silent Blade",
         ["npc:1776"] = "Magtoor",
+        ["npc:17804"] = "Squire Rowe",
         ["npc:1842"] = "Highlord Taelan Fordring",
         ["npc:1855"] = "Tirion Fordring",
         ["npc:1872"] = "Tharek Blackstone",
@@ -1046,6 +1076,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:218230"] = "Wendel Mathers",
         ["npc:2183"] = "Stormscale Warrior",
         ["npc:219"] = "Groundskeeper Lomar",
+        ["npc:2198"] = "Crier Goodman",
         ["npc:220984"] = "Fizbuz Mithril",
         ["npc:221269"] = "Maseara Autumnmoon",
         ["npc:2214"] = "Deathstalker Lesh",
@@ -1066,6 +1097,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:227853"] = "Pix Xizzix",
         ["npc:228"] = "Avette Fellwood",
         ["npc:228216"] = "Nami",
+        ["npc:2285"] = "Count Remington Ridgewell",
         ["npc:2287"] = "Crushridge Warmonger",
         ["npc:228956"] = "Sebastian Jurgens",
         ["npc:2304"] = "Captain Ironhill",
@@ -1167,6 +1199,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2500"] = "Captain Hecklebury Smotts",
         ["npc:2501"] = "\"Sea Wolf\" MacKinley",
         ["npc:2502"] = "\"Shaky\" Phillipe",
+        ["npc:2504"] = "Donyal Tovald",
         ["npc:250686"] = "Tabitha Heartweaver",
         ["npc:250874"] = "Vuldren Alpha",
         ["npc:250929"] = "Malfunctioning Cyclone Construct",
@@ -1445,6 +1478,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:267097"] = "Maerion Thaelemaches",
         ["npc:267109"] = "Galvinquam Leafsyre",
         ["npc:267113"] = "Marrosis",
+        ["npc:267118"] = "Gilbert Gray",
         ["npc:267121"] = "Yashiro",
         ["npc:267158"] = "Jereman",
         ["npc:267182"] = "Ve'han Talongrasp",
@@ -1460,7 +1494,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:267678"] = "Pinto",
         ["npc:268"] = "Sirra Von'Indi",
         ["npc:268168"] = "Lisbael Highfeather",
+        ["npc:268511"] = "Manifest Clerk Philmor",
         ["npc:268557"] = "Olana Brighthoof",
+        ["npc:268568"] = "Roy Lewells",
         ["npc:268592"] = "Olariaan Swiftburn",
         ["npc:268679"] = "Brazier of Eternal Flame",
         ["npc:268682"] = "Migi",
@@ -1510,6 +1546,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:273017"] = "Fendaal Windstone",
         ["npc:275273"] = "Brelinda McFarry",
         ["npc:275276"] = "Nizook Boof",
+        ["npc:275491"] = "Randal Emerson",
         ["npc:275657"] = "Heglan Shadeeye",
         ["npc:275683"] = "Sentinel Eralya Leafshadow",
         ["npc:275744"] = "Sentinel Lynessa Duskblossom",
@@ -1640,6 +1677,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3352"] = "Ormak Grimshot",
         ["npc:3362"] = "Ogunaro Wolfrunner",
         ["npc:3368"] = "Borstan",
+        ["npc:338"] = "Mazen Mac'Nadir",
         ["npc:3387"] = "Jorn Skyseer",
         ["npc:3388"] = "Mahren Skyseer",
         ["npc:3389"] = "Regthar Deathgate",
@@ -1680,6 +1718,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3517"] = "Rellian Greenspyre",
         ["npc:3519"] = "Sentinel Arynia Cloudsbreak",
         ["npc:352"] = "Dungar Longdrink",
+        ["npc:3520"] = "Ol' Emma",
         ["npc:3521"] = "Ak'Zeloth",
         ["npc:3546"] = "Bernie Heisten",
         ["npc:3549"] = "Shelene Rhobart",
@@ -1822,6 +1861,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4791"] = "Nazeer Bloodpike",
         ["npc:4792"] = "\"Swamp Eye\" Jarl",
         ["npc:4794"] = "Morgan Stern",
+        ["npc:482"] = "Elling Trias",
+        ["npc:483"] = "Elaine Trias",
         ["npc:4877"] = "Jandia",
         ["npc:4880"] = "\"Stinky\" Ignatz",
         ["npc:4883"] = "Krak",
@@ -1835,8 +1876,20 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4947"] = "Theramore Lieutenant",
         ["npc:4948"] = "Adjutant Tesoran",
         ["npc:4949"] = "Thrall",
+        ["npc:4959"] = "Jorgen",
+        ["npc:4960"] = "Bishop DeLavey",
+        ["npc:4961"] = "Dashel Stonefist",
+        ["npc:4962"] = "Tapoke \"Slim\" Jahn",
+        ["npc:4963"] = "Mikhail",
+        ["npc:4964"] = "Commander Samaul",
+        ["npc:4966"] = "Private Hendel",
+        ["npc:4967"] = "Archmage Tervosh",
+        ["npc:4968"] = "Lady Jaina Proudmoore",
         ["npc:49808"] = "Grenhild Darktalon",
+        ["npc:4982"] = "Thomas",
         ["npc:4983"] = "Ogron",
+        ["npc:4984"] = "Argos Nightwhisper",
+        ["npc:5081"] = "Connor Rivers",
         ["npc:5082"] = "Vincent Hyal",
         ["npc:5083"] = "Clerk Lendry",
         ["npc:5087"] = "Do'gol",
@@ -1846,6 +1899,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:523"] = "Thor",
         ["npc:5353"] = "Itharius",
         ["npc:5384"] = "Brohann Caskbelly",
+        ["npc:5385"] = "Watcher Mahar Ba",
+        ["npc:5386"] = "Acolyte Dellis",
         ["npc:5391"] = "Galen Goodward",
         ["npc:5393"] = "Quartermaster Lungertz",
         ["npc:5394"] = "Neeka Bloodscar",
@@ -1859,6 +1914,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:5464"] = "Watchmaster Sorigal",
         ["npc:5476"] = "Watcher Biggs",
         ["npc:5543"] = "Clarice Foster",
+        ["npc:5566"] = "Tannysa",
         ["npc:5591"] = "Dar",
         ["npc:5592"] = "Tok'Kar",
         ["npc:5593"] = "Katar",
@@ -1875,6 +1931,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:5644"] = "Dalinda Malem",
         ["npc:5651"] = "Patrick Garrett",
         ["npc:5688"] = "Innkeeper Renee",
+        ["npc:5694"] = "High Sorcerer Andromath",
         ["npc:5752"] = "Corporal Melkins",
         ["npc:576"] = "Watcher Ladimore",
         ["npc:5760"] = "Lord Azrethoc",
@@ -1924,6 +1981,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:6667"] = "Gelkak Gyromast",
         ["npc:6669"] = "The Threshwackonator 4100",
         ["npc:6736"] = "Innkeeper Keldamyr",
+        ["npc:6740"] = "Innkeeper Allison",
         ["npc:6741"] = "Innkeeper Norman",
         ["npc:6746"] = "Innkeeper Pala",
         ["npc:6747"] = "Innkeeper Kauth",
@@ -1980,6 +2038,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:7763"] = "Curgle Cranklehop",
         ["npc:7764"] = "Troyas Moonbreeze",
         ["npc:7765"] = "Rockbiter",
+        ["npc:7766"] = "Tyrion",
         ["npc:7771"] = "Marvon Rivetseeker",
         ["npc:7773"] = "Marli Wishrunner",
         ["npc:7774"] = "Shay Leafrunner",
@@ -2014,6 +2073,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:7907"] = "Daryn Lightwind",
         ["npc:7916"] = "Erelas Ambersky",
         ["npc:7918"] = "Stone Watcher of Norgannon",
+        ["npc:7937"] = "High Tinker Mekkatorque",
         ["npc:7941"] = "Mardrack Greenwell",
         ["npc:7952"] = "Zjolnir",
         ["npc:7953"] = "Xar'Ti",
@@ -2041,6 +2101,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:8393"] = "Thersa Windsong",
         ["npc:8395"] = "Sanath Lim-yo",
         ["npc:8396"] = "Sentinel Dalia Sunblade",
+        ["npc:840"] = "Watcher Backus",
         ["npc:8403"] = "Jeremiah Payson",
         ["npc:8405"] = "Ogtinc",
         ["npc:8416"] = "Felix Whindlebolt",
@@ -2069,6 +2130,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:893"] = "Lars",
         ["npc:8962"] = "Hilary",
         ["npc:8965"] = "Shawn",
+        ["npc:8997"] = "Gershala Nightwhisper",
         ["npc:900"] = "Bailiff Conacher",
         ["npc:9017"] = "Lord Incendius",
         ["npc:9019"] = "Emperor Dagran Thaurissan",
@@ -2097,6 +2159,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:9270"] = "Williden Marshal",
         ["npc:9271"] = "Hol'anyee Marshal",
         ["npc:9272"] = "Spark Nilminer",
+        ["npc:928"] = "Lord Grayson Shadowbreaker",
         ["npc:9296"] = "Milly Osworth",
         ["npc:9298"] = "Donova Snowden",
         ["npc:9299"] = "Gaeriyan",
@@ -2413,6 +2476,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Arugal Must Die",
             ["zone"] = "Shadowfang Keep",
+        },
+        [1015] = {
+            ["chain"] = {
+                ["next"] = 6761,
+            },
+            ["narrative"] = "Crier Goodman announces a call from the Cenarion Circle: adventurers are wanted who will venture into the dangerous lands west of Tanaris and explore the frontiers of Kalimdor. Anyone willing to serve the Circle should report to Darnassus. Speak with Arch Druid Fandral Staghelm in the Cenarion Enclave. He will explain what awaits you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The New Frontier",
+            ["zone"] = "Stormwind City",
         },
         [1016] = {
             ["chain"] = {
@@ -3238,6 +3311,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Gerenzo Wrenchwhistle",
             ["zone"] = "the Stonetalon Mountains",
+        },
+        [1097] = {
+            ["chain"] = {
+                ["next"] = 353,
+            },
+            ["narrative"] = "Smith Argus has heard that Grimand Elmore in Stormwind City needs help. The dwarf wants to send a package north, and deliveries like this keep the bond between human smiths and their dwarven allies alive. Head to the capital and speak with Grimand in the Dwarven District. He will explain the job himself.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Elmore's Task",
+            ["zone"] = "Stormwind City",
         },
         [1098] = {
             ["narrative"] = "Before the planned assault on Shadowfang Keep, two deathstalkers were sent to scout the keep and report to High Executor Hadrec. Adamant and Deathstalker Vincent have been missing for many days, and without their report the Forsaken's preparations have stalled. Head south to the keep, find them both, and help them if they need it.",
@@ -4353,12 +4436,121 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Troll Witchdoctor",
             ["zone"] = "Dustwallow Marsh",
         },
+        [1241] = {
+            ["chain"] = {
+                ["next"] = 1242,
+                ["prev"] = 1274,
+            },
+            ["narrative"] = "Bishop DeLavey speaks quietly: a diplomat who was to meet Lady Jaina Proudmoore never arrived, and the Defias are suspected. The Crown's agents are already investigating, but the bishop wants to try a second route, through a network of acquaintances, before word of the disappearance spreads. Find Jorgen in Stormwind City. He is the first thread in that network.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Diplomat",
+            ["zone"] = "Stormwind City",
+        },
+        [1242] = {
+            ["chain"] = {
+                ["next"] = 1243,
+                ["prev"] = 1241,
+            },
+            ["narrative"] = "Jorgen listens without saying much. Then he presses a sealed note into your hand and insists that you speak of it to no one. Bring it to Elling Trias in Stormwind City. How much the recipient tells you about the investigation is his decision. Jorgen, at any rate, wants nothing more to do with the matter.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Diplomat",
+            ["zone"] = "Stormwind City",
+        },
+        [1243] = {
+            ["chain"] = {
+                ["next"] = 1244,
+                ["prev"] = 1242,
+            },
+            ["narrative"] = "Elling Trias will make use of his contacts in the city while you gather information in the field. A watcher of the Night Watch in Darkshire knows Defias activity in Duskwood better than anyone and can tell you where to begin the search for the diplomat. Bring the sealed note to Watcher Backus.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Diplomat",
+            ["zone"] = "Stormwind City",
+        },
+        [1244] = {
+            ["chain"] = {
+                ["next"] = 1245,
+                ["prev"] = 1243,
+            },
+            ["narrative"] = "Watcher Backus remembers a Defias gathering some weeks ago that struck him as unusual. It took place at Addle's Stead, an abandoned farmstead in Duskwood. If any traces of that meeting remain, they will be there. Search the farm for the Defias Docket and bring it to the watcher. Perhaps it will reveal what the bandits were planning.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Diplomat",
+            ["zone"] = "Stormwind City",
+        },
+        [1245] = {
+            ["chain"] = {
+                ["next"] = 1246,
+                ["prev"] = 1244,
+            },
+            ["narrative"] = "The papers are too complicated to be a mere decoy, says Watcher Backus. He cannot make sense of them, though. Bring the Defias Docket to Elling Trias in Stormwind City. The watcher asks one more thing of you: do not mention his help at all. His superiors would not be pleased to learn that he passes on information.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Diplomat",
+            ["zone"] = "Stormwind City",
+        },
+        [1246] = {
+            ["chain"] = {
+                ["next"] = 1447,
+                ["prev"] = 1245,
+            },
+            ["narrative"] = "One name turns up in the papers: Dashel Stonefist. He seems to be involved in the diplomat's disappearance. Elling Trias sends you to Old Town in Stormwind City, where Dashel can be found. He is unlikely to talk willingly. Confront him and do not let him brush you off; if need be, you will have to be more persuasive.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Diplomat",
+            ["zone"] = "Stormwind City",
+        },
+        [1247] = {
+            ["chain"] = {
+                ["next"] = 1248,
+                ["prev"] = 1447,
+            },
+            ["narrative"] = "Beaten, Dashel Stonefist admits that he knew about the meeting at Addle's Stead. There was a backup plan in case anything went wrong, and it involved a man everyone simply calls Slim. This Slim was last seen around Menethil. Bring that lead to Elling Trias in Stormwind City.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Diplomat",
+            ["zone"] = "Stormwind City",
+        },
+        [1248] = {
+            ["chain"] = {
+                ["next"] = 1249,
+                ["prev"] = 1247,
+            },
+            ["narrative"] = "Elling Trias has an old acquaintance in Menethil Harbor who may be able to track Slim down. No one yet knows who was actually kidnapped or where he was taken, but Mikhail hears much of what is said around the harbor. Travel to the Wetlands and speak with Mikhail. Perhaps he has fresh leads.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Diplomat",
+            ["zone"] = "Stormwind City",
+        },
+        [1249] = {
+            ["chain"] = {
+                ["prev"] = 1248,
+            },
+            ["narrative"] = "As you put your questions to Mikhail, a man near the exit is listening far too closely. When he realizes he has been noticed, he tries to slip away. Do not let him escape: if he gets away, perhaps the best lead in this kidnapping is lost. Subdue him before he can flee, then return to Mikhail.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Diplomat",
+            ["zone"] = "Stormwind City",
+        },
         [125] = {
             ["narrative"] = "Foreman Oslow badly needs his tools to rebuild Lakeshire. With the bridge broken, they were sent across the lake by boat, but orcs attacked the boat and the box sank. Now Oslow's Toolbox lies somewhere on the bottom of Lake Everstill. Dive down and bring it up before your breath runs out. Without his tools, the foreman cannot drive a single nail.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "The Lost Tools",
             ["zone"] = "the Redridge Mountains",
+        },
+        [1250] = {
+            ["chain"] = {
+                ["next"] = 1264,
+                ["prev"] = 1249,
+            },
+            ["narrative"] = "Tapoke \"Slim\" Jahn gives up and talks, and what he says is staggering: the kidnapped man is no mere diplomat but Stormwind's own king. The Defias have other partners as well. Slim's job was to get a man named Hendel aboard the royal ship. Tell Mikhail at once what you have learned.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "The Missing Diplomat",
+            ["zone"] = "Stormwind City",
         },
         [1251] = {
             ["chain"] = {
@@ -4452,6 +4644,49 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Report to Zor",
             ["zone"] = "Dustwallow Marsh",
         },
+        [1264] = {
+            ["chain"] = {
+                ["next"] = 1265,
+                ["prev"] = 1250,
+            },
+            ["narrative"] = "Hendel appears to be one of the Kul Tiras marines who like to visit Menethil after payday. Mikhail believes Commander Samaul in Theramore knows him. Travel to Dustwallow Marsh and seek out the commander. Feel free to mention that Elling Trias sent you, but do it discreetly, since no one else needs to know.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Diplomat",
+            ["zone"] = "Stormwind City",
+        },
+        [1265] = {
+            ["chain"] = {
+                ["next"] = 1266,
+                ["prev"] = 1264,
+            },
+            ["narrative"] = "Commander Samaul knows Hendel, and he knows Elling Trias only asks for help when the matter is serious. He sends you to Sentry Point, the first tower outside Theramore, where Hendel was last on duty. Search for any sign of the private, but be careful: Samaul wants no trouble on his lands.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Diplomat",
+            ["zone"] = "Stormwind City",
+        },
+        [1266] = {
+            ["chain"] = {
+                ["next"] = 1324,
+                ["prev"] = 1265,
+            },
+            ["narrative"] = "Archmage Tervosh knows where Hendel is: he guards a camp of scouts resting from their watch on Brackenwall. Their tents stand beside the road in Dustwallow Marsh, and Private Hendel keeps watch there. Go and confront him. Should anything go wrong, you will find the archmage in Jaina's tower in Theramore, ready to help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Diplomat",
+            ["zone"] = "Stormwind City",
+        },
+        [1267] = {
+            ["chain"] = {
+                ["prev"] = 1324,
+            },
+            ["narrative"] = "Archmage Tervosh asks you to speak with Lady Jaina Proudmoore. The lady of Theramore knows what you have done for her city and for Stormwind City, even though she cannot thank you openly. Go to her in the tower and hear what she has to say. Perhaps she will keep you informed about the situation in the future as well.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Diplomat",
+            ["zone"] = "Stormwind City",
+        },
         [1268] = {
             ["narrative"] = "Rows of hoofprints lead away from the smoldering Shady Rest Inn. Some are clearly visible, others barely show in the soft mud. Krog in Brackenwall should hear about this trail.",
             ["review"] = "checked",
@@ -4496,6 +4731,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Questioning Reethe",
             ["zone"] = "Dustwallow Marsh",
+        },
+        [1274] = {
+            ["chain"] = {
+                ["next"] = 1241,
+            },
+            ["narrative"] = "Thomas is looking for adventurers on behalf of Bishop DeLavey. The bishop has a delicate matter to settle and needs someone who can keep quiet and avoid unnecessary attention. Thomas will say no more. If the matter interests you, go to Stormwind Keep and find the bishop. He will tell you himself what it is about.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Diplomat",
+            ["zone"] = "Stormwind City",
         },
         [1276] = {
             ["chain"] = {
@@ -4592,6 +4837,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Visit the Herbalist",
             ["zone"] = "the Redridge Mountains",
         },
+        [1301] = {
+            ["chain"] = {
+                ["next"] = 1302,
+            },
+            ["narrative"] = "Connor Rivers owes his trade to James Hyal, who once trained him. For some time he has heard nothing from his old mentor, and that worries him. James and his brother meant to work at an inn in Menethil Harbor. Travel to the Wetlands and speak with Vincent Hyal. Perhaps he knows how James is doing.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "James Hyal",
+            ["zone"] = "Stormwind City",
+        },
         [1302] = {
             ["chain"] = {
                 ["prev"] = 1301,
@@ -4675,6 +4930,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Black Shield",
             ["zone"] = "Dustwallow Marsh",
+        },
+        [1324] = {
+            ["chain"] = {
+                ["next"] = 1267,
+                ["prev"] = 1266,
+            },
+            ["narrative"] = "When you accuse Private Hendel of working with the Defias, his composure breaks. To him it is an insult he will not tolerate, and he reaches for his weapon. The questioning has become a fight. Defeat the private, then return to Archmage Tervosh to report what happened.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Diplomat",
+            ["zone"] = "Stormwind City",
         },
         [133] = {
             ["chain"] = {
@@ -4779,6 +5045,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Kolkar of Desolace",
             ["zone"] = "Desolace",
+        },
+        [1363] = {
+            ["chain"] = {
+                ["next"] = 1364,
+            },
+            ["narrative"] = "Mazen Mac'Nadir watches over a library of enchanted writings that could do great harm in the wrong hands. His assistant Acolyte Dellis made a mistake outside Stormwind City, and now he needs help to set it right. He should tell you himself exactly what happened. Speak with the acolyte in Stormwind City.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Mazen's Behest",
+            ["zone"] = "Stormwind City",
+        },
+        [1364] = {
+            ["chain"] = {
+                ["prev"] = 1363,
+            },
+            ["narrative"] = "Acolyte Dellis confesses sheepishly: Mazen entrusted him with an important text to take to Nethergarde Keep. On the way, swamp creatures attacked him, and he left the work behind as he fled. Recover Khadgar's Essays on Dimensional Convergence and deliver them to Watcher Mahar Ba at Nethergarde Keep. That way the assistant's mistake can still be put right.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Mazen's Behest",
+            ["zone"] = "Stormwind City",
         },
         [1365] = {
             ["narrative"] = "The centaur clans of Desolace fight among themselves, but united they would be a grave danger. Felgur Twocuts wants to act before that happens, starting by weakening the Kolkar. Their leader is Khan Dez'hepah, and Felgur wants his head brought back from the Kolkar village northeast of the post.",
@@ -5284,6 +5570,38 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Jammal'an the Prophet",
             ["zone"] = "the Temple of Atal'Hakkar",
         },
+        [1447] = {
+            ["chain"] = {
+                ["next"] = 1247,
+                ["prev"] = 1246,
+            },
+            ["narrative"] = "Dashel Stonefist is in no mood for questions. Instead of answering, he threatens you and calls his friends over, as if to show you who runs Old Town. If you want to learn anything from him about the missing diplomat, you will have to bring him to his knees first. Defeat Dashel, and he will surely become more talkative.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Diplomat",
+            ["zone"] = "Stormwind City",
+        },
+        [1448] = {
+            ["chain"] = {
+                ["next"] = 1449,
+            },
+            ["narrative"] = "Brohann Caskbelly searched long for the Temple of Atal'Hakkar on behalf of the Explorers' League, even from the back of a gryphon, but he never found it. He is now too old to continue the search. He asks you to explore the Swamp of Sorrows on foot and solve the mystery that stayed hidden from him in the air.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "In Search of The Temple",
+            ["zone"] = "Stormwind City",
+        },
+        [1449] = {
+            ["chain"] = {
+                ["next"] = 1450,
+                ["prev"] = 1448,
+            },
+            ["narrative"] = "During the search for the temple, Brohann Caskbelly was accompanied by a gryphon rider who fell from his saddle at some point. Sadly, the old dwarf can no longer remember the pilot's name. At Aerie Peak in the Hinterlands they will surely know. Travel there and ask Falstad Wildhammer who flew back then and what became of him after the fall.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "To The Hinterlands",
+            ["zone"] = "Stormwind City",
+        },
         [145] = {
             ["chain"] = {
                 ["next"] = 146,
@@ -5475,6 +5793,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Manhunt",
             ["zone"] = "Elwynn Forest",
+        },
+        [1477] = {
+            ["chain"] = {
+                ["next"] = 1395,
+            },
+            ["narrative"] = "The mages of Nethergarde Keep stand watch in the Blasted Lands and study the dark powers there, and their work depends on constant supplies. But the road there is unsafe. High Sorcerer Andromath knows that Watchmaster Sorigal in Darkshire in Duskwood can use every bit of help to get the deliveries through. Speak with the watchmaster and receive his instructions.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Vital Supplies",
+            ["zone"] = "Stormwind City",
         },
         [148] = {
             ["chain"] = {
@@ -6736,6 +7064,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Plagued Lands",
             ["zone"] = "Darkshore",
         },
+        [212] = {
+            ["narrative"] = "For a banquet tonight, Angus Stern at the Blue Recluse needs basilisk meat, and it does not stay fresh for long. Kill a Cold Eye Basilisk, take a Chilled Basilisk Haunch and bring it back as quickly as you can. Take good care of yourself: if you die on the way and release your spirit, the meat is spoiled.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Meal Served Cold",
+            ["zone"] = "Stormwind City",
+        },
         [213] = {
             ["narrative"] = "The Venture Company is cutting into Baron Revilgaz's business, and Kebok is supposed to do something about it. He prefers theft to open battle: the company's geologists show a suspicious interest in tumbled crystals, and those are exactly what he wants samples of.",
             ["review"] = "checked",
@@ -7790,6 +8125,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Demon Hunter",
             ["zone"] = "the Blasted Lands",
+        },
+        [2745] = {
+            ["chain"] = {
+                ["next"] = 2746,
+                ["prev"] = 350,
+            },
+            ["narrative"] = "The investigation has reached Lescovar and a man named Marzon, but Elling Trias believes the law alone cannot settle this. It calls for a strike in secret. Tyrion has been watching the noble at Stormwind Keep for some time and can help prepare the strike. Go and find him there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Infiltrating the Castle",
+            ["zone"] = "Stormwind City",
+        },
+        [2746] = {
+            ["chain"] = {
+                ["prev"] = 2745,
+            },
+            ["narrative"] = "Tyrion needs to speed up his plan before the opportunity passes. His mechanical spy must slip past the guards unnoticed, and for that he needs a disguise and a tempting bit of bait. Bring him three Silk Cloth and two of Clara's fresh apples. Only once he has everything can the infiltration of the keep begin.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Items of Some Consequence",
+            ["zone"] = "Stormwind City",
         },
         [275] = {
             ["chain"] = {
@@ -9462,12 +9818,53 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Report to Doren",
             ["zone"] = "Stranglethorn Vale",
         },
+        [332] = {
+            ["narrative"] = "Renato Gallina is promoting his family's wine shop along the canals of Stormwind City. Anyone who reads his pamphlet learns about the Gallina Winery and also receives a ticket for a free bottle of wine. Take the Wine Ticket to Suzetta Gallina at the Gallina Winery and redeem it there. If you like the vintage, perhaps you will become a regular customer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Wine Shop Advert",
+            ["zone"] = "Stormwind City",
+        },
+        [333] = {
+            ["narrative"] = "Demand for clothing and armor is so high that Harlan Bagley has almost no knitted goods left in his shop. Without fresh stock, his shelves will soon stand empty. He has already written a cloth request for his supplier, but he cannot find the time to deliver it himself. Bring the note to Rema Schneider at the Canal Tailor Shop so she can send new goods.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Harlan Needs a Resupply",
+            ["zone"] = "Stormwind City",
+        },
+        [334] = {
+            ["narrative"] = "Rema Schneider shakes her head: her son Thurman Schneider rushed off to his apprenticeship in such a hurry that he forgot his sewing kit. Without needle and thread he can hardly learn anything there, and she cannot leave the shop herself. Bring the kit to him at Larson Clothiers in the Mage Quarter of Stormwind City before his master runs out of patience.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Package for Thurman",
+            ["zone"] = "Stormwind City",
+        },
         [3341] = {
             ["narrative"] = "The quilboar of Razorfen Downs in the Barrens have allied with the Scourge and obey the lich Amnennar the Coldbringer. Through a mental link to Ner'zhul he directs his new servants. Andrew Brownell in Undercity wants that link severed: kill Amnennar and bring him the Skull of the Coldbringer.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Bring the End",
             ["zone"] = "Razorfen Downs",
+        },
+        [335] = {
+            ["chain"] = {
+                ["next"] = 336,
+            },
+            ["narrative"] = "Lord Baurles K. Wishock is pressing for an investigation of the warlocks' establishment, and Zardeth of the Black Claw has no patience for nosy nobles. He is preparing something to keep the lord busy for a while. For his mixture he needs rare ingredients: a Tear of Tilloa from Darkshire and a Musquash Root from the Wetlands. Bring him both.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Noble Brew",
+            ["zone"] = "Stormwind City",
+        },
+        [336] = {
+            ["chain"] = {
+                ["prev"] = 335,
+            },
+            ["narrative"] = "The brew is ready. Zardeth of the Black Claw knows that Lord Baurles K. Wishock is fond of drink, and he means to use that to end the noble's campaign against his tavern. Bring the Black Claw Stout to Lord Wishock in the Hall of Petitioners. What happens to the lord afterward need not concern you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Noble Brew",
+            ["zone"] = "Stormwind City",
         },
         [3361] = {
             ["narrative"] = "Felix Whindlebolt is one of the gnomes forced to flee the radiation in Gnomeregan. The escape scattered the survivors, and Felix lost nearly everything along the way. Trolls made off with his belongings: a box, a chest and a bucket full of bolts. He is a tinker, not an adventurer, and dares not go after them alone. Recover his things and bring them back to him in Anvilmar.",
@@ -9667,6 +10064,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Chapter IV",
             ["zone"] = "Stranglethorn Vale",
         },
+        [343] = {
+            ["chain"] = {
+                ["next"] = 344,
+            },
+            ["narrative"] = "Brother Kristoff is preparing a speech on fortitude of the spirit and wants to support it with a treatise on metallurgy: just as iron holds firm under strain, so should faith. The book is kept in the Royal Library of Stormwind Keep. Go there and speak with Milton Sheaf. The librarian knows every shelf and can find the volume for you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Speaking of Fortitude",
+            ["zone"] = "Stormwind City",
+        },
+        [344] = {
+            ["chain"] = {
+                ["next"] = 345,
+                ["prev"] = 343,
+            },
+            ["narrative"] = "Milton Sheaf has disappointing news: the treatise was lent months ago to Brother Paxton at Northshire Abbey so he could copy it. It never came back. Travel to the abbey and speak with Brother Paxton. Perhaps he can explain the delay and give you the original, so Kristoff can still prepare his speech.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Brother Paxton",
+            ["zone"] = "Stormwind City",
+        },
         [3441] = {
             ["narrative"] = "Velarok Windblade, a stranger in the Searing Gorge, asks you to listen. He has a score to settle with the Dark Iron dwarves and wants to tell you his story himself before he asks anything of you.",
             ["review"] = "checked",
@@ -9736,6 +10154,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Secret of the Circle",
             ["zone"] = "the Temple of Atal'Hakkar",
         },
+        [345] = {
+            ["chain"] = {
+                ["next"] = 347,
+                ["prev"] = 344,
+            },
+            ["narrative"] = "Brother Paxton has not finished his copy because his ink dries far too quickly. For a new batch he needs ore from the mountains to the east. Foreman Oslow in Lakeshire in the Redridge Mountains may be able to provide some. Travel there and ask the foreman for Rethban iron ore so Paxton can continue his work.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ink Supplies",
+            ["zone"] = "Stormwind City",
+        },
         [3452] = {
             ["chain"] = {
                 ["next"] = 3453,
@@ -9768,6 +10197,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Torch of Retribution",
             ["zone"] = "the Searing Gorge",
         },
+        [346] = {
+            ["chain"] = {
+                ["prev"] = 347,
+            },
+            ["narrative"] = "Thanks to the ore, Brother Paxton could mix his ink and finally finish the copy. The original is free to go back where it belongs. Bring the book \"The Stresses of Iron\" to Brother Kristoff in Cathedral Square in Stormwind City. With the treatise in hand, the priest can at last prepare his speech on fortitude of the spirit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Kristoff",
+            ["zone"] = "Stormwind City",
+        },
         [3462] = {
             ["chain"] = {
                 ["next"] = 3463,
@@ -9788,6 +10227,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Set Them Ablaze!",
             ["zone"] = "the Searing Gorge",
+        },
+        [347] = {
+            ["chain"] = {
+                ["next"] = 346,
+                ["prev"] = 345,
+            },
+            ["narrative"] = "Normally Foreman Oslow would send the ore himself, but every pair of hands is busy preparing against the orcs. Worse, gnolls have taken over the Rethban Caverns, where the ore is mined. Fight your way in, gather five loads of Rethban Ore and bring them to Brother Paxton in the library of Northshire Abbey.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rethban Ore",
+            ["zone"] = "Stormwind City",
         },
         [348] = {
             ["narrative"] = "Fin Fizracket is gravely ill and convinced only one thing can cure him: the heart of Mokk the Savage, an elusive white gorilla. Only Witch Doctor Unbagwa can call the beast forth. Seek out the witch doctor as quickly as you can.",
@@ -9823,6 +10273,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Further Concerns",
             ["zone"] = "Elwynn Forest",
+        },
+        [350] = {
+            ["chain"] = {
+                ["next"] = 2745,
+                ["prev"] = 393,
+            },
+            ["narrative"] = "Master Mathias Shaw has recognized the visitor, and the trail leads to Lord Gregor Lescovar, a noble with excellent connections at court. With witnesses disappearing and friends in the right places, he can hardly be brought to justice the usual way. Shaw advises you to seek the counsel of an old friend. Speak with Elling Trias in Stormwind City.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Look to an Old Friend",
+            ["zone"] = "Stormwind City",
         },
         [3501] = {
             ["chain"] = {
@@ -10070,6 +10531,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The God Hakkar",
             ["zone"] = "the Temple of Atal'Hakkar",
+        },
+        [353] = {
+            ["chain"] = {
+                ["prev"] = 1097,
+            },
+            ["narrative"] = "Grimand Elmore has finished a weapon ordered by a mountaineer stationed far from Stormwind City. The smith cannot make the long journey himself, so he entrusts the package to you. Bring the Package for Stormpike to Mountaineer Stormpike in Loch Modan. The mountaineer is already waiting impatiently for his new weapon.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stormpike's Delivery",
+            ["zone"] = "Stormwind City",
         },
         [354] = {
             ["narrative"] = "Coleman Farthing once worked for the Agamands, a wealthy family who owned the mills northwest of Brill. When the plague came, they barricaded themselves in their home and talked their workers into staying to help defend it. Now the Agamands serve the Scourge themselves. Coleman wants revenge: bring him the remains of Gregor, Nissa and Thurman Agamand.",
@@ -10469,6 +10940,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Booty Bay",
         },
+        [373] = {
+            ["chain"] = {
+                ["next"] = 389,
+            },
+            ["narrative"] = "Among Edwin VanCleef's belongings you find a letter, still sealed and apparently written only recently. It is addressed to the city architect of Stormwind City, to Baros Alexston himself. Whatever the leader of the Defias meant to tell him, the man it was written for should read it. Bring the letter to Baros in Stormwind City.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Unsent Letter",
+            ["zone"] = "Stormwind City",
+        },
         [374] = {
             ["chain"] = {
                 ["prev"] = 427,
@@ -10517,6 +10998,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Assisting Arch Druid Runetotem",
             ["zone"] = "Thunder Bluff",
         },
+        [3765] = {
+            ["chain"] = {
+                ["next"] = 1275,
+            },
+            ["narrative"] = "Argos Nightwhisper has traveled all the way to Stormwind City to find adventurers for his brother. Gershala Nightwhisper urgently needs help in Auberdine, and the journey there is long. Argos is looking for someone experienced and willing to cross the sea. Travel to Auberdine in Darkshore and speak with Gershala.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Corruption Abroad",
+            ["zone"] = "Stormwind City",
+        },
         [3782] = {
             ["chain"] = {
                 ["next"] = 3786,
@@ -10557,6 +11048,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Morrowgrain Research",
             ["zone"] = "Thunder Bluff",
+        },
+        [3787] = {
+            ["chain"] = {
+                ["next"] = 3791,
+                ["prev"] = 3785,
+            },
+            ["narrative"] = "Quintis Jonespyre wants to talk with you about the herb you are growing for the Cenarion Circle. Tannysa passes on his invitation along with an unusual request: the arch druid is not to hear of the conversation. Travel to Feathermoon Stronghold in Feralas and hear what Quintis wants from you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Jonespyre's Request",
+            ["zone"] = "Stormwind City",
+        },
+        [3789] = {
+            ["chain"] = {
+                ["next"] = 3764,
+            },
+            ["narrative"] = "The Cenarion Circle in Darnassus is looking for experienced adventurers for an important research project, and Innkeeper Allison gladly passes the call on to her guests. The project is led by Arch Druid Fandral Staghelm. If you want to help, travel to Darnassus and speak with the arch druid. He can explain what he needs.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Assisting Arch Druid Staghelm",
+            ["zone"] = "Stormwind City",
         },
         [379] = {
             ["chain"] = {
@@ -10787,6 +11299,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Williden's Journal",
             ["zone"] = "Un'Goro Crater",
         },
+        [389] = {
+            ["chain"] = {
+                ["next"] = 391,
+                ["prev"] = 373,
+            },
+            ["narrative"] = "The letter confirms what Baros Alexston has long feared: the Stonemasons' revolt is closely tied to the nobles who refused to pay for rebuilding the city. Bazil Thredd, once VanCleef's right hand and now held in the Stockade, may know more. Go to the Stockade in Stormwind City and speak with Warden Thelwater.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bazil Thredd",
+            ["zone"] = "Stormwind City",
+        },
         [39] = {
             ["chain"] = {
                 ["next"] = 59,
@@ -10925,6 +11448,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Linken's Sword",
             ["zone"] = "Un'Goro Crater",
         },
+        [392] = {
+            ["chain"] = {
+                ["next"] = 393,
+                ["prev"] = 391,
+            },
+            ["narrative"] = "For years no one paid any attention to Bazil Thredd, but some time ago he suddenly began receiving regular visits. The stranger's papers seemed in order, and yet Warden Thelwater finds the matter odd. He has written a description of the visitor and sealed it. Bring it to Baros Alexston. Perhaps the city architect will recognize who has been renewing contact with Thredd.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Curious Visitor",
+            ["zone"] = "Stormwind City",
+        },
         [3921] = {
             ["chain"] = {
                 ["next"] = 3922,
@@ -10967,6 +11501,28 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Samophlange Manual",
             ["zone"] = "the Barrens",
         },
+        [393] = {
+            ["chain"] = {
+                ["next"] = 350,
+                ["prev"] = 392,
+            },
+            ["narrative"] = "Baros Alexston reads the description, but he does not know the visitor. There is someone in Stormwind City, however, who knows far more about the city's hidden dealings. Bring the Sealed Description of Thredd's Visitor to Master Mathias Shaw. The master of SI:7 can examine it and follow the trail further.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Shadow of the Past",
+            ["zone"] = "Stormwind City",
+        },
+        [394] = {
+            ["chain"] = {
+                ["next"] = 395,
+                ["prev"] = 434,
+            },
+            ["narrative"] = "Lescovar is no longer a threat, and now Master Mathias Shaw must learn the part you played. Elling Trias sends you to him. Tell Shaw what happened in the garden and what you heard about the plans being made against the city. Speak with the master of SI:7 in Stormwind City.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Head of the Beast",
+            ["zone"] = "Stormwind City",
+        },
         [3941] = {
             ["chain"] = {
                 ["next"] = 3942,
@@ -10988,6 +11544,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Linken's Memory",
             ["zone"] = "Un'Goro Crater",
+        },
+        [395] = {
+            ["chain"] = {
+                ["next"] = 396,
+                ["prev"] = 394,
+            },
+            ["narrative"] = "Baros Alexston wants to talk with you about the activities of the Defias Brotherhood. Master Mathias Shaw advises caution: tell the architect nothing that could expose you before the nobles, and leave Elling Trias out of it entirely. The fewer people who know of his role, the better. Go to Baros in Stormwind City.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Brotherhood's End",
+            ["zone"] = "Stormwind City",
+        },
+        [396] = {
+            ["chain"] = {
+                ["prev"] = 395,
+            },
+            ["narrative"] = "Baros Alexston has written a report on the Defias Brotherhood for the Crown, and he wants you to accompany it, since your findings belong in it. Bring Alexston's report to Stormwind Keep, to the court of King Varian Wrynn. There it will reach those who watch over the welfare of Stormwind City.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "An Audience with the King",
+            ["zone"] = "Stormwind City",
         },
         [3961] = {
             ["chain"] = {
@@ -11038,6 +11615,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 1,
             ["title"] = "What Is Going On?",
             ["zone"] = "Blackrock Depths",
+        },
+        [399] = {
+            ["narrative"] = "Baros Alexston grew up on a farm in Westfall. His family's house burned down long ago, and thieves now live in the ruins. Somewhere there his first compass still lies hidden, a keepsake from his childhood. Go to the old Alexston farm, search for his simple compass and bring it back to Baros in Cathedral Square in Stormwind City.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Humble Beginnings",
+            ["zone"] = "Stormwind City",
         },
         [40] = {
             ["chain"] = {
@@ -12108,6 +12692,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Public Servant",
             ["zone"] = "Dun Morogh",
+        },
+        [434] = {
+            ["chain"] = {
+                ["next"] = 394,
+                ["prev"] = 2746,
+            },
+            ["narrative"] = "Using a disguise and false information, Tyrion has arranged a meeting: Lord Gregor Lescovar and Marzon the Silent Blade will meet in the garden. Stay hidden there until the two have finished their talk about the Defias. Afterward the guards will be gone for a brief moment. Use it, kill them both and return to Elling Trias in Stormwind City.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Attack!",
+            ["zone"] = "Stormwind City",
         },
         [435] = {
             ["chain"] = {
@@ -13883,6 +14478,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Finkle Einhorn, At Your Service!",
             ["zone"] = "Blackrock Spire",
         },
+        [5048] = {
+            ["chain"] = {
+                ["next"] = 5050,
+                ["prev"] = 5022,
+            },
+            ["narrative"] = "In the census records, Royal Factor Bathrilor has found a lead: a woman everyone simply calls Ol' Emma. Whether she really is Emma Felstone no one knows, for her conversations often wander. Find Ol' Emma in Stormwind City and learn her surname. If she is the right woman, the parcel Janice Felstone once packed for her belongs to her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Good Natured Emma",
+            ["zone"] = "Stormwind City",
+        },
         [5049] = {
             ["chain"] = {
                 ["next"] = 5050,
@@ -14045,6 +14651,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Lost Tablets of Mosh'aru",
             ["zone"] = "the Eastern Plaguelands",
+        },
+        [5066] = {
+            ["chain"] = {
+                ["next"] = 5092,
+            },
+            ["narrative"] = "Crier Goodman announces a call from Stormwind City: anyone able to fight is needed in the north against the Scourge. New dangers are said to be stirring among the ruins there. Commander Ashlam Valorfist coordinates the adventurers who answer. His base is at Chillwind Camp, north of the Alterac Mountains. Travel there and report to him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Call to Arms: The Plaguelands!",
+            ["zone"] = "Stormwind City",
         },
         [5067] = {
             ["chain"] = {
@@ -15371,6 +15987,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Dark Council",
             ["zone"] = "the Alterac Mountains",
         },
+        [538] = {
+            ["chain"] = {
+                ["next"] = 540,
+                ["prev"] = 337,
+            },
+            ["narrative"] = "The old history book has given Milton Sheaf an idea. When Alterac fell, an important library was left behind, and its treasures are going to ruin. Milton wants to save what can be saved and bring it to Stormwind City. Travel to Hillsbrad Foothills and speak with Loremaster Dibbs in Southshore, the nearest settlement still standing.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Southshore",
+            ["zone"] = "Stormwind City",
+        },
         [5381] = {
             ["chain"] = {
                 ["next"] = 5581,
@@ -15439,6 +16066,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Report to Goldshire",
             ["zone"] = "Northshire Valley",
         },
+        [540] = {
+            ["chain"] = {
+                ["next"] = 542,
+                ["prev"] = 538,
+            },
+            ["narrative"] = "Valuable books still lie in the ruins of Alterac, but ogres have moved in. Loremaster Dibbs wants you to save whatever you can find. Bring him five recovered tomes. He especially wants a work of troll lore: the Worn Leather Book containing \"The Arm of Gri'lek\". Dibbs needs it for his own studies.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Preserving Knowledge",
+            ["zone"] = "Stormwind City",
+        },
         [5401] = {
             ["narrative"] = "At Chillwind Camp, Argent Officer Pureheart speaks for the Argent Dawn, which fights the Scourge all across Lordaeron. Those who would fight in its name wear its commission. While you wear it, you can take Scourgestones from the undead you slay. The Dawn honors these proofs of your struggle, trades them for valor tokens and so opens the way to the rewards of its quartermasters.",
             ["review"] = "checked",
@@ -15463,6 +16101,23 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Battle of Hillsbrad",
             ["zone"] = "Hillsbrad Foothills",
+        },
+        [542] = {
+            ["chain"] = {
+                ["prev"] = 540,
+            },
+            ["narrative"] = "Loremaster Dibbs keeps the troll lore volume to study. The other books from Alterac are to go to Stormwind City, where they will add to the collection that started the whole search. Bring the Tomes of Alterac to Milton Sheaf. The librarian will surely be glad to catalog them, so that the knowledge of Alterac is not lost.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Milton",
+            ["zone"] = "Stormwind City",
+        },
+        [543] = {
+            ["narrative"] = "Count Remington Ridgewell collects mementos of better times. The tiara of the Perenoldes, the former rulers of Alterac, was lost when the kingdom fell. Rumor has it that an ogre now owns it. For the count, it would be the jewel of his collection. Follow the lead, take the Perenolde Tiara and bring it to the count in Stormwind City.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Perenolde Tiara",
+            ["zone"] = "Stormwind City",
         },
         [544] = {
             ["chain"] = {
@@ -17411,6 +18066,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Swift Message",
             ["zone"] = "Westfall",
         },
+        [6182] = {
+            ["chain"] = {
+                ["next"] = 6183,
+            },
+            ["narrative"] = "Highlord Bolvar Fordragon speaks of Nathanos Marris, a human ranger lord thought to have died defending Lordaeron. His body was never found. Master Mathias Shaw has been investigating and may have learned something new about his disappearance. Go to Old Town in Stormwind City and speak with Shaw in the Barracks.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The First and the Last",
+            ["zone"] = "Stormwind City",
+        },
+        [6183] = {
+            ["chain"] = {
+                ["next"] = 6184,
+                ["prev"] = 6182,
+            },
+            ["narrative"] = "The Marris investigation has cost Master Mathias Shaw five agents. All that came back were two words anyone could make out. Shaw lacks the people to continue, and he asks whether you will take up the matter, if only so the families of the dead get answers. Think it over and speak with him again when you are ready.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Honor the Dead",
+            ["zone"] = "Stormwind City",
+        },
         [6184] = {
             ["chain"] = {
                 ["next"] = 6185,
@@ -17432,6 +18108,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Eastern Plagues",
             ["zone"] = "the Eastern Plaguelands",
+        },
+        [6186] = {
+            ["chain"] = {
+                ["next"] = 6187,
+                ["prev"] = 6185,
+            },
+            ["narrative"] = "Horrified, Flint Shadowmore realizes the truth: Nathanos Marris and the \"Blightcaller\" are one and the same. The former ranger lord now serves the Forsaken and fights against those who once admired him. Highlord Bolvar Fordragon must hear of this. Return to Stormwind City and tell the Highlord of the fate of Nathanos Marris.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "The Blightcaller Cometh",
+            ["zone"] = "Stormwind City",
         },
         [6187] = {
             ["chain"] = {
@@ -18004,6 +18691,28 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Kaya's Alive",
             ["zone"] = "the Stonetalon Mountains",
         },
+        [6402] = {
+            ["chain"] = {
+                ["next"] = 6403,
+                ["prev"] = 4322,
+            },
+            ["narrative"] = "Reginald Windsor is free, and he is preparing a revelation that could shake the whole kingdom. Marshal Maxwell sends you ahead: travel to Stormwind City and go to the city gates. Speak with Squire Rowe there so he can tell Windsor you have arrived. Do not come alone, for what lies ahead calls for more than a single adventurer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stormwind Rendezvous",
+            ["zone"] = "Stormwind City",
+        },
+        [6403] = {
+            ["chain"] = {
+                ["next"] = 6501,
+                ["prev"] = 6402,
+            },
+            ["narrative"] = "Reginald Windsor is convinced that the woman at the side of the leaders of Stormwind City is not who she claims to be. He means to break her hold over the kingdom and its rulers and expose the deception for all to see. Follow him through the city and protect him on his way to the keep, until he stands before Highlord Bolvar Fordragon.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Great Masquerade",
+            ["zone"] = "Stormwind City",
+        },
         [641] = {
             ["chain"] = {
                 ["next"] = 643,
@@ -18167,6 +18876,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Ripple Recovery",
             ["zone"] = "Orgrimmar",
+        },
+        [6501] = {
+            ["chain"] = {
+                ["next"] = 6502,
+                ["prev"] = 6403,
+            },
+            ["narrative"] = "Highlord Bolvar Fordragon entrusts you with a fragment of the medallion meant to open the way into Onyxia's lair. But it is broken and has lost its power. Only someone of dragon blood could restore it. You know nothing more, except that some dragons live hidden among the peoples of the world. Set out to find such a being.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "The Dragon's Eye",
+            ["zone"] = "Stormwind City",
         },
         [6503] = {
             ["narrative"] = "Alliance outrunners have left Silverwing Outpost and are hiding near Horde territory. Kuray'bin wants them stopped before they learn more about the Horde's defenses.",
@@ -19026,6 +19746,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Legend of Stalvan",
             ["zone"] = "Duskwood",
         },
+        [690] = {
+            ["narrative"] = "Trelane had to flee Stromgarde and left important belongings behind in the besieged city. Archmage Malin has already sent agents to recover them, but where the tower's defense failed, they need help. Travel to the Arathi Highlands and find Skuerto at Refuge Pointe, who can tell you more.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Malin's Request",
+            ["zone"] = "Stormwind City",
+        },
         [691] = {
             ["chain"] = {
                 ["prev"] = 690,
@@ -19747,6 +20474,36 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Camp Mojache",
             ["zone"] = "Dire Maul",
         },
+        [7495] = {
+            ["chain"] = {
+                ["next"] = 7496,
+            },
+            ["narrative"] = "The head of Onyxia is proof: the brood mother of the black dragonflight has been defeated. The Alliance should see with its own eyes what has happened. Bring the head to Highlord Bolvar Fordragon in Stormwind City. The Highlord will know how to honor this victory before the people of the city.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "Victory for the Alliance",
+            ["zone"] = "Stormwind City",
+        },
+        [7496] = {
+            ["chain"] = {
+                ["prev"] = 7495,
+            },
+            ["narrative"] = "Highlord Bolvar Fordragon has seen the head of Onyxia, and now your victory is to receive its due recognition. Major Mattingly awaits you in the Valley of Heroes. Go to him so the honors that began with your delivery to the Highlord and the leaders of the Alliance can continue.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "Celebrating Good Times",
+            ["zone"] = "Stormwind City",
+        },
+        [7497] = {
+            ["chain"] = {
+                ["prev"] = 7496,
+            },
+            ["narrative"] = "Major Mattingly has more for you than words of thanks. He offers you a lesson in leatherworking: Onyxia's scales can be made into a cloak that protects against the fiery breath of her brother Nefarian. Accept his knowledge and prepare for the enemies the black dragonflight still has to offer.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "The Journey Has Just Begun",
+            ["zone"] = "Stormwind City",
+        },
         [75] = {
             ["chain"] = {
                 ["next"] = 78,
@@ -20315,6 +21072,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "This Is Going to Be Hard",
             ["zone"] = "the Badlands",
+        },
+        [7781] = {
+            ["chain"] = {
+                ["next"] = 7782,
+            },
+            ["narrative"] = "Nefarian has fallen, and his head is the proof. The lord of Blackrock Mountain, who brought ruin to the lands of the Alliance for so long, is defeated. Bring the head to Highlord Bolvar Fordragon in Stormwind City so the Highlord learns how the battle ended. Then the whole city shall see that the son of Deathwing was not invincible.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "The Lord of Blackrock",
+            ["zone"] = "Stormwind City",
+        },
+        [7782] = {
+            ["chain"] = {
+                ["prev"] = 7781,
+            },
+            ["narrative"] = "Highlord Bolvar Fordragon has seen the head of Nefarian, and the whole city is to hear of your victory. Field Marshal Afrasiabi, one of the Alliance's officers, awaits you in the Valley of Heroes to give you due recognition. Go to the Valley of Heroes in Stormwind City and speak with him.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "The Lord of Blackrock",
+            ["zone"] = "Stormwind City",
         },
         [7790] = {
             ["chain"] = {
@@ -21937,6 +22714,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Gann's Reclamation",
             ["zone"] = "the Barrens",
+        },
+        [84377] = {
+            ["chain"] = {
+                ["next"] = 97883,
+            },
+            ["narrative"] = "Rend Blackhand, self-proclaimed warchief of the Dark Horde, is dead. His head is the proof, and Stormwind City will want to see it. Bring the Head of Rend Blackhand to Master Mathias Shaw in the capital. The master of SI:7 has long watched the Blackrock orcs and will know what this victory means.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "End of the Dark Horde",
+            ["zone"] = "Stormwind City",
         },
         [844] = {
             ["chain"] = {
@@ -27217,6 +28004,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Inner Sanctum",
             ["zone"] = "Zephras Isle",
         },
+        [93963] = {
+            ["chain"] = {
+                ["prev"] = 94947,
+            },
+            ["narrative"] = "The great cities of the Alliance bring together very different peoples, and anyone new to Azeroth learns about them best in person. Highlord Bolvar Fordragon suggests a journey through the capitals. It begins with Randal Emerson in Stormwind Keep, who will point the way. Afterward, seek out King Magni Bronzebeard, High Tinker Mekkatorque and Tyrande Whisperwind and speak with each of them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Exploring the Alliance",
+            ["zone"] = "Stormwind City",
+        },
         [93971] = {
             ["narrative"] = "A sealed report has fallen into your hands, stamped with the sigil of Farholde, the human keep on the coast. You cannot tell what it says, but anything about the humans' orders and patrols is exactly what Krom'rosh wants to know. Carry it to Rog'mar unopened and let Krom'rosh judge what it is worth to the Horde.",
             ["review"] = "checked",
@@ -28191,6 +28988,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Magical City of Dalaran",
             ["zone"] = "Zephras Isle",
         },
+        [94947] = {
+            ["chain"] = {
+                ["next"] = 93963,
+            },
+            ["narrative"] = "The High Order wants to explore Azeroth and meet the allies of this world. Through the Kirin Tor's ties to the Alliance, a road to Stormwind City now lies open to you. Denaaris Stargale sends you ahead on Elaadrin's behalf: take the Skyborne Portal to Stormwind City and report to Highlord Bolvar Fordragon, the city's regent, in Stormwind Keep.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Welcome to Azeroth",
+            ["zone"] = "Stormwind City",
+        },
         [94961] = {
             ["chain"] = {
                 ["next"] = 94963,
@@ -28413,6 +29220,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Preventative Measures",
             ["zone"] = "Riverglades",
+        },
+        [95065] = {
+            ["narrative"] = "Gilbert Gray sits by the harbor of Stormwind City, enjoying a quiet day by the water, but he has run out of bait. Without more, he might as well pack up his rod. Catherine Leland, who sells fishing supplies along the canals, has what he needs: a Shiny Bauble and three portions of Nightcrawlers. Bring him both so he can keep fishing.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Fishin' Time",
+            ["zone"] = "Stormwind City",
         },
         [95066] = {
             ["narrative"] = "Watcher Cornelius has seen enough to be worried. Rog'mar is growing, the Horde is getting stronger, and Terral's Watch cannot hold them back alone. The watcher has put everything into a report: patrols, camps, troop strength. Take it to Demar Brant in Farholde Keep. The knight commander needs to know what is brewing on his doorstep.",
@@ -28750,6 +29564,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "It Takes Guts",
             ["zone"] = "Riverglades",
+        },
+        [95264] = {
+            ["chain"] = {
+                ["prev"] = 95263,
+            },
+            ["narrative"] = "What you read in the perfumed note makes Sully McCleary turn pale: King Varian Wrynn is said to be dead. News like this must not reach the wrong ears, but Stormwind City has to know. Sully sends you to the capital with the grim tidings. Bring them to Master Mathias Shaw, master of SI:7, and to no one else.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "Shaw Needs To Know",
+            ["zone"] = "Stormwind City",
         },
         [95267] = {
             ["chain"] = {
@@ -31367,6 +32191,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Learning to Ride",
             ["zone"] = "Zephras Isle",
         },
+        [97220] = {
+            ["chain"] = {
+                ["next"] = 97222,
+            },
+            ["narrative"] = "There are not enough dockhands at the harbor, and shipments are piling up. Manifest Clerk Philmor has a Gatehouse shipment that cannot wait and should draw as little attention as possible. The Gatehouse stockroom happens to be reached through Trias' Cheese shop in the Trade District. Bring the crate there and speak with Elaine Trias, who runs the shop.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Philmor's Favor",
+            ["zone"] = "Stormwind City",
+        },
+        [97222] = {
+            ["chain"] = {
+                ["prev"] = 97220,
+            },
+            ["narrative"] = "Elaine Trias may share a floor with the Gatehouse stockroom, but she does not manage its stock. She wants nothing more to do with the shipment. Carry the Gatehouse shipment up the stairs in her shop and leave it outside the Gatehouse door. A guard will collect it there and put it where it belongs.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Gatehouse Goods",
+            ["zone"] = "Stormwind City",
+        },
         [97223] = {
             ["narrative"] = "Xar'Ti trains raptors from all over Kalimdor, among them the Bloodtalons from the isles off the coast. But the Bloodtalon Matriarch has killed villagers of Sen'jin Village, and she is far too dangerous to leave roaming the borders. Xar'Ti has tried to capture her more than once and failed. Now she asks you to put an end to the beast and bring back her eggs, so her young can be raised in the village as allies.",
             ["review"] = "checked",
@@ -31381,12 +32225,32 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Forgotten Loa Idols",
             ["zone"] = "Durotar",
         },
+        [97234] = {
+            ["chain"] = {
+                ["next"] = 97237,
+            },
+            ["narrative"] = "Roy Lewells leads a book club in the Park of Stormwind City, and its members are tired of dusty books nobody wants to read. A trade has been arranged with the library: the unloved works in exchange for newer writing. Bring the wrapped reading material to the Stormwind library and give it to Donyal Tovald so the club gets fresh reading soon.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Reading Room",
+            ["zone"] = "Stormwind City",
+        },
         [97236] = {
             ["narrative"] = "The giant spider Githyiss is dead, and its fang is still fresh. A specimen this large is not something one sees every day, and to anyone who studies these creatures it would be a valuable find. You recall that someone in Aldrassil takes an interest in spiders. Take the Fang of Githyiss there. Perhaps a scholar will appreciate it more than you do.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Fang of Githyiss",
             ["zone"] = "Teldrassil",
+        },
+        [97237] = {
+            ["chain"] = {
+                ["prev"] = 97234,
+            },
+            ["narrative"] = "The library has every book Roy Lewells asked for, but Donyal Tovald has no time to fetch them. You will have to do it yourself. Search the shelves for Trollbane Conquests, The Forsaken Ally, Field Accounts of Horde Razings and Cycles of Morality, then bring them all to Roy in the Park. Luckily, as the club's courier, you are not the one responsible for returning them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Shelf Picked",
+            ["zone"] = "Stormwind City",
         },
         [97242] = {
             ["chain"] = {
@@ -31852,6 +32716,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Mirage Mirror",
             ["zone"] = "the Badlands",
         },
+        [97883] = {
+            ["chain"] = {
+                ["prev"] = 84377,
+            },
+            ["narrative"] = "Master Mathias Shaw is satisfied: with Rend Blackhand, the leader of the Dark Horde has fallen. But a victory like this does not belong in the shadows where SI:7 usually works. Bring the Head of Rend Blackhand to Major Mattingly in the Valley of Heroes so Stormwind City can celebrate it openly and your deed receives the recognition it deserves.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["title"] = "End of the Dark Horde",
+            ["zone"] = "Stormwind City",
+        },
         [97884] = {
             ["narrative"] = "Mirelle Tremayne has not seen her family's forge since her death. The Tremaynes once ran an armory in Sunnyglade, north of Redridge in the Riverglades. In its basement lay the work of generations: a tome of the family's blacksmithing techniques. When she last saw the town it was burning; of any rebuilding she knows only rumors. Travel there and search the basement for the book.",
             ["review"] = "checked",
@@ -31875,6 +32749,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Business in Auberdine",
             ["zone"] = "Darkshore",
+        },
+        [97914] = {
+            ["chain"] = {
+                ["next"] = 97926,
+            },
+            ["narrative"] = "Thundris Windweaver is annoyed that the whole world talks about lost cities and old ruins while hardly anyone notices the work being done in Auberdine. He wants Stormwind City to hear about it. A ship has recently begun sailing from Auberdine across the sea. Take it and bring Thundris' letter to Baros Alexston in the human capital.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Expanding Horizons",
+            ["zone"] = "Stormwind City",
         },
         [97926] = {
             ["chain"] = {
@@ -32162,6 +33046,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Return the Statuette",
             ["zone"] = "the Wetlands",
         },
+        [98190] = {
+            ["chain"] = {
+                ["next"] = 98191,
+                ["prev"] = 98189,
+            },
+            ["narrative"] = "The Menethil Statuette has reached Captain Stoutfist, but it cannot stay in Menethil Keep. The harbor is surrounded by enemies, the Dragonmaw above all, and so coveted a piece invites trouble. Someone with greater authority must decide where it will be safe. Bring the statuette to Highlord Bolvar Fordragon in Stormwind Keep in Stormwind City.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Friend of the Family",
+            ["zone"] = "Stormwind City",
+        },
+        [98191] = {
+            ["chain"] = {
+                ["prev"] = 98190,
+            },
+            ["narrative"] = "Highlord Bolvar Fordragon studies the statuette for a long time. It is one of the rare memorials to King Terenas, and it seems to have gathered the power of the Light. To the Highlord, the safest place for such a piece is the Cathedral of Light. Bring the statuette there to Lord Grayson Shadowbreaker, who is to take it into his care.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Friend of the Family",
+            ["zone"] = "Stormwind City",
+        },
         [98192] = {
             ["narrative"] = "Krak makes armor in Brackenwall Village, and for that he needs the scaled hides of raptors. The ogre can smash the beasts well enough, but his hands are too big, and the hides get crushed along with them. You are smaller and nimbler. The raptors hunt in the marsh south of the village, fast and vicious, so take care you are not eaten yourself. Bring Krak eight Intact Raptor Hides.",
             ["review"] = "checked",
@@ -32237,6 +33142,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Understanding Our Present",
             ["zone"] = "the Wetlands",
+        },
+        [98219] = {
+            ["chain"] = {
+                ["next"] = 536,
+                ["prev"] = 98191,
+            },
+            ["narrative"] = "Lord Grayson Shadowbreaker has a request that matters to him personally. Lieutenant Farren Orinelle, the son of an old friend, has been reassigned to Southshore to learn a lesson. Grayson does not want to undo that correction, but he hopes the young man will succeed at his new post. Travel to Hillsbrad Foothills and speak with Farren in Southshore.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Shamed Lieutenant",
+            ["zone"] = "Stormwind City",
         },
         [98221] = {
             ["narrative"] = "After their defeats the Dragonmaw seemed beaten, but now every sign suggests they intend to march to war again. Captain Stoutfist needs to know which target they have in mind next. Slip into the Angerfang Encampment, study their attack plans and destroy all four sets. That way you gather valuable intelligence while slowing the orcs' advance.",
@@ -33356,6 +34272,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Kyle's Gone Missing!",
             ["zone"] = "Mulgore",
+        },
+        [99435] = {
+            ["chain"] = {
+                ["prev"] = 6402,
+            },
+            ["narrative"] = "The march of Reginald Windsor through Stormwind City has not yet reached its end. Squire Rowe can summon him to you once more. Then follow Windsor through the city and protect him from all harm until he stands before Highlord Bolvar Fordragon in Stormwind Keep. If you lose track of each other, turn to the squire again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Great Masquerade",
+            ["zone"] = "Stormwind City",
         },
         [995] = {
             ["chain"] = {
