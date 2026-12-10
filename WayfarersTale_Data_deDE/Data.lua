@@ -213,15 +213,22 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:276893"] = "Ritualtotem des Schwarzschlunds",
         ["item:277129"] = "Fragment der Feuerlande",
         ["item:277140"] = "An'shes Strahlen",
+        ["item:277194"] = "Trollbanes Eroberungen",
+        ["item:277195"] = "Der Verlassene Verbündete",
+        ["item:277196"] = "Einsatzberichte über die Vernichtung von Dörfern der Horde",
+        ["item:277197"] = "Zyklen der Moral",
+        ["item:2779"] = "Tilloaträne",
         ["item:278097"] = "Kuromas Kopf",
         ["item:278098"] = "Kamuros Kopf",
         ["item:278191"] = "Wüstenschutt",
         ["item:278201"] = "Mirkkrautsamenkapseln",
+        ["item:2784"] = "Bisamwurzel",
         ["item:278403"] = "Bergbauhelm der Forscherliga",
         ["item:278515"] = "Mus'hales gestohlene Vorräte",
         ["item:278744"] = "Illusionsspiegel",
         ["item:279279"] = "Unvergleichliches Auge",
         ["item:279591"] = "Mareks Krokojagdmesser",
+        ["item:2798"] = "Rethbanerz",
         ["item:279913"] = "Ti'iks Kopf",
         ["item:279915"] = "Nord'el",
         ["item:280092"] = "Drachenwinde",
@@ -268,6 +275,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:3638"] = "Sarlatans Kralle",
         ["item:3639"] = "Balgaras' Ohr",
         ["item:3657"] = "Stadtverzeichnis von Hillsbrad",
+        ["item:3684"] = "Perenolde-Tiara",
         ["item:3693"] = "Humberts Schwert",
         ["item:3708"] = "Helculars Rute",
         ["item:3712"] = "Schildkrötenfleisch",
@@ -289,6 +297,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:4027"] = "Catelyns Klinge",
         ["item:4034"] = "Stein der Gezeiten",
         ["item:4103"] = "Fesselschlüssel",
+        ["item:4306"] = "Seidenstoff",
         ["item:4371"] = "Bronzeröhre",
         ["item:4389"] = "Gyrochronatom",
         ["item:4392"] = "Hochentwickelte Zielattrappe",
@@ -328,6 +337,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:5860"] = "Vermächtnis der Aspekte",
         ["item:5861"] = "Anfänge der Bedrohung durch die Untoten",
         ["item:5862"] = "Zephyriumnachbrenner",
+        ["item:5947"] = "Liste der Defias",
+        ["item:6065"] = "Khadgars Abhandlungen über dimensionale Konvergenz",
         ["item:6067"] = "Zentaurenohr",
         ["item:6069"] = "Primitiv getrocknetes Fleisch",
         ["item:6077"] = "Schlüsselfragment der Maraudine",
@@ -337,6 +348,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:6245"] = "Karnitols Ranzen",
         ["item:6441"] = "Schattenpirscherskalp",
         ["item:6442"] = "Orakelkristall",
+        ["item:6529"] = "Glänzendes Schmuckstück",
+        ["item:6530"] = "Nachtkriecher",
         ["item:769"] = "Brocken Eberfleisch",
         ["item:773"] = "Goldstaub",
         ["item:8026"] = "Familienschatz der Garretts",
@@ -579,6 +592,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:1254"] = "Großknecht Stonebrow",
         ["npc:1256"] = "Steinbruchmeister Thesten",
         ["npc:12576"] = "Grish Longrunner",
+        ["npc:12580"] = "Reginald Windsor",
         ["npc:1261"] = "Veron Amberstill",
         ["npc:1265"] = "Rudra Amberstill",
         ["npc:1266"] = "Tundra MacGrann",
@@ -633,17 +647,26 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:1416"] = "Grimand Elmore",
         ["npc:1422"] = "Corporal Sethman",
         ["npc:14242"] = "Sulhasa",
+        ["npc:1427"] = "Harlan Bagley",
+        ["npc:1428"] = "Rema Schneider",
+        ["npc:1429"] = "Thurman Schneider",
+        ["npc:1431"] = "Suzetta Gallina",
+        ["npc:1432"] = "Renato Gallina",
         ["npc:14322"] = "Stampfer Kreeg",
         ["npc:14325"] = "Captain Kromcrush",
         ["npc:14338"] = "Knot Thimblejack",
+        ["npc:1435"] = "Zardeth von den Blackclaw",
         ["npc:14355"] = "Azj'Tordin",
         ["npc:14358"] = "Uralte Shen'dralar",
         ["npc:14368"] = "Hüter des Wissens Lydros",
         ["npc:14373"] = "Sage Korolusk",
         ["npc:14387"] = "Lothos Riftwaker",
+        ["npc:1439"] = "Lord Baurles K. Wishock",
+        ["npc:14394"] = "Major Mattingly",
         ["npc:1440"] = "Milton Sheaf",
         ["npc:1442"] = "Helgrum der Hurtige",
         ["npc:1443"] = "Fel'zerul",
+        ["npc:1444"] = "Bruder Kristoff",
         ["npc:14450"] = "Waisenmatrone Nightingale",
         ["npc:1449"] = "Hexendoktor Unbagwa",
         ["npc:14508"] = "Short John Mithril",
@@ -659,6 +682,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:14634"] = "Ausguck Captain Lolo Longstriker",
         ["npc:14637"] = "Zorbin Fandazzle",
         ["npc:1470"] = "Ghak Healtouch",
+        ["npc:14721"] = "Feldmarschall Steinsteg",
         ["npc:14731"] = "Lard",
         ["npc:14736"] = "Primal Torntusk",
         ["npc:14737"] = "Schmied Slagtree",
@@ -757,11 +781,15 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:17080"] = "Marschall Bluewall",
         ["npc:17081"] = "Späher Bloodfist",
         ["npc:17082"] = "Scharfschütze Torrig",
+        ["npc:1719"] = "Aufseher Thelwater",
         ["npc:1738"] = "Todeswache Terrence",
         ["npc:1740"] = "Todeswache Saltain",
         ["npc:1742"] = "Todeswache Bartholomew",
         ["npc:1748"] = "Hochlord Bolvar Fordragon",
+        ["npc:1754"] = "Lord Gregor Lescovar",
+        ["npc:1755"] = "Marzon die Stille Klinge",
         ["npc:1776"] = "Magtoor",
+        ["npc:17804"] = "Knappe Rowe",
         ["npc:1842"] = "Hochlord Taelan Fordring",
         ["npc:1855"] = "Tirion Fordring",
         ["npc:1872"] = "Tharek Blackstone",
@@ -818,6 +846,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:218229"] = "Kapitänin Aransas",
         ["npc:218230"] = "Wendel Mathers",
         ["npc:219"] = "Burgwart Lomar",
+        ["npc:2198"] = "Ausrufer Goodman",
         ["npc:220984"] = "Fizbuz Mithril",
         ["npc:221269"] = "Maseara Herbstmond",
         ["npc:2214"] = "Todespirscherin Lesh",
@@ -839,6 +868,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:227853"] = "Pix Xizzix",
         ["npc:228"] = "Avette Felwood",
         ["npc:228216"] = "Nami",
+        ["npc:2285"] = "Graf Remington Ridgewell",
         ["npc:2287"] = "Crushridge-Kriegstreiber",
         ["npc:228956"] = "Sebastian Jürgens",
         ["npc:2304"] = "Captain Eisenberg",
@@ -940,6 +970,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2500"] = "Kapitän Hecklebury Smotts",
         ["npc:2501"] = "Seewolf MacKinley",
         ["npc:2502"] = "Zitterhand Phillipe",
+        ["npc:2504"] = "Donyal Tovald",
         ["npc:250686"] = "Tabitha Heartweaver",
         ["npc:250874"] = "Vuldrenalpha",
         ["npc:250937"] = "Urseraplünderer",
@@ -1206,6 +1237,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:267097"] = "Maerion Thaelemaches",
         ["npc:267109"] = "Galvinquam Leafsyre",
         ["npc:267113"] = "Marrosis",
+        ["npc:267118"] = "Gilbert Gray",
         ["npc:267121"] = "Yashiro",
         ["npc:267158"] = "Jereman",
         ["npc:267182"] = "Ve'han Krallengriff",
@@ -1218,7 +1250,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:267364"] = "Braunes Skelettpferd",
         ["npc:268"] = "Sirra Von'Indi",
         ["npc:268168"] = "Lisbael Highfeather",
+        ["npc:268511"] = "Ladungsbuchhalter Philmor",
         ["npc:268557"] = "Olana Brighthoof",
+        ["npc:268568"] = "Roy Lewells",
         ["npc:268592"] = "Olariaan Swiftburn",
         ["npc:268682"] = "Migi",
         ["npc:268684"] = "Thra",
@@ -1266,6 +1300,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:273017"] = "Fendaal Windstone",
         ["npc:275273"] = "Brelinda McFarry",
         ["npc:275276"] = "Nizook Boof",
+        ["npc:275491"] = "Randal Emerson",
         ["npc:275657"] = "Heglan Shadeeye",
         ["npc:275683"] = "Schildwache Eralya Leafshadow",
         ["npc:275744"] = "Schildwache Lynessa Duskblossom",
@@ -1396,6 +1431,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3352"] = "Ormak Grimshot",
         ["npc:3362"] = "Ogunaro Wolfrunner",
         ["npc:3368"] = "Borstan",
+        ["npc:338"] = "Mazen Mac'Nadir",
         ["npc:3387"] = "Jorn Skyseer",
         ["npc:3388"] = "Mahren Skyseer",
         ["npc:3389"] = "Regthar Deathgate",
@@ -1574,6 +1610,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4791"] = "Nazeer Bloodpike",
         ["npc:4792"] = "Sumpfauge Jarl",
         ["npc:4794"] = "Morgan Stern",
+        ["npc:482"] = "Elling Trias",
+        ["npc:483"] = "Elaine Trias",
         ["npc:4877"] = "Jandia",
         ["npc:4880"] = "Stinki Ignatz",
         ["npc:4883"] = "Krak",
@@ -1587,8 +1625,20 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4947"] = "Lieutenant von Theramore",
         ["npc:4948"] = "Adjutant Tesoran",
         ["npc:4949"] = "Thrall",
+        ["npc:4959"] = "Jorgen",
+        ["npc:4960"] = "Bischof DeLavey",
+        ["npc:4961"] = "Dashel Stonefist",
+        ["npc:4962"] = "Tapoke \"Slim\" Jahn",
+        ["npc:4963"] = "Mikhail",
+        ["npc:4964"] = "Kommandant Samaul",
+        ["npc:4966"] = "Gefreiter Hendel",
+        ["npc:4967"] = "Erzmagier Tervosh",
+        ["npc:4968"] = "Lady Jaina Proudmoore",
         ["npc:49808"] = "Grenhild Darktalon",
+        ["npc:4982"] = "Thomas",
         ["npc:4983"] = "Ogron",
+        ["npc:4984"] = "Argos Nightwhisper",
+        ["npc:5081"] = "Connor Rivers",
         ["npc:5082"] = "Vincent Hyal",
         ["npc:5083"] = "Amtmann Lendry",
         ["npc:5087"] = "Do'gol",
@@ -1598,6 +1648,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:523"] = "Thor",
         ["npc:5353"] = "Itharius",
         ["npc:5384"] = "Brohann Caskbelly",
+        ["npc:5385"] = "Behüter Mahar Ba",
+        ["npc:5386"] = "Akolyth Dellis",
         ["npc:5391"] = "Galen Goodward",
         ["npc:5393"] = "Rüstmeister Lungertz",
         ["npc:5394"] = "Neeka Bloodscar",
@@ -1611,6 +1663,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:5464"] = "Wachhauptmann Sorigal",
         ["npc:5476"] = "Behüter Biggs",
         ["npc:5543"] = "Clarice Foster",
+        ["npc:5566"] = "Tannysa",
         ["npc:5591"] = "Dar",
         ["npc:5592"] = "Tok'Kar",
         ["npc:5593"] = "Katar",
@@ -1626,6 +1679,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:5644"] = "Dalinda Malem",
         ["npc:5651"] = "Patrick Garrett",
         ["npc:5688"] = "Gastwirtin Renee",
+        ["npc:5694"] = "Zaubermeister Andromath",
         ["npc:5752"] = "Corporal Melkins",
         ["npc:576"] = "Behüterin Ladimore",
         ["npc:5760"] = "Lord Azrethoc",
@@ -1672,6 +1726,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:6667"] = "Gelkak Gyromast",
         ["npc:6669"] = "Der Dreschonator 4100",
         ["npc:6736"] = "Gastwirt Keldamyr",
+        ["npc:6740"] = "Gastwirtin Allison",
         ["npc:6741"] = "Gastwirt Norman",
         ["npc:6746"] = "Gastwirtin Pala",
         ["npc:6747"] = "Gastwirt Kauth",
@@ -1727,6 +1782,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:7763"] = "Curgle Cranklehop",
         ["npc:7764"] = "Troyas Moonbreeze",
         ["npc:7765"] = "Felsbeißer",
+        ["npc:7766"] = "Tyrion",
         ["npc:7771"] = "Marvon Rivetseeker",
         ["npc:7773"] = "Marli Wishrunner",
         ["npc:7774"] = "Shay Leafrunner",
@@ -1761,6 +1817,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:7907"] = "Daryn Lightwind",
         ["npc:7916"] = "Erelas Ambersky",
         ["npc:7918"] = "Steinbehüter von Norgannon",
+        ["npc:7937"] = "Hochtüftler Mekkatorque",
         ["npc:7941"] = "Mardrack Greenwell",
         ["npc:7952"] = "Zjolnir",
         ["npc:7953"] = "Xar'Ti",
@@ -1788,6 +1845,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:8393"] = "Thersa Windsong",
         ["npc:8395"] = "Sanath Lim-yo",
         ["npc:8396"] = "Schildwache Dalia Sunblade",
+        ["npc:840"] = "Behüter Backus",
         ["npc:8403"] = "Jeremiah Payson",
         ["npc:8405"] = "Ogtinc",
         ["npc:8416"] = "Felix Whindlebolt",
@@ -1816,6 +1874,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:893"] = "Lars",
         ["npc:8962"] = "Hilary",
         ["npc:8965"] = "Shawn",
+        ["npc:8997"] = "Gershala Nightwhisper",
         ["npc:900"] = "Büttel Conacher",
         ["npc:9017"] = "Lord Incendius",
         ["npc:9019"] = "Imperator Dagran Thaurissan",
@@ -1844,6 +1903,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:9270"] = "Williden Marshal",
         ["npc:9271"] = "Hol'anyee Marshal",
         ["npc:9272"] = "Spark Nilminer",
+        ["npc:928"] = "Lord Grayson Shadowbreaker",
         ["npc:9296"] = "Milly Osworth",
         ["npc:9298"] = "Donova Snowden",
         ["npc:9299"] = "Gaeriyan",
@@ -2168,6 +2228,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Herr der Burg muss fallen.",
             ["title"] = "Arugal muss sterben",
             ["zone"] = "Burg Schattenfang",
+        },
+        [1015] = {
+            ["chain"] = {
+                ["next"] = 6761,
+            },
+            ["narrative"] = "Ausrufer Goodman verkündet einen Aufruf des Zirkels des Cenarius: Gesucht werden Abenteurer, die sich in die gefährlichen Gebiete westlich von Tanaris wagen und die Grenzen Kalimdors erforschen. Wer dem Zirkel dienen will, soll sich in Darnassus melden. Sprich in der Enklave des Cenarius mit Erzdruide Fandral Staghelm. Er erklärt dir, was dich erwartet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Zirkel des Cenarius sucht Forscher für unbekanntes Land.",
+            ["title"] = "Die neue Grenze",
+            ["zone"] = "Stormwind",
         },
         [1016] = {
             ["chain"] = {
@@ -3077,6 +3148,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Gnom mit eisernem Arm.",
             ["title"] = "Gerenzo Wrenchwhistle",
             ["zone"] = "Steinkrallengebirge",
+        },
+        [1097] = {
+            ["chain"] = {
+                ["next"] = 353,
+            },
+            ["narrative"] = "Schmied Argus hat gehört, dass Grimand Elmore in Stormwind Hilfe braucht. Der Zwerg will ein Paket in den Norden schicken, und solche Lieferungen halten die Verbindung zwischen den Schmieden der Menschen und ihren zwergischen Verbündeten lebendig. Mach dich auf in die Hauptstadt und sprich mit Grimand im Zwergendistrikt. Er erklärt dir selbst, worum es geht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Schmied in der Hauptstadt sucht einen Boten.",
+            ["title"] = "Elmores Aufgabe",
+            ["zone"] = "Stormwind",
         },
         [1098] = {
             ["narrative"] = "Vor dem geplanten Angriff auf die Burg Schattenfang sollten zwei Todespirscher sie auskundschaften und Hochexekutor Hadrec melden, was sie dort vorfinden. Seit vielen Tagen fehlt von Adamant und Todespirscher Vincent jede Spur, und ohne ihren Bericht stocken die Vorbereitungen der Verlassenen. Zieh nach Süden zur Burg, finde die beiden und hilf ihnen, falls sie in Not sind.",
@@ -4307,6 +4389,113 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Troll-Hexendoktor",
             ["zone"] = "Marschen von Dustwallow",
         },
+        [1241] = {
+            ["chain"] = {
+                ["next"] = 1242,
+                ["prev"] = 1274,
+            },
+            ["narrative"] = "Bischof DeLavey spricht leise: Ein Diplomat, der sich mit Lady Jaina Proudmoore treffen sollte, ist nie angekommen, und man verdächtigt die Defias. Die Agenten der Krone ermitteln bereits, doch der Bischof will einen zweiten Weg gehen, über ein Netz von Bekannten, bevor das Verschwinden die Runde macht. Such Jorgen in Stormwind. Er ist der erste Faden in diesem Netz.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Diplomat ist spurlos verschwunden.",
+            ["title"] = "Der vermisste Diplomat",
+            ["zone"] = "Stormwind",
+        },
+        [1242] = {
+            ["chain"] = {
+                ["next"] = 1243,
+                ["prev"] = 1241,
+            },
+            ["narrative"] = "Jorgen hört dir zu, ohne viel zu sagen. Dann drückt er dir eine versiegelte Notiz in die Hand und schärft dir ein, mit niemandem darüber zu reden. Bring sie zu Elling Trias in Stormwind. Was der Empfänger dir über die Ermittlungen erzählt, entscheidet er selbst. Jorgen jedenfalls will mit der Sache nichts weiter zu tun haben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine versiegelte Notiz und ein Gebot des Schweigens.",
+            ["title"] = "Der vermisste Diplomat",
+            ["zone"] = "Stormwind",
+        },
+        [1243] = {
+            ["chain"] = {
+                ["next"] = 1244,
+                ["prev"] = 1242,
+            },
+            ["narrative"] = "Elling Trias wird seine Kontakte in der Stadt nutzen, während du draußen Informationen sammelst. Ein Behüter der Nachtwache in Dunkelhain kennt die Umtriebe der Defias im Dämmerwald besser als jeder andere und kann dir sagen, wo du mit der Suche nach dem Diplomaten anfangen solltest. Bring die versiegelte Notiz zu Behüter Backus.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Suche führt in den Dämmerwald.",
+            ["title"] = "Der vermisste Diplomat",
+            ["zone"] = "Stormwind",
+        },
+        [1244] = {
+            ["chain"] = {
+                ["next"] = 1245,
+                ["prev"] = 1243,
+            },
+            ["narrative"] = "Behüter Backus erinnert sich an eine Versammlung der Defias vor einigen Wochen, die ihm seltsam vorkam. Sie fand in Addles Siedlung statt, einem verlassenen Gehöft im Dämmerwald. Wenn es Spuren des Treffens gibt, dann dort. Durchsuche den Hof nach der Liste der Defias und bring sie dem Behüter. Vielleicht verrät sie, was die Banditen damals geplant haben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verdächtiges Treffen auf einem verlassenen Hof.",
+            ["title"] = "Der vermisste Diplomat",
+            ["zone"] = "Stormwind",
+        },
+        [1245] = {
+            ["chain"] = {
+                ["next"] = 1246,
+                ["prev"] = 1244,
+            },
+            ["narrative"] = "Die Papiere sind zu verwickelt, um bloß eine falsche Fährte zu sein, meint Behüter Backus. Deuten kann er sie allerdings nicht. Bring die Liste der Defias nach Stormwind zu Elling Trias. Um eines bittet der Behüter dich noch: Erwähne seine Hilfe mit keinem Wort. Seine Vorgesetzten wären nicht erfreut, dass er Informationen weitergibt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Behüter bittet dich um Stillschweigen.",
+            ["title"] = "Der vermisste Diplomat",
+            ["zone"] = "Stormwind",
+        },
+        [1246] = {
+            ["chain"] = {
+                ["next"] = 1447,
+                ["prev"] = 1245,
+            },
+            ["narrative"] = "In den Papieren taucht ein Name auf: Dashel Stonefist. Er scheint mit dem Verschwinden des Diplomaten zu tun zu haben. Elling Trias schickt dich in die Altstadt von Stormwind, wo Dashel zu finden ist. Freiwillig wird er kaum reden. Stell ihn zur Rede und lass dich nicht abwimmeln. Notfalls musst du etwas mehr Nachdruck zeigen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Name aus den Papieren führt in die Altstadt.",
+            ["title"] = "Der vermisste Diplomat",
+            ["zone"] = "Stormwind",
+        },
+        [1247] = {
+            ["chain"] = {
+                ["next"] = 1248,
+                ["prev"] = 1447,
+            },
+            ["narrative"] = "Geschlagen gibt Dashel Stonefist zu, von dem Treffen in Addles Siedlung gewusst zu haben. Für den Fall, dass etwas schiefging, gab es einen zweiten Plan, und dabei fiel der Name eines Mannes, den alle nur Slim nennen. Dieser Slim trieb sich zuletzt in Menethil herum. Bring diese Spur zu Elling Trias nach Stormwind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Dashel nennt einen neuen Namen.",
+            ["title"] = "Der vermisste Diplomat",
+            ["zone"] = "Stormwind",
+        },
+        [1248] = {
+            ["chain"] = {
+                ["next"] = 1249,
+                ["prev"] = 1247,
+            },
+            ["narrative"] = "Elling Trias hat einen alten Bekannten im Hafen von Menethil, der Slim vielleicht ausfindig machen kann. Noch weiß niemand, wer eigentlich entführt wurde und wohin man ihn gebracht hat, doch Mikhail hört viel von dem, was im Hafen geredet wird. Reise ins Sumpfland und sprich mit Mikhail. Vielleicht hat er neue Hinweise.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein alter Kontakt im Sumpfland könnte helfen.",
+            ["title"] = "Der vermisste Diplomat",
+            ["zone"] = "Stormwind",
+        },
+        [1249] = {
+            ["chain"] = {
+                ["prev"] = 1248,
+            },
+            ["narrative"] = "Während du Mikhail deine Fragen stellst, lauscht ein Mann nahe dem Ausgang verdächtig aufmerksam. Als er merkt, dass er entdeckt ist, will er sich davonmachen. Lass ihn nicht entkommen: Wenn er verschwindet, ist vielleicht die beste Spur in dieser Entführung verloren. Überwältige ihn, bevor er fliehen kann, und kehr dann zu Mikhail zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Jemand hört dem Gespräch zu genau zu.",
+            ["title"] = "Der vermisste Diplomat",
+            ["zone"] = "Stormwind",
+        },
         [125] = {
             ["narrative"] = "Für den Wiederaufbau von Seenhain wartet Großknecht Oslow dringend auf sein Werkzeug. Weil die Brücke zerstört ist, sollte es per Boot über den See kommen, doch Orcs griffen das Boot an, und der Kasten versank. Nun liegt Oslows Werkzeugkasten irgendwo auf dem Grund des Immerruhsees. Tauch hinab und hol ihn herauf, bevor dir die Luft ausgeht. Ohne sein Werkzeug kann der Großknecht keinen einzigen Nagel einschlagen.",
             ["review"] = "checked",
@@ -4314,6 +4503,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein wichtiger Werkzeugkasten liegt auf dem Grund des Sees.",
             ["title"] = "Die verlorenen Werkzeuge",
             ["zone"] = "Rotkammgebirge",
+        },
+        [1250] = {
+            ["chain"] = {
+                ["next"] = 1264,
+                ["prev"] = 1249,
+            },
+            ["narrative"] = "Tapoke \"Slim\" Jahn gibt auf und packt aus, und was er sagt, ist ungeheuerlich: Der Entführte ist kein einfacher Diplomat, sondern der König von Stormwind selbst. Die Defias haben noch andere Verbündete. Slims Aufgabe war es, einen Mann namens Hendel an Bord des königlichen Schiffes zu bringen. Erzähl Mikhail sofort, was du erfahren hast.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Slim weiß mehr, als er zugeben wollte.",
+            ["title"] = "Der vermisste Diplomat",
+            ["zone"] = "Stormwind",
         },
         [1251] = {
             ["chain"] = {
@@ -4416,6 +4617,53 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Bei Zor melden",
             ["zone"] = "Marschen von Dustwallow",
         },
+        [1264] = {
+            ["chain"] = {
+                ["next"] = 1265,
+                ["prev"] = 1250,
+            },
+            ["narrative"] = "Hendel gehört offenbar zu den Marinesoldaten aus Kul Tiras, die nach dem Zahltag gern in Menethil einkehren. Mikhail glaubt, dass Kommandant Samaul in Theramore ihn kennt. Reise in die Marschen von Dustwallow und such den Kommandanten auf. Erwähne ruhig, dass Elling Trias dich schickt, aber tu es unauffällig, denn niemand sonst muss davon wissen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Spur führt über das Meer nach Theramore.",
+            ["title"] = "Der vermisste Diplomat",
+            ["zone"] = "Stormwind",
+        },
+        [1265] = {
+            ["chain"] = {
+                ["next"] = 1266,
+                ["prev"] = 1264,
+            },
+            ["narrative"] = "Kommandant Samaul kennt Hendel, und er weiß, dass Elling Trias nur dann um Hilfe bittet, wenn die Sache ernst ist. Er schickt dich zur Späherwacht, dem ersten Turm außerhalb von Theramore. Dort soll Hendel zuletzt Dienst getan haben. Such nach Spuren des Gefreiten, aber sei vorsichtig: Samaul will keinen Ärger in seinem Land.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Turm vor Theramore könnte Antworten bergen.",
+            ["title"] = "Der vermisste Diplomat",
+            ["zone"] = "Stormwind",
+        },
+        [1266] = {
+            ["chain"] = {
+                ["next"] = 1324,
+                ["prev"] = 1265,
+            },
+            ["narrative"] = "Erzmagier Tervosh weiß, wo Hendel steckt: Er bewacht ein Lager von Spähern, die sich von der Beobachtung von Brackenwall erholen. Ihre Zelte stehen neben der Straße in den Marschen von Dustwallow. Dort hält Gefreiter Hendel Wache. Stell ihn zur Rede, und sollte etwas schiefgehen, findest du den Erzmagier in Jainas Turm in Theramore, wo er dir weiterhilft.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Hendel ist nicht weit.",
+            ["title"] = "Der vermisste Diplomat",
+            ["zone"] = "Stormwind",
+        },
+        [1267] = {
+            ["chain"] = {
+                ["prev"] = 1324,
+            },
+            ["narrative"] = "Erzmagier Tervosh bittet dich, mit Lady Jaina Proudmoore zu sprechen. Die Herrin von Theramore weiß, was du für ihre Stadt und für Stormwind getan hast, auch wenn sie dir nicht öffentlich danken kann. Geh zu ihr in den Turm und hör dir an, was sie zu sagen hat. Vielleicht hält sie dich auch künftig über die Lage auf dem Laufenden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Lady Jaina möchte dich sprechen.",
+            ["title"] = "Der vermisste Diplomat",
+            ["zone"] = "Stormwind",
+        },
         [1268] = {
             ["narrative"] = "Vom noch rauchenden Gasthaus Zur süßen Ruh führen Reihen von Hufabdrücken fort. Einige sind deutlich zu sehen, andere im weichen Schlamm kaum zu erkennen. Krog in Brackenwall sollte von dieser Spur erfahren.",
             ["review"] = "checked",
@@ -4466,6 +4714,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Endlich eine Spur zu Reethe.",
             ["title"] = "Befragt Reethe",
             ["zone"] = "Marschen von Dustwallow",
+        },
+        [1274] = {
+            ["chain"] = {
+                ["next"] = 1241,
+            },
+            ["narrative"] = "Thomas sucht im Auftrag von Bischof DeLavey nach Abenteurern. Der Bischof hat eine heikle Angelegenheit zu regeln und braucht dafür jemanden, der verschwiegen ist und kein unnötiges Aufsehen erregt. Mehr will Thomas nicht verraten. Wenn dich die Sache reizt, geh in die Burg Stormwind und such den Bischof auf. Er erklärt dir selbst, worum es geht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bischof sucht diskrete Hilfe.",
+            ["title"] = "Der vermisste Diplomat",
+            ["zone"] = "Stormwind",
         },
         [1276] = {
             ["chain"] = {
@@ -4572,6 +4831,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Besuch im Kräuterladen",
             ["zone"] = "Rotkammgebirge",
         },
+        [1301] = {
+            ["chain"] = {
+                ["next"] = 1302,
+            },
+            ["narrative"] = "Connor Rivers verdankt sein Handwerk James Hyal, der ihn einst angelernt hat. Seit einiger Zeit hat er nichts mehr von seinem alten Lehrmeister gehört, und das beunruhigt ihn. James und sein Bruder wollten im Hafen von Menethil in einem Gasthaus arbeiten. Reise ins Sumpfland und sprich mit Vincent Hyal. Vielleicht weiß er, wie es James geht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Koch macht sich Sorgen um seinen alten Lehrmeister.",
+            ["title"] = "James Hyal",
+            ["zone"] = "Stormwind",
+        },
         [1302] = {
             ["chain"] = {
                 ["prev"] = 1301,
@@ -4663,6 +4933,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Name auf dem Schild.",
             ["title"] = "Der Schwarze Schild",
             ["zone"] = "Marschen von Dustwallow",
+        },
+        [1324] = {
+            ["chain"] = {
+                ["next"] = 1267,
+                ["prev"] = 1266,
+            },
+            ["narrative"] = "Du wirfst Hendel vor, mit den Defias gemeinsame Sache zu machen, und Gefreiter Hendel verliert schlagartig die Fassung. Für ihn ist das eine Beleidigung, die er nicht hinnimmt, und er greift zur Waffe. Aus der Befragung ist ein Kampf geworden. Besiege den Gefreiten und kehr danach zu Erzmagier Tervosh zurück, um zu berichten, was geschehen ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Hendel nimmt die Anschuldigung nicht gut auf.",
+            ["title"] = "Der vermisste Diplomat",
+            ["zone"] = "Stormwind",
         },
         [133] = {
             ["chain"] = {
@@ -4777,6 +5059,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Das Übel der Kolkar an der Wurzel packen.",
             ["title"] = "Die Kolkar von Desolace",
             ["zone"] = "Desolace",
+        },
+        [1363] = {
+            ["chain"] = {
+                ["next"] = 1364,
+            },
+            ["narrative"] = "Mazen Mac'Nadir wacht über eine Bibliothek verzauberter Schriften, die in falschen Händen großen Schaden anrichten könnten. Sein Gehilfe Akolyth Dellis hat außerhalb von Stormwind einen Fehler begangen, und nun braucht er Hilfe, um ihn wiedergutzumachen. Was genau geschehen ist, soll er dir selbst erzählen. Sprich mit dem Akolythen in Stormwind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gehilfe hat etwas Wertvolles verloren.",
+            ["title"] = "Mazens Befehl",
+            ["zone"] = "Stormwind",
+        },
+        [1364] = {
+            ["chain"] = {
+                ["prev"] = 1363,
+            },
+            ["narrative"] = "Akolyth Dellis gesteht kleinlaut: Mazen hatte ihm eine wichtige Schrift anvertraut, die er zur Burg Nethergarde bringen sollte. Unterwegs griffen ihn Sumpfkreaturen an, und auf der Flucht ließ er das Werk zurück. Hol Khadgars Abhandlungen über dimensionale Konvergenz zurück und bring sie zu Behüter Mahar Ba in der Burg Nethergarde. So wird der Fehler des Gehilfen doch noch behoben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine verlorene Abhandlung muss ihr Ziel erreichen.",
+            ["title"] = "Mazens Befehl",
+            ["zone"] = "Stormwind",
         },
         [1365] = {
             ["narrative"] = "Die Zentaurenclans von Desolace bekriegen sich gegenseitig, doch vereint wären sie eine gewaltige Gefahr. Felgur Twocuts will handeln, bevor es so weit kommt, und zuerst die Kolkar schwächen. Anführer der Kolkar ist Khan Dez'hepah, und Felgur will seinen Kopf. Der Khan hält sich im Dorf der Kolkarzentauren nordöstlich des Postens auf.",
@@ -5333,6 +5637,41 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Jammal'an der Prophet",
             ["zone"] = "Tempel von Atal'Hakkar",
         },
+        [1447] = {
+            ["chain"] = {
+                ["next"] = 1247,
+                ["prev"] = 1246,
+            },
+            ["narrative"] = "Dashel Stonefist hat keine Lust auf Fragen. Statt zu antworten, droht er dir und ruft seine Freunde herbei, als wolle er dir zeigen, wer in der Altstadt das Sagen hat. Wenn du von ihm etwas über den verschwundenen Diplomaten erfahren willst, musst du ihn erst in die Knie zwingen. Besiege Dashel, dann wird er sicher gesprächiger.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Dashel antwortet lieber mit den Fäusten.",
+            ["title"] = "Der vermisste Diplomat",
+            ["zone"] = "Stormwind",
+        },
+        [1448] = {
+            ["chain"] = {
+                ["next"] = 1449,
+            },
+            ["narrative"] = "Brohann Caskbelly hat für die Forscherliga lange nach dem Tempel von Atal'Hakkar gesucht, sogar vom Rücken eines Greifen aus, doch gefunden hat er ihn nie. Inzwischen ist er zu alt, um die Suche fortzusetzen. Er bittet dich, die Sümpfe des Elends zu Fuß zu erkunden und das Rätsel zu lösen, das ihm aus der Luft verborgen blieb.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein alter Forscher hat sein Ziel nie gefunden.",
+            ["title"] = "Auf der Suche nach dem Tempel",
+            ["zone"] = "Stormwind",
+        },
+        [1449] = {
+            ["chain"] = {
+                ["next"] = 1450,
+                ["prev"] = 1448,
+            },
+            ["narrative"] = "Bei der Suche nach dem Tempel wurde Brohann Caskbelly von einem Greifenreiter begleitet, der irgendwann aus dem Sattel stürzte. Leider fällt dem alten Zwerg der Name des Fliegers nicht mehr ein. In Aerie Peak im Hinterland weiß man es sicher. Reise dorthin und frag Falstad Wildhammer, wer damals geflogen ist und was nach dem Sturz aus ihm wurde.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Was wurde aus Brohanns Greifenreiter?",
+            ["title"] = "Ins Hinterland",
+            ["zone"] = "Stormwind",
+        },
         [145] = {
             ["chain"] = {
                 ["next"] = 146,
@@ -5543,6 +5882,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Marshal will dem Sammler das Handwerk legen.",
             ["title"] = "Menschenjagd",
             ["zone"] = "Wald von Elwynn",
+        },
+        [1477] = {
+            ["chain"] = {
+                ["next"] = 1395,
+            },
+            ["narrative"] = "Die Magier der Burg Nethergarde halten in den Verwüsteten Landen Wache und erforschen die dunklen Mächte dort, und ihre Arbeit hängt von ständigem Nachschub ab. Doch der Weg dorthin ist unsicher. Zaubermeister Andromath weiß, dass Wachhauptmann Sorigal in Dunkelhain im Dämmerwald jede Hilfe gebrauchen kann, um die Lieferungen ans Ziel zu bringen. Sprich mit dem Wachhauptmann und lass dir seine Anweisungen geben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Nethergarde braucht Nachschub.",
+            ["title"] = "Überaus wichtige Vorräte",
+            ["zone"] = "Stormwind",
         },
         [148] = {
             ["chain"] = {
@@ -6935,6 +7285,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Verseuchtes Land",
             ["zone"] = "Dunkelküste",
         },
+        [212] = {
+            ["narrative"] = "Für ein Bankett am heutigen Abend braucht Angus Stern im Blauen Eremiten Basiliskenfleisch, und das hält sich nicht lange frisch. Töte einen Kaltaugenbasilisken, nimm einen gekühlten Basiliskenschenkel und bring ihn so schnell wie möglich zurück. Pass gut auf dich auf: Wenn du unterwegs stirbst und deinen Geist freigibst, ist das Fleisch verdorben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Koch braucht dringend frisches Fleisch.",
+            ["title"] = "Eine kalte Mahlzeit",
+            ["zone"] = "Stormwind",
+        },
         [213] = {
             ["narrative"] = "Die Venture Company macht Baron Revilgaz das Geschäft streitig, und Kebok soll etwas dagegen tun. Er setzt lieber auf Diebstahl als auf offenen Kampf: Die Geologen der Gesellschaft interessieren sich auffällig für gerommelte Kristalle, und genau davon will er Proben.",
             ["review"] = "checked",
@@ -8100,6 +8458,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Dämonenjäger in Azshara.",
             ["title"] = "Der Dämonenjäger",
             ["zone"] = "Verwüstete Lande",
+        },
+        [2745] = {
+            ["chain"] = {
+                ["next"] = 2746,
+                ["prev"] = 350,
+            },
+            ["narrative"] = "Die Ermittlungen haben Lescovar und einen Mann namens Marzon erreicht, doch mit Gesetzen allein ist dieser Sache nicht beizukommen, findet Elling Trias. Es braucht einen Schlag im Verborgenen. Tyrion beobachtet den Adligen schon seit einiger Zeit in der Burg Stormwind und kann helfen, den Schlag vorzubereiten. Such ihn dort auf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Beobachter in der Burg wartet auf dich.",
+            ["title"] = "Eindringen ins Schloss",
+            ["zone"] = "Stormwind",
+        },
+        [2746] = {
+            ["chain"] = {
+                ["prev"] = 2745,
+            },
+            ["narrative"] = "Tyrion muss seinen Plan beschleunigen, bevor die Gelegenheit verstreicht. Sein mechanischer Spion soll unbemerkt an den Wachen vorbeikommen, und dafür braucht er eine Verkleidung samt einem verlockenden Köder. Bring ihm drei Stück Seidenstoff und zwei von Claras frischen Äpfeln. Erst wenn er alles beisammen hat, kann das Eindringen in die Burg beginnen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Tyrion braucht Material für eine ungewöhnliche Verkleidung.",
+            ["title"] = "Nicht unwichtige Gegenstände",
+            ["zone"] = "Stormwind",
         },
         [275] = {
             ["chain"] = {
@@ -9943,6 +10324,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Meldung bei Doren",
             ["zone"] = "Schlingendorntal",
         },
+        [332] = {
+            ["narrative"] = "Renato Gallina wirbt für den Weinladen seiner Familie an den Kanälen von Stormwind. Wer sein Flugblatt liest, erfährt nicht nur vom Weingut Gallina, sondern erhält auch einen Gutschein für eine Flasche Wein, ganz umsonst. Bring den Wein-Gutschein zu Suzetta Gallina ins Weingut Gallina und lös ihn dort ein. Wenn dir der Tropfen schmeckt, wirst du vielleicht Stammkunde.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Flugblatt verspricht eine Flasche Wein, ganz umsonst.",
+            ["title"] = "Weinladen-Werbung",
+            ["zone"] = "Stormwind",
+        },
+        [333] = {
+            ["narrative"] = "Die Nachfrage nach Kleidung und Rüstung ist so groß, dass Harlan Bagley kaum noch Strickwaren im Laden hat. Ohne Nachschub stehen seine Regale bald leer. Einen Kleidungs-Auftrag für seine Lieferantin hat er schon aufgesetzt, doch er findet keine Zeit, ihn selbst hinzubringen. Bring das Schreiben zu Rema Schneider in die Schneiderei und Anpasserei am Kanal, damit sie neue Ware schicken kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Einem Händler in Stormwind geht die Ware aus.",
+            ["title"] = "Harlan braucht Nachschub",
+            ["zone"] = "Stormwind",
+        },
+        [334] = {
+            ["narrative"] = "Rema Schneider schüttelt den Kopf: Ihr Sohn Thurman Schneider ist in solcher Eile zu seiner Lehrstelle aufgebrochen, dass er sein Nähkästchen vergessen hat. Ohne Nadel und Faden kann er dort kaum etwas lernen, und sie selbst kann den Laden nicht verlassen. Bring ihm das Kästchen ins Konfektionsgeschäft Larson im Magierviertel von Stormwind, bevor sein Meister die Geduld verliert.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein vergesslicher Lehrling braucht sein Werkzeug.",
+            ["title"] = "Eine Lieferung für Thurman",
+            ["zone"] = "Stormwind",
+        },
         [3341] = {
             ["narrative"] = "Die Stacheleber in den Hügeln von Razorfen im Brachland haben sich mit der Geißel verbündet und gehorchen dem Lich Amnennar dem Kältebringer. Über eine geistige Verbindung zu Ner'zhul lenkt er seine neuen Diener. Andrew Brownell in Undercity will diese Verbindung durchtrennen: Töte Amnennar und bring ihm den Schädel des Kältebringers.",
             ["review"] = "checked",
@@ -9950,6 +10355,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Lich in den Hügeln von Razorfen.",
             ["title"] = "Das Ende bringen",
             ["zone"] = "Hügel von Razorfen",
+        },
+        [335] = {
+            ["chain"] = {
+                ["next"] = 336,
+            },
+            ["narrative"] = "Lord Baurles K. Wishock drängt darauf, das Lokal der Hexenmeister untersuchen zu lassen, und Zardeth von den Blackclaw hat keine Lust auf neugierige Adlige. Er bereitet etwas vor, das den Lord eine Weile beschäftigen soll. Für seine Mischung braucht er seltene Zutaten: eine Tilloaträne aus Dunkelhain und eine Bisamwurzel aus dem Sumpfland. Bring ihm beides.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Hexenmeister braucht seltene Zutaten.",
+            ["title"] = "Ein nobles Bräu",
+            ["zone"] = "Stormwind",
+        },
+        [336] = {
+            ["chain"] = {
+                ["prev"] = 335,
+            },
+            ["narrative"] = "Das Gebräu ist fertig. Zardeth von den Blackclaw weiß, dass Lord Baurles K. Wishock gern tief ins Glas schaut, und das will er nutzen, um den Feldzug des Adligen gegen seine Taverne zu beenden. Bring das Blackclaw-Starkbier zu Lord Wishock in die Halle der Bittsteller. Was der Lord danach erlebt, braucht dich nicht zu kümmern.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein besonderes Bier für einen durstigen Adligen.",
+            ["title"] = "Ein nobles Bräu",
+            ["zone"] = "Stormwind",
         },
         [3361] = {
             ["narrative"] = "Felix Whindlebolt ist einer der Gnome, die vor der Strahlung in Gnomeregan fliehen mussten. Auf der Flucht wurden die Überlebenden versprengt, und Felix hat dabei fast alles verloren. Trolle haben ihm seine Sachen gestohlen: einen Kasten, eine Truhe und einen Eimer voller Bolzen. Er ist Tüftler, kein Abenteurer, und traut sich nicht allein zu ihnen. Hol ihm seine Habseligkeiten zurück und bring sie zu ihm nach Anvilmar.",
@@ -10172,6 +10599,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Kapitel IV",
             ["zone"] = "Schlingendorntal",
         },
+        [343] = {
+            ["chain"] = {
+                ["next"] = 344,
+            },
+            ["narrative"] = "Bruder Kristoff bereitet eine Rede über die Kraft des Geistes vor und will sie mit einer Abhandlung über Metallurgie untermauern: Wie Eisen unter Belastung standhält, so soll auch der Glaube bestehen. Das Buch steht in der königlichen Bibliothek der Burg Stormwind. Geh dorthin und sprich mit Milton Sheaf. Der Bibliothekar kennt jedes Regal und findet den Band für dich.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Priester braucht ein Buch für seine Rede.",
+            ["title"] = "Reden über Kraft",
+            ["zone"] = "Stormwind",
+        },
+        [344] = {
+            ["chain"] = {
+                ["next"] = 345,
+                ["prev"] = 343,
+            },
+            ["narrative"] = "Milton Sheaf muss dich enttäuschen: Die Abhandlung wurde vor Monaten an Bruder Paxton in der Abtei von Nordhain verliehen, der sie abschreiben sollte. Zurückgekommen ist sie nie. Reise in die Abtei und sprich mit Bruder Paxton. Vielleicht kann er die Verzögerung erklären und dir das Original mitgeben, damit Kristoff seine Rede doch noch vorbereiten kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verliehenes Buch ist nie zurückgekommen.",
+            ["title"] = "Bruder Paxton",
+            ["zone"] = "Stormwind",
+        },
         [3441] = {
             ["narrative"] = "Velarok Windblade, ein Fremder in der sengenden Schlucht, bittet dich, ihm zuzuhören. Er hat mit den Dunkeleisenzwergen eine Rechnung offen und will dir seine Geschichte selbst erzählen, bevor er dich um etwas bittet.",
             ["review"] = "checked",
@@ -10248,6 +10698,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Das Geheimnis des Kreises",
             ["zone"] = "Tempel von Atal'Hakkar",
         },
+        [345] = {
+            ["chain"] = {
+                ["next"] = 347,
+                ["prev"] = 344,
+            },
+            ["narrative"] = "Bruder Paxton ist mit seiner Abschrift nicht fertig geworden, weil seine Tinte viel zu schnell trocknet. Für eine neue Mischung braucht er Erz aus den Bergen im Osten. Großknecht Oslow in Seenhain im Rotkammgebirge kann ihm vielleicht welches besorgen. Reise dorthin und frag den Großknecht nach Rethbaneisenerz, damit Paxton seine Arbeit fortsetzen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ohne gute Tinte keine Abschrift.",
+            ["title"] = "Tinten-Zutaten",
+            ["zone"] = "Stormwind",
+        },
         [3452] = {
             ["chain"] = {
                 ["next"] = 3453,
@@ -10283,6 +10745,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Fackel der Vergeltung",
             ["zone"] = "Sengende Schlucht",
         },
+        [346] = {
+            ["chain"] = {
+                ["prev"] = 347,
+            },
+            ["narrative"] = "Dank des Erzes konnte Bruder Paxton seine Tinte anrühren und die Abschrift endlich beenden. Das Original kann nun wieder seinen Weg gehen. Bring das Buch „Belastbarkeit von Eisen“ zu Bruder Kristoff auf den Kathedralenplatz von Stormwind. Mit der Abhandlung in der Hand kann der Priester seine Rede über die Kraft des Geistes endlich vorbereiten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein lange verliehenes Buch geht zurück nach Stormwind.",
+            ["title"] = "Rückkehr zu Kristoff",
+            ["zone"] = "Stormwind",
+        },
         [3462] = {
             ["chain"] = {
                 ["next"] = 3463,
@@ -10305,6 +10778,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Vier Türme sollen brennen.",
             ["title"] = "Setzt sie in Brand!",
             ["zone"] = "Sengende Schlucht",
+        },
+        [347] = {
+            ["chain"] = {
+                ["next"] = 346,
+                ["prev"] = 345,
+            },
+            ["narrative"] = "Normalerweise würde Großknecht Oslow das Erz selbst schicken, doch alle Hände sind mit den Vorbereitungen gegen die Orcs beschäftigt. Zu allem Überfluss haben Gnolle die Rethbanhöhlen besetzt, in denen das Erz abgebaut wird. Kämpf dich hinein, sammle fünf Fuhren Rethbanerz und bring sie zu Bruder Paxton in die Bibliothek der Abtei von Nordhain.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das Erz liegt in einer Höhle voller Gnolle.",
+            ["title"] = "Rethbanerz",
+            ["zone"] = "Stormwind",
         },
         [348] = {
             ["narrative"] = "Fin Fizracket ist schwer krank und überzeugt, dass ihn nur eines heilen kann: das Herz von Mokk dem Wilden, einem scheuen weißen Gorilla. Herbeirufen kann das Tier nur Hexendoktor Unbagwa. Such den Hexendoktor auf, so schnell du kannst.",
@@ -10344,6 +10829,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "An der östlichen Brücke wartet ein Wächter mit Neuigkeiten.",
             ["title"] = "Weitere Sorgen",
             ["zone"] = "Wald von Elwynn",
+        },
+        [350] = {
+            ["chain"] = {
+                ["next"] = 2745,
+                ["prev"] = 393,
+            },
+            ["narrative"] = "Meister Mathias Shaw hat den Besucher erkannt, und die Spur führt zu Lord Gregor Lescovar, einem Adligen mit besten Verbindungen bei Hofe. Mit Zeugen, die verschwinden, und Freunden an den richtigen Stellen ist ihm auf dem üblichen Weg kaum beizukommen. Shaw rät dir, einen alten Freund um Rat zu fragen. Sprich mit Elling Trias in Stormwind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gegen einen mächtigen Adligen braucht es Verbündete.",
+            ["title"] = "Auf einen alten Freund verlassen",
+            ["zone"] = "Stormwind",
         },
         [3501] = {
             ["chain"] = {
@@ -10615,6 +11112,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Gott in einem Ei.",
             ["title"] = "Der Gott Hakkar",
             ["zone"] = "Tempel von Atal'Hakkar",
+        },
+        [353] = {
+            ["chain"] = {
+                ["prev"] = 1097,
+            },
+            ["narrative"] = "Grimand Elmore hat eine Waffe fertiggestellt, die ein Gebirgsjäger fernab von Stormwind bestellt hat. Den weiten Weg kann der Schmied nicht selbst machen, also vertraut er dir das Päckchen an. Bring das Päckchen für Stormpike nach Loch Modan zu Gebirgsjäger Stormpike. Der Gebirgsjäger wartet schon ungeduldig auf seine neue Waffe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Lieferung für einen Gebirgsjäger in Loch Modan.",
+            ["title"] = "Stormpikes Lieferung",
+            ["zone"] = "Stormwind",
         },
         [354] = {
             ["narrative"] = "Coleman Farthing arbeitete einst für die Agamands, eine reiche Familie, der die Mühlen nordwestlich von Brill gehörten. Als die Seuche kam, verschanzten sie sich in ihrem Haus und überredeten ihre Arbeiter, zu bleiben und es mit ihnen zu verteidigen. Heute dienen die Agamands selbst der Geißel. Coleman will Rache: Bring ihm die sterblichen Überreste von Gregor, Nissa und Thurman Agamand.",
@@ -11055,6 +11563,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Oglethorpe Obnoticus will sich für deine Hilfe erkenntlich zeigen.",
             ["zone"] = "Booty Bay",
         },
+        [373] = {
+            ["chain"] = {
+                ["next"] = 389,
+            },
+            ["narrative"] = "Unter den Habseligkeiten von Edwin van Cleef findest du einen Brief, noch versiegelt und offenbar erst vor kurzem geschrieben. Er ist an den Stadtarchitekten von Stormwind gerichtet, an Baros Alexston persönlich. Was auch immer der Anführer der Defias ihm sagen wollte, der Empfänger sollte es erfahren. Bring ihn nach Stormwind zu Baros.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein versiegelter Brief, der nie abgeschickt wurde.",
+            ["title"] = "Der nie verschickte Brief",
+            ["zone"] = "Stormwind",
+        },
         [374] = {
             ["chain"] = {
                 ["prev"] = 427,
@@ -11109,6 +11628,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Erzdruide Runetotem helfen",
             ["zone"] = "Thunder Bluff",
         },
+        [3765] = {
+            ["chain"] = {
+                ["next"] = 1275,
+            },
+            ["narrative"] = "Argos Nightwhisper ist den weiten Weg nach Stormwind gereist, um Abenteurer für seinen Bruder zu finden. Gershala Nightwhisper braucht in Auberdine dringend Hilfe, und die Reise dorthin ist lang. Argos sucht jemanden, der Erfahrung mitbringt und bereit ist, das Meer zu überqueren. Reise nach Auberdine an der Dunkelküste und sprich mit Gershala.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Nachtelf sucht Hilfe für seinen Bruder in der Ferne.",
+            ["title"] = "Verderbnis in der Fremde",
+            ["zone"] = "Stormwind",
+        },
         [3782] = {
             ["chain"] = {
                 ["next"] = 3786,
@@ -11153,6 +11683,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Morgenkorn aus dem Immergrünbeutel.",
             ["title"] = "Morgenkornforschung",
             ["zone"] = "Thunder Bluff",
+        },
+        [3787] = {
+            ["chain"] = {
+                ["next"] = 3791,
+                ["prev"] = 3785,
+            },
+            ["narrative"] = "Quintis Jonespyre möchte mit dir über das Kraut sprechen, das du für den Zirkel des Cenarius anbaust. Tannysa richtet dir seine Einladung aus, mit einer ungewöhnlichen Bitte: Der Erzdruide soll nichts von dem Gespräch erfahren. Reise zur Festung Feathermoon in Feralas und hör dir an, was Quintis von dir will.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gelehrter interessiert sich auffällig für dein Kraut.",
+            ["title"] = "Jonespyres Bitte",
+            ["zone"] = "Stormwind",
+        },
+        [3789] = {
+            ["chain"] = {
+                ["next"] = 3764,
+            },
+            ["narrative"] = "Der Zirkel des Cenarius in Darnassus sucht erfahrene Abenteurer für ein wichtiges Forschungsvorhaben, und Gastwirtin Allison gibt den Aufruf gern an ihre Gäste weiter. Geleitet wird das Vorhaben von Erzdruide Fandral Staghelm. Wenn du helfen willst, reise nach Darnassus und sprich mit dem Erzdruiden. Er kann dir erklären, was er braucht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Druiden in Darnassus suchen Helfer.",
+            ["title"] = "Erzdruide Staghelm helfen",
+            ["zone"] = "Stormwind",
         },
         [379] = {
             ["chain"] = {
@@ -11407,6 +11960,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Willidens Tagebuch",
             ["zone"] = "Un'Goro Krater",
         },
+        [389] = {
+            ["chain"] = {
+                ["next"] = 391,
+                ["prev"] = 373,
+            },
+            ["narrative"] = "Der Brief bestätigt, was Baros Alexston lange befürchtet hat: Der Aufstand der Steinmetze hängt eng mit den Adligen zusammen, die sich weigerten, den Wiederaufbau der Stadt zu bezahlen. Mehr könnte Bazil Thredd wissen, einst die rechte Hand von Edwin van Cleef und heute Gefangener im Verlies. Geh ins Verlies von Stormwind und sprich mit Aufseher Thelwater.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gefangener im Verlies könnte mehr wissen.",
+            ["title"] = "Bazil Thredd",
+            ["zone"] = "Stormwind",
+        },
         [39] = {
             ["chain"] = {
                 ["next"] = 59,
@@ -11558,6 +12123,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Linkens Schwert",
             ["zone"] = "Un'Goro Krater",
         },
+        [392] = {
+            ["chain"] = {
+                ["next"] = 393,
+                ["prev"] = 391,
+            },
+            ["narrative"] = "Jahrelang hat sich niemand um Bazil Thredd gekümmert, doch vor einiger Zeit bekam er plötzlich regelmäßig Besuch. Die Papiere des Fremden schienen in Ordnung, und doch kommt Aufseher Thelwater die Sache seltsam vor. Er hat eine Beschreibung des Besuchers aufgesetzt und versiegelt. Bring sie zu Baros Alexston. Vielleicht erkennt der Stadtarchitekt, wer da wieder Kontakt zu Thredd gesucht hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gefangener hatte einen auffälligen Besucher.",
+            ["title"] = "Der seltsame Besucher",
+            ["zone"] = "Stormwind",
+        },
         [3921] = {
             ["chain"] = {
                 ["next"] = 3922,
@@ -11604,6 +12181,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Samophlang-Handbuch",
             ["zone"] = "Brachland",
         },
+        [393] = {
+            ["chain"] = {
+                ["next"] = 350,
+                ["prev"] = 392,
+            },
+            ["narrative"] = "Baros Alexston liest die Beschreibung, doch den Besucher kennt er nicht. Es gibt allerdings jemanden in Stormwind, der weit besser über die verborgenen Geschäfte der Stadt Bescheid weiß. Bring die versiegelte Beschreibung von Thredds Besucher zu Meister Mathias Shaw. Der Meister von SI:7 kann sie prüfen und der Spur weiter folgen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Architekt kennt jemanden, der mehr weiß.",
+            ["title"] = "Schatten der Vergangenheit",
+            ["zone"] = "Stormwind",
+        },
+        [394] = {
+            ["chain"] = {
+                ["next"] = 395,
+                ["prev"] = 434,
+            },
+            ["narrative"] = "Lescovar ist keine Gefahr mehr, und nun muss Meister Mathias Shaw erfahren, welche Rolle du dabei gespielt hast. Elling Trias schickt dich zu ihm. Berichte Shaw, was im Garten geschehen ist und was du über die Pläne gehört hast, die gegen die Stadt geschmiedet wurden. Sprich mit dem Meister von SI:7 in Stormwind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Shaw will hören, was im Garten geschah.",
+            ["title"] = "Der Kopf des Ganzen",
+            ["zone"] = "Stormwind",
+        },
         [3941] = {
             ["chain"] = {
                 ["next"] = 3942,
@@ -11627,6 +12228,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Spur führt in den Teufelswald.",
             ["title"] = "Linkens Andenken",
             ["zone"] = "Un'Goro Krater",
+        },
+        [395] = {
+            ["chain"] = {
+                ["next"] = 396,
+                ["prev"] = 394,
+            },
+            ["narrative"] = "Baros Alexston will mit dir über die Umtriebe der Bruderschaft der Defias sprechen. Meister Mathias Shaw rät dir zur Vorsicht: Erzähl dem Architekten nichts, was dich vor den Adligen bloßstellen könnte, und lass Elling Trias ganz aus dem Spiel. Je weniger Leute von seiner Rolle wissen, desto besser. Geh zu Baros nach Stormwind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Shaw rät zu Verschwiegenheit.",
+            ["title"] = "Das Ende der Bruderschaft",
+            ["zone"] = "Stormwind",
+        },
+        [396] = {
+            ["chain"] = {
+                ["prev"] = 395,
+            },
+            ["narrative"] = "Baros Alexston hat einen Bericht über die Bruderschaft der Defias für die Krone verfasst, und er möchte, dass du ihn begleitest, denn deine Erkenntnisse gehören dazu. Bring Alexstons Bericht in die Burg Stormwind, an den Hof von König Varian Wrynn. Dort sollen diejenigen davon erfahren, die über das Wohl von Stormwind wachen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bericht für den königlichen Hof.",
+            ["title"] = "Eine Audienz beim König",
+            ["zone"] = "Stormwind",
         },
         [3961] = {
             ["chain"] = {
@@ -11682,6 +12306,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Kommandant hat Neuigkeiten, doch die Wachen kommen.",
             ["title"] = "Was ist los?",
             ["zone"] = "Blackrocktiefen",
+        },
+        [399] = {
+            ["narrative"] = "Baros Alexston wuchs auf einem Hof in Westfall auf. Das Haus seiner Familie ist längst niedergebrannt, und heute hausen Diebe in den Ruinen. Irgendwo dort liegt noch sein erster Kompass versteckt, ein Andenken an seine Kindheit. Geh zum alten Hof der Alexstons, such nach dem einfachen Kompass und bring ihn Baros auf den Kathedralenplatz von Stormwind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Andenken an eine Kindheit in Westfall.",
+            ["title"] = "Ein bescheidener Anfang",
+            ["zone"] = "Stormwind",
         },
         [40] = {
             ["chain"] = {
@@ -12863,6 +13495,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Senator will den verlorenen Steinbruch zurückgewinnen.",
             ["title"] = "Im Dienste des Volkes",
             ["zone"] = "Dun Morogh",
+        },
+        [434] = {
+            ["chain"] = {
+                ["next"] = 394,
+                ["prev"] = 2746,
+            },
+            ["narrative"] = "Mit Verkleidung und falschen Nachrichten hat Tyrion ein Treffen eingefädelt: Lord Gregor Lescovar und Marzon die Stille Klinge werden sich im Garten begegnen. Bleib dort versteckt, bis die beiden ihr Gespräch über die Defias beendet haben. Danach sind die Wachen für einen Moment fort. Nutze ihn, schalte beide aus und kehr zu Elling Trias nach Stormwind zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein heimliches Treffen im Garten.",
+            ["title"] = "Der Angriff!",
+            ["zone"] = "Stormwind",
         },
         [435] = {
             ["chain"] = {
@@ -14823,6 +15467,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Pip Quickwit, zu Euren Diensten!",
             ["zone"] = "Blackrockspitze",
         },
+        [5048] = {
+            ["chain"] = {
+                ["next"] = 5050,
+                ["prev"] = 5022,
+            },
+            ["narrative"] = "In den Registern der Volkszählung hat Königlicher Disponent Bathrilor eine Spur gefunden: eine Frau, die alle nur die alte Emma nennen. Ob sie wirklich Emma Felstone ist, weiß niemand, denn ihre Gespräche sind oft wirr. Such sie in Stormwind und finde heraus, wie sie mit Nachnamen heißt. Ist sie die Richtige, gehört ihr das Paket, das Janice Felstone einst für sie gepackt hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ist die alte Emma die Gesuchte?",
+            ["title"] = "Emma die Nette",
+            ["zone"] = "Stormwind",
+        },
         [5049] = {
             ["chain"] = {
                 ["next"] = 5050,
@@ -15002,6 +15658,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Prophezeiung ist länger als gedacht.",
             ["title"] = "Die verlorenen Schrifttafeln von Mosh'aru",
             ["zone"] = "Östliche Pestländer",
+        },
+        [5066] = {
+            ["chain"] = {
+                ["next"] = 5092,
+            },
+            ["narrative"] = "Ausrufer Goodman verkündet einen Aufruf von Stormwind: Jeder, der kämpfen kann, wird im Norden gegen die Geißel gebraucht. In den Ruinen dort sollen sich neue Gefahren regen. Kommandant Ashlam Valorfist koordiniert die Abenteurer, die dem Ruf folgen. Sein Stützpunkt liegt an der Chillwindspitze, nördlich vom Alteracgebirge. Reise dorthin und meld dich bei ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Norden ruft zu den Waffen.",
+            ["title"] = "Der Ruf zu den Waffen: Die Pestländer!",
+            ["zone"] = "Stormwind",
         },
         [5067] = {
             ["chain"] = {
@@ -16459,6 +17126,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Dunkle Rat",
             ["zone"] = "Alteracgebirge",
         },
+        [538] = {
+            ["chain"] = {
+                ["next"] = 540,
+                ["prev"] = 337,
+            },
+            ["narrative"] = "Das alte Geschichtsbuch hat Milton Sheaf auf eine Idee gebracht. Mit dem Fall von Alterac blieb dort eine bedeutende Bibliothek zurück, und ihre Schätze verkommen. Milton will retten, was sich retten lässt, und es nach Stormwind holen. Reise ins Vorgebirge von Hillsbrad und sprich mit Meister der Lehren Dibbs in Southshore, der nächsten Siedlung, die noch steht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine verlassene Bibliothek wartet auf Retter.",
+            ["title"] = "Southshore",
+            ["zone"] = "Stormwind",
+        },
         [5381] = {
             ["chain"] = {
                 ["next"] = 5581,
@@ -16534,6 +17213,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Meldung in Goldhain",
             ["zone"] = "Nordhaintal",
         },
+        [540] = {
+            ["chain"] = {
+                ["next"] = 542,
+                ["prev"] = 538,
+            },
+            ["narrative"] = "In den Ruinen von Alterac liegen noch wertvolle Bücher, doch dort hausen inzwischen Oger. Meister der Lehren Dibbs möchte, dass du rettest, was du findest. Bring ihm fünf zurückgeholte Folianten. Besonders liegt ihm ein Werk über Trollkunde am Herzen: das abgenutzte Lederbuch, das „Der Arm von Gri'lek“ enthält. Dibbs braucht es für seine eigenen Studien.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "In den Ruinen von Alterac warten Bücher und Oger.",
+            ["title"] = "Wissen bewahren",
+            ["zone"] = "Stormwind",
+        },
         [5401] = {
             ["narrative"] = "Im Chillwind-Lager vertritt Argentumoffizier Pureheart die Argentumdämmerung, die überall in Lordaeron gegen die Geißel kämpft. Wer in ihrem Namen streiten will, trägt ihre Anstecknadel. Mit ihr kannst du den Untoten, die du erschlägst, Geißelsteine abnehmen. Die Dämmerung erkennt diese Beweise deines Kampfes an, tauscht sie gegen Ehrenmarken und öffnet dir so den Zugang zu den Belohnungen ihrer Rüstmeister.",
             ["review"] = "checked",
@@ -16561,6 +17252,25 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Angriff auf Dun Garok.",
             ["title"] = "Kampf um Hillsbrad",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [542] = {
+            ["chain"] = {
+                ["prev"] = 540,
+            },
+            ["narrative"] = "Den Band über Trollkunde behält Meister der Lehren Dibbs, um ihn zu studieren. Die übrigen Bücher aus Alterac sollen nach Stormwind, wo sie die Sammlung ergänzen, um derentwillen die ganze Suche begann. Bring die Folianten von Alterac zu Milton Sheaf. Der Bibliothekar wird sie gewiss mit Freude katalogisieren, damit das Wissen von Alterac nicht verloren geht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die geretteten Bücher gehen nach Stormwind.",
+            ["title"] = "Rückkehr zu Milton",
+            ["zone"] = "Stormwind",
+        },
+        [543] = {
+            ["narrative"] = "Graf Remington Ridgewell sammelt Erinnerungsstücke aus besseren Zeiten. Die Tiara der Perenoldes, der einstigen Herrscher von Alterac, ging beim Untergang des Königreichs verloren. Gerüchten zufolge ist sie heute im Besitz eines Ogers. Für den Grafen wäre sie das Glanzstück seiner Sammlung. Folge der Spur, hol dir die Perenolde-Tiara und bring sie dem Grafen nach Stormwind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verlorenes Erbstück aus Alterac.",
+            ["title"] = "Die Perenolde-Tiara",
+            ["zone"] = "Stormwind",
         },
         [544] = {
             ["chain"] = {
@@ -18716,6 +19426,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Eine eilige Nachricht",
             ["zone"] = "Westfall",
         },
+        [6182] = {
+            ["chain"] = {
+                ["next"] = 6183,
+            },
+            ["narrative"] = "Hochlord Bolvar Fordragon erinnert an Nathanos Marris, einen Waldläuferlord der Menschen, der bei der Verteidigung von Lordaeron gefallen sein soll. Sein Leichnam wurde nie gefunden. Meister Mathias Shaw hat Nachforschungen angestellt und vielleicht Neues über sein Verschwinden erfahren. Geh in die Altstadt von Stormwind und sprich mit Shaw in der Kaserne.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Was wurde aus Nathanos Marris?",
+            ["title"] = "Der Erste und Letzte",
+            ["zone"] = "Stormwind",
+        },
+        [6183] = {
+            ["chain"] = {
+                ["next"] = 6184,
+                ["prev"] = 6182,
+            },
+            ["narrative"] = "Die Ermittlungen zu Marris haben Meister Mathias Shaw fünf Agenten gekostet. Zurück kamen nur zwei Worte, die sich verstehen ließen. Shaw fehlen die Leute, um weiterzumachen, und er fragt, ob du dich der Sache annimmst, und sei es nur, damit die Familien der Toten Antworten bekommen. Denk darüber nach und sprich erneut mit ihm, wenn du bereit bist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Fünf Agenten sind tot, und Shaw braucht Hilfe.",
+            ["title"] = "Ehret die Toten",
+            ["zone"] = "Stormwind",
+        },
         [6184] = {
             ["chain"] = {
                 ["next"] = 6185,
@@ -18739,6 +19472,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Drei Agenten von SI:7 werden vermisst.",
             ["title"] = "Die östlichen Pestländer",
             ["zone"] = "Östliche Pestländer",
+        },
+        [6186] = {
+            ["chain"] = {
+                ["next"] = 6187,
+                ["prev"] = 6185,
+            },
+            ["narrative"] = "Entsetzt erkennt Flint Shadowmore die Wahrheit: Nathanos Marris und der „Blightcaller“ sind ein und derselbe. Der einstige Waldläuferlord dient heute den Verlassenen und kämpft gegen jene, die ihn früher verehrten. Hochlord Bolvar Fordragon muss davon erfahren. Kehr nach Stormwind zurück und berichte dem Hochlord vom Schicksal des Nathanos Marris.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Flint hat Gewissheit, und sie ist bitter.",
+            ["title"] = "Der Blightcaller kommt",
+            ["zone"] = "Stormwind",
         },
         [6187] = {
             ["chain"] = {
@@ -19369,6 +20114,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Kaya lebt",
             ["zone"] = "Steinkrallengebirge",
         },
+        [6402] = {
+            ["chain"] = {
+                ["next"] = 6403,
+                ["prev"] = 4322,
+            },
+            ["narrative"] = "Reginald Windsor ist frei, und er bereitet eine Enthüllung vor, die das ganze Königreich erschüttern könnte. Marshal Maxwell schickt dich voraus: Reise nach Stormwind und geh zu den Stadttoren. Sprich dort mit Knappe Rowe, damit er Windsor deine Ankunft meldet. Komm nicht allein, denn für das, was bevorsteht, braucht es mehr als einen einzelnen Abenteurer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Windsor erwartet dich vor den Toren von Stormwind.",
+            ["title"] = "Treffen in Stormwind",
+            ["zone"] = "Stormwind",
+        },
+        [6403] = {
+            ["chain"] = {
+                ["next"] = 6501,
+                ["prev"] = 6402,
+            },
+            ["narrative"] = "Reginald Windsor ist überzeugt, dass die Frau an der Seite der Mächtigen von Stormwind nicht die ist, die sie zu sein vorgibt. Er will ihren Einfluss auf das Königreich und seine Führer brechen und den Betrug vor aller Augen aufdecken. Folge ihm durch die Stadt und schütze ihn auf seinem Weg zur Burg, bis er Hochlord Bolvar Fordragon gegenübersteht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Windsor will eine Maske herunterreißen.",
+            ["title"] = "Die große Maskerade",
+            ["zone"] = "Stormwind",
+        },
         [641] = {
             ["chain"] = {
                 ["next"] = 643,
@@ -19550,6 +20319,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Weinkenner mit feiner Nase.",
             ["title"] = "Bergung der Welle",
             ["zone"] = "Orgrimmar",
+        },
+        [6501] = {
+            ["chain"] = {
+                ["next"] = 6502,
+                ["prev"] = 6403,
+            },
+            ["narrative"] = "Hochlord Bolvar Fordragon vertraut dir ein Bruchstück des Medaillons an, das den Weg in den Hort von Onyxia öffnen sollte. Doch es ist zerbrochen und hat seine Kraft verloren. Nur jemand mit Drachenblut könnte sie wiederherstellen. Mehr weißt du nicht, außer dass einige Drachen verborgen unter den Völkern der Welt leben. Mach dich auf die Suche nach einem solchen Wesen.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Ein zerbrochenes Medaillon braucht neue Kraft.",
+            ["title"] = "Das Großdrachenauge",
+            ["zone"] = "Stormwind",
         },
         [6503] = {
             ["narrative"] = "Kundschafter der Allianz haben den Außenposten der Silverwing verlassen und verstecken sich nahe dem Gebiet der Horde. Kuray'bin will sie aufhalten, bevor sie mehr über die Verteidigung der Horde herausfinden.",
@@ -20498,6 +21279,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Legende von Stalvan",
             ["zone"] = "Dämmerwald",
         },
+        [690] = {
+            ["narrative"] = "Trelane musste aus Stromgarde fliehen und hat wichtige Habseligkeiten in der belagerten Stadt zurückgelassen. Erzmagier Malin hat bereits Leute geschickt, um sie zu bergen, doch dort, wo die Verteidigung des Turms zusammenbrach, brauchen sie Unterstützung. Reise ins Arathihochland und such Skuerto bei der Zuflucht auf, der dir mehr erzählen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Malins Leute brauchen Verstärkung.",
+            ["title"] = "Malins Gesuch",
+            ["zone"] = "Stormwind",
+        },
         [691] = {
             ["chain"] = {
                 ["prev"] = 690,
@@ -21296,6 +22085,39 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Camp Mojache",
             ["zone"] = "Düsterbruch",
         },
+        [7495] = {
+            ["chain"] = {
+                ["next"] = 7496,
+            },
+            ["narrative"] = "Der Kopf von Onyxia ist der Beweis: Die Brutmutter des schwarzen Drachenschwarms ist besiegt. Die Allianz soll mit eigenen Augen sehen, was geschehen ist. Bring den Kopf nach Stormwind zu Hochlord Bolvar Fordragon. Der Hochlord wird wissen, wie er diesen Sieg vor dem Volk der Stadt würdigt.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Ein Beweis, den die ganze Stadt sehen soll.",
+            ["title"] = "Sieg für die Allianz",
+            ["zone"] = "Stormwind",
+        },
+        [7496] = {
+            ["chain"] = {
+                ["prev"] = 7495,
+            },
+            ["narrative"] = "Hochlord Bolvar Fordragon hat den Kopf von Onyxia gesehen, und nun soll dein Sieg die gebührende Anerkennung finden. Im Tal der Helden erwartet dich Major Mattingly. Geh zu ihm, damit die Ehrung weitergehen kann, die mit deiner Lieferung an den Hochlord und die Führung der Allianz begonnen hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Im Tal der Helden wartet man auf dich.",
+            ["title"] = "Gute Zeiten feiern",
+            ["zone"] = "Stormwind",
+        },
+        [7497] = {
+            ["chain"] = {
+                ["prev"] = 7496,
+            },
+            ["narrative"] = "Major Mattingly hat mehr für dich als nur Worte des Dankes. Er bietet dir eine Lehre im Lederverarbeiten an: Aus den Schuppen von Onyxia lässt sich ein Umhang fertigen, der vor dem Feueratem ihres Bruders Nefarian schützt. Nimm sein Wissen an und bereite dich auf die Feinde vor, die der schwarze Drachenschwarm noch aufbieten kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Der Sieg ist erst der Anfang.",
+            ["title"] = "Die Reise beginnt erst",
+            ["zone"] = "Stormwind",
+        },
         [75] = {
             ["chain"] = {
                 ["next"] = 78,
@@ -21925,6 +22747,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die große Vorführung steht an.",
             ["title"] = "Das wird schwierig",
             ["zone"] = "Ödland",
+        },
+        [7781] = {
+            ["chain"] = {
+                ["next"] = 7782,
+            },
+            ["narrative"] = "Nefarian ist gefallen, und sein Kopf ist der Beweis dafür. Der Herr des Blackrock, der so lange Unheil über die Länder der Allianz gebracht hat, ist besiegt. Bring den Kopf nach Stormwind zu Hochlord Bolvar Fordragon, damit der Hochlord vom Ausgang dieses Kampfes erfährt. Dann soll die ganze Stadt sehen, dass der Sohn von Deathwing nicht unbesiegbar war.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Ein Sieg über den Herrscher von Blackrock.",
+            ["title"] = "Der Herrscher von Blackrock",
+            ["zone"] = "Stormwind",
+        },
+        [7782] = {
+            ["chain"] = {
+                ["prev"] = 7781,
+            },
+            ["narrative"] = "Hochlord Bolvar Fordragon hat den Kopf von Nefarian gesehen, und die ganze Stadt soll von deinem Sieg erfahren. Im Tal der Helden wartet Feldmarschall Steinsteg, einer der Offiziere der Allianz, um dir die gebührende Anerkennung zu erweisen. Reise ins Tal der Helden von Stormwind und sprich mit ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Ein Feldmarschall möchte dich ehren.",
+            ["title"] = "Der Herrscher von Blackrock",
+            ["zone"] = "Stormwind",
         },
         [7790] = {
             ["chain"] = {
@@ -23722,6 +24566,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Tauren verteidigt das Land seiner Ahnen.",
             ["title"] = "Ganns Rekultivierung",
             ["zone"] = "Brachland",
+        },
+        [84377] = {
+            ["chain"] = {
+                ["next"] = 97883,
+            },
+            ["narrative"] = "Rend Blackhand, der selbsternannte Kriegshäuptling der Dunklen Horde, ist tot. Sein Kopf ist der Beweis, und in Stormwind wird man ihn sehen wollen. Bring den Kopf von Rend Blackhand zu Meister Mathias Shaw in die Hauptstadt. Der Meister von SI:7 hat die Umtriebe der Blackrock lange beobachtet und wird wissen, was dieser Sieg bedeutet.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Ein Beweis für das Ende der Dunklen Horde.",
+            ["title"] = "Das Ende der Dunklen Horde",
+            ["zone"] = "Stormwind",
         },
         [844] = {
             ["chain"] = {
@@ -29567,6 +30422,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Das Innere Sanktum",
             ["zone"] = "Insel Zephras",
         },
+        [93963] = {
+            ["chain"] = {
+                ["prev"] = 94947,
+            },
+            ["narrative"] = "Die großen Städte der Allianz vereinen sehr verschiedene Völker, und wer neu in Azeroth ist, lernt sie am besten an Ort und Stelle kennen. Hochlord Bolvar Fordragon rät dir zu einer Reise durch die Hauptstädte. Den Anfang macht Randal Emerson in der Burg Stormwind, der dir den Weg weist. Danach suchst du König Magni Bronzebeard, Hochtüftler Mekkatorque und Tyrande Whisperwind auf und sprichst mit jedem von ihnen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Hochlord schlägt dir eine Reise durch die Allianz vor.",
+            ["title"] = "Erkundung der Allianz",
+            ["zone"] = "Stormwind",
+        },
         [93971] = {
             ["narrative"] = "Ein versiegelter Bericht mit dem Siegel von Farholde, der Burg der Menschen an der Küste, ist dir in die Hände gefallen. Was darin steht, kannst du nicht sagen, doch alles über Befehle und Patrouillen der Menschen will Krom'rosh unbedingt wissen. Bring den Bericht ungeöffnet nach Rog'mar und lass Krom'rosh entscheiden, was er der Horde wert ist.",
             ["review"] = "checked",
@@ -30644,6 +31510,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die magische Stadt Dalaran",
             ["zone"] = "Insel Zephras",
         },
+        [94947] = {
+            ["chain"] = {
+                ["next"] = 93963,
+            },
+            ["narrative"] = "Der Hohe Orden will Azeroth erkunden und die Verbündeten dieser Welt kennenlernen. Über die Verbindungen der Kirin Tor zur Allianz steht dir nun ein Weg nach Stormwind offen. Denaaris Stargale schickt dich im Namen von Elaadrin voraus: Nimm das Portal der Himmelsgeborenen nach Stormwind und melde dich in der Burg Stormwind bei Hochlord Bolvar Fordragon, dem Regenten der Stadt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Portal führt dich in die größte Stadt der Menschen.",
+            ["title"] = "Willkommen in Azeroth",
+            ["zone"] = "Stormwind",
+        },
         [94961] = {
             ["chain"] = {
                 ["next"] = 94963,
@@ -30890,6 +31767,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Horde bildet in der Nähe neue Krieger aus.",
             ["title"] = "Präventive Maßnahmen",
             ["zone"] = "Flusslanden",
+        },
+        [95065] = {
+            ["narrative"] = "Gilbert Gray sitzt am Hafen von Stormwind und genießt einen ruhigen Tag am Wasser, doch ihm ist der Köder ausgegangen. Ohne Nachschub kann er die Angel gleich einpacken. Bei Catherine Leland, die an den Kanälen Anglerbedarf verkauft, bekommst du, was er braucht: ein Glänzendes Schmuckstück und drei Packungen Nachtkriecher. Bring ihm beides, damit er weiterangeln kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Einem Angler am Hafen fehlt der Köder.",
+            ["title"] = "Zeit zu fischen",
+            ["zone"] = "Stormwind",
         },
         [95066] = {
             ["narrative"] = "Behüter Cornelius hat genug gesehen, um sich Sorgen zu machen. Rog'mar wächst, die Horde wird stärker, und Terrals Wacht allein kann sie nicht aufhalten. Der Behüter hat alles in einem Bericht festgehalten: Patrouillen, Lager, Truppenstärke. Bring ihn zu Demar Brant in der Burg Farholde. Der Ritterhauptmann muss erfahren, was sich vor seiner Haustür zusammenbraut.",
@@ -31265,6 +32150,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein betrunkener Seemann will ein Ungeheuer ködern.",
             ["title"] = "Die inneren Werte",
             ["zone"] = "Flusslanden",
+        },
+        [95264] = {
+            ["chain"] = {
+                ["prev"] = 95263,
+            },
+            ["narrative"] = "Was du in dem parfümierten Schreiben gelesen hast, lässt Sully McCleary erbleichen: König Varian Wrynn soll tot sein. Eine solche Nachricht darf nicht in die falschen Ohren gelangen, aber Stormwind muss davon erfahren. Sully schickt dich mit den traurigen Neuigkeiten in die Hauptstadt. Bring sie Meister Mathias Shaw, dem Meister von SI:7, und niemandem sonst.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Eine Nachricht, die nur einer hören darf.",
+            ["title"] = "Das muss Shaw hören",
+            ["zone"] = "Stormwind",
         },
         [95267] = {
             ["chain"] = {
@@ -34168,6 +35064,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Reiten lernen",
             ["zone"] = "Insel Zephras",
         },
+        [97220] = {
+            ["chain"] = {
+                ["next"] = 97222,
+            },
+            ["narrative"] = "Am Hafen fehlen die Hafenarbeiter, und die Ladungen stapeln sich. Ladungsbuchhalter Philmor hat eine Torhauslieferung, die nicht warten kann und möglichst wenig Aufsehen erregen soll. Der Lagerraum des Torhauses hat seinen Eingang ausgerechnet in Trias' Käseladen im Handelsdistrikt. Bring die Kiste dorthin und sprich mit Elaine Trias, die den Laden führt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Buchhalter am Hafen braucht einen verschwiegenen Träger.",
+            ["title"] = "Philmors Bitte",
+            ["zone"] = "Stormwind",
+        },
+        [97222] = {
+            ["chain"] = {
+                ["prev"] = 97220,
+            },
+            ["narrative"] = "Elaine Trias teilt sich zwar ein Stockwerk mit dem Lagerraum des Torhauses, doch dessen Bestände verwaltet sie nicht. Mit der Lieferung will sie nichts weiter zu tun haben. Trag die Torhauslieferung die Treppe in ihrem Laden hinauf und stell sie vor der Tür des Torhauses ab. Eine Wache holt sie dort ab und bringt sie an ihren Platz.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Lieferung muss noch eine Treppe hinauf.",
+            ["title"] = "Torhauswaren",
+            ["zone"] = "Stormwind",
+        },
         [97223] = {
             ["narrative"] = "Xar'Ti bildet Raptoren aus ganz Kalimdor aus, darunter die Blutkrallen von den Inseln vor der Küste. Doch die Blutkrallenmatriarchin hat Bewohner von Sen'jin getötet und ist zu gefährlich, um sie weiter an den Grenzen umherstreifen zu lassen. Mehrmals hat Xar'Ti versucht, sie zu fangen, ohne Erfolg. Nun bittet sie dich, dem Tier ein Ende zu machen und ihre Eier zu bringen, damit die Jungen im Dorf als Verbündete aufwachsen.",
             ["review"] = "checked",
@@ -34184,6 +35102,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Vergessene Loagötzen",
             ["zone"] = "Durotar",
         },
+        [97234] = {
+            ["chain"] = {
+                ["next"] = 97237,
+            },
+            ["narrative"] = "Roy Lewells leitet einen Lesezirkel im Park von Stormwind, und seine Mitglieder haben genug von verstaubten Büchern, die niemand lesen will. Mit der Bibliothek ist ein Tausch vereinbart: die ungeliebten Werke gegen neuere Schriften. Bring das verpackte Lesematerial zur Bibliothek von Stormwind und gib es Donyal Tovald, damit der Zirkel bald frischen Lesestoff bekommt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Lesezirkel will alte Bücher gegen neue tauschen.",
+            ["title"] = "Lesezimmer",
+            ["zone"] = "Stormwind",
+        },
         [97236] = {
             ["narrative"] = "Die riesige Spinne Githyiss ist tot, und ihr Fangzahn ist noch frisch. Ein so großes Exemplar sieht man nicht alle Tage, und für jemanden, der diese Geschöpfe erforscht, wäre es ein wertvolles Stück. Du erinnerst dich, dass sich in Aldrassil jemand mit Spinnen beschäftigt. Bring den Fangzahn von Githyiss dorthin. Vielleicht weiß ein Gelehrter ihn besser zu schätzen als du.",
             ["review"] = "checked",
@@ -34191,6 +35120,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein frischer Fangzahn, zu wertvoll, um ihn wegzuwerfen.",
             ["title"] = "Fangzahn von Githyiss",
             ["zone"] = "Teldrassil",
+        },
+        [97237] = {
+            ["chain"] = {
+                ["prev"] = 97234,
+            },
+            ["narrative"] = "Die Bibliothek hat jedes Buch, das Roy Lewells sich gewünscht hat, doch Donyal Tovald hat keine Zeit, sie herauszusuchen. Das musst du selbst erledigen. Durchstöbere die Regale nach diesen Titeln: Trollbanes Eroberungen, Der Verlassene Verbündete, Einsatzberichte über die Vernichtung von Dörfern der Horde und Zyklen der Moral. Bring alles zu Roy in den Park. Für die Rückgabe bist du als Bote zum Glück nicht verantwortlich.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die gewünschten Bücher stehen noch in den Regalen.",
+            ["title"] = "Regalverlesen",
+            ["zone"] = "Stormwind",
         },
         [97242] = {
             ["chain"] = {
@@ -34709,6 +35649,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Illusionsspiegel",
             ["zone"] = "Ödland",
         },
+        [97883] = {
+            ["chain"] = {
+                ["prev"] = 84377,
+            },
+            ["narrative"] = "Meister Mathias Shaw ist zufrieden: Mit Rend Blackhand ist der Anführer der Dunklen Horde gefallen. Doch ein solcher Sieg gehört nicht in die Schatten, in denen SI:7 sonst arbeitet. Bring den Kopf von Rend Blackhand zu Major Mattingly ins Tal der Helden, damit Stormwind ihn öffentlich feiern kann und dein Einsatz die verdiente Anerkennung findet.",
+            ["review"] = "checked",
+            ["spoiler"] = 1,
+            ["teaser"] = "Ein Sieg, der ans Licht gehört.",
+            ["title"] = "Das Ende der Dunklen Horde",
+            ["zone"] = "Stormwind",
+        },
         [97884] = {
             ["narrative"] = "Mirelle Tremayne hat die Schmiede ihrer Familie seit ihrem Tod nicht mehr gesehen. Die Tremaynes betrieben einst eine Waffenkammer in Sonnengrund, nördlich des Rotkammgebirges in den Flusslanden. Im Keller lag das Werk von Generationen: ein Foliant mit den Schmiedetechniken der Familie. Als sie den Ort zuletzt sah, stand er in Flammen; vom Wiederaufbau kennt sie nur Gerüchte. Reis hin und such im Keller nach dem Buch.",
             ["review"] = "checked",
@@ -34735,6 +35686,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Bruder in Stormwind macht sich Sorgen.",
             ["title"] = "Geschäfte in Auberdine",
             ["zone"] = "Dunkelküste",
+        },
+        [97914] = {
+            ["chain"] = {
+                ["next"] = 97926,
+            },
+            ["narrative"] = "Thundris Windwirker ärgert sich, dass alle Welt von verlorenen Städten und alten Ruinen spricht, während kaum jemand bemerkt, was in Auberdine geleistet wird. Er will, dass man in Stormwind davon erfährt. Seit kurzem fährt ein Schiff von Auberdine über das Meer. Nimm es und bring Thundris' Brief zu Baros Alexston in die Hauptstadt der Menschen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Auberdine will in Stormwind gehört werden.",
+            ["title"] = "Neue Horizonte",
+            ["zone"] = "Stormwind",
         },
         [97926] = {
             ["chain"] = {
@@ -35053,6 +36015,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Statue zurückbringen",
             ["zone"] = "Sumpfland",
         },
+        [98190] = {
+            ["chain"] = {
+                ["next"] = 98191,
+                ["prev"] = 98189,
+            },
+            ["narrative"] = "Die Menethil-Statuette ist bei Captain Stoutfist angekommen, doch in der Burg Menethil kann sie nicht bleiben. Der Hafen ist von Feinden umgeben, allen voran von den Dragonmaw, und ein so begehrtes Stück zieht Ärger an. Jemand mit mehr Befugnis muss entscheiden, wo sie sicher ist. Bring die Statuette nach Stormwind zu Hochlord Bolvar Fordragon in die Burg Stormwind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Statuette braucht einen sichereren Ort.",
+            ["title"] = "Ein Freund der Familie",
+            ["zone"] = "Stormwind",
+        },
+        [98191] = {
+            ["chain"] = {
+                ["prev"] = 98190,
+            },
+            ["narrative"] = "Hochlord Bolvar Fordragon betrachtet die Statuette lange. Sie ist eines der seltenen Andenken an König Terenas, und es scheint, als habe sie die Macht des Lichts in sich gesammelt. Der sicherste Ort für ein solches Stück ist für den Hochlord die Kathedrale des Lichts. Bring die Statuette dorthin zu Lord Grayson Shadowbreaker, der sie in seine Obhut nehmen soll.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Andenken an König Terenas sucht eine Zuflucht.",
+            ["title"] = "Ein Freund der Familie",
+            ["zone"] = "Stormwind",
+        },
         [98192] = {
             ["narrative"] = "Krak fertigt in Brackenwall Rüstungen, und dafür braucht er die Schuppenhäute der Raptoren. Erschlagen kann der Oger die Biester selbst, doch seine Pranken sind zu groß und zermalmen die Bälge gleich mit. Du bist kleiner und geschickter. Die Raptoren jagen im Sumpf südlich des Dorfes, flink und bissig, also pass auf, dass du nicht selbst gefressen wirst. Bring Krak acht intakte Raptorbälge.",
             ["review"] = "checked",
@@ -35137,6 +36122,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Inschrift weist auf einen uralten Wächter hin.",
             ["title"] = "Unsere Gegenwart verstehen",
             ["zone"] = "Sumpfland",
+        },
+        [98219] = {
+            ["chain"] = {
+                ["next"] = 536,
+                ["prev"] = 98191,
+            },
+            ["narrative"] = "Lord Grayson Shadowbreaker hat ein Anliegen, das ihm persönlich wichtig ist. Lieutenant Farren Orinelle, Sohn eines alten Freundes, wurde nach Southshore versetzt, damit er dort eine Lektion lernt. Diese Strafe will Grayson nicht aufheben, doch er wünscht sich, dass der junge Mann auf seinem neuen Posten Erfolg hat. Reise ins Vorgebirge von Hillsbrad und sprich mit Farren in Southshore.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein junger Offizier könnte etwas Unterstützung gebrauchen.",
+            ["title"] = "Der beschämte Lieutenant",
+            ["zone"] = "Stormwind",
         },
         [98221] = {
             ["narrative"] = "Nach ihren Niederlagen schienen die Dragonmaw geschlagen, doch nun deutet alles darauf hin, dass sie erneut in den Krieg ziehen wollen. Captain Stoutfist muss wissen, welches Ziel sie als Nächstes ins Auge fassen. Schleich dich ins Angerfang-Lager, sieh dir ihre Angriffspläne an und vernichte alle vier Sätze. So gewinnst du wertvolle Hinweise und bremst zugleich den Vormarsch der Orcs.",
@@ -36380,6 +37377,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein hungriger Welpe ist ausgebüxt.",
             ["title"] = "Kyle wird vermisst!",
             ["zone"] = "Mulgore",
+        },
+        [99435] = {
+            ["chain"] = {
+                ["prev"] = 6402,
+            },
+            ["narrative"] = "Der Marsch von Reginald Windsor durch Stormwind hat noch nicht sein Ziel erreicht. Knappe Rowe kann ihn erneut zu dir rufen. Folge Windsor dann durch die Stadt und schütze ihn vor allen Gefahren, bis er in der Burg Stormwind vor Hochlord Bolvar Fordragon steht. Wenn ihr euch aus den Augen verliert, wende dich wieder an den Knappen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Windsor braucht noch einmal deinen Schutz.",
+            ["title"] = "Die große Maskerade",
+            ["zone"] = "Stormwind",
         },
         [995] = {
             ["chain"] = {
