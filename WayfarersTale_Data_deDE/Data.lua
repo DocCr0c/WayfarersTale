@@ -2,6 +2,7 @@
 WayfarersTale.RegisterDataPack("deDE", {
     ["entities"] = {
         ["item:10008"] = "Weiße Banditenmaske",
+        ["item:1006"] = "Messinghalsband",
         ["item:10420"] = "Schädel des Kältebringers",
         ["item:10538"] = "Schrifttafel von Beth'Amara",
         ["item:10539"] = "Schrifttafel von Jin'yael",
@@ -17,6 +18,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:11018"] = "Un'Goro-Erde",
         ["item:11112"] = "Forscherausrüstung",
         ["item:11113"] = "Kiste mit Lebensmitteln",
+        ["item:11119"] = "Millys Ernte",
         ["item:11131"] = "Schwarmbauwandprobe",
         ["item:11242"] = "Evowurzel",
         ["item:11243"] = "Videre-Elixier",
@@ -35,6 +37,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:1206"] = "Moosachat",
         ["item:12334"] = "Frosthagelsplitter",
         ["item:12360"] = "Arkanitbarren",
+        ["item:1256"] = "Kristalltangwedel",
         ["item:12738"] = "Dalsons Plumpskloschlüssel",
         ["item:12739"] = "Dalsons Schrankschlüssel",
         ["item:12753"] = "Schattenhaut",
@@ -69,6 +72,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:17322"] = "Auge des Glutsehers",
         ["item:17702"] = "Celebriangriff",
         ["item:17758"] = "Amulett der Vereinigung",
+        ["item:182"] = "Garricks Kopf",
         ["item:18250"] = "Gordokfesselschlüssel",
         ["item:18261"] = "Buch der Zauberformeln",
         ["item:18336"] = "Stulpen der Gordokmacht",
@@ -108,8 +112,12 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:238503"] = "Wildhonig",
         ["item:238507"] = "Mammuthaisteak",
         ["item:246680"] = "Zauberstab des Manaentzugs",
+        ["item:247886"] = "Sack voller \"Bilderbücher\"",
         ["item:247889"] = "Unbefleckte Erde",
         ["item:247892"] = "Tiefgrüne Blätter",
+        ["item:248002"] = "Bilderbuch: Spaß mit Elementaren",
+        ["item:248003"] = "Geomantie für neugierige kleine Zauberer",
+        ["item:248004"] = "Arkane Erläuterungen: Magisches in einfachen Worten",
         ["item:249692"] = "Varrox Bleichhufs Kopf",
         ["item:249693"] = "Totem von Ursol",
         ["item:249694"] = "Totem von Ursoc",
@@ -233,6 +241,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:6441"] = "Schattenpirscherskalp",
         ["item:6442"] = "Orakelkristall",
         ["item:769"] = "Brocken Eberfleisch",
+        ["item:773"] = "Goldstaub",
         ["item:8026"] = "Familienschatz der Garretts",
         ["item:8150"] = "Tiefsteinsalz",
         ["item:8244"] = "Fehlerlose Draenethystsphäre",
@@ -251,6 +260,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:9324"] = "Shadras Gift",
         ["item:9371"] = "Gordunnikugel",
         ["item:9523"] = "Trollaushärter",
+        ["item:981"] = "Bernices Halskette",
         ["npc:10079"] = "Kriegerheld Moonhorn",
         ["npc:10136"] = "Chemiker Fuely",
         ["npc:10176"] = "Kaltunk",
@@ -278,6 +288,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10506"] = "Kirtonos der Herold",
         ["npc:10537"] = "Klippenbehüter Longhorn",
         ["npc:10539"] = "Hagar Lightninghoof",
+        ["npc:10616"] = "Vorsteherin Raelen",
         ["npc:10637"] = "Malyfous Darkhammer",
         ["npc:10638"] = "Kanati Greycloud",
         ["npc:10645"] = "Thalia Amberhide",
@@ -327,6 +338,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11055"] = "Schattenpriesterin Vandis",
         ["npc:11057"] = "Apotheker Dithers",
         ["npc:11063"] = "Carlin Redpath",
+        ["npc:11072"] = "Kitta Firewind",
         ["npc:11118"] = "Gastwirt Vizzie",
         ["npc:11140"] = "Egan",
         ["npc:11188"] = "Evie Whirlbrew",
@@ -365,6 +377,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11756"] = "Quinn",
         ["npc:11757"] = "Umaron Stragarelm",
         ["npc:11758"] = "Andi Lynn",
+        ["npc:118"] = "Streuner",
         ["npc:11801"] = "Rabine Saturna",
         ["npc:11802"] = "Dendrite Starblaze",
         ["npc:11811"] = "Narain Soothfancy",
@@ -525,6 +538,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:16254"] = "Feldmarschall Chambers",
         ["npc:16284"] = "Argentumsanitäter",
         ["npc:16399"] = "Verräter der Blutsegelbukaniere",
+        ["npc:1651"] = "Lee Brown",
         ["npc:1652"] = "Todeswache Burgess",
         ["npc:1661"] = "Novize Elreth",
         ["npc:1662"] = "Captain Perrine",
@@ -544,6 +558,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:1950"] = "Rane Yorick",
         ["npc:1951"] = "Quinn Yorick",
         ["npc:1952"] = "Hochexekutor Hadrec",
+        ["npc:196"] = "Eagan Peltskinner",
+        ["npc:197"] = "Marshal McBride",
         ["npc:1978"] = "Todespirscher Erland",
         ["npc:2050"] = "Raleigh Andrean",
         ["npc:2055"] = "Apothekermeister Faranell",
@@ -580,6 +596,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2317"] = "Elysa",
         ["npc:232"] = "Bauer Ray",
         ["npc:2335"] = "Magistrat Burnside",
+        ["npc:234"] = "Gryan Stoutmantle",
         ["npc:235892"] = "Prinz Halanox",
         ["npc:235903"] = "Ekkal",
         ["npc:235906"] = "Älteste Bramblesnap",
@@ -587,8 +604,10 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:236573"] = "Torhüter Donnerschrei",
         ["npc:236770"] = "Korsa",
         ["npc:237007"] = "Graal",
+        ["npc:240"] = "Marshal Dughan",
         ["npc:2403"] = "Bauer Getz",
         ["npc:2404"] = "Schmied Verringtan",
+        ["npc:241"] = "Remy \"Zweifach\"",
         ["npc:2410"] = "Magus Wordeen Voidglare",
         ["npc:2418"] = "Todeswache Samsa",
         ["npc:2419"] = "Todeswache Humbert",
@@ -598,6 +617,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2437"] = "Bewahrer Bel'varil",
         ["npc:243815"] = "Sebelia",
         ["npc:243855"] = "Toron Rockhoof",
+        ["npc:244"] = "Mutter Stonefield",
         ["npc:244511"] = "Zet'gan",
         ["npc:244512"] = "Ortak Lomgok",
         ["npc:2448"] = "Amtmann Horatio Whitesteed",
@@ -605,14 +625,25 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2449"] = "Bürger Wilkes",
         ["npc:2450"] = "Minenarbeiter Hackett",
         ["npc:2451"] = "Bäuerin Kalaba",
+        ["npc:246"] = "Tantchen Bernice Stonefield",
         ["npc:246152"] = "Shari Stilwell",
         ["npc:246389"] = "Hilda die Brecherin",
         ["npc:2464"] = "Kommandant Aggro'gosh",
         ["npc:2465"] = "Scharfseher Mok'thardin",
+        ["npc:247"] = "Billy Maclure",
+        ["npc:247226"] = "Kelsey Fargo",
+        ["npc:247229"] = "Daniel",
         ["npc:247449"] = "Sin'doreifoliant der Beschwörung",
         ["npc:247473"] = "Izvi Glidfizz",
+        ["npc:248"] = "Oma Stonefield",
+        ["npc:248242"] = "Hamish Bergwort",
+        ["npc:248248"] = "Blixie Fitzwink",
+        ["npc:248265"] = "Ormin Pelford",
+        ["npc:248266"] = "Hagar Lowe",
+        ["npc:248277"] = "Merell Ross",
         ["npc:248366"] = "Fraxinus",
         ["npc:248367"] = "Hyacinth",
+        ["npc:248415"] = "Tordrin Sternblade",
         ["npc:2486"] = "Fin Fizracket",
         ["npc:2487"] = "Flottenmeister Seehorn",
         ["npc:2488"] = "Deeg",
@@ -635,6 +666,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:250686"] = "Tabitha Heartweaver",
         ["npc:250874"] = "Vuldrenalpha",
         ["npc:250937"] = "Urseraplünderer",
+        ["npc:251"] = "Maybell Maclure",
         ["npc:251001"] = "Todeswache Kristof",
         ["npc:251361"] = "Rorian der Tagsucher",
         ["npc:251362"] = "Ailee Farheart",
@@ -656,6 +688,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:251968"] = "Ayessa Dawnsinger",
         ["npc:251991"] = "Taleen Shimmerthread",
         ["npc:251993"] = "Indari Sunseam",
+        ["npc:252"] = "Tommy Joe Stonefield",
         ["npc:252063"] = "Höhlenwächter der Totenwaldfelle",
         ["npc:252095"] = "Hanaa Nightwind",
         ["npc:252096"] = "Teufelspfleger der Totenwaldfelle",
@@ -674,6 +707,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:252666"] = "Kommandantin Belguilos",
         ["npc:252800"] = "Aamelia Windfield",
         ["npc:252863"] = "Ferauu der Knüttel",
+        ["npc:253"] = "William Pestle",
         ["npc:2530"] = "Yenniku",
         ["npc:253066"] = "Umarak",
         ["npc:253096"] = "Halea",
@@ -743,6 +777,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:256935"] = "Malduko Cloudcrush",
         ["npc:256966"] = "Himmelspriester Aanders",
         ["npc:256978"] = "Brerufa",
+        ["npc:257"] = "Koboldtagelöhner",
         ["npc:257006"] = "Nyalah Brightfire",
         ["npc:257056"] = "Schwirrschnabel",
         ["npc:257058"] = "Gobam",
@@ -786,6 +821,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:260873"] = "Dudd Fizzlescroll",
         ["npc:260931"] = "Clubtoe",
         ["npc:260993"] = "Crag'rog",
+        ["npc:261"] = "Wache Thomas",
         ["npc:2610"] = "Shakes O'Breen",
         ["npc:261366"] = "Walton",
         ["npc:261367"] = "Terry Longdrink",
@@ -883,9 +919,11 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:277182"] = "Ahab Wheathoof",
         ["npc:2772"] = "Korin Fel",
         ["npc:2774"] = "Doktor Draxlegauge",
+        ["npc:278"] = "Sara Timberlain",
         ["npc:278305"] = "Velician",
         ["npc:2785"] = "Theldurin der Verirrte",
         ["npc:2787"] = "Zaruk",
+        ["npc:279"] = "Morgan Pestle",
         ["npc:2792"] = "Gor'mul",
         ["npc:2817"] = "Rigglefuzz",
         ["npc:2920"] = "Lucien Tosselwrench",
@@ -893,6 +931,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2934"] = "Bewahrer Bel'dugur",
         ["npc:2947"] = "Harken Windtotem",
         ["npc:2948"] = "Mull Thunderhorn",
+        ["npc:295"] = "Gastwirt Farley",
         ["npc:2980"] = "Grull Hawkwind",
         ["npc:2981"] = "Häuptling Hawkwind",
         ["npc:2982"] = "Seher Graytongue",
@@ -996,6 +1035,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3682"] = "Vrang Wildgore",
         ["npc:3685"] = "Harb Clawhoof",
         ["npc:3690"] = "Kar Stormsinger",
+        ["npc:383"] = "Jason Mathers",
+        ["npc:384"] = "Katie Hunter",
         ["npc:3945"] = "Karawanenführer Ruzzgot",
         ["npc:3974"] = "Hundemeister Loksey",
         ["npc:3975"] = "Herod",
@@ -1050,6 +1091,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4721"] = "Zangen Stonehoof",
         ["npc:4722"] = "Rau Cliffrunner",
         ["npc:4731"] = "Zachariah Post",
+        ["npc:4732"] = "Randal Hunter",
         ["npc:4752"] = "Kildar",
         ["npc:4773"] = "Velma Warnam",
         ["npc:4787"] = "Argentumwache Thaelrid",
@@ -1104,10 +1146,12 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:5907"] = "Kranal Fiss",
         ["npc:5911"] = "Grunzer Logmar",
         ["npc:5955"] = "Tooga",
+        ["npc:6"] = "Koboldgezücht",
         ["npc:6015"] = "Torta",
         ["npc:6019"] = "Hornizz Brimbuzzle",
         ["npc:6134"] = "Lord Arkkoroc",
         ["npc:6176"] = "Bath'rah der Windbehüter",
+        ["npc:6306"] = "Helene Peltskinner",
         ["npc:6389"] = "Todeswache Podrig",
         ["npc:6522"] = "Andron Gant",
         ["npc:6546"] = "Tabetha",
@@ -1115,6 +1159,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:6741"] = "Gastwirt Norman",
         ["npc:6746"] = "Gastwirtin Pala",
         ["npc:6747"] = "Gastwirt Kauth",
+        ["npc:6774"] = "Falkhaan Isenstrider",
         ["npc:6775"] = "Antur Fallow",
         ["npc:6784"] = "Calvin Montague",
         ["npc:6786"] = "Ukor",
@@ -1174,9 +1219,11 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:7918"] = "Steinbehüter von Norgannon",
         ["npc:7952"] = "Zjolnir",
         ["npc:7953"] = "Xar'Ti",
+        ["npc:80"] = "Koboldhilfsarbeiter",
         ["npc:8021"] = "Orwin Gizzmick",
         ["npc:8115"] = "Hexendoktor Uzer'i",
         ["npc:8125"] = "Dirge Quikcleave",
+        ["npc:823"] = "Deputy Willem",
         ["npc:8359"] = "Ahanu",
         ["npc:8379"] = "Erzmagier Xylem",
         ["npc:8380"] = "Captain Vanessa Beltis",
@@ -1225,6 +1272,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:9270"] = "Williden Marshal",
         ["npc:9271"] = "Hol'anyee Marshal",
         ["npc:9272"] = "Spark Nilminer",
+        ["npc:9296"] = "Milly Osworth",
         ["npc:9298"] = "Donova Snowden",
         ["npc:9299"] = "Gaeriyan",
         ["npc:9316"] = "Wenikee Boltbucket",
@@ -1232,16 +1280,20 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:9376"] = "Sturmflamme",
         ["npc:9459"] = "Cyrus Therepentous",
         ["npc:9500"] = "Herrin Nagmara",
+        ["npc:951"] = "Bruder Paxton",
         ["npc:9518"] = "Rakaiah",
+        ["npc:952"] = "Bruder Neals",
         ["npc:9529"] = "Maybess Riverbreeze",
         ["npc:9536"] = "Maxwort Uberglint",
         ["npc:9544"] = "Yuka Screwspigot",
+        ["npc:955"] = "Sergeant De Vries",
         ["npc:9563"] = "Struppiger John",
         ["npc:9568"] = "Oberanführer Wyrmthalak",
         ["npc:9618"] = "Karna Remtravel",
         ["npc:9619"] = "Torwa Pathfinder",
         ["npc:9620"] = "Dreka'Sur",
         ["npc:9623"] = "A-Me 01",
+        ["npc:963"] = "Deputy Rainer",
         ["npc:9706"] = "Yorba Screwspigot",
         ["npc:9796"] = "Galgar",
         ["npc:9860"] = "Salia",
@@ -1275,6 +1327,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["object:661778"] = "Statue von Malorne",
         ["zone:1"] = "Dun Morogh",
         ["zone:11"] = "Sumpfland",
+        ["zone:12"] = "Wald von Elwynn",
         ["zone:130"] = "Silberwald",
         ["zone:133"] = "Gnomeregan",
         ["zone:1377"] = "Silithus",
@@ -1340,6 +1393,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:380"] = "Crossroads",
         ["zone:392"] = "Ratchet",
         ["zone:4"] = "Verwüstete Lande",
+        ["zone:40"] = "Westfall",
         ["zone:400"] = "Tausend Nadeln",
         ["zone:405"] = "Desolace",
         ["zone:406"] = "Steinkrallengebirge",
@@ -1358,6 +1412,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:796"] = "Scharlachrotes Kloster",
         ["zone:8"] = "Sümpfe des Elends",
         ["zone:85"] = "Tirisfal",
+        ["zone:9"] = "Nordhaintal",
         ["zone:978"] = "Zul'Farrak",
     },
     ["quests"] = {
@@ -1488,6 +1543,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Jin'Zils Waldmagie",
             ["zone"] = "Steinkrallengebirge",
         },
+        [106] = {
+            ["chain"] = {
+                ["next"] = 111,
+            },
+            ["narrative"] = "Maybell Maclure liebt Tommy Joe Stonefield, doch die erbitterte Fehde zwischen den Maclures und den Stonefields hält die beiden auseinander. Einfach zum Nachbarhof hinüberzugehen, ist für sie unmöglich. Deshalb hat sie einen Brief geschrieben. Bring ihn zu Tommy Joe auf den Hof der Stonefields, damit die beiden Verliebten trotz ihrer Familien in Verbindung bleiben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Liebesbrief über die Grenze zweier verfeindeter Höfe.",
+            ["title"] = "Junge Liebende",
+            ["zone"] = "Wald von Elwynn",
+        },
         [1060] = {
             ["chain"] = {
                 ["prev"] = 876,
@@ -1591,6 +1657,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Eier der Kluftmoosspinnen",
             ["zone"] = "Brachland",
         },
+        [107] = {
+            ["chain"] = {
+                ["next"] = 112,
+                ["prev"] = 111,
+            },
+            ["narrative"] = "Oma Stonefield hat eine Idee: William Pestle, ein Apotheker, der gerade im Gasthaus in Goldhain wohnt, hat vielleicht einen Trank, der den jungen Verliebten helfen könnte. Sie schreibt ihm eine Nachricht, in der sie das Problem schildert. Bring sie zu William ins Gasthaus Zur Höhle des Löwen und finde heraus, was er brauen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Oma Stonefield hat eine Idee, und dafür braucht sie einen Apotheker.",
+            ["title"] = "Nachricht an William",
+            ["zone"] = "Wald von Elwynn",
+        },
         [1086] = {
             ["chain"] = {
                 ["prev"] = 1067,
@@ -1635,6 +1713,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Hort hinter vielen Schlössern.",
             ["title"] = "Der Höhlenbau",
             ["zone"] = "Steinkrallengebirge",
+        },
+        [109] = {
+            ["narrative"] = "Dein Geschick im Kampf hat sich im Wald von Elwynn herumgesprochen. Westlich des Waldes, in Westfall, leiden die Bauern unter Banditen, und Gryan Stoutmantle führt die Volksmiliz an, die ihre Höfe verteidigt. Kampferfahrene Leute werden dort dringend gebraucht. Reise zur Späherkuppe mitten in Westfall und sprich mit Gryan im Steinturm, ein Stück abseits der Straße.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Im Westen wird jede kampferprobte Hand gebraucht.",
+            ["title"] = "Meldung bei Gryan Stoutmantle",
+            ["zone"] = "Wald von Elwynn",
         },
         [1090] = {
             ["chain"] = {
@@ -1712,6 +1798,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Zwei Kundschafter sind nicht zurückgekehrt.",
             ["title"] = "Todespirscher in Shadowfang",
             ["zone"] = "Burg Schattenfang",
+        },
+        [11] = {
+            ["chain"] = {
+                ["prev"] = 239,
+            },
+            ["narrative"] = "Gnolle vom Stamm der Flusspfoten sammeln sich an den Grenzen des Waldes, und die Patrouillen kommen nicht mehr gegen sie an. Deputy Rainer sucht deshalb Hilfe von außen, und die Armee zahlt für Ergebnisse. Kämpfe gegen die Gnolle und bring dem Deputy acht bemalte Gnollarmbinden als Beweis, dass ihre wachsenden Rudel kleiner geworden sind. Er wartet in der Kaserne.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Kopfgeld auf Gnolle an der Grenze.",
+            ["title"] = "Kopfgeld auf die Flusspfotengnolle",
+            ["zone"] = "Wald von Elwynn",
         },
         [110] = {
             ["chain"] = {
@@ -1803,6 +1900,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein übel riechender Anfang für große Versuche.",
             ["title"] = "Go, Go, Guano!",
             ["zone"] = "Kral von Razorfen",
+        },
+        [111] = {
+            ["chain"] = {
+                ["next"] = 107,
+                ["prev"] = 106,
+            },
+            ["narrative"] = "Tommy Joe Stonefield liest den Brief und seufzt. Wenn jemand einen Weg findet, wie er und Maybell zusammen sein können, dann seine Großmutter. Oma Stonefield ist seine ganze Hoffnung gegen die Fehde, die die beiden Familien trennt. Sprich mit ihr auf dem Hof der Stonefields und erzähl ihr, was das junge Paar bedrückt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Tommy Joe setzt seine Hoffnung auf seine Großmutter.",
+            ["title"] = "Gespräch mit Oma",
+            ["zone"] = "Wald von Elwynn",
         },
         [1110] = {
             ["narrative"] = "Bei den vielen Rennen in der schimmernden Ebene geht ständig etwas zu Bruch, und die Trümmer früherer Unfälle liegen überall herum. Kravel Koalbeard weiß, dass Gnome und Goblins für solche Teile gutes Geld zahlen. Sammle einen ordentlichen Haufen davon, es soll dein Schaden nicht sein.",
@@ -1909,6 +2018,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Bier mit besonderer Wirkung.",
             ["title"] = "Zanzils Mixtur und Fools Starkbier",
             ["zone"] = "Tausend Nadeln",
+        },
+        [112] = {
+            ["chain"] = {
+                ["prev"] = 107,
+            },
+            ["narrative"] = "William Pestle kennt das passende Mittel: einen Unsichtbarkeitsschnaps, mit dem Maybell Maclure ungesehen an ihrer Familie vorbeikäme. Allerdings fehlt ihm eine Zutat. Kristalltang ist eigentlich eine Meerespflanze, doch die Murlocs in der Nähe von Goldhain sammeln ihn manchmal. Jag die Murlocs und bring William vier Kristalltangwedel, dann kann er mit dem Brauen beginnen. Der Rest ist eine Frage der Geduld.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Für einen besonderen Trank fehlt noch eine seltene Zutat.",
+            ["title"] = "Die Suche nach dem Tang",
+            ["zone"] = "Wald von Elwynn",
         },
         [1120] = {
             ["chain"] = {
@@ -2055,6 +2175,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Neuigkeiten für den Gnom in der schimmernden Ebene.",
             ["title"] = "Neuigkeiten für Fizzle",
             ["zone"] = "Tausend Nadeln",
+        },
+        [114] = {
+            ["chain"] = {
+                ["prev"] = 112,
+            },
+            ["narrative"] = "Der Unsichtbarkeitsschnaps ist fertig. William Pestle rechnet damit, dass die Wirkung lange genug anhält, damit Maybell Maclure unbemerkt die Weinberge verlassen und Tommy Joe besuchen kann. Bring ihr das Fläschchen auf den Hof der Maclures und gib den beiden Verliebten die Gelegenheit, die sie sich so lange gewünscht haben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Fläschchen, das ein Wiedersehen möglich machen soll.",
+            ["title"] = "Die Flucht",
+            ["zone"] = "Wald von Elwynn",
         },
         [1144] = {
             ["narrative"] = "Willix der Importeur hält sich für einen Geschäftsmann mit Gespür für Profit. Er hatte gehört, dass Mebok Mizzyrix gut für Knollen aus dem Kral von Razorfen zahlt, und rechnete mit einem schnellen, einfachen Auftrag. Stattdessen sitzt er seit Langem als Gefangener im Kral fest. Bring ihn sicher hinaus; er verspricht dir eine gute Belohnung.",
@@ -2596,6 +2727,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Blaulaubknollen",
             ["zone"] = "Kral von Razorfen",
         },
+        [123] = {
+            ["chain"] = {
+                ["next"] = 147,
+            },
+            ["narrative"] = "Unter deiner Beute steckt ein Zettel: ein Zeitplan, der festhält, wie Gold aus den Minen im Wald von Elwynn an jemanden übergeben wird, der sich der Sammler nennt. Gold aus den Minen des Königreichs sollte nicht heimlich verschwinden. Bring den Zeitplan des Sammlers zu Marshal Dughan nach Goldhain. Die Wachen werden dieser Spur bestimmt nachgehen wollen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein unscheinbarer Zettel, der nach einer heißen Spur aussieht.",
+            ["title"] = "Der Sammler",
+            ["zone"] = "Wald von Elwynn",
+        },
         [1238] = {
             ["narrative"] = "In lockerer Erde stößt du auf die abgetrennte Hand eines Orcs. Sie umklammert eine Röhre aus Knochen, und darin steckt ein schmutziger Bericht über Theramore, das Ergebnis wochenlanger Beobachtung. Der Spionagemeister in Brackenwall, Nazeer Bloodpike, sollte ihn so bald wie möglich bekommen.",
             ["review"] = "checked",
@@ -3118,6 +3260,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Feuersapta",
             ["zone"] = "Durotar",
         },
+        [147] = {
+            ["chain"] = {
+                ["prev"] = 123,
+            },
+            ["narrative"] = "Der Sammler zweigt Gold aus den Minen des Königreichs ab, und Marshal Dughan will ihm das Handwerk legen. Finde den Mann, töte ihn und bring den Ring des Sammlers zurück. Der Marshal hofft, dass der Ring Hinweise darauf liefert, wer hinter den Übergaben aus dem Zeitplan steckt. Wer so dreist stiehlt, arbeitet selten auf eigene Rechnung.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Marshal will dem Sammler das Handwerk legen.",
+            ["title"] = "Menschenjagd",
+            ["zone"] = "Wald von Elwynn",
+        },
         [1480] = {
             ["chain"] = {
                 ["next"] = 1481,
@@ -3243,6 +3396,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Kiste für den Hafen.",
             ["title"] = "Werftmeister Dizzywig",
             ["zone"] = "Brachland",
+        },
+        [15] = {
+            ["chain"] = {
+                ["next"] = 21,
+                ["prev"] = 7,
+            },
+            ["narrative"] = "Späher von Marshal McBride haben Kobolde bei der Echokammmine im Norden des Tals entdeckt. Die Plage ist offenbar größer, als man zunächst dachte. Der Marshal will das Lager vor der Mine geräumt sehen und ein genaueres Bild davon bekommen, wie weit sich die Kobolde schon ausgebreitet haben. Erledige zehn Koboldtagelöhner und erstatte ihm dann Bericht über alles, was du gesehen hast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Kobolde haben sich weiter ausgebreitet als gedacht.",
+            ["title"] = "Überprüfung der Echokammmine",
+            ["zone"] = "Nordhaintal",
         },
         [1516] = {
             ["chain"] = {
@@ -3512,6 +3677,25 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Gestohlenes Wasser zurück nach Gadgetzan.",
             ["title"] = "Wasserbeutelkopfgeld",
             ["zone"] = "Tanaris",
+        },
+        [176] = {
+            ["narrative"] = "Ein Steckbrief warnt vor Hogger. Der riesige Gnoll treibt sich im Südwesten des Waldes herum und hat bisher jeden Versuch vereitelt, ihn zu fassen. Die Armee setzt ein Kopfgeld aus, um dieser Gefahr ein Ende zu machen. Spür ihn auf, nimm ihm seine gewaltige Gnollklaue als Beweis ab und bring sie zu Marshal Dughan nach Goldhain. Allein solltest du dich ihm besser nicht stellen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Steckbrief für einen Gnoll, der bisher jedem entkommen ist.",
+            ["title"] = "GESUCHT: \"Hogger\"",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [18] = {
+            ["chain"] = {
+                ["prev"] = 783,
+            },
+            ["narrative"] = "Jenseits des Flusses sind Diebe aufgetaucht, die sich die Bruderschaft der Defias nennen. Deputy Willem weiß nicht, was sie vorhaben, aber im Nordhaintal haben sie nichts verloren. Wer sich der Bande entgegenstellt, bekommt von ihm eine Waffe. Such die Banditen in ihren Lagern auf und bring dem Deputy zwölf ihrer roten Sackleinenkopftücher als Beweis, dass du ihnen die Stirn geboten hast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Bande in roten Kopftüchern macht das Tal unsicher.",
+            ["title"] = "Bruderschaft der Diebe",
+            ["zone"] = "Nordhaintal",
         },
         [185] = {
             ["chain"] = {
@@ -3976,6 +4160,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Hauer der Skullsplitter",
             ["zone"] = "Schlingendorntal",
         },
+        [21] = {
+            ["chain"] = {
+                ["prev"] = 15,
+            },
+            ["narrative"] = "Dein Bericht bestätigt das Schlimmste: Die Kobolde haben sich in der Echokammmine selbst festgesetzt. Marshal McBride will sofort handeln, denn jeder Tag, den sie bleiben, stärkt ihre Stellung im Nordhaintal. Von allein werden sie die Stollen nicht wieder räumen. Wage dich in die Mine, erledige zwölf Koboldhilfsarbeiter und kehre dann zum Marshal in die Abtei von Nordhain zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Kobolde haben sich tiefer eingegraben, als dem Marshal lieb ist.",
+            ["title"] = "Scharmützel in der Echokammmine",
+            ["zone"] = "Nordhaintal",
+        },
         [213] = {
             ["narrative"] = "Die Venture Company macht Baron Revilgaz das Geschäft streitig, und Kebok soll etwas dagegen tun. Er setzt lieber auf Diebstahl als auf offenen Kampf: Die Geologen der Gesellschaft interessieren sich auffällig für gerommelte Kristalle, und genau davon will er Proben.",
             ["review"] = "checked",
@@ -3983,6 +4178,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Kebok will die Kristalle der Venture Company.",
             ["title"] = "Feindliche Übernahme",
             ["zone"] = "Schlingendorntal",
+        },
+        [2158] = {
+            ["narrative"] = "Falkhaan Isenstrider weiß, wie sehr die Straße an den Kräften zehrt. Wer viel unterwegs ist, braucht einen sicheren Ort zum Ausruhen, sagt er, und im Wald von Elwynn ist dieser Ort das Gasthaus Zur Höhle des Löwen in Goldhain. Besuch dort Gastwirt Farley. Er zeigt dir, welche Ruhe und welche Vorräte ein Gasthaus einem Abenteurer bieten kann, und du weißt künftig, wo du Kraft schöpfen kannst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Wer viel unterwegs ist, braucht einen Ort zum Ausruhen.",
+            ["title"] = "Ruhe und Entspannung",
+            ["zone"] = "Wald von Elwynn",
         },
         [216] = {
             ["narrative"] = "Das Distelfelllager versperrt der Horde den Weg zwischen ihren Außenposten. Karang Amakkar will die Furbolgs dort dezimieren, damit die Horde Astranaar umgehen kann und die Allianz keinen Vorteil gewinnt.",
@@ -4193,6 +4396,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Feldprobenset für die Apothekerin.",
             ["title"] = "Kurierdienst für Apothekerin Zinge",
             ["zone"] = "Undercity",
+        },
+        [239] = {
+            ["chain"] = {
+                ["next"] = 11,
+                ["prev"] = 76,
+            },
+            ["narrative"] = "Gnolle und Diebe werden in der Nähe der Weststromgarnison im westlichen Wald von Elwynn immer dreister. Marshal Dughan hat keine Soldaten mehr, die er als Verstärkung schicken könnte. Er braucht jemanden, der sich zur Garnison aufmacht, sich bei Deputy Rainer meldet und hilft, die Verteidigung zu stärken. Bis Hilfe kommt, müssen die Männer dort allein ausharren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Garnison im Westen braucht Unterstützung.",
+            ["title"] = "Hilfe für die Weststromgarnison",
+            ["zone"] = "Wald von Elwynn",
         },
         [24] = {
             ["chain"] = {
@@ -5380,6 +5595,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Gestohlenes Silber",
             ["zone"] = "Brachland",
         },
+        [33] = {
+            ["chain"] = {
+                ["prev"] = 5261,
+            },
+            ["narrative"] = "Eagan Peltskinner kann die Wölfe im Nordhaintal nicht ausstehen, doch er gibt zu, dass sie ein gutes Steak abgeben. Deshalb schlägt er dir einen Handel vor: Bring ihm acht Stücke zähes Wolfsfleisch von den Tieren, die rund um die Abtei durchs Land streifen, und er gibt dir etwas Nützliches dafür. Weniger Wölfe für das Tal, eine volle Pfanne für Eagan und ein Lohn für dich.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Mann vor der Abtei hat eine Schwäche für Wolfssteaks.",
+            ["title"] = "Wölfe an der Grenze",
+            ["zone"] = "Nordhaintal",
+        },
         [3301] = {
             ["chain"] = {
                 ["prev"] = 880,
@@ -5656,6 +5882,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Hexendoktor will Gorillazähne für sein Ritual.",
             ["title"] = "Schlingendornfieber",
             ["zone"] = "Schlingendorntal",
+        },
+        [35] = {
+            ["chain"] = {
+                ["next"] = 37,
+                ["prev"] = 40,
+            },
+            ["narrative"] = "Die Berichte über Murlocs im östlichen Wald von Elwynn müssen erst noch bestätigt werden. Marshal Dughan schickt dich deshalb zu Wache Thomas, der an der östlichen Elwynn-Brücke Wache hält. Thomas hat die Gefahr mit eigenen Augen gesehen. Sprich mit ihm und finde heraus, was am Fluss wirklich vor sich geht, damit der Marshal entscheiden kann, was zu tun ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "An der östlichen Brücke wartet ein Wächter mit Neuigkeiten.",
+            ["title"] = "Weitere Sorgen",
+            ["zone"] = "Wald von Elwynn",
         },
         [3501] = {
             ["chain"] = {
@@ -6245,6 +6483,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Eine neue Seuche",
             ["zone"] = "Tirisfal",
         },
+        [37] = {
+            ["chain"] = {
+                ["next"] = 45,
+                ["prev"] = 35,
+            },
+            ["narrative"] = "Vor einigen Tagen hat Wache Thomas zwei Wachen, Rolf und Malakai, flussaufwärts geschickt, um nach dem Rechten zu sehen. Keiner der beiden ist zurückgekehrt. Thomas muss für seinen Bericht wissen, was mit ihnen geschehen ist, und auch für seinen eigenen Seelenfrieden. Zieh am Fluss entlang nach Norden und such nach jeder Spur der vermissten Männer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zwei Wachen sind flussaufwärts verschwunden.",
+            ["title"] = "Suche nach den vermissten Wachen",
+            ["zone"] = "Wald von Elwynn",
+        },
         [370] = {
             ["chain"] = {
                 ["next"] = 371,
@@ -6535,6 +6785,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Willidens Tagebuch",
             ["zone"] = "Un'Goro Krater",
         },
+        [39] = {
+            ["chain"] = {
+                ["next"] = 59,
+                ["prev"] = 71,
+            },
+            ["narrative"] = "Der Tod von Rolf und Malakai zeigt, wie ernst die Bedrohung im Osten geworden ist. Wache Thomas hat seinen Bericht geschrieben: Die wenigen Soldaten an der Brücke können die Murlocs allein nicht aufhalten. Bring den Bericht zu Marshal Dughan nach Goldhain, damit der Marshal versteht, womit es die Grenze im Osten zu tun hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bericht, der dem Marshal nicht gefallen wird.",
+            ["title"] = "Zustellung von Thomas' Bericht",
+            ["zone"] = "Wald von Elwynn",
+        },
         [3901] = {
             ["chain"] = {
                 ["prev"] = 364,
@@ -6556,6 +6818,41 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Neue Rekruten brauchen Ausrüstung.",
             ["title"] = "Beutesuche in Deathknell",
             ["zone"] = "Deathknell",
+        },
+        [3903] = {
+            ["chain"] = {
+                ["next"] = 3904,
+                ["prev"] = 33,
+            },
+            ["narrative"] = "Deputy Willem hat gehört, dass man sich auf dich verlassen kann, und er weiß auch schon, wer genau das gebrauchen kann. Milly Osworth hat Ärger bei ihrer Arbeit und die Wachen um Hilfe gebeten. Du findest sie bei ihrem Wagen in der Nähe der Abtei. Geh zu ihr und hör dir an, was schiefgelaufen ist. Vielleicht braucht sie genau jemanden wie dich.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Jemand bei der Abtei braucht Hilfe, auf die man sich verlassen kann.",
+            ["title"] = "Milly Osworth",
+            ["zone"] = "Nordhaintal",
+        },
+        [3904] = {
+            ["chain"] = {
+                ["next"] = 3905,
+                ["prev"] = 3903,
+            },
+            ["narrative"] = "Milly Osworth baut ihre Trauben im Weinberg jenseits des Flusses an, und ausgerechnet dort haben sich die Defias breitgemacht. Selbst wenn die Wachen die Banditen vertreiben, ist die Ernte bis dahin vielleicht gestohlen oder zertrampelt. Milly bittet dich, dich in den Weinberg zu schleichen und die Kisten zu retten. Bring ihr acht Kisten mit Millys Ernte, damit die Arbeit eines ganzen Jahres nicht verloren ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Winzerin bangt um ihre Trauben.",
+            ["title"] = "Millys Ernte",
+            ["zone"] = "Nordhaintal",
+        },
+        [3905] = {
+            ["chain"] = {
+                ["prev"] = 3904,
+            },
+            ["narrative"] = "Dank dir hat Milly Osworth ihre Ernte zurück. Jetzt müssen die Trauben nur noch bei den Vorräten der Abtei verbucht werden. Milly drückt dir die Liste mit allen Kisten in die Hand und bittet dich, sie zu Bruder Neals in die Abtei von Nordhain zu bringen. Er wird wissen wollen, was die Vorratskammern nun zu bieten haben, und sich über den Nachschub freuen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Liste, die in die Abtei gehört.",
+            ["title"] = "Traubenliste",
+            ["zone"] = "Nordhaintal",
         },
         [3906] = {
             ["chain"] = {
@@ -6763,6 +7060,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Kommandant hat Neuigkeiten, doch die Wachen kommen.",
             ["title"] = "Was ist los?",
             ["zone"] = "Blackrocktiefen",
+        },
+        [40] = {
+            ["chain"] = {
+                ["next"] = 35,
+            },
+            ["narrative"] = "Remy \"Zweifach\" hat gesehen, wie Murlocs im Osten des Waldes Leute angreifen. Er fürchtet, dass die Wachen mit anderen Gefahren so beschäftigt sind, dass niemand seine Warnung ernst nimmt. Überbring seine Nachricht an Marshal Dughan in Goldhain und sorg dafür, dass der Marshal davon erfährt, bevor noch mehr Menschen am Wasser zu Schaden kommen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Händler hat etwas Beunruhigendes am Wasser gesehen.",
+            ["title"] = "Gefahr aus dem Wasser",
+            ["zone"] = "Wald von Elwynn",
         },
         [4001] = {
             ["chain"] = {
@@ -7680,6 +7988,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Dschungelei",
             ["zone"] = "Tanaris",
         },
+        [45] = {
+            ["chain"] = {
+                ["next"] = 71,
+                ["prev"] = 37,
+            },
+            ["narrative"] = "Der halb aufgefressene Körper am Ufer ist ein grausiger Fund, doch von Rolf fehlt weiter jede Spur. Fußabdrücke mit Schwimmhäuten führen am Seeufer entlang zu einem Murlocdorf. Ob Rolf noch lebt oder ihm etwas zugestoßen ist: Die Antwort liegt bei den Murlocs. Durchsuche ihr Dorf nach ihm oder nach Hinweisen auf sein Schicksal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Spuren mit Schwimmhäuten führen zu einem Murlocdorf.",
+            ["title"] = "Rolfs Schicksal",
+            ["zone"] = "Wald von Elwynn",
+        },
         [450] = {
             ["chain"] = {
                 ["next"] = 451,
@@ -7821,6 +8141,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Nachricht zum Freiwindposten",
             ["zone"] = "Tausend Nadeln",
         },
+        [46] = {
+            ["narrative"] = "Die Murlocs haben Dörfer am See und an der Gabelung des Bachs errichtet, und ihre Überfälle werden dreister. Die Armee zahlt für jeden Murloc, der zurückgedrängt wird. Wache Thomas bittet dich, gegen sie zu kämpfen und ihm acht zerrissene Murlocflossen als Beweis an die östliche Elwynn-Brücke zu bringen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Kopfgeld für Murlocflossen.",
+            ["title"] = "Kopfgeld auf die Murlocs",
+            ["zone"] = "Wald von Elwynn",
+        },
         [460] = {
             ["chain"] = {
                 ["next"] = 461,
@@ -7911,6 +8239,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Experiment mit zwei sehr verschiedenen Schleimen.",
             ["title"] = "Vereinigung von Einflüssen",
             ["zone"] = "Undercity",
+        },
+        [47] = {
+            ["narrative"] = "Remy \"Zweifach\" hat immer ein Auge auf gute Geschäfte, und im Moment will er Goldstaub. Die Kobolde, die sich in den Minen rund um Goldhain eingenistet haben, tragen ihn oft bei sich. Remy zahlt einen anständigen Preis für eine ordentliche Menge. Nimm den Kobolden im Wald von Elwynn zehn Einheiten Goldstaub ab und bring sie ihm nach Goldhain.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Händler in Goldhain zahlt gut für Goldstaub.",
+            ["title"] = "Tauschhandel mit Goldstaub",
+            ["zone"] = "Wald von Elwynn",
         },
         [4721] = {
             ["chain"] = {
@@ -9416,6 +9752,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Krone des Willens",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
+        [52] = {
+            ["narrative"] = "Je weiter man sich von Goldhain entfernt, desto wilder werden die Tiere. Beim Holzfällerlager des Osttals greifen Wölfe und Bären fast ununterbrochen an, und die Arbeiter kommen kaum noch zum Arbeiten. Wache Thomas will ihnen Luft verschaffen. Erledige acht Streuner und fünf junge Waldbären und kehre dann zu ihm an die östliche Elwynn-Brücke zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Wilde Tiere bedrohen die Holzfäller im Osten.",
+            ["title"] = "Grenzschutz",
+            ["zone"] = "Wald von Elwynn",
+        },
         [520] = {
             ["chain"] = {
                 ["next"] = 521,
@@ -9703,6 +10047,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Archivar",
             ["zone"] = "Stratholme",
         },
+        [5261] = {
+            ["chain"] = {
+                ["next"] = 33,
+                ["prev"] = 783,
+            },
+            ["narrative"] = "Im Nordhaintal streifen jede Woche mehr Wölfe umher, und Deputy Willem kennt jemanden, der eine tüchtige Hand gut gebrauchen kann. Eagan Peltskinner sucht schon länger einen Jäger, der ihm mit den Tieren hilft. Du findest ihn draußen vor der Abtei. Geh zu ihm und hör dir an, was er braucht: Solche Arbeit braucht das Tal gerade dringend, und dabei lernst du die Gegend gleich besser kennen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Mann vor der Abtei sucht jemanden, der mit Wölfen umgehen kann.",
+            ["title"] = "Eagan Peltskinner",
+            ["zone"] = "Nordhaintal",
+        },
         [5262] = {
             ["chain"] = {
                 ["next"] = 5263,
@@ -9934,6 +10290,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Mine soll kein Eisen mehr liefern.",
             ["title"] = "Kampf um Hillsbrad",
             ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [54] = {
+            ["chain"] = {
+                ["prev"] = 21,
+            },
+            ["narrative"] = "Deine Arbeit im Nordhaintal ist nicht unbemerkt geblieben. Marshal McBride hält dich für bereit, mehr Verantwortung zu übernehmen: für die Sicherheit im ganzen Wald von Elwynn. Er hat Unterlagen für Marshal Dughan vorbereitet, der weiter südlich in Goldhain die Wache befehligt. Bring ihm die Papiere, denn dort beginnt der nächste Abschnitt deines Dienstes.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Marshal hat Papiere, die nach Goldhain müssen.",
+            ["title"] = "Meldung in Goldhain",
+            ["zone"] = "Nordhaintal",
         },
         [5405] = {
             ["narrative"] = "Wer für die Argentumdämmerung kämpft, trägt ihre Anstecknadel. Argentumoffizier Garush erklärt dir, dass du damit Geißelsteine von erschlagenen Untoten sammeln kannst, die die Dämmerung gegen Ehrenmarken eintauscht. Mit ihnen kommst du an die Belohnungen ihrer Rüstmeister.",
@@ -10307,6 +10674,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Vorräte für den Winter.",
             ["title"] = "Aassammlung",
             ["zone"] = "Östliche Pestländer",
+        },
+        [5545] = {
+            ["narrative"] = "Waldtiere haben die Arbeiter des Holzfällerlagers des Osttals von bereits geschlagenem Holz vertrieben. Die Wachen kümmern sich um die Bestien, doch Vorsteherin Raelen muss einen dringenden Auftrag erfüllen und kann nicht warten. Sammle acht Holzbündel im Wald rund um das Lager und bring sie ihr, bevor die Frist verstreicht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein dringender Auftrag, und das Holz liegt mitten im Wald.",
+            ["title"] = "Ein Bündel Probleme",
+            ["zone"] = "Wald von Elwynn",
         },
         [556] = {
             ["narrative"] = "Die Magier von Dalaran lenken Elementare mithilfe magischer Marken, und Magus Wordeen Voidglare möchte einige davon untersuchen. Bewahrer Bel'varil schickt dich in die Gebiete der Zauberer westlich von Hillsbrad. Jeder Bürger Dalarans könnte eine Abgenutzte Steinmarke bei sich tragen, doch das Internierungslager ist sicherer als die Stadt selbst.",
@@ -10928,6 +11303,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die singenden Kristalle",
             ["zone"] = "Schlingendorntal",
         },
+        [59] = {
+            ["chain"] = {
+                ["prev"] = 39,
+            },
+            ["narrative"] = "Deine Dienste für den Wald von Elwynn haben dir eine Belohnung eingebracht. Marshal Dughan überreicht dir einen Gutschein der Armee von Stormwind, der dir ein Rüstungsteil zusichert. Sara Timberlain im Holzfällerlager des Osttals fertigt es für dich an, sobald sie den Gutschein erhält. Bring ihn zu ihr, damit du für die weitere Verteidigung des Waldes gut gerüstet bist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Treue Dienste verdienen eine neue Rüstung.",
+            ["title"] = "Rüstung aus Tuch und aus Leder",
+            ["zone"] = "Wald von Elwynn",
+        },
         [590] = {
             ["chain"] = {
                 ["prev"] = 8,
@@ -11106,6 +11492,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Flottenmeister muss gewarnt werden.",
             ["title"] = "Die Blutsegelbukaniere",
             ["zone"] = "Schlingendorntal",
+        },
+        [6] = {
+            ["chain"] = {
+                ["prev"] = 18,
+            },
+            ["narrative"] = "Seit Wochen überfällt Garrick Padfoot Bauern und Händler im Nordhaintal. Deputy Willem reicht es: Er setzt ein Kopfgeld auf den Banditen aus. Garrick versteckt sich in der Nähe der Weinberge, und eine Bande von Schlägern bewacht sein Versteck, also geh nicht leichtfertig vor. Töte ihn und bring dem Deputy Garricks Kopf als Beweis, dass die Überfälle ein Ende haben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Auf einen Banditen bei den Weinbergen ist ein Kopfgeld ausgesetzt.",
+            ["title"] = "Kopfgeld auf Garrick Padfoot",
+            ["zone"] = "Nordhaintal",
+        },
+        [60] = {
+            ["chain"] = {
+                ["next"] = 61,
+            },
+            ["narrative"] = "William Pestle führt zusammen mit seinem Bruder eine Apotheke in Stormwind, und Wachs können die beiden immer gebrauchen. Die Kobolde in den Minen rund um Goldhain tragen große Kerzen, um ihre Stollen zu beleuchten, und genau die wären ideal. Nimm den Kobolden acht große Kerzen ab und bring sie William in Goldhain.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Apotheker braucht Wachs, und die Kobolde haben welches.",
+            ["title"] = "Koboldkerzen",
+            ["zone"] = "Wald von Elwynn",
         },
         [600] = {
             ["chain"] = {
@@ -11467,6 +11875,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Voodooschulden",
             ["zone"] = "Schlingendorntal",
         },
+        [61] = {
+            ["chain"] = {
+                ["prev"] = 60,
+            },
+            ["narrative"] = "Die Kerzen sind verpackt, doch William Pestle kann Goldhain nicht verlassen, um sie selbst abzuliefern. Sein Bruder Morgan Pestle wartet in ihrem Laden im Handelsdistrikt von Stormwind auf die Lieferung. Bring Williams Paket in die Stadt und schließ den Handel zwischen den beiden Brüdern ab. Vielleicht führt dich der Weg dabei zum ersten Mal in die Hauptstadt der Menschen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Lieferung für die Hauptstadt.",
+            ["title"] = "Lieferung nach Stormwind",
+            ["zone"] = "Wald von Elwynn",
+        },
         [613] = {
             ["chain"] = {
                 ["prev"] = 609,
@@ -11645,6 +12064,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Köder für einen hungrigen Riesen.",
             ["title"] = "Negolash anlocken",
             ["zone"] = "Schlingendorntal",
+        },
+        [62] = {
+            ["chain"] = {
+                ["next"] = 76,
+            },
+            ["narrative"] = "Der Ärger in den Minen beschränkt sich nicht auf das Nordhaintal. Marshal Dughan hat gehört, dass Kobolde die Tiefenschachtmine südlich von Goldhain besetzt haben, aber auf Gerüchte allein kann er keine Pläne stützen. Er braucht jemanden, der sich die Sache mit eigenen Augen ansieht. Erforsche die Mine und kehre mit einem Bericht aus erster Hand zum Marshal zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Marshal will wissen, was in der Mine südlich von Goldhain vor sich geht.",
+            ["title"] = "Die Tiefenschachtmine",
+            ["zone"] = "Wald von Elwynn",
         },
         [621] = {
             ["narrative"] = "Zanzil nimmt seinen Anhängern mit einer Kräutermischung den Willen und macht zugleich ihre Körper stärker. Für Crank Fizzlebub ist das eine Macht, die jeder schätzt, der andere beherrschen will. Er will Proben der Mixtur, um selbst etwas daraus zu machen.",
@@ -13039,6 +13469,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Mangelnde Reserven",
             ["zone"] = "Sümpfe des Elends",
         },
+        [7] = {
+            ["chain"] = {
+                ["prev"] = 783,
+            },
+            ["narrative"] = "Marshal McBride hat eine erste Aufgabe für dich. In den Wäldern nördlich der Abtei hat sich ein Koboldclan eingenistet, und die Kobolde werden von Tag zu Tag dreister. Bis die Plage ganz aus dem Nordhaintal vertrieben ist, wird es dauern, doch der erste Schritt ist klar: Die Zahl der Kobolde muss sinken. Zieh in den Wald, mach zehn vom Koboldgezücht unschädlich und kehre dann zum Marshal zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Im Wald nördlich der Abtei treiben sich Kobolde herum, und der Marshal will sie loswerden.",
+            ["title"] = "Säuberung im Koboldlager",
+            ["zone"] = "Nordhaintal",
+        },
         [7003] = {
             ["narrative"] = "Die Riesen, die durch Feralas ziehen, sind schlecht für die Geschäfte von Zorbin Fandazzle am Dock der Vergessenen Küste. Der Goblin hat einen Schrumpfstrahl nach Gnomenbauart mit Goblintechnik verbessert, will ihn aber nicht selbst an den Riesen erproben. Das übernimmst du, und die Schrumpf-Überreste zeigen ihm, dass sein Gerät seinen Benutzern nicht um die Ohren fliegt.",
             ["review"] = "checked",
@@ -13160,6 +13601,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Zwerg, der die Namen seiner Feinde nicht ausspricht.",
             ["title"] = "Lösung der Verdammnis",
             ["zone"] = "Uldaman",
+        },
+        [71] = {
+            ["chain"] = {
+                ["next"] = 39,
+                ["prev"] = 45,
+            },
+            ["narrative"] = "Im Murlocdorf findest du Rolf, und für ihn kommt jede Hilfe zu spät. Die Medaillons von Rolf und Malakai sind alles, was vom Schicksal der beiden Wachen erzählt. Bring sie zu Wache Thomas an die östliche Elwynn-Brücke. Er hat lange genug gewartet und verdient es, die Wahrheit zu erfahren, so bitter sie auch ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Suche am See findet ein trauriges Ende.",
+            ["title"] = "Meldung an Thomas",
+            ["zone"] = "Wald von Elwynn",
         },
         [710] = {
             ["chain"] = {
@@ -13593,6 +14046,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein letzter Brunnen wartet.",
             ["title"] = "Wildmane-Totem",
             ["zone"] = "Mulgore",
+        },
+        [76] = {
+            ["chain"] = {
+                ["prev"] = 62,
+            },
+            ["narrative"] = "In der Tiefenschachtmine sind die Kobolde nun bestätigt. Bevor Marshal Dughan einschätzen kann, wie ernst die Lage ist, muss er wissen, ob sie sich auch in der weiter entfernten Jaspismine im Nordosten breitgemacht haben. Mach dich auf den Weg, erforsche auch diese Mine und erstatte dem Marshal in Goldhain Bericht über alles, was du dort vorfindest.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine zweite Mine, eine zweite Erkundung.",
+            ["title"] = "Die Jaspismine",
+            ["zone"] = "Wald von Elwynn",
         },
         [760] = {
             ["chain"] = {
@@ -14101,6 +14565,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Klauen und Schnäbel in der Wildnis.",
             ["title"] = "Jagt die Wilden",
             ["zone"] = "Hinterland",
+        },
+        [783] = {
+            ["chain"] = {
+                ["next"] = 7,
+            },
+            ["narrative"] = "Deputy Willem hält vor der Abtei Wache und wirkt besorgt. Viele Soldaten aus Stormwind kämpfen in fernen Ländern, und im Nordhaintal fehlen die Klingen gegen die Gefahren, die aus Wäldern und Hügeln heranrücken. Deshalb suchen die Wachen Freiwillige, und du siehst ganz danach aus. Marshal McBride leitet die Verteidigung des Tals von der Abtei aus. Melde dich bei ihm und biete ihm deine Hilfe an.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das Tal braucht Freiwillige, und die Wache vor der Abtei hat dich schon ins Auge gefasst.",
+            ["title"] = "Die Bedrohung von innen",
+            ["zone"] = "Nordhaintal",
         },
         [7830] = {
             ["narrative"] = "Jäger Markhor wirft den Wildhammer vor, ihre Greifen darauf abzurichten, Trolle zu töten. Nun sollen die ältesten dieser Tiere dafür büßen, die seltenen Klingenschnabelhimmelsfürsten. Töte einen von ihnen und bring Markhor als Beweis seinen Federbusch.",
@@ -15187,6 +15662,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Neeru Fireblade",
             ["zone"] = "Durotar",
         },
+        [83] = {
+            ["narrative"] = "Die Banditen der Defias im Wald von Elwynn tragen rote Leinenkopftücher, und Sara Timberlain sieht darin guten Stoff, der verschwendet wird. Sie kann daraus brauchbare Kleidung nähen. Nimm den Banditen die Tücher ab und bring ihr sechs rote Leinenkopftücher ins Holzfällerlager des Osttals. Der Lohn ist praktisch, und jedes Tuch bedeutet einen Banditen weniger.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Schneiderin hat Verwendung für Banditentücher.",
+            ["title"] = "Rote Leinenwaren",
+            ["zone"] = "Wald von Elwynn",
+        },
         [830] = {
             ["chain"] = {
                 ["next"] = 831,
@@ -15565,6 +16048,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Scholomance",
             ["zone"] = "Westliche Pestländer",
         },
+        [84] = {
+            ["chain"] = {
+                ["next"] = 87,
+                ["prev"] = 86,
+            },
+            ["narrative"] = "Die Schweinebauchpastete ist fertig. Tantchen Bernice Stonefield reicht sie dir mit sichtlichem Widerwillen, denn für den Jungen zu backen, den sie des Diebstahls verdächtigt, schmeckt ihr gar nicht. Doch versprochen ist versprochen. Bring die Pastete zu Billy Maclure in die Weinberge der Maclures und hoffe, dass sie ihm die Zunge lockert.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine frisch gebackene Pastete auf dem Weg zu den Nachbarn.",
+            ["title"] = "Zurück zu Billy",
+            ["zone"] = "Wald von Elwynn",
+        },
         [840] = {
             ["chain"] = {
                 ["next"] = 842,
@@ -15837,6 +16332,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Schlachtordnungen der Twilight",
             ["zone"] = "Silithus",
         },
+        [85] = {
+            ["chain"] = {
+                ["next"] = 86,
+            },
+            ["narrative"] = "Tantchen Bernice Stonefield hat ihre Halskette verloren, und sie weiß genau, wer schuld ist: der junge Billy Maclure von den Weinbergen nebenan. Zwischen den Stonefields und den Maclures herrscht dicke Luft, deshalb will sie den Jungen nicht selbst zur Rede stellen. Geh zu den Weinbergen der Maclures, frag Billy aus und hilf ihr, ihr Schmuckstück zurückzubekommen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine verschwundene Halskette und ein Verdacht gegen den Nachbarsjungen.",
+            ["title"] = "Die verlorene Halskette",
+            ["zone"] = "Wald von Elwynn",
+        },
         [850] = {
             ["narrative"] = "Neue Anführer bringen Ordnung in die Reihen der Zentauren und machen sie gefährlicher. Regthar Deathgate will, dass du Barak Kodobann ausschaltest, um ihre Zusammenarbeit zu stören und die Siedlungen der Horde zu schützen.",
             ["review"] = "checked",
@@ -16108,6 +16614,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Liebesbrief aus dem Meer.",
             ["title"] = "Liebesbrief für Narain",
             ["zone"] = "Tanaris",
+        },
+        [86] = {
+            ["chain"] = {
+                ["next"] = 84,
+                ["prev"] = 85,
+            },
+            ["narrative"] = "Billy Maclure weiß vielleicht etwas über die Halskette, aber mit leerem Magen sagt er kein Wort. Er will eine Pastete, und er ist sicher, dass Tantchen Bernice Stonefield eine backen könnte, wenn sie nur Fleisch von den Ebern hätte, die über die Höfe beider Familien streifen. Jag die Eber, sammle vier Brocken Eberfleisch und bring sie zu Tantchen Bernice auf den Hof der Stonefields.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Junge will etwas Leckeres, bevor er redet.",
+            ["title"] = "Pastete für Billy",
+            ["zone"] = "Wald von Elwynn",
         },
         [860] = {
             ["chain"] = {
@@ -16413,6 +16931,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Laufendes Feuerwasser",
             ["zone"] = "Azshara",
         },
+        [87] = {
+            ["chain"] = {
+                ["prev"] = 84,
+            },
+            ["narrative"] = "Zwischen zwei Bissen rückt Billy Maclure endlich mit der Sprache heraus: Ein Kobold mit einem Goldzahn hat die Halskette in die Tiefenschachtmine getragen. Wie sie überhaupt zu einem Kobold kam, darüber schweigt Billy lieber. Immerhin ist es eine Spur. Such den Kobold mit dem Goldzahn in der Mine, hol dir Bernices Halskette und bring sie zu Tantchen Bernice Stonefield auf den Hof der Stonefields.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Billy rückt endlich mit der Sprache heraus.",
+            ["title"] = "Goldzahn",
+            ["zone"] = "Wald von Elwynn",
+        },
         [870] = {
             ["chain"] = {
                 ["next"] = 877,
@@ -16696,6 +17225,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Umi teilt ihr Geheimnis mit dir.",
             ["title"] = "Euer eigener Yeti",
             ["zone"] = "Winterspring",
+        },
+        [88] = {
+            ["narrative"] = "Prinzessin ist das preisgekrönte Schwein der Brackwells, riesig und ständig hungrig, und in letzter Zeit frisst sie sich am Gemüse der Stonefields satt. Mutter Stonefield reicht es: Sie will dem Schwein das Handwerk legen, bevor der nächste Besuch die ganze Ernte ruiniert. Spür Prinzessin auf, mach ihren Raubzügen ein Ende und bring Mutter Stonefield das Messinghalsband als Beweis.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gefräßiges Schwein bedroht die Ernte.",
+            ["title"] = "Prinzessin muss sterben!",
+            ["zone"] = "Wald von Elwynn",
         },
         [880] = {
             ["chain"] = {
@@ -17715,6 +18252,52 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Baumrindenbefreiung",
             ["zone"] = "Hyjal",
         },
+        [91723] = {
+            ["chain"] = {
+                ["next"] = 91724,
+            },
+            ["narrative"] = "Hamish Bergwort arbeitet im Turm von Azora mit empfindlichen arkanen Instrumenten, und in letzter Zeit geraten sie ständig aus dem Gleichgewicht. Die Störungen scheinen von den Kobolden in der Jaspismine zu kommen, deren Geomanten mit Magie hantieren. Erledige dort acht Koboldgeomanten, um die Störung zu dämpfen, und kehre dann zu Hamish zurück, damit er seine Geräte justieren kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Etwas bringt die Messinstrumente im Turm von Azora durcheinander.",
+            ["title"] = "Empfindliche Instrumente",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [91724] = {
+            ["chain"] = {
+                ["prev"] = 91723,
+            },
+            ["narrative"] = "Trotz deiner Mühen in der Mine kann Hamish Bergwort seine Instrumente noch immer nicht justieren. Es gibt Gerüchte über Banditen, die am Steinhügelsee Magie üben, und vielleicht sind sie die wahre Ursache der Störungen. Erledige dort acht abtrünnige Hexer der Defias und kehre dann zu Hamish beim Turm von Azora zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Störung hat offenbar noch eine andere Quelle.",
+            ["title"] = "Empfindliche Instrumente",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [91725] = {
+            ["narrative"] = "Theocritus hat Blixie Fitzwink losgeschickt, um Materialien für Verzauberkunst abzuholen, doch am Steinhügelsee haben Gnolle sie überfallen, und sie musste das Paket zurücklassen. Mit leeren Händen will sie auf keinen Fall zurück, denn das hieße wochenlanges Aufräumen nach Verwandlungsexperimenten. Hol fünf gestohlene Verzauberkunstmaterialien aus den Gnolllagern rund um den See und bring sie ihr in der Nähe des Turms von Azora.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Gehilfin will nicht mit leeren Händen zu ihrem Meister zurück.",
+            ["title"] = "Gestohlene Verzauberkunstmaterialien",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [91732] = {
+            ["narrative"] = "Der Krieg hat guten Stahl knapp gemacht, und das Werkzeug im Holzfällerlager des Osttals ist in einem traurigen Zustand. Hagar Lowe weiß, wo es mehr Metall gibt: In der Jaspismine, wo sich die Kobolde breitgemacht haben, liegen Spitzhacken und anderes Bergbauwerkzeug herum. Hol vier Bergbauwerkzeuge aus der Mine und bring sie Hagar ins Lager, damit er den Stahl wiederverwenden kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Guter Stahl ist knapp, doch in der Mine liegt welcher herum.",
+            ["title"] = "Guter Stahl",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [91733] = {
+            ["narrative"] = "Ormin Pelford ist mit seinem Wagen am Fluss umgekippt, und die Strömung hat Werkzeug aus dem Holzfällerlager des Osttals mitgerissen. Wilde Tiere und Murlocs hindern ihn daran, es selbst zu bergen. Folge dem Fluss abwärts und sammle die durchnässte Axt, die durchnässte Säge und den durchnässten Werkzeugkasten ein. Bring alles zurück zu Ormin.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein umgekippter Wagen, und der Fluss hat sich alles geholt.",
+            ["title"] = "Flussabwärts",
+            ["zone"] = "Wald von Elwynn",
+        },
         [91734] = {
             ["narrative"] = "Andron Gant hat sichtlich mehr als ein paar Gläser intus, und seine Worte schwanken ebenso wie er selbst. Zwischen zwei Hicksern bittet er dich um einen Gefallen: Reise nach Azshara und such Jediga, die dort mit einigen Orcs lagert. Richte ihr aus, dass eine wichtige Lieferung auf sie zukommt. Ob Andron sich morgen noch daran erinnert, dich geschickt zu haben, ist fraglich, doch die Nachricht scheint ihm wichtig zu sein.",
             ["review"] = "checked",
@@ -17739,6 +18322,93 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Entfernter Kontakt",
             ["zone"] = "Azshara",
         },
+        [91738] = {
+            ["narrative"] = "Kaum sieht Sergeant De Vries die Flasche Apfelschnaps in deiner Hand, hellt sich seine Miene auf. Die Tage eines Sergeanten sind lang und arm an Freuden, doch zu diesem Tropfen sagt er niemals Nein. Biete ihm das Getränk an und mach ihm eine kleine Freude. Manchmal bringt gerade der einfachste Botengang einem Soldaten am meisten Trost.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Sergeant mit einer Schwäche für einen bestimmten Tropfen.",
+            ["title"] = "Eine Apfelleckerei",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [91740] = {
+            ["narrative"] = "Quaki, ein Murloc, der lange Zeit die Straßen der Gegend unsicher gemacht hat, ist endlich tot. Sein Kopf ist ein grausiger, aber überzeugender Beweis. Bring ihn zu Merell Ross in der Kammwacht. Die Wachen dort wollen sicher erfahren, dass die Straßen nun sicherer sind, und den Beweis mit eigenen Augen sehen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein grausiges Andenken, das jemand in der Kammwacht sehen will.",
+            ["title"] = "Quakis Kopf",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [91741] = {
+            ["chain"] = {
+                ["next"] = 92124,
+            },
+            ["narrative"] = "Ein Kobold hat ein Buch fallen lassen, und auf den Seiten sind deutliche Bissspuren zu sehen. Jemand hat offenbar versucht, es zu fressen. Ein seltsamer Fund, denn Kobolde haben für Bücher normalerweise wenig übrig. Am wahrscheinlichsten stammt der Band aus der Bibliothek der Abtei im Nordhaintal, die Bruder Paxton betreut. Bring ihm das angeknabberte Buch zurück. Er will sicher wissen, wo es aufgetaucht ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Buch mit Bissspuren, ausgerechnet bei einem Kobold.",
+            ["title"] = "Angeknabbertes Buch",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [91743] = {
+            ["chain"] = {
+                ["next"] = 91745,
+                ["prev"] = 92124,
+            },
+            ["narrative"] = "Die Bücherliste bestätigt es: Die Kobolde haben die Bücher von Bruder Paxton nicht nur gestohlen, sie fressen sie auch. Mit jedem Tag verschwindet mehr von der Bibliothek zwischen ihren Zähnen. Bruder Paxton bittet dich, den Kobolden im Nordhaintal nachzustellen und acht gestohlene Bücher zurückzuholen, bevor nur noch Krümel übrig sind. Bring sie ihm in die Abtei.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Kobolde mit Hunger auf Literatur.",
+            ["title"] = "Nervige Nager",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [91745] = {
+            ["chain"] = {
+                ["next"] = 91752,
+                ["prev"] = 91743,
+            },
+            ["narrative"] = "Immer wieder tauchen die gestohlenen Bücher bei den Kobolden auf, und Bruder Paxton will wissen, was sie damit vorhaben. Kelsey Fargo arbeitet draußen vor der Echokammmine und hat vielleicht etwas beobachtet. Außerdem versteht sie eine Menge vom Bergbau. Sprich mit ihr an der Mine und finde heraus, was sie zur Suche nach den Büchern beitragen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Kennerin des Bergbaus an der Echokammmine hat vielleicht etwas gesehen.",
+            ["title"] = "Bergbauberater",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [91746] = {
+            ["narrative"] = "Ulmpfote ist zur Strecke gebracht, und der Kopf ist eine Trophäe, die man vorzeigen kann. Jäger und Kürschner der Gegend hören solche Geschichten gern. Helene Peltskinner in der Nähe von Goldhain kennt sich mit den Tieren des Waldes aus und weiß einen solchen Fang zu schätzen. Bring ihr den Kopf und erzähl ihr, wie die Jagd verlaufen ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Jagdtrophäe sucht einen Abnehmer.",
+            ["title"] = "Ulmpfotes Kopf",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [91751] = {
+            ["narrative"] = "Helene Peltskinner hat mehr Aufträge als Pelze. Normalerweise jagt ihr Mann die Wölfe für sie, doch er ist gerade in der Nähe der Abtei im Nordhaintal beschäftigt, also braucht sie ein weiteres Paar Hände. Häute Wölfe überall im Wald von Elwynn, sammle sieben raue Wolfspelze und bring sie Helene bei Goldhain, damit sie ihre Bestellungen fertigstellen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Helene braucht dringend Nachschub an Pelzen.",
+            ["title"] = "Raue Wolfspelze",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [91752] = {
+            ["chain"] = {
+                ["next"] = 91758,
+                ["prev"] = 91745,
+            },
+            ["narrative"] = "Kelsey Fargo hat beobachtet, wie die Kobolde Bücher in die Echokammmine schleppen, zu jemandem, den sie Glitzerfinder Narf nennen. Vielleicht führt Narf sie tief unten in den Stollen an. Hol dir von ihm den Sack voller \"Bilderbücher\" und bring ihn zu Marshal McBride in die Abtei von Nordhain. Narfs Wachen sind zäher als gewöhnliche Kobolde, also nimm am besten Gefährten mit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Kobolde schleppen die Bücher zu jemandem tief in der Mine.",
+            ["title"] = "Das große Ganze",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [91753] = {
+            ["narrative"] = "Kitta Firewind im Turm von Azora ist überzeugt, dass ein Verzauberer im Feld genauso viel lernt wie aus Büchern. Die Koboldgeomanten tragen primitive Wachsbildnisse bei sich, in die eine einfache, aber wirksame Magie gebunden ist. Entzaubere diese Bildnisse, um ihre Zauber zu entwirren, und sammle drei leuchtende Rückstände. Bring sie Kitta zusammen mit allem, was du dabei gelernt hast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Verzauberin schickt dich zum Lernen zu den Kobolden.",
+            ["title"] = "Verzaubernde Erkenntnisse",
+            ["zone"] = "Wald von Elwynn",
+        },
         [91754] = {
             ["narrative"] = "Fern der verseuchten Hänge triffst du auf Hyacinth. Einen Besucher wie dich hat es hier seit Jahren nicht gegeben. Ein alter Freund, Fraxinus, ist schwer krank, und Hyacinth kann ihn nicht allein lassen. Für Umschläge fehlt Unbefleckte Erde aus dem Land südöstlich von hier, das die Verderbnis noch nicht erreicht hat. Dort sammelt sich die Erde im Schatten der Bäume, angereichert mit dem Laub vieler Herbste.",
             ["review"] = "checked",
@@ -17755,6 +18425,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Von Blättern zu Verbänden",
             ["zone"] = "Hyjal",
         },
+        [91758] = {
+            ["chain"] = {
+                ["next"] = 91772,
+                ["prev"] = 91752,
+            },
+            ["narrative"] = "Von Kelsey Fargo weiß Marshal McBride, dass ein Kobold mit einem großen Sack Bücher aus der Mine entwischt ist. Wohin er auch gelaufen ist, dort liegt vielleicht der Rest der gestohlenen Bände. Der Marshal braucht einen guten Fährtenleser. Sprich mit Tordrin Sternblade, dem Jägerlehrer, beim Stall hinter der Abtei von Nordhain. Mit seinem Geschick lässt sich die Spur vielleicht aufnehmen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Kobold ist mit einem Sack voller Bücher entwischt.",
+            ["title"] = "Folgt diesem Kobold!",
+            ["zone"] = "Wald von Elwynn",
+        },
         [91770] = {
             ["narrative"] = "Aus Erde und Blättern hat Hyacinth einen einfachen Umschlag gemischt. Nun sollst du ihn Fraxinus auflegen. Das alte Urtum wurde in den Kriegen um den Berg schwer verbrannt: Seine Rinde ist gespalten, Harz sickert aus den Wunden, und das Teufelsgift, das den Hyjal durchzieht, brennt bis in seine Wurzeln. Fraxinus ist müde und wünscht sich nur noch Schlaf.",
             ["review"] = "checked",
@@ -17762,6 +18444,41 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein verbranntes Urtum wartet auf Linderung.",
             ["title"] = "Borkenbiss",
             ["zone"] = "Hyjal",
+        },
+        [91772] = {
+            ["chain"] = {
+                ["next"] = 91775,
+                ["prev"] = 91758,
+            },
+            ["narrative"] = "Tordrin Sternblade vermutet, dass der Bücherdiebstahl über das Nordhaintal hinausreicht. Er gibt dir sein Kobold-Fährtenleseset und zeigt dir, wie man die Abdrücke liest. Folge den Koboldspuren, wohin sie auch führen, und sei dabei leise. Bring deine Erkenntnisse und das Set anschließend zu Marshal Dughan in Goldhain. Verlässt die Spur das Tal, brauchst du dort seine Hilfe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Leise auf der Fährte eines Kobolds.",
+            ["title"] = "Pssst! Wir jagen Kobolde",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [91775] = {
+            ["chain"] = {
+                ["next"] = 91777,
+                ["prev"] = 91772,
+            },
+            ["narrative"] = "Die Spur führt zur Tiefenschachtmine, und Marshal Dughan hat beunruhigende Neuigkeiten: Bruder Paxton fürchtet, dass eines der gestohlenen Bücher den Kobolden beibringen könnte, Elementare als Diener zu beschwören. Durchsuche die Mine nach sechs verlorenen Büchern und dem Bilderbuch: Spaß mit Elementaren und pass auf dem Rückweg gut auf sie auf. Bring alles zum Marshal nach Goldhain.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bilderbuch, das in Koboldpfoten gefährlich werden könnte.",
+            ["title"] = "Buchrückgabe",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [91777] = {
+            ["chain"] = {
+                ["prev"] = 91775,
+            },
+            ["narrative"] = "Nur zwei Bücher fehlen der Bibliothek der Abtei noch: Geomantie für neugierige kleine Zauberer und Arkane Erläuterungen: Magisches in einfachen Worten. Marshal Dughan glaubt, dass sie in die Jaspismine gebracht wurden. Die Magie der Kobolde macht die Suche riskant, denn wer schon mit einem Bilderbuch Elementare herbeirufen kann, könnte mit diesen Werken noch weit gefährlicher werden. Hol beide zurück und bring sie zu Bruder Paxton in die Abtei von Nordhain.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die letzten beiden Bücher sind womöglich die gefährlichsten.",
+            ["title"] = "Seltene Bücher",
+            ["zone"] = "Wald von Elwynn",
         },
         [91794] = {
             ["narrative"] = "Seit Jahren sitzt die Horde hoch oben am Berg fest, kämpft gegen die Geißel und hält doch an ihrer Geschichte fest. Kal'tinzan will das zeigen: Weit im Osten, in Dae'gun, schleppen Dämonen eine Flagge der Horde und Fetzen von Hordewappen als Trophäen mit sich. Du sollst sie zurückholen, damit sie in Holderwild hängen und jeden, auch die Allianz nebenan, daran erinnern, dass die Horde noch stark ist.",
@@ -17966,6 +18683,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Im Bau der Baumrindenfurbolgs wartet jemand mit offenen Pfoten.",
             ["title"] = "Von Freund und Fell",
             ["zone"] = "Hyjal",
+        },
+        [92124] = {
+            ["chain"] = {
+                ["next"] = 91743,
+                ["prev"] = 91741,
+            },
+            ["narrative"] = "Bruder Paxton ist entsetzt über das angeknabberte Buch, und vor allem will er wissen, wie viele Bände noch fehlen. Sein Gehilfe Daniel könnte in der Bibliothek eine Bücherliste aufstellen, wenn er nur bei der Sache bliebe. Der junge Mann ist von Berufen und Handwerk fasziniert und schweift gern ab. Sprich in der Bibliothek mit Daniel und sorg dafür, dass er sich aufs Zählen konzentriert.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Wie viele Bücher fehlen eigentlich? Das soll ein zerstreuter Gehilfe herausfinden.",
+            ["title"] = "Bücherliste",
+            ["zone"] = "Wald von Elwynn",
         },
         [92147] = {
             ["narrative"] = "Phoebe Highfeather gehört zu den letzten Hochfedern, die Aviana treu ergeben sind und die Druiden in Vogelgestalt als Verbündete ehren. Die Wurmschwingenharpyien haben große Teile des Plateaus überrannt, sich von Aviana abgewandt und das Land verwüstet, und Blut der Hochfedern ist geflossen. Phoebe will Vergeltung. Töte Wurmschwingen überall auf dem Hyjal und bring ihr ihre Federkiele als Beweis, dass ihre Angriffe nicht ungestraft bleiben.",
@@ -22869,6 +23598,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Eluvi'anaa",
             ["zone"] = "Insel Zephras",
         },
+        [97045] = {
+            ["narrative"] = "Katie Hunter hat Pferde für dich bereitgestellt, denn es wird Zeit, dass du ein eigenes Reittier bekommst. Drei Reitpferde warten darauf, dass du sie dir genau ansiehst: ein braunes Pferd, eine kastanienbraune Stute und ein Schecke. Lass dir Zeit, prüfe jedes Tier sorgfältig und entscheide dich für das Pferd, das dich künftig auf deinen Reisen tragen soll.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Drei Pferde stehen bereit, und eins davon soll deins werden.",
+            ["title"] = "Euer erstes Pferd",
+            ["zone"] = "Wald von Elwynn",
+        },
         [97047] = {
             ["chain"] = {
                 ["next"] = 97048,
@@ -22906,6 +23643,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Gastwirt in Holderwild hat Hunger auf Hirschfrikadellen.",
             ["title"] = "Ran an die Buletten",
             ["zone"] = "Hyjal",
+        },
+        [97170] = {
+            ["narrative"] = "Ein Pferd ist nur so gut wie sein Reiter. Bevor du ein eigenes Reittier bekommst, will Randal Hunter dir die Grundlagen beibringen: wie man im Sattel sitzt, wie man lenkt und wie man sich auch im Galopp oben hält. Erlerne bei ihm die Fähigkeit „Unerfahrener Reiter“ und geh dann zu Katie Hunter, die schon Pferde für Reiter bereithält, die wissen, was sie tun.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Wer reiten will, muss es zuerst lernen.",
+            ["title"] = "Reiten lernen",
+            ["zone"] = "Wald von Elwynn",
         },
         [97194] = {
             ["narrative"] = "Für die Orcs war der Wolf schon lange vor der Ankunft der Horde in Kalimdor ein Gefährte in Krieg und auf Reisen. Kildar hält dich für erfahren genug, um das Wolfsreiten zu lernen, und bietet dir gegen eine Gebühr seine Ausbildung an. Auf einem Wolf zu reiten ist nichts für schwache Nerven. Hast du es gelernt, gibt dir Ogunaro Wolfrunner deinen ersten Wolf.",
@@ -23968,6 +24713,64 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Verloren in den Schatten",
             ["zone"] = "Durotar",
         },
+        [99127] = {
+            ["chain"] = {
+                ["next"] = 99128,
+            },
+            ["narrative"] = "Jason Mathers macht sich Sorgen: Die Fische sind aus dem Kristallsee verschwunden, und seine Haken bleiben leer. Über Nacht hat er Fallen ausgelegt, in der Hoffnung, dass sie verraten, was da vor sich geht. Sieh nach den Fischfallen im See und berichte ihm von allem, was dir ungewöhnlich vorkommt. Vielleicht findet sich so eine Erklärung.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Im Kristallsee fehlen plötzlich die Fische.",
+            ["title"] = "Schlechtes Netz",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [99128] = {
+            ["chain"] = {
+                ["next"] = 99129,
+                ["prev"] = 99127,
+            },
+            ["narrative"] = "Der halb aufgegessene Fisch aus den Fallen genügt Jason Mathers: Die Murlocs sind schuld. Wenn niemand etwas unternimmt, ist es bald ganz vorbei mit der Fischerei am See. Dünne ihre Reihen rund um den Kristallsee aus. Erledige sieben Murlocs und vier Murlocbachläufer und kehre dann zu Jason zurück, damit er wieder Hoffnung schöpfen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Fischer hat einen Verdacht, und der ist ziemlich glitschig.",
+            ["title"] = "Eine schleimige Bedrohung",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [99129] = {
+            ["chain"] = {
+                ["next"] = 99130,
+                ["prev"] = 99128,
+            },
+            ["narrative"] = "Die Murlocs zurückzudrängen hilft, doch Jason Mathers wünscht sich eine dauerhafte Lösung. Er glaubt, dass Remy \"Zweifach\" seine Abneigung gegen diese Kreaturen teilt und vielleicht weiß, wie man sie von den Fischen fernhält. Geh nach Goldhain und sprich mit Remy über Jasons Murlocprobleme. Mit etwas Glück hat er eine Idee.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Jason kennt jemanden, der Murlocs ebenso wenig mag wie er.",
+            ["title"] = "Ein Problem, ein Mann, eine Lösung",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [99130] = {
+            ["chain"] = {
+                ["next"] = 99131,
+                ["prev"] = 99129,
+            },
+            ["narrative"] = "Remy \"Zweifach\" hat einen Plan, und wie so oft erfüllt er gleich zwei Zwecke. Dämmerkraut ist in großen Mengen giftig. Mit Tierblut vermischt soll es einen Köder ergeben, der die Murlocs vertreibt, und nebenbei werden die Felder der Bauern vom Unkraut befreit. Sammle sechs Phiolen Tierblut und achtzehn Dämmerkrautblüten und kehre dann zu Remy nach Goldhain zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Remy hat eine Idee, die gleich zwei Probleme lösen soll.",
+            ["title"] = "Ein verlockendes Angebot",
+            ["zone"] = "Wald von Elwynn",
+        },
+        [99131] = {
+            ["chain"] = {
+                ["prev"] = 99130,
+            },
+            ["narrative"] = "Der Köder ist angemischt, und Remy \"Zweifach\" hat dir genau erklärt, wie man ihn richtig verwendet. Jetzt ist es an der Zeit, Jason Mathers die gute Nachricht zu überbringen. Kehre mit Remys Anleitung zu Jason zurück, damit der Fischer seinen Fang schützen, die Murlocs fernhalten und sein Geschäft wieder auf die Beine stellen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gute Nachrichten für einen geplagten Fischer.",
+            ["title"] = "Ein Köder für Erfolg",
+            ["zone"] = "Wald von Elwynn",
+        },
         [99134] = {
             ["narrative"] = "Manche Todeswachen sind in den Augen von Exekutor Zygand so unfähig, dass er sie nicht länger erträgt. Er führt ein Verzeichnis über jeden, der ihn enttäuscht, und dein Name steht noch nicht darin. Darum fällt die Aufgabe dir zu: Bestrafe fünf von ihnen. Trödle nicht, warnt er, sonst trägt er deinen Namen eigenhändig in sein Buch ein.",
             ["review"] = "checked",
@@ -23994,6 +24797,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Hollands neues Kraut wächst auf einem verlassenen Hof im Osten.",
             ["title"] = "Grabkraut",
             ["zone"] = "Tirisfal",
+        },
+        [99143] = {
+            ["narrative"] = "Lee Brown hat eine Theorie: Was Murlocs anlockt, könnte auch Fische anlocken. Die Murlocs horten glänzenden Kram in ihrem Lager, und wenn sie so versessen darauf sind, gibt er vielleicht einen guten Köder ab. Um das auszuprobieren, braucht Lee Material. Sammle im nahen Murloclager sechs Stücke glänzenden Plunder und bring ihm deine Ausbeute.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Angler will eine ungewöhnliche Theorie ausprobieren.",
+            ["title"] = "Glitschiger Glitzerkram",
+            ["zone"] = "Wald von Elwynn",
         },
         [99144] = {
             ["narrative"] = "Im Außenposten der Kreuzzügler sitzt ein Gefangener: Bareth Dämmerstein. Er war mit einer Nachricht von der Bandarionfestung nach Brill unterwegs, als ihn die Fanatiker abfingen. Den Hass, mit dem sie das Licht schwingen, lehnt er ab. Hilf ihm, aus dem Lager zu entkommen, damit er seinen Weg fortsetzen kann, und sag Shari Stilwell in Brill, dass er in Sicherheit ist.",
@@ -24080,6 +24891,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Schnell wie der Wind",
             ["zone"] = "Orgrimmar",
         },
+        [99206] = {
+            ["narrative"] = "Du hast schon viele Meilen im Sattel zurückgelegt, und Randal Hunter findet, dass du bereit für mehr Tempo bist. In seinem fortgeschrittenen Unterricht lernt ein Reiter, ein schnelleres Reittier auch im vollen Galopp sicher zu beherrschen. Erlerne bei Randal die Fähigkeit „Geübtes Reiten“ und melde dich dann bei Katie Hunter, die sich über deine Fortschritte freuen wird.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Schneller reiten, aber erst nach der richtigen Ausbildung.",
+            ["title"] = "Schnell wie der Wind",
+            ["zone"] = "Wald von Elwynn",
+        },
         [99208] = {
             ["narrative"] = "Dein Skelettpferd hat dich weit getragen, doch Velma Warnam meint, dass du nun bereit bist für mehr: das Schlachtross der Verlassenen. Gegen eine Gebühr bringt sie dir bei, ein schnelleres und schwereres Tier sicher zu führen. Nach der letzten Übungsrunde hält Zachariah Post in Brill ein Reittier für dich bereit. Lerne, schnell wie der Wind über das Land zu reiten.",
             ["review"] = "checked",
@@ -24095,6 +24914,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Zeit für ein gepanzertes Schlachtross.",
             ["title"] = "Eine epische Fortbewegungsmethode",
             ["zone"] = "Tirisfal",
+        },
+        [99213] = {
+            ["narrative"] = "Jetzt, da du besser reiten kannst, hat Katie Hunter etwas Besonderes für dich: gepanzerte Reitpferde, gezüchtet für Tempo und Ausdauer. Ein schnelles braunes Ross, ein schneller Palomino und ein schnelles weißes Ross warten darauf, dass du sie begutachtest. Sieh dir jedes Tier genau an und wähle das Pferd, das dich künftig in rasantem Tempo durch Azeroth tragen soll.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gepanzerte Reitpferde warten darauf, dass du dir eins aussuchst.",
+            ["title"] = "Eine epische Fortbewegungsmethode",
+            ["zone"] = "Wald von Elwynn",
         },
         [99215] = {
             ["narrative"] = "Ogunaro Wolfrunner hält dich nun für erfahren genug, die wildesten Wölfe der Orcs zu reiten: gepanzerte Tiere, gemacht für die Schlacht ebenso wie für die Straße. Geh zwischen dem braunen, dem grauen und dem Waldwolf in ihrer Rüstung umher und komm mit deiner Wahl zurück, sobald einer von ihnen zu dir spricht.",

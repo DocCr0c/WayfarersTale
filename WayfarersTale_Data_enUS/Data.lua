@@ -2,6 +2,8 @@
 WayfarersTale.RegisterDataPack("enUS", {
     ["entities"] = {
         ["item:10008"] = "White Bandit Mask",
+        ["item:1006"] = "Brass Collar",
+        ["item:1019"] = "Red Linen Bandana",
         ["item:10420"] = "Skull of the Coldbringer",
         ["item:10538"] = "Tablet of Beth'Amara",
         ["item:10539"] = "Tablet of Jin'yael",
@@ -25,6 +27,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:11058"] = "Sha'ni's Nose-Ring",
         ["item:11112"] = "Research Equipment",
         ["item:11113"] = "Crate of Foodstuffs",
+        ["item:11119"] = "Milly's Harvest",
         ["item:11129"] = "Essence of the Elements",
         ["item:11131"] = "Hive Wall Sample",
         ["item:11172"] = "Silvery Claws",
@@ -65,6 +68,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:12366"] = "Thick Yeti Fur",
         ["item:12402"] = "Ancient Egg",
         ["item:12530"] = "Spire Spider Egg",
+        ["item:1256"] = "Crystal Kelp Frond",
         ["item:12731"] = "Pristine Hide of the Beast",
         ["item:12735"] = "Frayed Abomination Stitching",
         ["item:12738"] = "Dalson Outhouse Key",
@@ -122,6 +126,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:17702"] = "Celebrian Rod",
         ["item:17703"] = "Celebrian Diamond",
         ["item:17758"] = "Amulet of Union",
+        ["item:182"] = "Garrick's Head",
         ["item:18250"] = "Gordok Shackle Key",
         ["item:18261"] = "Book of Incantations",
         ["item:18299"] = "Hydrospawn Essence",
@@ -134,6 +139,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:18706"] = "Arena Master",
         ["item:19023"] = "Katoom's Best Lure",
         ["item:19034"] = "Lard's Lunch",
+        ["item:1931"] = "Huge Gnoll Claw",
         ["item:20019"] = "Tooth of Morphaz",
         ["item:20028"] = "Glittering Dust",
         ["item:20029"] = "Enchanted Coral",
@@ -192,8 +198,20 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:246722"] = "Seal of the Ranger",
         ["item:246725"] = "Seal of the Warden",
         ["item:246888"] = "Humongous Crystal",
+        ["item:247805"] = "Stolen Enchanting Supplies",
+        ["item:247813"] = "Waterlogged Saw",
+        ["item:247816"] = "Mining Tools",
+        ["item:247817"] = "Waterlogged Axe",
+        ["item:247818"] = "Waterlogged Toolbox",
+        ["item:247877"] = "Rough Wolf Pelt",
+        ["item:247884"] = "Luminous Residue",
+        ["item:247886"] = "Sack of \"Picture\" Books",
         ["item:247889"] = "Untainted Soil",
         ["item:247892"] = "Verdant Leaves",
+        ["item:248001"] = "Lost Book",
+        ["item:248002"] = "Picture Book: Fun with Elementals",
+        ["item:248003"] = "Geomancy for Curious Young Wizards",
+        ["item:248004"] = "Arcane Explainer: Magical Stuff in Simple Words",
         ["item:249692"] = "Head of Varrox Bleakhoof",
         ["item:249693"] = "Totem of Ursol",
         ["item:249694"] = "Totem of Ursoc",
@@ -299,6 +317,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:282712"] = "Libram of Binding",
         ["item:2842"] = "Silver Bar",
         ["item:284844"] = "Dragonmaw Dispatch",
+        ["item:286205"] = "Half-Eaten Fish",
+        ["item:286209"] = "Shiny Junk",
         ["item:286647"] = "Depleted Crystal Heart",
         ["item:2868"] = "Patterned Bronze Bracers",
         ["item:3155"] = "Remedy of Arugal",
@@ -382,6 +402,11 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:7292"] = "Filled Containment Coffer",
         ["item:7293"] = "Dalaran Mana Gem",
         ["item:7308"] = "Cantation of Manifestation",
+        ["item:750"] = "Tough Wolf Meat",
+        ["item:772"] = "Large Candle",
+        ["item:773"] = "Gold Dust",
+        ["item:780"] = "Torn Murloc Fin",
+        ["item:782"] = "Painted Gnoll Armband",
         ["item:8026"] = "Garrett Family Treasure",
         ["item:8053"] = "Obsidian Power Source",
         ["item:8150"] = "Deeprock Salt",
@@ -407,6 +432,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:9324"] = "Shadra's Venom",
         ["item:9371"] = "Gordunni Orb",
         ["item:9523"] = "Troll Temper",
+        ["item:981"] = "Bernice's Necklace",
         ["npc:10079"] = "Brave Moonhorn",
         ["npc:10136"] = "Chemist Fuely",
         ["npc:10181"] = "Lady Sylvanas Windrunner",
@@ -433,6 +459,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10506"] = "Kirtonos the Herald",
         ["npc:10537"] = "Cliffwatcher Longhorn",
         ["npc:10539"] = "Hagar Lightninghoof",
+        ["npc:10616"] = "Supervisor Raelen",
         ["npc:10637"] = "Malyfous Darkhammer",
         ["npc:10638"] = "Kanati Greycloud",
         ["npc:10645"] = "Thalia Amberhide",
@@ -484,6 +511,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11055"] = "Shadow Priestess Vandis",
         ["npc:11057"] = "Apothecary Dithers",
         ["npc:11063"] = "Carlin Redpath",
+        ["npc:11072"] = "Kitta Firewind",
         ["npc:11118"] = "Innkeeper Vizzie",
         ["npc:11140"] = "Egan",
         ["npc:11188"] = "Evie Whirlbrew",
@@ -522,6 +550,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11756"] = "Quinn",
         ["npc:11757"] = "Umaron Stragarelm",
         ["npc:11758"] = "Andi Lynn",
+        ["npc:118"] = "Prowler",
         ["npc:11801"] = "Rabine Saturna",
         ["npc:11802"] = "Dendrite Starblaze",
         ["npc:11811"] = "Narain Soothfancy",
@@ -688,6 +717,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:16284"] = "Argent Medic",
         ["npc:16399"] = "Bloodsail Traitor",
         ["npc:16479"] = "Polymorph Clone",
+        ["npc:1651"] = "Lee Brown",
         ["npc:1652"] = "Deathguard Burgess",
         ["npc:1661"] = "Novice Elreth",
         ["npc:1662"] = "Captain Perrine",
@@ -708,6 +738,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:1950"] = "Rane Yorick",
         ["npc:1951"] = "Quinn Yorick",
         ["npc:1952"] = "High Executor Hadrec",
+        ["npc:196"] = "Eagan Peltskinner",
+        ["npc:197"] = "Marshal McBride",
         ["npc:1978"] = "Deathstalker Erland",
         ["npc:2050"] = "Raleigh Andrean",
         ["npc:2055"] = "Master Apothecary Faranell",
@@ -744,6 +776,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2317"] = "Elysa",
         ["npc:232"] = "Farmer Ray",
         ["npc:2335"] = "Magistrate Burnside",
+        ["npc:234"] = "Gryan Stoutmantle",
         ["npc:235892"] = "Prince Halanox",
         ["npc:235903"] = "Ekkal",
         ["npc:235906"] = "Elder Bramblesnap",
@@ -751,8 +784,10 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:236573"] = "Gatekeeper Rageroar",
         ["npc:236770"] = "Korsa",
         ["npc:237007"] = "Graal",
+        ["npc:240"] = "Marshal Dughan",
         ["npc:2403"] = "Farmer Getz",
         ["npc:2404"] = "Blacksmith Verringtan",
+        ["npc:241"] = "Remy \"Two Times\"",
         ["npc:2410"] = "Magus Wordeen Voidglare",
         ["npc:2418"] = "Deathguard Samsa",
         ["npc:2419"] = "Deathguard Humbert",
@@ -762,6 +797,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2437"] = "Keeper Bel'varil",
         ["npc:243815"] = "Sebelia",
         ["npc:243855"] = "Toron Rockhoof",
+        ["npc:244"] = "Ma Stonefield",
         ["npc:244511"] = "Zet'gan",
         ["npc:244512"] = "Ortak Lomgok",
         ["npc:2448"] = "Clerk Horrace Whitesteed",
@@ -769,14 +805,25 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2449"] = "Citizen Wilkes",
         ["npc:2450"] = "Miner Hackett",
         ["npc:2451"] = "Farmer Kalaba",
+        ["npc:246"] = "\"Auntie\" Bernice Stonefield",
         ["npc:246152"] = "Shari Stilwell",
         ["npc:246389"] = "Hilda the Breaker",
         ["npc:2464"] = "Commander Aggro'gosh",
         ["npc:2465"] = "Far Seer Mok'thardin",
+        ["npc:247"] = "Billy Maclure",
+        ["npc:247226"] = "Kelsey Fargo",
+        ["npc:247229"] = "Daniel",
         ["npc:247449"] = "Sin'dorei Tome of Summoning",
         ["npc:247473"] = "Izvi Gildfizz",
+        ["npc:248"] = "Gramma Stonefield",
+        ["npc:248242"] = "Hamish Bergwort",
+        ["npc:248248"] = "Blixie Fitzwink",
+        ["npc:248265"] = "Ormin Pelford",
+        ["npc:248266"] = "Hagar Lowe",
+        ["npc:248277"] = "Merell Ross",
         ["npc:248366"] = "Fraxinus",
         ["npc:248367"] = "Hyacinth",
+        ["npc:248415"] = "Tordrin Sternblade",
         ["npc:2486"] = "Fin Fizracket",
         ["npc:2487"] = "Fleet Master Seahorn",
         ["npc:2488"] = "Deeg",
@@ -799,6 +846,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:250686"] = "Tabitha Heartweaver",
         ["npc:250874"] = "Vuldren Alpha",
         ["npc:250929"] = "Malfunctioning Cyclone Construct",
+        ["npc:251"] = "Maybell Maclure",
         ["npc:251001"] = "Deathguard Kristof",
         ["npc:251361"] = "Rorian the Dayseeker",
         ["npc:251362"] = "Ailee Farheart",
@@ -821,6 +869,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:251968"] = "Ayessa Dawnsinger",
         ["npc:251991"] = "Taleen Shimmerthread",
         ["npc:251993"] = "Indari Sunseam",
+        ["npc:252"] = "Tommy Joe Stonefield",
         ["npc:252095"] = "Hanaa Nightwind",
         ["npc:252096"] = "Deadwood Fel-Tender",
         ["npc:252116"] = "Deadwood Totemic",
@@ -838,6 +887,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:252666"] = "Commander Belguilos",
         ["npc:252800"] = "Aamelia Windfield",
         ["npc:252863"] = "Ferauu the Bludgeon",
+        ["npc:253"] = "William Pestle",
         ["npc:2530"] = "Yenniku",
         ["npc:253066"] = "Umarak",
         ["npc:253096"] = "Halea",
@@ -916,6 +966,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:256935"] = "Malduko Cloudcrush",
         ["npc:256966"] = "Skypriest Aanders",
         ["npc:256978"] = "Brerufa",
+        ["npc:257"] = "Kobold Worker",
         ["npc:257006"] = "Nyalah Brightfire",
         ["npc:257056"] = "Buzzbeak",
         ["npc:257058"] = "Gobam",
@@ -961,6 +1012,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:260873"] = "Dudd Fizzlescroll",
         ["npc:260931"] = "Clubtoe",
         ["npc:260993"] = "Crag'rog",
+        ["npc:261"] = "Guard Thomas",
         ["npc:2610"] = "Shakes O'Breen",
         ["npc:261366"] = "Walton",
         ["npc:261367"] = "Terry Longdrink",
@@ -1016,6 +1068,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:267357"] = "Red Skeletal Horse",
         ["npc:267358"] = "Blue Skeletal Horse",
         ["npc:267364"] = "Brown Skeletal Horse",
+        ["npc:267674"] = "Brown Horse",
+        ["npc:267677"] = "Chestnut Mare",
+        ["npc:267678"] = "Pinto",
         ["npc:268168"] = "Lisbael Highfeather",
         ["npc:268557"] = "Olana Brighthoof",
         ["npc:268592"] = "Olariaan Swiftburn",
@@ -1051,6 +1106,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:275954"] = "Bareth Dawnstone",
         ["npc:2766"] = "Lolo the Lookout",
         ["npc:2767"] = "First Mate Nilzlix",
+        ["npc:276785"] = "Swift Brown Steed",
+        ["npc:276786"] = "Swift Palomino",
+        ["npc:276787"] = "Swift White Steed",
         ["npc:276793"] = "Ochre Skeletal Warhorse",
         ["npc:276796"] = "Green Skeletal Warhorse",
         ["npc:276797"] = "Purple Skeletal Warhorse",
@@ -1062,9 +1120,11 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:277182"] = "Ahab Wheathoof",
         ["npc:2772"] = "Korin Fel",
         ["npc:2774"] = "Doctor Draxlegauge",
+        ["npc:278"] = "Sara Timberlain",
         ["npc:278305"] = "Velician",
         ["npc:2785"] = "Theldurin the Lost",
         ["npc:2787"] = "Zaruk",
+        ["npc:279"] = "Morgan Pestle",
         ["npc:2792"] = "Gor'mul",
         ["npc:2817"] = "Rigglefuzz",
         ["npc:2920"] = "Lucien Tosselwrench",
@@ -1072,6 +1132,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2934"] = "Keeper Bel'dugur",
         ["npc:2947"] = "Harken Windtotem",
         ["npc:2948"] = "Mull Thunderhorn",
+        ["npc:295"] = "Innkeeper Farley",
         ["npc:2980"] = "Grull Hawkwind",
         ["npc:2981"] = "Chief Hawkwind",
         ["npc:2982"] = "Seer Graytongue",
@@ -1173,6 +1234,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3682"] = "Vrang Wildgore",
         ["npc:3685"] = "Harb Clawhoof",
         ["npc:3690"] = "Kar Stormsinger",
+        ["npc:383"] = "Jason Mathers",
+        ["npc:384"] = "Katie Hunter",
         ["npc:3945"] = "Caravaneer Ruzzgot",
         ["npc:3974"] = "Houndmaster Loksey",
         ["npc:3975"] = "Herod",
@@ -1229,7 +1292,10 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4721"] = "Zangen Stonehoof",
         ["npc:4722"] = "Rau Cliffrunner",
         ["npc:4731"] = "Zachariah Post",
+        ["npc:4732"] = "Randal Hunter",
+        ["npc:474"] = "Defias Rogue Wizard",
         ["npc:4752"] = "Kildar",
+        ["npc:476"] = "Kobold Geomancer",
         ["npc:4773"] = "Velma Warnam",
         ["npc:4787"] = "Argent Guard Thaelrid",
         ["npc:4791"] = "Nazeer Bloodpike",
@@ -1285,10 +1351,12 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:5907"] = "Kranal Fiss",
         ["npc:5911"] = "Grunt Logmar",
         ["npc:5955"] = "Tooga",
+        ["npc:6"] = "Kobold Vermin",
         ["npc:6015"] = "Torta",
         ["npc:6019"] = "Hornizz Brimbuzzle",
         ["npc:6134"] = "Lord Arkkoroc",
         ["npc:6176"] = "Bath'rah the Windwatcher",
+        ["npc:6306"] = "Helene Peltskinner",
         ["npc:6389"] = "Deathguard Podrig",
         ["npc:6522"] = "Andron Gant",
         ["npc:6546"] = "Tabetha",
@@ -1298,6 +1366,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:6741"] = "Innkeeper Norman",
         ["npc:6746"] = "Innkeeper Pala",
         ["npc:6747"] = "Innkeeper Kauth",
+        ["npc:6774"] = "Falkhaan Isenstrider",
         ["npc:6775"] = "Antur Fallow",
         ["npc:6784"] = "Calvin Montague",
         ["npc:6786"] = "Ukor",
@@ -1357,9 +1426,11 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:7918"] = "Stone Watcher of Norgannon",
         ["npc:7952"] = "Zjolnir",
         ["npc:7953"] = "Xar'Ti",
+        ["npc:80"] = "Kobold Laborer",
         ["npc:8021"] = "Orwin Gizzmick",
         ["npc:8115"] = "Witch Doctor Uzer'i",
         ["npc:8125"] = "Dirge Quikcleave",
+        ["npc:823"] = "Deputy Willem",
         ["npc:8359"] = "Ahanu",
         ["npc:8379"] = "Archmage Xylem",
         ["npc:8380"] = "Captain Vanessa Beltis",
@@ -1408,6 +1479,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:9270"] = "Williden Marshal",
         ["npc:9271"] = "Hol'anyee Marshal",
         ["npc:9272"] = "Spark Nilminer",
+        ["npc:9296"] = "Milly Osworth",
         ["npc:9298"] = "Donova Snowden",
         ["npc:9299"] = "Gaeriyan",
         ["npc:9316"] = "Wenikee Boltbucket",
@@ -1416,16 +1488,20 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:9459"] = "Cyrus Therepentous",
         ["npc:9500"] = "Mistress Nagmara",
         ["npc:9503"] = "Private Rocknot",
+        ["npc:951"] = "Brother Paxton",
         ["npc:9518"] = "Rakaiah",
+        ["npc:952"] = "Brother Neals",
         ["npc:9529"] = "Maybess Riverbreeze",
         ["npc:9536"] = "Maxwort Uberglint",
         ["npc:9544"] = "Yuka Screwspigot",
+        ["npc:955"] = "Sergeant De Vries",
         ["npc:9563"] = "Ragged John",
         ["npc:9568"] = "Overlord Wyrmthalak",
         ["npc:9618"] = "Karna Remtravel",
         ["npc:9619"] = "Torwa Pathfinder",
         ["npc:9620"] = "Dreka'Sur",
         ["npc:9623"] = "A-Me 01",
+        ["npc:963"] = "Deputy Rainer",
         ["npc:9706"] = "Yorba Screwspigot",
         ["npc:9860"] = "Salia",
         ["npc:9861"] = "Moora",
@@ -1465,6 +1541,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["object:676059"] = "Ancient Hilt",
         ["zone:1"] = "Dun Morogh",
         ["zone:11"] = "the Wetlands",
+        ["zone:12"] = "Elwynn Forest",
         ["zone:130"] = "Silverpine Forest",
         ["zone:133"] = "Gnomeregan",
         ["zone:1377"] = "Silithus",
@@ -1474,6 +1551,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:1497"] = "Undercity",
         ["zone:15"] = "Dustwallow Marsh",
         ["zone:1517"] = "Uldaman",
+        ["zone:1519"] = "Stormwind City",
         ["zone:1537"] = "Ironforge",
         ["zone:154"] = "Deathknell",
         ["zone:1583"] = "Blackrock Spire",
@@ -1529,6 +1607,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:380"] = "the Crossroads",
         ["zone:392"] = "Ratchet",
         ["zone:4"] = "the Blasted Lands",
+        ["zone:40"] = "Westfall",
         ["zone:400"] = "Thousand Needles",
         ["zone:405"] = "Desolace",
         ["zone:406"] = "the Stonetalon Mountains",
@@ -1547,6 +1626,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:796"] = "Scarlet Monastery",
         ["zone:8"] = "the Swamp of Sorrows",
         ["zone:85"] = "Tirisfal Glades",
+        ["zone:9"] = "Northshire Valley",
         ["zone:978"] = "Zul'Farrak",
     },
     ["quests"] = {
@@ -1664,6 +1744,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Jin'Zil's Forest Magic",
             ["zone"] = "the Stonetalon Mountains",
         },
+        [106] = {
+            ["chain"] = {
+                ["next"] = 111,
+            },
+            ["narrative"] = "Maybell Maclure loves Tommy Joe Stonefield, but the bitter feud between the Maclures and the Stonefields keeps the two apart. She can't simply walk over to the neighbors' farm. Instead, she has written him a letter. Deliver it to Tommy Joe at the Stonefield Farm, so the young lovers can stay in touch despite their quarreling families.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Young Lovers",
+            ["zone"] = "Elwynn Forest",
+        },
         [1060] = {
             ["chain"] = {
                 ["prev"] = 876,
@@ -1757,6 +1847,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Deepmoss Spider Eggs",
             ["zone"] = "the Barrens",
         },
+        [107] = {
+            ["chain"] = {
+                ["next"] = 112,
+                ["prev"] = 111,
+            },
+            ["narrative"] = "Gramma Stonefield has an idea: William Pestle, an apothecary staying at the inn in Goldshire, may have a potion that could help the young lovers. She writes him a note explaining their problem. Take it to William at the Lion's Pride Inn and find out what he can brew for them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Note to William",
+            ["zone"] = "Elwynn Forest",
+        },
         [1086] = {
             ["chain"] = {
                 ["prev"] = 1067,
@@ -1797,6 +1898,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Den",
             ["zone"] = "the Stonetalon Mountains",
+        },
+        [109] = {
+            ["narrative"] = "Your skill in battle has not gone unnoticed in Elwynn Forest. West of the forest, in Westfall, farmers suffer at the hands of bandits, and Gryan Stoutmantle leads the People's Militia to defend their homesteads. Folk who know how to fight are badly needed there. Travel to Sentinel Hill in the middle of Westfall and speak with Gryan in the stone tower just off the road.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Report to Gryan Stoutmantle",
+            ["zone"] = "Elwynn Forest",
         },
         [1090] = {
             ["chain"] = {
@@ -1867,6 +1975,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Deathstalkers in Shadowfang",
             ["zone"] = "Shadowfang Keep",
+        },
+        [11] = {
+            ["chain"] = {
+                ["prev"] = 239,
+            },
+            ["narrative"] = "Gnolls of the Riverpaw clan are massing along the borders of Elwynn Forest, and the patrols can no longer hold them back. So Deputy Rainer is asking outsiders for help, and the army pays for results. Fight the gnolls and bring the deputy eight Painted Gnoll Armbands as proof that their growing packs have been thinned. He waits for you at the barracks.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Riverpaw Gnoll Bounty",
+            ["zone"] = "Elwynn Forest",
         },
         [110] = {
             ["chain"] = {
@@ -1949,6 +2067,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Going, Going, Guano!",
             ["zone"] = "Razorfen Kraul",
+        },
+        [111] = {
+            ["chain"] = {
+                ["next"] = 107,
+                ["prev"] = 106,
+            },
+            ["narrative"] = "Tommy Joe Stonefield reads the letter and sighs. If anyone can find a way for him and Maybell to be together, it's his grandmother. Gramma Stonefield is his one hope against the feud that divides their families. Speak with her at the Stonefield Farm and tell her what troubles the young couple.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Speak with Gramma",
+            ["zone"] = "Elwynn Forest",
         },
         [1110] = {
             ["narrative"] = "With all the races on the Shimmering Flats, crashes are bound to happen, and wreckage from earlier accidents lies everywhere. Kravel Koalbeard knows that gnomes and goblins pay good money for such parts. Gather a decent heap of them and it will be worth your while.",
@@ -2045,6 +2174,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Zanzil's Mixture and a Fool's Stout",
             ["zone"] = "Thousand Needles",
+        },
+        [112] = {
+            ["chain"] = {
+                ["prev"] = 107,
+            },
+            ["narrative"] = "William Pestle knows just the remedy: an invisibility liquor that would let Maybell Maclure slip past her family unseen. He lacks one ingredient, though. Crystal kelp is an ocean plant, yet the murlocs near Goldshire sometimes collect it. Hunt the murlocs and bring William four Crystal Kelp Fronds so he can begin brewing. The rest is a matter of patience.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Collecting Kelp",
+            ["zone"] = "Elwynn Forest",
         },
         [1120] = {
             ["chain"] = {
@@ -2178,6 +2317,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "News for Fizzle",
             ["zone"] = "Thousand Needles",
+        },
+        [114] = {
+            ["chain"] = {
+                ["prev"] = 112,
+            },
+            ["narrative"] = "The invisibility liquor is ready. William Pestle expects its effect to last long enough for Maybell Maclure to leave the vineyards unnoticed and pay Tommy Joe a visit. Bring the flask to her at the Maclure farm and give the young lovers the chance they have been wishing for so long.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Escape",
+            ["zone"] = "Elwynn Forest",
         },
         [1144] = {
             ["narrative"] = "Willix the Importer considers himself an entrepreneur with a nose for profit. He had heard that Mebok Mizzyrix pays well for tubers from Razorfen Kraul and expected a quick, easy job. Instead, he has long been held prisoner in the Kraul. Lead him safely out; he promises to reward you well.",
@@ -2669,6 +2818,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Blueleaf Tubers",
             ["zone"] = "Razorfen Kraul",
         },
+        [123] = {
+            ["chain"] = {
+                ["next"] = 147,
+            },
+            ["narrative"] = "Among your loot you find a note: a schedule recording gold from the mines of Elwynn Forest being handed over to someone called the Collector. Gold from the kingdom's mines has no business disappearing in secret. Take the Collector's Schedule to Marshal Dughan in Goldshire. The guards will surely want to follow up on this lead.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Collector",
+            ["zone"] = "Elwynn Forest",
+        },
         [1238] = {
             ["narrative"] = "In loose dirt, you come across the severed hand of an orc. It clutches a tube carved from bone, holding a dirt-stained report on Theramore, the fruit of weeks of watching. The spymaster in Brackenwall, Nazeer Bloodpike, should have it as soon as possible.",
             ["review"] = "checked",
@@ -3141,6 +3300,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Fire Sapta",
             ["zone"] = "Durotar",
         },
+        [147] = {
+            ["chain"] = {
+                ["prev"] = 123,
+            },
+            ["narrative"] = "The Collector is siphoning gold away from the kingdom's mines, and Marshal Dughan wants him stopped. Find the man, kill him, and bring back the Collector's ring. The marshal hopes the ring will reveal clues about who stands behind the pickups listed in the schedule. Thieves this bold rarely work for themselves alone.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Manhunt",
+            ["zone"] = "Elwynn Forest",
+        },
         [1480] = {
             ["chain"] = {
                 ["next"] = 1481,
@@ -3254,6 +3423,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Wharfmaster Dizzywig",
             ["zone"] = "the Barrens",
+        },
+        [15] = {
+            ["chain"] = {
+                ["next"] = 21,
+                ["prev"] = 7,
+            },
+            ["narrative"] = "Scouts sent by Marshal McBride have spotted kobolds near the Echo Ridge mine in the north of the valley. The infestation seems bigger than anyone first believed. The marshal wants the camp outside the mine cleared and a clearer picture of how far the kobolds have already spread. Kill ten Kobold Workers, then report back to him with everything you've seen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Investigate Echo Ridge",
+            ["zone"] = "Northshire Valley",
         },
         [1516] = {
             ["chain"] = {
@@ -3498,6 +3678,23 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Water Pouch Bounty",
             ["zone"] = "Tanaris",
+        },
+        [176] = {
+            ["narrative"] = "A wanted poster warns of Hogger. The huge gnoll prowls southwestern Elwynn Forest and has foiled every attempt to capture him. The army offers a bounty to end the threat. Track him down, take his Huge Gnoll Claw as proof, and bring it to Marshal Dughan in Goldshire. If you can help it, don't face him alone.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Wanted:  \"Hogger\"",
+            ["zone"] = "Elwynn Forest",
+        },
+        [18] = {
+            ["chain"] = {
+                ["prev"] = 783,
+            },
+            ["narrative"] = "Thieves have appeared across the river, and they call themselves the Defias Brotherhood. Deputy Willem doesn't know what they are after, but he knows they have no business in Northshire Valley. He offers weapons to anyone willing to stand against the gang. Seek out the bandits in their camps and bring the deputy twelve of their red burlap bandanas as proof that you've confronted them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Brotherhood of Thieves",
+            ["zone"] = "Northshire Valley",
         },
         [185] = {
             ["chain"] = {
@@ -3920,12 +4117,29 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Skullsplitter Tusks",
             ["zone"] = "Stranglethorn Vale",
         },
+        [21] = {
+            ["chain"] = {
+                ["prev"] = 15,
+            },
+            ["narrative"] = "Your report confirms the worst: the kobolds have dug themselves into the Echo Ridge mine itself. Marshal McBride wants action now, because every day they remain gives them a firmer hold on Northshire Valley. They won't leave the tunnels on their own. Venture into the mine, kill twelve Kobold Laborers, and then return to the marshal at Northshire Abbey.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Skirmish at Echo Ridge",
+            ["zone"] = "Northshire Valley",
+        },
         [213] = {
             ["narrative"] = "The Venture Company is cutting into Baron Revilgaz's business, and Kebok is supposed to do something about it. He prefers theft to open battle: the company's geologists show a suspicious interest in tumbled crystals, and those are exactly what he wants samples of.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Hostile Takeover",
             ["zone"] = "Stranglethorn Vale",
+        },
+        [2158] = {
+            ["narrative"] = "Falkhaan Isenstrider knows how much the road takes out of a traveler. Anyone who journeys far needs a safe place to recover, he says, and in Elwynn Forest that place is the Lion's Pride Inn in Goldshire. Visit Innkeeper Farley there. He will show you what rest and supplies an inn can offer an adventurer, so you'll always know where to regain your strength.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rest and Relaxation",
+            ["zone"] = "Elwynn Forest",
         },
         [216] = {
             ["narrative"] = "Thistlefur Village blocks the Horde's route between its outposts. Karang Amakkar wants the furbolgs thinned out so that the Horde can bypass Astranaar and the Alliance gains no advantage.",
@@ -4116,6 +4330,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Errand for Apothecary Zinge",
             ["zone"] = "Undercity",
+        },
+        [239] = {
+            ["chain"] = {
+                ["next"] = 11,
+                ["prev"] = 76,
+            },
+            ["narrative"] = "Gnolls and thieves are growing bolder near the Westbrook Garrison in western Elwynn Forest. Marshal Dughan has no soldiers left to send as reinforcements. He needs someone to head to the garrison, report to Deputy Rainer, and help shore up its defenses. Until help arrives, the men stationed there have to hold out on their own.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Westbrook Garrison Needs Help!",
+            ["zone"] = "Elwynn Forest",
         },
         [24] = {
             ["chain"] = {
@@ -5190,6 +5415,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Stolen Silver",
             ["zone"] = "the Barrens",
         },
+        [33] = {
+            ["chain"] = {
+                ["prev"] = 5261,
+            },
+            ["narrative"] = "Eagan Peltskinner can't stand the wolves prowling Northshire Valley, but he has to admit they make a fine steak. So he offers you a trade: bring him eight pieces of Tough Wolf Meat from the beasts roaming the countryside around the abbey, and he will hand you something useful in return. Fewer wolves for the valley, a full pan for Eagan, and a fair reward for you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Wolves Across the Border",
+            ["zone"] = "Northshire Valley",
+        },
         [3301] = {
             ["chain"] = {
                 ["prev"] = 880,
@@ -5438,6 +5673,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Stranglethorn Fever",
             ["zone"] = "Stranglethorn Vale",
+        },
+        [35] = {
+            ["chain"] = {
+                ["next"] = 37,
+                ["prev"] = 40,
+            },
+            ["narrative"] = "The reports about murlocs in eastern Elwynn Forest still need to be confirmed. So Marshal Dughan sends you to Guard Thomas, who keeps watch at the eastern Elwynn bridge. Thomas has seen the danger with his own eyes. Speak with him and learn what is really happening along the river, so the marshal can decide what must be done.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Further Concerns",
+            ["zone"] = "Elwynn Forest",
         },
         [3501] = {
             ["chain"] = {
@@ -5973,6 +6219,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A New Plague",
             ["zone"] = "Tirisfal Glades",
         },
+        [37] = {
+            ["chain"] = {
+                ["next"] = 45,
+                ["prev"] = 35,
+            },
+            ["narrative"] = "Several days ago, Guard Thomas sent two guards, Rolf and Malakai, up the river to investigate. Neither of them has returned. Thomas needs to know what became of them, for his report and for his own peace of mind. Travel north along the river and search for any trace of the missing men, whatever you may find.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Find the Lost Guards",
+            ["zone"] = "Elwynn Forest",
+        },
         [370] = {
             ["chain"] = {
                 ["next"] = 371,
@@ -6235,6 +6492,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Williden's Journal",
             ["zone"] = "Un'Goro Crater",
         },
+        [39] = {
+            ["chain"] = {
+                ["next"] = 59,
+                ["prev"] = 71,
+            },
+            ["narrative"] = "The deaths of Rolf and Malakai show how serious the threat in the east has become. Guard Thomas has written his report: the few soldiers stationed at the bridge cannot hold back the murlocs on their own. Take the report to Marshal Dughan in Goldshire, so the marshal understands what the eastern border is facing.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Deliver Thomas' Report",
+            ["zone"] = "Elwynn Forest",
+        },
         [3901] = {
             ["chain"] = {
                 ["prev"] = 364,
@@ -6254,6 +6522,38 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Scavenging Deathknell",
             ["zone"] = "Deathknell",
+        },
+        [3903] = {
+            ["chain"] = {
+                ["next"] = 3904,
+                ["prev"] = 33,
+            },
+            ["narrative"] = "Word of your reliability has reached Deputy Willem, and he knows someone who could use it. Milly Osworth is having trouble with her work and has asked the guards for help. You'll find her beside her wagon near the abbey. Go and hear what has gone wrong; whatever it is, a dependable pair of hands may be exactly what she needs right now.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Milly Osworth",
+            ["zone"] = "Northshire Valley",
+        },
+        [3904] = {
+            ["chain"] = {
+                ["next"] = 3905,
+                ["prev"] = 3903,
+            },
+            ["narrative"] = "Milly Osworth grows her grapes in the vineyard across the river, and that is exactly where the Defias have settled in. Even if the guards drive the bandits out, the harvest may be stolen or trampled by then. Milly asks you to slip into the vineyard and save the crates before it's too late. Bring her eight crates of Milly's Harvest, so a whole year's work isn't lost.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Milly's Harvest",
+            ["zone"] = "Northshire Valley",
+        },
+        [3905] = {
+            ["chain"] = {
+                ["prev"] = 3904,
+            },
+            ["narrative"] = "Thanks to you, Milly Osworth has her harvest back. Now the grapes just need to be counted among the abbey's provisions. Milly hands you the manifest listing every crate and asks you to take it to Brother Neals inside Northshire Abbey. He will want to know what the abbey's stores now hold, and he will surely be glad of the extra supplies.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Grape Manifest",
+            ["zone"] = "Northshire Valley",
         },
         [3906] = {
             ["chain"] = {
@@ -6443,6 +6743,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 1,
             ["title"] = "What Is Going On?",
             ["zone"] = "Blackrock Depths",
+        },
+        [40] = {
+            ["chain"] = {
+                ["next"] = 35,
+            },
+            ["narrative"] = "Remy \"Two Times\" has seen murlocs attacking people in eastern Elwynn Forest. He worries that the guards are so busy with other threats that no one will take his warning seriously. Carry his message to Marshal Dughan in Goldshire and make sure the marshal hears it before more folk come to harm near the water.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Fishy Peril",
+            ["zone"] = "Elwynn Forest",
         },
         [4001] = {
             ["chain"] = {
@@ -7274,6 +7584,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Bungle in the Jungle",
             ["zone"] = "Tanaris",
         },
+        [45] = {
+            ["chain"] = {
+                ["next"] = 71,
+                ["prev"] = 37,
+            },
+            ["narrative"] = "The half-eaten body by the water is a grim discovery, but there is still no sign of Rolf. Webbed footprints lead along the lakeshore toward a murloc village. Whether Rolf is alive or something has happened to him, the answer lies among the murlocs. Search their village for him, or for any sign of his fate.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Discover Rolf's Fate",
+            ["zone"] = "Elwynn Forest",
+        },
         [450] = {
             ["chain"] = {
                 ["next"] = 451,
@@ -7401,6 +7722,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Message to Freewind Post",
             ["zone"] = "Thousand Needles",
         },
+        [46] = {
+            ["narrative"] = "The murlocs have built villages beside the lake and at the fork in the stream, and their raids are growing bolder. The army pays for every murloc driven back. Guard Thomas asks you to fight them and bring him eight Torn Murloc Fins at the eastern Elwynn bridge as proof of your work.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bounty on Murlocs",
+            ["zone"] = "Elwynn Forest",
+        },
         [460] = {
             ["chain"] = {
                 ["next"] = 461,
@@ -7482,6 +7810,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Melding of Influences",
             ["zone"] = "Undercity",
+        },
+        [47] = {
+            ["narrative"] = "Remy \"Two Times\" always has an eye out for a good deal, and right now he wants gold dust. The kobolds that have dug into the mines around Goldshire often carry it with them. Remy will pay a fair price for a decent supply. Take ten pinches of Gold Dust from the kobolds of Elwynn Forest and bring them to him in Goldshire.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Gold Dust Exchange",
+            ["zone"] = "Elwynn Forest",
         },
         [4721] = {
             ["chain"] = {
@@ -8847,6 +9182,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Crown of Will",
             ["zone"] = "Hillsbrad Foothills",
         },
+        [52] = {
+            ["narrative"] = "The farther you go from Goldshire, the wilder the animals become. Near the Eastvale Logging Camp, wolves and bears attack almost constantly, and the workers can barely do their jobs. Guard Thomas wants to ease the pressure on them. Kill eight Prowlers and five young forest bears, then return to him at the eastern Elwynn bridge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Protect the Frontier",
+            ["zone"] = "Elwynn Forest",
+        },
         [520] = {
             ["chain"] = {
                 ["next"] = 521,
@@ -9108,6 +9450,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Archivist",
             ["zone"] = "Stratholme",
         },
+        [5261] = {
+            ["chain"] = {
+                ["next"] = 33,
+                ["prev"] = 783,
+            },
+            ["narrative"] = "More wolves roam Northshire Valley every week, and Deputy Willem knows someone who would welcome a capable hand. Eagan Peltskinner has been looking for a hunter to help him with the beasts. You'll find him outside the abbey. Go and hear what he needs: the valley badly needs that kind of work right now, and it will help you get to know the land around you a little better.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Eagan Peltskinner",
+            ["zone"] = "Northshire Valley",
+        },
         [5262] = {
             ["chain"] = {
                 ["next"] = 5263,
@@ -9318,6 +9671,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Battle of Hillsbrad",
             ["zone"] = "Hillsbrad Foothills",
+        },
+        [54] = {
+            ["chain"] = {
+                ["prev"] = 21,
+            },
+            ["narrative"] = "Your work in Northshire Valley hasn't gone unnoticed. Marshal McBride believes you are ready for a wider responsibility: the safety of all of Elwynn Forest. He has prepared documents for Marshal Dughan, who commands the guard in Goldshire, farther south along the road. Deliver the papers to him, because that is where the next stage of your service begins.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Report to Goldshire",
+            ["zone"] = "Northshire Valley",
         },
         [5405] = {
             ["narrative"] = "Those who fight for the Argent Dawn wear its commission. Argent Officer Garush explains that while you wear it, you can gather Scourgestones from slain undead, which the Dawn exchanges for valor tokens. Those tokens open the way to the rewards of its quartermasters.",
@@ -9655,6 +10018,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Carrion Grubbage",
             ["zone"] = "the Eastern Plaguelands",
+        },
+        [5545] = {
+            ["narrative"] = "Forest animals have chased the workers of the Eastvale Logging Camp away from timber they had already cut. The guards are dealing with the beasts, but Supervisor Raelen has an urgent order to fill and can't afford to wait. Gather eight bundles of wood in the forest around the camp and bring them to her before the deadline passes.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Bundle of Trouble",
+            ["zone"] = "Elwynn Forest",
         },
         [556] = {
             ["narrative"] = "The wizards of Dalaran control elementals with magical tokens, and Magus Wordeen Voidglare would like some to study. Keeper Bel'varil sends you into the wizards' lands west of Hillsbrad. Any citizen of Dalaran might carry a Worn Stone Token, but the internment camp is safer than the city itself.",
@@ -10216,6 +10586,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Singing Crystals",
             ["zone"] = "Stranglethorn Vale",
         },
+        [59] = {
+            ["chain"] = {
+                ["prev"] = 39,
+            },
+            ["narrative"] = "Your service to Elwynn Forest has earned you a reward. Marshal Dughan hands you a Stormwind Armor Marker, a token that entitles you to a piece of armor. Sara Timberlain at the Eastvale Logging Camp will make it for you once she receives the marker. Take it to her, so you are well equipped for the forest's continued defense.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Cloth and Leather Armor",
+            ["zone"] = "Elwynn Forest",
+        },
         [590] = {
             ["chain"] = {
                 ["prev"] = 8,
@@ -10377,6 +10757,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Bloodsail Buccaneers",
             ["zone"] = "Stranglethorn Vale",
+        },
+        [6] = {
+            ["chain"] = {
+                ["prev"] = 18,
+            },
+            ["narrative"] = "For weeks, Garrick Padfoot has preyed on the farmers and merchants of Northshire Valley. Deputy Willem has had enough and puts a bounty on the bandit. Garrick hides out near the vineyards, and a gang of thugs guards his hideout, so don't go in carelessly. Kill him and bring Garrick's Head back to the deputy as proof that the attacks are over.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bounty on Garrick Padfoot",
+            ["zone"] = "Northshire Valley",
+        },
+        [60] = {
+            ["chain"] = {
+                ["next"] = 61,
+            },
+            ["narrative"] = "William Pestle runs an apothecary in Stormwind City together with his brother, and the two always need wax. The kobolds in the mines around Goldshire carry large candles to light their tunnels, and those would do nicely. Take eight Large Candles from the kobolds and bring them to William in Goldshire.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Kobold Candles",
+            ["zone"] = "Elwynn Forest",
         },
         [600] = {
             ["chain"] = {
@@ -10704,6 +11104,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Voodoo Dues",
             ["zone"] = "Stranglethorn Vale",
         },
+        [61] = {
+            ["chain"] = {
+                ["prev"] = 60,
+            },
+            ["narrative"] = "The candles are packed, but William Pestle can't leave Goldshire to deliver them himself. His brother Morgan Pestle is waiting for the shipment at their shop in the Trade District of Stormwind City. Carry William's package to the city and complete the exchange between the two brothers. The road may well lead you into the human capital for the first time.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Shipment to Stormwind",
+            ["zone"] = "Elwynn Forest",
+        },
         [613] = {
             ["chain"] = {
                 ["prev"] = 609,
@@ -10863,6 +11273,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Enticing Negolash",
             ["zone"] = "Stranglethorn Vale",
+        },
+        [62] = {
+            ["chain"] = {
+                ["next"] = 76,
+            },
+            ["narrative"] = "The trouble in the mines isn't limited to Northshire Valley. Marshal Dughan has heard that kobolds have taken over the Fargodeep Mine south of Goldshire, but he can't build a plan on rumors alone. He needs someone to see for themselves. Explore the mine and return to the marshal with a firsthand account of what you find there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Fargodeep Mine",
+            ["zone"] = "Elwynn Forest",
         },
         [621] = {
             ["narrative"] = "Zanzil uses a plant mixture that robs his followers of their will while making their bodies stronger. To Crank Fizzlebub, that is a power anyone who wants to control others would prize. He wants samples of the mixture to find a use for it himself.",
@@ -12125,6 +12545,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Lack of Surplus",
             ["zone"] = "the Swamp of Sorrows",
         },
+        [7] = {
+            ["chain"] = {
+                ["prev"] = 783,
+            },
+            ["narrative"] = "Marshal McBride has a first task for you. A clan of kobolds has settled in the woods north of the abbey, and the kobolds grow bolder by the day. Driving them out of Northshire Valley for good will take time, but the first step is clear: their numbers must shrink. Head into the trees, deal with ten of the Kobold Vermin, and then return to the marshal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Kobold Camp Cleanup",
+            ["zone"] = "Northshire Valley",
+        },
         [7003] = {
             ["narrative"] = "The giants roaming Feralas are bad for the business of Zorbin Fandazzle at the Forgotten Coast dock. The goblin has improved a gnomish shrink ray with goblin engineering, but he would rather not try it on the giants himself. That job is yours, and the miniaturization residue will show him his device won't blow up in its user's face.",
             ["review"] = "checked",
@@ -12232,6 +12662,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Solution to Doom",
             ["zone"] = "Uldaman",
+        },
+        [71] = {
+            ["chain"] = {
+                ["next"] = 39,
+                ["prev"] = 45,
+            },
+            ["narrative"] = "In the murloc village you find Rolf, far beyond any help. The medallions of Rolf and Malakai are all that remains to tell what happened to the two guards. Bring them to Guard Thomas at the eastern Elwynn bridge. He has waited long enough, and he deserves to learn the truth, however bitter it may be.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Report to Thomas",
+            ["zone"] = "Elwynn Forest",
         },
         [710] = {
             ["chain"] = {
@@ -12624,6 +13065,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Wildmane Totem",
             ["zone"] = "Mulgore",
+        },
+        [76] = {
+            ["chain"] = {
+                ["prev"] = 62,
+            },
+            ["narrative"] = "Kobolds in the Fargodeep Mine are now confirmed. Before Marshal Dughan can judge how serious the situation is, he needs to know whether they have also moved into the more distant Jasperlode Mine to the northeast. Set out, explore that mine as well, and report back to the marshal in Goldshire with everything you find there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Jasperlode Mine",
+            ["zone"] = "Elwynn Forest",
         },
         [760] = {
             ["chain"] = {
@@ -13080,6 +13531,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Hunt the Savages",
             ["zone"] = "the Hinterlands",
+        },
+        [783] = {
+            ["chain"] = {
+                ["next"] = 7,
+            },
+            ["narrative"] = "Deputy Willem stands watch outside the abbey with a worried look. Many soldiers from Stormwind City are fighting in distant lands, and Northshire Valley is left with too few blades to face the dangers creeping in from the woods and hills. So the guards are recruiting volunteers, and you look like one. Marshal McBride directs the valley's defense from inside the abbey. Report to him and offer your help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Threat Within",
+            ["zone"] = "Northshire Valley",
         },
         [7830] = {
             ["narrative"] = "Huntsman Markhor accuses the Wildhammer of training their gryphons to kill trolls. Now the oldest of these beasts are to pay for it, the rare Razorbeak skylords. Slay one and bring him its plume as proof.",
@@ -14061,6 +14522,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Neeru Fireblade",
             ["zone"] = "Durotar",
         },
+        [83] = {
+            ["narrative"] = "The Defias bandits roaming Elwynn Forest wear red linen bandanas, and Sara Timberlain sees good cloth going to waste. She can turn the material into useful clothing. Take the bandanas from the bandits and bring her six Red Linen Bandanas at the Eastvale Logging Camp. Her reward is practical, and every bandana means one less bandit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Red Linen Goods",
+            ["zone"] = "Elwynn Forest",
+        },
         [830] = {
             ["chain"] = {
                 ["next"] = 831,
@@ -14402,6 +14870,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Scholomance",
             ["zone"] = "the Western Plaguelands",
         },
+        [84] = {
+            ["chain"] = {
+                ["next"] = 87,
+                ["prev"] = 86,
+            },
+            ["narrative"] = "The pork belly pie is ready. \"Auntie\" Bernice Stonefield hands it over with obvious displeasure; baking for the boy she suspects of theft doesn't sit well with her at all. Still, a promise is a promise. Carry the pie to Billy Maclure at the Maclure Vineyards, and hope that a full stomach finally loosens his tongue.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Back to Billy",
+            ["zone"] = "Elwynn Forest",
+        },
         [840] = {
             ["chain"] = {
                 ["next"] = 842,
@@ -14647,6 +15126,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Twilight Battle Orders",
             ["zone"] = "Silithus",
         },
+        [85] = {
+            ["chain"] = {
+                ["next"] = 86,
+            },
+            ["narrative"] = "\"Auntie\" Bernice Stonefield has lost her necklace, and she's certain who's to blame: young Billy Maclure from the vineyards next door. The Stonefields and the Maclures are hardly on friendly terms, so she would rather not confront the boy herself. Head over to the Maclure Vineyards, question Billy, and help her recover her missing treasure.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Lost Necklace",
+            ["zone"] = "Elwynn Forest",
+        },
         [850] = {
             ["narrative"] = "New leaders are bringing order to the centaurs' ranks and making them more dangerous. Regthar Deathgate wants you to stop Barak Kodobane to disrupt their coordination and protect the Horde's settlements.",
             ["review"] = "checked",
@@ -14891,6 +15380,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Love Song for Narain",
             ["zone"] = "Tanaris",
+        },
+        [86] = {
+            ["chain"] = {
+                ["next"] = 84,
+                ["prev"] = 85,
+            },
+            ["narrative"] = "Billy Maclure might know something about the necklace, but he won't say a word on an empty stomach. He wants a pie, and he's sure \"Auntie\" Bernice Stonefield could bake one with meat from the boars roaming both families' farms. Hunt the boars, collect four chunks of boar meat, and bring them to Auntie Bernice at the Stonefield Farm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Pie for Billy",
+            ["zone"] = "Elwynn Forest",
         },
         [860] = {
             ["chain"] = {
@@ -15167,6 +15667,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Running Firewater",
             ["zone"] = "Azshara",
         },
+        [87] = {
+            ["chain"] = {
+                ["prev"] = 84,
+            },
+            ["narrative"] = "Between bites, Billy Maclure finally talks: a kobold with a gold tooth carried the necklace off into the Fargodeep Mine. How it ended up with a kobold in the first place, Billy would rather not explain. Still, it's a lead. Find the gold-toothed kobold in the mine, take back Bernice's Necklace, and return it to \"Auntie\" Bernice Stonefield at the Stonefield Farm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Goldtooth",
+            ["zone"] = "Elwynn Forest",
+        },
         [870] = {
             ["chain"] = {
                 ["next"] = 877,
@@ -15423,6 +15933,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Yeti of Your Own",
             ["zone"] = "Winterspring",
+        },
+        [88] = {
+            ["narrative"] = "Princess is the Brackwells' prize pig, enormous and always hungry, and lately she has been fattening herself on the Stonefields' vegetables. Ma Stonefield has had enough and wants the pig stopped before another visit ruins the whole crop. Track down Princess, put an end to her raids, and bring Ma Stonefield the Brass Collar as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Princess Must Die!",
+            ["zone"] = "Elwynn Forest",
         },
         [880] = {
             ["chain"] = {
@@ -16347,6 +16864,47 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Barkskin Breakout",
             ["zone"] = "Mount Hyjal",
         },
+        [91723] = {
+            ["chain"] = {
+                ["next"] = 91724,
+            },
+            ["narrative"] = "Hamish Bergwort works with delicate arcane instruments in the Tower of Azora, and lately they keep slipping out of alignment. The surges seem to come from the kobolds in the Jasperlode Mine, whose geomancers dabble in magic. Kill eight Kobold Geomancers there to dampen the interference, then return to Hamish so he can calibrate his equipment.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Delicate Instruments",
+            ["zone"] = "Elwynn Forest",
+        },
+        [91724] = {
+            ["chain"] = {
+                ["prev"] = 91723,
+            },
+            ["narrative"] = "Despite your work in the mine, Hamish Bergwort still can't calibrate his instruments. Rumor has it that bandits are practicing magic beside Stone Cairn Lake, and they may be the true cause of the interference. Kill eight Defias Rogue Wizards at the lake, then return to Hamish at the Tower of Azora.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Delicate Instruments",
+            ["zone"] = "Elwynn Forest",
+        },
+        [91725] = {
+            ["narrative"] = "Theocritus sent Blixie Fitzwink to collect enchanting supplies, but gnolls ambushed her near Stone Cairn Lake and she had to abandon the package. She refuses to return empty-handed, since that would mean weeks of cleaning up after Polymorph experiments. Recover five Stolen Enchanting Supplies from the gnoll camps around the lake and bring them to her near the Tower of Azora.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stolen Enchanting Supplies",
+            ["zone"] = "Elwynn Forest",
+        },
+        [91732] = {
+            ["narrative"] = "The war has made good steel scarce, and the tools at the Eastvale Logging Camp are in sorry shape. Hagar Lowe knows where to find more metal: picks and other mining tools lie scattered through the kobold-infested Jasperlode Mine. Recover four Mining Tools from the mine and bring them to Hagar at the camp, so he can put their steel to new use.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Good Steel",
+            ["zone"] = "Elwynn Forest",
+        },
+        [91733] = {
+            ["narrative"] = "Ormin Pelford overturned his wagon by the river, and the current swept away tools and supplies from the Eastvale Logging Camp. Wild animals and murlocs keep him from recovering them himself. Follow the river downstream and collect the Waterlogged Axe, the Waterlogged Saw and the Waterlogged Toolbox, then bring everything back to Ormin.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Downstream",
+            ["zone"] = "Elwynn Forest",
+        },
         [91734] = {
             ["narrative"] = "Andron Gant has clearly had more than a few drinks, and his words sway as much as he does. Between hiccups he asks you a favour: travel to Azshara and find Jediga, who camps there with some orcs. Tell her to expect an important delivery. Whether Andron will remember sending you tomorrow is anyone's guess, but the message itself seems to matter to him.",
             ["review"] = "checked",
@@ -16368,6 +16926,84 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Remote Contact",
             ["zone"] = "Azshara",
         },
+        [91738] = {
+            ["narrative"] = "Sergeant De Vries brightens the moment he spots the Thunder Applejack in your hand. A sergeant's days are long and his comforts few, but this everyday treat is one he never turns down. Offer him the drink and grant him a small pleasure. Sometimes the simplest errand is the one that means the most to a soldier on duty.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "An Apple Treat",
+            ["zone"] = "Elwynn Forest",
+        },
+        [91740] = {
+            ["narrative"] = "Croaky, a murloc who terrorized the local roads for quite some time, is finally dead. His head is grim but convincing evidence. Take it to Merell Ross at Ridgepoint Tower. The guards there will surely want to know that the roads are safer now, and to see the proof with their own eyes.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Croaky's Head",
+            ["zone"] = "Elwynn Forest",
+        },
+        [91741] = {
+            ["chain"] = {
+                ["next"] = 92124,
+            },
+            ["narrative"] = "A kobold has dropped a book, and its pages bear the unmistakable marks of teeth. Someone apparently tried to eat it. It's an odd find, since kobolds usually have little use for books. The most likely owner is the abbey library in Northshire Valley, looked after by Brother Paxton. Return the nibbled volume to him; he will surely want to know where it turned up.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Nibbled-On Book",
+            ["zone"] = "Elwynn Forest",
+        },
+        [91743] = {
+            ["chain"] = {
+                ["next"] = 91745,
+                ["prev"] = 92124,
+            },
+            ["narrative"] = "The inventory confirms it: the kobolds haven't merely stolen books from Brother Paxton, they are eating them. Every day, more of the library disappears between their teeth. Brother Paxton asks you to hunt down the kobolds of Northshire Valley and recover eight stolen books before nothing is left but crumbs. Bring the books back to him at the abbey.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rascally Rodents",
+            ["zone"] = "Elwynn Forest",
+        },
+        [91745] = {
+            ["chain"] = {
+                ["next"] = 91752,
+                ["prev"] = 91743,
+            },
+            ["narrative"] = "The stolen books keep turning up among the kobolds, and Brother Paxton wants to know what they're doing with them. Kelsey Fargo works outside the Echo Ridge mine and may have noticed something. She also knows a great deal about mining. Talk to her at the mine in Northshire Valley and find out what she can add to the search for the books.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Mining Consultant",
+            ["zone"] = "Elwynn Forest",
+        },
+        [91746] = {
+            ["narrative"] = "Elmpaw has been brought down, and its head is a trophy worth showing off. Local hunters and skinners love a story like this. Helene Peltskinner near Goldshire knows the beasts of the forest well and will appreciate such a prize. Bring her the head and tell her how the hunt went.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Elmpaw's Head",
+            ["zone"] = "Elwynn Forest",
+        },
+        [91751] = {
+            ["narrative"] = "Helene Peltskinner has more orders than pelts. Her husband usually hunts the wolves for her, but he is busy near the abbey in Northshire Valley, so she needs another pair of hands. Skin wolves throughout Elwynn Forest, gather seven Rough Wolf Pelts, and bring them to Helene near Goldshire so she can finish her orders.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rough Wolf Pelts",
+            ["zone"] = "Elwynn Forest",
+        },
+        [91752] = {
+            ["chain"] = {
+                ["next"] = 91758,
+                ["prev"] = 91745,
+            },
+            ["narrative"] = "Kelsey Fargo has seen the kobolds hauling books into the Echo Ridge mine, to someone they call Shinyfinder Narf. Perhaps Narf leads them from deep in the tunnels. Recover the Sack of \"Picture\" Books from him and bring it to Marshal McBride just inside Northshire Abbey. Narf's guards are tougher than ordinary kobolds, so consider bringing companions along.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Big Picture",
+            ["zone"] = "Elwynn Forest",
+        },
+        [91753] = {
+            ["narrative"] = "Kitta Firewind in the Tower of Azora believes an enchanter learns as much in the field as from books. The kobold geomancers carry crude wax effigies bound with simple but effective magic. Disenchant those effigies to unravel their spells, and gather three portions of Luminous Residue. Bring them to Kitta along with whatever you have learned in the process.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "An Enchanting Lesson",
+            ["zone"] = "Elwynn Forest",
+        },
         [91754] = {
             ["narrative"] = "Far from the poisoned slopes you meet Hyacinth, who has not seen a visitor like you in years. An old friend, Fraxinus, is gravely ill, and Hyacinth cannot leave his side. To make poultices, what is needed is Untainted Soil from the land to the southeast, where the corruption has not yet reached. There the soil gathers in the shade of the trees, rich with the leaves of many autumns.",
             ["review"] = "checked",
@@ -16382,12 +17018,55 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Leaves to Ligatures",
             ["zone"] = "Mount Hyjal",
         },
+        [91758] = {
+            ["chain"] = {
+                ["next"] = 91772,
+                ["prev"] = 91752,
+            },
+            ["narrative"] = "Marshal McBride has learned from Kelsey Fargo that one kobold slipped out of the mine with a large sack of books. Wherever it went, the rest of the stolen volumes may be waiting. The marshal needs a skilled tracker. Speak to Tordrin Sternblade, the hunter trainer near the stable behind Northshire Abbey. His tracking skills may be just the thing to pick up the trail.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Follow That Kobold!",
+            ["zone"] = "Elwynn Forest",
+        },
         [91770] = {
             ["narrative"] = "From soil and leaves Hyacinth has mixed a simple poultice, and now you are to apply it to Fraxinus. The old ancient was badly burned in the wars over the mountain: his bark is split, sap weeps from his wounds, and the fel taint that runs through Mount Hyjal burns down into his roots. He is weary and wishes for nothing but sleep.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Bark Bite",
             ["zone"] = "Mount Hyjal",
+        },
+        [91772] = {
+            ["chain"] = {
+                ["next"] = 91775,
+                ["prev"] = 91758,
+            },
+            ["narrative"] = "Tordrin Sternblade suspects the book theft reaches beyond Northshire Valley. He hands you his Kobold Tracking Kit and shows you how to read the prints. Follow the kobold tracks wherever they lead, and keep quiet while you do. Then take your findings and the kit to Marshal Dughan in Goldshire. If the trail leaves the valley, you'll need the marshal's help there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Shhh! We're Hunting Kobolds",
+            ["zone"] = "Elwynn Forest",
+        },
+        [91775] = {
+            ["chain"] = {
+                ["next"] = 91777,
+                ["prev"] = 91772,
+            },
+            ["narrative"] = "The trail leads to the Fargodeep Mine, and Marshal Dughan has troubling news: Brother Paxton fears one of the stolen books could teach the kobolds to summon elemental servants. Search the mine for six Lost Books and the Picture Book: Fun with Elementals, and guard them well on the way back. Bring everything to the marshal in Goldshire.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Book Return",
+            ["zone"] = "Elwynn Forest",
+        },
+        [91777] = {
+            ["chain"] = {
+                ["prev"] = 91775,
+            },
+            ["narrative"] = "Only two books are still missing from the abbey library: Geomancy for Curious Young Wizards and Arcane Explainer: Magical Stuff in Simple Words. Marshal Dughan believes they were carried off to the Jasperlode Mine. Kobold magic makes the search dangerous: if a picture book was enough to call up elementals, whoever studies these volumes could be far worse. Recover both and return them to Brother Paxton inside Northshire Abbey.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rare Books",
+            ["zone"] = "Elwynn Forest",
         },
         [91794] = {
             ["narrative"] = "For years the Horde has been stranded high on the mountain, fighting the Scourge while holding on to its history. Kal'tinzan wants that to show: far to the east, in Dae'gun, demons carry a Horde Flag and scraps of Horde heraldry as trophies. You are to take them back so they can hang in Elderwild and remind everyone, the Alliance next door included, that the Horde is still strong.",
@@ -16571,6 +17250,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Of Friend and Fur",
             ["zone"] = "Mount Hyjal",
+        },
+        [92124] = {
+            ["chain"] = {
+                ["next"] = 91743,
+                ["prev"] = 91741,
+            },
+            ["narrative"] = "Brother Paxton is dismayed by the chewed book, and above all he needs to know how many more volumes are missing. His assistant Daniel could take an inventory of the library, if only he would stay on task. The young man is fascinated by professions and crafts and easily drifts off. Speak to Daniel in the library and get him focused on counting books.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Book Inventory",
+            ["zone"] = "Elwynn Forest",
         },
         [92147] = {
             ["narrative"] = "Phoebe Highfeather is one of the last Highfeathers, faithful to Aviana, Matron of the Skies, and a friend to the druids who take the shape of birds. The Wormwing harpies have overrun much of the plateau, spurned Aviana and scarred the land, and Highfeather blood has been spilled. Phoebe wants it answered. Slay Wormwings across Mount Hyjal and bring her their pinfeathers as proof that their attacks will not go unpunished.",
@@ -21003,6 +21693,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Eluvi'ana",
             ["zone"] = "Zephras Isle",
         },
+        [97045] = {
+            ["narrative"] = "Katie Hunter has horses ready for you, because it's time you had a mount of your own. Three riding horses are waiting for you to look them over: a Brown Horse, a Chestnut Mare and a Pinto. Take your time, inspect each animal carefully, and choose the one that will carry you on your travels from now on.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Your First Horse",
+            ["zone"] = "Elwynn Forest",
+        },
         [97047] = {
             ["chain"] = {
                 ["next"] = 97048,
@@ -21036,6 +21733,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Now We're Cooking",
             ["zone"] = "Mount Hyjal",
+        },
+        [97170] = {
+            ["narrative"] = "A horse is only as good as its rider. Before you get a mount of your own, Randal Hunter wants to teach you the basics: how to sit in the saddle, how to steer, and how to stay on at a gallop. Learn Apprentice Riding from him, then see Katie Hunter, who keeps horses ready for riders who know what they are doing.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Learning to Ride",
+            ["zone"] = "Elwynn Forest",
         },
         [97194] = {
             ["narrative"] = "For the orcs, the wolf was a companion in war and on the road long before the Horde came to Kalimdor. Kildar judges you seasoned enough to learn to ride one and offers you training, for a fee. Riding a wolf is not for the faint of heart. Once you have learned, Ogunaro Wolfrunner will give you your first wolf.",
@@ -21989,6 +22693,59 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Lost in the Shadows",
             ["zone"] = "Durotar",
         },
+        [99127] = {
+            ["chain"] = {
+                ["next"] = 99128,
+            },
+            ["narrative"] = "Jason Mathers is a worried man: the fish have vanished from Crystal Lake, and his hooks keep coming up empty. He set traps overnight in the hope they would reveal what's going on. Check the fishing traps in the lake and report back with anything that strikes you as unusual. Perhaps it will point to an explanation.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Net Disaster",
+            ["zone"] = "Elwynn Forest",
+        },
+        [99128] = {
+            ["chain"] = {
+                ["next"] = 99129,
+                ["prev"] = 99127,
+            },
+            ["narrative"] = "The Half-Eaten Fish from the traps is enough for Jason Mathers: the murlocs are to blame. If nothing is done, the fishery on the lake will soon disappear entirely. Thin out their numbers around Crystal Lake. Kill seven murlocs and four murloc streamrunners, then return to Jason so he can start to hope again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Slimy Menace",
+            ["zone"] = "Elwynn Forest",
+        },
+        [99129] = {
+            ["chain"] = {
+                ["next"] = 99130,
+                ["prev"] = 99128,
+            },
+            ["narrative"] = "Culling the murlocs helps, but Jason Mathers wants a lasting solution. He thinks Remy \"Two Times\" shares his dislike of the creatures and may know how to keep them away from the fish. Head to Goldshire and speak with Remy about Jason's murloc troubles. With a little luck, he'll have an idea.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Man About a Murloc",
+            ["zone"] = "Elwynn Forest",
+        },
+        [99130] = {
+            ["chain"] = {
+                ["next"] = 99131,
+                ["prev"] = 99129,
+            },
+            ["narrative"] = "Remy \"Two Times\" has a plan, and as so often it serves two purposes. Duskweed is toxic in large amounts. Mixed with animal blood, it should make a bait that keeps the murlocs away, and picking the weed clears the farmers' fields at the same time. Collect six vials of animal blood and eighteen duskweed petals, then return to Remy in Goldshire.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "An Enticing Offer",
+            ["zone"] = "Elwynn Forest",
+        },
+        [99131] = {
+            ["chain"] = {
+                ["prev"] = 99130,
+            },
+            ["narrative"] = "The bait is mixed, and Remy \"Two Times\" has explained exactly how to use it properly. Now it's time to bring the good news to Jason Mathers. Return to Jason with Remy's instructions, so the fisherman can protect his catch, keep the murlocs at bay and get his business back on its feet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Baited for Success",
+            ["zone"] = "Elwynn Forest",
+        },
         [99134] = {
             ["narrative"] = "Some deathguards are, in Executor Zygand's eyes, too incompetent to bear any longer. He keeps a ledger of everyone who disappoints him, and your name is not in it yet. That is why the task falls to you: punish five of them. Do not dawdle, he warns, or he will write your name into that ledger himself.",
             ["review"] = "checked",
@@ -22012,6 +22769,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Tomb Weed",
             ["zone"] = "Tirisfal Glades",
+        },
+        [99143] = {
+            ["narrative"] = "Lee Brown has a theory: whatever draws murlocs might draw fish as well. The murlocs hoard shiny trinkets in their camp, and if they love them that much, perhaps the junk would make good bait. To test the idea, Lee needs material. Collect six pieces of Shiny Junk from the nearby murloc camp and bring him your haul.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bottles and Baubles",
+            ["zone"] = "Elwynn Forest",
         },
         [99144] = {
             ["narrative"] = "A prisoner sits in Crusader's Outpost: Bareth Dawnstone. He was carrying a message from Bandarion Keep to Brill when the zealots caught him. He rejects the hatred with which they wield the Light. Help him escape the camp so he can continue his journey, then let Shari Stilwell in Brill know that he is safe.",
@@ -22089,6 +22853,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Swift as the Wind",
             ["zone"] = "Orgrimmar",
         },
+        [99206] = {
+            ["narrative"] = "You've covered many miles in the saddle, and Randal Hunter thinks you're ready for more speed. His advanced lessons teach a rider to handle a faster mount safely, even at full gallop. Learn Journeyman Riding from Randal, then report to Katie Hunter, who will be glad to hear of your progress.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Swift as the Wind",
+            ["zone"] = "Elwynn Forest",
+        },
         [99208] = {
             ["narrative"] = "Your skeletal horse has carried you far, but Velma Warnam thinks you are now ready for more: the warhorse of the Forsaken. For a fee she will teach you to handle a faster, heavier beast with a steady hand. After the final round of training, Zachariah Post will have a mount ready for you in Brill. Learn to ride across the land as swift as the wind.",
             ["review"] = "checked",
@@ -22102,6 +22873,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "An Epic Ride",
             ["zone"] = "Tirisfal Glades",
+        },
+        [99213] = {
+            ["narrative"] = "Now that your riding has improved, Katie Hunter has something special to show you: armored riding horses bred for speed and stamina. A Swift Brown Steed, a Swift Palomino and a Swift White Steed await your inspection. Look each animal over carefully and choose the steed that will carry you swiftly across Azeroth from now on.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "An Epic Ride",
+            ["zone"] = "Elwynn Forest",
         },
         [99215] = {
             ["narrative"] = "Ogunaro Wolfrunner judges you experienced enough now to ride the fiercest wolves the orcs raise: armored beasts built for battle as much as for the road. Walk among the brown, gray and timber wolves in their armor, and come back with your choice once one of them speaks to you.",
