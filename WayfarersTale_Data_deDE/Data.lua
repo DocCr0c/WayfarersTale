@@ -6802,6 +6802,9 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["zone"] = "Schlingendorntal",
         },
         [2038] = {
+            ["chain"] = {
+                ["prev"] = 2039,
+            },
             ["narrative"] = "Bingles Blastenheimer hat einen Absturz hinter sich, und als wäre das nicht genug, haben ihm Troggs danach auch noch Werkzeug und Sprengstoff abgenommen. Ohne Schraubenschlüssel, Schraubendreher, Hammer und seinen Sprengstoff kann der Gnom seine Arbeit für Gnomeregan nicht fortsetzen. Spür die Diebe auf und hol ihm alle vier Stücke seiner Ausrüstung zurück.",
             ["review"] = "checked",
             ["spoiler"] = 0,
@@ -16428,6 +16431,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         [536] = {
             ["chain"] = {
                 ["next"] = 559,
+                ["prev"] = 98219,
             },
             ["narrative"] = "Lieutenant Farren Orinelle hat den Befehl, gegen die Murlocs an der Küste vorzugehen, doch der Lieutenant hat wenig Lust, Southshore dafür zu verlassen. Stattdessen sucht er jemanden, der die unangenehme Arbeit für ihn erledigt. Zieh die Küste entlang und töte zehn Gezeitenjäger und zehn Orakel der Fetzenflossen. Danach kann Farren seinen Vorgesetzten melden, dass die Pflicht erfüllt ist.",
             ["review"] = "checked",
@@ -21000,6 +21004,9 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["zone"] = "Ödland",
         },
         [729] = {
+            ["chain"] = {
+                ["prev"] = 730,
+            },
             ["narrative"] = "Aus der Ausgrabungsstätte im Süden sind Golems hervorgebrochen, und Archäologin Hollee musste nach Auberdine fliehen, um Hilfe zu holen. Ihr Kollege Ausgrabungsleiter Remtravel schien von der Gefahr allerdings nichts mitzubekommen, er war wie immer völlig in seine Arbeit vertieft. Reise nach Süden zur Ausgrabung und sieh nach, ob mit dem zerstreuten Ausgrabungsleiter alles in Ordnung ist.",
             ["review"] = "checked",
             ["spoiler"] = 0,

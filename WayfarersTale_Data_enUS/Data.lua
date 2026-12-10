@@ -6616,6 +6616,9 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["zone"] = "Stranglethorn Vale",
         },
         [2038] = {
+            ["chain"] = {
+                ["prev"] = 2039,
+            },
             ["narrative"] = "Bingles Blastenheimer has survived a crash, and as if that were not enough, troggs then made off with his tools and explosives. Without his wrench, screwdriver, hammer and his trusty Blastencapper, the gnome cannot carry on his work for Gnomeregan. Track down the thieves and bring back all four pieces of his gear.",
             ["review"] = "checked",
             ["spoiler"] = 0,
@@ -15343,6 +15346,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         [536] = {
             ["chain"] = {
                 ["next"] = 559,
+                ["prev"] = 98219,
             },
             ["narrative"] = "Lieutenant Farren Orinelle has orders to deal with the murlocs along the coast, but the lieutenant has little desire to leave Southshore for it. Instead he is looking for someone to do the unpleasant work for him. Head down the coast and kill ten Torn Fin Tidehunters and ten Torn Fin Oracles. Then Farren can tell his superiors that the duty is done.",
             ["review"] = "checked",
@@ -19479,6 +19483,9 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["zone"] = "the Badlands",
         },
         [729] = {
+            ["chain"] = {
+                ["prev"] = 730,
+            },
             ["narrative"] = "Golems burst out of the excavation to the south, and Archaeologist Hollee had to flee to Auberdine for help. Her colleague Prospector Remtravel, however, seemed oblivious to the danger, as absorbed in his work as ever. Travel south to the dig site and make sure the absent-minded prospector is all right.",
             ["review"] = "checked",
             ["spoiler"] = 0,
