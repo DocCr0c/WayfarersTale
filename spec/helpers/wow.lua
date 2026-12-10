@@ -23,7 +23,7 @@ for _, method in ipairs({ "SetSize", "SetWidth", "SetFrameStrata", "SetToplevel"
     "SetMovable", "EnableMouse", "RegisterForDrag", "StartMoving", "StopMovingOrSizing", "SetAllPoints",
     "SetColorTexture", "SetBackdrop", "SetBackdropBorderColor", "SetTextColor", "SetJustifyH", "SetJustifyV",
     "SetScrollChild", "SetFontObject", "SetFontString", "SetVertexColor", "SetWordWrap", "SetOrientation",
-    "SetThumbTexture", "SetValueStep", "EnableMouseWheel" }) do
+    "SetThumbTexture", "SetValueStep", "EnableMouseWheel", "SetAlpha", "SetDesaturated" }) do
     widget[method] = noop
 end
 function widget:RegisterEvent(event)

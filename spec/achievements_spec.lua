@@ -151,4 +151,32 @@ describe("achievements", function()
             handle:close()
         end
     end)
+
+    it("show a banner when one is earned and open the tab from it", function()
+        local w = world()
+        w.accept(1)
+        local banner = w.ns.AchievementBanner.frame
+        assert.is_true(banner:IsShown())
+        assert.equals("Die erste Seite", banner.name:GetText())
+        assert.equals("Gewöhnlich", banner.tier:GetText())
+        banner:RunScript("OnClick")
+        assert.is_false(banner:IsShown())
+        assert.equals("achievements", w.ns.Window.tab)
+    end)
+
+    it("list them by category with the unlock date or the progress", function()
+        local w, A = world({ completed = { [1] = true } })
+        w.slash("erfolge")
+        local Window = w.ns.Window
+        assert.matches("^%d+ von %d+ Erfolgen errungen$", Window.achSummary:GetText())
+        assert.equals("Anfänge", Window.achHeadings[1]:GetText())
+        local byName = {}
+        for _, row in ipairs(Window.achRows) do byName[row.name:GetText()] = row end
+        assert.matches("^Errungen vor dem", byName["Ein Kapitel endet"].state:GetText())
+        assert.equals("Fortschritt: 1 / 10", byName["Zehn Seiten"].state:GetText())
+        assert.is_nil(byName["Von Nordhain bis Silithus"]) -- the other faction's route stays hidden
+        A.db.unlocked.tales_10 = { at = 0 }
+        Window:Update()
+        assert.equals("Errungen am 01.01.1970, 00:00", byName["Zehn Seiten"].state:GetText())
+    end)
 end)

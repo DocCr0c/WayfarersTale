@@ -134,6 +134,7 @@ local commands = {
     status = status,
     selftest = function() ns.SelfTest:Print() end,
     verlauf = open("history"), history = open("history"), tagebuch = open("history"), journal = open("history"),
+    erfolge = open("achievements"), achievements = open("achievements"),
     optionen = open("settings"), einstellungen = open("settings"),
     options = open("settings"), settings = open("settings"),
     gebiet = function() ns.Zones:ShowCurrent() end, zone = function() ns.Zones:ShowCurrent() end,
