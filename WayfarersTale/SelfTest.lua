@@ -48,6 +48,17 @@ local checks = {
         if not ok then broken[#broken + 1] = "resolver" end
         return #broken == 0, table.concat(broken, ", ")
     end },
+    { "group quests", function()
+        local missing = {}
+        for _, name in ipairs({ "IsInRaid", "GetNumSubgroupMembers", "GetNumGroupMembers", "UnitName",
+            "UnitIsUnit" }) do
+            if type(_G[name]) ~= "function" then missing[#missing + 1] = name end
+        end
+        if not ns.Companions.CanTell() then
+            missing[#missing + 1] = "C_QuestLog.IsUnitOnQuest (journal falls back to group members close by)"
+        end
+        return #missing == 0, table.concat(missing, ", ")
+    end },
     { "story data", function()
         local ok, record = pcall(ns.Data.Quest, ns.Data, 2147483647)
         if not ok or record ~= nil then return false, "lookup failed" end

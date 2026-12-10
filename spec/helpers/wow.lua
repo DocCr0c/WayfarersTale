@@ -146,6 +146,27 @@ function M.new(options)
         GetNumQuestWatches = function() return #world.watched end,
         GetQuestIDForQuestWatchIndex = function(position) return world.watched[position] end,
     }
+    -- Group: world.group = { { name =, realm =, quests = { [questID] = true }, visible = }, ... }, party or raid.
+    world.group = {}
+    local function member(unit)
+        local number = tonumber(unit:match("^party(%d+)$") or unit:match("^raid(%d+)$"))
+        return number and world.group[number]
+    end
+    env.C_QuestLog.IsUnitOnQuest = function(unit, questID)
+        local who = member(unit)
+        return who ~= nil and who.quests ~= nil and who.quests[questID] == true
+    end
+    env.IsInRaid = function() return world.raid == true end
+    env.GetNumGroupMembers = function() return #world.group end
+    env.GetNumSubgroupMembers = function() return #world.group end
+    env.UnitName = function(unit)
+        local who = member(unit)
+        if who then return who.name, who.realm end
+        if unit == "player" then return "Me" end
+    end
+    env.UnitIsUnit = function(a, b) return a == b or b == "player" and (member(a) or {}).me == true end
+    env.UnitIsVisible = function(unit) local who = member(unit); return who ~= nil and who.visible == true end
+    env.UNKNOWNOBJECT = "Unknown"
     env.C_SuperTrack = { GetSuperTrackedQuestID = function() return world.superTracked or 0 end }
     -- Short timers run when an event is done (world.flush); long ones only on world.wait().
     env.C_Timer = { After = function(delay, fn)

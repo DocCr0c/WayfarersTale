@@ -8,6 +8,8 @@ files["WayfarersTale/**"] = {
     read_globals = {
         "LibStub", "C_QuestLog", "C_SuperTrack", "C_Timer", "C_AddOns", "CreateFrame", "DEFAULT_CHAT_FRAME",
         "GetLocale", "GetRealZoneText", "GetSubZoneText", "InCombatLockdown", "date", "GetAddOnMetadata", "IsAddOnLoaded", "LoadAddOn", "UnitOnTaxi",
+        "IsInRaid", "GetNumGroupMembers", "GetNumSubgroupMembers", "UnitName", "UnitIsUnit", "UnitIsVisible",
+        "IsUnitOnQuest", "UNKNOWNOBJECT",
         "hooksecurefunc", "issecretvalue", "securecallfunction", "strtrim", "time",
         "QuestMapFrame", "QuestLogFrame", "UIParent", "SelectQuestLogEntry", "Questie", "Polestar", "Spoken",
     },

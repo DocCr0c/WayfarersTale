@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- The journal notes who you quested with: group members who had the same quest appear under it, and each zone
+  chapter ends with your companions there. The names stay on your computer; switch it off in the settings.
+
 ## 1.3.0 – 2026-12-10
 
 The whole Alliance levelling route, from level 1 to 60. Please report any error as an issue.

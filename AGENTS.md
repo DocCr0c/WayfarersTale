@@ -23,6 +23,7 @@ WayfarersTale/Locale.lua         interface texts, German first, silent fallback 
 WayfarersTale/QuestAPI.lua       guarded read access to the quest log
 WayfarersTale/Data.lua           story data packs per language, loaded on demand
 WayfarersTale/History.lua        per-character history
+WayfarersTale/Companions.lua     group members who shared a quest (journal)
 WayfarersTale/Focus.lua          focus resolver and source priorities
 WayfarersTale/Adapters.lua       adapter registry for optional integrations
 WayfarersTale/Adapters/          one file per integration (RestedXP, Questie, Polestar, Spoken)

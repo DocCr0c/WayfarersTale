@@ -34,6 +34,9 @@ local texts = {
         OPT_ZONE_INTRO = "Gebiete beim ersten Betreten vorstellen",
         ZONE_NONE = "Zu diesem Gebiet gibt es keine Einleitung.",
         JOURNAL_DATE = "%d.%m.", JOURNAL_COUNT = "%d von %d abgegeben", JOURNAL_ELSEWHERE = "Unterwegs",
+        OPT_COMPANIONS = "Im Tagebuch festhalten, mit wem du questest",
+        JOURNAL_WITH = "Gemeinsam mit %s", JOURNAL_NEARBY = "Unterwegs mit %s",
+        JOURNAL_COMPANIONS = "Gefährten in diesem Gebiet: %s", AND = "und",
     },
     enUS = {
         FOCUS = "In focus: %s (source: %s)",
@@ -66,6 +69,9 @@ local texts = {
         OPT_ZONE_INTRO = "Introduce zones on first visit",
         ZONE_NONE = "There is no introduction for this zone.",
         JOURNAL_DATE = "%b %d", JOURNAL_COUNT = "%d of %d turned in", JOURNAL_ELSEWHERE = "On the road",
+        OPT_COMPANIONS = "Note in the journal who you quest with",
+        JOURNAL_WITH = "Together with %s", JOURNAL_NEARBY = "Travelling with %s",
+        JOURNAL_COMPANIONS = "Companions in this zone: %s", AND = "and",
     },
 }
 
