@@ -199,6 +199,7 @@ function Window:BuildStory(page)
     self.heading:SetWidth(WIDTH - 2 * PAD)
     self.zone = label(page, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED)
     self.zone:SetPoint("TOPLEFT", self.heading, "BOTTOMLEFT", 0, -4)
+    self.zone:SetWidth(WIDTH - 2 * PAD)
     self.storyChild, self.storyBar = scrollArea(page, self.zone)
     self.chapters = {}
     self.storyDivider = self.storyChild:CreateTexture(nil, "ARTWORK")
@@ -233,22 +234,36 @@ function Window:BuildHistory(page)
     self.historyChild, self.historyBar = scrollArea(page)
     self.historyEmpty = label(page, "GameFontHighlight", FADED)
     self.historyEmpty:SetPoint("TOPLEFT", page, "TOPLEFT", 0, 0)
+    self.historyEmpty:SetWidth(WIDTH - 2 * PAD)
     self.historyEmpty:SetText(L("HISTORY_EMPTY"))
     self.rows, self.headings, self.withLines = {}, {}, {}
 end
 
+-- A checkbox with its label beside it; a label too long for one line wraps instead of leaving the parchment.
+local function checkOption(page, text, onClick)
+    local check = CreateFrame("CheckButton", nil, page, "UICheckButtonTemplate")
+    check:SetSize(26, 26)
+    check:SetScript("OnClick", onClick)
+    check.text = label(page, "GameFontHighlight", INK)
+    check.text:SetPoint("LEFT", check, "RIGHT", 2, 0)
+    check.text:SetWidth(WIDTH - 2 * PAD - 28)
+    check.text:SetText(text)
+    return check
+end
+
+-- How far a wrapped label reaches above and below its box; the rows around it keep that much more distance.
+local function overhang(check)
+    return math.max(0, check.text:GetStringHeight() - 26) / 2
+end
+
 function Window:BuildSettings(page)
     local settings = self.settings
-    self.attachCheck = CreateFrame("CheckButton", nil, page, "UICheckButtonTemplate")
-    self.attachCheck:SetSize(26, 26)
-    self.attachCheck:SetPoint("TOPLEFT", page, "TOPLEFT", -4, 0)
-    self.attachCheck:SetScript("OnClick", function(check)
+    self.attachCheck = checkOption(page, L("OPT_ATTACH"), function(check)
         settings.attach = check:GetChecked() and true or false
         Window:Place()
     end)
-    self.attachText = label(page, "GameFontHighlight", INK)
-    self.attachText:SetPoint("LEFT", self.attachCheck, "RIGHT", 2, 0)
-    self.attachText:SetText(L("OPT_ATTACH"))
+    self.attachCheck:SetPoint("TOPLEFT", page, "TOPLEFT", -4, 0)
+    self.attachText = self.attachCheck.text
 
     self.sizeButton = inkButton(page, "", 180, function()
         settings.size = settings.size % #SIZES + 1
@@ -257,27 +272,21 @@ function Window:BuildSettings(page)
     outline(self.sizeButton)
     self.sizeButton:SetPoint("TOPLEFT", self.attachCheck, "BOTTOMLEFT", 4, -12)
 
-    self.zoneCheck = CreateFrame("CheckButton", nil, page, "UICheckButtonTemplate")
-    self.zoneCheck:SetSize(26, 26)
-    self.zoneCheck:SetPoint("TOPLEFT", self.sizeButton, "BOTTOMLEFT", -4, -12)
-    self.zoneCheck:SetScript("OnClick", function(check) settings.zoneIntro = check:GetChecked() and true or false end)
-    local zoneText = label(page, "GameFontHighlight", INK)
-    zoneText:SetPoint("LEFT", self.zoneCheck, "RIGHT", 2, 0)
-    zoneText:SetText(L("OPT_ZONE_INTRO"))
+    self.zoneCheck = checkOption(page, L("OPT_ZONE_INTRO"), function(check)
+        settings.zoneIntro = check:GetChecked() and true or false
+    end)
+    self.zoneCheck:SetPoint("TOPLEFT", self.sizeButton, "BOTTOMLEFT", -4, -12 - overhang(self.zoneCheck))
 
-    self.companionCheck = CreateFrame("CheckButton", nil, page, "UICheckButtonTemplate")
-    self.companionCheck:SetSize(26, 26)
-    self.companionCheck:SetPoint("TOPLEFT", self.zoneCheck, "BOTTOMLEFT", 0, -4)
-    self.companionCheck:SetScript("OnClick", function(check)
+    self.companionCheck = checkOption(page, L("OPT_COMPANIONS"), function(check)
         settings.companions = check:GetChecked() and true or false
     end)
-    local companionText = label(page, "GameFontHighlight", INK)
-    companionText:SetPoint("LEFT", self.companionCheck, "RIGHT", 2, 0)
-    companionText:SetText(L("OPT_COMPANIONS"))
+    self.companionCheck:SetPoint("TOPLEFT", self.zoneCheck, "BOTTOMLEFT", 0,
+        -4 - overhang(self.zoneCheck) - overhang(self.companionCheck))
 
     -- Sharing achievements: three buttons in a row, and whether others may look at them when inspecting.
     local shareText = label(page, "GameFontHighlight", INK)
-    shareText:SetPoint("TOPLEFT", self.companionCheck, "BOTTOMLEFT", 4, -12)
+    shareText:SetPoint("TOPLEFT", self.companionCheck, "BOTTOMLEFT", 4, -12 - overhang(self.companionCheck))
+    shareText:SetWidth(WIDTH - 2 * PAD)
     shareText:SetText(L("OPT_SHARE"))
     local buttonWidth, previous = (WIDTH - 2 * PAD - 12) / 3, nil
     self.shareButtons = {}
@@ -291,18 +300,13 @@ function Window:BuildSettings(page)
         end
         self.shareButtons[where], previous = button, button
     end
-    self.inspectCheck = CreateFrame("CheckButton", nil, page, "UICheckButtonTemplate")
-    self.inspectCheck:SetSize(26, 26)
-    self.inspectCheck:SetPoint("TOPLEFT", self.shareButtons.friends, "BOTTOMLEFT", -4, -6)
-    self.inspectCheck:SetScript("OnClick", function(check)
+    self.inspectCheck = checkOption(page, L("OPT_SHARE_INSPECT"), function(check)
         settings.shareOnInspect = check:GetChecked() and true or false
     end)
-    local inspectText = label(page, "GameFontHighlight", INK)
-    inspectText:SetPoint("LEFT", self.inspectCheck, "RIGHT", 2, 0)
-    inspectText:SetText(L("OPT_SHARE_INSPECT"))
+    self.inspectCheck:SetPoint("TOPLEFT", self.shareButtons.friends, "BOTTOMLEFT", -4, -6 - overhang(self.inspectCheck))
 
     local hint = label(page, "GameFontHighlightSmall", FADED)
-    hint:SetPoint("TOPLEFT", self.inspectCheck, "BOTTOMLEFT", 4, -12)
+    hint:SetPoint("TOPLEFT", self.inspectCheck, "BOTTOMLEFT", 4, -12 - overhang(self.inspectCheck))
     hint:SetWidth(WIDTH - 2 * PAD)
     hint:SetText(L("SETTINGS_HINT"))
 end

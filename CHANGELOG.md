@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Long hints and option labels wrap inside the parchment instead of running past its edge (empty journal,
+  Options tab).
+
 ## 1.4.0 – 2026-12-10
 
 Achievements, companions in the journal and the capitals. Please report any error as an issue.
