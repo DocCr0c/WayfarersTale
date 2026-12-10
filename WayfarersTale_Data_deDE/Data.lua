@@ -151,13 +151,19 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:258530"] = "Glücksköder",
         ["item:258774"] = "Gimashis Erkenntnisse",
         ["item:259226"] = "Spektraleisenerz",
+        ["item:2594"] = "Krug Zwergenhonigmet",
         ["item:259893"] = "Leichenfresserpanzer",
         ["item:262802"] = "Mondschleiermoos",
         ["item:262818"] = "Bärenbeeren",
+        ["item:2629"] = "Geldkassettenschlüssel der INTREPID",
         ["item:263418"] = "Schattensang-Familiensiegel",
         ["item:264360"] = "Dimetrodonfleisch",
         ["item:264361"] = "Pterrordaxfleisch",
         ["item:265105"] = "Damentränenmoos",
+        ["item:2658"] = "Ados-Fragment",
+        ["item:2659"] = "Modr-Fragment",
+        ["item:2660"] = "Golm-Fragment",
+        ["item:2661"] = "Neru-Fragment",
         ["item:2665"] = "Würzkräuter aus Stormwind",
         ["item:267073"] = "Twilightfingerknochen",
         ["item:268346"] = "Pulverfässchen der östlichen See",
@@ -193,7 +199,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:279279"] = "Unvergleichliches Auge",
         ["item:279591"] = "Mareks Krokojagdmesser",
         ["item:279913"] = "Ti'iks Kopf",
+        ["item:279915"] = "Nord'el",
         ["item:280092"] = "Drachenwinde",
+        ["item:280330"] = "Metzels Kopf",
         ["item:280375"] = "Worgenstückchen",
         ["item:280417"] = "Beschädigter blauer Kristall",
         ["item:280459"] = "Kristalldurchdrungene Schuppe",
@@ -206,6 +214,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:2842"] = "Silberbarren",
         ["item:284844"] = "Dragonmaw-Bericht",
         ["item:286325"] = "Avalas Kern",
+        ["item:3349"] = "Sidas Tasche",
         ["item:3388"] = "Starker Trollbluttrank",
         ["item:3477"] = "Krabblersekret",
         ["item:3496"] = "Berglöwenblut",
@@ -222,9 +231,14 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:3601"] = "Schreiben des Syndikats",
         ["item:3614"] = "Jaulers Tatze",
         ["item:3616"] = "Gedankenauge",
+        ["item:3618"] = "Gobblers Kopf",
+        ["item:3619"] = "Snelligs Schnupftabakdose",
+        ["item:3625"] = "Nek'roshs Kopf",
         ["item:3626"] = "Kopf von Baron Vardus",
         ["item:3629"] = "Ring der Familie Mistmantle",
         ["item:3631"] = "Stopfwansts Hauer",
+        ["item:3638"] = "Sarlatans Kralle",
+        ["item:3639"] = "Balgaras' Ohr",
         ["item:3657"] = "Stadtverzeichnis von Hillsbrad",
         ["item:3693"] = "Humberts Schwert",
         ["item:3708"] = "Helculars Rute",
@@ -332,12 +346,19 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10667"] = "Chromie",
         ["npc:1068"] = "Gorn",
         ["npc:1070"] = "Deputy Feldon",
+        ["npc:1071"] = "Longbraid der Grimmige",
+        ["npc:1072"] = "Roggo Harlbarrow",
         ["npc:1073"] = "Ashlan Stonesmirk",
         ["npc:10737"] = "Shy-Rotam",
         ["npc:10739"] = "Mulgris Deepriver",
+        ["npc:1074"] = "Motley Garmason",
         ["npc:10740"] = "Awbee",
+        ["npc:1075"] = "Rhag Garmason",
+        ["npc:1076"] = "Merrin Rockweaver",
+        ["npc:1077"] = "Ausgrabungsleiter Whelgar",
         ["npc:10776"] = "Pip Quickwit",
         ["npc:10778"] = "Janice Teufelsstein",
+        ["npc:1078"] = "Ormer Ironbraid",
         ["npc:10781"] = "Königlicher Vorarbeiter Bauhaus",
         ["npc:10799"] = "Warosh",
         ["npc:10806"] = "Ursius",
@@ -475,8 +496,11 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:12339"] = "Demetria",
         ["npc:12340"] = "Drulzegar Skraghook",
         ["npc:12384"] = "Augustus der Meschuggene",
+        ["npc:1239"] = "Erster Maat Fitzsimmons",
         ["npc:1241"] = "Tognus Flintfire",
+        ["npc:1242"] = "Karl Boran",
         ["npc:1243"] = "Hegnar Rumbleshot",
+        ["npc:1244"] = "Rethiel der Sumpfhüter",
         ["npc:1252"] = "Senir Whitebeard",
         ["npc:1253"] = "Vater Gavin",
         ["npc:1254"] = "Großknecht Stonebrow",
@@ -501,6 +525,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:12816"] = "Xen'Zilla",
         ["npc:12818"] = "Ruul Snowhoof",
         ["npc:12837"] = "Yama Snowhoof",
+        ["npc:1284"] = "Erzbischof Benedictus",
         ["npc:12858"] = "Torek",
         ["npc:12862"] = "Warsongspäher",
         ["npc:12863"] = "Warsongläufer",
@@ -517,6 +542,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:13278"] = "Fürst Hydraxis",
         ["npc:1340"] = "Gebirgsjäger Kadrell",
         ["npc:13417"] = "Sagorne Creststrider",
+        ["npc:1342"] = "Gebirgsjäger Rockgar",
         ["npc:1343"] = "Gebirgsjäger Stormpike",
         ["npc:1344"] = "Ausgrabungsleiter Ironband",
         ["npc:1345"] = "Magmar Fellhew",
@@ -550,6 +576,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:14524"] = "Vartrus der Uralte",
         ["npc:14525"] = "Stoma der Uralte",
         ["npc:14526"] = "Hastat der Uralte",
+        ["npc:1460"] = "Unger Statforth",
         ["npc:14624"] = "Meisterschmied Burninate",
         ["npc:14625"] = "Aufseher Oilfist",
         ["npc:14626"] = "Zuchtmeister Scrange",
@@ -565,6 +592,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:14739"] = "Mystikerin Yayo'jin",
         ["npc:14740"] = "Katoom der Angler",
         ["npc:14741"] = "Jäger Markhor",
+        ["npc:1480"] = "Caitlin Grassman",
+        ["npc:1481"] = "Bart Tidewater",
         ["npc:14875"] = "Molthor",
         ["npc:14910"] = "Exzhal",
         ["npc:1495"] = "Todeswache Linnea",
@@ -681,7 +710,14 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2081"] = "Schildwache Kyra Starsong",
         ["npc:2082"] = "Gilshalan Windwalker",
         ["npc:2083"] = "Syral Bladeleaf",
+        ["npc:2086"] = "Valstag Ironjaw",
+        ["npc:2093"] = "Einar Stonegrip",
+        ["npc:2094"] = "James Halloran",
+        ["npc:2096"] = "Tarrel Rockweaver",
+        ["npc:2097"] = "Harlo Barnaby",
+        ["npc:2104"] = "Captain Stoutfist",
         ["npc:2107"] = "Gaerolas Talvethren",
+        ["npc:2111"] = "Sida",
         ["npc:2121"] = "Schattenpriester Allister",
         ["npc:2124"] = "Isabella",
         ["npc:2128"] = "Cain Firesong",
@@ -857,6 +893,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:253844"] = "Valennia Stormfist",
         ["npc:253851"] = "Hagiak",
         ["npc:254040"] = "Rokren",
+        ["npc:254078"] = "Tom \"Halbfisch\" Wilson",
         ["npc:254082"] = "Aarnor Galestrike",
         ["npc:254084"] = "Elayaa Easewind",
         ["npc:254089"] = "Coriella Calmbreeze",
@@ -1030,15 +1067,20 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:269153"] = "Gebirgsjägerin Ylva",
         ["npc:269166"] = "Gemmil",
         ["npc:269185"] = "Kopfspalter",
+        ["npc:2696"] = "Foggy MacKreel",
         ["npc:269647"] = "Mus'hale",
+        ["npc:2700"] = "Captain Nials",
         ["npc:270038"] = "Calder Gray",
         ["npc:270269"] = "Arbal",
         ["npc:2703"] = "Zengu",
         ["npc:270438"] = "Todespirscher Masoj",
+        ["npc:2705"] = "Braumeister Bilger",
         ["npc:2706"] = "Tor'gan",
+        ["npc:270637"] = "Howin Kindfeather",
         ["npc:270723"] = "Drazzit Dripvalve",
         ["npc:270727"] = "Gizzix Grimegurgle",
         ["npc:270780"] = "Qujo",
+        ["npc:270844"] = "Sylessa Duskwhisper",
         ["npc:271546"] = "Gebirgsjägerin Gretchen",
         ["npc:271613"] = "Unfertige Monstrosität",
         ["npc:271866"] = "Nachtwächter",
@@ -1268,6 +1310,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4452"] = "Kravel Koalbeard",
         ["npc:4453"] = "Wizzle Brassbolts",
         ["npc:4454"] = "Fizzle Brassbolts",
+        ["npc:4455"] = "Red Jack Flint",
         ["npc:4456"] = "Fiora Longears",
         ["npc:4483"] = "Moktar Krin",
         ["npc:4485"] = "Belgrom Rockmaul",
@@ -1311,12 +1354,15 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4877"] = "Jandia",
         ["npc:4880"] = "Stinki Ignatz",
         ["npc:4883"] = "Krak",
+        ["npc:4885"] = "Gregor MacVince",
         ["npc:491"] = "Rüstmeister Lewis",
         ["npc:4926"] = "Krog",
         ["npc:4943"] = "Mosarn",
         ["npc:4949"] = "Thrall",
         ["npc:49808"] = "Grenhild Darktalon",
         ["npc:4983"] = "Ogron",
+        ["npc:5082"] = "Vincent Hyal",
+        ["npc:5083"] = "Amtmann Lendry",
         ["npc:5087"] = "Do'gol",
         ["npc:514"] = "Schmied Argus",
         ["npc:5204"] = "Apothekerin Zinge",
@@ -2485,6 +2531,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Stahlbiss",
             ["zone"] = "Thunder Bluff",
         },
+        [1132] = {
+            ["chain"] = {
+                ["next"] = 1133,
+            },
+            ["narrative"] = "Red Jack Flint weiß, dass eine Seereise nach Kalimdor manchem Abenteurer neue Möglichkeiten eröffnet. In Theramore empfängt Fiora Longears die Ankömmlinge und weiß, wo gerade Hilfe gebraucht wird. Nimm ein Schiff vom Hafen von Menethil über das Meer und sprich in Theramore in den Marschen von Dustwallow mit Fiora. Von ihr erfährst du, welche Arbeit auf dem fernen Kontinent auf dich wartet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Jenseits des Meeres wartet Arbeit auf mutige Abenteurer.",
+            ["title"] = "Fiora Longears",
+            ["zone"] = "Sumpfland",
+        },
         [1133] = {
             ["chain"] = {
                 ["prev"] = 1132,
@@ -3409,6 +3466,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Wachmann braucht diskrete Hilfe in einer Herzensangelegenheit.",
             ["title"] = "Besuch im Kräuterladen",
             ["zone"] = "Rotkammgebirge",
+        },
+        [1302] = {
+            ["chain"] = {
+                ["prev"] = 1301,
+            },
+            ["narrative"] = "Vincent Hyal erzählt dir von seinem Bruder James, der mit Jaina über das Meer gesegelt ist. Als er zuletzt von ihm hörte, war James gerade dabei, ein Gasthaus zu eröffnen. Seitdem gibt es keine Neuigkeiten. Vincent glaubt jedoch, dass Amtmann Lendry in Theramore weiterhelfen kann. Reise in die Marschen von Dustwallow und frag den Amtmann nach James.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bruder hat lange nichts von sich hören lassen.",
+            ["title"] = "James Hyal",
+            ["zone"] = "Sumpfland",
         },
         [131] = {
             ["chain"] = {
@@ -6471,6 +6539,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Dämonenjäger",
             ["zone"] = "Verwüstete Lande",
         },
+        [275] = {
+            ["chain"] = {
+                ["prev"] = 277,
+            },
+            ["narrative"] = "Eine rätselhafte Krankheit befällt die Kreaturen, die aus dem Morast aufsteigen. Niemand weiß, woher sie kommt, doch Rethiel der Sumpfhüter sieht darin eine schwärende Wunde des Landes. Die Moorkrabbler müssen aufgehalten und dem Sumpf zurückgegeben werden, damit das Leiden des Moores nachlässt. Jag die Moorkrabbler, die durch das Sumpfland streifen, und kehr dann zum Sumpfhüter zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Etwas Krankes steigt aus dem Morast.",
+            ["title"] = "Schwärendes Land",
+            ["zone"] = "Sumpfland",
+        },
+        [276] = {
+            ["chain"] = {
+                ["next"] = 277,
+                ["prev"] = 463,
+            },
+            ["narrative"] = "Seit sich die Gnolle der Moosfelle im Moor immer weiter vermehren, gerät das Gleichgewicht ins Wanken. Die Gnolle zertrampeln die Pflanzen und schlagen mehr Holz, als der Sumpf verkraften kann. Rethiel der Sumpfhüter spürt jede Wunde des Landes und bittet dich, den Druck zu verringern. Zieh durch das Sumpfland, dünne die Reihen der Gnolle der Moosfelle und ihrer Bastarde deutlich aus und kehr dann zu ihm zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Sumpfhüter sorgt sich um das Gleichgewicht des Moores.",
+            ["title"] = "Stapfende Pfoten",
+            ["zone"] = "Sumpfland",
+        },
         [2766] = {
             ["chain"] = {
                 ["next"] = 2767,
@@ -6500,6 +6591,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine ausgeliehene Wünschelrute.",
             ["title"] = "Wünschel-mato-Rute",
             ["zone"] = "Zul'Farrak",
+        },
+        [277] = {
+            ["chain"] = {
+                ["next"] = 275,
+                ["prev"] = 276,
+            },
+            ["narrative"] = "Die Gnolle der Moosfelle fällen Bäume, nur um ihre Feuer zu nähren, und Rethiel der Sumpfhüter spürt jeden Schnitt, als träfe er ihn selbst. Er will diesen Raubbau nicht länger dulden. Nimm den Gnollen das Werkzeug, mit dem sie ihre Flammen entfachen: Erbeute neun kunstlose Feuersteine und bring sie dem Sumpfhüter. Ohne Funken bleiben die Feuerstellen kalt, und der Wald bekommt eine Atempause.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Feuer der Gnolle fressen sich in den Wald.",
+            ["title"] = "Feuer-Tabu",
+            ["zone"] = "Sumpfland",
         },
         [2770] = {
             ["chain"] = {
@@ -6554,6 +6657,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "In Ungnade fallen",
             ["zone"] = "Verwüstete Lande",
         },
+        [279] = {
+            ["chain"] = {
+                ["next"] = 281,
+            },
+            ["narrative"] = "Murlocs der Blaukiemen kriechen aus ihren Dörfern an der Küste und plagen Fischer und Händler. Am schlimmsten treibt es Gobbler, der Reisende auf der Straße überfällt. Karl Boran will dem ein Ende setzen, denn viele Leute im Hafen von Menethil sind auf diese Route angewiesen. Erschlage zwölf Murlocs der Blaukiemen, stelle Gobbler und bring Gobblers Kopf zu Karl.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Murlocs an der Küste werden immer dreister.",
+            ["title"] = "Klauen aus der Tiefe",
+            ["zone"] = "Sumpfland",
+        },
         [280] = {
             ["chain"] = {
                 ["next"] = 283,
@@ -6577,6 +6691,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Held erzählt weiter.",
             ["title"] = "Eine Geschichte voller Leid",
             ["zone"] = "Verwüstete Lande",
+        },
+        [281] = {
+            ["chain"] = {
+                ["next"] = 284,
+                ["prev"] = 279,
+            },
+            ["narrative"] = "Bei einem Überfall haben die Murlocs einen Teil der Ladung eines Schiffes erbeutet. Darunter befand sich eine wertvolle Statuette, die Karl Boran unbedingt zurückhaben will. Die Diebe haben ihre Beute in ihren Lagern an der Küste verstaut. Durchsuche dort die Kisten und Fässer nach Spuren der verlorenen Fracht. Rechne mit erbitterter Gegenwehr, denn Murlocs trennen sich ungern von ihren Schätzen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Murlocs haben mehr gestohlen als nur Fisch.",
+            ["title"] = "Waren-Wiederbeschaffung",
+            ["zone"] = "Sumpfland",
         },
         [282] = {
             ["chain"] = {
@@ -6608,6 +6734,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Unter Wasser ist es still geworden, und das ist ein gutes Zeichen.",
             ["title"] = "Eine dunkle Bedrohung",
             ["zone"] = "Loch Modan",
+        },
+        [284] = {
+            ["chain"] = {
+                ["next"] = 285,
+                ["prev"] = 281,
+            },
+            ["narrative"] = "Die beschädigte Kiste bringt dich nicht weiter: Von der Menethil-Statuette fehlt jede Spur. Aufgeben kommt nicht in Frage, denn Karl Boran zählt auf dich. In den Hütten der Murlocs ganz in der Nähe könnte die Beute versteckt sein. Setz die Suche fort und durchstöbere die Behausungen sorgfältig, bevor die Murlocs ihre Schätze woanders hinschaffen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die erste Spur führt ins Leere.",
+            ["title"] = "Die Suche geht weiter",
+            ["zone"] = "Sumpfland",
         },
         [2841] = {
             ["narrative"] = "Nogg hat lange über gnomische Technik gelacht, doch damit ist es vorbei: Eine neue Gnomenmaschine soll alle Schredder der Goblins zusammen übertreffen. Er will ihre Blaupausen, um ihre Erfindungen für die Goblins zu nutzen. Sie liegen in einem Safe nahe Robogenieur Thermaplugg in Gnomeregan, und nur Thermaplugg kennt die Kombination. Besorg beides und bring es Nogg nach Orgrimmar.",
@@ -6649,6 +6787,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine gestohlene Tiara.",
             ["title"] = "Tiara der Tiefen",
             ["zone"] = "Zul'Farrak",
+        },
+        [285] = {
+            ["chain"] = {
+                ["next"] = 286,
+                ["prev"] = 284,
+            },
+            ["narrative"] = "Auch das versiegelte Fass birgt nicht, was du suchst. Die Statuette bleibt verschwunden, doch die Murlocs haben weiter nördlich noch mehr Hütten an der Küste errichtet. Vielleicht haben sie die wertvollsten Stücke dort versteckt. Zieh weiter, durchsuche auch diese Behausungen und lass dich von ihren Bewohnern nicht vertreiben. Irgendwo muss die verlorene Fracht für Karl Boran doch zu finden sein.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Suche führt weiter die Küste hinauf.",
+            ["title"] = "Suche in weiteren Hütten",
+            ["zone"] = "Sumpfland",
+        },
+        [286] = {
+            ["chain"] = {
+                ["prev"] = 285,
+            },
+            ["narrative"] = "Im halb vergrabenen Fass schimmert etwas Silbernes: eine kleine Figur, die ganz nach der vermissten Menethil-Statuette aussieht. Die lange Suche in den Hütten der Murlocs hat sich gelohnt. Pack das kostbare Stück sorgfältig ein und bring es zu Karl Boran in den Hafen von Menethil. Er wird erleichtert sein, dass wenigstens dieser Teil der geraubten Ladung zurückkehrt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Im Sand verbirgt sich ein silberner Schimmer.",
+            ["title"] = "Rückgabe der Statuette",
+            ["zone"] = "Sumpfland",
         },
         [2861] = {
             ["chain"] = {
@@ -6768,6 +6929,41 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Schiffzeitpläne",
             ["zone"] = "Tanaris",
         },
+        [288] = {
+            ["chain"] = {
+                ["next"] = 289,
+            },
+            ["narrative"] = "Erster Maat Fitzsimmons hat in der Dritten Flotte gedient, bis Drachen unter dem Befehl der Orcs die Schiffe versenkten. Gerade als er dir davon erzählen will, macht ihm sein Kater zu schaffen. Ohne einen weiteren Schluck kommt er nicht weiter. Besorg dem Seemann beim Wirt einen Krug Zwergenhonigmet, dann erfährst du vielleicht, wie die Geschichte weitergeht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein alter Seemann erzählt besser mit etwas zu trinken.",
+            ["title"] = "Die Dritte Flotte",
+            ["zone"] = "Sumpfland",
+        },
+        [289] = {
+            ["chain"] = {
+                ["next"] = 290,
+                ["prev"] = 288,
+            },
+            ["narrative"] = "Ein Schatz mit unheimlicher Macht hält die Seelen der Seeleute in den Wracks gefangen. Erster Maat Fitzsimmons hofft, dass der Fluch zu bröckeln beginnt, wenn wenigstens einige seiner alten Kameraden Erlösung finden. Erschlage die verfluchten Seeleute und Matrosen an Bord, stelle auch Snellig, den einstigen Ersten Maat, und bring Snelligs Schnupftabakdose zu Fitzsimmons in den Hafen von Menethil.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Auf den Wracks vor der Küste finden die Toten keine Ruhe.",
+            ["title"] = "Die verfluchte Crew",
+            ["zone"] = "Sumpfland",
+        },
+        [290] = {
+            ["chain"] = {
+                ["next"] = 292,
+                ["prev"] = 289,
+            },
+            ["narrative"] = "Der Fluch scheint an einen Gegenstand gebunden zu sein, der in der Geldkassette der INTREPID verwahrt wird. Erster Maat Fitzsimmons glaubt, dass ein Priester helfen könnte, sobald man den Fund in Händen hält. Den Schlüssel trägt Kapitän Halyndor, der einstige Befehlshaber des Schiffes. Nimm ihm den Geldkassettenschlüssel der INTREPID ab, öffne damit die Kassette und sieh nach, was sie birgt. Erst dann besteht Hoffnung für die gefangene Mannschaft.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verschlossenes Kästchen könnte den Fluch erklären.",
+            ["title"] = "Brechen des Fluchs",
+            ["zone"] = "Sumpfland",
+        },
         [2902] = {
             ["chain"] = {
                 ["next"] = 2903,
@@ -6809,6 +7005,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein lange erwarteter Bericht ist bereit für die Reise in die Hauptstadt.",
             ["title"] = "Die Berichte",
             ["zone"] = "Dun Morogh",
+        },
+        [292] = {
+            ["chain"] = {
+                ["next"] = 293,
+                ["prev"] = 290,
+            },
+            ["narrative"] = "In der Kassette liegt das verfluchte Auge von Paleth, genau so, wie Fitzsimmons es beschrieben hat. Schon der Anblick lässt dich frösteln. Glorin Steelbrow soll es untersuchen und herausfinden, wie sich seine Verderbnis brechen lässt. Bring ihm das Auge in den Hafen von Menethil. Wenn es einen Weg gibt, der gefangenen Mannschaft zu helfen, dann beginnt er bei ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Inhalt der Kassette ist unheimlich.",
+            ["title"] = "Das Auge von Paleth",
+            ["zone"] = "Sumpfland",
+        },
+        [293] = {
+            ["chain"] = {
+                ["prev"] = 292,
+            },
+            ["narrative"] = "Glorin Steelbrow kann das Auge nicht reinigen. Er vermutet, dass es einst von menschlichen Priestern geschaffen wurde, und rät dir, Hilfe bei ihresgleichen zu suchen. Wenn jemand die Geheimnisse des Auges versteht, dann Erzbischof Benedictus. Reise nach Stormwind und bring ihm das verfluchte Auge von Paleth in die Kathedrale des Lichts. Vielleicht findet der Erzbischof einen Weg, den Fluch zu brechen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das verfluchte Auge braucht einen erfahreneren Kenner.",
+            ["title"] = "Die Reinigung des Auges",
+            ["zone"] = "Sumpfland",
         },
         [2932] = {
             ["narrative"] = "Für Nimboya im Basislager von Grom'gol sind die Witherbark Verräter: Einst waren sie Verbündete der Horde, dann haben sie Thrall verraten. Sammle ihre Schädel im Hinterland, häng sie an seine Pike und ramm sie in einem ihrer kleineren Dörfer in den Boden. Die Trolle sollen sehen, dass Verrat Folgen hat.",
@@ -6887,6 +7106,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Gift für Undercity",
             ["zone"] = "Hinterland",
         },
+        [294] = {
+            ["chain"] = {
+                ["next"] = 295,
+            },
+            ["narrative"] = "Als bei Whelgars Ausgrabungsstätte Knochen zum Vorschein kamen, lockten sie Raptoren an. Die Bestien töteten mehrere Ausgräber und schlossen die Überlebenden ein. Ormer Ironbraid sinnt auf Rache für seine gefallenen Gefährten. Er bittet dich, die scheckigen Raptoren und Kreischer zu jagen, die das Lager belagern, und von beiden je zehn zu erlegen. Jeder tote Räuber bringt die Zwerge der Freiheit ein Stück näher.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Zwerg will den Tod seiner Gefährten nicht ungesühnt lassen.",
+            ["title"] = "Ormers Rache",
+            ["zone"] = "Sumpfland",
+        },
         [2945] = {
             ["narrative"] = "Der Ring, den du einem Dunkeleisenzwerg abgenommen hast, ist so verdreckt, dass man ihn nicht tragen kann. Doch unter der Kruste schimmert Edelmetall, vielleicht sogar ein Stein. Finde einen Weg, den Schmutz zu entfernen – vielleicht haben die Gnome von Gnomeregan genau dafür eine Maschine gebaut.",
             ["review"] = "checked",
@@ -6906,6 +7136,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Gravur führt nach Orgrimmar.",
             ["title"] = "Die Rückkehr des Rings",
             ["zone"] = "Gnomeregan",
+        },
+        [295] = {
+            ["chain"] = {
+                ["next"] = 296,
+                ["prev"] = 294,
+            },
+            ["narrative"] = "Die ersten Raptoren sind gefallen, doch Ormer Ironbraid ist noch lange nicht zufrieden. Rund um Whelgars Ausgrabungsstätte lauern weitere Bestien, die am Blutbad beteiligt waren. Diesmal hat er es auf die scheckigen Sensenklauen und Scharfzähne abgesehen. Erlege von beiden Arten je zehn und kehr dann zu ihm zurück. Erst wenn ihre Zahl schwindet, können die Zwerge wieder aufatmen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ormers Durst nach Vergeltung ist noch nicht gestillt.",
+            ["title"] = "Ormers Rache",
+            ["zone"] = "Sumpfland",
         },
         [2950] = {
             ["chain"] = {
@@ -6947,6 +7189,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein steinerner Wächter vor Uldum.",
             ["title"] = "Der Steinbehüter",
             ["zone"] = "Tanaris",
+        },
+        [296] = {
+            ["chain"] = {
+                ["prev"] = 295,
+            },
+            ["narrative"] = "Ormer Ironbraid hat einen besonders großen Raptor gesichtet und ist überzeugt, dass dieses Tier die anderen zur Ausgrabungsstätte geführt hat. Er gibt ihm die Schuld an allem, was den Zwergen widerfahren ist. Sein letzter Auftrag gilt deshalb diesem Leittier namens Sarlatan. Spür die Bestie auf, töte sie und bring Ormer Sarlatans Kralle als Beweis. Erst dann sieht er seine Gefährten gerächt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Raptor überragt alle anderen, und Ormer will ihn tot sehen.",
+            ["title"] = "Ormers Rache",
+            ["zone"] = "Sumpfland",
         },
         [2965] = {
             ["chain"] = {
@@ -7159,6 +7412,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Gordunnikobalt",
             ["zone"] = "Feralas",
         },
+        [299] = {
+            ["narrative"] = "Ausgrabungsleiter Whelgar hat eine unvollständige Tafel geborgen, die von einem göttlichen Plan und einer verhängnisvollen Prophezeiung spricht. Um die Botschaft zu verstehen, braucht er die fehlenden Bruchstücke, doch die Bestien auf dem Gelände machen jede Suche unmöglich. Durchkämme die Ausgrabungsstätte nach den vier Fragmenten: Ados-Fragment, Modr-Fragment, Golm-Fragment und Neru-Fragment. Vielleicht gibt die Tafel dann preis, was sie verkünden sollte.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine alte Tafel ist unvollständig, und ihre Botschaft beunruhigt.",
+            ["title"] = "Enthüllung der Vergangenheit",
+            ["zone"] = "Sumpfland",
+        },
         [2995] = {
             ["narrative"] = "Die Hochtalelfen im Hinterland knüpfen Bande zu anderen Völkern und teilen ihr Wissen über die Trolle der Gegend. Ihre gesamte Korrespondenz bewahren sie in der Jagdhütte Quel'Danil auf. Oran Snakewrithe will verhindern, dass daraus Bündnisse werden. Reise ins Hinterland und verbrenne die Hochtalaufzeichnungen, den Hochtalbericht und die Hochtalnotizen.",
             ["review"] = "checked",
@@ -7202,6 +7463,22 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Pulver für Ironband",
             ["zone"] = "Loch Modan",
         },
+        [303] = {
+            ["narrative"] = "Während viele Soldaten anderswo kämpfen, haben die Dunkeleisenzwerge Dun Modr überrannt und seine Anlagen zerstört. Motley Garmason braucht einen Gegenschlag, um Zeit zu gewinnen, bis die Reserven eintreffen. Kämpf dich durch die besetzte Stadt und dünne die Reihen der Dunkeleisenzwerge aus, vor allem ihre Tunnelgräber, Saboteure und Demolierer. Jeder gefallene Feind verschafft den Verteidigern eine Atempause.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Dun Modr ist gefallen, und die Verstärkung lässt auf sich warten.",
+            ["title"] = "Der Dunkeleisenkrieg",
+            ["zone"] = "Sumpfland",
+        },
+        [304] = {
+            ["narrative"] = "Longbraid der Grimmige hat in der Schlacht um Dun Modr Soldaten und Angehörige verloren. Berichten zufolge führt Balgaras der Niederträchtige die Angreifer an, doch er hält sich verborgen. Spür ihn auf, töte ihn und bring Balgaras' Ohr zu Longbraid vor die Tore von Dun Modr. Nur so kann der grimmige Zwerg Vergeltung für seine Verluste üben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Longbraid will den Anführer der Angreifer zur Rechenschaft ziehen.",
+            ["title"] = "Eine grausige Aufgabe",
+            ["zone"] = "Sumpfland",
+        },
         [3042] = {
             ["narrative"] = "Die Trolle in Zul'Farrak stellen einen Aushärter her, den Trenton Lighthammer für sein Handwerk gut gebrauchen kann, und Kenner zahlen viel dafür. Er bietet dir Geld für zwanzig Phiolen Trollaushärter. Hol sie dir bei den Trollen der Stadt und bring sie zu ihm nach Gadgetzan.",
             ["review"] = "checked",
@@ -7209,6 +7486,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Handwerker sucht Trollaushärter.",
             ["title"] = "Trollaushärter",
             ["zone"] = "Zul'Farrak",
+        },
+        [305] = {
+            ["chain"] = {
+                ["next"] = 306,
+                ["prev"] = 98461,
+            },
+            ["narrative"] = "Seit fast zwei Wochen bleiben die Briefe aus, die Tarrel Rockweaver sonst regelmäßig von seiner Frau bekommt. Merrin Rockweaver arbeitet bei der Ausgrabungsstätte im Sumpfland, und ihr Schweigen bereitet Tarrel große Sorgen. Er bittet dich, zur Ausgrabung zu reisen und Kontakt zu Merrin aufzunehmen. Finde heraus, was mit ihr und dem Trupp geschehen ist, und vergewissere dich, dass sie wohlauf ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ehemann wartet vergeblich auf Post von seiner Frau.",
+            ["title"] = "Auf der Suche nach dem Ausgrabungstrupp",
+            ["zone"] = "Sumpfland",
+        },
+        [306] = {
+            ["chain"] = {
+                ["prev"] = 305,
+            },
+            ["narrative"] = "Du hast Merrin Rockweaver gefunden. Als Raptoren die Ausgrabung überfielen, hat Ormer Ironbraid sie beschützt, und so hat sie überlebt. Doch noch sitzt sie mit den anderen fest und kann nicht fort. Damit ihr Mann nicht länger im Ungewissen wartet, gibt sie dir eine Nachricht mit. Bring sie zu Tarrel Rockweaver, damit er erfährt, wie es um seine Frau steht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Nachricht soll einen besorgten Ehemann beruhigen.",
+            ["title"] = "Auf der Suche nach dem Ausgrabungstrupp",
+            ["zone"] = "Sumpfland",
         },
         [3062] = {
             ["narrative"] = "Talo Thornhoof nennt Edana Hasskralle, die Königin der Harpyien der Nordschwingen, das reine Böse, das nichts als Hass kennt. Er will ihr Herz, das angeblich aus Kristall ist. Mit einem Horn, das die Harpyien bei sich tragen, soll man sie an den Steinen im Norden ihrer Ruinen im Westen herbeirufen können.",
@@ -10532,6 +10832,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Nachricht zum Freiwindposten",
             ["zone"] = "Tausend Nadeln",
         },
+        [455] = {
+            ["chain"] = {
+                ["prev"] = 468,
+            },
+            ["narrative"] = "Die Orcs der Dragonmaw halten Dun Algaz besetzt und bedrohen damit die Verbindung zwischen Loch Modan und dem Hafen von Menethil. Gebirgsjäger Rockgar schickt dich mitten durch den Pass. Kämpf dich nach Norden durch, erschlage acht Späher und sechs Grunzer der Dragonmaw und melde dich anschließend bei Valstag Ironjaw im Hafen von Menethil. Jeder Schritt durch die Schlucht hält diese wichtige Route für die Zwerge offen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Weg durch Dun Algaz ist gefährlich, und genau dorthin sollst du.",
+            ["title"] = "Der Algaz-Spießrutenlauf",
+            ["zone"] = "Sumpfland",
+        },
         [456] = {
             ["narrative"] = "Die starken Regenfälle der letzten Zeit haben den Wäldern von Shadowglen gutgetan, doch nicht allen Tieren gleichermaßen. Junge Nachtsäbler und Disteleber vermehren sich so stark, dass andere Geschöpfe kaum noch Nahrung finden. Konservator Ilthalaine wacht über das Gleichgewicht der Natur und bittet dich, ihre Zahl zu verringern: sieben junge Nachtsäbler und vier junge Disteleber. Es ist keine schöne Aufgabe, aber der Wald kann nur gedeihen, wenn keine Art die anderen verdrängt.",
             ["review"] = "checked",
@@ -10653,6 +10964,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Holla, Admiral!",
             ["zone"] = "Schlingendorntal",
         },
+        [463] = {
+            ["chain"] = {
+                ["next"] = 276,
+            },
+            ["narrative"] = "In einer Taverne im Hafen von Menethil erzählt Erster Maat Fitzsimmons von einem Wesen, das abseits der Straßen unter den Kreaturen des Moores leben soll: dem Sumpfhüter. Der Seemann hält die Suche für gefährlich, gibt dir aber einen Hinweis, wo du anfangen kannst. Verlass die sicheren Wege, wate hinaus ins Sumpfland und finde heraus, ob an den Gerüchten etwas dran ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Seemann weiß von einem geheimnisvollen Hüter des Sumpfes.",
+            ["title"] = "Der Sumpfhüter",
+            ["zone"] = "Sumpfland",
+        },
+        [464] = {
+            ["chain"] = {
+                ["next"] = 465,
+                ["prev"] = 473,
+            },
+            ["narrative"] = "Die Dragonmaw haben sich von ihrer früheren Niederlage erholt und ein neues Lager errichtet. Captain Stoutfist will ihnen zeigen, dass die Garnison von Menethil ihr Treiben nicht hinnimmt. Er weiß, dass die Orcs mit jeder Woche ohne Gegenwehr kühner werden. Greif das Lager an und erbeute acht Kriegsflaggen der Dragonmaw als Beweis. Jede eingeholte Flagge ist ein Schlag gegen den Stolz der Orcs.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Dragonmaw zeigen wieder Flagge.",
+            ["title"] = "Kriegsflaggen",
+            ["zone"] = "Sumpfland",
+        },
         [4641] = {
             ["chain"] = {
                 ["next"] = 788,
@@ -10671,6 +11005,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Experiment mit zwei sehr verschiedenen Schleimen.",
             ["title"] = "Vereinigung von Einflüssen",
             ["zone"] = "Undercity",
+        },
+        [465] = {
+            ["chain"] = {
+                ["next"] = 474,
+                ["prev"] = 464,
+            },
+            ["narrative"] = "Häuptling Nek'rosh hat Katapulte aufgestellt, die den Hafen von Menethil bedrohen, und die Kämpfe bei Dun Algaz halten jede Verstärkung auf. Captain Stoutfist kann nicht warten, bis Hilfe eintrifft. Die Belagerungswaffen müssen fallen, bevor die Orcs sie gegen die Mauern richten. Schleich dich zu den Stellungen der Dragonmaw und zerstöre ihre Katapulte, eines nach dem anderen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Dragonmaw rüsten zum Sturm auf Menethil.",
+            ["title"] = "Nek'roshs Schachzug",
+            ["zone"] = "Sumpfland",
         },
         [466] = {
             ["chain"] = {
@@ -10694,6 +11040,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Stonegears Suche",
             ["zone"] = "Dun Morogh",
         },
+        [468] = {
+            ["chain"] = {
+                ["next"] = 455,
+            },
+            ["narrative"] = "Gebirgsjäger Kadrell sucht Freiwillige für einen gefährlichen Auftrag. Sein Kamerad Gebirgsjäger Rockgar bereitet am nördlichen Rand von Loch Modan einen Vorstoß durch Dun Algaz ins Sumpfland vor und braucht jede Hand, die eine Waffe führen kann. Reise zu seinem Posten an der Straße nach Norden und lass dir dort erklären, was dich erwartet. Wer den Pass meistern will, sollte gut vorbereitet aufbrechen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Für den Weg nach Norden werden Freiwillige gesucht.",
+            ["title"] = "Meldung bei Gebirgsjäger Rockgar",
+            ["zone"] = "Sumpfland",
+        },
         [4681] = {
             ["chain"] = {
                 ["prev"] = 3524,
@@ -10705,6 +11062,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "An Land gespült",
             ["zone"] = "Dunkelküste",
         },
+        [469] = {
+            ["narrative"] = "Einar Stonegrip hat ein Bündel Krokiliskenhäute, das zum Gerber James Halloran in den Hafen von Menethil muss. Eigentlich müsste er es selbst hinbringen, doch er nutzt gern die Gelegenheit, dass ein anderer Reisender ohnehin dorthin unterwegs ist. Ganz nebenbei kann er so eine Heimkehr hinauszögern, auf die er wenig Lust hat. Nimm das Bündel und liefere es beim Gerber ab.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bündel Häute sucht einen Boten nach Menethil.",
+            ["title"] = "Tägliche Lieferung",
+            ["zone"] = "Sumpfland",
+        },
         [47] = {
             ["narrative"] = "Remy \"Zweifach\" hat immer ein Auge auf gute Geschäfte, und im Moment will er Goldstaub. Die Kobolde, die sich in den Minen rund um Goldhain eingenistet haben, tragen ihn oft bei sich. Remy zahlt einen anständigen Preis für eine ordentliche Menge. Nimm den Kobolden im Wald von Elwynn zehn Einheiten Goldstaub ab und bring sie ihm nach Goldhain.",
             ["review"] = "checked",
@@ -10712,6 +11077,33 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Händler in Goldhain zahlt gut für Goldstaub.",
             ["title"] = "Tauschhandel mit Goldstaub",
             ["zone"] = "Wald von Elwynn",
+        },
+        [470] = {
+            ["narrative"] = "Sida ist bei Ironbeards Grabmal nur knapp den Brühschlammern entkommen. Um sie abzulenken, warf sie ihre Tasche fort, und einer der Schlammer hat sie prompt verschluckt. Welcher es war, kann sie nicht sagen. Geh zum Grabmal, nimm dir die Brühschlammer vor und durchsuche ihre Überreste, bis du Sidas Tasche findest. Bring sie ihr zurück in den Hafen von Menethil.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Brühschlammer hat etwas verschluckt, das ihm nicht gehört.",
+            ["title"] = "Stochern im Brühschlamm",
+            ["zone"] = "Sumpfland",
+        },
+        [471] = {
+            ["chain"] = {
+                ["prev"] = 484,
+            },
+            ["narrative"] = "Der Lehrling von James Halloran wurde beim Sammeln von Krokiliskenhäuten schwer verletzt, und ob er überlebt, ist ungewiss. Trotzdem braucht der Gerber Nachschub, und diesmal geht es um die großen Tiere an der Küste. Jag die riesigen Krokilisken und bring ihm sechs ihrer Häute in den Hafen von Menethil. Wer sich dieser Aufgabe stellt, sollte wissen, wie gefährlich diese Bestien sind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Gerber braucht jemanden, der den großen Krokilisken gewachsen ist.",
+            ["title"] = "Lehrlingspflichten",
+            ["zone"] = "Sumpfland",
+        },
+        [472] = {
+            ["narrative"] = "Harlo Barnaby, ein verwundeter Soldat, erinnert sich mit Grauen an den Fall von Dun Modr und den Rückzug seines Regiments. Er sorgt sich um seine Kameraden und weiß nicht einmal, ob ihr Anführer noch lebt. Deshalb bittet er dich, nach Longbraid zu suchen. Reise nach Norden, halte in der Nähe von Dun Modr Ausschau nach ihm und finde heraus, wie es um die Überlebenden steht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verwundeter Soldat bangt um seinen Anführer.",
+            ["title"] = "Der Fall von Dun Modr",
+            ["zone"] = "Sumpfland",
         },
         [4721] = {
             ["chain"] = {
@@ -10806,6 +11198,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Kiblers Exotische Tiere",
             ["zone"] = "Blackrockspitze",
         },
+        [473] = {
+            ["chain"] = {
+                ["next"] = 464,
+            },
+            ["narrative"] = "Die Bedrohung durch die Dragonmaw reicht weit über Dun Algaz hinaus. Valstag Ironjaw weiß, dass Captain Stoutfist dringend Freiwillige sucht. Geh zum Posten des Hauptmanns und lass dir erklären, was die Garnison gegen die Orcs unternehmen will. Wer schon einmal gegen die Dragonmaw gekämpft hat, ist dort mehr als willkommen, denn jede erfahrene Klinge zählt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Garnison von Menethil braucht jede helfende Hand.",
+            ["title"] = "Meldung bei Captain Stoutfist",
+            ["zone"] = "Sumpfland",
+        },
         [4730] = {
             ["chain"] = {
                 ["prev"] = 4681,
@@ -10871,6 +11274,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Echte Dracheneier für Tinkee.",
             ["title"] = "Eiersammlung",
             ["zone"] = "Brennende Steppe",
+        },
+        [474] = {
+            ["chain"] = {
+                ["prev"] = 465,
+            },
+            ["narrative"] = "Die Katapulte liegen in Trümmern, doch Häuptling Nek'rosh befehligt seine Truppen weiterhin. Solange er lebt, werden die Dragonmaw nicht von Menethil ablassen. Dringe zu ihm vor, besiege den Häuptling und bring Nek'roshs Kopf zu Captain Stoutfist. Die Garnison braucht einen eindeutigen Beweis, bevor sie aufatmen kann. Rechne mit erbittertem Widerstand seiner Krieger.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ohne seine Katapulte ist der Häuptling verwundbar.",
+            ["title"] = "Sieg über Nek'rosh",
+            ["zone"] = "Sumpfland",
         },
         [4740] = {
             ["narrative"] = "Ein Steckbrief in Auberdine nennt einen Murloc namens Gurgelbacke. Er soll für den Tod einer Schildwache verantwortlich sein und hinter mehreren Überfällen auf Frachtschiffe stecken. Der Rat von Auberdine hat ein Kopfgeld auf ihn ausgesetzt. Man vermutet, dass er die Murlochütten am Strand südlich des Dorfes verteidigt. Töte ihn und melde es Schildwache Glynda Nal'Shea.",
@@ -11212,6 +11626,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Schläfer von Ban'ethil schweben in Gefahr.",
             ["title"] = "Die Relikte des Erwachens",
             ["zone"] = "Teldrassil",
+        },
+        [484] = {
+            ["chain"] = {
+                ["next"] = 471,
+            },
+            ["narrative"] = "James Halloran verkauft seine Häute bis in ferne Häfen, doch die weichen Felle gehen ihm allmählich aus. Am besten eignen sich dafür junge Krokilisken, die am Wasser im Sumpfland leben. Zieh los, jag die jungen Tiere und bring dem Gerber einige ihrer Häute. Mit diesem Nachschub kann er seine Kundschaft weiter beliefern und seinen guten Ruf im Hafen von Menethil wahren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Gerber von Menethil braucht weiches Leder.",
+            ["title"] = "Häute junger Krokilisken",
+            ["zone"] = "Sumpfland",
         },
         [4841] = {
             ["chain"] = {
@@ -15143,6 +15568,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Zyklus der Wiedergeburt",
             ["zone"] = "Steinkrallengebirge",
         },
+        [631] = {
+            ["chain"] = {
+                ["next"] = 632,
+            },
+            ["narrative"] = "Nach der Explosion schickte Rhag Garmason den alten Rustlocke los, um die östliche Brücke des Thandol-Übergangs auszukundschaften. Seitdem sind Tage vergangen, ohne dass der Späher zurückgekehrt ist. Die Belagerung lässt keine Suchtrupps zu, deshalb bittet Rhag dich um Hilfe. Mach dich auf den Weg zur Brücke und finde heraus, wo Ol' Rustlocke geblieben ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Späher ist von der großen Brücke nicht zurückgekehrt.",
+            ["title"] = "Der Thandol-Übergang",
+            ["zone"] = "Sumpfland",
+        },
+        [632] = {
+            ["chain"] = {
+                ["next"] = 633,
+                ["prev"] = 631,
+            },
+            ["narrative"] = "Du hast Rustlocke gefunden, doch für ihn kommt jede Hilfe zu spät. Alles deutet auf einen Hinterhalt der Dunkeleisenzwerge hin. Neben dem Toten liegt ein Pergament, das er offenbar bei sich trug. Nimm es an dich und kehr zu Rhag Garmason zurück. Er muss die bittere Nachricht erfahren und sollte sich das Schriftstück genau ansehen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Was der Späher bei sich trug, könnte wichtig sein.",
+            ["title"] = "Der Thandol-Übergang",
+            ["zone"] = "Sumpfland",
+        },
         [6321] = {
             ["chain"] = {
                 ["next"] = 6323,
@@ -15188,6 +15636,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Nachschub fliegt zum Grabmal.",
             ["title"] = "Rückkehr zu Podrig",
             ["zone"] = "Silberwald",
+        },
+        [633] = {
+            ["chain"] = {
+                ["next"] = 634,
+                ["prev"] = 632,
+            },
+            ["narrative"] = "Das Pergament verrät, dass die Dunkeleisenzwerge ein weiteres Sprengstofflager angelegt haben, um auch den Rest der Brücke zu zerstören. Fällt der Thandol-Übergang, ist die wichtigste Versorgungslinie nach Norden gekappt, und Rustlockes Opfer wäre umsonst gewesen. Rhag Garmason bittet dich, das Lager aufzuspüren und zu vernichten, bevor die Zwerge es zünden können.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Rustlockes letzte Entdeckung darf nicht umsonst gewesen sein.",
+            ["title"] = "Der Thandol-Übergang",
+            ["zone"] = "Sumpfland",
+        },
+        [634] = {
+            ["chain"] = {
+                ["prev"] = 633,
+            },
+            ["narrative"] = "Die Verteidiger warten noch immer auf die Reserven aus Ironforge. Doch Rhag Garmason weiß von einem weiteren Lager der Allianz im Norden. Reise ins Arathihochland und such Captain Nials bei der Zuflucht auf. Wenn er Soldaten entbehren kann, ließe sich Dun Modr zurückerobern, und die Brücken könnten geschützt werden. Trag ihm Rhags Bitte mit allem Nachdruck vor.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Zwerge brauchen Verbündete jenseits der Brücke.",
+            ["title"] = "Hilfegesuch an die Allianz",
+            ["zone"] = "Sumpfland",
         },
         [6341] = {
             ["chain"] = {
@@ -15603,6 +16074,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Heilige Gegenstände in falschen Händen.",
             ["title"] = "Troll-Glücksbringer",
             ["zone"] = "Ashenvale",
+        },
+        [647] = {
+            ["narrative"] = "Foggy MacKreel hat Braumeister Bilger versprochen, eine Schuld mit einer Ladung seines Fusels zu begleichen. Dummerweise ist er eingeschlafen und hat wertvolle Zeit verloren. Nun droht er die vereinbarte Frist zu verpassen. Nimm den Fusel und bring ihn so schnell wie möglich zum Braumeister nach Southshore im Vorgebirge von Hillsbrad. Bilger wartet bestimmt schon ungeduldig auf seine Lieferung.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verschlafener Schuldner braucht einen schnellen Boten.",
+            ["title"] = "MacKreels Fusel",
+            ["zone"] = "Sumpfland",
         },
         [648] = {
             ["chain"] = {
@@ -20439,6 +20918,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Erinnerungen an Rockard",
             ["zone"] = "Verwüstete Lande",
         },
+        [87491] = {
+            ["narrative"] = "Die Dunkeleisenzwerge haben in Dun Modr einen Feuergeist beschworen und in einen Käfig gesperrt. Der gefangene Elementar verlangt seine Freiheit und brennt darauf, seine Flammen gegen seine Peiniger, ihr Pulver und ihre Festung zu richten. Befreie ihn und geleite ihn sicher aus Dun Modr hinaus. Danach erstattest du Roggo Harlbarrow Bericht über das, was du getan hast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "In Dun Modr lodert eine gefangene Flamme.",
+            ["title"] = "Funke der Freiheit",
+            ["zone"] = "Sumpfland",
+        },
         [87492] = {
             ["narrative"] = "Beim Sammeln sind Torwa Pathfinder Kristallgewächse im Un'Goro Krater aufgefallen, die nicht zum Boden des Kraters passen. Für einen Jäger, der im Leben hier einen Ausdruck der Erdenmutter sieht, ist alles Fremde ein Grund zur Sorge. In der Nähe hat er einen beschädigten Kristall gesehen, und bevor er Vermutungen anstellt, will er eine Probe untersuchen. Hol den Beschädigter blauer Kristall und bring ihn zu Torwa.",
             ["review"] = "checked",
@@ -20687,6 +21174,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Piraten vor der Küste.",
             ["title"] = "Südmeerfreibeuter",
             ["zone"] = "Brachland",
+        },
+        [88756] = {
+            ["narrative"] = "Dunkeleisenzwerge haben von einer Baustelle Sprengstoff gestohlen und in ihre Lager geschafft. Ashlan Stonesmirk, der Sprengstoffexperte von Dun Modr, will das gefährliche Material zurück, bevor die Diebe damit weiteres Unheil anrichten. Durchsuche die Lager der Dunkeleisenzwerge nach den rot markierten Fässern und bring drei davon zu ihm. Und geh bloß vorsichtig mit ihnen um.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gestohlener Sprengstoff in den falschen Händen ist brandgefährlich.",
+            ["title"] = "Vor dem großen Knall",
+            ["zone"] = "Sumpfland",
         },
         [888] = {
             ["chain"] = {
@@ -27807,6 +28302,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Reiten lernen",
             ["zone"] = "Wald von Elwynn",
         },
+        [97171] = {
+            ["narrative"] = "Unger Statforth hat edle Reitpferde, die auf neue Besitzer warten. Du hast genug Erfahrung gesammelt, um dein erstes eigenes Reittier zu wählen, und der Pferdezüchter lässt dir die Wahl. Sieh dir den Rappen, das braune Pferd, die kastanienbraune Stute und den Schecken genau an. Prüf Gang, Temperament und Fell, bevor du dich entscheidest. Ein gutes Pferd begleitet dich auf vielen Reisen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein eigenes Pferd ist der Traum vieler Reisender.",
+            ["title"] = "Euer erstes Pferd",
+            ["zone"] = "Sumpfland",
+        },
         [97188] = {
             ["narrative"] = "Einen Roboschreiter zu steuern ist mehr, als einen Hebel umzulegen, auch wenn die Gnome das gern behaupten. Binjy Featherwhistle sieht, wie viel Erfahrung du auf deinen Reisen gesammelt hast, und bietet dir an, dir gegen eine Gebühr das Reiten beizubringen. Hast du die Grundlagen gelernt, wartet Milli Featherwhistle darauf, dir deinen ersten Roboschreiter zu übergeben.",
             ["review"] = "checked",
@@ -28565,6 +29068,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ausgekreischt",
             ["zone"] = "Tausend Nadeln",
         },
+        [98072] = {
+            ["chain"] = {
+                ["next"] = 98240,
+                ["prev"] = 471,
+            },
+            ["narrative"] = "Krokilisken bringen James Halloran gutes Geld, doch die Schuppen junger Drachen versprechen weit mehr. Seinen Lehrling kann er für eine so gefährliche Arbeit unmöglich losschicken, deshalb wendet er sich an dich. In den Hügeln im Osten nisten Drachenwelpen. Sammle acht makellose Purpurschuppen von ihnen und bring sie dem Gerber in den Hafen von Menethil.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Gerber wittert ein Geschäft mit Drachenschuppen.",
+            ["title"] = "Krokis der Himmel",
+            ["zone"] = "Sumpfland",
+        },
         [98093] = {
             ["narrative"] = "Sulhasa wollte von Camp Taurajo aus nur einen Spaziergang machen, doch Hyänen und Sturmechsen schnitten ihr den Heimweg ab, und sie musste sich auf einen Baum retten. Nun sitzt sie in den Ästen, und unten streifen viel zu viele Tiere umher, um einen Sprint zu wagen. Räum die Fleischreißerpirscher und Sturmechsen rund um den Baum aus dem Weg, damit sie herunterklettern und sicher heimkehren kann.",
             ["review"] = "checked",
@@ -28618,6 +29133,26 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Blutende Schneide",
             ["zone"] = "Östliche Pestländer",
         },
+        [98166] = {
+            ["narrative"] = "Gregor MacVince hält einige Reitpferde bereit, die auf einen neuen Reiter warten. Endlich hast du genug Erfahrung gesammelt, um dir ein eigenes Reittier zuzulegen. Der Pferdezüchter lässt dir freie Hand: Sieh dir das braune Pferd, die kastanienbraune Stute und den Schecken in Ruhe an. Achte auf Gang, Wesen und Ausdauer, und entscheide dann, welches Tier dich künftig tragen soll.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Endlich ist die Zeit für ein eigenes Reittier gekommen.",
+            ["title"] = "Euer erstes Pferd",
+            ["zone"] = "Sumpfland",
+        },
+        [98189] = {
+            ["chain"] = {
+                ["next"] = 98190,
+                ["prev"] = 286,
+            },
+            ["narrative"] = "Die Menethil-Statuette war nie für Karl Boran bestimmt. Eigentlich sollte sie an Captain Stoutfist in der Burg Menethil gehen, doch das Unglück des Schiffes, das sie trug, machte die Lieferung zunichte. Karl bittet dich, zu Ende zu bringen, was die Besatzung nicht mehr konnte. Trag die Statuette hinauf zur Burg und übergib sie dem Hauptmann persönlich.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Statuette hat ihr eigentliches Ziel noch nicht erreicht.",
+            ["title"] = "Die Statue zurückbringen",
+            ["zone"] = "Sumpfland",
+        },
         [98192] = {
             ["narrative"] = "Krak fertigt in Brackenwall Rüstungen, und dafür braucht er die Schuppenhäute der Raptoren. Erschlagen kann der Oger die Biester selbst, doch seine Pranken sind zu groß und zermalmen die Bälge gleich mit. Du bist kleiner und geschickter. Die Raptoren jagen im Sumpf südlich des Dorfes, flink und bissig, also pass auf, dass du nicht selbst gefressen wirst. Bring Krak acht intakte Raptorbälge.",
             ["review"] = "checked",
@@ -28625,6 +29160,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Krak braucht Bälge ohne Löcher.",
             ["title"] = "Vorsichtig häuten",
             ["zone"] = "Marschen von Dustwallow",
+        },
+        [98197] = {
+            ["narrative"] = "Im Krieg plünderte die Horde Holz und Eisen aus Khaz Modan und rüstete damit die Flotte aus, die das Vorgebirge von Hillsbrad angriff. Ein Teil dieser Beute liegt bis heute im Hafen von Menethil. Valstag Ironjaw will sie zurückhaben, um die Stadt gegen die Dragonmaw zu stärken. Berge sechs Ladungen Holz und reichlich Eisen aus Khaz Modan und bring alles zu Valstag.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Im Hafen von Menethil liegt noch alte Kriegsbeute.",
+            ["title"] = "Kriegsbeute",
+            ["zone"] = "Sumpfland",
         },
         [982] = {
             ["chain"] = {
@@ -28653,6 +29196,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Welpenplage",
             ["zone"] = "Marschen von Dustwallow",
         },
+        [98208] = {
+            ["chain"] = {
+                ["next"] = 98209,
+            },
+            ["narrative"] = "Nord'el ist eine Blume, die auf dem Hyjal unter dem Mondlicht erblühte, und für die Nachtelfen von großer Bedeutung. Bei einem Schiffbruch ging sie verloren und liegt nun zwischen Trümmern, in denen sich Murlocs breitgemacht haben. Sylessa Duskwhisper bittet dich, sie aus diesen gefährlichen Gewässern zu bergen. Bring Nord'el wohlbehalten zu ihr in den Hafen von Menethil.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine heilige Blüte der Nachtelfen liegt zwischen Schiffstrümmern.",
+            ["title"] = "Blüte der Himmel",
+            ["zone"] = "Sumpfland",
+        },
+        [98209] = {
+            ["chain"] = {
+                ["prev"] = 98208,
+            },
+            ["narrative"] = "Sylessa Duskwhisper ist von ihrer Reise und dem ersten vergeblichen Versuch, die Blüte zwischen den Murlocs zu bergen, noch völlig erschöpft. Darum bittet sie dich, die Lieferung zu vollenden. Bring Nord'el zu Thundris Windwirker nach Auberdine in Dunkelküste. Im Hafen von Menethil legt ein Boot ab, das dich über das Meer dorthin bringt. Die Nachtelfen erwarten die heilige Blume sehnsüchtig.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die heilige Blüte muss über das Meer.",
+            ["title"] = "Blüte der Himmel",
+            ["zone"] = "Sumpfland",
+        },
         [98215] = {
             ["narrative"] = "Die Welpen setzen die Leute von Drazzit Dripvalve immer wieder in Brand, und Drazzit hat eine Theorie: Drachenschuppen müssen dem eigenen Feuer standhalten. Schutzkleidung daraus sollte also verhindern, dass noch jemand in Flammen aufgeht. Die Welpen werfen ihre dunklen Schuppen oft genug ab, und Drazzit zahlt für jede, die du findest. Bring zwanzig abgeworfene dunkle Drachenschuppen und hoffe, dass die Theorie stimmt.",
             ["review"] = "checked",
@@ -28661,6 +29226,45 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Wie Schuppen von den Augen",
             ["zone"] = "Marschen von Dustwallow",
         },
+        [98216] = {
+            ["chain"] = {
+                ["next"] = 98310,
+                ["prev"] = 299,
+            },
+            ["narrative"] = "Die zusammengesetzte Tafel erwähnt einen Wächter, der mit dem Goazstein verbunden ist, und ihre Hinweise auf die Alten Götter beunruhigen Ausgrabungsleiter Whelgar zutiefst. Irgendwo in der Nähe soll ein gewaltiges Konstrukt stehen, der Goazwärter. Benutze den Goazstein bei ihm, um die letzte Passage zu enthüllen, und bring den titanischen Schlüsselstein zu Whelgar. Sei gewarnt: Der Wächter wird sich womöglich zur Wehr setzen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Inschrift weist auf einen uralten Wächter hin.",
+            ["title"] = "Unsere Gegenwart verstehen",
+            ["zone"] = "Sumpfland",
+        },
+        [98221] = {
+            ["narrative"] = "Nach ihren Niederlagen schienen die Dragonmaw geschlagen, doch nun deutet alles darauf hin, dass sie erneut in den Krieg ziehen wollen. Captain Stoutfist muss wissen, welches Ziel sie als Nächstes ins Auge fassen. Schleich dich ins Angerfang-Lager, sieh dir ihre Angriffspläne an und vernichte alle vier Sätze. So gewinnst du wertvolle Hinweise und bremst zugleich den Vormarsch der Orcs.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Dragonmaw schmieden neue Pläne.",
+            ["title"] = "Aus der Asche",
+            ["zone"] = "Sumpfland",
+        },
+        [98223] = {
+            ["chain"] = {
+                ["prev"] = 98221,
+            },
+            ["narrative"] = "Das angesengte Zauberbuch enthält Bruchstücke von Ritualen rund um die Dämonenseele, ergänzt um Seiten, die offenbar mit Nek'roshs Bestrebungen zu tun haben. Besonders beunruhigend ist ein frischer Hinweis auf den Schattenrat. Eine solche Entdeckung darf nicht in einem Orclager verstauben. Bring das Buch zu Captain Stoutfist in den Hafen von Menethil, damit er erfährt, womit er es zu tun hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein halb verbranntes Buch birgt düstere Geheimnisse.",
+            ["title"] = "Macht der Gewohnheit",
+            ["zone"] = "Sumpfland",
+        },
+        [98230] = {
+            ["narrative"] = "Nach dem Krieg der drei Hämmer gründeten die Wildhammer-Zwerge in diesem Land Grim Batol, doch ihre Heimat hatte keinen Bestand. Captain Stoutfist hat gehört, dass Howin Kindfeather zu den Ersten gehört, die zurückgekehrt sind. Er lebt außerhalb von Menethil und könnte Hilfe gebrauchen. Folge der Straße östlich des Hafens von Menethil und halte nach ihm Ausschau.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Wildhammer-Zwerg ist in die Nähe seiner alten Heimat zurückgekehrt.",
+            ["title"] = "Dieses Land war ihr Land",
+            ["zone"] = "Sumpfland",
+        },
         [98231] = {
             ["narrative"] = "Fräulein Müffel, der Lastkodo von Drazzit Dripvalve, ist von Drachenwelpen übel angesengt worden, und das verängstigte Tier will sich nicht beruhigen. Solange das so bleibt, kann der Bau des Außenpostens nicht beginnen. Gizzix Grimegurgle hat gehört, dass Drachenwinde, ein Kraut aus der Gegend, Verbrennungen lindert. Sammle zehn Stück davon, damit der Schwanz des armen Tiers heilen kann.",
             ["review"] = "checked",
@@ -28668,6 +29272,37 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein angesengter Kodo braucht Linderung.",
             ["title"] = "Wirkstoff",
             ["zone"] = "Marschen von Dustwallow",
+        },
+        [98240] = {
+            ["chain"] = {
+                ["next"] = 98245,
+                ["prev"] = 98072,
+            },
+            ["narrative"] = "Das Geschäft mit den Welpenschuppen hat einen Abnehmer gefunden. Howin Kindfeather hat seinen Greifen mit einer Bestellung zu James Halloran geschickt, und der Gerber hat bereits eine purpurrote Kiste gepackt. Nun fehlt nur noch jemand, der sie ausliefert. Bring die Kiste zu Howin, der abseits der Straße östlich des Hafens von Menethil lebt, und schließ den Handel ab.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Bestellung kam per Greif, nun muss die Ware zum Kunden.",
+            ["title"] = "Purpurrote Kistenlieferung",
+            ["zone"] = "Sumpfland",
+        },
+        [98245] = {
+            ["chain"] = {
+                ["prev"] = 98240,
+            },
+            ["narrative"] = "Howin Kindfeather will aus den Schuppen ein Geflecht weben, das Drachenfeuer standhält. Doch gerade ihre Härte macht die Arbeit so mühsam, denn gewöhnliche Werkzeuge kommen nicht hindurch. Howin glaubt, dass die Schneidezähne der Scharfzahnraptoren die Schuppen durchstechen könnten. Sammle zehn Scharfzahnschneidezähne und bring sie ihm, damit er seine Ausrüstung fertigstellen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Drachenschuppen sind schwer zu bearbeiten, aber nicht unmöglich.",
+            ["title"] = "Scharfzahnschneiderei",
+            ["zone"] = "Sumpfland",
+        },
+        [98246] = {
+            ["narrative"] = "Für seinen Plan braucht Howin Kindfeather seinen Greifen satt und gut gelaunt. Einen hungrigen, gereizten Greifen zu reiten, wäre mehr als leichtsinnig. Howin schwört auf große, unversehrte Raptoreneier mit kräftigem Dotter. Sammle zwölf perfekte Scharfzahneier aus den Nestern der Raptoren und bring sie ihm. Pass gut auf, denn die Eltern verteidigen ihre Gelege mit Klauen und Zähnen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein hungriger Greif ist ein schlechter Reisegefährte.",
+            ["title"] = "Harte Zeiten",
+            ["zone"] = "Sumpfland",
         },
         [98247] = {
             ["narrative"] = "Du hast ein Versandetikett gefunden, das einst an einer Kiste hing. Woher die Lieferung stammt, lässt sich noch lesen, doch der Name des Empfängers ist verblasst. Die Handelskommission von Azeroth bittet darum, leere Kisten und nicht zugestellte Sendungen zurückzubringen, und zahlt für die Mühe eine Entschädigung. Bring das Etikett zum Handelszentrum der Kommission im Rotkammgebirge, wo sich Marcy Baker der Sache annimmt.",
@@ -28695,6 +29330,56 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Jemand steckt im Wald fest und verliert die Geduld.",
             ["title"] = "Keine Rückkehr",
             ["zone"] = "Thunder Bluff",
+        },
+        [98282] = {
+            ["narrative"] = "Caitlin Grassman will sich bald wieder in die giftigen Sümpfe wagen, doch vorher braucht sie ein Gegengift. Die wichtigste Zutat stammt von einer Spinne: eine Pirscherdrüse aus dem Thelgenfelsen. Geh hinein, erlege die Pirscher und such nach einer Drüse, die im Kampf nicht geplatzt ist. Nur wenn sie unversehrt ankommt, bleibt ihr kostbarer Inhalt erhalten. Bring sie zu Caitlin in den Hafen von Menethil.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ohne Gegengift wagt sich eine Alchimistin nicht mehr in den Sumpf.",
+            ["title"] = "Alchimistische Gefahren",
+            ["zone"] = "Sumpfland",
+        },
+        [98283] = {
+            ["chain"] = {
+                ["prev"] = 275,
+            },
+            ["narrative"] = "Ein Raptor namens Metzel scheint vor Krankheit den Verstand verloren zu haben, und selbst die anderen Raptoren fürchten ihn. Rethiel der Sumpfhüter will diese Störung der natürlichen Ordnung beenden. Das kranke Fleisch einer heimtückischen Moderklaue kann die Bestie aus ihrem Versteck locken. Besorg dir den Köder, stelle Metzel und bring Metzels Kopf zum Sumpfhüter in den Grünen Gürtel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Selbst Raptoren fürchten diese Bestie.",
+            ["title"] = "Gemetzel",
+            ["zone"] = "Sumpfland",
+        },
+        [98291] = {
+            ["chain"] = {
+                ["next"] = 98297,
+            },
+            ["narrative"] = "Howin Kindfeather will nach Grim Batol zurückkehren, um seine alte Heimat zurückzuerobern oder wenigstens zu erfahren, was aus ihr geworden ist. Doch die Truppen der Dragonmaw versperren jeden Zugang. Zieh in die Zuflucht der Dragonmaw und lichte ihre Reihen: Pioniere, Seelenbinder und Infiltratoren der Orcs müssen fallen. Erst dann kann Howin seinen Plan weiterverfolgen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Weg nach Grim Batol führt durch die Reihen der Dragonmaw.",
+            ["title"] = "Tod den Dragonmaw",
+            ["zone"] = "Sumpfland",
+        },
+        [98293] = {
+            ["narrative"] = "Hier in der Zuflucht der Dragonmaw horten die Orcs Waffen, mit denen sie noch viele weitere Krieger ausrüsten könnten. Wenn du ihnen den Vorrat abnimmst, bevor er verteilt wird, schwächst du ihre Vorbereitungen erheblich. Sammle dreißig Waffen der Dragonmaw ein und bring sie zu Captain Stoutfist in die Burg Menethil. Dort kommt das Kriegsgerät in bessere Hände.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Waffenlager der Orcs wartet auf ungebetene Gäste.",
+            ["title"] = "Erzwungene Abrüstung",
+            ["zone"] = "Sumpfland",
+        },
+        [98297] = {
+            ["chain"] = {
+                ["next"] = 98300,
+                ["prev"] = 98291,
+            },
+            ["narrative"] = "Howin Kindfeather hat beobachtet, wie die Hexenmeister der Dragonmaw eine rote Drachenbrut unterwerfen, und er weigert sich, einen weiteren Kreislauf der Versklavung hinzunehmen. Zieh zu den Toren der Dragonmaw, durchkreuze das Treiben der Hexenmeister und erlöse die unterjochte Drachenbrut von ihrem Leid. Es ist eine grausame Gnade, doch für das gequälte Geschöpf die einzige, die bleibt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Dragonmaw greifen wieder nach der Macht der Drachen.",
+            ["title"] = "Den Kreislauf durchbrechen",
+            ["zone"] = "Sumpfland",
         },
         [98298] = {
             ["chain"] = {
@@ -28728,6 +29413,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Tüftler in Auberdine braucht Hilfe bei seinen eigenwilligen Apparaten.",
             ["title"] = "Dröhnkiste 827",
             ["zone"] = "Dunkelküste",
+        },
+        [98310] = {
+            ["chain"] = {
+                ["next"] = 98313,
+                ["prev"] = 98216,
+            },
+            ["narrative"] = "Vier gewaltige Golems tragen dieselben Namen wie die fehlenden Abschnitte des Goazsteins: Ados, Modr, Golm und Neru. Ausgrabungsleiter Whelgar vermutet, dass in ihnen weitere Inschriften verborgen sind. Such die Konstrukte überall im Sumpfland, benutze den Goazstein in ihrer Nähe und bring Whelgar ihre Herzen. Die Spur führt quer durch das Land, und jeder Golem dürfte sich wehren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Vier Golems hüten die nächsten Antworten.",
+            ["title"] = "Ein Blick in unsere Zukunft",
+            ["zone"] = "Sumpfland",
         },
         [98319] = {
             ["chain"] = {
@@ -28930,6 +29627,25 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Gute Nachricht für die Ältesten von Thunder Bluff.",
             ["title"] = "Thunderhorns Bericht",
             ["zone"] = "Mulgore",
+        },
+        [98459] = {
+            ["narrative"] = "Tom \"Halbfisch\" Wilson hat mit Bart Tidewater noch eine Rechnung offen. Bart nennt sich gern Kapitän, dabei ist er nach Toms Worten keiner, und beim Poker soll er obendrein betrogen haben. Tom drückt dir ein Geschenk in die Hand. Übergib es Bart im Hafen von Menethil und sag ihm ruhig, von wem es stammt. Er soll wissen, dass Tom nichts vergessen hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zwischen zwei Seebären herrscht dicke Luft.",
+            ["title"] = "Tugendhaft? Von wegen!",
+            ["zone"] = "Sumpfland",
+        },
+        [98461] = {
+            ["chain"] = {
+                ["next"] = 305,
+            },
+            ["narrative"] = "Archäologin Hollee hat einst gemeinsam mit Tarrel Rockweaver studiert, bevor sich ihre Wege trennten. Dass er inzwischen verheiratet ist, hat ihre Zuneigung kaum gedämpft. Hollee bittet dich, ihm eine Nachricht zu überbringen und nachzusehen, wie es ihm geht. Reise ins Sumpfland und suche Tarrel in der Nähe des Hafens von Menethil. Vielleicht freut er sich über ein Lebenszeichen aus alten Tagen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Archäologin denkt noch oft an einen alten Studienfreund.",
+            ["title"] = "Unerwiderte Liebe",
+            ["zone"] = "Sumpfland",
         },
         [98477] = {
             ["chain"] = {
