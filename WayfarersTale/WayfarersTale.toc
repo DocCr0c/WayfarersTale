@@ -20,6 +20,8 @@ QuestAPI.lua
 Data.lua
 History.lua
 Companions.lua
+AchievementData.lua
+Achievements.lua
 Focus.lua
 Adapters.lua
 Adapters\RestedXP.lua

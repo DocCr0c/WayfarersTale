@@ -73,7 +73,10 @@ function Zones:Check(now)
     if self.note and self.note:IsShown() then return end
     if ns.Call(InCombatLockdown) or ns.Call(UnitOnTaxi, "player") then return end -- asked again afterwards
     local name, intro = current()
-    if name and not self.seen[name] and self:Show(name, intro) then self.seen[name] = time() end
+    if name and not self.seen[name] and self:Show(name, intro) then
+        self.seen[name] = time()
+        ns.Fire(ns.Events.ZONE_SEEN, name)
+    end
 end
 
 -- /wt zone: the introduction of the zone the player is in, seen or not.

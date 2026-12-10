@@ -167,6 +167,12 @@ function M.new(options)
     env.UnitIsUnit = function(a, b) return a == b or b == "player" and (member(a) or {}).me == true end
     env.UnitIsVisible = function(unit) local who = member(unit); return who ~= nil and who.visible == true end
     env.UNKNOWNOBJECT = "Unknown"
+    -- The player: options.race/class (IDs), options.faction; world.completed = { [questID] = true }.
+    world.completed = options.completed or {}
+    env.C_QuestLog.IsQuestFlaggedCompleted = function(questID) return world.completed[questID] or nil end
+    env.UnitRace = function() return "Orc", "Orc", options.race or 2 end
+    env.UnitClass = function() return "Shaman", "SHAMAN", options.class or 7 end
+    env.UnitFactionGroup = function() return options.faction or "Horde", options.faction or "Horde" end
     env.C_SuperTrack = { GetSuperTrackedQuestID = function() return world.superTracked or 0 end }
     -- Short timers run when an event is done (world.flush); long ones only on world.wait().
     env.C_Timer = { After = function(delay, fn)

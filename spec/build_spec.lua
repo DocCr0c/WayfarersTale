@@ -191,4 +191,20 @@ describe("build script", function()
         assert.same({ 1, 0, 0, 1, 0, 0 }, results)
         assert.is_nil(io.open(root .. "WayfarersTale_Data_deDE/Data.lua"))
     end)
+
+    it("writes the achievement facts without any story text", function()
+        local stories = { [1] = { area = "durotar", chain = { next = 2 } }, [2] = { area = "durotar" },
+            [3] = { area = "deadmines" } }
+        local imported = { quests = { [1] = { races = 178, exclusive = { 9 } }, [3] = { breadcrumb = true } } }
+        local text = Build.AchievementData({ kinds = { dungeon = { "deadmines" } } }, stories, imported,
+            { deDE = {}, enUS = {} }, "/nonexistent/")
+        local ns = {}
+        assert(loadstring(text))("WayfarersTale", ns)
+        local data = ns.AchievementData
+        assert.same({ "durotar", 178, 0, false, { 9 } }, data.quests[1])
+        assert.same({ "deadmines", 0, 0, true }, data.quests[3])
+        assert.same({ durotar = "zone", deadmines = "dungeon" }, data.areas)
+        assert.same({ { 1, 2 } }, data.chains)
+        assert.is_nil(text:find("narrative"))
+    end)
 end)
