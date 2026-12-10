@@ -22,6 +22,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:10717"] = "Kim'Jael's Compass",
         ["item:10718"] = "Kim'Jael's Wizzlegoober",
         ["item:10722"] = "Kim'Jael's Stuffed Chicken",
+        ["item:10958"] = "Hilary's Necklace",
         ["item:10999"] = "Ironfel",
         ["item:11018"] = "Un'Goro Soil",
         ["item:11058"] = "Sha'ni's Nose-Ring",
@@ -77,6 +78,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:12402"] = "Ancient Egg",
         ["item:12530"] = "Spire Spider Egg",
         ["item:1256"] = "Crystal Kelp Frond",
+        ["item:1260"] = "Tharil'zun's Head",
+        ["item:1262"] = "Keg of Thunderbrew Lager",
         ["item:12731"] = "Pristine Hide of the Beast",
         ["item:12735"] = "Frayed Abomination Stitching",
         ["item:12738"] = "Dalson Outhouse Key",
@@ -93,6 +96,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:12955"] = "Redpath's Shield",
         ["item:12956"] = "Skull of Horgus",
         ["item:12957"] = "Shattered Sword of Marduk",
+        ["item:1309"] = "Oslow's Toolbox",
         ["item:13172"] = "Siabi's Premium Tobacco",
         ["item:13174"] = "Plagued Flesh Sample",
         ["item:13176"] = "Scourge Data",
@@ -149,6 +153,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:19023"] = "Katoom's Best Lure",
         ["item:19034"] = "Lard's Lunch",
         ["item:1931"] = "Huge Gnoll Claw",
+        ["item:1939"] = "Skin of Sweet Rum",
+        ["item:1941"] = "Cask of Merlot",
+        ["item:1942"] = "Bottle of Moonshine",
         ["item:20019"] = "Tooth of Morphaz",
         ["item:20028"] = "Glittering Dust",
         ["item:20029"] = "Enchanted Coral",
@@ -350,8 +357,11 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:3564"] = "Shipment of Iron",
         ["item:3575"] = "Iron Bar",
         ["item:3601"] = "Syndicate Missive",
+        ["item:3614"] = "Yowler's Paw",
         ["item:3616"] = "Mind's Eye",
         ["item:3626"] = "Head of Baron Vardus",
+        ["item:3631"] = "Bellygrub's Tusk",
+        ["item:3632"] = "Fangore's Paw",
         ["item:3657"] = "Hillsbrad Town Registry",
         ["item:3692"] = "Hillsbrad Human Skull",
         ["item:3693"] = "Humbert's Sword",
@@ -509,6 +519,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10667"] = "Chromie",
         ["npc:10678"] = "Plagued Hatchling",
         ["npc:1068"] = "Gorn",
+        ["npc:1070"] = "Deputy Feldon",
         ["npc:1073"] = "Ashlan Stonesmirk",
         ["npc:10737"] = "Shy-Rotam",
         ["npc:10738"] = "High Chief Winterfall",
@@ -1085,6 +1096,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:256083"] = "Riaani Nightwind",
         ["npc:256222"] = "Ketharas",
         ["npc:256247"] = "Belathaan Brightwish",
+        ["npc:256390"] = "Marcy Baker",
         ["npc:256418"] = "Krom'rosh",
         ["npc:256626"] = "Fennar Mossmane",
         ["npc:256627"] = "Elder Mistpaw",
@@ -1154,6 +1166,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:262399"] = "Gelinda Coppergleam",
         ["npc:262473"] = "Cinderscale Whelp",
         ["npc:262477"] = "Cinderscale Warrior",
+        ["npc:263"] = "Lord Ello Ebonlocke",
         ["npc:263113"] = "Myriaal Mistwake",
         ["npc:263190"] = "Tan'jani",
         ["npc:263316"] = "Picked Carcass",
@@ -1310,6 +1323,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3063"] = "Krang Stonehoof",
         ["npc:3065"] = "Yaw Sharpmane",
         ["npc:3066"] = "Narm Skychaser",
+        ["npc:313"] = "Theocritus",
         ["npc:3139"] = "Gar'Thok",
         ["npc:3140"] = "Lar Prowltusk",
         ["npc:3142"] = "Orgnil Soulscar",
@@ -1356,27 +1370,33 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3390"] = "Apothecary Helbrim",
         ["npc:3391"] = "Gazlowe",
         ["npc:3407"] = "Sian'dur",
+        ["npc:341"] = "Foreman Oslow",
         ["npc:3412"] = "Nogg",
         ["npc:3413"] = "Sovik",
         ["npc:3418"] = "Kirge Sternhorn",
         ["npc:3419"] = "Apothecary Zamah",
+        ["npc:342"] = "Martie Jainrose",
         ["npc:3421"] = "Feegly the Exiled",
         ["npc:3428"] = "Korran",
         ["npc:3429"] = "Thork",
+        ["npc:343"] = "Chef Breanna",
         ["npc:3430"] = "Mangletooth",
         ["npc:3432"] = "Mankrik",
         ["npc:3433"] = "Tatternack Steelforge",
+        ["npc:344"] = "Magistrate Solomon",
         ["npc:3441"] = "Melor Stonehoof",
         ["npc:3442"] = "Sputtervalve",
         ["npc:3446"] = "Mebok Mizzyrix",
         ["npc:3448"] = "Tonga Runetotem",
         ["npc:3449"] = "Darsok Swiftdagger",
         ["npc:3453"] = "Wharfmaster Dizzywig",
+        ["npc:346"] = "Barkeep Daniels",
         ["npc:3464"] = "Gazrog",
         ["npc:3465"] = "Gilthares Firebough",
         ["npc:3483"] = "Jahan Hawkwing",
         ["npc:3484"] = "Kil'hala",
         ["npc:3489"] = "Zargh",
+        ["npc:349"] = "Corporal Keeshan",
         ["npc:3514"] = "Tenaron Stormgrip",
         ["npc:3515"] = "Corithras Moonrage",
         ["npc:3516"] = "Arch Druid Fandral Staghelm",
@@ -1409,6 +1429,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3692"] = "Volcor",
         ["npc:3693"] = "Terenthis",
         ["npc:3701"] = "Tharnariun Treetender",
+        ["npc:379"] = "Darcy",
+        ["npc:381"] = "Dockmaster Baren",
+        ["npc:382"] = "Marshal Marris",
         ["npc:383"] = "Jason Mathers",
         ["npc:3836"] = "Mountaineer Pebblebitty",
         ["npc:3838"] = "Vesprystus",
@@ -1431,6 +1454,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4074"] = "XT:9",
         ["npc:40833"] = "Tiala Whitemane",
         ["npc:4092"] = "Lariia",
+        ["npc:415"] = "Verner Osgood",
         ["npc:41861"] = "Fayran Elthas",
         ["npc:4198"] = "Braelyn Firehand",
         ["npc:4200"] = "Laird",
@@ -1469,6 +1493,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4629"] = "Trackmaster Zherin",
         ["npc:4630"] = "Pozzik",
         ["npc:4631"] = "Wharfmaster Lozgil",
+        ["npc:464"] = "Guard Parker",
+        ["npc:466"] = "General Marcus Jonathan",
         ["npc:4706"] = "Razzeric",
         ["npc:4708"] = "Shreev",
         ["npc:4709"] = "Zamek",
@@ -1494,6 +1520,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:49808"] = "Grenhild Darktalon",
         ["npc:4983"] = "Ogron",
         ["npc:5087"] = "Do'gol",
+        ["npc:514"] = "Smith Argus",
         ["npc:5204"] = "Apothecary Zinge",
         ["npc:523"] = "Thor",
         ["npc:5353"] = "Itharius",
@@ -1671,10 +1698,14 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:878"] = "Scout Galiaan",
         ["npc:8888"] = "Franclorn Forgewright",
         ["npc:8929"] = "Princess Moira Bronzebeard",
+        ["npc:8962"] = "Hilary",
+        ["npc:8965"] = "Shawn",
+        ["npc:900"] = "Bailiff Conacher",
         ["npc:9017"] = "Lord Incendius",
         ["npc:9019"] = "Emperor Dagran Thaurissan",
         ["npc:9020"] = "Commander Gor'shak",
         ["npc:9026"] = "Overmaster Pyron",
+        ["npc:903"] = "Guard Howe",
         ["npc:9033"] = "General Angerforge",
         ["npc:9076"] = "Ghede",
         ["npc:9077"] = "Warlord Goretooth",
@@ -1757,6 +1788,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["object:661778"] = "Statue of Malorne",
         ["object:676059"] = "Ancient Hilt",
         ["zone:1"] = "Dun Morogh",
+        ["zone:10"] = "Duskwood",
         ["zone:11"] = "the Wetlands",
         ["zone:12"] = "Elwynn Forest",
         ["zone:130"] = "Silverpine Forest",
@@ -2709,6 +2741,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Test of Faith",
             ["zone"] = "Thousand Needles",
         },
+        [115] = {
+            ["chain"] = {
+                ["prev"] = 20,
+            },
+            ["narrative"] = "The Blackrock spellcasters carry Midnight Orbs steeped in demonic magic, and they use them to deadly effect against the defenders. Marshal Marris wants these foul tools taken off the battlefield and safely destroyed. Take three Midnight Orbs from the orcs and bring them to the marshal. Every orb you seize robs the enemy of a dangerous advantage.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Shadow Magic",
+            ["zone"] = "the Redridge Mountains",
+        },
         [1150] = {
             ["chain"] = {
                 ["next"] = 1151,
@@ -2773,6 +2815,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Test of Lore",
             ["zone"] = "Thousand Needles",
+        },
+        [116] = {
+            ["narrative"] = "The war with the orcs has held up deliveries to the Lakeshire inn, and Barkeep Daniels watches his shelves empty with growing worry. Right now, of all times, folk need a drink to steady their nerves. Find him a Keg of Thunderbrew Lager, a Cask of Merlot, a Bottle of Moonshine and a Skin of Sweet Rum. You will not find them all in one place, so prepare for a bit of a journey before the taps flow again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Dry Times",
+            ["zone"] = "the Redridge Mountains",
         },
         [1160] = {
             ["chain"] = {
@@ -2904,6 +2953,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Goblin Sponsorship",
             ["zone"] = "Thousand Needles",
         },
+        [118] = {
+            ["chain"] = {
+                ["next"] = 119,
+            },
+            ["narrative"] = "Verner Osgood has used so much iron outfitting the guards of Lakeshire that none is left to shoe the horses in the stable. Without new horseshoes the animals will not get far, and in wartime a good horse is beyond price. Take Verner's note to Smith Argus in Goldshire, in Elwynn Forest, and hope the smith can spare a shipment.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Price of Shoes",
+            ["zone"] = "the Redridge Mountains",
+        },
         [1180] = {
             ["chain"] = {
                 ["next"] = 1181,
@@ -3011,6 +3070,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Safety First",
             ["zone"] = "Thousand Needles",
         },
+        [119] = {
+            ["chain"] = {
+                ["prev"] = 118,
+            },
+            ["narrative"] = "Smith Argus has carefully packed the horseshoes Verner Osgood needs so badly into a crate. On top he has fastened a note that Verner should be sure to read. Bring the crate back to the Redridge Mountains and hand it to Verner. Then the horses in the stable can finally be shod again, and Lakeshire has one less worry.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Verner",
+            ["zone"] = "the Redridge Mountains",
+        },
         [1190] = {
             ["chain"] = {
                 ["next"] = 1194,
@@ -3097,6 +3166,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The People's Militia",
             ["zone"] = "Westfall",
         },
+        [120] = {
+            ["chain"] = {
+                ["next"] = 121,
+            },
+            ["narrative"] = "Blackrock orcs and gnolls press Lakeshire from every side, and its defenders cannot hold out much longer. Magistrate Solomon has written an urgent report pleading for reinforcements. Carry it to General Marcus Jonathan in Stormwind City and waste no time on the road. Once the general has read it, the magistrate wants you back in Lakeshire as quickly as possible, bringing whatever answer the capital is willing to give.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Messenger to Stormwind",
+            ["zone"] = "the Redridge Mountains",
+        },
         [1201] = {
             ["chain"] = {
                 ["next"] = 1202,
@@ -3145,6 +3224,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Jarl Needs Eyes",
             ["zone"] = "Dustwallow Marsh",
         },
+        [121] = {
+            ["chain"] = {
+                ["prev"] = 120,
+            },
+            ["narrative"] = "In Stormwind City, General Marcus Jonathan has read the report from Lakeshire, but he cannot commit troops on his own authority, and the crown has yet to answer. So that Magistrate Solomon is not left waiting in silence, the general has written him a letter of his own. Carry the reply back to Lakeshire and place it in the magistrate's hands. Every day the town waits for word is another day its defenders fight alone.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Messenger to Stormwind",
+            ["zone"] = "the Redridge Mountains",
+        },
         [1218] = {
             ["chain"] = {
                 ["next"] = 1206,
@@ -3154,6 +3243,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Soothing Spices",
             ["zone"] = "Dustwallow Marsh",
+        },
+        [122] = {
+            ["chain"] = {
+                ["prev"] = 119,
+            },
+            ["narrative"] = "The horseshoes from Goldshire must be paid for, and Verner Osgood has an idea how to settle the debt. The underbelly scales of black dragon whelps are prized among smiths, and whatever is left over could even be worked into something useful for you. Hunt the Black Dragon Whelps in the hills and bring Verner six Underbelly Whelp Scales.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Underbelly Scales",
+            ["zone"] = "the Redridge Mountains",
         },
         [1221] = {
             ["narrative"] = "Blueleaf tubers grow deep underground in Razorfen Kraul and are hard to find, but Mebok Mizzyrix pays well for the rare delicacy. He provides a crate with holes, a command stick and an owner's manual for Snufflenose gophers. Let a gopher sniff out the tubers in the Kraul, then bring Mebok six of them along with the crate and the stick.",
@@ -3190,6 +3289,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Severed Head",
             ["zone"] = "Dustwallow Marsh",
         },
+        [124] = {
+            ["chain"] = {
+                ["next"] = 126,
+                ["prev"] = 119,
+            },
+            ["narrative"] = "As if the orc raids were not enough, Verner Osgood must also fear for his horses. Gnolls lurk along the northern ridge and seize any animal that strays too far from the stable. Head into the hills and slay ten Redridge Brutes and eight Redridge Mystics. Once their ranks thin, Verner can let his horses graze in peace again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Baying of Gnolls",
+            ["zone"] = "the Redridge Mountains",
+        },
         [1240] = {
             ["chain"] = {
                 ["prev"] = 1239,
@@ -3200,6 +3310,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Troll Witchdoctor",
             ["zone"] = "Dustwallow Marsh",
         },
+        [125] = {
+            ["narrative"] = "Foreman Oslow badly needs his tools to rebuild Lakeshire. With the bridge broken, they were sent across the lake by boat, but orcs attacked the boat and the box sank. Now Oslow's Toolbox lies somewhere on the bottom of Lake Everstill. Dive down and bring it up before your breath runs out. Without his tools, the foreman cannot drive a single nail.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Lost Tools",
+            ["zone"] = "the Redridge Mountains",
+        },
         [1251] = {
             ["chain"] = {
                 ["next"] = 1321,
@@ -3209,6 +3326,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Black Shield",
             ["zone"] = "Dustwallow Marsh",
+        },
+        [126] = {
+            ["chain"] = {
+                ["prev"] = 124,
+            },
+            ["narrative"] = "The gnolls still hunt the hills above Lakeshire, led by a pack leader named Yowler. Verner Osgood hopes the pack will scatter once its leader falls. Track down Yowler, defeat him and bring Verner Yowler's Paw as proof. Then perhaps the horses in the stable can finally rest easy, and the hills will no longer belong to the gnolls.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Howling in the Hills",
+            ["zone"] = "the Redridge Mountains",
         },
         [1261] = {
             ["chain"] = {
@@ -3245,6 +3372,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Lieutenant Paval Reethe",
             ["zone"] = "Dustwallow Marsh",
         },
+        [127] = {
+            ["narrative"] = "The customers of Dockmaster Baren are asking for Spotted Sunfish, but his stock has run dry. Lake Everstill is full of them; you only need to get them out. Whether you cast a line yourself or take the catch from the murlocs along the shore makes no difference to the dockmaster. Bring him ten sunfish, and his regulars in Lakeshire will be content again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Selling Fish",
+            ["zone"] = "the Redridge Mountains",
+        },
         [1270] = {
             ["narrative"] = "\"Stinky\" Ignatz is glad to meet someone who isn't trying to eat him. Mebok Mizzyrix of Ratchet paid him well to gather bogbean leaves for a potion, but the creatures of the swamp surrounded him before he found any. Now he needs someone to watch his back while he searches.",
             ["review"] = "checked",
@@ -3272,6 +3406,23 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Black Shield",
             ["zone"] = "Dustwallow Marsh",
         },
+        [128] = {
+            ["narrative"] = "The authorities of Lakeshire have placed a bounty on the orcs occupying the Redridge Mountains. Their reports name the Blackrock Champions as the leaders of each unit, and striking them weakens the whole force. Guard Howe pays out the reward. Slay fifteen Blackrock Champions, then return to him. They are tough, well-armored fighters, so do not go in lightly.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Blackrock Bounty",
+            ["zone"] = "the Redridge Mountains",
+        },
+        [129] = {
+            ["chain"] = {
+                ["next"] = 130,
+            },
+            ["narrative"] = "At the Lakeshire inn, Darcy has packed a lunch for Guard Parker. The guard patrols the road to Darkshire, and with gnolls and orcs roaming the hills, she dare not walk out there alone. Bring Parker his meal while it is still warm. To Darcy it is a small kindness, but to a hungry guard on a lonely road it is worth more than any coin.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Free Lunch",
+            ["zone"] = "the Redridge Mountains",
+        },
         [13] = {
             ["chain"] = {
                 ["next"] = 14,
@@ -3282,6 +3433,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The People's Militia",
             ["zone"] = "Westfall",
+        },
+        [130] = {
+            ["chain"] = {
+                ["next"] = 131,
+                ["prev"] = 129,
+            },
+            ["narrative"] = "Darcy's lunch has clearly touched Guard Parker, and he would like to return the favor. Flowers would be just the thing, but he cannot leave his post. Visit Martie Jainrose, the herbalist in Lakeshire, and ask her to put together a fitting bouquet. Parker begs your discretion: the herbalist need not know who is sending the flowers, nor for whom they are meant.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Visit the Herbalist",
+            ["zone"] = "the Redridge Mountains",
+        },
+        [131] = {
+            ["chain"] = {
+                ["prev"] = 130,
+            },
+            ["narrative"] = "With a smile that suggests she guessed the secret long ago, Martie Jainrose has chosen daffodils for the bouquet, fresh and bright yellow. She asks no further questions. Only the last step remains: bring the bouquet to Darcy at the Lakeshire inn. Whether you tell her who sent the flowers is best left to your own good sense.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Delivering Daffodils",
+            ["zone"] = "the Redridge Mountains",
         },
         [132] = {
             ["chain"] = {
@@ -3714,12 +3886,33 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Atal'ai Exile",
             ["zone"] = "the Swamp of Sorrows",
         },
+        [143] = {
+            ["chain"] = {
+                ["next"] = 144,
+                ["prev"] = 121,
+            },
+            ["narrative"] = "Magistrate Solomon cannot wait forever for soldiers from Stormwind, so he turns to another hope. In Westfall, Gryan Stoutmantle has raised a People's Militia from farmers and displaced folk, proof that ordinary people can defend their own land. The magistrate has written him a plea for help. Take the letter to Westfall and hand it to Stoutmantle in person. Perhaps those who know hardship themselves will answer where the capital has stayed silent.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Messenger to Westfall",
+            ["zone"] = "the Redridge Mountains",
+        },
         [1430] = {
             ["narrative"] = "Diners in Orgrimmar pay well for the meat of the huge crawlers on the coast. If you're heading to the beach anyway, Dar will buy ten monstrous crawler legs from you and ship them to the capital.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Fresh Meat",
             ["zone"] = "the Swamp of Sorrows",
+        },
+        [144] = {
+            ["chain"] = {
+                ["prev"] = 143,
+            },
+            ["narrative"] = "Gryan Stoutmantle reads the plea from Lakeshire with a grave face. His militia is fighting its own war in Westfall against the Defias Brotherhood, with no pay and little help from the capital. He sincerely regrets the plight of the town on Lake Everstill and has written out his answer with care. Carry the letter back to Magistrate Solomon and tell him what you have seen of the struggle in Westfall.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Messenger to Westfall",
+            ["zone"] = "the Redridge Mountains",
         },
         [1444] = {
             ["chain"] = {
@@ -3748,6 +3941,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Jammal'an the Prophet",
             ["zone"] = "the Temple of Atal'Hakkar",
+        },
+        [145] = {
+            ["chain"] = {
+                ["next"] = 146,
+                ["prev"] = 144,
+            },
+            ["narrative"] = "Neither Stormwind nor Westfall has come to Lakeshire's aid, but Magistrate Solomon refuses to give up. In Duskwood, the Night Watch of Darkshire holds the darkness at bay, and Lord Ello Ebonlocke, lord of that town, might be able to spare some of its guards. Take the magistrate's letter to him as quickly as you can. The road through Duskwood is dangerous, with wolves, spiders and worse lurking among the dead trees.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Messenger to Darkshire",
+            ["zone"] = "the Redridge Mountains",
+        },
+        [146] = {
+            ["chain"] = {
+                ["prev"] = 145,
+            },
+            ["narrative"] = "Lord Ello Ebonlocke has read the letter from Lakeshire and knows all too well what it means to be forgotten by the kingdom. Darkshire, too, waited in vain for help from Stormwind, and every member of the Night Watch is needed to guard the town against the horrors of the forest. The lord has set down his answer in writing. Carry it back to Magistrate Solomon in Lakeshire.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Messenger to Darkshire",
+            ["zone"] = "the Redridge Mountains",
         },
         [1462] = {
             ["narrative"] = "A sapta does not last forever, and sometimes it is lost before the trial is done. If your Earth Sapta is gone, return to Seer Ravenfeather in Camp Narache and ask her for another drink. The seer will prepare a fresh draught so that your spirit can once again perceive the earth and your training can go on.",
@@ -3904,6 +4118,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Investigate Echo Ridge",
             ["zone"] = "Northshire Valley",
+        },
+        [150] = {
+            ["narrative"] = "Murlocs are settling along the shores of Lake Everstill and fishing it bare. Dockmaster Baren fears there will soon be no fish left for the people of Lakeshire, and he offers a reward to anyone who drives the murlocs back. Walk the shoreline, face the fish-men and bring the dockmaster eight Murloc Fins as proof of your work.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Murloc Poachers",
+            ["zone"] = "the Redridge Mountains",
         },
         [151] = {
             ["narrative"] = "The Furlbrows' wagon is broken and the family is stranded by the roadside. What worries Verna Furlbrow most is Old Blanchy, their aging mare, who is completely worn out. Without her strength the horse can't take them anywhere. There are still oats to be found in the fields of Westfall if you know where to look. Bring Verna eight handfuls so the faithful mare can get her strength back.",
@@ -4165,6 +4386,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Task Unfinished",
             ["zone"] = "Red Cloud Mesa",
         },
+        [169] = {
+            ["narrative"] = "The wanted poster names the orc behind the raids: Gath'Ilzogg. He directs the attacks on the countryside and has dug in behind the walls of captured Stonewatch Keep. As long as he holds it, Lakeshire will know no peace. Magistrate Solomon has set a generous bounty. Fight your way into the keep, defeat the warlord and bring the magistrate his head as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Wanted: Gath'Ilzogg",
+            ["zone"] = "the Redridge Mountains",
+        },
         [1690] = {
             ["chain"] = {
                 ["next"] = 1691,
@@ -4209,6 +4437,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Wanted:  \"Hogger\"",
             ["zone"] = "Elwynn Forest",
         },
+        [178] = {
+            ["narrative"] = "As you handle the faded Shadowhide pendant, a voice speaks from it. It belongs to Theocritus, a mage who has managed to tap into the link these pendants form between the gnolls and Morganth. He wants to study the trinket more closely. Take the pendant to Theocritus at the Tower of Azora in Elwynn Forest.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Theocritus' Retrieval",
+            ["zone"] = "the Redridge Mountains",
+        },
         [179] = {
             ["narrative"] = "The cold bites hard in Coldridge Valley, and newcomers to Anvilmar feel it in their fingers first. Sten Stoutarm makes gloves that stand up to the frost, but nothing comes free with him. He needs meat for his stores, and the valley's wolves can supply it. Hunt them and bring him eight pieces of tough wolf meat. You get warmer hands, and Sten finally gets something decent in his cooking pot.",
             ["review"] = "checked",
@@ -4225,6 +4460,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Brotherhood of Thieves",
             ["zone"] = "Northshire Valley",
+        },
+        [180] = {
+            ["narrative"] = "The wanted poster names Lieutenant Fangore, commander of the gnolls who serve Morganth. He is a dangerous enemy of Lakeshire, and Magistrate Solomon wants him stopped. His gnolls have harried the farms long enough. But the bounty is paid only against clear proof. Track Fangore down, defeat him and bring Fangore's Paw to the magistrate in Lakeshire.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Wanted: Lieutenant Fangore",
+            ["zone"] = "the Redridge Mountains",
         },
         [182] = {
             ["chain"] = {
@@ -4339,6 +4581,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Bloodscalp Ears",
             ["zone"] = "Stranglethorn Vale",
+        },
+        [19] = {
+            ["chain"] = {
+                ["prev"] = 20,
+            },
+            ["narrative"] = "Orc ambushes have turned the road to Stonewatch Keep into a death trap. Marshal Marris has learned who leads the Blackrock outrunners: Tharil'zun. As long as he lives, the attacks will not stop. Track him down, defeat him and bring the marshal Tharil'zun's Head as proof. It is a grim message, but one the Blackrock will understand.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Tharil'zun",
+            ["zone"] = "the Redridge Mountains",
         },
         [190] = {
             ["chain"] = {
@@ -4658,6 +4910,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Sharptalon's Claw",
             ["zone"] = "Ashenvale",
         },
+        [20] = {
+            ["chain"] = {
+                ["next"] = 19,
+            },
+            ["narrative"] = "The Blackrock orcs have seized Stonewatch Keep and raid the countryside from behind its walls. The people of Lakeshire hardly dare to leave their homes anymore. Marshal Marris wants to ease the pressure on the town by striking the enemy where it hurts. Take the fight to the orcs and bring the marshal ten Battleworn Axes as proof of your victories.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Blackrock Menace",
+            ["zone"] = "the Redridge Mountains",
+        },
         [201] = {
             ["narrative"] = "Word has reached Krazek in Booty Bay that hunters have set up camp upriver of the Venture Company's camp, and Hemet Nesingwary is said to be among them. He wants to know exactly where that camp is and what the hunters are up to. Find it and report back.",
             ["review"] = "checked",
@@ -4811,6 +5073,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Stolen Journal",
             ["zone"] = "Coldridge Valley",
+        },
+        [219] = {
+            ["narrative"] = "Deep in an orc cave you come upon Corporal Keeshan. He survived the attack that wiped out his unit, but he is wounded and has been held captive for a long time. He will not make it back alone. Escort him out of the cave and through enemy territory to Marshal Marris in Lakeshire. The orcs will not let their prisoner go without a fight.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Missing In Action",
+            ["zone"] = "the Redridge Mountains",
         },
         [22] = {
             ["narrative"] = "Salma Saldean has nearly everything ready for her pie: the crust is rolled, the herbs are chopped and the gravy is simmering on the stove. Only the most important part is missing, and that is the liver. The wild boars roaming the fields of Westfall provide exactly what she needs. Bring Salma eight goretusk livers, and there will soon be a proper meal at the Saldean farm.",
@@ -5092,6 +5361,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Emerald Dreamcatcher",
             ["zone"] = "Teldrassil",
         },
+        [244] = {
+            ["chain"] = {
+                ["next"] = 246,
+            },
+            ["narrative"] = "On his patrol, Guard Parker has spotted gnoll camps to the north and east of the road. The way is still safe for now, but the number of campfires keeps growing, and a force is gathering out there. Lakeshire must be warned before it is too late. Head back into town and report to Deputy Feldon on what Parker has seen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Encroaching Gnolls",
+            ["zone"] = "the Redridge Mountains",
+        },
         [2440] = {
             ["chain"] = {
                 ["prev"] = 2280,
@@ -5112,12 +5391,42 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Ferocitas the Dream Eater",
             ["zone"] = "Teldrassil",
         },
+        [246] = {
+            ["chain"] = {
+                ["prev"] = 244,
+            },
+            ["narrative"] = "Deputy Feldon has not a single man to spare for the gnolls to the south, so he asks you to sweep through their camps and thin their ranks. Slay ten Redridge Mongrels and six Redridge Poachers. While you fight, take note of how many there are and how well armed, for the deputy must know how great the danger to Lakeshire truly is.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Assessing the Threat",
+            ["zone"] = "the Redridge Mountains",
+        },
         [247] = {
             ["narrative"] = "Once you have gathered all three trophies of the Ashenvale Hunt, Senani Thunderheart acknowledges your strength and persistence. Her reward brings the hunt to a close.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "The Hunt Completed",
             ["zone"] = "Ashenvale",
+        },
+        [248] = {
+            ["chain"] = {
+                ["prev"] = 94,
+            },
+            ["narrative"] = "Through the glyph at the old lion statue, Theocritus has seen something strange: Morganth and the orcs are at odds, yet the reason remains hidden. To learn more, he needs a second glyph placed closer to the orcs. Climb the intact watchtower beside Stonewatch Keep and hide the Glyph of Azora in a suitable container. The orcs must not notice a thing.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Looking Further",
+            ["zone"] = "the Redridge Mountains",
+        },
+        [249] = {
+            ["chain"] = {
+                ["prev"] = 248,
+            },
+            ["narrative"] = "The glyphs have shown Theocritus what he feared: Morganth is seeking the Scythe of Elune and may already have found it. In the hands of such a sorcerer, its power would threaten the entire kingdom. There is no more time for watching. Storm the Tower of Ilgalar, defeat Morganth and bring his Pendant of Shadow to Theocritus at the Tower of Azora in Elwynn Forest.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Morganth",
+            ["zone"] = "the Redridge Mountains",
         },
         [2498] = {
             ["chain"] = {
@@ -6651,6 +6960,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Chapter I",
             ["zone"] = "Stranglethorn Vale",
         },
+        [34] = {
+            ["narrative"] = "Once again Martie Jainrose has found her garden trampled, every seasonal flower ruined. The culprit is Bellygrub, a huge boar who roams the fields near her home. Martie has had enough: hunt down the beast and bring her Bellygrub's Tusk as proof, so he never plows through her flowerbeds again. Even the gentlest herbalist has her limits.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "An Unwelcome Guest",
+            ["zone"] = "the Redridge Mountains",
+        },
         [340] = {
             ["narrative"] = "The second chapter is about hunting tigers and panthers, but it still has gaps. Barnil Stonepot is missing pages 10, 11, 14 and 16. Bring them to him so this part of the manuscript can be saved too.",
             ["review"] = "checked",
@@ -7463,6 +7779,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Proof of Demise",
             ["zone"] = "Tirisfal Glades",
+        },
+        [3741] = {
+            ["narrative"] = "While fishing, Hilary lost her necklace, and her friends are sure it fell into Lake Everstill. Shawn would dive for it himself, but the children's parents have strictly forbidden swimming in waters where murlocs and other dangers lurk. Search the lake near Lakeshire for Hilary's Necklace and return it to Hilary. To a child, a trinket like that is a great treasure.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Hilary's Necklace",
+            ["zone"] = "the Redridge Mountains",
         },
         [375] = {
             ["narrative"] = "Gretchen Dedmar feels the chill of undeath sapping her body and fears her mind will follow. A warm blanket would let her keep serving Sylvanas. Bring her five duskbat pelts and some coarse thread so she can sew one.",
@@ -18073,6 +18396,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Spirit of the Wind",
             ["zone"] = "the Barrens",
         },
+        [89] = {
+            ["chain"] = {
+                ["prev"] = 125,
+            },
+            ["narrative"] = "The Everstill Bridge still lies in ruins, and Lakeshire badly needs it. Foreman Oslow could rebuild it, but the available iron was forged into weapons during the orc invasion, and gnolls stole the replacement shipment. Take the building materials back from them: five Iron Pikes and five Iron Rivets. Then the foreman can finally get back to work, for every day without the bridge makes life harder in the besieged town.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Everstill Bridge",
+            ["zone"] = "the Redridge Mountains",
+        },
         [890] = {
             ["chain"] = {
                 ["next"] = 892,
@@ -18662,6 +18995,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Eyes of the Watchers",
             ["zone"] = "Mount Hyjal",
         },
+        [91] = {
+            ["narrative"] = "Morganth is using the gnolls to spread his influence across the Redridge Mountains. To Bailiff Conacher and the law of Lakeshire, that makes them accomplices of a criminal, and Magistrate Solomon has ordered firm action. Confront the gnolls who wear these pendants and bring the bailiff ten Shadowhide Pendants as proof. You will find him in the Lakeshire Town Hall.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Solomon's Law",
+            ["zone"] = "the Redridge Mountains",
+        },
         [913] = {
             ["chain"] = {
                 ["next"] = 874,
@@ -19153,6 +19493,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Source of the Corruption",
             ["zone"] = "Felwood",
+        },
+        [92] = {
+            ["narrative"] = "During the orc uprising, Chef Breanna emptied her entire larder feeding the troops. Now she longs to cook her famous Redridge goulash again, but she needs fresh ingredients. Hunt the condors, goretusks and spiders around Lakeshire and bring her tough condor meat, crisp spider meat and great goretusk snouts, five of each. Whoever helps her may well get the first bowl.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Redridge Goulash",
+            ["zone"] = "the Redridge Mountains",
         },
         [920] = {
             ["chain"] = {
@@ -21488,6 +21835,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Goblin Trader",
             ["zone"] = "Riverglades",
         },
+        [94] = {
+            ["chain"] = {
+                ["next"] = 248,
+            },
+            ["narrative"] = "From his tower in Elwynn Forest, Theocritus can watch Morganth through the Eye of Azora, but he cannot read his thoughts. To learn more of his plans, the mage has prepared a glyph meant to extend his sight. Carry the Glyph of Azora to the Redridge Mountains and place it at the lion statue near the Tower of Ilgalar, where Morganth dwells. Stay alert, this close to his lair.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Watchful Eye",
+            ["zone"] = "the Redridge Mountains",
+        },
         [940] = {
             ["chain"] = {
                 ["next"] = 952,
@@ -23257,6 +23614,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "WANTED: Ghostmaw",
             ["zone"] = "Riverglades",
+        },
+        [95999] = {
+            ["narrative"] = "The wanted poster leaves no doubt: Incinerator Gar'im leads an orc incursion and may be working with the Blackrock of Stonewatch Keep. His casters are dangerous, and Magistrate Solomon wants an end to it. Hunt Gar'im down, defeat him and bring his broken staff to the magistrate in Lakeshire as proof. The town has seen enough fire already.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "WANTED: Incinerator Gar'im",
+            ["zone"] = "the Redridge Mountains",
         },
         [96] = {
             ["chain"] = {
@@ -25137,6 +25501,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Active Ingredient",
             ["zone"] = "Dustwallow Marsh",
         },
+        [98247] = {
+            ["narrative"] = "You have found a shipping label that once hung on a crate. Its origin is still legible, but the recipient's name has worn away. The Azeroth Commerce Authority asks for empty crates and undelivered shipments to be returned, and it pays for the trouble. Take the label to the Authority's trade hub in the Redridge Mountains, where Marcy Baker will see to the matter.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Shipping Label",
+            ["zone"] = "the Redridge Mountains",
+        },
         [98248] = {
             ["narrative"] = "Stuck to a fully stocked crate is a torn shipping label. The important part is still legible: damaged shipments and empty crates are to go back to a trade post west of the Crossroads, run by Durotar Supply and Logistics. The company offers something for the trouble to anyone who handles such returns. Bring the label to someone at the post and hear what they make of it.",
             ["review"] = "checked",
@@ -25236,6 +25607,23 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Frosthowl",
             ["zone"] = "Dun Morogh",
         },
+        [98386] = {
+            ["chain"] = {
+                ["prev"] = 89,
+            },
+            ["narrative"] = "No sooner is one obstacle cleared than another threatens to delay work on the bridge. Tarantulas have infested Alther's Mill, and the workers no longer dare go there to fetch the lumber Foreman Oslow so urgently needs. Slay twelve Greater Tarantulas and destroy six tarantula eggs so the infestation does not return. Then the foreman might still meet his deadline after all.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Alther's Mill",
+            ["zone"] = "the Redridge Mountains",
+        },
+        [98387] = {
+            ["narrative"] = "Even the Blackrock orcs need weapons and supplies to keep up their advance, and that is exactly where Marshal Marris means to strike. Raid their camps in the Redridge Mountains, seize what keeps their war going, and bring the marshal eight Stolen Weapons and ten Blackrock Supplies. Every crate the orcs lose gives the defenders of Lakeshire a little more room to breathe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Blackrock Blockade",
+            ["zone"] = "the Redridge Mountains",
+        },
         [98389] = {
             ["chain"] = {
                 ["prev"] = 376,
@@ -25287,6 +25675,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Twisted Hatred",
             ["zone"] = "Teldrassil",
+        },
+        [98407] = {
+            ["chain"] = {
+                ["prev"] = 244,
+            },
+            ["narrative"] = "The gnolls are pitching their camps ever closer to human farms. Deputy Feldon believes only a clear show of strength will hold them back. The Redridge Thrashers are their toughest fighters, and each of them wears a spiked collar. Take five of those collars and bring them to the deputy. Once word spreads, every gnoll will think twice before pushing any closer to Lakeshire.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Show of Force",
+            ["zone"] = "the Redridge Mountains",
         },
         [98423] = {
             ["narrative"] = "The stone tablet you found records a treaty between the Bronzebeard and Wildhammer clans, apparently made after the War of the Three Hammers that once split the dwarves apart. Such a piece could be of great historical importance. Who better to examine it than the king himself? Bring the tablet to King Magni Bronzebeard in Ironforge.",
