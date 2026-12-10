@@ -175,6 +175,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:278201"] = "Mirkkrautsamenkapseln",
         ["item:278515"] = "Mus'hales gestohlene Vorräte",
         ["item:278744"] = "Illusionsspiegel",
+        ["item:279591"] = "Mareks Krokojagdmesser",
         ["item:279913"] = "Ti'iks Kopf",
         ["item:280092"] = "Drachenwinde",
         ["item:280375"] = "Worgenstückchen",
@@ -299,6 +300,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10666"] = "Gordo",
         ["npc:10667"] = "Chromie",
         ["npc:1068"] = "Gorn",
+        ["npc:1073"] = "Ashlan Stonesmirk",
         ["npc:10737"] = "Shy-Rotam",
         ["npc:10739"] = "Mulgris Deepriver",
         ["npc:10740"] = "Awbee",
@@ -315,14 +317,19 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10879"] = "Künder Balthazad",
         ["npc:10880"] = "Kriegsrufer Gorlach",
         ["npc:10881"] = "Kliffläufer Windstrider",
+        ["npc:1089"] = "Gebirgsjäger Cobbleflint",
+        ["npc:1090"] = "Gebirgsjäger Wallbang",
+        ["npc:1091"] = "Gebirgsjäger Gravelgaw",
         ["npc:10917"] = "Aurius",
         ["npc:10918"] = "Lorax",
+        ["npc:1092"] = "Captain Rugelfuss",
         ["npc:10920"] = "Kelek Skykeeper",
         ["npc:10921"] = "Taronn Redfeather",
         ["npc:10922"] = "Greta Mosshoof",
         ["npc:10926"] = "Pamela Redpath",
         ["npc:10927"] = "Marlene Redpath",
         ["npc:10929"] = "Haleh",
+        ["npc:1093"] = "Chefingenieur Hinderweir VII.",
         ["npc:10941"] = "Wizlo Bearingshiner",
         ["npc:10976"] = "Jeziba",
         ["npc:10977"] = "Quixxil",
@@ -339,6 +346,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11039"] = "Fürst Nicholas Zverenhoff",
         ["npc:11044"] = "Doktor Martin Felben",
         ["npc:11046"] = "Whuut",
+        ["npc:1105"] = "Jern Hornhelm",
         ["npc:11055"] = "Schattenpriesterin Vandis",
         ["npc:11057"] = "Apotheker Dithers",
         ["npc:11063"] = "Carlin Redpath",
@@ -352,16 +360,19 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11286"] = "Magistrat Marduke",
         ["npc:11317"] = "Jinar'Zillen",
         ["npc:11378"] = "Großknecht Thazz'ril",
+        ["npc:1139"] = "Magistrat Bluntnose",
         ["npc:11438"] = "Bibbly F'utzbuckle",
         ["npc:1148"] = "Nerrist",
         ["npc:11486"] = "Prinz Tortheldrin",
         ["npc:11496"] = "Immol'thar",
         ["npc:11518"] = "Jergosh der Herbeirufer",
         ["npc:11519"] = "Bazzalan",
+        ["npc:1154"] = "Marek Ironheart",
         ["npc:11548"] = "Loh'atu",
         ["npc:11554"] = "Grazle",
         ["npc:11555"] = "Gorn Einauge",
         ["npc:11556"] = "Salfa",
+        ["npc:1156"] = "Vyrin Swiftwind",
         ["npc:11596"] = "Smeed Scrabblescrew",
         ["npc:11610"] = "Kirsta Deepshadow",
         ["npc:11611"] = "Chevalier Durgen",
@@ -400,6 +411,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11862"] = "Tsunaman",
         ["npc:11863"] = "Azore Aldamort",
         ["npc:11864"] = "Tammra Windfield",
+        ["npc:1187"] = "Daryl der Jüngling",
         ["npc:11872"] = "Myranda die Vettel",
         ["npc:11877"] = "Roon Wildmane",
         ["npc:11878"] = "Nathanos Blightcaller",
@@ -414,6 +426,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11944"] = "Vorn Skyseer",
         ["npc:11945"] = "Claire Willower",
         ["npc:12031"] = "Mail'Lahii",
+        ["npc:1205"] = "Grawmug",
+        ["npc:1206"] = "Knirscher",
+        ["npc:1207"] = "Muskelprotz",
         ["npc:12201"] = "Prinzessin Theradras",
         ["npc:12238"] = "Zaetars Geist",
         ["npc:1226"] = "Maxan Anvol",
@@ -463,6 +478,10 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:13278"] = "Fürst Hydraxis",
         ["npc:1340"] = "Gebirgsjäger Kadrell",
         ["npc:13417"] = "Sagorne Creststrider",
+        ["npc:1343"] = "Gebirgsjäger Stormpike",
+        ["npc:1344"] = "Ausgrabungsleiter Ironband",
+        ["npc:1345"] = "Magmar Fellhew",
+        ["npc:1356"] = "Ausgrabungsleiter Stormpike",
         ["npc:13656"] = "Willow",
         ["npc:13697"] = "Cavindra",
         ["npc:13699"] = "Selendra",
@@ -472,6 +491,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:1376"] = "Beldin Steelgrill",
         ["npc:1377"] = "Pilot Stonegear",
         ["npc:1378"] = "Pilot Bellowfiz",
+        ["npc:1379"] = "Miran",
         ["npc:14242"] = "Sulhasa",
         ["npc:14322"] = "Stampfer Kreeg",
         ["npc:14325"] = "Captain Kromcrush",
@@ -495,6 +515,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:14628"] = "Evonice Sootsmoker",
         ["npc:14634"] = "Ausguck Captain Lolo Longstriker",
         ["npc:14637"] = "Zorbin Fandazzle",
+        ["npc:1470"] = "Ghak Healtouch",
         ["npc:14731"] = "Lard",
         ["npc:14736"] = "Primal Torntusk",
         ["npc:14737"] = "Schmied Slagtree",
@@ -545,6 +566,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:1569"] = "Schattenpriester Sarvis",
         ["npc:15693"] = "Jonathan der Weise",
         ["npc:1570"] = "Exekutor Arren",
+        ["npc:1572"] = "Thorgrum Borrelson",
+        ["npc:1573"] = "Gryth Thurden",
         ["npc:15797"] = "Kolossforscherin Sophia",
         ["npc:15798"] = "Kolossforscher Nestor",
         ["npc:15799"] = "Kolossforscher Eazel",
@@ -572,6 +595,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:1662"] = "Captain Perrine",
         ["npc:1664"] = "Captain Vachon",
         ["npc:1665"] = "Captain Melrache",
+        ["npc:167"] = "Morhan Coppertongue",
+        ["npc:1681"] = "Brock Stoneseeker",
+        ["npc:1684"] = "Khara Deepwater",
         ["npc:1694"] = "Loslor Rudge",
         ["npc:1698"] = "Frast Dokner",
         ["npc:17079"] = "General Kirika",
@@ -593,6 +619,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:1959"] = "Gebirgsjäger Gerstenbräu",
         ["npc:196"] = "Eagan Peltskinner",
         ["npc:1960"] = "Pilot Hammerfoot",
+        ["npc:1963"] = "Vidra Hearthstove",
         ["npc:1965"] = "Gebirgsjäger Thalos",
         ["npc:197"] = "Marshal McBride",
         ["npc:1977"] = "Senator Mehr Stonehallow",
@@ -601,6 +628,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2039"] = "Ursal der Raufer",
         ["npc:2050"] = "Raleigh Andrean",
         ["npc:2055"] = "Apothekermeister Faranell",
+        ["npc:2057"] = "Huldar",
         ["npc:205729"] = "Eberton Schattentotem",
         ["npc:2058"] = "Todespirscherin Faerleia",
         ["npc:2077"] = "Melithar Staghelm",
@@ -847,6 +875,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:257861"] = "Admiral Lemora",
         ["npc:257944"] = "Elegael Thornpaw",
         ["npc:258031"] = "Neza Bloodsnout",
+        ["npc:258043"] = "Norric Lochthane",
         ["npc:258048"] = "Jom-jom",
         ["npc:258130"] = "Jorel Windsinger",
         ["npc:258491"] = "Kronk",
@@ -946,7 +975,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:269068"] = "Eylah Sunhorn",
         ["npc:269127"] = "Abbild der Erzmagierin Modera",
         ["npc:269152"] = "Tylana Clawhoof",
+        ["npc:269153"] = "Gebirgsjägerin Ylva",
         ["npc:269166"] = "Gemmil",
+        ["npc:269185"] = "Kopfspalter",
         ["npc:269647"] = "Mus'hale",
         ["npc:270038"] = "Calder Gray",
         ["npc:2703"] = "Zengu",
@@ -1110,6 +1141,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3685"] = "Harb Clawhoof",
         ["npc:3690"] = "Kar Stormsinger",
         ["npc:383"] = "Jason Mathers",
+        ["npc:3836"] = "Gebirgsjägerin Pebblebitty",
         ["npc:384"] = "Katie Hunter",
         ["npc:392"] = "Captain Grayson",
         ["npc:3945"] = "Karawanenführer Ruzzgot",
@@ -1131,6 +1163,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:41861"] = "Fayran Elthas",
         ["npc:4198"] = "Braelyn Firehand",
         ["npc:4201"] = "Ziz Fizziks",
+        ["npc:4256"] = "Golnir Bouldertoe",
         ["npc:4276"] = "Piznik",
         ["npc:4444"] = "Todespirscher Vincent",
         ["npc:4451"] = "Auld Stonespire",
@@ -1181,6 +1214,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4926"] = "Krog",
         ["npc:4943"] = "Mosarn",
         ["npc:4949"] = "Thrall",
+        ["npc:49808"] = "Grenhild Darktalon",
         ["npc:4983"] = "Ogron",
         ["npc:5087"] = "Do'gol",
         ["npc:5204"] = "Apothekerin Zinge",
@@ -1193,6 +1227,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:5398"] = "Warug",
         ["npc:5411"] = "Krinkle Goodsteel",
         ["npc:5412"] = "Gurda Wildmane",
+        ["npc:5413"] = "Furen Longbeard",
         ["npc:5543"] = "Clarice Foster",
         ["npc:5591"] = "Dar",
         ["npc:5592"] = "Tok'Kar",
@@ -1236,6 +1271,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:6522"] = "Andron Gant",
         ["npc:6546"] = "Tabetha",
         ["npc:6548"] = "Magus Tirth",
+        ["npc:6577"] = "Bingles Blastenheimer",
         ["npc:658"] = "Sten Stoutarm",
         ["npc:6736"] = "Gastwirt Keldamyr",
         ["npc:6741"] = "Gastwirt Norman",
@@ -1318,6 +1354,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:8125"] = "Dirge Quikcleave",
         ["npc:821"] = "Captain Danuvin",
         ["npc:823"] = "Deputy Willem",
+        ["npc:8256"] = "Kurator Thorius",
         ["npc:8359"] = "Ahanu",
         ["npc:836"] = "Durnan Furcutter",
         ["npc:8379"] = "Erzmagier Xylem",
@@ -1494,6 +1531,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:367"] = "Sen'jin",
         ["zone:368"] = "Echoinseln",
         ["zone:378"] = "Camp Taurajo",
+        ["zone:38"] = "Loch Modan",
         ["zone:380"] = "Crossroads",
         ["zone:392"] = "Ratchet",
         ["zone:4"] = "Verwüstete Lande",
@@ -3048,6 +3086,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Schwarze Schild",
             ["zone"] = "Marschen von Dustwallow",
         },
+        [1338] = {
+            ["chain"] = {
+                ["prev"] = 1339,
+            },
+            ["narrative"] = "Gebirgsjäger Stormpike wünscht sich einen neuen Schild, und zwar nicht irgendeinen: Er soll von Furen Longbeard stammen, einem Rüstschmied, dessen Handwerk er seit Langem bewundert. Furen lebt allerdings weit entfernt bei den Zwergen in Stormwind. Nimm Stormpikes Bitte mit und überbringe sie dem Schmied persönlich, damit der Auftrag nicht unterwegs verloren geht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gebirgsjäger hat einen ganz besonderen Wunsch für seine Ausrüstung.",
+            ["title"] = "Stormpikes Bestellung",
+            ["zone"] = "Loch Modan",
+        },
+        [1339] = {
+            ["chain"] = {
+                ["next"] = 1338,
+            },
+            ["narrative"] = "Gebirgsjäger Kadrell hat gehört, dass Gebirgsjäger Stormpike jemanden sucht, der für ihn eine Besorgung erledigt. Worum es genau geht, will der Gebirgsjäger selbst erklären. Mach dich auf den Weg zum nördlichen Wachturm und sprich mit Stormpike. Vielleicht ist es nur ein Botengang, aber in Zeiten wie diesen ist jede helfende Hand in Loch Modan willkommen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Am nördlichen Wachturm sucht jemand einen zuverlässigen Läufer.",
+            ["title"] = "Gebirgsjäger Stormpikes Aufgabe",
+            ["zone"] = "Loch Modan",
+        },
         [135] = {
             ["chain"] = {
                 ["next"] = 141,
@@ -3932,6 +3992,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Toogas Bitte",
             ["zone"] = "Tanaris",
         },
+        [161] = {
+            ["chain"] = {
+                ["next"] = 274,
+                ["prev"] = 199,
+            },
+            ["narrative"] = "Chefingenieur Hinderweir VII. vermutet, dass das Pulver explosiv ist, doch Gewissheit kann nur ein Fachmann geben. Der beste, den er kennt, ist Ashlan Stonesmirk, Sprengstoffexperte in Dun Modr. Der Weg dorthin führt durch das Sumpfland und ist alles andere als ungefährlich. Pack die Probe gut ein und bring sie Ashlan, damit er herausfindet, womit die Dunkeleisenzwerge hantieren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein rätselhaftes Pulver braucht das Urteil eines Fachmanns.",
+            ["title"] = "Eine dunkle Bedrohung",
+            ["zone"] = "Loch Modan",
+        },
         [1656] = {
             ["narrative"] = "Antur Fallow steckt mitten im Ritus der Kraft und schafft nicht auch noch den Auftrag ihres Vaters: ein Bündel Felle für das Gasthaus in Bloodhoof. Wenn du die Lieferung übernimmst, kann sie sich ganz auf ihre Prüfung konzentrieren. Gastwirt Kauth wartet schon auf die Felle.",
             ["review"] = "checked",
@@ -4460,6 +4532,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Beherrschen der Raptorenjagd",
             ["zone"] = "Schlingendorntal",
         },
+        [199] = {
+            ["chain"] = {
+                ["next"] = 161,
+                ["prev"] = 250,
+            },
+            ["narrative"] = "In einem verdächtigen Fass nahe der Dammrampe stößt du auf ein sonderbar riechendes Pulver. Was immer es ist, es gehört nicht hierher, und es könnte erklären, was die Dunkeleisenzwerge am Damm vorhaben. Nimm eine Probe mit und zeig sie Chefingenieur Hinderweir VII. als Beweis. Der Chefingenieur wird wissen wollen, was du entdeckt hast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein unscheinbares Fass verströmt einen merkwürdigen Geruch.",
+            ["title"] = "Eine dunkle Bedrohung",
+            ["zone"] = "Loch Modan",
+        },
         [2] = {
             ["chain"] = {
                 ["prev"] = 6383,
@@ -4478,6 +4562,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Krazek will wissen, wo die Jäger lagern.",
             ["title"] = "Untersuchung des Lagers",
             ["zone"] = "Schlingendorntal",
+        },
+        [2038] = {
+            ["narrative"] = "Bingles Blastenheimer hat einen Absturz hinter sich, und als wäre das nicht genug, haben ihm Troggs danach auch noch Werkzeug und Sprengstoff abgenommen. Ohne Schraubenschlüssel, Schraubendreher, Hammer und seinen Sprengstoff kann der Gnom seine Arbeit für Gnomeregan nicht fortsetzen. Spür die Diebe auf und hol ihm alle vier Stücke seiner Ausrüstung zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein abgestürzter Gnom vermisst sein Werkzeug, und die Troggs wissen, wo es ist.",
+            ["title"] = "Bingles' verschwundene Werkzeuge",
+            ["zone"] = "Loch Modan",
         },
         [208] = {
             ["narrative"] = "Nach all deinen Jagden hält Hemet Nesingwary dich für einen außergewöhnlichen Jäger. Nun nennt er dir die begehrteste Beute von allen: König Bangalash, den großen weißen Tiger. Bring ihm Bangalashs Kopf, und deine Jagdkunst ist über jeden Zweifel erhaben.",
@@ -4557,6 +4649,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Bürde eines Peons",
             ["zone"] = "Durotar",
         },
+        [217] = {
+            ["chain"] = {
+                ["prev"] = 263,
+            },
+            ["narrative"] = "Späher haben endlich herausgefunden, wer hinter dem Ansturm der Troggs steckt: Grawmug, ihr Anführer, beschützt von zwei Leibwächtern namens Knirscher und Muskelprotz. Captain Rugelfuss im südlichen Wachturm glaubt, dass der Angriff ohne seinen Kopf ins Stocken gerät. Stell dich Grawmug und seinen Wachen, bezwinge alle drei und erstatte dem Captain dann Bericht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Troggs haben einen Anführer, und der Captain will ihn tot sehen.",
+            ["title"] = "Verteidigung der Länder des Königs",
+            ["zone"] = "Loch Modan",
+        },
         [218] = {
             ["chain"] = {
                 ["next"] = 282,
@@ -4609,6 +4712,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Frisches Drachenblut, direkt von der Quelle.",
             ["title"] = "Reagenzien-Suche im Ödland II",
             ["zone"] = "Ödland",
+        },
+        [224] = {
+            ["narrative"] = "Ein großer Teil der Armee von Ironforge kämpft auf fernen Schlachtfeldern, und die wenigen Verteidiger von Loch Modan sind hoffnungslos überlastet. Durch neu aufgebrochene Höhlen und Spalten drängen Splittersteintroggs aus der Tiefe herauf. Gebirgsjäger Cobbleflint vom südlichen Wachturm braucht jede helfende Hand. Töte zehn Splittersteintroggs und zehn ihrer Späher, um ihren Vormarsch aufzuhalten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Verteidiger von Loch Modan sind zu wenige, und die Troggs werden immer mehr.",
+            ["title"] = "Verteidigung der Länder des Königs",
+            ["zone"] = "Loch Modan",
         },
         [2258] = {
             ["chain"] = {
@@ -4782,6 +4893,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Jagd in Ashenvale",
             ["zone"] = "Orgrimmar",
         },
+        [237] = {
+            ["chain"] = {
+                ["prev"] = 224,
+            },
+            ["narrative"] = "Die Soldaten aus Ironforge sind noch immer nicht zurück, und bis dahin müssen die Troggs unter Druck bleiben. Gebirgsjäger Gravelgaw im südlichen Wachturm hat von deinen ersten Erfolgen gehört und setzt nun auf dich. Diesmal geht es gegen die Schädelhauer und die Seher der Splittersteintroggs: Töte je zehn von ihnen, damit die Verteidiger weiter Zeit gewinnen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Kampf gegen die Troggs geht weiter, und die Gegner werden zäher.",
+            ["title"] = "Verteidigung der Länder des Königs",
+            ["zone"] = "Loch Modan",
+        },
         [238] = {
             ["chain"] = {
                 ["next"] = 243,
@@ -4920,6 +5042,36 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Stillstand am Steinkrallenpfad",
             ["zone"] = "Ashenvale",
         },
+        [250] = {
+            ["chain"] = {
+                ["next"] = 199,
+            },
+            ["narrative"] = "Andere Bauwerke der Zwerge wurden bereits angegriffen, und Chefingenieur Hinderweir VII. fürchtet, dass der Stonewroughtdamm als Nächstes an der Reihe ist. An der östlichen Dammrampe wurden Pioniere der Dunkeleisenzwerge gesichtet, und niemand weiß, was sie dort treiben. Untersuch die Gegend, such nach einem greifbaren Hinweis auf ihre Pläne und bring ihn dem Chefingenieur.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Am Damm treiben sich ungebetene Gäste herum.",
+            ["title"] = "Eine dunkle Bedrohung",
+            ["zone"] = "Loch Modan",
+        },
+        [2500] = {
+            ["narrative"] = "Ghak Healtouch braucht Nachschub für seine Alchemie, und die Zutaten gibt es nicht in Loch Modan. Im Ödland findest du, was er sucht: Fangzähne der Klippenkojoten, Muskelmägen von Bussarden und Splitter von Felselementaren. Er bezahlt gut für die Jagd, rät dir aber, Gefährten mitzunehmen, falls dir die Gefahren dort über den Kopf wachsen. Bring ihm alles nach Thelsamar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Alchemist schickt dich auf Zutatensuche in eine unwirtliche Gegend.",
+            ["title"] = "Reagenzien-Suche im Ödland",
+            ["zone"] = "Loch Modan",
+        },
+        [2501] = {
+            ["chain"] = {
+                ["prev"] = 2500,
+            },
+            ["narrative"] = "Zufrieden mit deiner ersten Lieferung bietet Ghak Healtouch an, sein Trankrezept mit dir zu teilen, doch nur, wenn du eine weitere Prüfung bestehst. Er gibt dir leere, verzauberte Gefäße. Benutze sie an den versengten Wächtergroßdrachen im Ödland, um ihr Blut aufzufangen. Das macht die Tiere rasend, also sei auf der Hut. Mit gefüllten Gefäßen kehrst du nach Thelsamar zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Alchemist will ein Geheimnis mit dir teilen, aber nicht umsonst.",
+            ["title"] = "Reagenzien-Suche im Ödland II",
+            ["zone"] = "Loch Modan",
+        },
         [2521] = {
             ["narrative"] = "Kum'isha der Sammler sucht fehlerlose Draenethystsphären, Kristalle, die so selten sind, dass Draenei ihr ganzes Leben nach ihnen gesucht haben. Jedes Wesen in den verwüsteten Landen könnte eine bei sich tragen. Bring ihm, was du findest, und er belohnt dich großzügig.",
             ["review"] = "checked",
@@ -4939,6 +5091,22 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der schlafende Druide",
             ["zone"] = "Teldrassil",
         },
+        [255] = {
+            ["narrative"] = "Die Verstärkung aus Ironforge wird zu lange brauchen, und bis dahin ist Loch Modan verwundbar. Magistrat Bluntnose will nicht länger warten und heuert Abenteurer an. Nordöstlich des Sees haben sich die Oger der Mo'grosh festgesetzt. Zieh gegen sie zu Felde und töte je vier ihrer Oger, Schläger und Vollstrecker, damit Thelsamar wieder ruhiger schlafen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Magistrat von Thelsamar heuert Söldner an.",
+            ["title"] = "Söldner",
+            ["zone"] = "Loch Modan",
+        },
+        [256] = {
+            ["narrative"] = "Ein Steckbrief spricht es deutlich aus: Die Obrigkeit verdächtigt den Oger Chok'sul, die Angriffe auf die Stadt, den Damm und die Ausgrabungsstätte zu lenken. Auf seinen Kopf ist eine Belohnung ausgesetzt, und Magistrat Bluntnose zahlt sie gegen Beweis. Spür den mutmaßlichen Anführer auf, mach ihm ein Ende und bring dem Magistrat seinen Kopf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Steckbrief, ein Kopfgeld und ein Oger, der Ärger macht.",
+            ["title"] = "GESUCHT: Chok'sul",
+            ["zone"] = "Loch Modan",
+        },
         [2561] = {
             ["chain"] = {
                 ["prev"] = 2541,
@@ -4949,6 +5117,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Befreiung eines Druiden verlangt ein bitteres Opfer.",
             ["title"] = "Druide der Klaue",
             ["zone"] = "Teldrassil",
+        },
+        [257] = {
+            ["chain"] = {
+                ["next"] = 258,
+            },
+            ["narrative"] = "Daryl der Jüngling in der Weitschreiter-Lodge hält große Stücke auf sich und wenig auf andere Jäger. Er schlägt eine Wette vor: Erlege sechs Bergbussarde und sei innerhalb von fünfzehn Minuten zurück. Für ihn steht fest, dass du scheitern wirst. Beweis ihm das Gegenteil und wisch ihm das herablassende Lächeln aus dem Gesicht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein junger Prahlhans zweifelt an deinen Fähigkeiten als Jäger.",
+            ["title"] = "Das Prahlen eines Jägers",
+            ["zone"] = "Loch Modan",
+        },
+        [258] = {
+            ["chain"] = {
+                ["prev"] = 257,
+            },
+            ["narrative"] = "Daryl der Jüngling zeigt sich von deinem Erfolg bei den Bussarden kaum beeindruckt, oder zumindest gibt er es nicht zu. Er legt nach: Diesmal sollen es fünf alte Bergeber sein, und die Zeit ist auf zwölf Minuten verkürzt. Daryl ist überzeugt, dass diese Prüfung zu schwer für dich ist, und bietet eine neue Wette an. Zeig ihm, dass er sich wieder irrt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der junge Jäger erhöht den Einsatz.",
+            ["title"] = "Die Herausforderung eines Jägers",
+            ["zone"] = "Loch Modan",
         },
         [2581] = {
             ["narrative"] = "Blutmagier Drazial hat gesehen, wie die Hyänen hier unglaublich hartes Metall durchbeißen. Um diese Kraft zu erforschen, braucht er Proben: Kicherfangunterkiefer, feuerverbrannte Eberlungen und eine Skorpokzange.",
@@ -5048,6 +5238,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Sumpfredner",
             ["zone"] = "Sümpfe des Elends",
         },
+        [263] = {
+            ["chain"] = {
+                ["prev"] = 237,
+            },
+            ["narrative"] = "Während die Reserven an der Front stehen, hält der Druck der Troggs unvermindert an. Gebirgsjäger Wallbang im südlichen Wachturm will sehen, ob dein Ruf gerechtfertigt ist, und schickt dich gegen gefährlichere Gegner. Die Schamanen der Splittersteintroggs und ihre Knochenknacker machen den letzten Verteidigern das Leben schwer. Töte jeweils zehn von ihnen und kehr dann zu ihm zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gebirgsjäger will wissen, ob du deinem Ruf gerecht wirst.",
+            ["title"] = "Verteidigung der Länder des Königs",
+            ["zone"] = "Loch Modan",
+        },
         [264] = {
             ["narrative"] = "Clarice Foster hat ihrem Mann Yuriv nie verziehen, dass er sie und die Kinder verließ, um gegen die Untoten zu Felde zu ziehen. Nun ist er tot, und sie trägt selbst den Fluch, den er bekämpfen wollte. Mit seinem Anhänger will sie nichts mehr zu tun haben. Leg ihn auf Yurivs Grab beim Grabmal im Silberwald.",
             ["review"] = "checked",
@@ -5090,6 +5291,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Noggenfogger-Elixier",
             ["zone"] = "Tanaris",
         },
+        [267] = {
+            ["narrative"] = "Captain Rugelfuss kann seinen Posten im südlichen Wachturm nicht verlassen, und die Reserven kämpfen weit entfernt. Die Troggs in den Hügeln setzen den Zwergen immer stärker zu. Hilf, den Druck auf die verbliebenen Verteidiger zu mindern: Jag die Troggs und bring dem Captain acht ihrer Steinzähne als Beweis, dass du ihre Reihen gelichtet hast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Captain ohne Reserven sucht Hilfe gegen die Troggs in den Hügeln.",
+            ["title"] = "Die Bedrohung durch die Troggs",
+            ["zone"] = "Loch Modan",
+        },
         [2681] = {
             ["chain"] = {
                 ["next"] = 2702,
@@ -5125,6 +5334,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Helden der Vergangenheit",
             ["zone"] = "Verwüstete Lande",
         },
+        [271] = {
+            ["chain"] = {
+                ["next"] = 531,
+                ["prev"] = 258,
+            },
+            ["narrative"] = "Vyrin Swiftwind hat genug von Daryls Prahlereien und sieht eine Gelegenheit, ihm einen Dämpfer zu verpassen. Daryl zeigt gern seine berühmte Narbe, doch der Bär, der sie ihm zugefügt hat, streift noch immer durch die Hügel. Er heißt Old Sooty. Spür ihn auf, erlege ihn und zeig dein Werk anschließend Daryl in der Weitschreiter-Lodge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein alter Bär könnte einem Prahlhans das Maul stopfen.",
+            ["title"] = "Vyrins Rache",
+            ["zone"] = "Loch Modan",
+        },
         [2721] = {
             ["chain"] = {
                 ["next"] = 2743,
@@ -5136,6 +5357,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein verschollener Lieutenant.",
             ["title"] = "Kirith",
             ["zone"] = "Verwüstete Lande",
+        },
+        [273] = {
+            ["chain"] = {
+                ["next"] = 454,
+                ["prev"] = 302,
+            },
+            ["narrative"] = "Jern Hornhelm schickt dich weiter: Huldar ist mit Miran und Saean aufgebrochen, um Nachschub zu Ironbands Ausgrabungsstätte zu bringen. Weil die letzte Lieferung nie angekommen ist, soll diesmal jemand über die Fracht wachen. Die schweren Fässer machen den Trupp langsam, also kannst du ihn auf der Straße noch einholen. Folge ihnen und sprich mit Huldar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Versorgungstrupp ist schon aufgebrochen, aber noch nicht weit gekommen.",
+            ["title"] = "Nachschub für die Ausgrabungsstätte",
+            ["zone"] = "Loch Modan",
+        },
+        [274] = {
+            ["chain"] = {
+                ["next"] = 278,
+                ["prev"] = 161,
+            },
+            ["narrative"] = "Ashlan Stonesmirk hat das Pulver bestimmt, und die Nachricht ist beunruhigend: Es handelt sich um Zephyrium, einen Sprengstoff, der gefährlich wird, sobald er nass wird. An einem Staudamm ist das ein erschreckender Gedanke. Zum Glück kennt Ashlan eine Mischung, die das Pulver unschädlich macht. Kehr nach Loch Modan zurück und berichte Chefingenieur Hinderweir VII. von beidem: der Gefahr und dem Gegenmittel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Endlich weiß jemand, was in dem Pulver steckt.",
+            ["title"] = "Eine dunkle Bedrohung",
+            ["zone"] = "Loch Modan",
         },
         [2741] = {
             ["narrative"] = "Der Super-Ei-O-Mat ist die neueste Erfindung von Curgle Cranklehop in Gadgetzan, eine beeindruckende Maschine für Hippogryphen-Eier. Bring ein Hippogryphen-Ei aus den Nestern in Feralas mit und leg es hinein: Die Maschine wiegt, misst und verpackt es im Handumdrehen.",
@@ -5221,6 +5466,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Gahz'rilla",
             ["zone"] = "Zul'Farrak",
         },
+        [278] = {
+            ["chain"] = {
+                ["next"] = 280,
+                ["prev"] = 274,
+            },
+            ["narrative"] = "Bevor die Dunkeleisenzwerge zuschlagen, will Chefingenieur Hinderweir VII. die Entschärfungsmixtur bereit haben. Die Zeit drängt, denn niemand weiß, wann der Angriff kommt. Die Zutaten liefert die Umgebung selbst: Gift von Lauerern, eine Träne von einem Krokilisken und einen der seltenen Kristalle, die die Oger der Mo'grosh aus dem Fels holen. Besorg alles, damit der Chefingenieur mit dem Mischen beginnen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gegenmittel braucht ungewöhnliche Zutaten.",
+            ["title"] = "Eine dunkle Bedrohung",
+            ["zone"] = "Loch Modan",
+        },
         [2781] = {
             ["narrative"] = "In Gadgetzan wird per Steckbrief Kalif Skorpidstich gesucht, der Anführer der Wüstenläufer. Man wirft ihm vor, Angestellte der Wasserversorgung ermordet und ihr Wasser und Eigentum geraubt zu haben. Chefingenieur Bilgewhizzle zahlt eine Belohnung für seinen Kopf.",
             ["review"] = "checked",
@@ -5250,6 +5507,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Geist will gehört werden.",
             ["title"] = "In Ungnade fallen",
             ["zone"] = "Verwüstete Lande",
+        },
+        [280] = {
+            ["chain"] = {
+                ["next"] = 283,
+                ["prev"] = 278,
+            },
+            ["narrative"] = "Die Dunkeleisenzwerge haben ein Pulverfässchen bis an den Damm geschafft, und Chefingenieur Hinderweir VII. fürchtet eine baldige Explosion. Die Entschärfungsmixtur ist fertig. Nun musst du sie dorthin bringen, wo die Gefahr lauert: Schwimm hinab zum Fuß des Damms, finde das Fässchen und rühr die Mixtur hinein, bevor es zu spät ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Wettlauf gegen die Zeit, tief unter der Wasseroberfläche.",
+            ["title"] = "Eine dunkle Bedrohung",
+            ["zone"] = "Loch Modan",
         },
         [2801] = {
             ["chain"] = {
@@ -5282,6 +5551,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Lederverarbeiter will nur das Beste.",
             ["title"] = "Das Zeichen der Qualität",
             ["zone"] = "Feralas",
+        },
+        [283] = {
+            ["chain"] = {
+                ["prev"] = 280,
+            },
+            ["narrative"] = "Als du die Mixtur in die Sprengladung rührst, zischt und brodelt es, doch die befürchtete Explosion bleibt aus. Alles deutet darauf hin, dass das Gegenmittel gewirkt hat. Tauch wieder auf und kehr zu Chefingenieur Hinderweir VII. zurück. Der Chefingenieur wartet sicher schon ungeduldig darauf zu erfahren, wie es um die Ladung am Fuß seines Damms steht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Unter Wasser ist es still geworden, und das ist ein gutes Zeichen.",
+            ["title"] = "Eine dunkle Bedrohung",
+            ["zone"] = "Loch Modan",
         },
         [2841] = {
             ["narrative"] = "Nogg hat lange über gnomische Technik gelacht, doch damit ist es vorbei: Eine neue Gnomenmaschine soll alle Schredder der Goblins zusammen übertreffen. Er will ihre Blaupausen, um ihre Erfindungen für die Goblins zu nutzen. Sie liegen in einem Safe nahe Robogenieur Thermaplugg in Gnomeregan, und nur Thermaplugg kennt die Kombination. Besorg beides und bring es Nogg nach Orgrimmar.",
@@ -5668,6 +5948,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Eine zukünftige Aufgabe",
             ["zone"] = "Thunder Bluff",
         },
+        [297] = {
+            ["chain"] = {
+                ["prev"] = 436,
+            },
+            ["narrative"] = "Magmar Fellhew weiß, was die Arbeit aufhält: Bei den Grabungen kamen seltsame Götzen ans Licht, und kurz darauf vertrieben Troggs die Zwerge von der Stätte. Magmar glaubt, dass die Figuren eine merkwürdige Wirkung auf die Kreaturen haben. Er will sie untersuchen und den Troggs zugleich aus den Händen nehmen. Bring ihm acht verzierte Steingötzen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Seltsame Steinfiguren und wütende Troggs, das kann kein Zufall sein.",
+            ["title"] = "Götzen sammeln",
+            ["zone"] = "Loch Modan",
+        },
         [2973] = {
             ["chain"] = {
                 ["next"] = 2974,
@@ -5736,6 +6027,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Oger planen etwas Dunkles.",
             ["title"] = "Dunkle Zeremonie",
             ["zone"] = "Feralas",
+        },
+        [298] = {
+            ["chain"] = {
+                ["next"] = 301,
+            },
+            ["narrative"] = "Die Arbeit an Ironbands Ausgrabungsstätte kommt kaum voran, und das Sprengpulver geht zur Neige. Ausgrabungsleiter Ironband hat einen Fortschrittsbericht verfasst, der zugleich eine erneute Bitte um Nachschub enthält. Bring ihn nach Thelsamar zu Jern Hornhelm, dem Verbindungsmann der Ausgrabung. Er weiß, an wen der Bericht weitergehen muss, damit endlich wieder Pulver kommt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ausgrabungsleiter braucht einen Boten für seinen Bericht.",
+            ["title"] = "Bericht über den Fortschritt der Ausgrabungen",
+            ["zone"] = "Loch Modan",
         },
         [2980] = {
             ["chain"] = {
@@ -5830,6 +6132,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Gordunnikugel",
             ["zone"] = "Feralas",
         },
+        [301] = {
+            ["chain"] = {
+                ["next"] = 302,
+                ["prev"] = 298,
+            },
+            ["narrative"] = "Für neues Sprengpulver braucht es die Zustimmung der Forscherliga, erklärt Jern Hornhelm. Der Bericht muss also nach Ironforge zu Ausgrabungsleiter Stormpike. Jern warnt dich gleich vor: Der Ausgrabungsleiter wird über den schleppenden Fortschritt nicht erfreut sein. Trotzdem führt kein Weg an ihm vorbei. Bring ihm den Bericht und hoffe, dass er gerade gute Laune hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bericht, den sein Empfänger vermutlich nicht gern lesen wird.",
+            ["title"] = "Meldung in Ironforge",
+            ["zone"] = "Loch Modan",
+        },
+        [302] = {
+            ["chain"] = {
+                ["next"] = 273,
+                ["prev"] = 301,
+            },
+            ["narrative"] = "Ausgrabungsleiter Stormpike hat den Nachschub für Ironband bewilligt und seine Anweisungen bereits nach Thelsamar geschickt. Weil die letzte Lieferung nie angekommen ist, will er diesmal jemanden haben, der persönlich über die Fracht wacht. Diese Aufgabe fällt dir zu. Kehr nach Thelsamar zurück und sprich mit Jern Hornhelm, der die Lieferung vorbereitet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Neues Pulver ist bewilligt, doch diesmal soll es auch ankommen.",
+            ["title"] = "Pulver für Ironband",
+            ["zone"] = "Loch Modan",
+        },
         [3042] = {
             ["narrative"] = "Die Trolle in Zul'Farrak stellen einen Aushärter her, den Trenton Lighthammer für sein Handwerk gut gebrauchen kann, und Kenner zahlen viel dafür. Er bietet dir Geld für zwanzig Phiolen Trollaushärter. Hol sie dir bei den Trollen der Stadt und bring sie zu ihm nach Gadgetzan.",
             ["review"] = "checked",
@@ -5853,6 +6179,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine alte Rechnung mit den Harpyien.",
             ["title"] = "Rache an den Nordschwingen",
             ["zone"] = "Feralas",
+        },
+        [307] = {
+            ["narrative"] = "Kobolde haben sich in der Silberbachmine breitgemacht, einem erschöpften Stollen, den die Bergleute als Lager nutzten. Gebirgsjäger Stormpike plant einen Angriff, doch vorher wollen die Bergleute ihre Ausrüstung in Sicherheit wissen, damit sie im Kampf nicht zu Bruch geht. Schleich dich in die Mine, sammle vier Sätze Bergarbeiter-Ausstattung ein und bring sie dem Gebirgsjäger.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "In einer alten Mine hausen Kobolde zwischen fremdem Werkzeug.",
+            ["title"] = "Schmutzige Pfoten",
+            ["zone"] = "Loch Modan",
         },
         [3082] = {
             ["chain"] = {
@@ -5908,6 +6242,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Pergament voller Runen ruft dich zu deiner Lehrerin.",
             ["title"] = "Mit Runen beschriftetes Pergament",
             ["zone"] = "Tal der Prüfungen",
+        },
+        [309] = {
+            ["chain"] = {
+                ["prev"] = 454,
+            },
+            ["narrative"] = "Miran soll eine schwere Ladung Sprengpulver zu Ausgrabungsleiter Ironband bringen, doch die Straßen sind gefährlich, und er rechnet mit weiteren Angriffen der Dunkeleisenzwerge. Bleib an seiner Seite, während er die Fracht zur Ausgrabungsstätte schafft, und halte ihm jeden Angreifer vom Leib. Kommen Miran und das Pulver heil an, sag dem Ausgrabungsleiter Bescheid.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine wertvolle Fracht, ein nervöser Fuhrmann und eine gefährliche Straße.",
+            ["title"] = "Beschützen der Fracht",
+            ["zone"] = "Loch Modan",
         },
         [3092] = {
             ["chain"] = {
@@ -6138,6 +6483,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein feuriges Getränk aus Brewnall soll den Piloten und seine Maschine wärmen.",
             ["title"] = "Immerschimmer",
             ["zone"] = "Dun Morogh",
+        },
+        [3182] = {
+            ["chain"] = {
+                ["prev"] = 3181,
+            },
+            ["narrative"] = "Du hast Gebirgsjägerin Pebblebitty ein gewaltiges Horn gebracht, doch sie bleibt misstrauisch: Weil ihre Axt fehlt, zweifelt sie, ob es wirklich von der Bestie stammt. Ein Fachmann soll entscheiden. Bring Margols gigantisches Horn nach Ironforge zu Kurator Thorius. Bestätigt der Kurator deine Tat, will Pebblebitty dir den Weg in die Sengende Schlucht öffnen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Gebirgsjägerin glaubt dir erst, wenn ein Gelehrter es bestätigt.",
+            ["title"] = "Besitznachweis",
+            ["zone"] = "Loch Modan",
         },
         [319] = {
             ["chain"] = {
@@ -7458,6 +7814,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Es ist für jeden ein Geheimnis",
             ["zone"] = "Un'Goro Krater",
         },
+        [385] = {
+            ["narrative"] = "Fleisch und Häute von Krokilisken bringen gutes Geld, doch die Tiere hausen auf den Inseln im See, und wer sie jagt, riskiert mehr als nasse Füße. Für Marek Ironheart in der Weitschreiter-Lodge ist genau das der Reiz: Handel und sportliche Herausforderung zugleich. Jag die Echsen und bring ihm fünf Stücke Krokiliskenfleisch und sechs Krokiliskenhäute.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Jäger in der Weitschreiter-Lodge schlägt dir eine gefährliche Jagd vor.",
+            ["title"] = "Krokiliskenjagd",
+            ["zone"] = "Loch Modan",
+        },
         [3881] = {
             ["narrative"] = "Die Expedition von Williden Marshal hat die Gefahren im Un'Goro Krater gewaltig unterschätzt. Als Bestien ihre Lager im Südwesten und Nordosten überrannten, mussten alle fliehen und wichtige Vorräte zurücklassen. Er bittet dich, eine Kiste mit Lebensmitteln und die Forscherausrüstung aus den verlassenen Lagern zu holen.",
             ["review"] = "checked",
@@ -8218,6 +8582,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Rejolds neues Gebräu",
             ["zone"] = "Dun Morogh",
         },
+        [416] = {
+            ["narrative"] = "In den Hügeln westlich von Thelsamar haben sich Kobolde eingenistet, die man hier nur Tunnelratten nennt. Sie graben, stehlen und werden mit jedem Tag dreister. Gebirgsjäger Kadrell hat eine Belohnung auf sie ausgesetzt, zahlt aber nur gegen Beweise. Zieh in die Hügel, dünn ihre Reihen aus und bring ihm zwölf Tunnelrattenohren als Nachweis deiner Arbeit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Kobolde plagen die Hügel bei Thelsamar, und auf ihre Ohren ist ein Kopfgeld ausgesetzt.",
+            ["title"] = "Rattenfang",
+            ["zone"] = "Loch Modan",
+        },
         [417] = {
             ["chain"] = {
                 ["prev"] = 419,
@@ -8228,6 +8600,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Tagebuch im Schnee erzählt eine traurige Geschichte.",
             ["title"] = "Pilotenrache",
             ["zone"] = "Dun Morogh",
+        },
+        [418] = {
+            ["narrative"] = "Kaum etwas ist in Thelsamar so beliebt wie die Blutwurst von Vidra Hearthstove. Sie versorgt Familien und Arbeiter gleichermaßen, doch für die nächste Ladung fehlen ihr die Zutaten. Jag in der Umgebung Bären, Eber und Spinnen und bring ihr je drei Portionen Bärenfleisch, Ebergedärme und Spinnensekret. Als Dank wartet eine kräftige Mahlzeit auf dich, ehrlich verdient mit deiner Hilfe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die berühmteste Wurst von Thelsamar braucht frische Zutaten aus der Wildnis.",
+            ["title"] = "Thelsamar-Blutwurst",
+            ["zone"] = "Loch Modan",
         },
         [419] = {
             ["chain"] = {
@@ -8570,6 +8950,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Todespirscher kommt nicht an den Wölfen vorbei.",
             ["title"] = "Eskorte für Erland",
             ["zone"] = "Silberwald",
+        },
+        [436] = {
+            ["chain"] = {
+                ["next"] = 297,
+            },
+            ["narrative"] = "Obwohl die Ausgrabungsstätte inzwischen Nachschub bekommen hat, geht es dort kaum voran, und das sieht Ironband gar nicht ähnlich. Jern Hornhelm ist ratlos, denn der Ausgrabungsleiter gilt als einer der fleißigsten Zwerge weit und breit. Reise zu Ironbands Ausgrabungsstätte und sprich mit Magmar Fellhew. Vielleicht weiß der Forscher, was die Arbeit aufhält.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "An einer Ausgrabung stimmt etwas nicht, und in Thelsamar weiß niemand, was.",
+            ["title"] = "Ironbands Ausgrabungsstätte",
+            ["zone"] = "Loch Modan",
         },
         [437] = {
             ["chain"] = {
@@ -8950,6 +9341,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Was bewachen die Eulenbestien von Winterspring?",
             ["title"] = "Wilde Wächter",
             ["zone"] = "Teufelswald",
+        },
+        [454] = {
+            ["chain"] = {
+                ["prev"] = 273,
+            },
+            ["narrative"] = "Der Überfall der Dunkeleisenzwerge ist überstanden, doch er hat Spuren hinterlassen. Huldar erklärt, dass sich der Trupp die Arbeit nun aufteilen muss, und so schleppt Miran das Pulver ohne ausreichenden Schutz. Huldar bittet dich, ihn zu begleiten, wenn die nächste Fuhre aufbricht. Sprich mit Miran, bevor er sich allein auf den Weg macht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Nach einem Überfall braucht der Versorgungstrupp einen Begleiter.",
+            ["title"] = "Nach dem Hinterhalt",
+            ["zone"] = "Loch Modan",
         },
         [4542] = {
             ["chain"] = {
@@ -11195,6 +11597,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Witwer ohne Trauer, aber voller Rachedurst.",
             ["title"] = "Rache eines Ehemanns",
             ["zone"] = "Silberwald",
+        },
+        [531] = {
+            ["chain"] = {
+                ["prev"] = 271,
+            },
+            ["narrative"] = "Daryl hat für deine Trophäe wenig übrig: Einen blutigen Bärenkopf will er in der Lodge nicht herumliegen sehen. Ob ihn der Anblick seines alten Widersachers mehr getroffen hat, als er zugibt, behält er für sich. Er schickt dich mit Old Sootys Kopf zu Vyrin Swiftwind. Bring Vyrin den Beweis, dass der Bär nicht mehr durch die Hügel streift.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine blutige Trophäe sucht einen dankbareren Empfänger.",
+            ["title"] = "Vyrins Rache",
+            ["zone"] = "Loch Modan",
         },
         [532] = {
             ["chain"] = {
@@ -13478,6 +13891,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Kehrt nach Crossroads zurück",
             ["zone"] = "Brachland",
         },
+        [6387] = {
+            ["chain"] = {
+                ["next"] = 6391,
+            },
+            ["narrative"] = "Brock Stoneseeker bildet in Thelsamar die Bergleute der Gegend aus, und einige seiner Schüler haben sich besonders hervorgetan. Zur Belohnung sollen sie Ehrenhacken bekommen, angefertigt in Ironforge. Brock selbst kann seine Arbeit nicht liegen lassen, also gibt er dir eine Liste mit den Namen der Ausgezeichneten. Bring sie zuerst zu Thorgrum Borrelson, dem Greifenmeister von Thelsamar, der dir weiterhelfen wird.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bergbaulehrer will seine besten Schüler ehren und braucht dafür einen Boten.",
+            ["title"] = "Ehrenstudenten",
+            ["zone"] = "Loch Modan",
+        },
+        [6388] = {
+            ["chain"] = {
+                ["next"] = 6392,
+                ["prev"] = 6391,
+            },
+            ["narrative"] = "Die Ehrenhacken sind fertig, und Golnir Bouldertoe ist sichtlich stolz auf seine Arbeit. Jetzt müssen sie nur noch zu Brocks Schülern nach Thelsamar gelangen. Den Rückweg organisiert man in Ironforge am besten beim Greifenmeister. Nimm die Hacken und bring sie zu Gryth Thurden, der die Greifen der Stadt betreut und dir den Flug zurück ermöglichen wird.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein fertiges Geschenk muss seinen Weg zurück nach Loch Modan finden.",
+            ["title"] = "Gryth Thurden",
+            ["zone"] = "Loch Modan",
+        },
         [639] = {
             ["chain"] = {
                 ["next"] = 640,
@@ -13500,6 +13936,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Termiten für den Kreuzzug.",
             ["title"] = "Eine Plage komme über Euch",
             ["zone"] = "Westliche Pestländer",
+        },
+        [6391] = {
+            ["chain"] = {
+                ["next"] = 6388,
+                ["prev"] = 6387,
+            },
+            ["narrative"] = "Thorgrum Borrelson wirft einen Blick auf Brocks Liste und nickt: Wer die Hacken anfertigen soll, arbeitet in Ironforge, und der schnellste Weg dorthin führt durch die Luft. Kauf dir bei ihm einen Flug, steig auf den Greifen und lass dich über die Berge tragen. In der Hauptstadt der Zwerge wartet Golnir Bouldertoe, der Bergbaubedarf verkauft. Ihm übergibst du die Liste, damit er mit der Arbeit beginnen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein kurzer Flug über die Berge, mit einer wichtigen Liste im Gepäck.",
+            ["title"] = "Flug nach Ironforge",
+            ["zone"] = "Loch Modan",
+        },
+        [6392] = {
+            ["chain"] = {
+                ["prev"] = 6388,
+            },
+            ["narrative"] = "Gryth Thurden hat einen Greifen für dich bereit. Kauf bei ihm einen Flug nach Thelsamar und bring die Ehrenhacken zu Brock Stoneseeker, der schon darauf wartet, seinen Schülern die Auszeichnung zu überreichen. Ganz nebenbei lernst du, wie nützlich es ist, die Greifenmeister an jedem Ort zu kennen: Wer eine Flugroute einmal entdeckt hat, reist danach viel schneller durch die Lande der Zwerge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Ehrenhacken müssen zurück zu ihrem Auftraggeber.",
+            ["title"] = "Rückkehr zu Brock",
+            ["zone"] = "Loch Modan",
         },
         [6393] = {
             ["narrative"] = "Im Auftrag der Herren des Wassers führt Tsunaman Krieg gegen die Feuerelementare im verbrannten Tal. Bring ihm die Pyrophore, die sie zurücklassen. Das bringt ihm die Gunst seiner Herren und dir eine Belohnung.",
@@ -17851,6 +18310,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Proben der Fäulnis",
             ["zone"] = "Teufelswald",
         },
+        [86585] = {
+            ["narrative"] = "In den Hügeln findest du Gebirgsjägerin Ylva, gefallen neben ihrem zertrampelten Banner von Ironforge. Der Trogg, der sie getötet hat, Kopfspalter, treibt sich vermutlich noch in der Nähe herum, und vielleicht erinnert er sich an die Standarte. Richte das Banner wieder auf, lock den Mörder hervor und töte ihn. Dann berichte Captain Rugelfuss vom Schicksal der Gefallenen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein zertrampeltes Banner erzählt von einem verlorenen Kampf.",
+            ["title"] = "Banner der Gefallenen",
+            ["zone"] = "Loch Modan",
+        },
         [86612] = {
             ["narrative"] = "Fauliger Schleim hat den steinernen Hirsch am Grund des Sees zerfressen, die Statue von Malorne. Um seinen verwitterten Hals hängt ein Medaillon mit einem Kristall, der noch durch den Schlamm schimmert. Was dieses Schmuckstück einst bedeutete, weißt du nicht, doch die Statue ist gewiss älter als die Verderbnis in diesem Wasser. Vielleicht kennt jemand am Blutgiftposten die Geschichte des Denkmals. Bring das Medaillon dorthin und hör dich um.",
             ["review"] = "checked",
@@ -17858,6 +18325,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine versunkene Statue trägt ein seltsames Schmuckstück.",
             ["title"] = "Schmuckstück des Hirschlords",
             ["zone"] = "Teufelswald",
+        },
+        [86613] = {
+            ["narrative"] = "Zwischen den Gruben der Ausgrabung findest du ein liegengelassenes Werkzeug, und es ist nicht das einzige. Auf ihrer Flucht vor den Troggs haben die Zwerge ihre Ausrüstung einfach zurückgelassen. Das meiste scheint unbeschädigt. Sammle sechs Ausgrabungswerkzeuge ein und bring sie Ausgrabungsleiter Ironband, damit seine Leute die Arbeit wieder aufnehmen können.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Auf der Flucht bleibt manches liegen, das noch gebraucht wird.",
+            ["title"] = "Ausgrabungswerkzeuge",
+            ["zone"] = "Loch Modan",
+        },
+        [86614] = {
+            ["narrative"] = "In einer weggeworfenen Kiste mit Angelzubehör liegt zwischen Haken und Schnüren etwas, das nicht dorthin gehört: eine silberne Haarklammer mit Monogramm. Jemand vermisst sie bestimmt. Die Initialen und das Angelzeug weisen dir den Weg zu Khara Deepwater. Bring die Klammer ihrer Besitzerin zurück und finde heraus, wie sie in die Kiste geraten ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein kleiner Fund in einer alten Kiste mit Angelzubehör.",
+            ["title"] = "Silberschatz der Wellen",
+            ["zone"] = "Loch Modan",
+        },
+        [86667] = {
+            ["narrative"] = "Grenhild Darktalon steckt mitten in ihren Studien über die Elementare dieser Gegend und kann sie nicht unterbrechen. Ihr früherer Lehrmeister Norric Lochthane hat sie um einen Krug Schnee für seine schamanischen Rituale gebeten. Also fällt die Aufgabe dir zu: Füll den Krug oben am verschneiten Pass und trag ihn zu Norrics Haus am Nordwestufer des Sees, bevor der Schnee schmilzt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Schamanin braucht einen Boten mit schnellen Beinen und kühlem Kopf.",
+            ["title"] = "Eingeschneit",
+            ["zone"] = "Loch Modan",
         },
         [867] = {
             ["chain"] = {
@@ -17892,6 +18383,22 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "In Ursolan wartet der Anführer der Furbolgs.",
             ["title"] = "Donnerschrei Bericht erstatten",
             ["zone"] = "Azshara",
+        },
+        [86758] = {
+            ["narrative"] = "Marek Ironheart ist einem Krokilisken nur knapp entkommen, nachdem er ihm sein Messer ins Maul gerammt hatte. Die Klinge steckt noch immer im Kiefer des Tiers, das er inzwischen Dolchzahn nennt. Marek will sein Messer zurück, und das Ufer soll für andere Jäger wieder sicher werden. Spür die Bestie am See auf, besiege sie und bring ihm Mareks Krokojagdmesser zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Jäger hat sein Messer verloren, und zwar im Maul eines Krokilisken.",
+            ["title"] = "Ist dies ein Dolch",
+            ["zone"] = "Loch Modan",
+        },
+        [86776] = {
+            ["narrative"] = "Thelsamar ist nicht Ironforge, und das spürt Morhan Coppertongue jeden Tag. Ihm geht die Bronze aus, aus der er Töpfe, Werkzeug und andere Dinge des Alltags fertigt. Da du dich am Schmelzofen und an der Schmiede auskennst, bittet er dich um Hilfe. Schmelz zehn Bronzebarren und bring sie ihm, damit seine Werkstatt weiterarbeiten kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Einem Handwerker in Thelsamar geht das Metall aus.",
+            ["title"] = "Material für die Schmiede",
+            ["zone"] = "Loch Modan",
         },
         [86777] = {
             ["chain"] = {
