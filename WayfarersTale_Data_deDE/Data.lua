@@ -408,6 +408,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11936"] = "Grafiker Renfray",
         ["npc:11939"] = "Umber",
         ["npc:11941"] = "Yori Crackhelm",
+        ["npc:11942"] = "Orenthil Whisperwind",
         ["npc:11943"] = "Magga",
         ["npc:11944"] = "Vorn Skyseer",
         ["npc:11945"] = "Claire Willower",
@@ -592,15 +593,28 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:197"] = "Marshal McBride",
         ["npc:1977"] = "Senator Mehr Stonehallow",
         ["npc:1978"] = "Todespirscher Erland",
+        ["npc:1992"] = "Tarindrella",
+        ["npc:2039"] = "Ursal der Raufer",
         ["npc:2050"] = "Raleigh Andrean",
         ["npc:2055"] = "Apothekermeister Faranell",
         ["npc:205729"] = "Eberton Schattentotem",
         ["npc:2058"] = "Todespirscherin Faerleia",
+        ["npc:2077"] = "Melithar Staghelm",
+        ["npc:2078"] = "Athridas Bearmantle",
+        ["npc:2079"] = "Konservator Ilthalaine",
+        ["npc:2080"] = "Denalan",
+        ["npc:2081"] = "Schildwache Kyra Starsong",
+        ["npc:2082"] = "Gilshalan Windwalker",
+        ["npc:2083"] = "Syral Bladeleaf",
+        ["npc:2107"] = "Gaerolas Talvethren",
         ["npc:2121"] = "Schattenpriester Allister",
         ["npc:2124"] = "Isabella",
         ["npc:2128"] = "Cain Firesong",
         ["npc:2132"] = "Carolai Anise",
         ["npc:214954"] = "Rix Xizzix",
+        ["npc:2150"] = "Zenn Foulhoof",
+        ["npc:2151"] = "Mondpriesterin Amara",
+        ["npc:2155"] = "Schildwache Shayla Nightbreeze",
         ["npc:215643"] = "Tokal",
         ["npc:215655"] = "Illari Dämmerfeder",
         ["npc:217300"] = "Skonk",
@@ -936,6 +950,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:273017"] = "Fendaal Windstone",
         ["npc:275276"] = "Nizook Boof",
         ["npc:275657"] = "Heglan Shadeeye",
+        ["npc:275683"] = "Schildwache Eralya Leafshadow",
+        ["npc:275744"] = "Schildwache Lynessa Duskblossom",
         ["npc:275789"] = "Malah Longwind",
         ["npc:275811"] = "Pal'juh",
         ["npc:275954"] = "Bareth Dämmerstein",
@@ -1062,8 +1078,16 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3483"] = "Jahan Hawkwing",
         ["npc:3484"] = "Kil'hala",
         ["npc:3489"] = "Zargh",
+        ["npc:3514"] = "Tenaron Stormgrip",
+        ["npc:3515"] = "Corithras Moonrage",
+        ["npc:3516"] = "Erzdruide Fandral Staghelm",
+        ["npc:3517"] = "Rellian Greenspyre",
+        ["npc:3519"] = "Schildwache Arynia Cloudsbreak",
         ["npc:3521"] = "Ak'Zeloth",
         ["npc:3549"] = "Shelene Rhobart",
+        ["npc:3567"] = "Tallonkai Swiftroot",
+        ["npc:3568"] = "Nebel",
+        ["npc:3608"] = "Aldia",
         ["npc:3615"] = "Devrak",
         ["npc:3621"] = "Kurll",
         ["npc:3665"] = "Kranführer Bigglefuzz",
@@ -1087,6 +1111,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4073"] = "XT:4",
         ["npc:4074"] = "XT:9",
         ["npc:40833"] = "Tiala Weißmähne",
+        ["npc:4092"] = "Lariia",
         ["npc:41861"] = "Fayran Elthas",
         ["npc:4198"] = "Braelyn Firehand",
         ["npc:4201"] = "Ziz Fizziks",
@@ -1185,6 +1210,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:6"] = "Koboldgezücht",
         ["npc:6015"] = "Torta",
         ["npc:6019"] = "Hornizz Brimbuzzle",
+        ["npc:6094"] = "Byancie",
         ["npc:6134"] = "Lord Arkkoroc",
         ["npc:6176"] = "Bath'rah der Windbehüter",
         ["npc:6306"] = "Helene Peltskinner",
@@ -1193,11 +1219,13 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:6546"] = "Tabetha",
         ["npc:6548"] = "Magus Tirth",
         ["npc:658"] = "Sten Stoutarm",
+        ["npc:6736"] = "Gastwirt Keldamyr",
         ["npc:6741"] = "Gastwirt Norman",
         ["npc:6746"] = "Gastwirtin Pala",
         ["npc:6747"] = "Gastwirt Kauth",
         ["npc:6774"] = "Falkhaan Isenstrider",
         ["npc:6775"] = "Antur Fallow",
+        ["npc:6780"] = "Porthannius",
         ["npc:6782"] = "Hands Springsprocket",
         ["npc:6784"] = "Calvin Montague",
         ["npc:6786"] = "Ukor",
@@ -1217,6 +1245,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:717"] = "Ajeck Rouack",
         ["npc:718"] = "Sire S. J. Erlgadin",
         ["npc:7311"] = "Uthel'nay",
+        ["npc:7317"] = "Oben Zornklaue",
+        ["npc:7318"] = "Zornklaue",
         ["npc:7363"] = "Kum'isha der Sammler",
         ["npc:737"] = "Kebok",
         ["npc:7406"] = "Oglethorpe Obnoticus",
@@ -1263,6 +1293,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:7953"] = "Xar'Ti",
         ["npc:7954"] = "Binjy Featherwhistle",
         ["npc:7955"] = "Milli Featherwhistle",
+        ["npc:7999"] = "Tyrande Whisperwind",
         ["npc:80"] = "Koboldhilfsarbeiter",
         ["npc:8021"] = "Orwin Gizzmick",
         ["npc:8115"] = "Hexendoktor Uzer'i",
@@ -1289,6 +1320,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:8576"] = "Ag'tor Bloodfist",
         ["npc:8579"] = "Yeh'kinya",
         ["npc:8582"] = "Kadrak",
+        ["npc:8583"] = "Dirania Silvershine",
+        ["npc:8584"] = "Iverron",
         ["npc:8587"] = "Jediga",
         ["npc:8588"] = "Umbranse der Geistsprecher",
         ["npc:8659"] = "Jes'rimon",
@@ -1381,6 +1414,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:1377"] = "Silithus",
         ["zone:139"] = "Östliche Pestländer",
         ["zone:14"] = "Durotar",
+        ["zone:141"] = "Teldrassil",
         ["zone:1417"] = "Tempel von Atal'Hakkar",
         ["zone:1497"] = "Undercity",
         ["zone:15"] = "Marschen von Dustwallow",
@@ -1396,6 +1430,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:16544"] = "Dalaran",
         ["zone:16550"] = "Versunkene Stadt",
         ["zone:16554"] = "Schwarzschlundfeste",
+        ["zone:1657"] = "Darnassus",
         ["zone:16591"] = "Flusslanden",
         ["zone:16593"] = "Insel Zephras",
         ["zone:16606"] = "Darkspear-Inseln",
@@ -1408,6 +1443,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:16919"] = "Halle der Thanen",
         ["zone:17"] = "Brachland",
         ["zone:1717"] = "Kral von Razorfen",
+        ["zone:188"] = "Shadowglen",
         ["zone:1977"] = "Zul'Gurub",
         ["zone:2017"] = "Stratholme",
         ["zone:2057"] = "Scholomance",
@@ -4273,6 +4309,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ruhe und Entspannung",
             ["zone"] = "Wald von Elwynn",
         },
+        [2159] = {
+            ["narrative"] = "Porthannius steckt in der Klemme: Seine Pflichten gegenüber den Druiden von Shadowglen erlauben es ihm nicht, seinen Posten zu verlassen, doch eine wichtige Kräuterlieferung muss nach Dolanaar. Er bittet dich, das Paket für ihn zu Gastwirt Keldamyr ins Gasthaus zu bringen. Für dich ist es ein kleiner Umweg, für ihn eine große Erleichterung. Und in Dolanaar warten ohnehin viele neue Bekanntschaften auf dich.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Paket, das dringend nach Dolanaar muss.",
+            ["title"] = "Dolanaar-Lieferung",
+            ["zone"] = "Teldrassil",
+        },
         [216] = {
             ["narrative"] = "Das Distelfelllager versperrt der Horde den Weg zwischen ihren Außenposten. Karang Amakkar will die Furbolgs dort dezimieren, damit die Horde Astranaar umgehen kann und die Allianz keinen Vorteil gewinnt.",
             ["review"] = "checked",
@@ -4538,6 +4582,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Hilfe für die Weststromgarnison",
             ["zone"] = "Wald von Elwynn",
         },
+        [2399] = {
+            ["chain"] = {
+                ["prev"] = 931,
+            },
+            ["narrative"] = "Die Wedel, die Denalan in seinem Garten am Al'Amethsee eingepflanzt hat, sind tatsächlich angewachsen. Wo einst nur ein abgeschnittener Wedel in der Erde steckte, sprießt nun eine junge Pflanze mit demselben seltsamen Schimmer. Denalans Pflege hat Früchte getragen. Tritt näher an die Sprösslinge heran: Hier bietet sich dir die Gelegenheit, selbst ein Stück dieses ungewöhnlichen Gewächses zu ernten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "In Denalans Garten ist etwas herangewachsen.",
+            ["title"] = "Die sprießenden Wedel",
+            ["zone"] = "Teldrassil",
+        },
         [24] = {
             ["chain"] = {
                 ["prev"] = 6383,
@@ -4569,6 +4624,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Auf ins Feld",
             ["zone"] = "Tanaris",
         },
+        [2438] = {
+            ["chain"] = {
+                ["next"] = 2459,
+            },
+            ["narrative"] = "In einem Haus im Dorf Starbreeze liegt ein Amulett, an dem Tallonkai Swiftroot viel gelegen ist: ein Traumfänger, der Kraft aus dem Smaragdgrünen Traum schöpfen kann. Seit die verderbten Furbolgs das Dorf heimsuchen, ist es zu gefährlich geworden, ihn zu holen. Schleich dich nach Starbreeze, durchsuche die Häuser und bring den smaragdgrünen Traumfänger zu Tallonkai nach Dolanaar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein kostbares Amulett liegt in einem gefährlichen Dorf.",
+            ["title"] = "Der smaragdgrüne Traumfänger",
+            ["zone"] = "Teldrassil",
+        },
         [2440] = {
             ["chain"] = {
                 ["prev"] = 2280,
@@ -4580,6 +4646,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Platinscheiben",
             ["zone"] = "Thunder Bluff",
         },
+        [2459] = {
+            ["chain"] = {
+                ["prev"] = 2438,
+            },
+            ["narrative"] = "Der Traumfänger ist zurück, doch Tallonkai Swiftroot bemerkt sofort, dass etwas fehlt: Das Juwel in seiner Mitte ist verschwunden. Ferocitas der Traumfresser, ein Furbolg der Knarzklauen, soll eine grün leuchtende Halskette tragen, in der es stecken könnte. Nimm dir die Mystiker der Knarzklauen vor, erschlage sieben von ihnen und finde das verlorene Juwel, damit Tallonkais Traumfänger wieder vollständig ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Dem Traumfänger fehlt sein wichtigstes Stück.",
+            ["title"] = "Ferocitas der Traumfresser",
+            ["zone"] = "Teldrassil",
+        },
         [247] = {
             ["narrative"] = "Wenn du alle drei Trophäen der Jagd in Ashenvale zusammengetragen hast, erkennt Senani Thunderheart deine Stärke und Ausdauer an. Mit ihrer Belohnung ist die Jagd abgeschlossen.",
             ["review"] = "checked",
@@ -4587,6 +4664,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Das Ende der großen Jagd.",
             ["title"] = "Die Jagd ist abgeschlossen",
             ["zone"] = "Ashenvale",
+        },
+        [2498] = {
+            ["chain"] = {
+                ["next"] = 2499,
+                ["prev"] = 923,
+            },
+            ["narrative"] = "Neuigkeiten vom See: Denalan glaubt, eine mögliche Ursache für die Tumore der Bäumlinge gefunden zu haben. Rellian Greenspyre drängt dich, sofort zum Al'Amethsee zurückzukehren, denn Denalan braucht Hilfe, um seiner Spur weiter zu folgen. Je schneller die beiden herausfinden, was die Wesen krank macht, desto eher lässt sich die Krankheit aufhalten, die den Wald befallen hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Denalan ist offenbar auf einer heißen Spur.",
+            ["title"] = "Rückkehr zu Denalan",
+            ["zone"] = "Teldrassil",
+        },
+        [2499] = {
+            ["chain"] = {
+                ["prev"] = 2498,
+            },
+            ["narrative"] = "Denalan hat die Quelle gefunden: Ein Bäumling namens Grimmeiche schleppt einen gewaltigen Tumor mit sich und verbreitet die Verderbnis rund um den Al'Amethsee. Solange er umherzieht, werden weitere Bäumlinge erkranken. Denalan bittet dich, Grimmeiche zu stellen und ihm den riesengroßen Tumor zu bringen, der das Wesen selbst vergiftet. Vielleicht verrät das Geschwür mehr über den Ursprung der Krankheit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Quelle der Krankheit hat einen Namen.",
+            ["title"] = "Grimmeiche",
+            ["zone"] = "Teldrassil",
         },
         [25] = {
             ["narrative"] = "Wasserelementare am Mystralsee haben den Verkehr zwischen Ashenvale und dem Steinkrallengebirge zum Stillstand gebracht. Mastok Wrilehiss will ihre Angriffe eindämmen und zugleich wissen, was die Allianz in ihrem Außenposten am See treibt.",
@@ -4603,6 +4703,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Draenei sucht seltene Kristalle.",
             ["title"] = "Ein Dienst für Kum'isha",
             ["zone"] = "Verwüstete Lande",
+        },
+        [2541] = {
+            ["chain"] = {
+                ["next"] = 2561,
+            },
+            ["narrative"] = "Im Grabhügel von Ban'ethil begegnet dir der Geist von Oben Zornklaue. Die Magie der Furbolgs hat den Druiden von seinem Körper getrennt. Während sein Geist hier gefangen ist, streift sein Leib umher und greift jeden an, der sich in die Gänge wagt. Um zu verstehen, wie er sich befreien kann, muss Oben das Ritual der Furbolgs untersuchen. Bring ihm einen Voodooglücksbringer, wie ihn die Schamanen der Knarzklauen tragen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Im Grabhügel von Ban'ethil bittet ein gefangener Geist um Hilfe.",
+            ["title"] = "Der schlafende Druide",
+            ["zone"] = "Teldrassil",
+        },
+        [2561] = {
+            ["chain"] = {
+                ["prev"] = 2541,
+            },
+            ["narrative"] = "Der Voodooglücksbringer hat Oben Zornklaue einen Weg zur Befreiung gezeigt, doch er ist schmerzhaft. Sein seelenloser Körper, den die Furbolgs beherrschen, muss fallen, erst dann lässt sich der Bann brechen. Such im Grabhügel von Ban'ethil nach Zornklaue, besiege die Bestie und wende danach den Voodooglücksbringer an, um den Zauber der Knarzklauen zu lösen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Befreiung eines Druiden verlangt ein bitteres Opfer.",
+            ["title"] = "Druide der Klaue",
+            ["zone"] = "Teldrassil",
         },
         [2581] = {
             ["narrative"] = "Blutmagier Drazial hat gesehen, wie die Hyänen hier unglaublich hartes Metall durchbeißen. Um diese Kraft zu erforschen, braucht er Proben: Kicherfangunterkiefer, feuerverbrannte Eberlungen und eine Skorpokzange.",
@@ -6358,6 +6480,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Lieferung an Magatha Grimmtotem",
             ["zone"] = "Azshara",
         },
+        [3519] = {
+            ["chain"] = {
+                ["next"] = 3521,
+                ["prev"] = 4495,
+            },
+            ["narrative"] = "An der Höhle im Norden findest du Iverron, bleich und schwankend. Eine Spinne hat ihn gebissen, und das Gift breitet sich in seinem Körper aus. Ihm ist so schwindlig, dass er den Weg zurück nicht mehr schafft. Er bittet dich, zu seiner Freundin Dirania Silvershine zu eilen und ihr zu berichten, was geschehen ist. Wenn jemand in Shadowglen weiß, wie man ihm helfen kann, dann sie.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein vermisster Elf braucht dringend Hilfe.",
+            ["title"] = "Ein Freund in Not",
+            ["zone"] = "Shadowglen",
+        },
         [3520] = {
             ["chain"] = {
                 ["next"] = 3527,
@@ -6368,6 +6502,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Troll jagt Vogelgeister.",
             ["title"] = "Kreischergeister",
             ["zone"] = "Tanaris",
+        },
+        [3521] = {
+            ["chain"] = {
+                ["next"] = 3522,
+                ["prev"] = 3519,
+            },
+            ["narrative"] = "Dirania Silvershine kennt ein Gegengift, das Iverron retten könnte, doch ihr fehlen die Zutaten. Sie braucht sieben Hyazinth-Pilze, vier Mondblütenlilien und etwas Sekret von genau den Waldweberspinnen, deren Gift ihren Freund niedergestreckt hat. Die Pflanzen findest du in den Wäldern von Shadowglen, das Sekret musst du den Spinnen selbst abnehmen. Beeil dich: Je länger das Gift wirkt, desto schlechter steht es um Iverron.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Für ein rettendes Gegengift fehlen noch einige Zutaten.",
+            ["title"] = "Iverrons Gegengift",
+            ["zone"] = "Shadowglen",
+        },
+        [3522] = {
+            ["chain"] = {
+                ["prev"] = 3521,
+            },
+            ["narrative"] = "Das Gegengift ist fertig, doch Dirania Silvershine warnt dich: Es verliert binnen weniger Minuten seine Wirkung. Jede Verzögerung könnte Iverron das Leben kosten. Nimm die Phiole und lauf, so schnell du kannst, zur Höhle im Norden, wo Iverron auf Hilfe wartet. Halte dich unterwegs nicht mit Kämpfen auf. Nur wenn er das Mittel trinkt, solange es noch wirkt, kann es das Spinnengift in seinem Blut besiegen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Wettlauf gegen die Zeit beginnt.",
+            ["title"] = "Iverrons Gegengift",
+            ["zone"] = "Shadowglen",
         },
         [3523] = {
             ["chain"] = {
@@ -8387,6 +8544,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Marsch der Silithiden",
             ["zone"] = "Orgrimmar",
         },
+        [4495] = {
+            ["narrative"] = "Dirania Silvershine macht sich Sorgen. Ihr Freund Iverron besucht sie sonst regelmäßig, doch heute ist er schon Stunden überfällig. Er treibt sich oft in der Nähe einer Höhle im Norden herum, in der es von Spinnen nur so wimmelt. Dirania bittet dich, dort nach ihm Ausschau zu halten. Vielleicht hat er sich nur verspätet, vielleicht ist ihm aber auch etwas zugestoßen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Elfe in Shadowglen vermisst einen guten Freund.",
+            ["title"] = "Ein guter Freund",
+            ["zone"] = "Shadowglen",
+        },
         [4496] = {
             ["chain"] = {
                 ["prev"] = 4494,
@@ -8550,6 +8715,47 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine dringende Warnung für den Freiwindposten.",
             ["title"] = "Nachricht zum Freiwindposten",
             ["zone"] = "Tausend Nadeln",
+        },
+        [456] = {
+            ["narrative"] = "Die starken Regenfälle der letzten Zeit haben den Wäldern von Shadowglen gutgetan, doch nicht allen Tieren gleichermaßen. Junge Nachtsäbler und Disteleber vermehren sich so stark, dass andere Geschöpfe kaum noch Nahrung finden. Konservator Ilthalaine wacht über das Gleichgewicht der Natur und bittet dich, ihre Zahl zu verringern: sieben junge Nachtsäbler und vier junge Disteleber. Es ist keine schöne Aufgabe, aber der Wald kann nur gedeihen, wenn keine Art die anderen verdrängt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Wald ist aus dem Gleichgewicht geraten.",
+            ["title"] = "Das Gleichgewicht der Natur",
+            ["zone"] = "Shadowglen",
+        },
+        [457] = {
+            ["chain"] = {
+                ["prev"] = 456,
+            },
+            ["narrative"] = "Deine erste Jagd hat geholfen, doch Konservator Ilthalaine sieht, dass es nicht genügt. Die ausgewachsenen Disteleber und die räudigen Nachtsäbler fressen den Wald noch immer schneller leer, als er nachwachsen kann. Dem Konservator fällt es schwer, den Tod weiterer Waldbewohner zu verlangen, doch er hält es für notwendig. Zieh noch einmal los und erlege je sieben räudige Nachtsäbler und Disteleber, damit die übrigen Geschöpfe von Shadowglen genug zum Leben haben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Konservator hält eine weitere, schmerzliche Jagd für nötig.",
+            ["title"] = "Das Gleichgewicht der Natur",
+            ["zone"] = "Shadowglen",
+        },
+        [458] = {
+            ["chain"] = {
+                ["next"] = 459,
+            },
+            ["narrative"] = "Melithar Staghelm hat seltsame Kunde aus dem Wald erhalten: Die Waldgeister berichten, dass die Dryade Tarindrella nach vielen Jahren der Abwesenheit zurückgekehrt ist. Eine solche Rückkehr geschieht nicht ohne Grund, und die Hüter von Shadowglen sind beunruhigt. Melithar bittet dich, die Dryade aufzusuchen und herauszufinden, was sie in diese Wälder zurückgeführt hat. Vielleicht braucht der Wald deine Hilfe früher, als dir lieb ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Waldgeister flüstern von einer lange verschollenen Dryade.",
+            ["title"] = "Die Beschützerin des Waldlandes",
+            ["zone"] = "Shadowglen",
+        },
+        [459] = {
+            ["chain"] = {
+                ["prev"] = 458,
+            },
+            ["narrative"] = "Tarindrella ist aus gutem Grund zurückgekehrt: Die Furbolgs verlassen ihre Heimstätten und sammeln sich in beunruhigender Zahl. Die Dryade vermutet, dass Teufelsmoos dahintersteckt, eine verderbte Pflanze, die den Wald vergiftet. Die Grells, die sich in Shadowglen herumtreiben, könnten es bei sich tragen. Nimm ihnen acht Stücke Teufelsmoos ab und bring sie Tarindrella, damit sie herausfinden kann, wie weit dieser Einfluss schon reicht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Dryade hegt einen finsteren Verdacht.",
+            ["title"] = "Die Beschützerin des Waldlandes",
+            ["zone"] = "Shadowglen",
         },
         [46] = {
             ["narrative"] = "Die Murlocs haben Dörfer am See und an der Gabelung des Bachs errichtet, und ihre Überfälle werden dreister. Die Armee zahlt für jeden Murloc, der zurückgedrängt wird. Wache Thomas bittet dich, gegen sie zu kämpfen und ihm acht zerrissene Murlocflossen als Beweis an die östliche Elwynn-Brücke zu bringen.",
@@ -8774,6 +8980,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Siegel des Aufstiegs",
             ["zone"] = "Blackrockspitze",
         },
+        [475] = {
+            ["chain"] = {
+                ["next"] = 476,
+            },
+            ["narrative"] = "Im Grabhügel von Ban'ethil schlafen Druiden, die einen Pakt mit Ysera erfüllen, und Gaerolas Talvethren wacht über ihre Sicherheit. Seine Berichte kommen sonst pünktlich, doch diesmal bleibt die Nachricht aus, und Athridas Bearmantle ist beunruhigt. Er bittet dich, ins Dorf Starbreeze zu reisen und Gaerolas aufzusuchen. Nur so lässt sich klären, ob die Schlafenden noch sicher sind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Wächter der schlafenden Druiden hat sich nicht gemeldet.",
+            ["title"] = "Ein beunruhigender Wind",
+            ["zone"] = "Teldrassil",
+        },
+        [476] = {
+            ["chain"] = {
+                ["next"] = 483,
+                ["prev"] = 475,
+            },
+            ["narrative"] = "Du findest Gaerolas Talvethren verwundet in Starbreeze. Verderbte Furbolgs der Knarzklauen haben ihn angegriffen und plündern nun das Dorf. Mit seinen Verletzungen kann er Athridas Bearmantle nicht selbst warnen, dabei könnte die Gefahr bald auch die schlafenden Druiden erreichen. Kehr, so schnell du kannst, nach Dolanaar zurück und überbring Athridas die schlechte Nachricht, bevor es zu spät ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Schlechte Neuigkeiten aus Starbreeze müssen nach Dolanaar.",
+            ["title"] = "Die Verderbnis der Knarzklauen",
+            ["zone"] = "Teldrassil",
+        },
         [4767] = {
             ["narrative"] = "Die Windreitermeister brauchen mehr Flügeldrachen, als sich abrichten lassen. Elu will deshalb Eier aus dem Steilhang holen lassen. Sei vorsichtig: Die ausgewachsenen Flügeldrachen verteidigen ihre Nester erbittert.",
             ["review"] = "checked",
@@ -8959,6 +9188,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Fremdartiges Ei",
             ["zone"] = "Tausend Nadeln",
         },
+        [483] = {
+            ["chain"] = {
+                ["next"] = 486,
+                ["prev"] = 476,
+            },
+            ["narrative"] = "Eindringlinge bedrohen die Druiden, die im Grabhügel von Ban'ethil schlafen. Um sie zu wecken, braucht Athridas Bearmantle die Relikte des Erwachens, die dort unten verwahrt werden: einen Rabenkrallentalisman, einen schwarzen Federkiel, den Saphir des Himmels und die Rune des Nistens. Ohne sie lässt sich ihr Schlaf nicht brechen, und die Druiden könnten für immer im Smaragdgrünen Traum gefangen bleiben. Steig hinab und bring Athridas alle vier Relikte.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Schläfer von Ban'ethil schweben in Gefahr.",
+            ["title"] = "Die Relikte des Erwachens",
+            ["zone"] = "Teldrassil",
+        },
         [4841] = {
             ["chain"] = {
                 ["next"] = 5064,
@@ -8992,6 +9233,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Notsignal ruft um Hilfe.",
             ["title"] = "Sucht OOX-09/HL!",
             ["zone"] = "Hinterland",
+        },
+        [486] = {
+            ["chain"] = {
+                ["prev"] = 483,
+            },
+            ["narrative"] = "Mit den Relikten kann Athridas Bearmantle das Ritual vorbereiten, das die schlafenden Druiden wecken soll. Doch ein Hindernis bleibt: Ursal der Raufer. Er hat die Not im Grabhügel heraufbeschworen, und solange er dort sein Unwesen treibt, kann das Erwachen nicht gelingen. Kehr nach Ban'ethil zurück, stell dich dem Furbolg und berichte Athridas anschließend von seinem Ende.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein letztes Hindernis steht zwischen den Schläfern und ihrem Erwachen.",
+            ["title"] = "Ursal der Raufer",
+            ["zone"] = "Teldrassil",
         },
         [4862] = {
             ["narrative"] = "Kibler hat Kunden, die sich für exotische Spinnen begeistern. Eigentlich sollte Bijou ihm die Eier beschaffen, doch sie ist aus der Spitze nicht zurückgekehrt. Sammle fünfzehn Spitzenspinneneier in der Blackrockspitze, am besten dort, wo Spinnen sind. Kibler zahlt gut und legt ein gezähmtes Tier obendrauf.",
@@ -9029,6 +9281,22 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Urok Schreckensbote",
             ["zone"] = "Blackrockspitze",
         },
+        [487] = {
+            ["narrative"] = "Die Straße zwischen Dolanaar und Darnassus ist die Lebensader des Waldes: Reisende, Händler und wichtige Nachrichten sind hier jeden Tag unterwegs. Doch nun lauern verderbte Furbolgs der Knarzklauen am Wegesrand und überfallen jeden, der vorbeikommt. Mondpriesterin Amara wacht über diesen Weg und braucht deine Hilfe. Erschlage sechs Wegelagerer der Knarzklauen und kehr dann zu ihr zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Auf der Straße nach Darnassus ist niemand mehr sicher.",
+            ["title"] = "Die Straße nach Darnassus",
+            ["zone"] = "Teldrassil",
+        },
+        [488] = {
+            ["narrative"] = "Am Rand von Dolanaar spricht dich Zenn Foulhoof an, ein Satyr mit einem allzu breiten Lächeln. Er verspricht dir außergewöhnliche Belohnungen, wenn du ihm ein paar Zutaten aus dem Wald besorgst: drei Nachtsäbler-Fangzähne, drei Strigideulenfedern und drei Streifen Waldweberspinnenseide. Wozu er sie braucht, verrät er nicht. Nur eines betont er immer wieder: Niemand in Dolanaar darf von eurer kleinen Abmachung erfahren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Fremder vor den Toren Dolanaars bietet dir ein verlockendes Geschäft an.",
+            ["title"] = "Zenns Aufträge",
+            ["zone"] = "Teldrassil",
+        },
         [4881] = {
             ["chain"] = {
                 ["next"] = 4966,
@@ -9061,6 +9329,25 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Für Magie braucht es eine Expertin.",
             ["title"] = "Geheimnisse bewahren",
             ["zone"] = "Winterspring",
+        },
+        [489] = {
+            ["chain"] = {
+                ["prev"] = 488,
+            },
+            ["narrative"] = "Deine Geschäfte mit Zenn Foulhoof sind nicht unbemerkt geblieben. Syral Bladeleaf lässt dich wissen, dass der Rat den Satyr als Feind des Waldes betrachtet und deine Hilfe für ihn scharf verurteilt. Wenn du das Vertrauen der Nachtelfen zurückgewinnen willst, sammle drei Teufelszapfen, verderbte Samen aus dem Wald, und gib sie Zenn. Er wird sie für einen harmlosen Leckerbissen halten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Wer einem Feind des Waldes hilft, muss Wiedergutmachung leisten.",
+            ["title"] = "Sucht Befreiung!",
+            ["zone"] = "Teldrassil",
+        },
+        [490] = {
+            ["narrative"] = "Die verderbten Knarzklauen sind zu einer Gefahr für die Bewohner und die Tiere von Teldrassil geworden. Die Schildwachen haben deshalb ein Kopfgeld auf die Furbolgs ausgesetzt. Schildwache Shayla Nightbreeze hält auf der Straße vor Darnassus Wache und nimmt die Beweise entgegen. Bring ihr fünfzehn Knarzklauenfangzähne. Jeder einzelne zeigt, dass die Bedrohung für den Wald ein Stück kleiner geworden ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Schildwachen zahlen für jeden Beweis.",
+            ["title"] = "Kopfgeld: Knarzklauenfurbolg",
+            ["zone"] = "Teldrassil",
         },
         [4903] = {
             ["chain"] = {
@@ -11540,6 +11827,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Gutschein in deinem Gepäck verspricht eine kleine Überraschung.",
             ["title"] = "Willkommen!",
             ["zone"] = "Coldridgetal",
+        },
+        [5842] = {
+            ["narrative"] = "Unter deinen Habseligkeiten steckt ein Geschenkgutschein von Shadowglen, ein kleines Willkommensgeschenk für den Beginn deiner Reise. Wer ihn einlöst, erhält einen kleinen Begleiter, der dir auf deinen Wegen Gesellschaft leistet. Bring den Gutschein zu Orenthil Whisperwind. Er weiß, was damit zu tun ist, und sorgt dafür, dass du nicht ganz allein in die Welt hinausziehen musst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein kleines Geschenk wartet darauf, eingelöst zu werden.",
+            ["title"] = "Willkommen!",
+            ["zone"] = "Shadowglen",
         },
         [5843] = {
             ["narrative"] = "Ein Geschenkgutschein erlaubt dir, einen kleinen Begleiter für deine Reisen abzuholen. Gib ihn bei Magga ab, um das Geschenk der Sammleredition zu erhalten.",
@@ -14193,6 +14488,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Buch voller Wahrheiten, die brennen können.",
             ["title"] = "Verbotenes Wissen",
             ["zone"] = "Ödland",
+        },
+        [7383] = {
+            ["chain"] = {
+                ["next"] = 935,
+                ["prev"] = 933,
+            },
+            ["narrative"] = "Um herauszufinden, was Teldrassil fehlt, braucht es Wasser aus dem mächtigsten Mondbrunnen des Waldes. Corithras Moonrage schickt dich zur Lichtung des Orakels, wo der älteste Brunnen unter dem Orakelbaum liegt. Füll dort die Amethystphiole und bring sie ihm nach Dolanaar zurück. Corithras deutet an, dass der Weltenbaum ein Problem in sich trägt, über das er bisher geschwiegen hat. Bald wirst du mehr erfahren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der mächtigste Mondbrunnen des Waldes wartet auf dich.",
+            ["title"] = "Krone der Erde",
+            ["zone"] = "Teldrassil",
         },
         [742] = {
             ["narrative"] = "Die Horde breitet sich nach Norden in die Wälder von Ashenvale aus und hat dort Außenposten errichtet. Junge Abenteurer, die sich beweisen wollen, sind willkommen. Kliffläufer Windstrider erzählt dir, dass Senani Thunderheart im Splintertreeposten Freiwillige für eine große Jagd sucht. Mach dich auf den Weg dorthin.",
@@ -17433,6 +17740,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die gute und die schlechte Nachricht",
             ["zone"] = "Tanaris",
         },
+        [87288] = {
+            ["narrative"] = "Aldia, eine Händlerin in Dolanaar, braucht Nachtsäblerpelze und bietet dir dafür einen fairen Tausch an. Sie bewundert die Schönheit der großen Katzen, macht sich aber nichts vor: Die Nachtsäbler der Umgebung sind angriffslustig, und wer durch die Wälder reist, muss sich oft gegen sie verteidigen. Bring ihr sechs weiche Nachtsäblerpelze, dann lohnt sich der Handel für euch beide.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Händlerin in Dolanaar sucht weiche Pelze.",
+            ["title"] = "Weiche Säblerpelze",
+            ["zone"] = "Teldrassil",
+        },
         [8729] = {
             ["chain"] = {
                 ["prev"] = 8728,
@@ -18607,6 +18922,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Blaues Gold",
             ["zone"] = "Azshara",
         },
+        [916] = {
+            ["chain"] = {
+                ["next"] = 917,
+            },
+            ["narrative"] = "Gilshalan Windwalker hat eine Vermutung: Die riesigen Waldweberspinnen von Shadowglen könnten durch die Nähe zum Weltenbaum verändert worden sein. Um das zu prüfen, will er ihr Gift mit dem ihrer kleineren Verwandten vergleichen, und dafür braucht er reichlich Proben. Erlege die Waldweber rund um die Höhle im Norden und bring ihm zehn ihrer Giftbeutel nach Aldrassil. Sei vorsichtig, denn ihr Biss ist schmerzhaft.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gelehrter in Aldrassil braucht Proben für eine kühne Theorie.",
+            ["title"] = "Waldwebergift",
+            ["zone"] = "Shadowglen",
+        },
         [91607] = {
             ["narrative"] = "Der gigantische Kristall, den du einem der Riesen von Azshara abgenommen hast, ist schwer, funkelt und lässt sich kaum tragen, doch was er wirklich ist, weißt du nicht. Gewöhnlicher Stein glänzt jedenfalls nicht so. Jemand mit einem Blick für Wertsachen könnte dir sagen, was du da gefunden hast. In Valormok gibt es mindestens eine Goblin, die von Berufs wegen weiß, was die Dinge wert sind.",
             ["review"] = "checked",
@@ -18699,6 +19025,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine gefangene Furbolgmutter und ihr Junges warten im Bau der Totenwaldfelle auf Rettung.",
             ["title"] = "Baumrindenbefreiung",
             ["zone"] = "Hyjal",
+        },
+        [917] = {
+            ["chain"] = {
+                ["prev"] = 916,
+            },
+            ["narrative"] = "Die Giftproben haben Gilshalan Windwalker weitergebracht, doch für seine Forschung braucht er nun lebende Exemplare. Eine ausgewachsene Riesenspinne zu fangen, wäre viel zu gefährlich. Ein ungeschlüpftes Ei dagegen lässt sich sicher verwahren, und bis das Junge schlüpft, kann Gilshalan alles für seine Unterbringung vorbereiten. Hol ein Waldweberei aus dem Spinnennest im Norden und bring es ihm nach Aldrassil.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gilshalans Forschung verlangt ein heikles Mitbringsel.",
+            ["title"] = "Waldweberei",
+            ["zone"] = "Shadowglen",
         },
         [91723] = {
             ["chain"] = {
@@ -18936,6 +19273,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Flaggen unserer Vorfahren",
             ["zone"] = "Hyjal",
         },
+        [918] = {
+            ["chain"] = {
+                ["next"] = 922,
+                ["prev"] = 997,
+            },
+            ["narrative"] = "Die Bäumlinge am Al'Amethsee werden immer zorniger, und Denalan vermutet, dass der Boden etwas damit zu tun hat. Er möchte prüfen, ob seine Methoden zur Pflege von Pflanzen diesen Wesen helfen können, und dafür braucht er ihre Samen. Erlege die Bäumlinge rund um den See und sammle acht Bäumlingssamenkörner für seine Experimente.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Etwas stimmt nicht mit den Bäumlingen am See.",
+            ["title"] = "Bäumlingssamenkörner",
+            ["zone"] = "Teldrassil",
+        },
         [91877] = {
             ["narrative"] = "Loramus Thalipedes jagt seit langer Zeit, was die Legion zurückgelassen hat, und er ist nicht der Einzige. Auch Maerion Thaelemaches jagt Dämonen und ist zum Hyjal aufgebrochen, um Gerüchten über Dämonen auf dem Berg nachzugehen. Loramus vermutet, dass nicht alle Teufel fielen, als der letzte Krieg auf dem Hyjal endete. Reise zum Hyjal, spür Maerion auf und hör dir an, was die Jagd dort ergeben hat.",
             ["review"] = "checked",
@@ -18951,6 +19300,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine listige Harpyie hat einen Familienspeer gestohlen.",
             ["title"] = "Der Speer des Himmelsfürsten",
             ["zone"] = "Hyjal",
+        },
+        [919] = {
+            ["narrative"] = "Am Ufer des Al'Amethsees sprießen junge Bäumlinge aus dem Boden, und Denalan glaubt nicht, dass ihnen noch zu helfen ist. Lässt man sie wachsen, wird aus ihnen nur eine weitere Gefahr für das Land ringsum. Bevor es so weit kommt, sollen sie verschwinden. Sammle zwölf Bäumlingssprossen ein und bring sie dem Gelehrten in sein Lager am See.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Am Seeufer wächst etwas heran, das besser nie Wurzeln schlagen sollte.",
+            ["title"] = "Bäumlingssprossen",
+            ["zone"] = "Teldrassil",
         },
         [91920] = {
             ["chain"] = {
@@ -18991,6 +19348,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Spur der Verderbnis führt hinauf auf den Hyjal.",
             ["title"] = "Die Quelle der Verderbnis",
             ["zone"] = "Teufelswald",
+        },
+        [920] = {
+            ["chain"] = {
+                ["next"] = 921,
+                ["prev"] = 917,
+            },
+            ["narrative"] = "Tenaron Stormgrip hat nach dir gefragt, berichtet Gilshalan Windwalker. Er erwartet dich im höchsten Raum von Aldrassil, hoch über den Dächern von Shadowglen. Was er von dir will, verrät Gilshalan nicht, doch eine Einladung von Tenaron schlägt man nicht aus, und man lässt ihn besser nicht zu lange warten. Steig hinauf in die Krone des großen Baumes und hör dir an, was er zu sagen hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Jemand weit oben in Aldrassil wünscht dich zu sprechen.",
+            ["title"] = "Tenarons Einladung",
+            ["zone"] = "Shadowglen",
         },
         [92008] = {
             ["chain"] = {
@@ -19089,6 +19458,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ein verlorenes Andenken",
             ["zone"] = "Schwarzschlundfeste",
         },
+        [921] = {
+            ["chain"] = {
+                ["next"] = 928,
+                ["prev"] = 920,
+            },
+            ["narrative"] = "Tenaron Stormgrip findet, dass der Beginn deiner Reise von Wissen begleitet sein sollte. Seit der Schlacht am Hyjal hat sich für die Nachtelfen vieles verändert, und davon will er dir erzählen. Die erste Lektion beginnt mit einer Aufgabe: Füll die Kristallphiole am Mondbrunnen von Shadowglen und bring sie ihm zurück nach Aldrassil. Was es mit dem heiligen Wasser auf sich hat, wirst du nach und nach erfahren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Lektion in Geschichte beginnt mit einer leeren Phiole.",
+            ["title"] = "Krone der Erde",
+            ["zone"] = "Shadowglen",
+        },
         [92100] = {
             ["narrative"] = "Zwischen den Kratern bei Holderwild spricht dich ein Geist an, ein Veteran des Dritten Krieges, noch immer in den Farben eines lange vergangenen Krieges. Er weiß nicht, wie viel Zeit vergangen ist, und fragt, ob Archimonde besiegt wurde, denn du trägst keine Soldatenrüstung. Vor langer Zeit ließ er seine Schwertscheide an einem Aussichtspunkt westlich von Holderwild liegen. Er bittet dich, sie zu finden.",
             ["review"] = "checked",
@@ -19163,6 +19544,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Stab, der die Schutzzauber abtrünniger Druiden zerreißt.",
             ["title"] = "Rache am Pakt",
             ["zone"] = "Hyjal",
+        },
+        [922] = {
+            ["chain"] = {
+                ["next"] = 923,
+                ["prev"] = 918,
+            },
+            ["narrative"] = "Rellian Greenspyre hat großes Interesse an den Versuchen gezeigt, die Denalan am Al'Amethsee mit den Bäumlingen anstellt. Denalan möchte die Zusammenarbeit fortsetzen und bittet dich, Rellian eines der Samenkörner nach Darnassus zu bringen, damit er dort eigene Ideen erproben kann. Für dich ist es zugleich eine Gelegenheit, die Hauptstadt der Nachtelfen kennenzulernen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Samenkorn muss nach Darnassus.",
+            ["title"] = "Rellian Greenspyre",
+            ["zone"] = "Teldrassil",
+        },
+        [923] = {
+            ["chain"] = {
+                ["prev"] = 922,
+            },
+            ["narrative"] = "Während Rellian Greenspyre der Verderbnis der Bäumlinge auf den Grund geht, sind manche von ihnen bereits verloren. Bei den schlimmsten Fällen wuchern moosartige Geschwüre über den ganzen Leib. Rellian bittet dich, an den Al'Amethsee zurückzukehren, diese kranken Bäumlinge zu erlegen und fünf ihrer Tumore zu sammeln. Sie sollen verbrannt werden, bevor sie noch mehr Schaden anrichten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Manche Bäumlinge sind nicht mehr zu retten.",
+            ["title"] = "Tumore",
+            ["zone"] = "Teldrassil",
         },
         [92317] = {
             ["chain"] = {
@@ -19835,6 +20239,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Was ist meine Funktion?",
             ["zone"] = "Insel Zephras",
         },
+        [927] = {
+            ["narrative"] = "Das Moosungeheuer, das du besiegt hast, hinterlässt etwas Unheimliches: ein Herz, das unter einer dunklen, öligen Moosschicht noch immer schlägt. So etwas hast du noch nie gesehen. Denalan am Al'Amethsee erforscht die seltsamen, pflanzenartigen Lebensformen des Waldes. Wenn jemand verstehen kann, was es mit diesem Herzen auf sich hat, dann er. Bring es ihm, so unangenehm es sich auch anfühlt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Herz, das nicht aufhören will zu schlagen.",
+            ["title"] = "Das moosumschlungene Herz",
+            ["zone"] = "Teldrassil",
+        },
         [92700] = {
             ["chain"] = {
                 ["prev"] = 92579,
@@ -19925,6 +20337,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Einer Verzauberin der Gelkis gehen die Essenzen aus.",
             ["title"] = "Mysteriöser Mystizismus",
             ["zone"] = "Desolace",
+        },
+        [928] = {
+            ["chain"] = {
+                ["next"] = 929,
+                ["prev"] = 921,
+            },
+            ["narrative"] = "Das Wasser aus dem Mondbrunnen ist erst der Anfang. Tenaron Stormgrip hat es in ein Gefäß gefüllt, das noch lange nicht voll ist, und schickt dich damit zu Corithras Moonrage nach Dolanaar. Dort soll deine Unterweisung weitergehen. Der Weg führt dich zum ersten Mal hinaus aus Shadowglen in die Wälder von Teldrassil. Gib unterwegs gut acht: Die Tiere des Waldes sind in letzter Zeit gefährlich geworden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Deine Lehrzeit führt dich über Shadowglen hinaus.",
+            ["title"] = "Krone der Erde",
+            ["zone"] = "Shadowglen",
         },
         [92814] = {
             ["chain"] = {
@@ -20112,6 +20536,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Gebeinerweckung",
             ["zone"] = "Shen'dralas",
         },
+        [929] = {
+            ["chain"] = {
+                ["next"] = 933,
+                ["prev"] = 928,
+            },
+            ["narrative"] = "Corithras Moonrage erklärt dir, dass der Mondbrunnen in Darnassus Wasser aus anderen Quellen braucht, um sich zu erneuern, und die Druiden sammeln es Phiole um Phiole. Während du hilfst, erzählt er dir Stück für Stück die Geschichte von Teldrassil. Füll die Jadephiole an einem weiteren Mondbrunnen des Waldes und bring sie ihm zurück nach Dolanaar. Mit jedem Gang verstehst du ein wenig besser, worum es bei dieser Arbeit geht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die nächste Phiole, das nächste Kapitel einer langen Geschichte.",
+            ["title"] = "Krone der Erde",
+            ["zone"] = "Teldrassil",
+        },
         [92914] = {
             ["chain"] = {
                 ["next"] = 96010,
@@ -20156,6 +20592,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Im Lager der Dämonen im Osten geht Kraft verloren.",
             ["title"] = "Entzogene ephemere Essenz",
             ["zone"] = "Hyjal",
+        },
+        [930] = {
+            ["narrative"] = "Unter den Wedeln einer seltsam leuchtenden Pflanze hängt eine große Frucht, die ein schwaches Licht verströmt. So etwas wächst nicht an jeder Ecke von Teldrassil. Denalan, der am Al'Amethsee die Pflanzenwelt des Waldes erforscht, würde ein solches Exemplar sicher gern genauer untersuchen. Pflück die leuchtende Frucht und bring sie ihm in sein Lager am See.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Frucht, die von innen heraus leuchtet.",
+            ["title"] = "Die leuchtende Frucht",
+            ["zone"] = "Teldrassil",
         },
         [93016] = {
             ["chain"] = {
@@ -20317,6 +20761,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Nächste Schritte",
             ["zone"] = "Insel Zephras",
         },
+        [931] = {
+            ["narrative"] = "Die Wedel dieser seltsamen Pflanze schimmern im Licht des Waldes, als liefe ein Pulsschlag durch sie hindurch. Ein solches Gewächs hast du in Teldrassil noch nicht gesehen. Denalan am Al'Amethsee beschäftigt sich mit genau solchen Besonderheiten der Pflanzenwelt. Nimm einen der schimmernden Wedel mit und bring ihn dem Gelehrten, damit er ihn aus der Nähe untersuchen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Pflanze, die zu pulsieren scheint.",
+            ["title"] = "Der schimmernde Wedel",
+            ["zone"] = "Teldrassil",
+        },
         [93122] = {
             ["chain"] = {
                 ["next"] = 93128,
@@ -20463,6 +20915,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Instandsetzung der Kommunikation",
             ["zone"] = "Hyjal",
         },
+        [932] = {
+            ["narrative"] = "Tallonkai Swiftroot hat beunruhigende Neuigkeiten: Der Satyr Lord Melenas sammelt in einer Höhle ganz in der Nähe Grell-Krieger um sich. Was er plant, weiß niemand, doch Tallonkai befürchtet das Schlimmste. Es ist ihm sichtlich peinlich, dass eine solche Bedrohung so nah an Dolanaar entstehen konnte, und er möchte die Sache unauffällig erledigt wissen. Finde Melenas, töte ihn und bring Tallonkai seinen Kopf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ganz in der Nähe von Dolanaar braut sich etwas zusammen.",
+            ["title"] = "Krankhafter Hass",
+            ["zone"] = "Teldrassil",
+        },
         [93225] = {
             ["narrative"] = "Gurda Wildmane hat beobachtet, wie die Clans der Zentauren fern ihrer Dörfer Handel treiben. Was dabei den Besitzer wechselt, sind geschnitzte Totems, eine Art Währung. Ein großzügiges Geschenk davon könnte der Horde bei den Gelkis oder den Magram Freunde verschaffen. Gurda schnitzt schon Nachbildungen, doch ohne echte Stücke dazwischen fällt der Schwindel auf. Nimm Zentauren jedes Clans in Desolace ihre geschnitzten Totems ab.",
             ["review"] = "checked",
@@ -20505,6 +20965,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die gerettete Post muss nun hinauf ins Gipfellager auf dem Hyjal.",
             ["title"] = "Spitzen-Post",
             ["zone"] = "Hyjal",
+        },
+        [933] = {
+            ["chain"] = {
+                ["next"] = 7383,
+                ["prev"] = 929,
+            },
+            ["narrative"] = "Der nächste Mondbrunnen liegt in einem Teil des Waldes, in dem die Furbolgs der Knarzklauen den Patrouillen der Schildwachen das Leben schwer machen. Corithras Moonrage warnt dich: Die Angriffe häufen sich, und der Stamm wird immer feindseliger. Füll die Turmalinphiole an diesem Brunnen, ohne dich unnötig in Gefahr zu bringen, und kehr dann zu ihm nach Dolanaar zurück, wo die Geschichte von Teldrassil weitergeht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der nächste Mondbrunnen liegt mitten im Gebiet der Furbolgs.",
+            ["title"] = "Krone der Erde",
+            ["zone"] = "Teldrassil",
         },
         [93317] = {
             ["narrative"] = "Die Krabben des Sees lassen sich nur wenige Wochen im Jahr fangen, und diesmal hat der Kult die üblichen Sammler vom Wasser ferngehalten. Nun geht die Saison zu Ende. Nyalah Brightfire bittet dich um Hilfe, bevor es zu spät ist: Bring ihr Windsongkriecherfleisch von den Krabben am Ufer, damit der Fang dieses Jahres nicht ganz verloren geht.",
@@ -20674,6 +21146,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Burning Blade forscht an Draenethyst.",
             ["title"] = "Notizen über Draenethyst",
             ["zone"] = "Desolace",
+        },
+        [935] = {
+            ["chain"] = {
+                ["prev"] = 7383,
+            },
+            ["narrative"] = "Nun erfährst du, was Corithras Moonrage so lange zurückgehalten hat: Teldrassil ist ohne den Segen von Alexstrasza und Nozdormu gewachsen, und der Weltenbaum ist nicht so vollkommen, wie er sein sollte. Corithras hat das Wasser aller Mondbrunnen in einem Gefäß vereint. Bring es zu Erzdruide Fandral Staghelm nach Darnassus. Corithras hofft, dass sich dort ein Weg findet, dem Baum zu helfen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das gesammelte Wasser aller Brunnen muss nach Darnassus.",
+            ["title"] = "Krone der Erde",
+            ["zone"] = "Teldrassil",
         },
         [93510] = {
             ["chain"] = {
@@ -20963,6 +21446,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ein Dienst für Kum'isha",
             ["zone"] = "Verwüstete Lande",
         },
+        [937] = {
+            ["narrative"] = "Harpyien haben die Lichtung des Orakels umzingelt und bereits einen Boten getötet. Schildwache Arynia Cloudsbreak hält die Stellung, doch solange die Harpyien den Orakelbaum belagern, ist keine Verbindung nach Darnassus möglich. Dünne ihre Reihen aus und bring Arynia sechs Blutfedergürtel als Beweis. Erst wenn die Gefahr gebannt ist, kann die Lichtung wieder aufatmen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Harpyien bedrohen den heiligen Orakelbaum.",
+            ["title"] = "Die verzauberte Lichtung",
+            ["zone"] = "Teldrassil",
+        },
         [93735] = {
             ["chain"] = {
                 ["next"] = 93737,
@@ -21067,6 +21558,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Waffenschmiedin in Rog'mar will den Stahl der Menschen gegen sie selbst wenden.",
             ["title"] = "Geliehene Klingen",
             ["zone"] = "Flusslanden",
+        },
+        [938] = {
+            ["narrative"] = "Eine graue Raubkatze namens Nebel liegt schwer verwundet im Wald, doch ihr wacher Blick folgt jeder deiner Bewegungen, als wolle sie mit dir kommen. Allein schafft sie den Weg nicht. Geleite sie zum Mondbrunnen nahe dem Orakelbaum, wo Schildwache Arynia Cloudsbreak Wache hält, und achte darauf, dass der verletzten Katze unterwegs nichts zustößt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verwundetes Tier sucht deinen Schutz.",
+            ["title"] = "Nebel",
+            ["zone"] = "Teldrassil",
         },
         [93825] = {
             ["chain"] = {
@@ -21270,6 +21769,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Goblinhändlerin",
             ["zone"] = "Flusslanden",
         },
+        [940] = {
+            ["chain"] = {
+                ["next"] = 952,
+                ["prev"] = 937,
+            },
+            ["narrative"] = "Seit die Harpyien zurückgedrängt sind, ist auf der Lichtung des Orakels wieder Ruhe eingekehrt. Der Orakelbaum hat seinen Bericht in ein Stück Rinde graviert und vertraut ihn jemandem an, der ihn sicher ans Ziel bringen kann: dir. Die Botschaft ist für Erzdruide Fandral Staghelm bestimmt. Trag die gravierte Rinde nach Darnassus und übergib sie dem Erzdruiden persönlich.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Botschaft des Orakelbaums für den Erzdruiden.",
+            ["title"] = "Teldrassil",
+            ["zone"] = "Teldrassil",
+        },
         [94007] = {
             ["narrative"] = "Die Wildnis des Hochlands ist dir inzwischen vertraut geworden. Elayaa Easewind hält dich daher für bereit, einen eigenen tierischen Gefährten zu suchen. Im Hafen von Valanaar im Südosten wartet Quel'ana Quickgale, der sich auf die Kunst des Zähmens versteht. Er kann dir zeigen, wie das Band mit einem wilden Tier beginnt. Für jeden jungen Jäger ist das ein besonderer Schritt.",
             ["review"] = "checked",
@@ -21300,6 +21811,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "In Valanaar lernst du, deinen neuen Gefährten richtig abzurichten.",
             ["title"] = "Die Bestie abrichten",
             ["zone"] = "Insel Zephras",
+        },
+        [941] = {
+            ["chain"] = {
+                ["prev"] = 927,
+            },
+            ["narrative"] = "Denalan hat das Moos von dem Herzen entfernt, doch die Verderbnis steckt noch immer darin. Seine nährende Erde hat schon manche kranke Pflanze gerettet, und vielleicht kann sie auch dieses Herz heilen. Ob das gelingt, lässt sich nur auf eine Weise herausfinden. Pflanz das besudelte Herz in Denalans Blumentopf an seinem Lager am See und sieh, was geschieht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gewagter Versuch mit einem verderbten Herzen.",
+            ["title"] = "Das Einpflanzen des Herzens",
+            ["zone"] = "Teldrassil",
         },
         [9416] = {
             ["chain"] = {
@@ -24311,6 +24833,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Vergessene Loagötzen",
             ["zone"] = "Durotar",
         },
+        [97236] = {
+            ["narrative"] = "Die riesige Spinne Githyiss ist tot, und ihr Fangzahn ist noch frisch. Ein so großes Exemplar sieht man nicht alle Tage, und für jemanden, der diese Geschöpfe erforscht, wäre es ein wertvolles Stück. Du erinnerst dich, dass sich in Aldrassil jemand mit Spinnen beschäftigt. Bring den Fangzahn von Githyiss dorthin. Vielleicht weiß ein Gelehrter ihn besser zu schätzen als du.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein frischer Fangzahn, zu wertvoll, um ihn wegzuwerfen.",
+            ["title"] = "Fangzahn von Githyiss",
+            ["zone"] = "Teldrassil",
+        },
         [97242] = {
             ["chain"] = {
                 ["next"] = 97275,
@@ -24778,6 +25308,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Zügige Tranklieferung",
             ["zone"] = "Undercity",
         },
+        [97977] = {
+            ["chain"] = {
+                ["prev"] = 458,
+            },
+            ["narrative"] = "Die Knarzklauen waren einst Verbündete der Nachtelfen, doch nun begegnen sie ihnen mit offener Feindseligkeit. Tarindrella will verstehen, was mit den Furbolgs geschehen ist. Als sie ihre Heimstätten verließen, blieben ihre Totems zurück, und in deren Schnitzereien könnte die Antwort verborgen sein. Bring der Dryade vier Totems der Knarzklauen, damit sie die Zeichen deuten kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Alte Verbündete sind zu Feinden geworden, und niemand weiß, warum.",
+            ["title"] = "Ruf der Natur",
+            ["zone"] = "Teldrassil",
+        },
         [97985] = {
             ["narrative"] = "Calder Gray studiert Aufzeichnungen über die Erschaffung von Monstrositäten, und sie verlangen ein gewaltiges Herz. Der beste Kandidat ist Sturmherz, eine riesige Donnerechse, die am Rand der Schlucht in Tausend Nadeln umherzieht. Zahm ist das Tier ganz und gar nicht, also nimm Freunde mit. Bring das Herz zurück, am besten noch schlagend.",
             ["review"] = "checked",
@@ -24820,6 +25361,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Heiße Quellen ganz ohne Vulkan?",
             ["title"] = "Die neuen Quellen",
             ["zone"] = "Un'Goro Krater",
+        },
+        [98046] = {
+            ["chain"] = {
+                ["next"] = 98065,
+                ["prev"] = 935,
+            },
+            ["narrative"] = "Erzdruide Fandral Staghelm hat in dem gesammelten Wasser nicht die Antworten gefunden, die er sich erhofft hatte, und will es nicht weiter untersuchen. Er drückt dir das ausgelaugte Gefäß wieder in die Hand und schickt dich in den Tempel des Mondes, wo eine Priesterin es entgegennehmen soll. Bring das Gefäß zu Lariia und erzähl ihr, woher es stammt und welchen Weg es hinter sich hat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Erzdruide schickt dich in den Tempel des Mondes.",
+            ["title"] = "Krone der Erde",
+            ["zone"] = "Teldrassil",
+        },
+        [98065] = {
+            ["chain"] = {
+                ["prev"] = 98046,
+            },
+            ["narrative"] = "Lariia erkennt sofort, wie kostbar die Überreste aus den Mondbrunnen sind. Das heilige Wasser muss ohne Verzögerung der Hohepriesterin vorgelegt werden. Lariia füllt es in ein feierliches Behältnis und vertraut es dir an. Bring die Mondbrunnenüberreste zu Tyrande Whisperwind im Tempel des Mondes. Lariia ist sicher, dass die Hohepriesterin diesen Fund willkommen heißen wird.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein heiliger Fund für die Hohepriesterin.",
+            ["title"] = "Krone der Erde",
+            ["zone"] = "Teldrassil",
         },
         [98069] = {
             ["narrative"] = "Harpyien haben die letzte Karawane zum Freiwindposten überfallen und ihre Ladung verschleppt. Jandia sagt, die Vorräte reichen noch eine Weile, doch ohne die gestohlenen Bündel wird es bald knapp. Der Unterschlupf der Harpyien liegt im Westen, am Fuß einer Klippe und in einer Höhle oben auf ihr. Hol acht Bündel der gestohlenen Vorräte zurück.",
@@ -25029,6 +25593,41 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ein Licht in der Dunkelheit",
             ["zone"] = "Tirisfal",
         },
+        [98392] = {
+            ["chain"] = {
+                ["next"] = 98398,
+                ["prev"] = 937,
+            },
+            ["narrative"] = "Das Leder der Blutfedergürtel trägt einen verdächtigen Makel, eine Dunkelheit, die Schildwache Arynia Cloudsbreak gar nicht gefällt. Woher sie stammt, könnten die Amulette der Anführerinnen der Harpyien verraten. Hol Hasskreischs Amulett, das Amulett der Windmeisterin Gaedress und das der Hexenmutter Arysa, damit Arynia die Finsternis vergleichen kann, die an ihnen haftet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Harpyien tragen etwas Finsteres mit sich.",
+            ["title"] = "Dunkel auf der Lichtung",
+            ["zone"] = "Teldrassil",
+        },
+        [98398] = {
+            ["chain"] = {
+                ["next"] = 940,
+                ["prev"] = 98392,
+            },
+            ["narrative"] = "Der Orakelbaum hat soeben ein Stück seiner Rinde abgeworfen, und Schildwache Arynia Cloudsbreak weiß, was das bedeutet: Der uralte Baum hat eine Aufgabe zu vergeben. Nach allem, was du auf der Lichtung geleistet hast, hält sie dich für bereit, dich dem zu stellen, was als Nächstes kommt. Such in der Nähe nach der Orakelbaumrinde und vernimm die Botschaft, die der Baum für dich bereithält.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Orakelbaum hat etwas zu sagen.",
+            ["title"] = "Der Orakelbaum",
+            ["zone"] = "Teldrassil",
+        },
+        [98403] = {
+            ["chain"] = {
+                ["prev"] = 932,
+            },
+            ["narrative"] = "Mit dem Tod von Lord Melenas ist die Gefahr nicht gebannt. Tallonkai Swiftroot glaubt inzwischen, dass Xethorr der Verschlagene hinter dem Satyr stand und die Waldweberspinnen verderbt hat, um ihr Gift für seine Zwecke zu nutzen. Kämpf dich durch acht seiner besudelten Waldweber und bring Tallonkai das ausgewachsene Teufelsmoos, das Xethorr bei sich trägt. Es könnte verraten, woran der Satyr arbeitet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Hinter Melenas steckte offenbar noch jemand anderes.",
+            ["title"] = "Krankhafter Hass",
+            ["zone"] = "Teldrassil",
+        },
         [98423] = {
             ["narrative"] = "Die Steintafel, die du gefunden hast, hält ein Abkommen zwischen den Clans Bronzebeard und Wildhammer fest, offenbar geschlossen nach dem Krieg der drei Hämmer, der die Zwerge einst entzweite. Ein solches Stück könnte von großer geschichtlicher Bedeutung sein. Wer wäre besser geeignet, es zu begutachten, als der König selbst? Bring die Tafel zu König Magni Bronzebeard nach Ironforge.",
             ["review"] = "checked",
@@ -25222,6 +25821,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Arugals Torheit",
             ["zone"] = "Silberwald",
         },
+        [99046] = {
+            ["chain"] = {
+                ["next"] = 99047,
+            },
+            ["narrative"] = "Schildwachen tragen die Botschaften des Orakelbaums nach Darnassus, doch die letzte Botin ist nie angekommen. Schildwache Kyra Starsong macht sich Sorgen, denn Schildwache Eralya Leafshadow ist noch in der Ausbildung. Folge der Straße in Richtung der Lichtung des Orakels und halte nach ihr Ausschau. Vielleicht hat sie sich nur verspätet. Vielleicht aber hat sie unterwegs etwas aufgehalten, dem eine junge Schildwache nicht gewachsen ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Botin der Schildwachen ist überfällig.",
+            ["title"] = "Die verlorene Botin",
+            ["zone"] = "Teldrassil",
+        },
+        [99047] = {
+            ["chain"] = {
+                ["next"] = 99050,
+                ["prev"] = 99046,
+            },
+            ["narrative"] = "Du findest Schildwache Eralya Leafshadow schwer verletzt am Wegesrand. Harpyien haben sie auf ihrer Mission angegriffen, und vor Schmerz bringt sie kaum ein Wort heraus. Sie fürchtet, dass ihr nicht mehr viel Zeit bleibt. Mit letzter Kraft fleht sie dich an, Byancie in Dolanaar zu finden. Lauf, so schnell du kannst, und bitte Byancie um Hilfe für die junge Schildwache.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Am Wegesrand kämpft jemand ums Überleben.",
+            ["title"] = "Noch nicht tot",
+            ["zone"] = "Teldrassil",
+        },
         [99048] = {
             ["chain"] = {
                 ["next"] = 99049,
@@ -25245,6 +25867,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Bedrohung von unten",
             ["zone"] = "Durotar",
         },
+        [99050] = {
+            ["chain"] = {
+                ["next"] = 99073,
+                ["prev"] = 99047,
+            },
+            ["narrative"] = "Byancie kann Schildwache Eralya Leafshadow nicht auf der Stelle heilen, aber sie kann das Leiden eindämmen, bis die Schildwache zur Behandlung zurückkehren kann. Dafür braucht sie, was der große Baum hergibt: sechs taubedeckte Peitscherwedel aus den Wäldern von Teldrassil. Dazu kommen eine leere Phiole und erfrischendes Quellwasser. Besorg alles und bring es Byancie nach Dolanaar, damit sie das Heilmittel anrühren kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Heilmittel aus dem, was der Wald hergibt.",
+            ["title"] = "Gaben des Großen Baums",
+            ["zone"] = "Teldrassil",
+        },
         [99051] = {
             ["chain"] = {
                 ["next"] = 99052,
@@ -25267,6 +25901,25 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein junger Meeresriese watet an Durotars Nordküste an Land.",
             ["title"] = "Bedrohung von unten",
             ["zone"] = "Durotar",
+        },
+        [99053] = {
+            ["narrative"] = "Tief im Grabhügel von Ban'ethil triffst du auf Schildwache Lynessa Duskblossom. Sie sollte den schlafenden Druiden eine Botschaft des Orakelbaums überbringen, als Furbolgs sie gefangen nahmen. Nun sitzt sie unter der Erde fest und fürchtet um ihr Leben. Hilf ihr, sich den Weg nach draußen zu erkämpfen, und berichte anschließend Schildwache Kyra Starsong in Dolanaar, dass Lynessa in Sicherheit ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Unter der Erde wartet eine Gefangene auf Rettung.",
+            ["title"] = "Flucht aus Ban'ethil",
+            ["zone"] = "Teldrassil",
+        },
+        [99073] = {
+            ["chain"] = {
+                ["prev"] = 99050,
+            },
+            ["narrative"] = "Die Peitscherwassersalbe ist fertig, doch Byancie kann nicht sagen, ob sie die Fäule aufhält, die sich in Eralyas Wunden ausbreitet. Selbst wenn sie nur die Schmerzen lindert, muss sie die Schildwache schnell erreichen. Bring die Salbe zu Schildwache Eralya Leafshadow, die an der Straße zum Orakelbaum auf dich wartet, und hoffe, dass die Gaben des großen Baums genügen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Salbe auf dem Weg zu einer Verwundeten.",
+            ["title"] = "Leidlinderung",
+            ["zone"] = "Teldrassil",
         },
         [99079] = {
             ["chain"] = {
@@ -25688,6 +26341,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine wilde Göttin will dich sprechen.",
             ["title"] = "Rückkehr zu Jereman",
             ["zone"] = "Hyjal",
+        },
+        [997] = {
+            ["narrative"] = "Eine Lieferung rarer Erde für Denalan ist verspätet eingetroffen, und Syral Bladeleaf sucht jemanden, der sie zu ihm bringt. Denalan erforscht am Al'Amethsee die Pflanzenwelt von Teldrassil und wartet sicher schon ungeduldig auf das Gebinde. Nimm die Erde und folge dem Weg zum See. Vielleicht hat der Gelehrte dort auch Verwendung für ein paar helfende Hände.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine überfällige Lieferung muss an den See.",
+            ["title"] = "Denalans Erde",
+            ["zone"] = "Teldrassil",
         },
     },
     ["zones"] = {
