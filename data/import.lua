@@ -63,7 +63,7 @@ return {
         { key = "orgrimmar", zone = 1637 }, -- Orgrimmar, links of chains told in other zones
         { key = "moonglade", zone = 493 }, -- Moonglade, links of the Nightmare and Silithus chains
         { key = "blackrock-mountain", zone = 25 }, -- Blackrock Mountain, links of dungeon chains
-        { key = "northshire", zone = 9 }, -- Human starting area, Northshire Valley
+        { key = "northshire-valley", zone = 9 }, -- Human starting area, Northshire Valley
         { key = "elwynn-forest", zone = 12 }, -- Elwynn Forest, around Goldshire
         { key = "coldridge-valley", zone = 132 }, -- Dwarf and gnome starting area
         { key = "dun-morogh", zone = 1 }, -- Dun Morogh, around Kharanos

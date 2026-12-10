@@ -19126,7 +19126,7 @@ return {
             ["objects"] = {},
         },
         [15] = {
-            ["area"] = "northshire",
+            ["area"] = "northshire-valley",
             ["enders"] = { 197 },
             ["givers"] = { 197 },
             ["items"] = {},
@@ -19424,7 +19424,7 @@ return {
             ["objects"] = {},
         },
         [18] = {
-            ["area"] = "northshire",
+            ["area"] = "northshire-valley",
             ["enders"] = { 823 },
             ["givers"] = { 823 },
             ["items"] = { 752 },
@@ -20027,7 +20027,7 @@ return {
             ["prev"] = 189,
         },
         [21] = {
-            ["area"] = "northshire",
+            ["area"] = "northshire-valley",
             ["enders"] = { 197 },
             ["givers"] = { 197 },
             ["items"] = {},
@@ -22208,7 +22208,7 @@ return {
             ["prev"] = 328,
         },
         [33] = {
-            ["area"] = "northshire",
+            ["area"] = "northshire-valley",
             ["enders"] = { 196 },
             ["givers"] = { 196 },
             ["items"] = { 750 },
@@ -23520,7 +23520,7 @@ return {
             ["prev"] = 376,
         },
         [3903] = {
-            ["area"] = "northshire",
+            ["area"] = "northshire-valley",
             ["enders"] = { 9296 },
             ["givers"] = { 823 },
             ["items"] = {},
@@ -23530,7 +23530,7 @@ return {
             ["prev"] = 33,
         },
         [3904] = {
-            ["area"] = "northshire",
+            ["area"] = "northshire-valley",
             ["enders"] = { 9296 },
             ["givers"] = { 9296 },
             ["items"] = { 11119 },
@@ -23540,7 +23540,7 @@ return {
             ["prev"] = 3903,
         },
         [3905] = {
-            ["area"] = "northshire",
+            ["area"] = "northshire-valley",
             ["enders"] = { 952 },
             ["givers"] = { 9296 },
             ["items"] = {},
@@ -27853,7 +27853,7 @@ return {
             ["prev"] = 5252,
         },
         [5261] = {
-            ["area"] = "northshire",
+            ["area"] = "northshire-valley",
             ["enders"] = { 196 },
             ["givers"] = { 823 },
             ["items"] = {},
@@ -28084,7 +28084,7 @@ return {
             ["prev"] = 532,
         },
         [54] = {
-            ["area"] = "northshire",
+            ["area"] = "northshire-valley",
             ["enders"] = { 240 },
             ["givers"] = { 197 },
             ["items"] = {},
@@ -29540,7 +29540,7 @@ return {
             ["prev"] = 597,
         },
         [6] = {
-            ["area"] = "northshire",
+            ["area"] = "northshire-valley",
             ["enders"] = { 823 },
             ["givers"] = { 823 },
             ["items"] = { 182 },
@@ -31756,7 +31756,7 @@ return {
             ["prev"] = 698,
         },
         [7] = {
-            ["area"] = "northshire",
+            ["area"] = "northshire-valley",
             ["enders"] = { 197 },
             ["givers"] = { 197 },
             ["items"] = {},
@@ -33481,7 +33481,7 @@ return {
             ["objects"] = {},
         },
         [783] = {
-            ["area"] = "northshire",
+            ["area"] = "northshire-valley",
             ["enders"] = { 197 },
             ["givers"] = { 823 },
             ["items"] = {},
