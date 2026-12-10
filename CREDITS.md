@@ -5,10 +5,10 @@ from the `by` field of the sources in data/quests/ and data/zones/. Not shown in
 
 ## Deutsch
 
-- DocCr0c (2807 stories, 96 zone introductions)
+- DocCr0c (2884 stories, 96 zone introductions)
 
 ## English
 
 - Alejandro Sena (QuestLore) (13 stories)
-- DocCr0c (415 stories, 96 zone introductions)
+- DocCr0c (492 stories, 96 zone introductions)
 - DocCr0c, after Alejandro Sena (QuestLore) (2379 stories)
