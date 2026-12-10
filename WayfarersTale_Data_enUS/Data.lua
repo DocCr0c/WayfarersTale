@@ -143,6 +143,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:20019"] = "Tooth of Morphaz",
         ["item:20028"] = "Glittering Dust",
         ["item:20029"] = "Enchanted Coral",
+        ["item:2004"] = "Grelin Whitebeard's Journal",
         ["item:2007"] = "The Third Troll Legend",
         ["item:20085"] = "Arcane Shard",
         ["item:20087"] = "Wavethrasher Scales",
@@ -319,6 +320,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:284844"] = "Dragonmaw Dispatch",
         ["item:286205"] = "Half-Eaten Fish",
         ["item:286209"] = "Shiny Junk",
+        ["item:286325"] = "Avala's Core",
         ["item:286647"] = "Depleted Crystal Heart",
         ["item:2868"] = "Patterned Bronze Bracers",
         ["item:3155"] = "Remedy of Arugal",
@@ -500,6 +502,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10978"] = "Legacki",
         ["npc:11019"] = "Jessir Moonbow",
         ["npc:11022"] = "Alexi Barov",
+        ["npc:11028"] = "Jemma Quikswitch",
         ["npc:11033"] = "Smokey LaRue",
         ["npc:11034"] = "Lord Maxwell Tyrosus",
         ["npc:11035"] = "Betina Bigglezink",
@@ -577,17 +580,30 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11920"] = "Goggeroc",
         ["npc:11936"] = "Artist Renfray",
         ["npc:11939"] = "Umber",
+        ["npc:11941"] = "Yori Crackhelm",
         ["npc:11944"] = "Vorn Skyseer",
         ["npc:11945"] = "Claire Willower",
         ["npc:12031"] = "Mai'Lahii",
         ["npc:12046"] = "Gor'marok the Ravager",
         ["npc:12201"] = "Princess Theradras",
         ["npc:12238"] = "Zaetar's Spirit",
+        ["npc:1226"] = "Maxan Anvol",
         ["npc:12277"] = "Melizza Brimbuzzle",
         ["npc:12339"] = "Demetria",
         ["npc:12340"] = "Drulzegar Skraghook",
         ["npc:12384"] = "Augustus the Touched",
+        ["npc:1241"] = "Tognus Flintfire",
+        ["npc:1243"] = "Hegnar Rumbleshot",
+        ["npc:1252"] = "Senir Whitebeard",
+        ["npc:1253"] = "Father Gavin",
+        ["npc:1254"] = "Foreman Stonebrow",
+        ["npc:1256"] = "Quarrymaster Thesten",
         ["npc:12576"] = "Grish Longrunner",
+        ["npc:1261"] = "Veron Amberstill",
+        ["npc:1265"] = "Rudra Amberstill",
+        ["npc:1266"] = "Tundra MacGrann",
+        ["npc:1267"] = "Ragnar Thunderbrew",
+        ["npc:1269"] = "Razzle Sprysprocket",
         ["npc:12696"] = "Senani Thunderheart",
         ["npc:12717"] = "Muglash",
         ["npc:12718"] = "Gurda Ragescar",
@@ -596,6 +612,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:12724"] = "Pixel",
         ["npc:12736"] = "Je'neu Sancrea",
         ["npc:12737"] = "Mastok Wrilehiss",
+        ["npc:12738"] = "Nori Pridedrift",
+        ["npc:1274"] = "Senator Barin Redstone",
         ["npc:12757"] = "Karang Amakkar",
         ["npc:12816"] = "Xen'Zilla",
         ["npc:12818"] = "Ruul Snowhoof",
@@ -612,6 +630,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:13020"] = "Vaelastrasz the Corrupt",
         ["npc:13220"] = "Layo Starstrike",
         ["npc:13278"] = "Duke Hydraxis",
+        ["npc:1340"] = "Mountaineer Kadrell",
         ["npc:13417"] = "Sagorne Creststrider",
         ["npc:13656"] = "Willow",
         ["npc:13696"] = "Noxxious Scion",
@@ -619,6 +638,11 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:13699"] = "Selendra",
         ["npc:13716"] = "Celebras the Redeemed",
         ["npc:13717"] = "Centaur Pariah",
+        ["npc:1374"] = "Rejold Barleybrew",
+        ["npc:1375"] = "Marleth Barleybrew",
+        ["npc:1376"] = "Beldin Steelgrill",
+        ["npc:1377"] = "Pilot Stonegear",
+        ["npc:1378"] = "Pilot Bellowfiz",
         ["npc:14242"] = "Sulhasa",
         ["npc:14322"] = "Stomper Kreeg",
         ["npc:14325"] = "Captain Kromcrush",
@@ -723,6 +747,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:1662"] = "Captain Perrine",
         ["npc:1664"] = "Captain Vachon",
         ["npc:1665"] = "Captain Melrache",
+        ["npc:1694"] = "Loslor Rudge",
+        ["npc:1698"] = "Frast Dokner",
         ["npc:17072"] = "Emmisary Gormok",
         ["npc:17079"] = "General Kirika",
         ["npc:17081"] = "Scout Bloodfist",
@@ -732,14 +758,19 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:1776"] = "Magtoor",
         ["npc:1842"] = "Highlord Taelan Fordring",
         ["npc:1855"] = "Tirion Fordring",
+        ["npc:1872"] = "Tharek Blackstone",
         ["npc:1937"] = "Apothecary Renferrel",
         ["npc:1938"] = "Dalar Dawnweaver",
         ["npc:1946"] = "Lillith Nefara",
         ["npc:1950"] = "Rane Yorick",
         ["npc:1951"] = "Quinn Yorick",
         ["npc:1952"] = "High Executor Hadrec",
+        ["npc:1959"] = "Mountaineer Barleybrew",
         ["npc:196"] = "Eagan Peltskinner",
+        ["npc:1960"] = "Pilot Hammerfoot",
+        ["npc:1965"] = "Mountaineer Thalos",
         ["npc:197"] = "Marshal McBride",
+        ["npc:1977"] = "Senator Mehr Stonehallow",
         ["npc:1978"] = "Deathstalker Erland",
         ["npc:2050"] = "Raleigh Andrean",
         ["npc:2055"] = "Master Apothecary Faranell",
@@ -1039,6 +1070,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:264306"] = "Awakened Fel Ash Slime",
         ["npc:264795"] = "Marn Euhorn",
         ["npc:264867"] = "Ghansurok",
+        ["npc:264936"] = "Earthseer Farsen",
         ["npc:265003"] = "Thom Filch",
         ["npc:265375"] = "Veteran of the Third War",
         ["npc:265586"] = "Thylaen",
@@ -1094,6 +1126,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:270723"] = "Drazzit Dripvalve",
         ["npc:270727"] = "Gizzix Grimegurgle",
         ["npc:270780"] = "Qujo",
+        ["npc:271546"] = "Mountaineer Gretchen",
         ["npc:271613"] = "Unfinished Abomination",
         ["npc:272203"] = "Perith Stormhoof",
         ["npc:272526"] = "Glix Xizzix",
@@ -1121,7 +1154,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2772"] = "Korin Fel",
         ["npc:2774"] = "Doctor Draxlegauge",
         ["npc:278"] = "Sara Timberlain",
+        ["npc:278166"] = "Mountaineer Cornelius",
         ["npc:278305"] = "Velician",
+        ["npc:2784"] = "King Magni Bronzebeard",
         ["npc:2785"] = "Theldurin the Lost",
         ["npc:2787"] = "Zaruk",
         ["npc:279"] = "Morgan Pestle",
@@ -1296,6 +1331,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:474"] = "Defias Rogue Wizard",
         ["npc:4752"] = "Kildar",
         ["npc:476"] = "Kobold Geomancer",
+        ["npc:4772"] = "Ultham Ironhorn",
         ["npc:4773"] = "Velma Warnam",
         ["npc:4787"] = "Argent Guard Thaelrid",
         ["npc:4791"] = "Nazeer Bloodpike",
@@ -1363,13 +1399,16 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:6548"] = "Magus Tirth",
         ["npc:6549"] = "Demon of the Orb",
         ["npc:6550"] = "Mana Surge",
+        ["npc:658"] = "Sten Stoutarm",
         ["npc:6741"] = "Innkeeper Norman",
         ["npc:6746"] = "Innkeeper Pala",
         ["npc:6747"] = "Innkeeper Kauth",
         ["npc:6774"] = "Falkhaan Isenstrider",
         ["npc:6775"] = "Antur Fallow",
+        ["npc:6782"] = "Hands Springsprocket",
         ["npc:6784"] = "Calvin Montague",
         ["npc:6786"] = "Ukor",
+        ["npc:6806"] = "Tannok Frosthammer",
         ["npc:6868"] = "Jarkal Mossmeld",
         ["npc:6928"] = "Innkeeper Grosk",
         ["npc:6929"] = "Innkeeper Gryshka",
@@ -1377,6 +1416,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:6987"] = "Malton Droffers",
         ["npc:7007"] = "Tiev Mordune",
         ["npc:7010"] = "Zilzibin Drumlore",
+        ["npc:713"] = "Balir Frosthammer",
+        ["npc:714"] = "Talin Keeneye",
         ["npc:715"] = "Hemet Nesingwary",
         ["npc:716"] = "Barnil Stonepot",
         ["npc:7161"] = "Wrenix the Wretched",
@@ -1419,6 +1460,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:7850"] = "Kernobee",
         ["npc:7853"] = "Scooty",
         ["npc:7854"] = "Jangdor Swiftstrider",
+        ["npc:786"] = "Grelin Whitebeard",
         ["npc:7875"] = "Hadoken Swiftstrider",
         ["npc:7876"] = "Tran'rek",
         ["npc:7881"] = "Stoley",
@@ -1426,12 +1468,15 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:7918"] = "Stone Watcher of Norgannon",
         ["npc:7952"] = "Zjolnir",
         ["npc:7953"] = "Xar'Ti",
+        ["npc:7954"] = "Binjy Featherwhistle",
+        ["npc:7955"] = "Milli Featherwhistle",
         ["npc:80"] = "Kobold Laborer",
         ["npc:8021"] = "Orwin Gizzmick",
         ["npc:8115"] = "Witch Doctor Uzer'i",
         ["npc:8125"] = "Dirge Quikcleave",
         ["npc:823"] = "Deputy Willem",
         ["npc:8359"] = "Ahanu",
+        ["npc:836"] = "Durnan Furcutter",
         ["npc:8379"] = "Archmage Xylem",
         ["npc:8380"] = "Captain Vanessa Beltis",
         ["npc:8385"] = "Mura Runetotem",
@@ -1440,10 +1485,12 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:8395"] = "Sanath Lim-yo",
         ["npc:8403"] = "Jeremiah Payson",
         ["npc:8405"] = "Ogtinc",
+        ["npc:8416"] = "Felix Whindlebolt",
         ["npc:8418"] = "Falla Sagewind",
         ["npc:8420"] = "Kim'jael",
         ["npc:8479"] = "Velarok Windblade",
         ["npc:8496"] = "Liv Rizzlefix",
+        ["npc:8508"] = "Gretta Ganter",
         ["npc:8509"] = "Squire Maltrake",
         ["npc:8516"] = "Belnistrasz",
         ["npc:8576"] = "Ag'tor Bloodfist",
@@ -1543,6 +1590,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:11"] = "the Wetlands",
         ["zone:12"] = "Elwynn Forest",
         ["zone:130"] = "Silverpine Forest",
+        ["zone:132"] = "Coldridge Valley",
         ["zone:133"] = "Gnomeregan",
         ["zone:1377"] = "Silithus",
         ["zone:139"] = "the Eastern Plaguelands",
@@ -3672,6 +3720,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "More Wastewander Justice",
             ["zone"] = "Tanaris",
         },
+        [170] = {
+            ["chain"] = {
+                ["prev"] = 179,
+            },
+            ["narrative"] = "Balir Frosthammer has worse worries than wolves and weather. Troggs have appeared in the hills, brutish creatures from deep below, and they have already overrun a nearby camp. Balir lacks the defenders to hold them back properly, so he asks you to push the invaders out: kill six Rockjaw troggs and six of their burly kin before they venture any further into Coldridge Valley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A New Threat",
+            ["zone"] = "Coldridge Valley",
+        },
         [1707] = {
             ["narrative"] = "To Spigot Operator Luglunket, every drop of Wastewander water is stolen, since it comes from the wells meant to supply Gadgetzan. Bring him water pouches taken from the bandits, and he'll reward you for them.",
             ["review"] = "checked",
@@ -3686,6 +3744,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Wanted:  \"Hogger\"",
             ["zone"] = "Elwynn Forest",
         },
+        [179] = {
+            ["narrative"] = "The cold bites hard in Coldridge Valley, and newcomers to Anvilmar feel it in their fingers first. Sten Stoutarm makes gloves that stand up to the frost, but nothing comes free with him. He needs meat for his stores, and the valley's wolves can supply it. Hunt them and bring him eight pieces of tough wolf meat. You get warmer hands, and Sten finally gets something decent in his cooking pot.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Dwarven Outfitters",
+            ["zone"] = "Coldridge Valley",
+        },
         [18] = {
             ["chain"] = {
                 ["prev"] = 783,
@@ -3695,6 +3760,23 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Brotherhood of Thieves",
             ["zone"] = "Northshire Valley",
+        },
+        [182] = {
+            ["chain"] = {
+                ["next"] = 218,
+            },
+            ["narrative"] = "While the Senate deals with the troggs, Grelin Whitebeard has been keeping watch on the Frostmane trolls who have settled into a cave in the south of the valley. Grelin doesn't think this calls for the army; a few capable adventurers should do. Head to the cave and thin out their brood: fourteen Frostmane troll whelps must fall before they grow into a real danger.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Troll Cave",
+            ["zone"] = "Coldridge Valley",
+        },
+        [183] = {
+            ["narrative"] = "Talin Keeneye has hunted the hills around the frozen lake for years, but lately the crag boars have grown too many and too aggressive. Even a seasoned hunter like Talin has to watch his back out there. He asks you to thin their numbers: kill twelve small crag boars. Then he can return to his usual work without fearing tusks behind him at every step.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Boar Hunter",
+            ["zone"] = "Coldridge Valley",
         },
         [185] = {
             ["chain"] = {
@@ -4148,12 +4230,30 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Between a Rock and a Thistlefur",
             ["zone"] = "Ashenvale",
         },
+        [2160] = {
+            ["narrative"] = "Hands Springsprocket has a crate of supplies for the inn at Kharanos, but he does not dare cross the pass alone. Dangers lurk up there, and Kharanos is already waiting on the delivery. Since you are heading that way anyway, he asks you to take the crate along. Bring it to Tannok Frosthammer so the inn does not run short.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Supplies to Tannok",
+            ["zone"] = "Dun Morogh",
+        },
         [2161] = {
             ["narrative"] = "Ukor carried food to the Valley of Trials, but it is not needed there, and the wild beasts keep him from making the trip back. Take the supplies to Innkeeper Grosk in Razor Hill, where they will be put to good use.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "A Peon's Burden",
             ["zone"] = "Durotar",
+        },
+        [218] = {
+            ["chain"] = {
+                ["next"] = 282,
+                ["prev"] = 182,
+            },
+            ["narrative"] = "The trolls have done more than worry Grelin Whitebeard: they stole his journal, and with it all his observations. Grelin remembers a strangely marked troll carrying it into the cave, one called Grik'nir the Cold. Push deep into the trolls' cave, confront Grik'nir and bring back Grelin Whitebeard's Journal before his notes are lost for good.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Stolen Journal",
+            ["zone"] = "Coldridge Valley",
         },
         [220] = {
             ["chain"] = {
@@ -4265,6 +4365,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Errand for Apothecary Zinge",
             ["zone"] = "Undercity",
         },
+        [233] = {
+            ["chain"] = {
+                ["next"] = 234,
+                ["prev"] = 179,
+            },
+            ["narrative"] = "Mail has come through the pass into Coldridge Valley, and Sten Stoutarm has no time to hand it out. A whole stack of letters is meant for Talin Keeneye, who has made camp by the frozen lake. Sten presses the bundle into your hands and asks you to carry it to Talin. It is not a long walk, but everyone in the valley is glad of news from the outside world.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Coldridge Valley Mail Delivery",
+            ["zone"] = "Coldridge Valley",
+        },
         [2338] = {
             ["chain"] = {
                 ["prev"] = 2318,
@@ -4284,6 +4395,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Find the Gems and Power Source",
             ["zone"] = "Uldaman",
+        },
+        [234] = {
+            ["chain"] = {
+                ["prev"] = 233,
+            },
+            ["narrative"] = "In his bundle, Talin Keeneye has found a letter that is not meant for him. It belongs to Grelin Whitebeard, who has made camp along the road in the southeast of the valley. Talin asks you to finish the route and bring Grelin his mail. Who knows, perhaps he has been waiting out there eagerly for news.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Coldridge Valley Mail Delivery",
+            ["zone"] = "Coldridge Valley",
         },
         [2340] = {
             ["chain"] = {
@@ -4684,6 +4805,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Tale of Sorrow",
             ["zone"] = "the Blasted Lands",
         },
+        [282] = {
+            ["chain"] = {
+                ["next"] = 420,
+                ["prev"] = 218,
+            },
+            ["narrative"] = "With his journal back, Grelin Whitebeard can finally pass on his observations. The report must go to his brother Senir in Kharanos, but the way there leads through a tunnel where troggs lurk. Before you head in, speak with Mountaineer Thalos, who guards the approach. He knows best what awaits you inside.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Senir's Observations",
+            ["zone"] = "Coldridge Valley",
+        },
         [2822] = {
             ["narrative"] = "Jangdor Swiftstrider settles for nothing but the finest materials, and the thick hides of the yetis of Feralas have caught his eye. Whoever brings him ten may pick something from his leatherwork.",
             ["review"] = "checked",
@@ -4779,6 +4911,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Scarab Shells",
             ["zone"] = "Zul'Farrak",
         },
+        [287] = {
+            ["chain"] = {
+                ["next"] = 291,
+                ["prev"] = 420,
+            },
+            ["narrative"] = "Senir Whitebeard has found the trolls' refuge, Frostmane Hold, but it is crawling with them, too many for a lone scout. His report is long overdue, and without a look inside it will stay incomplete. Explore Frostmane Hold and weaken its occupants by killing five Frostmane headhunters. Then Senir can finally write down what Dun Morogh is up against.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Frostmane Hold",
+            ["zone"] = "Dun Morogh",
+        },
         [2872] = {
             ["chain"] = {
                 ["next"] = 2873,
@@ -4851,6 +4994,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Fine Mess",
             ["zone"] = "Gnomeregan",
+        },
+        [291] = {
+            ["chain"] = {
+                ["prev"] = 287,
+            },
+            ["narrative"] = "Senir Whitebeard has finally finished his report on the trolls, and it belongs with Senator Barin Redstone in Ironforge. Senir hands it over with a wink: the senator doesn't necessarily need to know that he had help gathering his observations. Carry the report to the dwarven capital and deliver it there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Reports",
+            ["zone"] = "Dun Morogh",
         },
         [2932] = {
             ["narrative"] = "To Nimboya at Grom'gol Base Camp, the Witherbark are traitors: once allies of the Horde, they betrayed Thrall. Gather their skulls in the Hinterlands, hang them on his pike and drive it into the ground in one of their smaller villages. The trolls are to see that betrayal has consequences.",
@@ -5267,6 +5420,33 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Glyphic Scroll",
             ["zone"] = "Deathknell",
         },
+        [310] = {
+            ["chain"] = {
+                ["next"] = 311,
+            },
+            ["narrative"] = "Marleth Barleybrew is convinced her beer can stand up to Thunderbrew's. She means to prove it with a cheeky trick: sneak into the basement of the Thunderbrew Distillery in Kharanos and swap a barrel of Thunder Ale for a barrel of her Barleybrew Scalder. If the patrons drink it without noticing, Marleth has her proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bitter Rivals",
+            ["zone"] = "Dun Morogh",
+        },
+        [311] = {
+            ["chain"] = {
+                ["prev"] = 310,
+            },
+            ["narrative"] = "The swap in the Thunderbrew cellar worked: where Thunder Ale stood a moment ago, now sits the brew of Marleth Barleybrew. You take the original barrel along as proof. Carry it out unseen and bring it to Marleth in Brewnall Village, so she can see with her own eyes that her plan succeeded. With luck, the patrons in Kharanos suspect nothing.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Marleth",
+            ["zone"] = "Dun Morogh",
+        },
+        [312] = {
+            ["narrative"] = "Tundra MacGrann had stocked up well for the cold season, but Old Icebeard stole his meat locker and dragged it off to his cave. With his injured leg, Tundra cannot fetch the provisions himself, and without them the winter will be long. Venture into Old Icebeard's cave and recover MacGrann's dried meats from the stolen locker.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Tundra MacGrann's Stolen Stash",
+            ["zone"] = "Dun Morogh",
+        },
         [3121] = {
             ["chain"] = {
                 ["next"] = 3122,
@@ -5355,6 +5535,20 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Weapons of Spirit",
             ["zone"] = "Feralas",
         },
+        [313] = {
+            ["narrative"] = "Pilot Stonegear wants to make the inside of his siege engine a little cozier, and he has his heart set on a rug of wendigo manes. The wendigos lair nearby in the Grizzled Den, and anyone willing to go in after them proves their courage along the way. Slay the shaggy beasts and bring the pilot eight wendigo manes. His engine will feel much more like home.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Grizzled Den",
+            ["zone"] = "Dun Morogh",
+        },
+        [314] = {
+            ["narrative"] = "A predator stalks the Amberstill ram ranch: Vagash is killing the animals and threatening the whole family's livelihood. With the army busy elsewhere, Rudra Amberstill needs someone willing to face the beast. Climb into the hills above the ranch, slay Vagash and bring Rudra one of his fangs as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Protecting the Herd",
+            ["zone"] = "Dun Morogh",
+        },
         [3141] = {
             ["chain"] = {
                 ["next"] = 3508,
@@ -5366,12 +5560,54 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Loramus",
             ["zone"] = "Azshara",
         },
+        [315] = {
+            ["chain"] = {
+                ["next"] = 413,
+            },
+            ["narrative"] = "Rejold Barleybrew experiments tirelessly, for he means to brew a stout unlike anything Dun Morogh has ever tasted. He has an unusual ingredient in mind: shimmerweed, a plant the trolls use in their rituals, with a flavor all its own. Bring six shimmerweeds to him in Brewnall Village so he can try out his new recipe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Perfect Stout",
+            ["zone"] = "Dun Morogh",
+        },
         [3161] = {
             ["narrative"] = "Marvon Rivetseeker is fascinated by the Gahz'ridian ornaments that ancient trolls carved in the likeness of Gahz'rilla. He wants more of them to study and has invented a detector that finds them in the sand. Search for the ornaments with his device: part research, part treasure hunt.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Gahz'ridian",
             ["zone"] = "Tanaris",
+        },
+        [317] = {
+            ["chain"] = {
+                ["next"] = 318,
+            },
+            ["narrative"] = "At Steelgrill's Depot, Pilot Bellowfiz is preparing for a long mission with his brigade, and his engine, Jetsteam, needs stocking. The wildlife of Dun Morogh can provide both food for the road and soft fur for bedding. Hunt boars and bears and bring the pilot four chunks of boar meat and two thick bear furs so he can set out well equipped.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stocking Jetsteam",
+            ["zone"] = "Dun Morogh",
+        },
+        [318] = {
+            ["chain"] = {
+                ["next"] = 319,
+                ["prev"] = 317,
+            },
+            ["narrative"] = "Before Pilot Bellowfiz sets off down the cold road, he wants to pack one more thing: a cask of Evershine. The brew of Rejold Barleybrew does more than warm the belly; it burns so fiercely that it can give his engine's furnace a real boost. Go to Brewnall Village and ask Rejold for a cask. A pilot facing a long journey appreciates that kind of thing.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Evershine",
+            ["zone"] = "Dun Morogh",
+        },
+        [319] = {
+            ["chain"] = {
+                ["next"] = 320,
+                ["prev"] = 318,
+            },
+            ["narrative"] = "Rejold Barleybrew has the Evershine, but he won't simply give it away. Bears, boars and leopards around Brewnall Village keep the villagers busy defending themselves when they should be brewing and crafting. Kill six ice claw bears, eight elder crag boars and eight snow leopards. Then everyone has more time for their craft again, and you get your cask.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Favor for Evershine",
+            ["zone"] = "Dun Morogh",
         },
         [32] = {
             ["chain"] = {
@@ -5382,6 +5618,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Rise of the Silithid",
             ["zone"] = "Tanaris",
+        },
+        [320] = {
+            ["chain"] = {
+                ["prev"] = 319,
+            },
+            ["narrative"] = "You did Rejold Barleybrew his favor, and he keeps his word: the cask of Evershine is yours. Now it only has to reach Pilot Bellowfiz at Steelgrill's Depot, where the pilot is waiting impatiently. Handle it with care, because a brew strong enough to stoke an engine's furnace is best not spilled.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Bellowfiz",
+            ["zone"] = "Dun Morogh",
         },
         [3221] = {
             ["chain"] = {
@@ -5442,12 +5688,36 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Bring the End",
             ["zone"] = "Razorfen Downs",
         },
+        [3361] = {
+            ["narrative"] = "Felix Whindlebolt is one of the gnomes forced to flee the radiation in Gnomeregan. The escape scattered the survivors, and Felix lost nearly everything along the way. Trolls made off with his belongings: a box, a chest and a bucket full of bolts. He is a tinker, not an adventurer, and dares not go after them alone. Recover his things and bring them back to him in Anvilmar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Refugee's Quandary",
+            ["zone"] = "Coldridge Valley",
+        },
         [3362] = {
             ["narrative"] = "Tran'rek wants to go into Thistleshrub Valley, but it is crawling with plant creatures. As long as there are so many, he won't risk it. Thin out the gnarled thistleshrubs and rootshapers so the way into the valley is open again.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Thistleshrub Valley",
             ["zone"] = "Tanaris",
+        },
+        [3364] = {
+            ["narrative"] = "Nori Pridedrift is in a bind: a scalding mornbrew needs to reach Durnan Furcutter in Anvilmar, but the usual runner is still out on another delivery. Nobody likes the brew cold, and you have only five minutes. Take the mug, hurry inside Anvilmar as fast as your legs will carry you and hand Durnan his drink while it is still steaming.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Scalding Mornbrew Delivery",
+            ["zone"] = "Coldridge Valley",
+        },
+        [3365] = {
+            ["chain"] = {
+                ["prev"] = 3364,
+            },
+            ["narrative"] = "The mornbrew has warmed Durnan Furcutter through, and all that is left is the empty mug. It belongs to Nori Pridedrift, and Durnan has no intention of keeping it. He asks one last small favor of you: carry the mug back where it came from. There is no rush this time, but everyone in Anvilmar knows that borrowed crockery goes home again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bring Back the Mug",
+            ["zone"] = "Coldridge Valley",
         },
         [3369] = {
             ["chain"] = {
@@ -6443,6 +6713,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Vital Intelligence",
             ["zone"] = "Deathknell",
         },
+        [384] = {
+            ["narrative"] = "The man who usually supplies Ragnar Thunderbrew has enlisted, and now the tavern in Kharanos is running short of ingredients for its famous ribs. Ragnar offers you a fair trade: bring him six crag boar ribs and a mug of Rhapsody Malt, and he will share the family recipe in return. Anyone who has tasted beer-basted boar ribs knows it is worth it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Beer Basted Boar Ribs",
+            ["zone"] = "Dun Morogh",
+        },
         [3844] = {
             ["chain"] = {
                 ["next"] = 3845,
@@ -6754,6 +7031,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Fishy Peril",
             ["zone"] = "Elwynn Forest",
         },
+        [400] = {
+            ["narrative"] = "Beldin Steelgrill keeps the dwarves' siege engines running, and he wears out tools faster than any smith can replace them. Tharek Blackstone has Steelgrill's latest order ready, but someone still has to carry it to Steelgrill's Depot near Kharanos. Take the heavy bundle and deliver it to him. Without new tools, the first engines there will soon grind to a halt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Tools for Steelgrill",
+            ["zone"] = "Dun Morogh",
+        },
         [4001] = {
             ["chain"] = {
                 ["next"] = 4002,
@@ -6848,6 +7132,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Taste of Flame",
             ["zone"] = "Blackrock Depths",
+        },
+        [403] = {
+            ["narrative"] = "This barrel of Thunder Ale is the prize in a rivalry between the brewing families of Dun Morogh. Marleth Barleybrew wants it swapped for her own brew to prove that the Thunderbrews have real competition for their patrons' favor. Right now, though, someone is keeping a watchful eye on the cellar. As long as the barrel is guarded, there is nothing you can do. Be patient and wait for an unobserved moment.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Guarded Thunderbrew Barrel",
+            ["zone"] = "Dun Morogh",
         },
         [404] = {
             ["narrative"] = "The Scourge has pushed into the land west of Brill, around the old bridge. Deathguard Dillinger sends you there: smash the rotting dead and ravaged corpses, and bring seven putrid claws back to Brill as proof of your work.",
@@ -6988,6 +7279,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Prodigal Lich Returns",
             ["zone"] = "Tirisfal Glades",
         },
+        [412] = {
+            ["narrative"] = "The disaster at Gnomeregan turned many gnomes into mindless creatures. Razzle Sprysprocket and his partner Ozzie are working in Kharanos on a new machine meant to reverse the change, but they still lack vital components. The afflicted gnomes around Gnomeregan carry exactly such parts. Bring Razzle eight restabilization cogs and eight gyromechanic gears.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Operation Recombobulation",
+            ["zone"] = "Dun Morogh",
+        },
         [4120] = {
             ["narrative"] = "Talo Thornhoof believes the corruption in Felwood has not only driven the bears and wolves there mad but made them stronger. He wants you to test their strength yourself and learn from the enemy. Hunt Angerclaw grizzlies and Felpaw ravagers.",
             ["review"] = "checked",
@@ -7018,6 +7316,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Heart of the Mountain",
             ["zone"] = "Blackrock Depths",
+        },
+        [413] = {
+            ["chain"] = {
+                ["next"] = 414,
+                ["prev"] = 315,
+            },
+            ["narrative"] = "The new stout is ready, and Rejold Barleybrew wants his brother Wellart to be the first to taste it. Wellart never took up the family trade and serves as a mountaineer instead, but he knows a good drink when he has one. Take the barrel of Shimmer Stout to Mountaineer Barleybrew at his post in eastern Dun Morogh. Rejold can't wait to hear what his brother thinks.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Shimmer Stout",
+            ["zone"] = "Dun Morogh",
         },
         [4132] = {
             ["chain"] = {
@@ -7059,6 +7368,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Ribbly Screwspigot",
             ["zone"] = "Blackrock Depths",
         },
+        [414] = {
+            ["chain"] = {
+                ["prev"] = 413,
+            },
+            ["narrative"] = "Mountaineer Barleybrew is delighted with his brother's stout and feels such a fine drop deserves sharing. His comrade Mountaineer Kadrell patrols the roads around Thelsamar in Loch Modan and ought to have a taste too. The road takes you beyond the borders of Dun Morogh. Bring him the cask of Shimmer Stout, and try not to sample it on the way.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stout to Kadrell",
+            ["zone"] = "Dun Morogh",
+        },
         [4145] = {
             ["chain"] = {
                 ["next"] = 4147,
@@ -7099,6 +7418,47 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Bloodpetal Zapper",
             ["zone"] = "Un'Goro Crater",
+        },
+        [415] = {
+            ["chain"] = {
+                ["next"] = 413,
+                ["prev"] = 315,
+            },
+            ["narrative"] = "Word has gotten around: Rejold Barleybrew has been asking for you. After the help you have already given him, he seems to trust you, and this time it is about a new brew he is working on. He would rather tell you the details himself. Make your way to Brewnall Village and pay the brewer a visit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rejold's New Brew",
+            ["zone"] = "Dun Morogh",
+        },
+        [417] = {
+            ["chain"] = {
+                ["prev"] = 419,
+            },
+            ["narrative"] = "You have found Hildelve, but too late. Beside the dead dwarf lies his journal. Its last entries describe how a bear called Mangeclaw attacked him, and they end with a wish for revenge. The state of the body shows the beast came back to finish what it started. Slay Mangeclaw and bring Pilot Hammerfoot the mangy claw and Hildelve's journal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Pilot's Revenge",
+            ["zone"] = "Dun Morogh",
+        },
+        [419] = {
+            ["chain"] = {
+                ["next"] = 417,
+            },
+            ["narrative"] = "Pilot Hammerfoot is worried about his companion Hildelve. When their engine broke down, Hildelve went on foot to keep searching for ore, and now he has been missing for days. At night Hammerfoot hears growling from the hills, and with every night his fear for his friend grows. Set out and find Pilot Hildelve.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Lost Pilot",
+            ["zone"] = "Dun Morogh",
+        },
+        [420] = {
+            ["chain"] = {
+                ["prev"] = 282,
+            },
+            ["narrative"] = "Mountaineer Thalos keeps watch at the tunnel linking Coldridge Valley with the rest of Dun Morogh. He warns you that troggs ambush travelers in the dark. Anyone carrying Grelin's report to Kharanos will have to fight their way through. Hand the notes to Senir Whitebeard, Grelin's brother, who is already waiting there for news from the valley.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Senir's Observations",
+            ["zone"] = "Coldridge Valley",
         },
         [4201] = {
             ["narrative"] = "Mistress Nagmara pines for Private Rocknot, but he pays her no attention. A love potion is meant to change that. Its ingredients, however, can only be found far from here: bring her four Gromsblood, ten Giant Silver Veins and Nagmara's Filled Vial, and she can brew the potion.",
@@ -7348,6 +7708,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Mighty U'cha",
             ["zone"] = "Un'Goro Crater",
         },
+        [432] = {
+            ["narrative"] = "Troggs are wrecking Gol'Bolar Quarry, and worse, they are destroying the blasting powder the workers badly need. Foreman Stonebrow is no fighter and can do little against the invaders himself. He will pay good coin to anyone who can thin them out: kill six Rockjaw skullthumpers and give the quarry some breathing room.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Those Blasted Troggs!",
+            ["zone"] = "Dun Morogh",
+        },
         [4321] = {
             ["narrative"] = "What you learned about the pylons finally shows J.D. Collie a way to understand the crystals. She needs just a moment for her calculations, then she will share her conclusions with you.",
             ["review"] = "checked",
@@ -7364,6 +7731,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Yuka Screwspigot",
             ["zone"] = "Blackrock Depths",
+        },
+        [433] = {
+            ["narrative"] = "Excavation at Gol'Bolar Quarry unleashed troggs that wrecked the equipment and drove off the miners. Senator Mehr Stonehallow wants to take the quarry back so its works can be rebuilt and mining can one day resume. Help him: kill ten Rockjaw bonesnappers and clear the way for rebuilding.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Public Servant",
+            ["zone"] = "Dun Morogh",
         },
         [435] = {
             ["chain"] = {
@@ -7810,6 +8184,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Melding of Influences",
             ["zone"] = "Undercity",
+        },
+        [466] = {
+            ["chain"] = {
+                ["prev"] = 467,
+            },
+            ["narrative"] = "Pilot Stonegear is convinced that incendicite ore, a volatile and easily ignited rock, could make better ammunition for his siege engine if worked properly. He needs samples for his experiments. Getting them takes mining skill and a trip into a dangerous cave. Bring the pilot six loads of incendicite ore.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Search for Incendicite",
+            ["zone"] = "Dun Morogh",
+        },
+        [467] = {
+            ["chain"] = {
+                ["next"] = 466,
+            },
+            ["narrative"] = "Mountaineer Kadrell has a message for you: Pilot Stonegear is looking for ways to boost his siege engine's firepower. Rumors of a rare ore have given him an idea, and he needs someone to help him obtain material for his experiments. Head to Dun Morogh and speak with the pilot.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stonegear's Search",
+            ["zone"] = "Dun Morogh",
         },
         [47] = {
             ["narrative"] = "Remy \"Two Times\" always has an eye out for a good deal, and right now he wants gold dust. The kobolds that have dug into the mines around Goldshire often carry it with them. Remy will pay a fair price for a decent supply. Take ten pinches of Gold Dust from the kobolds of Elwynn Forest and bring them to him in Goldshire.",
@@ -9989,6 +10383,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Land Filled with Hatred",
             ["zone"] = "Azshara",
         },
+        [5541] = {
+            ["narrative"] = "A courier fleeing from wendigos left a crate of ammunition behind, and Loslor Rudge knows how badly it is needed. Hegnar Rumbleshot supplies the riflemen in the area and has been waiting on the shipment for a long time. Without it, the troops will soon run out of ammo for their shooting practice. Find the lost crate and bring Hegnar his ammunition.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ammo for Rumbleshot",
+            ["zone"] = "Dun Morogh",
+        },
         [5542] = {
             ["chain"] = {
                 ["next"] = 5742,
@@ -10395,6 +10796,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Bloodscalp Clan Heads",
             ["zone"] = "Stranglethorn Vale",
+        },
+        [5841] = {
+            ["narrative"] = "Among your belongings is a gift voucher for Coldridge Valley, a small welcome present as you set out on your adventures. Redeeming it earns you a tiny companion that will stay at your side wherever you travel. Take the voucher to Yori Crackhelm, who is waiting nearby to exchange it for your gift. A little friend for the road certainly can't hurt, least of all in this cold.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Welcome!",
+            ["zone"] = "Coldridge Valley",
         },
         [5843] = {
             ["narrative"] = "A gift voucher lets you claim a small companion for your travels. Handing it to Magga in the Valley of Trials is the step needed to receive the collector’s edition gift.",
@@ -19762,6 +20170,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "On the Other Side",
             ["zone"] = "Riverglades",
         },
+        [95041] = {
+            ["narrative"] = "Before fleeing Gnomeregan, Jemma Quikswitch copied her family's archives onto data cards: designs, formulas and memories. But seven cards slipped out through a hole in her pack, and without them the rest cannot be read. Search around Gnomeregan for the scattered archival data and bring it to Jemma in Ironforge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Data Hoarders",
+            ["zone"] = "Dun Morogh",
+        },
         [95062] = {
             ["narrative"] = "Friz Frazzlespark deals in special goods at the port of Powderfuse, and some of what an outpost needs is best obtained without asking where it comes from. A crate stands ready for Krom'rosh at Rog'mar, a short way to the west. Friz wants it delivered quickly but carefully, and above all without questions. Whatever rattles inside is the Horde's business, not yours.",
             ["review"] = "checked",
@@ -19920,6 +20335,33 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Crest of Lordaeron",
             ["zone"] = "the Ruins of Lordaeron",
         },
+        [95212] = {
+            ["narrative"] = "Rams are about to leave Amberstill Ranch to reinforce the expedition in the Alterac Mountains, but the saddle materials have run out. Rudra Amberstill needs large, pristine leopard pelts to keep the troops warm in the bitter cold up there. Hunt the leopards of Dun Morogh and bring six of their finest pelts to the ranch.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Never Saddle on Quality",
+            ["zone"] = "Dun Morogh",
+        },
+        [95213] = {
+            ["chain"] = {
+                ["next"] = 95214,
+            },
+            ["narrative"] = "Among the troggs you have found an empty powder keg. The warnings on it leave no doubt: it came from Gol'Bolar Quarry and once held blasting powder. That such a thing ended up with the troggs bodes ill. Take the keg to Quarrymaster Thesten as quickly as you can so he learns what became of his powder.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stolen Blasting Powder",
+            ["zone"] = "Dun Morogh",
+        },
+        [95214] = {
+            ["chain"] = {
+                ["prev"] = 95213,
+            },
+            ["narrative"] = "The stolen blasting powder is enough to cause tremendous destruction, and Quarrymaster Thesten would rather not imagine what happens if the troggs work out how to light it. He asks you to recover it while there is still time. Go to the troggs east of Gol'Bolar Quarry, take back sixteen measures of blasting powder and return them to the quarrymaster.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stolen Blasting Powder",
+            ["zone"] = "Dun Morogh",
+        },
         [95216] = {
             ["chain"] = {
                 ["prev"] = 451,
@@ -19929,6 +20371,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The New Plague",
             ["zone"] = "the Ruins of Lordaeron",
+        },
+        [95217] = {
+            ["narrative"] = "The supply shipment is overdue, and Frast Dokner urgently needs materials to repair the camp. He proposes a deal that benefits you both: bring him twelve copper bars and four toughened boar hides, and he will show you a few tricks from his forge in return. The camp gets patched up, and you learn something new.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Quarry's Smith",
+            ["zone"] = "Dun Morogh",
         },
         [95248] = {
             ["narrative"] = "For five years the survivors of Elderwild have held out on the mountain, yet no one from the summit has ever helped them. Up there, druids guard the great tree and the well, but no help ever came, not even a word. Zet'gan asks you to travel to the Summit of Eternity and speak with the druids. Someone should finally know that the people of the village are still alive.",
@@ -21187,6 +21636,37 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "State Secrets",
             ["zone"] = "Alcaz Prison",
         },
+        [96390] = {
+            ["chain"] = {
+                ["prev"] = 96392,
+            },
+            ["narrative"] = "Dark Iron spies have slipped into Dun Morogh, and no one knows what they are after. Earthseer Farsen has no intention of waiting until the trouble grows into a real danger. He sends you to Ironband's Compound, where the intruders are skulking about. Kill ten Dark Iron spies before their scheme can take root.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Nip 'Em in the Bud",
+            ["zone"] = "Dun Morogh",
+        },
+        [96391] = {
+            ["chain"] = {
+                ["next"] = 96393,
+            },
+            ["narrative"] = "The map that has fallen into your hands shows tunnels converging deep beneath Ironforge, labeled in Dark Iron runes. A whisper on the wind strengthens your feeling that this is no coincidence. If something is stirring beneath the city, Earthseer Farsen needs to know. Take the Dark Iron map to him in Dun Morogh as quickly as you can.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Underground Map",
+            ["zone"] = "Dun Morogh",
+        },
+        [96392] = {
+            ["chain"] = {
+                ["next"] = 96390,
+                ["prev"] = 96408,
+            },
+            ["narrative"] = "Earthseer Farsen is visiting Dun Morogh, and during his stay he has noticed Dark Iron activity. What he has seen is hard to put into words, so he offers to lend you his far sight and let you observe the threat with your own eyes. Speak with the earthseer and let him show you what is stirring in the mountains.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Farsen's Watch",
+            ["zone"] = "Dun Morogh",
+        },
         [96395] = {
             ["narrative"] = "Among the stone thrones of the Hall of Thanes a ghostly attendant flickers in the cold, its words crumbling like old mortar. It begs you to help its lord: the spirit of Faldrim Anvilmar cannot rest, bound to this world by a grudge older than any living memory. Whatever wrong still burns in him, the attendant wants it ended so the thane may finally sleep. Face Faldrim's spirit and put him to rest.",
             ["review"] = "checked",
@@ -21211,6 +21691,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Important Heirlooms",
             ["zone"] = "the Hall of Thanes",
+        },
+        [96408] = {
+            ["chain"] = {
+                ["next"] = 96392,
+            },
+            ["narrative"] = "A mountaineer has spotted a campfire high on a hillside above Gol'Bolar Quarry, and nobody knows who has made camp there. Beldin Steelgrill wants to know for certain whether the strangers pose a threat. Climb up, investigate the campsite and find out who is staying up there and what they are after.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Visitor to Dun Morogh",
+            ["zone"] = "Dun Morogh",
         },
         [96435] = {
             ["chain"] = {
@@ -21683,6 +22173,20 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Blind Vengeance",
             ["zone"] = "Mount Hyjal",
         },
+        [97017] = {
+            ["narrative"] = "At Amberstill Ranch, Veron Amberstill breeds the rams the dwarves of Dun Morogh ride. To Veron a mount is no tool but a companion, and a companion is chosen with care. Walk among the brown, white and gray rams, look each one over closely and decide which of them will carry you on your travels. Then come back to Veron.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Your First Riding Ram",
+            ["zone"] = "Dun Morogh",
+        },
+        [97018] = {
+            ["narrative"] = "A ram is a stubborn beast, and anyone who climbs onto one without training soon ends up in the snow. Ultham Ironhorn sees how seasoned a traveler you have become and offers, for a fee, to teach you to ride. Once you have learned the basics, Veron Amberstill at Amberstill Ranch is waiting to hand over your first mount.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Learning to Ride",
+            ["zone"] = "Dun Morogh",
+        },
         [97029] = {
             ["chain"] = {
                 ["prev"] = 93161,
@@ -21699,6 +22203,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Your First Horse",
             ["zone"] = "Elwynn Forest",
+        },
+        [97046] = {
+            ["narrative"] = "Milli Featherwhistle sells mechanostriders, the gnomish answer to horses and rams. A mechanostrider never tires, never needs feeding and comes in several colors. Which one suits you is for you to decide. Look over the red, green, blue and unpainted mechanostriders, check their gears and saddles, and choose your first mount. Then come back to Milli.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Your First Mechanostrider",
+            ["zone"] = "Dun Morogh",
         },
         [97047] = {
             ["chain"] = {
@@ -21740,6 +22251,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Learning to Ride",
             ["zone"] = "Elwynn Forest",
+        },
+        [97188] = {
+            ["narrative"] = "Steering a mechanostrider takes more than flipping a lever, whatever the gnomes may claim. Binjy Featherwhistle sees how seasoned a traveler you have become and offers, for a fee, to teach you to ride. Once you have learned the basics, Milli Featherwhistle is waiting to hand over your very first mechanostrider.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Learning to Ride",
+            ["zone"] = "Dun Morogh",
         },
         [97194] = {
             ["narrative"] = "For the orcs, the wolf was a companion in war and on the road long before the Horde came to Kalimdor. Kildar judges you seasoned enough to learn to ride one and offers you training, for a fee. Riding a wolf is not for the faint of heart. Once you have learned, Ogunaro Wolfrunner will give you your first wolf.",
@@ -22400,12 +22918,57 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Stop the Spread",
             ["zone"] = "Silverpine Forest",
         },
+        [98319] = {
+            ["chain"] = {
+                ["next"] = 98323,
+                ["prev"] = 98322,
+            },
+            ["narrative"] = "Wendigos have overrun the Grizzled Den, and Mountaineer Cornelius, partner of Mountaineer Gretchen, rushed inside on his own. He has not come back. Gretchen needs to know what is happening in the cave, and she needs her comrade to keep reporting on the growing threat. Go into the Grizzled Den and look for Cornelius.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Secure the Mountain",
+            ["zone"] = "Dun Morogh",
+        },
+        [98321] = {
+            ["narrative"] = "Miners abandoned their loads in the Grizzled Den when wendigos overran the cave, and now Tognus Flintfire in Kharanos is running out of supplies. The crates still lie where they were dropped, right among the shaggy beasts. Go in, gather eight of Flintfire's shipments and bring them back to him before his stores run dry.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Flintfire's Shipment",
+            ["zone"] = "Dun Morogh",
+        },
+        [98322] = {
+            ["chain"] = {
+                ["next"] = 98319,
+            },
+            ["narrative"] = "Senir Whitebeard sent mountaineers out to look into the wendigos, but he has heard nothing from them since. His reports are long overdue, and the silence gnaws at him. He asks you to check on Mountaineer Gretchen west of Kharanos and find out how things stand at her post.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Secure the Mountain",
+            ["zone"] = "Dun Morogh",
+        },
+        [98323] = {
+            ["chain"] = {
+                ["prev"] = 98319,
+            },
+            ["narrative"] = "The Grizzled Den is too dangerous to send anyone else inside, and the news about Mountaineer Cornelius weighs heavily. Even so, Mountaineer Gretchen holds her post. She has set down her assessment in a report she cannot deliver herself. Take it to Senir Whitebeard in Kharanos so he finally learns what is happening on the mountain.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Secure the Mountain",
+            ["zone"] = "Dun Morogh",
+        },
         [98325] = {
             ["narrative"] = "Warlord Goretooth has no use for the faint of heart. The Kargath Expeditionary Force takes on the most dangerous tasks the Horde has to offer in Blackrock Mountain, and he wants only the most valorous at his side. Anyone who lacks courage may leave now. If you mean to fight for the Warchief, step forward and tell Goretooth you are ready to serve.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Blood and Thunder",
             ["zone"] = "Blackrock Spire",
+        },
+        [98326] = {
+            ["narrative"] = "Gretta Ganter and her husband spent days fishing on the frozen lake, and then Frosthowl came along and stole their whole catch. The two would rather not spend weeks of hard work replacing it. Track the beast down, slay it and return the sack of fish to Gretta in Brewnall Village.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Frosthowl",
+            ["zone"] = "Dun Morogh",
         },
         [98389] = {
             ["chain"] = {
@@ -22416,6 +22979,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Light in the Darkness",
             ["zone"] = "Tirisfal Glades",
+        },
+        [98423] = {
+            ["narrative"] = "The stone tablet you found records a treaty between the Bronzebeard and Wildhammer clans, apparently made after the War of the Three Hammers that once split the dwarves apart. Such a piece could be of great historical importance. Who better to examine it than the king himself? Bring the tablet to King Magni Bronzebeard in Ironforge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Treaty of Understanding",
+            ["zone"] = "Dun Morogh",
         },
         [98424] = {
             ["chain"] = {
@@ -22815,6 +23385,57 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Rear Guard Patrol",
             ["zone"] = "Tirisfal Glades",
         },
+        [99158] = {
+            ["chain"] = {
+                ["next"] = 99159,
+            },
+            ["narrative"] = "Father Gavin has turned a building in the mountains into a shelter for travelers, Misty Pine Refuge. He would rather heal than fight, and anyone worn out finds a place by his fire. Maxan Anvol has packed a crate of holy candles for him and asks you to carry it up. A little light will make the resting place in the cold all the more welcoming.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Dawn in the Mountains",
+            ["zone"] = "Dun Morogh",
+        },
+        [99159] = {
+            ["chain"] = {
+                ["prev"] = 99158,
+            },
+            ["narrative"] = "At Misty Pine Refuge, the fire burns for anyone who needs warming, but Father Gavin has too many other duties to gather wood. Without fresh fuel the embers will soon die, and with them the comfort the refuge offers. Collect fourteen pieces of firewood nearby, as dry as you can find in all this snow, and bring them to Father Gavin.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Finding Warmth",
+            ["zone"] = "Dun Morogh",
+        },
+        [99160] = {
+            ["chain"] = {
+                ["next"] = 99161,
+                ["prev"] = 99159,
+            },
+            ["narrative"] = "A fall of rock and ice has stirred up the elementals in the mountains, and now minor ice elementals roam where travelers already struggle for every step. Father Gavin cannot stand by while the road to the refuge grows even more dangerous. He asks you to curb this new threat: destroy ten minor ice elementals and make the road a little safer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rime's Wrath",
+            ["zone"] = "Dun Morogh",
+        },
+        [99161] = {
+            ["chain"] = {
+                ["prev"] = 99160,
+            },
+            ["narrative"] = "Father Gavin has a suspicion: Avala was the first elemental to appear after the rockslide, and ever since, the weather keeps turning and more rocks keep falling. As long as Avala roams, the mountains will not settle. Confront the elemental, destroy it and bring Gavin Avala's Core as proof that the danger has passed.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rime's Wrath",
+            ["zone"] = "Dun Morogh",
+        },
+        [99162] = {
+            ["chain"] = {
+                ["prev"] = 99159,
+            },
+            ["narrative"] = "Snow and ice have claimed the lives of several mountaineers, but the elementals keep anyone from searching for the dead. Father Gavin wants at least something of the fallen to go back to Ironforge. Search the snowy slopes for the rifles of Coalbeard, Sunhammer and Stoneanvil and bring them to Father Gavin so he can see them returned home.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Treacherous Cold",
+            ["zone"] = "Dun Morogh",
+        },
         [992] = {
             ["chain"] = {
                 ["next"] = 82,
@@ -22859,6 +23480,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Swift as the Wind",
             ["zone"] = "Elwynn Forest",
+        },
+        [99207] = {
+            ["narrative"] = "You return to Binjy Featherwhistle, your days as a beginner in the saddle long behind you. The next step is journeyman riding, which lets you master the swift mechanostriders whose gearboxes have a few more speeds. Binjy will finish your training once you have the gold for it, and afterward Milli Featherwhistle has a swift model waiting for you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Swift as the Wind",
+            ["zone"] = "Dun Morogh",
         },
         [99208] = {
             ["narrative"] = "Your skeletal horse has carried you far, but Velma Warnam thinks you are now ready for more: the warhorse of the Forsaken. For a fee she will teach you to handle a faster, heavier beast with a steady hand. After the final round of training, Zachariah Post will have a mount ready for you in Brill. Learn to ride across the land as swift as the wind.",
