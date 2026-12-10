@@ -35,7 +35,11 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:11835"] = "Gehirn der Gorishischwarmkönigin",
         ["item:11837"] = "Gorishiduftdrüse",
         ["item:1206"] = "Moosachat",
+        ["item:12242"] = "Meereskreaturknochen",
+        ["item:12289"] = "Meeresschildkrötenüberreste",
         ["item:12334"] = "Frosthagelsplitter",
+        ["item:12349"] = "Cliffspring-Probe",
+        ["item:12355"] = "Talisman der Verderbnis",
         ["item:12360"] = "Arkanitbarren",
         ["item:1256"] = "Kristalltangwedel",
         ["item:12738"] = "Dalsons Plumpskloschlüssel",
@@ -50,6 +54,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:13176"] = "Geißeldaten",
         ["item:13180"] = "Weihwasser von Stratholme",
         ["item:13512"] = "Fläschchen mit oberster Macht",
+        ["item:13536"] = "Horn der Erweckung",
         ["item:13542"] = "Dämonenkasten",
         ["item:13546"] = "Blutbauchfisch",
         ["item:13725"] = "Krastinovs Tasche der Schrecken",
@@ -175,12 +180,15 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:278201"] = "Mirkkrautsamenkapseln",
         ["item:278515"] = "Mus'hales gestohlene Vorräte",
         ["item:278744"] = "Illusionsspiegel",
+        ["item:279279"] = "Unvergleichliches Auge",
         ["item:279591"] = "Mareks Krokojagdmesser",
         ["item:279913"] = "Ti'iks Kopf",
         ["item:280092"] = "Drachenwinde",
         ["item:280375"] = "Worgenstückchen",
         ["item:280417"] = "Beschädigter blauer Kristall",
         ["item:280459"] = "Kristalldurchdrungene Schuppe",
+        ["item:280686"] = "Rute der Tiefenherrschaft",
+        ["item:281038"] = "Feder von Jai'vhanel",
         ["item:281048"] = "Mechanoroderschlüssel",
         ["item:281300"] = "Blasenkraut",
         ["item:282712"] = "Buchband der Bindung",
@@ -232,6 +240,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:4631"] = "Schrifttafel von Ryun'eh",
         ["item:4640"] = "Zeichen der Erde",
         ["item:4819"] = "Fizsprockets Klemmbrett",
+        ["item:5233"] = "Stein von Relu",
+        ["item:5234"] = "Flagonguts Fossil",
+        ["item:5270"] = "Todeskappe",
         ["item:5535"] = "Kompendium der Gefallenen",
         ["item:5860"] = "Vermächtnis der Aspekte",
         ["item:5861"] = "Anfänge der Bedrohung durch die Untoten",
@@ -265,10 +276,13 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:9523"] = "Trollaushärter",
         ["item:981"] = "Bernices Halskette",
         ["npc:10079"] = "Kriegerheld Moonhorn",
+        ["npc:10118"] = "Nessa Shadowsong",
         ["npc:10136"] = "Chemiker Fuely",
         ["npc:10176"] = "Kaltunk",
         ["npc:10181"] = "Fürstin Sylvanas Windrunner",
         ["npc:10182"] = "Rexxar",
+        ["npc:10216"] = "Gubber Blump",
+        ["npc:10219"] = "Gwennyth Bly'Leggonde",
         ["npc:10220"] = "Halycon",
         ["npc:10257"] = "Bijou",
         ["npc:10260"] = "Kibler",
@@ -281,6 +295,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10306"] = "Trull Failbane",
         ["npc:10307"] = "Hexendoktorin Mau'ari",
         ["npc:10321"] = "Aschenschwinge",
+        ["npc:10323"] = "Gurgelbacke",
         ["npc:10377"] = "Elu",
         ["npc:10427"] = "Pao'ka Swiftmountain",
         ["npc:10428"] = "Motega Firemane",
@@ -355,6 +370,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11140"] = "Egan",
         ["npc:11188"] = "Evie Whirlbrew",
         ["npc:11216"] = "Eva Sarkhoff",
+        ["npc:11218"] = "Kerlonian Evershade",
+        ["npc:11219"] = "Liladris Moonriver",
         ["npc:11259"] = "Nataka Longhorn",
         ["npc:11261"] = "Doktor Theolen Krastinov",
         ["npc:11286"] = "Magistrat Marduke",
@@ -384,6 +401,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:11629"] = "Jessica Redpath",
         ["npc:11701"] = "Mor'vek",
         ["npc:11706"] = "Adon",
+        ["npc:11711"] = "Schildwache Aynasha",
         ["npc:11718"] = "Sarna Braunhorn",
         ["npc:11751"] = "Rilan Howard",
         ["npc:11752"] = "Blaise Montgomery",
@@ -395,6 +413,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:118"] = "Streuner",
         ["npc:11801"] = "Rabine Saturna",
         ["npc:11802"] = "Dendrite Starblaze",
+        ["npc:11806"] = "Schildwache Onaeya",
         ["npc:11811"] = "Narain Soothfancy",
         ["npc:11820"] = "Locke Okarr",
         ["npc:11821"] = "Darn Talongrip",
@@ -589,6 +608,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:16254"] = "Feldmarschall Chambers",
         ["npc:16284"] = "Argentumsanitäter",
         ["npc:16399"] = "Verräter der Blutsegelbukaniere",
+        ["npc:1646"] = "Baros Alexston",
         ["npc:1651"] = "Lee Brown",
         ["npc:1652"] = "Todeswache Burgess",
         ["npc:1661"] = "Novize Elreth",
@@ -649,6 +669,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2155"] = "Schildwache Shayla Nightbreeze",
         ["npc:215643"] = "Tokal",
         ["npc:215655"] = "Illari Dämmerfeder",
+        ["npc:2167"] = "Pfadfinder der Schwarzfelle",
         ["npc:217300"] = "Skonk",
         ["npc:217412"] = "Amaryllis Weber",
         ["npc:218229"] = "Kapitänin Aransas",
@@ -672,6 +693,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2316"] = "Gol'dir",
         ["npc:2317"] = "Elysa",
         ["npc:232"] = "Bauer Ray",
+        ["npc:2324"] = "Windsprecher der Schwarzfelle",
         ["npc:233"] = "Bauer Saldean",
         ["npc:2335"] = "Magistrat Burnside",
         ["npc:234"] = "Gryan Stoutmantle",
@@ -980,6 +1002,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:269185"] = "Kopfspalter",
         ["npc:269647"] = "Mus'hale",
         ["npc:270038"] = "Calder Gray",
+        ["npc:270269"] = "Arbal",
         ["npc:2703"] = "Zengu",
         ["npc:270438"] = "Todespirscher Masoj",
         ["npc:2706"] = "Tor'gan",
@@ -1017,12 +1040,18 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:278305"] = "Velician",
         ["npc:2784"] = "König Magni Bronzebeard",
         ["npc:2785"] = "Theldurin der Verirrte",
+        ["npc:2786"] = "Gerrig Bonegrip",
         ["npc:2787"] = "Zaruk",
         ["npc:279"] = "Morgan Pestle",
         ["npc:2792"] = "Gor'mul",
         ["npc:2817"] = "Rigglefuzz",
+        ["npc:2911"] = "Archäologe Flagongut",
+        ["npc:2912"] = "Chefarchäologe Greywhisker",
+        ["npc:2913"] = "Archäologin Hollee",
+        ["npc:2917"] = "Ausgrabungsleiter Remtravel",
         ["npc:2920"] = "Lucien Tosselwrench",
         ["npc:2921"] = "Lotwil Veriatus",
+        ["npc:2930"] = "Schildwache Glynda Nal'Shea",
         ["npc:2934"] = "Bewahrer Bel'dugur",
         ["npc:2947"] = "Harken Windtotem",
         ["npc:2948"] = "Mull Thunderhorn",
@@ -1133,16 +1162,33 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3549"] = "Shelene Rhobart",
         ["npc:3567"] = "Tallonkai Swiftroot",
         ["npc:3568"] = "Nebel",
+        ["npc:3583"] = "Barithras Moonshade",
+        ["npc:3584"] = "Therylune",
+        ["npc:3585"] = "Therysil",
         ["npc:3608"] = "Aldia",
         ["npc:3615"] = "Devrak",
+        ["npc:3616"] = "Onu",
         ["npc:3621"] = "Kurll",
+        ["npc:3639"] = "Schildwache Tysha Moonblade",
+        ["npc:3644"] = "Cerellean Whiteclaw",
+        ["npc:3649"] = "Thundris Windwirker",
+        ["npc:3650"] = "Asterion",
+        ["npc:3657"] = "Schildwache Elissa Starbreeze",
+        ["npc:3661"] = "Balthule Shadowstrike",
+        ["npc:3663"] = "Delgren der Läuterer",
         ["npc:3665"] = "Kranführer Bigglefuzz",
+        ["npc:3666"] = "Wizbang Cranktoggle",
         ["npc:3682"] = "Vrang Wildgore",
         ["npc:3685"] = "Harb Clawhoof",
         ["npc:3690"] = "Kar Stormsinger",
+        ["npc:3692"] = "Volcor",
+        ["npc:3693"] = "Terenthis",
+        ["npc:3701"] = "Tharnariun Treetender",
         ["npc:383"] = "Jason Mathers",
         ["npc:3836"] = "Gebirgsjägerin Pebblebitty",
+        ["npc:3838"] = "Vesprystus",
         ["npc:384"] = "Katie Hunter",
+        ["npc:3845"] = "Shindrell Swiftfire",
         ["npc:392"] = "Captain Grayson",
         ["npc:3945"] = "Karawanenführer Ruzzgot",
         ["npc:3974"] = "Hundemeister Loksey",
@@ -1162,6 +1208,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4092"] = "Lariia",
         ["npc:41861"] = "Fayran Elthas",
         ["npc:4198"] = "Braelyn Firehand",
+        ["npc:4200"] = "Laird",
         ["npc:4201"] = "Ziz Fizziks",
         ["npc:4256"] = "Golnir Bouldertoe",
         ["npc:4276"] = "Piznik",
@@ -1170,6 +1217,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4452"] = "Kravel Koalbeard",
         ["npc:4453"] = "Wizzle Brassbolts",
         ["npc:4454"] = "Fizzle Brassbolts",
+        ["npc:4456"] = "Fiora Longears",
         ["npc:4483"] = "Moktar Krin",
         ["npc:4485"] = "Belgrom Rockmaul",
         ["npc:4486"] = "Genavie Callow",
@@ -1266,6 +1314,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:6094"] = "Byancie",
         ["npc:6134"] = "Lord Arkkoroc",
         ["npc:6176"] = "Bath'rah der Windbehüter",
+        ["npc:6301"] = "Gorbold Steelhand",
         ["npc:6306"] = "Helene Peltskinner",
         ["npc:6389"] = "Todeswache Podrig",
         ["npc:6522"] = "Andron Gant",
@@ -1273,6 +1322,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:6548"] = "Magus Tirth",
         ["npc:6577"] = "Bingles Blastenheimer",
         ["npc:658"] = "Sten Stoutarm",
+        ["npc:6667"] = "Gelkak Gyromast",
+        ["npc:6669"] = "Der Dreschonator 4100",
         ["npc:6736"] = "Gastwirt Keldamyr",
         ["npc:6741"] = "Gastwirt Norman",
         ["npc:6746"] = "Gastwirtin Pala",
@@ -1283,6 +1334,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:6782"] = "Hands Springsprocket",
         ["npc:6784"] = "Calvin Montague",
         ["npc:6786"] = "Ukor",
+        ["npc:6788"] = "Höhlenmutter",
         ["npc:6806"] = "Tannok Frosthammer",
         ["npc:6868"] = "Jarkal Mossmeld",
         ["npc:6928"] = "Gastwirt Grosk",
@@ -1298,6 +1350,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:7161"] = "Wrenix der Jämmerliche",
         ["npc:717"] = "Ajeck Rouack",
         ["npc:718"] = "Sire S. J. Erlgadin",
+        ["npc:7232"] = "Borgus Steelhand",
         ["npc:7311"] = "Uthel'nay",
         ["npc:7317"] = "Oben Zornklaue",
         ["npc:7318"] = "Zornklaue",
@@ -1473,6 +1526,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:14"] = "Durotar",
         ["zone:141"] = "Teldrassil",
         ["zone:1417"] = "Tempel von Atal'Hakkar",
+        ["zone:148"] = "Dunkelküste",
         ["zone:1497"] = "Undercity",
         ["zone:15"] = "Marschen von Dustwallow",
         ["zone:1517"] = "Uldaman",
@@ -1593,6 +1647,41 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Zirkel des Cenarius ruft nach Freiwilligen.",
             ["title"] = "Die neue Grenze",
             ["zone"] = "Thunder Bluff",
+        },
+        [1001] = {
+            ["chain"] = {
+                ["next"] = 1002,
+                ["prev"] = 983,
+            },
+            ["narrative"] = "Kaum ist Dröhnkiste 827 wieder in Betrieb, findest du an ihr schon die nächste Anweisung von Wizbang Cranktoggle: Auch Dröhnkiste 411 braucht Ersatzteile. Diesmal verlangt der Tüftler die Augen von Dunkelküstendreschern, die weit draußen im tiefen Wasser jagen. Schwimm hinaus, erbeute drei Drescheraugen und bau sie in die Dröhnkiste 411 ein. Wer so viele Kisten verteilt, muss eben auch viele reparieren lassen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine reparierte Dröhnkiste hat schon den nächsten Auftrag für dich.",
+            ["title"] = "Dröhnkiste 411",
+            ["zone"] = "Dunkelküste",
+        },
+        [1002] = {
+            ["chain"] = {
+                ["next"] = 1003,
+                ["prev"] = 1001,
+            },
+            ["narrative"] = "Dröhnkiste 411 läuft wieder, und natürlich wartet schon die nächste Anweisung von Wizbang Cranktoggle. Die Erklärungen des Tüftlers werden zwar immer verworrener, doch der Kern ist klar: Dröhnkiste 323 braucht Fangzähne. Die Mondpirscher, die nachts durch die Wälder streifen, haben genau die richtigen. Sammle sechs Mondpirscher-Fangzähne und bau sie in die Dröhnkiste 323 ein.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die nächste Dröhnkiste verlangt nach etwas mit scharfen Zähnen.",
+            ["title"] = "Dröhnkiste 323",
+            ["zone"] = "Dunkelküste",
+        },
+        [1003] = {
+            ["chain"] = {
+                ["prev"] = 1002,
+            },
+            ["narrative"] = "Auch Dröhnkiste 323 funktioniert wieder, und die Spur führt weiter zu einer gut versteckten Kiste südlich von Auberdine. Wizbang Cranktoggle braucht für sie Skalpe von ergrauten Distelbären, die in dieser Gegend umherstreifen. Warum ausgerechnet Skalpe, erklärt der Tüftler wie üblich nur sehr wirr. Sammle vier ergraute Skalpe und leg sie in die Dröhnkiste 525.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Südlich von Auberdine wartet eine weitere Dröhnkiste auf Reparatur.",
+            ["title"] = "Dröhnkiste 525",
+            ["zone"] = "Dunkelküste",
         },
         [1004] = {
             ["chain"] = {
@@ -2321,6 +2410,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Stahlbiss",
             ["zone"] = "Thunder Bluff",
         },
+        [1133] = {
+            ["chain"] = {
+                ["prev"] = 1132,
+            },
+            ["narrative"] = "Fiora Longears findet, dass ein tatkräftiges Mitglied der Allianz wie du in Astranaar gut aufgehoben wäre, denn dort gibt es reichlich Arbeit. Sie empfiehlt dir, dich bei Shindrell Swiftfire zu melden und ihr deine Dienste anzubieten. Dass Fiora die Frau selbst gar nicht persönlich kennt, erwähnt sie nur beiläufig. Reise nach Astranaar in Ashenvale und sprich mit Shindrell.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "In Ashenvale wird jede helfende Hand gebraucht.",
+            ["title"] = "Reise nach Astranaar",
+            ["zone"] = "Dunkelküste",
+        },
         [1136] = {
             ["chain"] = {
                 ["prev"] = 1131,
@@ -2343,6 +2443,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Neuigkeiten für Fizzle",
             ["zone"] = "Tausend Nadeln",
         },
+        [1138] = {
+            ["narrative"] = "Gubber Blump liebt Krebsfleisch, und er kennt mehr Rezepte dafür, als er aufzählen kann. Leider ist er so mit dem Angeln beschäftigt, dass er kaum Zeit findet, die Tiere selbst zu fangen. Die Krebse entlang der Küste liefern genau das, wonach ihm der Sinn steht. Sammle sechs feine Krebsbrocken für ihn, damit seine Lieblingsgerichte endlich wieder auf den Tisch kommen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein hungriger Fischer hat Appetit auf Krebs.",
+            ["title"] = "Meeresfrüchte",
+            ["zone"] = "Dunkelküste",
+        },
         [114] = {
             ["chain"] = {
                 ["prev"] = 112,
@@ -2353,6 +2461,38 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Fläschchen, das ein Wiedersehen möglich machen soll.",
             ["title"] = "Die Flucht",
             ["zone"] = "Wald von Elwynn",
+        },
+        [1140] = {
+            ["chain"] = {
+                ["next"] = 1167,
+                ["prev"] = 973,
+            },
+            ["narrative"] = "Ilkruds Schriften verraten Delgren, wo die Quelle der feindlichen Macht liegt: In Night Run und Satyrnaar, den Gebieten der Satyrn in Ashenvale, halten zwei Seelenedelsteine die Seelen von Hochgeborenen gefangen. Solange sie dort gebunden sind, nährt ihre Kraft den Feind. Befreie die gefangenen Seelen an beiden Orten und kehr dann zu Delgren der Läuterer nach Maestras Posten zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gefangene Seelen warten in den Wäldern der Satyrn auf Erlösung.",
+            ["title"] = "Der Turm von Althalaxx",
+            ["zone"] = "Dunkelküste",
+        },
+        [1141] = {
+            ["narrative"] = "Gubber Blump stammt aus einer Familie von Fischern, und früher fuhr er regelmäßig mit dem Boot hinaus, um Barsche zu fangen. Seit die Murlocs die Küste unsicher machen, ist daran nicht mehr zu denken. Hilf ihm, die Familientradition am Leben zu halten, und fang sechs Dunkelküstenbarsche für ihn. Als Dank bietet er dir eine Angel aus dem Hause Blump an, auf die er sichtlich stolz ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Fischer in Auberdine möchte eine Familientradition bewahren.",
+            ["title"] = "Die Familie und die Angel",
+            ["zone"] = "Dunkelküste",
+        },
+        [1143] = {
+            ["chain"] = {
+                ["next"] = 981,
+                ["prev"] = 1167,
+            },
+            ["narrative"] = "Nach allem, was ihr herausgefunden habt, ist Balthule Shadowstrike sicher: Die Zeit zum Zuschlagen ist gekommen. Athrikus Narassin, der Anführer des Kults, hält sich auf der Spitze des Turms von Althalaxx auf, umgeben von Hexenmeistern, die weit gefährlicher sind als alle, denen du bisher begegnet bist. Kämpf dich nach oben, töte Athrikus und bring Balthule seinen Kopf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Am Turm von Althalaxx kommt es zur Entscheidung.",
+            ["title"] = "Der Turm von Althalaxx",
+            ["zone"] = "Dunkelküste",
         },
         [1144] = {
             ["narrative"] = "Willix der Importeur hält sich für einen Geschäftsmann mit Gespür für Profit. Er hatte gehört, dass Mebok Mizzyrix gut für Knollen aus dem Kral von Razorfen zahlt, und rechnete mit einem schnellen, einfachen Auftrag. Stattdessen sitzt er seit Langem als Gefangener im Kral fest. Bring ihn sicher hinaus; er verspricht dir eine gute Belohnung.",
@@ -2516,6 +2656,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Oberanführer vermisst seine Habseligkeiten.",
             ["title"] = "Oberanführer Mok'Morokks Sorgen",
             ["zone"] = "Marschen von Dustwallow",
+        },
+        [1167] = {
+            ["chain"] = {
+                ["next"] = 1143,
+                ["prev"] = 1140,
+            },
+            ["narrative"] = "Die Seelen sind frei, und der Feind hat eine wichtige Quelle seiner Macht verloren. Bevor Delgren der Läuterer jedoch den nächsten Schritt wagt, will er wissen, wie es am Turm von Althalaxx aussieht. Balthule Shadowstrike hat das Bauwerk die ganze Zeit über im Auge behalten und weiß am besten, was sich dort zuletzt getan hat. Sprich mit Balthule beim Turm von Althalaxx.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Bevor du zuschlägst, lohnt ein Blick auf die neueste Lage am Turm.",
+            ["title"] = "Der Turm von Althalaxx",
+            ["zone"] = "Dunkelküste",
         },
         [1168] = {
             ["narrative"] = "Tharg hat seine Frau an die Drachen verloren, die die Oger aus ihrem Dorf vertrieben haben. Anders als Oberanführer Mok'Morokk will er sich nicht in Brackenwall verkriechen, sondern Rache nehmen und heimkehren. Bluten sollen die Feuermähnen, ein Teil der schwarzen Drachenarmee, die den Clan verjagt hat.",
@@ -4571,6 +4723,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Bingles' verschwundene Werkzeuge",
             ["zone"] = "Loch Modan",
         },
+        [2078] = {
+            ["chain"] = {
+                ["prev"] = 2098,
+            },
+            ["narrative"] = "Der Schlüssel ist wieder vollständig, und Gelkak Gyromast kann es kaum erwarten, seinen Ersten Maat wiederzusehen: Der Dreschonator 4100, einen mechanischen Kraftprotz, der beim Schiffbruch verloren ging. Gelkak will mit ihm den Murlocs an der Küste heimzahlen, was sie ihm angetan haben. Such den Dreschonator, setz ihn mit dem Schlüssel in Gang und führ ihn zu Gelkak zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Kapitän will seinen Ersten Maat zurück, und dann Rache.",
+            ["title"] = "Gyromasts Rache",
+            ["zone"] = "Dunkelküste",
+        },
         [208] = {
             ["narrative"] = "Nach all deinen Jagden hält Hemet Nesingwary dich für einen außergewöhnlichen Jäger. Nun nennt er dir die begehrteste Beute von allen: König Bangalash, den großen weißen Tiger. Bring ihm Bangalashs Kopf, und deine Jagdkunst ist über jeden Zweifel erhaben.",
             ["review"] = "checked",
@@ -4590,6 +4753,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Hauer der Skullsplitter",
             ["zone"] = "Schlingendorntal",
         },
+        [2098] = {
+            ["chain"] = {
+                ["next"] = 2078,
+            },
+            ["narrative"] = "Gelkak Gyromast hat bei einem Schiffbruch sein Schiff verloren, und auch der Schlüssel seines Ersten Maats ist dabei zerbrochen. Die drei Stücke wurden über die Küste verstreut, und Tiere und Murlocs haben sie davongetragen. Ohne den Schlüssel bleibt sein Helfer außer Betrieb. Such die Spitze, die Mitte und das Unterteil von Gelkaks Schlüssel und bring sie Gelkak zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Schiffbrüchiger braucht die Teile eines zerbrochenen Schlüssels.",
+            ["title"] = "Gyromasts Rettung",
+            ["zone"] = "Dunkelküste",
+        },
         [21] = {
             ["chain"] = {
                 ["prev"] = 15,
@@ -4601,6 +4775,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Scharmützel in der Echokammmine",
             ["zone"] = "Nordhaintal",
         },
+        [2118] = {
+            ["chain"] = {
+                ["next"] = 2138,
+            },
+            ["narrative"] = "Eine Krankheit breitet sich unter den Distelbären von Dunkelküste aus und treibt sie in blinde Raserei. Tharnariun Treetender sucht nach einem Heilmittel, doch dafür braucht er ein lebendes Tier. Er gibt dir eine Falle, die einen tollwütigen Distelbären für kurze Zeit beruhigt. Fang eines der Tiere ein und bring es zu Tharnariun. Geht die Falle verloren, kannst du dir bei ihm eine neue holen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Bären von Dunkelküste sind krank, und ein Druide sucht nach Heilung.",
+            ["title"] = "Verseuchtes Land",
+            ["zone"] = "Dunkelküste",
+        },
         [213] = {
             ["narrative"] = "Die Venture Company macht Baron Revilgaz das Geschäft streitig, und Kebok soll etwas dagegen tun. Er setzt lieber auf Diebstahl als auf offenen Kampf: Die Geologen der Gesellschaft interessieren sich auffällig für gerommelte Kristalle, und genau davon will er Proben.",
             ["review"] = "checked",
@@ -4608,6 +4793,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Kebok will die Kristalle der Venture Company.",
             ["title"] = "Feindliche Übernahme",
             ["zone"] = "Schlingendorntal",
+        },
+        [2138] = {
+            ["chain"] = {
+                ["prev"] = 2118,
+            },
+            ["narrative"] = "Das Heilmittel von Tharnariun Treetender hat versagt, und die kranken Bären verbreiten weiter Leid in den Wäldern. Schweren Herzens bittet der Druide dich um etwas, das seiner Natur widerstrebt: Die befallenen Tiere müssen sterben, damit ihr Elend endet und die Seuche sich nicht weiter ausbreitet. Er macht dir nichts vor, das wird die Krankheit nicht heilen. Töte zwanzig der tollwütigen Distelbären.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Manchmal bleibt einem Druiden nur ein schwerer Weg.",
+            ["title"] = "Ausrottung der Infizierten",
+            ["zone"] = "Dunkelküste",
+        },
+        [2139] = {
+            ["chain"] = {
+                ["prev"] = 2138,
+            },
+            ["narrative"] = "Tharnariun Treetender gibt offen zu, dass das Töten der kranken Tiere das Leid des Waldes nur für kurze Zeit gelindert hat. Er bittet dich um einen letzten Eingriff, in der Hoffnung, dich danach nie wieder um so etwas bitten zu müssen. In einer Höhle im Nordosten haust die Höhlenmutter, die Mutter vieler Bären dieser Wälder. Such sie auf und töte sie.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein letzter, schwerer Auftrag für den Wald.",
+            ["title"] = "Tharnariuns Hoffnung",
+            ["zone"] = "Dunkelküste",
         },
         [2158] = {
             ["narrative"] = "Falkhaan Isenstrider weiß, wie sehr die Straße an den Kräften zehrt. Wer viel unterwegs ist, braucht einen sicheren Ort zum Ausruhen, sagt er, und im Wald von Elwynn ist dieser Ort das Gasthaus Zur Höhle des Löwen in Goldhain. Besuch dort Gastwirt Farley. Er zeigt dir, welche Ruhe und welche Vorräte ein Gasthaus einem Abenteurer bieten kann, und du weißt künftig, wo du Kraft schöpfen kannst.",
@@ -7117,6 +7324,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Geißel der Niederungen",
             ["zone"] = "Hügel von Razorfen",
         },
+        [3524] = {
+            ["chain"] = {
+                ["next"] = 4681,
+            },
+            ["narrative"] = "Immer mehr Meereskreaturen stranden an den Ufern von Dunkelküste und verenden dort. Gwennyth Bly'Leggonde geht diesen rätselhaften Vorfällen im Auftrag des Tempels des Mondes nach, doch die Murlocs am Strand machen ihr die Arbeit schwer. Gleich südlich von Auberdine liegt eine gestrandete Kreatur. Hol Meereskreaturknochen von dem Kadaver und bring sie Gwennyth, damit ihre Untersuchung vorankommt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "An den Stränden von Dunkelküste sterben Meereswesen, und niemand weiß, warum.",
+            ["title"] = "An Land gespült",
+            ["zone"] = "Dunkelküste",
+        },
         [3525] = {
             ["chain"] = {
                 ["prev"] = 3523,
@@ -9526,6 +9744,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Stonegears Suche",
             ["zone"] = "Dun Morogh",
         },
+        [4681] = {
+            ["chain"] = {
+                ["prev"] = 3524,
+            },
+            ["narrative"] = "Die Knochen haben Gwennyth Bly'Leggonde eines gezeigt: Hinter den Strandungen steckt ein Muster, das sie noch nicht durchschaut. Weitere Proben sollen Klarheit bringen. Im Wasser westlich von Auberdine, nahe einem gesunkenen Schiff, liegt das Skelett einer Meeresschildkröte. Tauch hinab, birg die Meeresschildkrötenüberreste und sprich danach wieder mit Gwennyth in Auberdine. Vielleicht verrät der Kadaver, warum die Tiere immer wieder an diese Küste kommen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Unter Wasser wartet ein weiterer Hinweis auf das Rätsel der Strandungen.",
+            ["title"] = "An Land gespült",
+            ["zone"] = "Dunkelküste",
+        },
         [47] = {
             ["narrative"] = "Remy \"Zweifach\" hat immer ein Auge auf gute Geschäfte, und im Moment will er Goldstaub. Die Kobolde, die sich in den Minen rund um Goldhain eingenistet haben, tragen ihn oft bei sich. Remy zahlt einen anständigen Preis für eine ordentliche Menge. Nimm den Kobolden im Wald von Elwynn zehn Einheiten Goldstaub ab und bring sie ihm nach Goldhain.",
             ["review"] = "checked",
@@ -9545,6 +9774,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Wilde Wächter",
             ["zone"] = "Teufelswald",
         },
+        [4722] = {
+            ["chain"] = {
+                ["prev"] = 4681,
+            },
+            ["narrative"] = "Am Strand liegt eine Meeresschildkröte, die sich an Land geschleppt hat und hier verendet ist. Die Murlocs haben sich bereits an ihr bedient, doch einige Überreste sind noch brauchbar. Für Gwennyth Bly'Leggonde in Auberdine, die den Strandungen an der Küste von Dunkelküste nachgeht, könnten sie wertvoll sein. Nimm die Meeresschildkrötenüberreste an dich und bring sie ihr.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine tote Schildkröte am Strand könnte einer Forscherin weiterhelfen.",
+            ["title"] = "Gestrandete Meeresschildkröte",
+            ["zone"] = "Dunkelküste",
+        },
+        [4723] = {
+            ["chain"] = {
+                ["prev"] = 4681,
+            },
+            ["narrative"] = "Ein ungewöhnlich großer Drescher ist an den Strand gespült worden. Die Murlocs nagen an dem Kadaver, doch dass sie dieses gewaltige Tier selbst erlegt haben, ist kaum vorstellbar. Was hat es dann getötet? Gwennyth Bly'Leggonde in Auberdine sammelt Proben gestrandeter Meereswesen, um genau solche Fragen zu klären. Nimm einige Meereskreaturknochen mit und bring sie ihr.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gestrandeter Riese wirft Fragen auf.",
+            ["title"] = "Gestrandete Meereskreatur",
+            ["zone"] = "Dunkelküste",
+        },
         [4724] = {
             ["narrative"] = "Die vielen Worgs der Blutäxte stammen nicht von Dämonen ab, sondern von Halycon und ihrem Gefährten. Galamav der Schütze will die Zucht an der Wurzel treffen. Töte die riesige Rudelführerin in der Blackrockspitze und nimm dich vor ihrem Gefährten in Acht, über den kaum jemand etwas weiß.",
             ["review"] = "checked",
@@ -9552,6 +9803,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Woher kommen all die Worgs?",
             ["title"] = "Die Herrin der Meute",
             ["zone"] = "Blackrockspitze",
+        },
+        [4725] = {
+            ["chain"] = {
+                ["prev"] = 4681,
+            },
+            ["narrative"] = "Diese gestrandete Meeresschildkröte trägt noch immer eine Art Wagen auf ihrem Panzer. Hat jemand das Tier absichtlich an Land getrieben? An dem Gefährt hängt ein seltsam markierter Kasten, der einen Hinweis darauf geben könnte, wer dahintersteckt. Nimm den Kasten an dich und bring ihn zu Gwennyth Bly'Leggonde nach Auberdine, die den Strandungen an dieser Küste nachgeht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Diese Schildkröte trägt etwas, das nicht ins Meer gehört.",
+            ["title"] = "Gestrandete Meeresschildkröte",
+            ["zone"] = "Dunkelküste",
         },
         [4726] = {
             ["chain"] = {
@@ -9564,6 +9826,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Brutlingessenz",
             ["zone"] = "Brennende Steppe",
         },
+        [4727] = {
+            ["chain"] = {
+                ["prev"] = 4681,
+            },
+            ["narrative"] = "Von dieser Meeresschildkröte sind kaum mehr als die Knochen geblieben. Seltsamerweise scheinen die Murlocs keinen Nutzen für sie zu haben, denn sie liegen unberührt am Strand. Für die Forschung ist das ein Glücksfall: Genug ist erhalten, um eine Probe zu nehmen, die Gwennyth Bly'Leggonde an den Tempel des Mondes weiterreichen kann. Nimm die Meeresschildkrötenüberreste mit nach Auberdine.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Unberührte Knochen am Strand warten auf jemanden, der sie mitnimmt.",
+            ["title"] = "Gestrandete Meeresschildkröte",
+            ["zone"] = "Dunkelküste",
+        },
+        [4728] = {
+            ["chain"] = {
+                ["prev"] = 4681,
+            },
+            ["narrative"] = "Am Strand liegt eine halb ausgeweidete Meereskreatur. Daneben stehen eine Schubkarre und ein paar zurückgelassene Werkzeuge, als hätte jemand versucht, das Tier zu untersuchen, und die Arbeit dann überstürzt aufgegeben. Die Murlocs haben sich am Kadaver bedient, doch für Gwennyth Bly'Leggonde in Auberdine ist noch genug übrig. Nimm einige Meereskreaturknochen mit und bring sie ihr.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Jemand hat hier vor dir gearbeitet und ist verschwunden.",
+            ["title"] = "Gestrandete Meereskreatur",
+            ["zone"] = "Dunkelküste",
+        },
         [4729] = {
             ["narrative"] = "Kibler handelt mit exotischen Tieren, die er für reiche Kundschaft abrichtet. Nun wünscht er sich einen Worgwelpen der Blutäxte aus der Blackrockspitze. Fang eines der wilden Biester mit seinem Käfig ein und bring es lebend zurück. Zum Dank zähmt Kibler auch einen Welpen für dich.",
             ["review"] = "checked",
@@ -9571,6 +9855,50 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Haustier mit scharfen Zähnen.",
             ["title"] = "Kiblers Exotische Tiere",
             ["zone"] = "Blackrockspitze",
+        },
+        [4730] = {
+            ["chain"] = {
+                ["prev"] = 4681,
+            },
+            ["narrative"] = "Zwischen auffällig kräftigen Murlocs liegt der halb verschlungene Kadaver eines gewaltigen Meeressäugers. Was für ein Tier es einmal war, lässt sich kaum noch sagen, doch die verbliebenen Knochen genügen für eine Probe. Für Gwennyth Bly'Leggonde in Auberdine, die den Kadavern an der Küste von Dunkelküste nachgeht, könnte sie entscheidend sein. Nimm einige Meereskreaturknochen mit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein riesiger Kadaver wird von Murlocs bewacht.",
+            ["title"] = "Gestrandete Meereskreatur",
+            ["zone"] = "Dunkelküste",
+        },
+        [4731] = {
+            ["chain"] = {
+                ["prev"] = 4681,
+            },
+            ["narrative"] = "Auf dem Panzer dieser gestrandeten Schildkröte ist noch immer ein Gefährt festgeschnallt, beinahe wie ein Sattel für eine schwere Last. Ein Tier, das so etwas trägt, ist kaum aus freien Stücken an Land gekommen. Zwischen den Riemen steckt ein seltsam markierter Kasten. Er könnte Gwennyth Bly'Leggonde in Auberdine verraten, wer die Tiere an diese Küste treibt. Bring ihr den Kasten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Diese Schildkröte war nicht allein unterwegs.",
+            ["title"] = "Gestrandete Meeresschildkröte",
+            ["zone"] = "Dunkelküste",
+        },
+        [4732] = {
+            ["chain"] = {
+                ["prev"] = 4681,
+            },
+            ["narrative"] = "Rund um diese Meeresschildkröte haben Murlocs ihr Lager aufgeschlagen, und viel ist von dem Tier nicht mehr übrig. Sie haben es fast vollständig abgenagt. Trotzdem lassen sich noch brauchbare Proben finden, die bei der Untersuchung der Strandungen an der Küste von Dunkelküste helfen können. Nimm die Meeresschildkrötenüberreste an dich und bring sie zu Gwennyth Bly'Leggonde nach Auberdine.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Murlocs haben hier schon gründlich zugelangt.",
+            ["title"] = "Gestrandete Meeresschildkröte",
+            ["zone"] = "Dunkelküste",
+        },
+        [4733] = {
+            ["chain"] = {
+                ["prev"] = 4681,
+            },
+            ["narrative"] = "In eine Bucht gespült liegen die Überreste eines riesigen Dreschers. Seine Größe ist erstaunlich, so gewaltige Tiere sind in den Gewässern von Dunkelküste eigentlich nicht heimisch. Woher kam er also? Eine Probe könnte Gwennyth Bly'Leggonde in Auberdine helfen, diesen Fund einzuordnen. Nimm einige Meereskreaturknochen und bring sie ihr.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Dieser Drescher ist weit von zu Hause entfernt.",
+            ["title"] = "Gestrandete Meereskreatur",
+            ["zone"] = "Dunkelküste",
         },
         [4734] = {
             ["chain"] = {
@@ -9593,6 +9921,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Echte Dracheneier für Tinkee.",
             ["title"] = "Eiersammlung",
             ["zone"] = "Brennende Steppe",
+        },
+        [4740] = {
+            ["narrative"] = "Ein Steckbrief in Auberdine nennt einen Murloc namens Gurgelbacke. Er soll für den Tod einer Schildwache verantwortlich sein und hinter mehreren Überfällen auf Frachtschiffe stecken. Der Rat von Auberdine hat ein Kopfgeld auf ihn ausgesetzt. Man vermutet, dass er die Murlochütten am Strand südlich des Dorfes verteidigt. Töte ihn und melde es Schildwache Glynda Nal'Shea.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Auf einen gefährlichen Murloc ist ein Kopfgeld ausgesetzt.",
+            ["title"] = "GESUCHT: Gurgelbacke!",
+            ["zone"] = "Dunkelküste",
         },
         [4741] = {
             ["chain"] = {
@@ -9650,6 +9986,40 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Schlechte Neuigkeiten aus Starbreeze müssen nach Dolanaar.",
             ["title"] = "Die Verderbnis der Knarzklauen",
             ["zone"] = "Teldrassil",
+        },
+        [4761] = {
+            ["chain"] = {
+                ["next"] = 4762,
+                ["prev"] = 984,
+            },
+            ["narrative"] = "Was du über die verderbten Furbolgs herausgefunden hast, darf nicht nur bei Terenthis bleiben. Er schickt dich zu Thundris Windwirker, dem Ältesten von Auberdine. Thundris hat eigene Vermutungen darüber, woher die Verderbnis stammt, und könnte aus deinen Beobachtungen einen Plan schmieden, um das Gleichgewicht des Waldes wiederherzustellen. Sprich mit ihm in Auberdine.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Älteste von Auberdine sollte hören, was du gesehen hast.",
+            ["title"] = "Thundris Windwirker",
+            ["zone"] = "Dunkelküste",
+        },
+        [4762] = {
+            ["chain"] = {
+                ["prev"] = 4761,
+            },
+            ["narrative"] = "Der Cliffspring wird trüb und faulig, und Thundris Windwirker fürchtet, dass das verdorbene Wasser bald Auberdine erreicht. Er verdächtigt die Furbolgs flussaufwärts, glaubt aber, dass hinter allem eine tiefere Ursache steckt. Um ihr auf die Spur zu kommen, braucht er eine Probe. Geh von Auberdine nach Norden zum ersten Wasserfall des Cliffspring, schöpf Wasser aus dem Teich und bring Thundris die Cliffspring-Probe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Fluss im Norden verändert sich, und nicht zum Guten.",
+            ["title"] = "Der Cliffspring",
+            ["zone"] = "Dunkelküste",
+        },
+        [4763] = {
+            ["chain"] = {
+                ["prev"] = 4762,
+            },
+            ["narrative"] = "Thundris Windwirker hat das Rätsel gelöst: Satyrn beherrschen die Furbolgs der Schwarzfelle mit Talismanen. Eine reinigende Mischung könnte diesen Einfluss lange genug stören, um den Verderber selbst hervorzulocken. Füll die leere Säuberungsschale am Mondbrunnen, sammle Früchte, Nüsse und Getreide im nördlichen Lager der Schwarzfelle, stell die Schale beim Feuer am Cliffspring ab und bring Thundris den Talisman der Verderbnis.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Hinter der Verderbnis der Furbolgs steckt jemand, der sich gut versteckt.",
+            ["title"] = "Die verderbten Schwarzfelle",
+            ["zone"] = "Dunkelküste",
         },
         [4767] = {
             ["narrative"] = "Die Windreitermeister brauchen mehr Flügeldrachen, als sich abrichten lassen. Elu will deshalb Eier aus dem Steilhang holen lassen. Sei vorsichtig: Die ausgewachsenen Flügeldrachen verteidigen ihre Nester erbittert.",
@@ -9826,6 +10196,40 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Paket für Tinkee.",
             ["title"] = "Rückkehr zu Tinkee",
             ["zone"] = "Winterspring",
+        },
+        [4811] = {
+            ["chain"] = {
+                ["next"] = 4812,
+            },
+            ["narrative"] = "Feindselige Moonkin streifen östlich von Auberdine umher, und sie scheinen von etwas angezogen zu werden: einem großen roten Kristall, von dem Reisende berichten. Schildwache Glynda Nal'Shea muss wissen, ob es dieses Ding wirklich gibt und welche Gefahr davon für Auberdine ausgeht. Such entlang der östlichen Bergkette von Dunkelküste nach dem Kristall und berichte der Schildwache, was du findest.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Im Osten soll ein seltsamer roter Kristall aufgetaucht sein.",
+            ["title"] = "Der rote Kristall",
+            ["zone"] = "Dunkelküste",
+        },
+        [4812] = {
+            ["chain"] = {
+                ["next"] = 4813,
+                ["prev"] = 4811,
+            },
+            ["narrative"] = "Der Kristall existiert, und Schildwache Glynda Nal'Shea will mehr über ihn erfahren. Wasser aus dem Mondbrunnen könnte verraten, woraus er besteht. Doch Vorsicht ist geboten: Möglicherweise hat das Ding eine Verbindung nach Teufelswald, und dann wäre es alles andere als harmlos. Füll die leere Wasserröhre am Mondbrunnen von Auberdine und untersuche damit den roten Kristall an der östlichen Bergkette.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Mondbrunnenwasser soll das Geheimnis des Kristalls lüften.",
+            ["title"] = "Wenn das Wasser fließt",
+            ["zone"] = "Dunkelküste",
+        },
+        [4813] = {
+            ["chain"] = {
+                ["prev"] = 4812,
+            },
+            ["narrative"] = "Das Mondbrunnenwasser hat etwas sichtbar gemacht, das niemand erwartet hätte: Im Inneren des roten Kristalls stecken Knochenfragmente. Den Kristall aufzubrechen scheint jedoch nahezu unmöglich. Mehr kannst du hier nicht ausrichten. Kehr nach Auberdine zurück und berichte Schildwache Glynda Nal'Shea von deiner Entdeckung, damit die Untersuchung weitergehen kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Was im Kristall verborgen ist, muss Auberdine erfahren.",
+            ["title"] = "Die Fragmente im Inneren",
+            ["zone"] = "Dunkelküste",
         },
         [482] = {
             ["chain"] = {
@@ -11621,6 +12025,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Kampf um Hillsbrad",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
+        [5321] = {
+            ["narrative"] = "Kerlonian Evershade ist gerade erst aus dem Smaragdgrünen Traum erwacht und kann die Augen kaum offen halten. Ständig nickt er wieder ein. Zu allem Überfluss sind seine Sachen verschwunden. Begleite ihn auf der Straße nach Süden bis zu Liladris Moonriver. Schläft er unterwegs ein, weckst du ihn mit dem Horn der Erweckung. Und behalte die Umgebung im Blick, denn ein schlafender Druide ist eine leichte Beute.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verschlafener Druide braucht einen wachsamen Begleiter.",
+            ["title"] = "Der Schläfer ist erwacht",
+            ["zone"] = "Dunkelküste",
+        },
         [533] = {
             ["chain"] = {
                 ["next"] = 503,
@@ -12236,6 +12648,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine makellose Gorillasehne als magisches Band.",
             ["title"] = "Mok'Thardins Verzauberung",
             ["zone"] = "Schlingendorntal",
+        },
+        [5713] = {
+            ["narrative"] = "Schildwache Aynasha sollte wichtige Nachrichten überbringen, doch bei einem Angriff der Furbolgs wurde sie vergiftet und kann sich kaum noch auf den Beinen halten. Während sie ein Gegengift zubereitet, ist sie den Angreifern schutzlos ausgeliefert. Steh ihr bei und halte die Furbolgs von ihr fern. Ist die Gefahr gebannt, such Schildwache Onaeya bei Maestras Posten in Ashenvale auf.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine verwundete Schildwache braucht jemanden, der ihr den Rücken freihält.",
+            ["title"] = "Ein Schuss, ein Treffer",
+            ["zone"] = "Dunkelküste",
         },
         [572] = {
             ["chain"] = {
@@ -13749,6 +14169,41 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Nachschub fliegt zum Grabmal.",
             ["title"] = "Rückkehr zu Podrig",
             ["zone"] = "Silberwald",
+        },
+        [6341] = {
+            ["chain"] = {
+                ["next"] = 6342,
+                ["prev"] = 6344,
+            },
+            ["narrative"] = "Nessa Shadowsong erforscht die Fische rund um Teldrassil und will wissen, ob sie sich von denen des Festlands unterscheiden. Dafür hat sie eine Sammlung aus Gräten und Schuppen zusammengestellt, die ein Händler in Auberdine begutachten soll. Um den Transport kümmert sich der Hippogryphenmeister. Bring Nessas Sammlung zu Vesprystus, damit die Proben ihren Weg über das Meer finden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Fischkundige sucht jemanden, der ihre Proben auf das Festland bringt.",
+            ["title"] = "Die Arten von Teldrassil",
+            ["zone"] = "Dunkelküste",
+        },
+        [6342] = {
+            ["chain"] = {
+                ["next"] = 6343,
+                ["prev"] = 6341,
+            },
+            ["narrative"] = "Vesprystus wirft einen Blick auf die Sammlung und weiß sofort, wie sie am schnellsten ans Ziel kommt: mit dir auf dem Rücken eines Hippogryphen. Zum Abschied gibt dir der Hippogryphenmeister einen guten Rat: Sprich in jeder Siedlung mit dem dortigen Flugmeister, dann kannst du später rasch zwischen den Orten reisen. Flieg nach Auberdine und übergib Nessas Sammlung dem Händler Laird.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Flug über das Meer bringt die Proben ans Ziel.",
+            ["title"] = "Flug nach Auberdine",
+            ["zone"] = "Dunkelküste",
+        },
+        [6343] = {
+            ["chain"] = {
+                ["prev"] = 6342,
+            },
+            ["narrative"] = "Laird hat die Proben aus Teldrassil mit den Fischen von Dunkelküste verglichen und deutliche Unterschiede entdeckt. Er vermutet, dass der Weltenbaum die Tierwelt in seiner Nähe beeinflusst, und möchte seine Beobachtungen unbedingt mit Nessa Shadowsong teilen. Bring Lairds Antwort zurück nach Teldrassil, ob auf dem Rücken eines Hippogryphen oder mit dem Schiff.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Händler in Auberdine hat Neuigkeiten für die Fischkundige.",
+            ["title"] = "Rückkehr zu Nessa",
+            ["zone"] = "Dunkelküste",
         },
         [635] = {
             ["narrative"] = "Kaum liegt der Anhänger in deiner Hand, spürst du ein stummes Flehen, als bräuchte jemand dringend Hilfe. Vor deinem inneren Auge taucht ein strahlender Kristall auf, hoch oben in den Bergen im nördlichen Arathihochland. Was auch immer dich durch den Stein ruft, scheint dort auf dich zu warten. Folge dem Bild und such den Kristall.",
@@ -15283,6 +15738,26 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Auf nach Undercity zu 'Yagyins Zusammenstellung'",
             ["zone"] = "Ödland",
         },
+        [729] = {
+            ["narrative"] = "Aus der Ausgrabungsstätte im Süden sind Golems hervorgebrochen, und Archäologin Hollee musste nach Auberdine fliehen, um Hilfe zu holen. Ihr Kollege Ausgrabungsleiter Remtravel schien von der Gefahr allerdings nichts mitzubekommen, er war wie immer völlig in seine Arbeit vertieft. Reise nach Süden zur Ausgrabung und sieh nach, ob mit dem zerstreuten Ausgrabungsleiter alles in Ordnung ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein zerstreuter Forscher hat die Gefahr um sich herum nicht bemerkt.",
+            ["title"] = "Der geistesabwesende Ausgrabungsleiter",
+            ["zone"] = "Dunkelküste",
+        },
+        [731] = {
+            ["chain"] = {
+                ["next"] = 741,
+                ["prev"] = 729,
+            },
+            ["narrative"] = "Ausgrabungsleiter Remtravel denkt gar nicht daran, die Ausgrabung zu verlassen. Er sucht ein rätselhaftes Fossil, mit dem er der Forscherliga endlich beweisen will, was seine Arbeit wert ist. Bei all seiner Zerstreutheit achtet er kaum auf die Gefahren ringsum. Beschütze ihn, während er die Grabungsstätte absucht, und kehr danach zu Archäologin Hollee nach Auberdine zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Forscher sucht nach seinem großen Fund und vergisst dabei alles andere.",
+            ["title"] = "Der geistesabwesende Ausgrabungsleiter",
+            ["zone"] = "Dunkelküste",
+        },
         [734] = {
             ["chain"] = {
                 ["next"] = 777,
@@ -15328,6 +15803,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der mächtigste Mondbrunnen des Waldes wartet auf dich.",
             ["title"] = "Krone der Erde",
             ["zone"] = "Teldrassil",
+        },
+        [741] = {
+            ["chain"] = {
+                ["next"] = 942,
+                ["prev"] = 731,
+            },
+            ["narrative"] = "Das Fossil muss zur Forscherliga nach Darnassus, doch Archäologin Hollee will ihren zerstreuten Kollegen nicht allein zurücklassen. Wer weiß, in welche Schwierigkeiten er sich sonst bringt. Deshalb vertraut sie den Fund dir an. Bring das rätselhafte Fossil zu Chefarchäologe Greywhisker. Der Chefarchäologe wird sicher wissen, was von dem Fund zu halten ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein wertvoller Fund muss sicher nach Darnassus gelangen.",
+            ["title"] = "Der geistesabwesende Ausgrabungsleiter",
+            ["zone"] = "Dunkelküste",
         },
         [742] = {
             ["narrative"] = "Die Horde breitet sich nach Norden in die Wälder von Ashenvale aus und hat dort Außenposten errichtet. Junge Abenteurer, die sich beweisen wollen, sind willkommen. Kliffläufer Windstrider erzählt dir, dass Senani Thunderheart im Splintertreeposten Freiwillige für eine große Jagd sucht. Mach dich auf den Weg dorthin.",
@@ -18836,6 +19323,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Versuch mit unfruchtbaren Samen.",
             ["title"] = "Die brackige Oase",
             ["zone"] = "Brachland",
+        },
+        [87760] = {
+            ["narrative"] = "Die Proben haben Gwennyth Bly'Leggonde etwas Schreckliches verraten: Die Naga unterwerfen Meereskreaturen und werfen sie fort, sobald sie ihnen nicht mehr nützen. Die Strandungen an der Küste sind die Folge. Gwennyth will diesem Missbrauch etwas entgegensetzen. Töte eine Tierbändigerin der Sturmschuppen und bring Gwennyth die Rute der Tiefenherrschaft, mit der die Naga die Tiere beherrschen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Hinter den Strandungen steckt grausame Absicht.",
+            ["title"] = "Auf heiliger Tauchmission",
+            ["zone"] = "Dunkelküste",
         },
         [878] = {
             ["narrative"] = "Der gefangene Stacheleber Quetschzahn bietet der Horde seine Hilfe an, wenn sie die Feinde seines Stammes schwächt. Er will, dass du die Schamanen der Borstennacken bekämpfst, damit die Grimmhauer im Brachland die Oberhand gewinnen.",
@@ -22887,6 +23382,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Meldung bei General Kirika",
             ["zone"] = "Silithus",
         },
+        [942] = {
+            ["chain"] = {
+                ["next"] = 943,
+                ["prev"] = 741,
+            },
+            ["narrative"] = "Chefarchäologe Greywhisker betrachtet das Fossil eingehend und erinnert sich an ein ähnliches Stück. Sein Kollege Archäologe Flagongut glaubte einst, in einem solchen Fossil stecke eine verborgene Kraft. Ein Vergleich der beiden Funde könnte zeigen, was Remtravel da tatsächlich ausgegraben hat. Bring das rätselhafte Fossil zu Flagongut in den Hafen von Menethil im Sumpfland.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Fossil auf Reisen, diesmal über das Meer.",
+            ["title"] = "Der geistesabwesende Ausgrabungsleiter",
+            ["zone"] = "Dunkelküste",
+        },
         [9422] = {
             ["chain"] = {
                 ["prev"] = 9416,
@@ -22898,6 +23405,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Durchkämmen der Wüste",
             ["zone"] = "Silithus",
         },
+        [943] = {
+            ["chain"] = {
+                ["prev"] = 942,
+            },
+            ["narrative"] = "Archäologe Flagongut ist überzeugt, dass ein verschollener Stein die Kraft der Fossilien erklären kann. Der Stein von Relu befindet sich jedoch bei den Raptoren im Sumpfland, und auch sein eigenes Fossil muss erst wieder herbeigeschafft werden. Erst wenn beide Funde wieder beisammen sind, kann er seine Forschung fortsetzen. Hol den Stein von Relu und Flagonguts Fossil und bring beides Flagongut im Hafen von Menethil.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Archäologe vermisst zwei Stücke, die zusammengehören.",
+            ["title"] = "Der geistesabwesende Ausgrabungsleiter",
+            ["zone"] = "Dunkelküste",
+        },
         [94399] = {
             ["narrative"] = "Die Tiere, die Mor'vek als Ravasaurusausbilder aufzieht, sind reine Fleischfresser, und im Un'Goro Krater ist Beute nicht immer leicht zu finden. Damit sein Rudel satt wird, braucht Mor'vek frisches Fleisch. Jag die Echsen des Kraters, am Boden wie in der Luft, und bring ihm je fünf Stücke Dimetrodonfleisch und Pterrordaxfleisch. So wie er sich die Lippen leckt, würde er wohl am liebsten selbst zubeißen.",
             ["review"] = "checked",
@@ -22905,6 +23423,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein hungriges Rudel will gefüttert werden.",
             ["title"] = "Ravasaurusverpflegung",
             ["zone"] = "Un'Goro Krater",
+        },
+        [944] = {
+            ["chain"] = {
+                ["next"] = 949,
+                ["prev"] = 948,
+            },
+            ["narrative"] = "An der Meistergleve, wo einst eines der uralten Wesen fiel, die der Klan der Twilight-Hammer verehrt, versammeln sich die Kultisten. Onu muss wissen, was sie dort vorhaben. Sieh dich in der Gegend um und trag alles zusammen, was du erfahren kannst. Benutze dann die Wahrsagephiole, um eine Wahrsageschale zu erschaffen, und sprich durch sie mit Onu.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Kult sammelt sich an einem Ort, an dem einst Großes fiel.",
+            ["title"] = "Die Meistergleve",
+            ["zone"] = "Dunkelküste",
         },
         [94411] = {
             ["chain"] = {
@@ -23043,6 +23573,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ein vergebenes Opfer",
             ["zone"] = "Insel Zephras",
         },
+        [945] = {
+            ["narrative"] = "Therylune war auf Erkundung unterwegs, als Kultisten sie umzingelten. Seitdem hält sie sich versteckt und traut sich nicht allein hinaus. Ihre Schwester wartet beim Schrein von Aessina sicher schon voller Sorge auf ein Lebenszeichen. Hilf Therylune, sich aus der Umzingelung zu befreien, und sag dann Therysil beim Schrein von Aessina, dass ihre Schwester in Sicherheit ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Kundschafterin sitzt in der Falle und hofft auf Hilfe.",
+            ["title"] = "Therylunes Flucht",
+            ["zone"] = "Dunkelküste",
+        },
         [94504] = {
             ["chain"] = {
                 ["prev"] = 92111,
@@ -23164,6 +23702,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Twilight-Schreiben",
             ["zone"] = "Flusslanden",
         },
+        [947] = {
+            ["chain"] = {
+                ["next"] = 948,
+            },
+            ["narrative"] = "Barithras Moonshade braucht Pilze für einen Trank, und die besten wachsen in einer Höhle in der Nähe der Wasserfälle des Cliffspring. Die Ältesten von Auberdine fürchten allerdings, dass sich dort etwas Böses eingenistet hat. So kannst du zwei Dinge auf einmal erledigen: Bring Barithras fünf Schorfstänglinge und eine Todeskappe und halte in der Höhle die Augen offen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Pilze sammeln klingt harmlos, doch die Höhle hat einen schlechten Ruf.",
+            ["title"] = "Höhlenpilze",
+            ["zone"] = "Dunkelküste",
+        },
         [94727] = {
             ["narrative"] = "Die Schreiben bestätigen, was Tran'gul befürchtet hat: Der Twilight-Hammer sorgt nicht bloß für Chaos, er gräbt überall in den Flusslanden nach einer verborgenen Macht. Seine Eiferer sterben lieber, als etwas zu verraten, doch die Spitzhacken schwingen sie wohl kaum selbst. Irgendwer gräbt für sie, und wer nur gräbt, hat weniger Grund zur Treue. Kehr nach Sonnengrund zurück, such dir einen ihrer Bergarbeiter und bring ihn mit allen Mitteln zum Reden.",
             ["review"] = "checked",
@@ -23272,6 +23821,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der westliche Posten",
             ["zone"] = "Hyjal",
         },
+        [948] = {
+            ["chain"] = {
+                ["next"] = 944,
+                ["prev"] = 947,
+            },
+            ["narrative"] = "Barithras Moonshade hat Onu von deinem Gang in die Höhle am Cliffspring erzählt, und der Uralte will deinen Bericht dringend selbst hören. Was du dort gesehen hast, könnte den Ältesten von Dunkelküste helfen zu verstehen, was in dieser Gegend vor sich geht. Mach dich auf den Weg in den Hain der Uralten und sprich mit Onu.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Uralter im Hain will hören, was du erlebt hast.",
+            ["title"] = "Onu",
+            ["zone"] = "Dunkelküste",
+        },
         [94872] = {
             ["chain"] = {
                 ["next"] = 92811,
@@ -23319,6 +23880,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ealaane wartet seit über einer Woche auf ihren Liebsten.",
             ["title"] = "Das Schicksal eines Geliebten",
             ["zone"] = "Insel Zephras",
+        },
+        [949] = {
+            ["chain"] = {
+                ["next"] = 950,
+                ["prev"] = 944,
+            },
+            ["narrative"] = "Durch die Wahrsageschale hat Onu gehört, was du über den Klan der Twilight-Hammer erfahren hast. Doch warum die Kultisten ausgerechnet an der Meistergleve lagern, bleibt ein Rätsel. Onu will nicht blind gegen sie vorgehen, er braucht einen handfesten Beweis. Schleich dich in ihr Lager an der Meistergleve und such dort nach einem Hinweis auf ihre Pläne.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das Lager der Kultisten birgt vielleicht die Antwort auf Onus Fragen.",
+            ["title"] = "Das Twilight-Lager",
+            ["zone"] = "Dunkelküste",
         },
         [94930] = {
             ["narrative"] = "Du stößt auf eine verlorene Kiste mit handgeschriebenem Etikett: Eigentum von Friz Frazzlespark aus dem Hafen von Powderfuse, nicht ohne Aufsicht öffnen. Eine grobe Karte darauf markiert einen Küstenstreifen im Südosten, nördlich eines Tempels, umgeben von Wasser und geflügelten Wesen. Wer die Kiste findet, soll sie zu Friz in die Flusslanden zurückbringen. Ein weiter Weg, doch dort vermisst sie bestimmt jemand.",
@@ -23464,6 +24037,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Bestie zähmen",
             ["zone"] = "Insel Zephras",
         },
+        [950] = {
+            ["chain"] = {
+                ["prev"] = 949,
+            },
+            ["narrative"] = "Im Lager der Kultisten liegt ein unheimlicher Foliant. Schon beim Blättern wird dir schwindlig, und die Bilder scheinen sich vor deinen Augen zu verzerren. Mehr als eine einzige Seite kannst du nicht herausreißen, bevor dir die Sinne zu schwinden drohen. Dieses irrsinnige Gekritzel könnte Onu dennoch weiterhelfen. Bring es in den Hain der Uralten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Buch, das man besser nicht zu lange ansieht.",
+            ["title"] = "Rückkehr zu Onu",
+            ["zone"] = "Dunkelküste",
+        },
         [95026] = {
             ["narrative"] = "Seit fünf Jahren leben die Überlebenden von Holderwild abgeschnitten auf dem Hyjal, doch sicher sind sie nicht mehr. Aus dem Osten fallen Untote über sie her: Vergessener Soldat und Fleischschinderräuber. Zet'gan fordert dich heraus, sie niederzustrecken und zu zeigen, was für ein Jäger du bist. Vermissen wird sie niemand, und jeder, der fällt, macht das Dorf ein Stück sicherer.",
             ["review"] = "checked",
@@ -23506,6 +24090,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Blutmeister von Bolder'ok steigt selbst in den Ring.",
             ["title"] = "Blutmeisterring",
             ["zone"] = "Flusslanden",
+        },
+        [951] = {
+            ["chain"] = {
+                ["prev"] = 950,
+            },
+            ["narrative"] = "Das Gekritzel aus dem Folianten hat Onu beunruhigt: Offenbar will der Kult uralte Elfenmagie nutzen, um seine Meister wiederzuerwecken. Die Relikte von Mathystra, verstreut in den alten Ruinen im Norden von Dunkelküste, könnten Onu helfen zu verstehen, wie das gehen soll, und einen Weg zeigen, es zu verhindern. Bring ihm sechs Mathystra-Relikte in den Hain der Uralten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Alte Elfenrelikte könnten den Plänen eines Kults im Weg stehen.",
+            ["title"] = "Mathystra-Relikte",
+            ["zone"] = "Dunkelküste",
         },
         [95107] = {
             ["narrative"] = "Häuptling Deeproar war einst ein Fremder für den Bau. Nach einer gewaltsamen Nacht verfiel er den Zaubern der Totenwaldfelle; nun lauert er in den Tiefen ihres Baus, labt sich an verdorbenem Saft und brüllt mit doppeltem Fluch. Älteste Mistpaw will seinem Treiben ein Ende setzen. Töte den Häuptling, nimm seinen Stab und bring ihn als Beweis zum Ältesten Pinespeaker. Deeproar kämpft nicht allein, also nimm Verbündete mit.",
@@ -23878,6 +24473,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Versand & Logistik",
             ["zone"] = "Flusslanden",
         },
+        [953] = {
+            ["narrative"] = "Schildwache Tysha Moonblade wollte die alten Schrifttafeln in Ameth'Aran studieren, doch ruhelose Geister haben sie aus den Ruinen vertrieben. Dort ist in Stein gemeißelt, wie die Stadt der Hochgeborenen einst aussah und wie sie unterging. Die Schildwache bittet dich, ihre Arbeit fortzusetzen. Geh nach Ameth'Aran, lies die Tafel über die Lage der Stadt und die über ihren Untergang, und erzähl ihr in Auberdine, was du erfahren hast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Schildwache möchte wissen, was die Ruinen von Ameth'Aran erzählen.",
+            ["title"] = "Der Untergang von Ameth'Aran",
+            ["zone"] = "Dunkelküste",
+        },
         [95309] = {
             ["chain"] = {
                 ["next"] = 95454,
@@ -24096,6 +24699,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Zerrissene mystische Schriftrolle",
             ["zone"] = "Schlingendorntal",
         },
+        [954] = {
+            ["chain"] = {
+                ["next"] = 955,
+            },
+            ["narrative"] = "Thundris Windwirker blickt mit Sorge auf die Ruinen von Bashal'Aran. Dämonen nähren sich dort von alter Magie und werden immer stärker, doch einen bläulich schimmernden Schrein meiden sie. Was hält sie fern? Der Älteste von Auberdine bittet dich, in die Ruinen zu gehen und die Quelle dieser seltsamen blauen Aura zu finden. Vielleicht verbirgt sich dort etwas, das den Kreaturen Einhalt gebieten kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "In den Ruinen von Bashal'Aran leuchtet etwas, das selbst Dämonen fürchten.",
+            ["title"] = "Bashal'Aran",
+            ["zone"] = "Dunkelküste",
+        },
         [95417] = {
             ["chain"] = {
                 ["next"] = 95601,
@@ -24263,6 +24877,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der einsiedlerische Kürschner",
             ["zone"] = "Brachland",
         },
+        [955] = {
+            ["chain"] = {
+                ["next"] = 956,
+                ["prev"] = 954,
+            },
+            ["narrative"] = "Die blaue Aura stammt von Asterion, einem Geist, den ein magisches Siegel in Bashal'Aran festhält. Wie dieser Bann genau wirkt, weiß er selbst nicht. Die Grells, die durch die Ruinen streifen, tragen jedoch Ohrringe, an denen noch Spuren der hier gewirkten Magie haften könnten. Bring Asterion acht Grell-Ohrringe, damit er ihnen das Geheimnis seiner Gefangenschaft entlocken kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gefangener Geist sucht nach dem Schlüssel zu seinem Bann.",
+            ["title"] = "Bashal'Aran",
+            ["zone"] = "Dunkelküste",
+        },
         [95507] = {
             ["narrative"] = "Mit seinem verletzten Bein kann Vrang Wildgore nicht einmal seine eigenen Fallen ablaufen. Er hat sie überall im Tal aufgestellt, und manche haben sicher längst zugeschnappt. Sieh unterwegs nach den Fallen und bring ihm das Kleinwild, das darin steckt, sonst muss Vrang womöglich hungrig schlafen gehen. Halt aber die Augen offen, denn im Tal jagen auch größere Räuber als er.",
             ["review"] = "checked",
@@ -24289,6 +24915,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein rostiger Schlüssel sucht sein Schloss.",
             ["title"] = "Der alte Schlüssel",
             ["zone"] = "Feralas",
+        },
+        [956] = {
+            ["chain"] = {
+                ["next"] = 957,
+                ["prev"] = 955,
+            },
+            ["narrative"] = "Die Ohrringe der Grells haben Asterion auf eine Spur gebracht: Die Satyrn in den Ruinen besitzen offenbar das Siegel, das ihn gefangen hält. Hätte er es in Händen, käme er seiner Freiheit einen großen Schritt näher. Kämpf dich durch Bashal'Aran, nimm den Satyrn das alte Mondstein-Siegel ab und bring es dem gebannten Geist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Asterion weiß nun, wer den Schlüssel zu seinem Gefängnis hütet.",
+            ["title"] = "Bashal'Aran",
+            ["zone"] = "Dunkelküste",
         },
         [95601] = {
             ["chain"] = {
@@ -24364,6 +25002,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Borstan sucht ein neues Gericht für seine Feuergrube.",
             ["title"] = "Geschmackswandel",
             ["zone"] = "Ausgrabungsstätte",
+        },
+        [957] = {
+            ["chain"] = {
+                ["prev"] = 956,
+            },
+            ["narrative"] = "Das Siegel ist in deinen Händen, doch solange es besteht, bleibt Asterion gebunden. Zerbrechen lässt es sich nicht einfach. In Ameth'Aran brennt jedoch eine uralte blaue Flamme aus der Zeit der Hochgeborenen, und ihre Kraft könnte den Zauber auflösen. Bring das alte Mondstein-Siegel dorthin, vernichte es in der Flamme und kehr dann nach Bashal'Aran zurück, um Asterion zu berichten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein uraltes Feuer könnte einen ebenso alten Bann brechen.",
+            ["title"] = "Bashal'Aran",
+            ["zone"] = "Dunkelküste",
         },
         [95748] = {
             ["chain"] = {
@@ -24478,6 +25127,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Höhle voller Erz, leider auch voller Drachen.",
             ["title"] = "Jagt sie fort",
             ["zone"] = "Flusslanden",
+        },
+        [958] = {
+            ["narrative"] = "In Ameth'Aran klammern sich die Geister der Hochgeborenen noch immer an die magischen Relikte ihrer verfallenen Stadt. Thundris Windwirker hält diese Gegenstände für gefährlich, denn genau diese Art von Magie hat einst das Unheil über den Ort gebracht. Sammle sieben Hochgeborenenrelikte aus den Ruinen und bring sie nach Auberdine, damit Thundris sie zerstören kann, bevor sie neuen Schaden anrichten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Alte Magie liegt in den Ruinen von Ameth'Aran, und sie ist nicht harmlos.",
+            ["title"] = "Werkzeuge der Hochgeborenen",
+            ["zone"] = "Dunkelküste",
         },
         [95805] = {
             ["chain"] = {
@@ -24748,6 +25405,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Eine Geschichte am Feuer",
             ["zone"] = "Schlingendorntal",
         },
+        [961] = {
+            ["narrative"] = "Onu versinkt im Hain der Uralten in tiefer Meditation, doch die Absichten der Kultisten in Dunkelküste sind noch immer ungeklärt. Damit du deine Suche nach Beweisen nicht unterbrechen musst, bleibt der Uralte über eine Wahrsagephiole mit dir verbunden. Mit ihr kannst du eine Wahrsageschale erschaffen und mit ihm sprechen, wann immer du ihn brauchst. So steht Onu dir zur Seite, obwohl er seinen Hain nicht verlässt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Onu ist in Gedanken versunken, doch er lässt dich nicht allein.",
+            ["title"] = "Onu meditiert",
+            ["zone"] = "Dunkelküste",
+        },
         [96103] = {
             ["chain"] = {
                 ["next"] = 96104,
@@ -24970,6 +25635,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Stinkende Verderbnis",
             ["zone"] = "Hyjal",
         },
+        [963] = {
+            ["narrative"] = "Cerellean Whiteclaw trauert um seine geliebte Anaya Dawnrunner. Ihr Geist findet in den Ruinen von Ameth'Aran keine Ruhe und irrt dort gequält umher. Cerellean bringt es nicht über sich, ihr selbst gegenüberzutreten. Er bittet dich, an seiner Stelle zu gehen, Anaya von ihrem Leid zu erlösen und ihm ihren Anhänger als Andenken nach Auberdine zu bringen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein trauernder Elf kann einen letzten Gang nicht allein gehen.",
+            ["title"] = "In ewiger Liebe",
+            ["zone"] = "Dunkelküste",
+        },
         [96301] = {
             ["chain"] = {
                 ["prev"] = 93444,
@@ -25188,6 +25861,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ein passendes Ende",
             ["zone"] = "Hyjal",
         },
+        [965] = {
+            ["chain"] = {
+                ["next"] = 966,
+            },
+            ["narrative"] = "Balthule Shadowstrike ist zum Turm von Althalaxx aufgebrochen, um seltsamen Vorgängen dort auf den Grund zu gehen, und bisher nicht zurückgekehrt. Schildwache Elissa Starbreeze macht sich Sorgen um ihn, denn er wollte mit seinen Nachforschungen Auberdine schützen. Such Balthule in der Nähe des Turms von Althalaxx in Dunkelküste und finde heraus, was aus ihm geworden ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Späher aus Auberdine ist überfällig.",
+            ["title"] = "Der Turm von Althalaxx",
+            ["zone"] = "Dunkelküste",
+        },
         [96550] = {
             ["chain"] = {
                 ["prev"] = 92100,
@@ -25220,6 +25904,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein alter Zettel lädt zu einem Wettangeln nach dem Krieg.",
             ["title"] = "Letzte Wünsche",
             ["zone"] = "Hyjal",
+        },
+        [966] = {
+            ["chain"] = {
+                ["next"] = 967,
+                ["prev"] = 965,
+            },
+            ["narrative"] = "Balthule Shadowstrike ist wohlauf und beobachtet die Hexenmeister, die sich im Turm von Althalaxx eingenistet haben. Was sie vorhaben, kann er jedoch noch nicht sagen. Ihre Schriften könnten es verraten. Sammle vier Fetzen abgenutztes Pergament von den Kultisten rund um den Turm und bring sie Balthule. Halte dich aber von den besonders mächtigen Gegnern im Inneren fern.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Hexenmeister am Turm hinterlassen Spuren auf Pergament.",
+            ["title"] = "Der Turm von Althalaxx",
+            ["zone"] = "Dunkelküste",
         },
         [96601] = {
             ["narrative"] = "Ein wildes Huhn hat beschlossen, dass du sein Freund bist, und es erwartet offenbar eine Gegenleistung. Es gackert, mustert dich wenig beeindruckt, lässt dann eine einzelne Feder fallen und blickt erwartungsvoll zu dir auf. Irgendwo auf dem Hyjal muss es etwas ganz Besonderes geben, das gut genug für seinen Geschmack ist. Und vergiss nicht: Unter Freunden jubelt man einem Huhn zu, bevor man ihm ein Geschenk überreicht.",
@@ -25264,6 +25960,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Neue Bande im Bau",
             ["zone"] = "Hyjal",
         },
+        [967] = {
+            ["chain"] = {
+                ["next"] = 970,
+                ["prev"] = 966,
+            },
+            ["narrative"] = "Die Pergamente bestätigen, was Balthule Shadowstrike befürchtet hat: Das Treiben des Kults am Turm ist ernster, als er dachte, und die Bedrohung wächst. Davon muss sein Lehrer erfahren. Delgren der Läuterer verteidigt die Wälder gegen Dämonen und Untote, und Balthule vertraut ihm voll und ganz. Bring seinen Brief zu Delgren nach Maestras Posten in Ashenvale.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Brief muss einen erfahrenen Kämpfer im Süden erreichen.",
+            ["title"] = "Der Turm von Althalaxx",
+            ["zone"] = "Dunkelküste",
+        },
         [96774] = {
             ["narrative"] = "Mazu'kon vom Irdenen Ring hat ein rein wissenschaftliches Interesse, sagt er jedenfalls. Die Gurubashi gossen einst Götzen aus Echtsilber und nutzten sie für ihre finsterste Blutmagie, und er würde zu gern einen davon untersuchen. Vor der Küste des Schlingendorntals liegt die Versunkene Stadt, und ihr mächtigster Priester soll einen solchen Götzen tragen. Sammle Verbündete, überfall die Ruinen und bring ihm einen uralten Götzen der Gurubashi.",
             ["review"] = "checked",
@@ -25279,6 +25987,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Vision weist den Weg zu einem Sonnenkristall.",
             ["title"] = "An'shes Strahlen",
             ["zone"] = "Maraudon",
+        },
+        [968] = {
+            ["narrative"] = "Bei den Kultisten in Dunkelküste hast du ein abgegriffenes Buch gefunden: „Die Macht in der Tiefe“. Seine Seiten enthalten Anleitungen für finstere Andachten und Opferrituale. Eine Inschrift nennt einen Laden in Ironforge. Vielleicht stammt das Buch von dort, und vielleicht hat dort jemand Interesse daran. Bring es zu Gerrig Bonegrip im düsteren Viertel von Ironforge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein unheimliches Buch trägt den Namen eines Ladens in Ironforge.",
+            ["title"] = "Die Macht in der Tiefe",
+            ["zone"] = "Dunkelküste",
         },
         [96821] = {
             ["narrative"] = "Aus Klingenhügel kommen immer seltener Reisende in den Süden. Vel'rin Fang hat gehört, warum: Spinnen haben neben der Straße durch das südliche Durotar ihre Nester gesponnen und lauern jedem auf, der vorbeikommt. Von selbst verschwinden die Kammschattenkrabbler und Kammschattenlauerer nicht. Führt dich dein Weg nach Norden, dünne ihre Reihen aus und melde dann Gar'Thok in Klingenhügel, dass der Weg wieder sicherer ist.",
@@ -25626,6 +26342,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Kriegsbemalungsrolle eines Darkspear soll zurück in seine Heimat.",
             ["title"] = "Rollenrückgabe",
             ["zone"] = "Hyjal",
+        },
+        [970] = {
+            ["chain"] = {
+                ["prev"] = 967,
+            },
+            ["narrative"] = "Delgren der Läuterer hat Balthules Brief gelesen und eine Vermutung: Das Geheimnis der Macht des Kults steckt in einem leuchtenden Seelenedelstein, den seine Anhänger bei sich tragen. Gelingt es ihm, den Stein zu untersuchen, findet er vielleicht eine Antwort auf die Bedrohung am Turm. Nimm den Kultisten einen solchen Stein ab und bring ihn Delgren nach Maestras Posten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein leuchtender Stein könnte die Quelle der Macht des Kults sein.",
+            ["title"] = "Der Turm von Althalaxx",
+            ["zone"] = "Dunkelküste",
         },
         [97000] = {
             ["chain"] = {
@@ -26106,6 +26833,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Endlose Qual",
             ["zone"] = "Ruinen von Lordaeron",
         },
+        [973] = {
+            ["chain"] = {
+                ["next"] = 1140,
+                ["prev"] = 970,
+            },
+            ["narrative"] = "Delgren der Läuterer kennt den orcischen Hexenmeister Ilkrud Magthrull, und er weiß: Dieser Gegner lässt sich nicht länger ignorieren. Der Foliant des Orcs könnte offenlegen, worauf sich die dunkle Macht stützt, gegen die Delgren kämpft. Er hat beschlossen zu handeln, und du sollst den ersten Schritt tun. Beschaff den Folianten des Hexenmeisters und bring ihn nach Maestras Posten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein orcischer Hexenmeister hat zu lange ungestört gewirkt.",
+            ["title"] = "Der Turm von Althalaxx",
+            ["zone"] = "Dunkelküste",
+        },
         [97319] = {
             ["narrative"] = "Argentumoffizier Garush gibt es ungern zu, aber er macht sich Sorgen. Sein Cousin zieht seit einer Weile durch die gefährlichsten Orte Kalimdors, und zuletzt hieß es, er sei auf dem Weg zum Hyjal. Garush hält die Suche für Zeitverschwendung, hofft aber doch, dass der Narr noch lebt. Wenn du zum Hyjal aufbrichst, halte dort nach seinem Cousin Ausschau.",
             ["review"] = "checked",
@@ -26361,6 +27100,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Zügige Tranklieferung",
             ["zone"] = "Undercity",
         },
+        [97894] = {
+            ["chain"] = {
+                ["next"] = 982,
+            },
+            ["narrative"] = "Borgus Steelhand hat seit einer Weile nichts mehr von seinem Bruder gehört. Gorbold Steelhand hat sich in Auberdine als Händler niedergelassen, und seitdem herrscht Funkstille. Aus einer einfachen Handelsangelegenheit ist echte Sorge geworden. Nimm das Boot am südlichsten Steg im Hafen von Stormwind, reise nach Auberdine in Dunkelküste und sieh nach, wie es Gorbold geht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bruder in Stormwind macht sich Sorgen.",
+            ["title"] = "Geschäfte in Auberdine",
+            ["zone"] = "Dunkelküste",
+        },
+        [97926] = {
+            ["chain"] = {
+                ["prev"] = 97914,
+            },
+            ["narrative"] = "Baros Alexston hat das Anliegen aus Auberdine gelesen, doch er kann nicht so viel helfen, wie man dort hofft. Die Kassen von Stormwind sind leer, und überall im Königreich gibt es Menschen in Not. Was er entbehren kann, hat er in einer Antwort festgehalten. Bring Alexstons Antwort zu Thundris Windwirker nach Auberdine in Dunkelküste, auch wenn sie nicht die erhoffte Nachricht enthält.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Stormwind antwortet, wenn auch nicht so, wie Auberdine es sich wünscht.",
+            ["title"] = "Auf sich allein gestellt",
+            ["zone"] = "Dunkelküste",
+        },
         [97977] = {
             ["chain"] = {
                 ["prev"] = 458,
@@ -26415,6 +27176,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die neuen Quellen",
             ["zone"] = "Un'Goro Krater",
         },
+        [98013] = {
+            ["chain"] = {
+                ["prev"] = 950,
+            },
+            ["narrative"] = "Arbal beobachtet die Naga mit wachsender Sorge. Einst waren sie Hochgeborene, nun haben sie sich in den Ruinen an der Küste festgesetzt, und vielleicht stehen sie sogar dem Klan der Twilight-Hammer bei. Wachsen ihre Streitkräfte weiter, drohen den Wäldern neue Leiden. Töte zwölf Myrmidonen, acht Zauberinnen und sechs Krieger der Sturmschuppen und kehr dann zu Arbal in den Hain der Uralten zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Naga an der Küste werden immer zahlreicher.",
+            ["title"] = "Wachsende Streitmacht",
+            ["zone"] = "Dunkelküste",
+        },
         [98021] = {
             ["chain"] = {
                 ["prev"] = 94947,
@@ -26425,6 +27197,33 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Hochlord schickt dich dorthin, wo Hilfe gerade am dringendsten gebraucht wird.",
             ["title"] = "Reise zur Späherkuppe",
             ["zone"] = "Westfall",
+        },
+        [98025] = {
+            ["narrative"] = "Am Aushang in Auberdine hängt ein weiterer Steckbrief: Eine schwarze Eule namens Jai'vhanel fällt Reisende auf der Straße bei Auberdine an. Der Rat will dem ein Ende setzen, bevor jemand ernsthaft zu Schaden kommt. Zuletzt wurde das Tier nördlich der Ruinen von Ameth'Aran gesehen, am Fuß der Berge. Spür die Eule auf, töte sie und bring Schildwache Glynda Nal'Shea als Beweis die Feder von Jai'vhanel.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Auf den Straßen bei Auberdine ist eine schwarze Eule zur Gefahr geworden.",
+            ["title"] = "GEUSCHT: Jai'vhanel",
+            ["zone"] = "Dunkelküste",
+        },
+        [98028] = {
+            ["narrative"] = "Der Elementar ist besiegt, doch er hat eine Wasserkugel zurückgelassen. Ihr Inneres ist von einer seltsamen Substanz getrübt, die jeden Blick hinein zu verhindern scheint. Was auch immer das Wasser und die Ruinen befallen hat, es wirkt noch immer. Onu könnte verstehen, was hier vor sich geht. Bring die getrübte Wasserkugel zu Onu in den Hain der Uralten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine trübe Kugel birgt ein Rätsel, das nur ein Weiser lösen kann.",
+            ["title"] = "Baron Marinous",
+            ["zone"] = "Dunkelküste",
+        },
+        [98042] = {
+            ["chain"] = {
+                ["prev"] = 949,
+            },
+            ["narrative"] = "Als du eine Seite aus dem Folianten der Kultisten reißt, dringt eine fremde Stimme in deinen Kopf und droht dir, dass du ein Auge verlieren wirst. Ein Scherz ist das nicht. Die Spur führt zu den Kultisten an der Meistergleve: Erbeute von einem Jünger oder Schläger des Twilight-Hammers ein Unvergleichliches Auge und such in Auberdine jemanden, der bereit ist, es dir abzunehmen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Manche Bücher wehren sich, wenn man sie beschädigt.",
+            ["title"] = "Ein Blick in den Abgrund",
+            ["zone"] = "Dunkelküste",
         },
         [98046] = {
             ["chain"] = {
@@ -26496,6 +27295,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Nützliche Vorteile",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
+        [981] = {
+            ["chain"] = {
+                ["prev"] = 1143,
+            },
+            ["narrative"] = "Athrikus ist gefallen, und der Kult am Turm von Althalaxx ist zerschlagen. Diese Nachricht muss der erfahren, der all eure Bemühungen gelenkt hat. Balthule Shadowstrike schickt dich zu Delgren der Läuterer, damit er erfährt, wie es ausgegangen ist, und die Arbeit gewürdigt wird, die ihr gemeinsam geleistet habt. Reise nach Maestras Posten in Ashenvale und sprich mit Delgren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gute Nachrichten verdienen es, persönlich überbracht zu werden.",
+            ["title"] = "Der Turm von Althalaxx",
+            ["zone"] = "Dunkelküste",
+        },
         [98109] = {
             ["chain"] = {
                 ["prev"] = 97986,
@@ -26514,6 +27324,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Krak braucht Bälge ohne Löcher.",
             ["title"] = "Vorsichtig häuten",
             ["zone"] = "Marschen von Dustwallow",
+        },
+        [982] = {
+            ["chain"] = {
+                ["prev"] = 97894,
+            },
+            ["narrative"] = "Murlocs haben zwei Schiffe nördlich von Auberdine geentert, und beide Kapitäne kamen in den Wracks ums Leben. Gorbold Steelhand will den Überlebenden der Besatzungen helfen, wenigstens zurückzuholen, was noch unter Wasser liegt. Ihre wichtigsten Papiere und Habseligkeiten lagen in den Schließkassetten der Kapitäne. Tauch zu den Wracks hinab und bring Gorbold beide Kassetten zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zwei Schiffswracks bergen mehr als nur Planken und Tang.",
+            ["title"] = "Tiefer Ozean, weites Meer",
+            ["zone"] = "Dunkelküste",
         },
         [98203] = {
             ["narrative"] = "Um ihren Stamm vor Angriffen zu schützen, haben sich die Witherbark in die Höhlen im Hinterland zurückgezogen. Einer von ihnen, der Hexendoktor Ti'ik, wirkt finstere Magie mit Fäulnis, Verwesung und Larven, und die Revantusk wollen ihm das Handwerk legen. Qujo warnt dich, dass er zäher ist, als er aussieht. Such seine Höhle westlich von Hiri'watha auf, töte ihn und bring Ti'iks Kopf als Beweis mit.",
@@ -26587,6 +27408,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Fluch darf sich nicht weiter ausbreiten.",
             ["title"] = "Die Ausbreitung eindämmen",
             ["zone"] = "Silberwald",
+        },
+        [983] = {
+            ["chain"] = {
+                ["next"] = 1001,
+            },
+            ["narrative"] = "Wizbang Cranktoggle hat entlang der Küste von Dunkelküste ein Netz aus Dröhnkisten verteilt, kleine Apparate, die Nachrichten über weite Strecken tragen sollen. Leider gehen sie ständig kaputt. Für Dröhnkiste 827 fehlen ihm Ersatzteile, und ausgerechnet die Kriecher am Ufer liefern das passende Material. Sammle sechs Kriecherbeine und bau sie direkt in die Kiste ein. Der Tüftler schwört, dass seine Erfindung danach wieder tadellos funktioniert.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Tüftler in Auberdine braucht Hilfe bei seinen eigenwilligen Apparaten.",
+            ["title"] = "Dröhnkiste 827",
+            ["zone"] = "Dunkelküste",
         },
         [98319] = {
             ["chain"] = {
@@ -26681,6 +27513,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Orakelbaum",
             ["zone"] = "Teldrassil",
         },
+        [984] = {
+            ["chain"] = {
+                ["next"] = 985,
+            },
+            ["narrative"] = "Terenthis spürt, dass sich in den Wäldern von Dunkelküste eine Verderbnis ausbreitet, und fürchtet, dass sie bald noch mehr Opfer fordern wird. Wie weit sie bereits reicht, weiß niemand. Besonders die Furbolgs, einst friedliche Bewohner dieser Wälder, scheinen betroffen zu sein. Such eines ihrer verderbten Lager und berichte Terenthis in Auberdine, was du dort beobachtet hast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Nachtelf in Auberdine fürchtet, dass etwas den Wald vergiftet.",
+            ["title"] = "Wie groß ist die Bedrohung?",
+            ["zone"] = "Dunkelküste",
+        },
         [98403] = {
             ["chain"] = {
                 ["prev"] = 932,
@@ -26752,6 +27595,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Instabile Magie",
             ["zone"] = "Mulgore",
         },
+        [985] = {
+            ["chain"] = {
+                ["prev"] = 984,
+            },
+            ["narrative"] = "Dein Bericht bestätigt, was Terenthis befürchtet hat: Das Lager der Schwarzfelle im Süden ist eine ernste Gefahr für Auberdine. Du hast bewiesen, dass du Spuren lesen kannst, und nun bittet er dich, die Bedrohung direkt zu schwächen, bevor die Furbolgs sich gegen das Dorf wenden. Töte acht Pfadfinder der Schwarzfelle und fünf Windsprecher der Schwarzfelle und kehr dann zu Terenthis zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das Furbolglager im Süden darf nicht weiter erstarken.",
+            ["title"] = "Wie groß ist die Bedrohung?",
+            ["zone"] = "Dunkelküste",
+        },
         [98512] = {
             ["narrative"] = "Eine Grenzpatrouille hat Al'Aketh entdeckt, die im Shen'darhochland um ein Haus auf dem Hügel im Norden schleichen. Was sie vorhaben, weiß niemand, doch das sind keine unbeholfenen Konvertiten, sondern geübte Mörder. Fendaal Windstone will sie aufhalten, bevor sie zuschlagen. Steig den Hügel hinauf und streck sie nieder. Fendaal bleibt in der Nähe und deckt dir den Rücken.",
             ["review"] = "checked",
@@ -26792,6 +27646,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Pergament voller Glyphen ruft dich zu deiner Lehrmeisterin.",
             ["title"] = "Glyphenpergament",
             ["zone"] = "Tal der Prüfungen",
+        },
+        [986] = {
+            ["chain"] = {
+                ["prev"] = 985,
+            },
+            ["narrative"] = "Terenthis will helfen, Volcor zu finden, einen verschollenen Meister, von dem seit langem jede Spur fehlt. Die Suche führt durch gefährliches Gebiet, deshalb will Terenthis dir einen Umhang anfertigen, der dich vor den Kreaturen von Dunkelküste schützt. Dafür braucht er besonders schöne Pelze. Jag Mondpirscher, bring ihm fünf feine Pelze und er macht sich sofort an die Arbeit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Für eine gefährliche Suche braucht es den richtigen Schutz.",
+            ["title"] = "Ein verirrter Meister",
+            ["zone"] = "Dunkelküste",
         },
         [98685] = {
             ["narrative"] = "Im Buchband der Bindung steckt keine Kampfmagie; seine Seiten bergen ein Werk, mit dem sich bestimmte Wesen binden lassen. Der Meister der Shen'dralar fand nie ein Gefäß dafür, doch die Shen'dralar in Düsterbruch verstehen es, aus einem solchen Buchband ein Arkanum zu fertigen. Bring einen makellosen schwarzen Diamanten, zwei große glänzende Splitter und einen Arkankristall zusammen mit dem Buchband zum Hüter des Wissens Lydros.",
@@ -27387,6 +28252,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Manamanie",
             ["zone"] = "Shen'dralas",
         },
+        [993] = {
+            ["chain"] = {
+                ["prev"] = 986,
+            },
+            ["narrative"] = "Der verzauberte Umhang ist fertig, doch Terenthis warnt dich: Sein Schutz hält nur kurze Zeit an. Spar ihn dir also auf, bis du Volcors Gefährten gefunden hast, einen Bären, der dir den Weg zu dem Versteck zeigen kann, in dem sein Herr vermutlich ausharrt. Such Volcor in Dunkelküste und gib ihm den verzauberten Mondpirscherumhang.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verzauberter Umhang soll einem Verschollenen den Heimweg ermöglichen.",
+            ["title"] = "Ein verirrter Meister",
+            ["zone"] = "Dunkelküste",
+        },
+        [994] = {
+            ["chain"] = {
+                ["prev"] = 993,
+            },
+            ["narrative"] = "Volcor will sich nicht davonschleichen, er will sich den Weg aus der Höhle freikämpfen. Draußen an der Straße wartet sein treuer Bär auf ihn. Allein schafft er es allerdings nicht, denn die Furbolgs werden sich ihm in den Weg stellen. Beschütze Volcor, bis ihr die Straße erreicht habt, und erzähl dann Terenthis in Auberdine von eurer Flucht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Weg aus der Höhle führt mitten durch die Furbolgs.",
+            ["title"] = "Flucht durch Gewalt",
+            ["zone"] = "Dunkelküste",
+        },
         [99411] = {
             ["narrative"] = "Ahab Wheathoof ist außer sich: Sein geliebter Welpe Kyle der Wilde ist davongelaufen und streift bestimmt hungrig und verirrt durch das Dorf der Bloodhoof. Nichts beruhigt den Kleinen so sehr wie sein Lieblingsfutter, zartes Schreiterfleisch. Jag dafür die Ebenenschreiter östlich des Dorfes und leg das Fleisch hin, sobald Kyle in der Nähe ist. Der Duft sollte ihn herbeilocken.",
             ["review"] = "checked",
@@ -27394,6 +28281,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein hungriger Welpe ist ausgebüxt.",
             ["title"] = "Kyle wird vermisst!",
             ["zone"] = "Mulgore",
+        },
+        [995] = {
+            ["chain"] = {
+                ["prev"] = 993,
+            },
+            ["narrative"] = "Volcor hat sich entschieden, die Höhle der Furbolgs leise zu verlassen, statt sich den Weg freizukämpfen. Mit dem Umhang kann er unbemerkt hinausschleichen, und allein sei er ohnehin schneller, meint er. Er macht sich auf eigene Faust auf den Weg nach Auberdine. Flieh auch du aus der Höhle und triff dich mit Terenthis in Auberdine.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Manchmal ist Leisesein der sicherste Weg hinaus.",
+            ["title"] = "Flucht durch Verstohlenheit",
+            ["zone"] = "Dunkelküste",
         },
         [99670] = {
             ["chain"] = {
