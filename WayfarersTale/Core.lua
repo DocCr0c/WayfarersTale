@@ -39,10 +39,12 @@ local function initialise()
     db.history = type(db.history) == "table" and db.history or {}
     db.settings = type(db.settings) == "table" and db.settings or {}
     db.zones = type(db.zones) == "table" and db.zones or {}
+    db.achievements = type(db.achievements) == "table" and db.achievements or {}
     ns.History:Attach(db.history)
     ns.Companions:Init(db.settings)
     ns.Window:Init(db.settings)
     ns.Zones:Init(db.zones, db.settings)
+    ns.Achievements:Init(db.achievements, db.zones)
     ns.ready = true
     ns.Focus:RegisterBuiltInSources()
     installHooks()
@@ -76,6 +78,7 @@ local handlers = {
         entry.title = entry.title or ns.Quest.Title(questID)
         ns.Companions:TurnedIn(entry)
         ns.Fire(E.QUEST_TURNED_IN, questID)
+        ns.Achievements:TurnedIn(entry)
         refresh()
     end,
     PLAYER_CONTROL_LOST = function()

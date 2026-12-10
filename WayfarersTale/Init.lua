@@ -12,6 +12,10 @@ ns.Events = {
     TAXI_ENDED = "TAXI_ENDED",
     DATA_LOADED = "DATA_LOADED",             -- locale
     VOICE_CHANGED = "VOICE_CHANGED",         -- Spoken's queue or settings changed (Spoken adapter)
+    ZONE_SEEN = "ZONE_SEEN",                 -- zone name: its introduction was shown for the first time
+    JOURNAL_OPENED = "JOURNAL_OPENED",
+    ACHIEVEMENT_EARNED = "ACHIEVEMENT_EARNED", -- achievement id, earned just now (not retroactively)
+    ACHIEVEMENTS_CHANGED = "ACHIEVEMENTS_CHANGED",
 }
 
 ns.callbacks = LibStub("CallbackHandler-1.0"):New(ns)

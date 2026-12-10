@@ -569,7 +569,12 @@ function Window:Update()
     self.zoneCheck:SetChecked(self.settings.zoneIntro)
     self.companionCheck:SetChecked(self.settings.companions)
     self.sizeButton:SetText(L("OPT_SIZE"):format(L("SIZE_" .. self.settings.size)))
-    if self.tab == "story" then self:UpdateStory() elseif self.tab == "history" then self:UpdateHistory() end
+    if self.tab == "story" then
+        self:UpdateStory()
+    elseif self.tab == "history" then
+        self:UpdateHistory()
+        ns.Fire(ns.Events.JOURNAL_OPENED)
+    end
     self:UpdateVoice()
 end
 
