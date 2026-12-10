@@ -75,6 +75,7 @@ return {
         { key = "redridge-mountains", zone = 44 }, -- Redridge Mountains, around Lakeshire
         { key = "duskwood", zone = 10 }, -- Duskwood, around Darkshire
         { key = "wetlands", zone = 11 }, -- Wetlands, around Menethil Harbor
+        { key = "alterac-mountains", zone = 36 }, -- Alterac Mountains, Alliance and neutral quests
         -- Class quests QuestieDB files under a class instead of a zone (sort keys); stories set the real zone
         { key = "class-mage", zone = -161 }, -- Mage class quests
         { key = "class-shaman", zone = -82 }, -- Shaman class quests
