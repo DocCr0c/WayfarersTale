@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+## 1.4.0 – 2026-12-10
+
+Achievements, companions in the journal and the capitals. Please report any error as an issue.
+
+- Achievements: 31 badges of our own in four tiers (common, rare, legendary, mythic) on a new Achievements tab
+  between Journal and Options (the Settings tab is now called Options). Quests you finished before are counted, with
+  the dates from your journal. An unlock shows a banner with a sound. `/wt achievements` (`/wt erfolge`).
+- Share achievements with friends, your group or your guild from the Options tab and compare them with unlock dates;
+  a button on the inspect window asks another player for theirs (can be switched off).
+- Stories for 158 capital quests, German and English: Stormwind City, Ironforge, Darnassus and the rest of Orgrimmar.
+  Stories for 3454 quests in total.
 - The journal notes who you quested with: group members who had the same quest appear under it, and each zone
   chapter ends with your companions there. The names stay on your computer; switch it off in the settings.
 
