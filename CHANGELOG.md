@@ -2,8 +2,11 @@
 
 ## Unreleased
 
-- Quests that were already in your quest log when you installed the addon now appear in the journal as active.
+## 1.4.1 – 2026-12-10
 
+Two fixes for the journal and the window.
+
+- Quests that were already in your quest log when you installed the addon now appear in the journal as active.
 - Long hints and option labels wrap inside the parchment instead of running past its edge (empty journal,
   Options tab).
 
