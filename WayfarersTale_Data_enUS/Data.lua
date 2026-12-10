@@ -54,6 +54,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:11515"] = "Corrupted Soul Shard",
         ["item:11516"] = "Cenarion Plant Salve",
         ["item:11522"] = "Silver Totem of Aquementas",
+        ["item:11562"] = "Crystal Restore",
         ["item:11590"] = "Mechanical Repair Kit",
         ["item:11674"] = "Jadefire Felbind",
         ["item:11829"] = "Un'Goro Ash",
@@ -107,6 +108,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:13180"] = "Stratholme Holy Water",
         ["item:13194"] = "Felstone Field Cauldron Key",
         ["item:13459"] = "Greater Shadow Protection Potion",
+        ["item:13470"] = "Head of Alexi Barov",
         ["item:13512"] = "Flask of Supreme Power",
         ["item:13536"] = "Horn of Awakening",
         ["item:13542"] = "Demon Box",
@@ -122,6 +124,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:14625"] = "Symbol of Lost Honor",
         ["item:14645"] = "Unfinished Skeleton Key",
         ["item:14679"] = "Of Love and Family",
+        ["item:15043"] = "Plagueland Termites",
         ["item:1529"] = "Jade",
         ["item:15750"] = "Sceptre of Light",
         ["item:15767"] = "Hameya's Key",
@@ -135,6 +138,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:15994"] = "Thorium Widget",
         ["item:16006"] = "Delicate Arcanite Converter",
         ["item:16786"] = "Black Dragonspawn Eye",
+        ["item:16973"] = "Vial of Dire Water",
         ["item:17009"] = "Ambassador Malcin's Head",
         ["item:17114"] = "Araj's Phylactery Shard",
         ["item:17309"] = "Discordant Bracers",
@@ -407,6 +411,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:3638"] = "Sarltooth's Talon",
         ["item:3639"] = "Ear of Balgaras",
         ["item:3657"] = "Hillsbrad Town Registry",
+        ["item:3672"] = "Head of Nagaz",
         ["item:3692"] = "Hillsbrad Human Skull",
         ["item:3693"] = "Humbert's Sword",
         ["item:3708"] = "Helcular's Rod",
@@ -592,11 +597,13 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10778"] = "Janice Felstone",
         ["npc:1078"] = "Ormer Ironbraid",
         ["npc:10781"] = "Royal Overseer Bauhaus",
+        ["npc:10782"] = "Royal Factor Bathrilor",
         ["npc:10799"] = "Warosh",
         ["npc:10806"] = "Ursius",
         ["npc:10807"] = "Brumeran",
         ["npc:10811"] = "Archivist Galford",
         ["npc:10837"] = "High Executor Derrington",
+        ["npc:10838"] = "Commander Ashlam Valorfist",
         ["npc:10839"] = "Argent Officer Garush",
         ["npc:10840"] = "Argent Officer Pureheart",
         ["npc:10879"] = "Harbinger Balthazad",
@@ -622,6 +629,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10978"] = "Legacki",
         ["npc:11019"] = "Jessir Moonbow",
         ["npc:11022"] = "Alexi Barov",
+        ["npc:11023"] = "Weldon Barov",
         ["npc:11026"] = "Sprite Jumpsprocket",
         ["npc:11028"] = "Jemma Quikswitch",
         ["npc:11033"] = "Smokey LaRue",
@@ -633,7 +641,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11044"] = "Doctor Martin Felben",
         ["npc:11046"] = "Whuut",
         ["npc:1105"] = "Jern Hornhelm",
+        ["npc:11053"] = "High Priestess MacDonnell",
         ["npc:11055"] = "Shadow Priestess Vandis",
+        ["npc:11056"] = "Alchemist Arbington",
         ["npc:11057"] = "Apothecary Dithers",
         ["npc:11063"] = "Carlin Redpath",
         ["npc:11072"] = "Kitta Firewind",
@@ -668,6 +678,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11611"] = "Cavalier Durgen",
         ["npc:11613"] = "Huntsman Radley",
         ["npc:11615"] = "Mickey Levine",
+        ["npc:11616"] = "Nathaniel Dumah",
         ["npc:11624"] = "Taiga Wisemane",
         ["npc:11625"] = "Cork Gizelton",
         ["npc:11626"] = "Rigger Gizelton",
@@ -737,6 +748,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:1239"] = "First Mate Fitzsimmons",
         ["npc:1241"] = "Tognus Flintfire",
         ["npc:1242"] = "Karl Boran",
+        ["npc:12425"] = "Flint Shadowmore",
         ["npc:1243"] = "Hegnar Rumbleshot",
         ["npc:1244"] = "Rethiel the Greenwarden",
         ["npc:1252"] = "Senir Whitebeard",
@@ -889,6 +901,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:15798"] = "Colossus Researcher Nestor",
         ["npc:15799"] = "Colossus Researcher Eazel",
         ["npc:16012"] = "Mokvar",
+        ["npc:16013"] = "Deliana",
         ["npc:16014"] = "Mux Manascrambler",
         ["npc:16016"] = "Anthion Harmon",
         ["npc:16031"] = "Ysida Harmon",
@@ -900,6 +913,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:16097"] = "Isalien",
         ["npc:16101"] = "Jarien",
         ["npc:16102"] = "Sothos",
+        ["npc:16116"] = "Archmage Angela Dosantos",
         ["npc:16118"] = "Kormok",
         ["npc:16212"] = "Dispatch Commander Metz",
         ["npc:16226"] = "Guard Didier",
@@ -919,6 +933,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:1684"] = "Khara Deepwater",
         ["npc:1694"] = "Loslor Rudge",
         ["npc:1698"] = "Frast Dokner",
+        ["npc:17069"] = "Emmisary Whitebeard",
         ["npc:17072"] = "Emmisary Gormok",
         ["npc:17079"] = "General Kirika",
         ["npc:17080"] = "Marshal Bluewall",
@@ -998,18 +1013,22 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2229"] = "Krusk",
         ["npc:2230"] = "Umpi",
         ["npc:2254"] = "Crushridge Mauler",
+        ["npc:2263"] = "Marshal Redpath",
         ["npc:2274"] = "Stanley",
+        ["npc:2276"] = "Magistrate Henry Maleb",
         ["npc:2277"] = "Loremaster Dibbs",
         ["npc:2278"] = "Melisara",
         ["npc:227853"] = "Pix Xizzix",
         ["npc:228"] = "Avette Fellwood",
         ["npc:228216"] = "Nami",
+        ["npc:2287"] = "Crushridge Warmonger",
         ["npc:228956"] = "Sebastian Jurgens",
         ["npc:2304"] = "Captain Ironhill",
         ["npc:2305"] = "Foreman Bonds",
         ["npc:2308"] = "Andrew Brownell",
         ["npc:2316"] = "Gol'dir",
         ["npc:2317"] = "Elysa",
+        ["npc:2318"] = "Argus Shadow Mage",
         ["npc:232"] = "Farmer Ray",
         ["npc:2324"] = "Blackwood Windtalker",
         ["npc:2329"] = "Michelle Belle",
@@ -1029,6 +1048,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:238"] = "Verna Furlbrow",
         ["npc:239"] = "Grimbooze Thunderbrew",
         ["npc:240"] = "Marshal Dughan",
+        ["npc:2402"] = "Shara Blazen",
         ["npc:2403"] = "Farmer Getz",
         ["npc:2404"] = "Blacksmith Verringtan",
         ["npc:241"] = "Remy \"Two Times\"",
@@ -1058,6 +1078,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:247"] = "Billy Maclure",
         ["npc:247226"] = "Kelsey Fargo",
         ["npc:247229"] = "Daniel",
+        ["npc:247264"] = "Emissary Jacques",
         ["npc:247449"] = "Sin'dorei Tome of Summoning",
         ["npc:247473"] = "Izvi Gildfizz",
         ["npc:248"] = "Gramma Stonefield",
@@ -1122,6 +1143,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:251991"] = "Taleen Shimmerthread",
         ["npc:251993"] = "Indari Sunseam",
         ["npc:252"] = "Tommy Joe Stonefield",
+        ["npc:252019"] = "Abra Cadabra",
+        ["npc:252085"] = "Archmage Celindra",
         ["npc:252095"] = "Hanaa Nightwind",
         ["npc:252096"] = "Deadwood Fel-Tender",
         ["npc:252116"] = "Deadwood Totemic",
@@ -1403,6 +1426,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:269647"] = "Mus'hale",
         ["npc:2700"] = "Captain Nials",
         ["npc:270038"] = "Calder Gray",
+        ["npc:270112"] = "Saera Wirraway",
         ["npc:270269"] = "Arbal",
         ["npc:2703"] = "Zengu",
         ["npc:270438"] = "Deathstalker Masoj",
@@ -2024,6 +2048,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["object:149025"] = "Sentry Brazier",
         ["object:16393"] = "Ancient Flame",
         ["object:164869"] = "Spectral Chalice",
+        ["object:175894"] = "Janice's Parcel",
         ["object:176091"] = "Deadwood Cauldron",
         ["object:1761"] = "Hillsbrad Proclamation",
         ["object:176192"] = "Catalogue of the Wayward",
@@ -6199,6 +6224,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Krazek's Cookery",
             ["zone"] = "Stranglethorn Vale",
+        },
+        [211] = {
+            ["chain"] = {
+                ["prev"] = 5097,
+            },
+            ["narrative"] = "Andorhal still belongs to Araj the Summoner. The lich holds the city firmly in his grip with Scourge troops and powerful guardians. Commander Ashlam Valorfist wants him driven out, but you will not reach him alone. Gather allies, confront the lich among the ruins of the city and bring Araj's Phylactery Shard back to Chillwind Camp as proof that his hold is broken.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Alas, Andorhal",
+            ["zone"] = "the Western Plaguelands",
         },
         [2118] = {
             ["chain"] = {
@@ -12877,6 +12912,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Wildlife Suffers Too",
             ["zone"] = "the Western Plaguelands",
         },
+        [4986] = {
+            ["chain"] = {
+                ["prev"] = 4985,
+            },
+            ["narrative"] = "Mulgris Deepriver no longer stirs; the tauren druid could not finish his work. In his hand lies an oaken branch covered in glyphs, still warm to the touch. When you touch it, you see Darnassus before you. The branch's magic seems to say where it belongs: with the Cenarion Circle. Take it there and ask the druids for help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Glyphed Oaken Branch",
+            ["zone"] = "the Western Plaguelands",
+        },
         [4987] = {
             ["chain"] = {
                 ["prev"] = 4985,
@@ -12919,6 +12964,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Sweet Amber",
             ["zone"] = "Westfall",
         },
+        [500] = {
+            ["chain"] = {
+                ["next"] = 504,
+            },
+            ["narrative"] = "The Crushridge ogres have settled into the ruins of Alterac, and Marshal Redpath fears they will soon come down into the foothills. Before they can threaten Southshore, he wants their numbers thinned and has put a bounty on them. The dirty knucklebones the ogres carry serve as proof. Bring him nine of them to claim your reward.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Crushridge Bounty",
+            ["zone"] = "the Alterac Mountains",
+        },
         [501] = {
             ["chain"] = {
                 ["next"] = 502,
@@ -12946,6 +13001,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Better Late Than Never",
             ["zone"] = "the Western Plaguelands",
         },
+        [5022] = {
+            ["chain"] = {
+                ["next"] = 5048,
+                ["prev"] = 5021,
+            },
+            ["narrative"] = "Beside Janice Felstone's horse lies the parcel, addressed to an Emma Felstone. It is years overdue, and no one knows whether Emma survived the plague. If she did, the census records of Stormwind City may tell where she lives now. Take Janice's Parcel to City Hall, where Royal Factor Bathrilor and the other royal factors keep the city's registers.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Better Late Than Never",
+            ["zone"] = "the Western Plaguelands",
+        },
         [5023] = {
             ["chain"] = {
                 ["next"] = 5049,
@@ -12967,6 +13033,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Gol'dir",
             ["zone"] = "Hillsbrad Foothills",
+        },
+        [504] = {
+            ["chain"] = {
+                ["prev"] = 500,
+            },
+            ["narrative"] = "The bounty alone has not driven off the Crushridge ogres. Marshal Redpath wants to raise the pressure and now turns to their warriors. Head into the Alterac Mountains and slay the Crushridge Warmongers who stir up their kin there. Every warrior who falls makes it less likely the ogres will dare approach the lands the Alliance protects.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Crushridge Warmongers",
+            ["zone"] = "the Alterac Mountains",
         },
         [5041] = {
             ["chain"] = {
@@ -13045,6 +13121,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Jeremiah Blues",
             ["zone"] = "the Western Plaguelands",
+        },
+        [505] = {
+            ["narrative"] = "The predecessor of Magistrate Henry Maleb was murdered, and the new magistrate of Southshore believes he knows who paid the killers: the Syndicate. The latest clues lead to one of the gang's camps in the hills. Go there and settle the score: twelve Syndicate footpads and eight Syndicate thieves must answer for the unpunished killing. Then return to Maleb.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Syndicate Assassins",
+            ["zone"] = "the Alterac Mountains",
         },
         [5050] = {
             ["chain"] = {
@@ -13316,6 +13399,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Elixir of Agony",
             ["zone"] = "Hillsbrad Foothills",
         },
+        [5092] = {
+            ["chain"] = {
+                ["prev"] = 5066,
+            },
+            ["narrative"] = "Commander Ashlam Valorfist means to strike at Andorhal by the eastern road, where the Scourge's defenses are thinner. First Sorrow Hill must fall: the hill serves the undead as a buffer before the city, and it crawls with skeletal flayers and slavering ghouls. Cut down ten of each so his soldiers can advance unhindered. Only then can Chillwind Camp think about pushing on toward the city.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Clear the Way",
+            ["zone"] = "the Western Plaguelands",
+        },
         [5093] = {
             ["chain"] = {
                 ["next"] = 5096,
@@ -13356,6 +13449,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Scarlet Diversions",
             ["zone"] = "the Western Plaguelands",
         },
+        [5097] = {
+            ["chain"] = {
+                ["prev"] = 5092,
+            },
+            ["narrative"] = "Commander Ashlam Valorfist suspects the Scourge directs its forces in Andorhal from four towers. For future assaults, he wants them marked. He hands you a beacon torch: fight your way to each of the four towers and stand in its doorway so the mark takes hold. The torch has only a few charges, so use them carefully, and bring it back to him when you are done.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "All Along the Watchtowers",
+            ["zone"] = "the Western Plaguelands",
+        },
         [5098] = {
             ["chain"] = {
                 ["prev"] = 5096,
@@ -13376,6 +13479,36 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Sweet Amber",
             ["zone"] = "Westfall",
+        },
+        [510] = {
+            ["chain"] = {
+                ["next"] = 512,
+            },
+            ["narrative"] = "In a Syndicate camp you come across a table covered in documents. Among the lists and notes is a requisition of gear for an urgent mission, and its target is Southshore. These plans bode ill. Take them to Magistrate Henry Maleb so the magistrate can judge what his enemies are preparing against the town.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Foreboding Plans",
+            ["zone"] = "the Alterac Mountains",
+        },
+        [511] = {
+            ["chain"] = {
+                ["next"] = 514,
+            },
+            ["narrative"] = "On a table piled with Syndicate papers lies a letter whose words mean nothing to you: it is written in cipher. Whatever its authors took such care to hide could matter a great deal. Loremaster Dibbs in Southshore knows his way around writings and puzzles of every kind. Bring him the letter; perhaps he can work out what it says.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Encrypted Letter",
+            ["zone"] = "the Alterac Mountains",
+        },
+        [512] = {
+            ["chain"] = {
+                ["prev"] = 510,
+            },
+            ["narrative"] = "Magistrate Henry Maleb fears that the former nobles of Alterac, who now lead the Syndicate, are plotting the ruin of Southshore. He wants to strike before their schemes can bear fruit. Their leaders can be known by the signet rings they still wear. Bring him seven of these rings as proof that the ones pulling the strings have been dealt with.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Noble Deaths",
+            ["zone"] = "the Alterac Mountains",
         },
         [5121] = {
             ["chain"] = {
@@ -13461,6 +13594,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Elixir of Agony",
             ["zone"] = "Hillsbrad Foothills",
+        },
+        [514] = {
+            ["chain"] = {
+                ["next"] = 525,
+                ["prev"] = 511,
+            },
+            ["narrative"] = "Even Loremaster Dibbs cannot crack the encrypted letter. A cipher like this calls for a specialist, and the best one he knows is Prospector Stormpike in Ironforge. The dwarf has a talent for difficult texts and keeps everything he needs for the task close at hand in the library of Ironforge. Take the letter to him and see what he can make of it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Letter to Stormpike",
+            ["zone"] = "the Alterac Mountains",
         },
         [5142] = {
             ["chain"] = {
@@ -13845,6 +13989,114 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Great Fras Siabi",
             ["zone"] = "Stratholme",
         },
+        [5215] = {
+            ["chain"] = {
+                ["next"] = 5216,
+                ["prev"] = 5092,
+            },
+            ["narrative"] = "All across former Lordaeron, Scourge cauldrons spread their poison over the land. Kel'Thuzad's power shields them, so they cannot simply be destroyed. Still, Commander Ashlam Valorfist knows that High Priestess MacDonnell has a plan to turn the cauldrons' contents against the plague itself. She needs help to carry it out, and the commander sends you to speak with her here at Chillwind Camp.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Scourge Cauldrons",
+            ["zone"] = "the Western Plaguelands",
+        },
+        [5216] = {
+            ["chain"] = {
+                ["next"] = 5217,
+                ["prev"] = 5215,
+            },
+            ["narrative"] = "For her research High Priestess MacDonnell needs a sample from one of the cauldrons, and the one on Felstone Field looks like the easiest to reach. A cauldron lord guards it and most likely carries the key. Defeat him, open the cauldron and fill the empty bottle she gives you with its poison. Without that sample she cannot learn how a counteragent against the plague might be made.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Target: Felstone Field",
+            ["zone"] = "the Western Plaguelands",
+        },
+        [5217] = {
+            ["chain"] = {
+                ["next"] = 5219,
+                ["prev"] = 5216,
+            },
+            ["narrative"] = "The cauldron on Felstone Field stands open, and the bottle is full of its foul brew. Seal it tight and carry it back to Chillwind Camp, where High Priestess MacDonnell is waiting to study the mixture. Every sample tells her more about what the Scourge uses to poison the air of the Plaguelands, and brings her one step closer to a response to the plague.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Chillwind Camp",
+            ["zone"] = "the Western Plaguelands",
+        },
+        [5219] = {
+            ["chain"] = {
+                ["next"] = 5220,
+                ["prev"] = 5217,
+            },
+            ["narrative"] = "Every cauldron holds a different mixture of poisons, High Priestess MacDonnell explains, so one sample is not enough. The next cauldron stands at Dalson's Tears, and there too a cauldron lord keeps watch with the key on him. Defeat him, open the cauldron and fill the empty bottle with what it holds. Each sample adds to the knowledge the priestess needs to fight the spread of the plague.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Target: Dalson's Tears",
+            ["zone"] = "the Western Plaguelands",
+        },
+        [522] = {
+            ["chain"] = {
+                ["next"] = 523,
+            },
+            ["narrative"] = "A contract you find on a member of the Syndicate orders the assassination of Magistrate Henry Maleb. Beneath it sits a distinctive seal. The magistrate of Southshore needs to know about this, and quickly. Bring him the document so he is warned in time and can find out who ordered his death.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Assassin's Contract",
+            ["zone"] = "the Alterac Mountains",
+        },
+        [5220] = {
+            ["chain"] = {
+                ["next"] = 5222,
+                ["prev"] = 5219,
+            },
+            ["narrative"] = "The second sample is secured: the bottle from the cauldron at Dalson's Tears is full. Take it to High Priestess MacDonnell at Chillwind Camp so she can study another of the Scourge's mixtures. With every poison she comes to understand, she draws closer to an agent that might one day turn the cauldrons against the very ones who set them up.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Chillwind Camp",
+            ["zone"] = "the Western Plaguelands",
+        },
+        [5222] = {
+            ["chain"] = {
+                ["next"] = 5223,
+                ["prev"] = 5220,
+            },
+            ["narrative"] = "The more cauldrons stand open, the more chances High Priestess MacDonnell will have to introduce a counteragent later on. After Felstone Field and Dalson's Tears, she now sets her sights on the cauldron at the Writhing Haunt. Defeat the cauldron lord who guards it, open the cauldron with his key and fill the empty bottle with the poison inside. The priestess's work goes on.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Target: Writhing Haunt",
+            ["zone"] = "the Western Plaguelands",
+        },
+        [5223] = {
+            ["chain"] = {
+                ["next"] = 5225,
+                ["prev"] = 5222,
+            },
+            ["narrative"] = "The third sample is bottled: the flask from the Writhing Haunt holds the poison of its cauldron. Bring it back to High Priestess MacDonnell at Chillwind Camp. With three different mixtures in hand, the priestess is getting an ever clearer picture of how the Scourge brews its poisons, and she can press on with her work against the western cauldrons.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Chillwind Camp",
+            ["zone"] = "the Western Plaguelands",
+        },
+        [5225] = {
+            ["chain"] = {
+                ["next"] = 5226,
+                ["prev"] = 5223,
+            },
+            ["narrative"] = "One cauldron remains, and it is the most dangerous. At Gahrron's Withering, wraiths and ghosts haunt the farm alongside the cauldron lord. Even so, High Priestess MacDonnell needs a sample from there to know the poisons of every western farm. Fight your way through, defeat the cauldron lord, open the cauldron with his key and fill the empty bottle she gave you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Target: Gahrron's Withering",
+            ["zone"] = "the Western Plaguelands",
+        },
+        [5226] = {
+            ["chain"] = {
+                ["prev"] = 5225,
+            },
+            ["narrative"] = "The sample from the cauldron at Gahrron's Withering is secured, and with it you have opened all four cauldrons in the west. Take the filled bottle to High Priestess MacDonnell at Chillwind Camp. With the poisons of all four farms in hand, the priestess can complete her collection and put her investigation on solid ground.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Chillwind Point",
+            ["zone"] = "the Western Plaguelands",
+        },
         [5228] = {
             ["chain"] = {
                 ["next"] = 5229,
@@ -13866,6 +14118,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Target: Felstone Field",
             ["zone"] = "the Western Plaguelands",
+        },
+        [523] = {
+            ["chain"] = {
+                ["prev"] = 522,
+            },
+            ["narrative"] = "The signature on the contract reveals who stands behind the murder order: Baron Vardus of the Syndicate. Magistrate Henry Maleb has no intention of waiting for the next assassin to knock on his door. Seek out the baron among the Syndicate's hideouts in the Alterac Mountains and bring the Head of Baron Vardus to Southshore. Only then will the magistrate sleep soundly again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Baron's Demise",
+            ["zone"] = "the Alterac Mountains",
         },
         [5230] = {
             ["chain"] = {
@@ -13953,6 +14215,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Mission Accomplished!",
             ["zone"] = "the Western Plaguelands",
         },
+        [5238] = {
+            ["chain"] = {
+                ["prev"] = 5226,
+            },
+            ["narrative"] = "High Priestess MacDonnell now has samples from all four cauldrons, and word of who fetched them has spread through Chillwind Camp. Commander Ashlam Valorfist sends for you. The commander knows exactly what it means to venture onto those plagued farms, and he will not let your work against the plague go unrewarded. Report to him and collect what you have earned.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Mission Accomplished!",
+            ["zone"] = "the Western Plaguelands",
+        },
         [524] = {
             ["chain"] = {
                 ["prev"] = 517,
@@ -14013,6 +14285,38 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Troubled Spirits of Kel'Theril",
             ["zone"] = "Winterspring",
         },
+        [5246] = {
+            ["chain"] = {
+                ["next"] = 5247,
+                ["prev"] = 5245,
+            },
+            ["narrative"] = "Aurora Skycaller studies the fragments and is certain: they once belonged to the Crystal of Zin-Malor, a relic able to contain immense arcane forces. To understand it and mend an ancient wrong, she needs the sacred writings of the Highborne. They lie in the Temple of Zin-Malor in Azshara. Retrieve them and bring them to her near the Northpass Tower in the Eastern Plaguelands.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Fragments of the Past",
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [5247] = {
+            ["chain"] = {
+                ["prev"] = 5246,
+            },
+            ["narrative"] = "The writings show Aurora Skycaller how the Crystal of Zin-Malor might be made whole again, but the work calls for materials of strong magic. Bring her an enchanted thorium bar, five Crystal Restore and a Vial of Dire Water, drawn from a pool in Dire Maul. While you gather them, she will keep studying how the cracks in the crystal can be sealed.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Fragments of the Past",
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [5248] = {
+            ["chain"] = {
+                ["next"] = 5252,
+                ["prev"] = 5247,
+            },
+            ["narrative"] = "The Crystal of Zin-Malor is whole again. For Aurora Skycaller, this is more than a successful repair: it is a chance to acknowledge an old mistake of the Highborne and perhaps make some part of it right. Take the crystal to Lake Kel'Theril in Winterspring and seek out a Highborne spirit there that is willing to speak with you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Tormented By the Past",
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [5249] = {
             ["chain"] = {
                 ["next"] = 5244,
@@ -14022,6 +14326,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "To Winterspring!",
             ["zone"] = "Felwood",
+        },
+        [525] = {
+            ["chain"] = {
+                ["next"] = 537,
+                ["prev"] = 514,
+            },
+            ["narrative"] = "Prospector Stormpike has decrypted the letter, but he does not like what it says. Southshore is the settlement closest to the Alterac Mountains and would be the first to suffer if a threat is brewing there. Take the decrypted letter back to Magistrate Henry Maleb so the magistrate can read it for himself and decide what must be done.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Further Mysteries",
+            ["zone"] = "the Alterac Mountains",
         },
         [5251] = {
             ["narrative"] = "To Duke Nicholas Zverenhoff, zeal without measure is dangerous, and the Scarlet Crusade has killed countless innocents in the name of the Light. In Stratholme, Archivist Galford guards the Crusade's most valued documents. Destroy him and burn the Scarlet Archive, and years of the Crusade's intelligence will go up in smoke.",
@@ -14246,12 +14561,32 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Last Barov",
             ["zone"] = "the Western Plaguelands",
         },
+        [5344] = {
+            ["chain"] = {
+                ["prev"] = 5343,
+            },
+            ["narrative"] = "The deeds are recovered, yet Weldon Barov finds no peace. His brother Alexi enjoys the Horde's protection and could send mercenaries after him at any time. Weldon wants the family feud settled once and for all: travel to the Bulwark in Horde territory, kill Alexi and bring back the Head of Alexi Barov. Expect him to be well guarded by Horde soldiers.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Last Barov",
+            ["zone"] = "the Western Plaguelands",
+        },
         [5361] = {
             ["narrative"] = "Cliffwatcher Longhorn hasn't written to his brother Nataka Longhorn in about a year, and in the meantime the centaur have been unusually active. Nataka is stationed at Ghost Walker Post in Desolace and should hear about it. Take him his brother's report.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Family Tree",
             ["zone"] = "Thousand Needles",
+        },
+        [537] = {
+            ["chain"] = {
+                ["prev"] = 525,
+            },
+            ["narrative"] = "The decrypted letter ties a certain Nagaz to a group Magistrate Henry Maleb has never heard of, one allied with the Syndicate: the Argus Wake. The magistrate considers that link deadly dangerous. Go to the ruins of Alterac, where his enemies are strongest, kill four Argus Shadow Mages and bring back the Head of Nagaz.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Dark Council",
+            ["zone"] = "the Alterac Mountains",
         },
         [5381] = {
             ["chain"] = {
@@ -14320,6 +14655,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Report to Goldshire",
             ["zone"] = "Northshire Valley",
+        },
+        [5401] = {
+            ["narrative"] = "At Chillwind Camp, Argent Officer Pureheart speaks for the Argent Dawn, which fights the Scourge all across Lordaeron. Those who would fight in its name wear its commission. While you wear it, you can take Scourgestones from the undead you slay. The Dawn honors these proofs of your struggle, trades them for valor tokens and so opens the way to the rewards of its quartermasters.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Argent Dawn Commission",
+            ["zone"] = "the Western Plaguelands",
         },
         [5405] = {
             ["narrative"] = "Those who fight for the Argent Dawn wear its commission. Argent Officer Garush explains that while you wear it, you can gather Scourgestones from slain undead, which the Dawn exchanges for valor tokens. Those tokens open the way to the rewards of its quartermasters.",
@@ -14512,6 +14854,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Argent Dawn Commission",
             ["zone"] = "the Eastern Plaguelands",
         },
+        [5505] = {
+            ["chain"] = {
+                ["prev"] = 5803,
+            },
+            ["narrative"] = "Bone, metal and signet are joined: Alchemist Arbington holds the finished key to Scholomance in his hands. He trusts his work, but only a real attempt will show whether the gate truly opens. Take the key and try it when you dare to go beyond the walls of Caer Darrow. Whatever waits for you inside, you will have to find out for yourself.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Key to Scholomance",
+            ["zone"] = "the Western Plaguelands",
+        },
+        [551] = {
+            ["chain"] = {
+                ["next"] = 554,
+            },
+            ["narrative"] = "A parchment taken from the Syndicate is bound by a spell that blurs every letter. Only a single name can be read: Nagaz. Whatever it says may be tied to the schemes Magistrate Henry Maleb has been tracking. Take the parchment to Loremaster Dibbs in Southshore; the scholar may know how to break the enchantment and reveal the hidden message.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Ensorcelled Parchment",
+            ["zone"] = "the Alterac Mountains",
+        },
         [5511] = {
             ["chain"] = {
                 ["prev"] = 5804,
@@ -14634,6 +14996,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Betina Bigglezink",
             ["zone"] = "Scholomance",
         },
+        [5533] = {
+            ["chain"] = {
+                ["next"] = 5537,
+                ["prev"] = 5097,
+            },
+            ["narrative"] = "Beneath Caer Darrow lies Scholomance, the school of necromancy where the Scourge trains new servants. Commander Ashlam Valorfist wants its work there stopped, but a locked door bars the way inside. Alchemist Arbington, here at Chillwind Camp, knows the place and has an idea of how a key might be obtained. Speak with the alchemist and hear what he has in mind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Scholomance",
+            ["zone"] = "the Western Plaguelands",
+        },
         [5534] = {
             ["chain"] = {
                 ["prev"] = 3601,
@@ -14657,6 +15030,38 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Land Filled with Hatred",
             ["zone"] = "Azshara",
+        },
+        [5537] = {
+            ["chain"] = {
+                ["next"] = 5538,
+                ["prev"] = 5533,
+            },
+            ["narrative"] = "The key to Scholomance, Alchemist Arbington explains, calls for three things: bone, strong metal and a powerful signet. The bones come first. Skeletons walk Andorhal in great numbers, and their remains will serve his purpose well. Gather fifteen Skeletal Fragments from them and bring them to him, so he can prepare the material from which the key will be made.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Skeletal Fragments",
+            ["zone"] = "the Western Plaguelands",
+        },
+        [5538] = {
+            ["chain"] = {
+                ["next"] = 5801,
+                ["prev"] = 5537,
+            },
+            ["narrative"] = "Alchemist Arbington has imbued the skeletal fragments with magic, but casting the mold for the key takes a true master smith. The best he knows is Krinkle Goodsteel in Gadgetzan, and the goblin wants fifteen gold coins for his work. Travel to Tanaris with the imbued fragments and the gold, and hand both over to him so the work can continue.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Mold Rhymes With...",
+            ["zone"] = "the Western Plaguelands",
+        },
+        [554] = {
+            ["chain"] = {
+                ["prev"] = 551,
+            },
+            ["narrative"] = "The spell on the parchment is stronger than Loremaster Dibbs had hoped. He sends you to Prospector Stormpike in Ironforge, a dwarf who understands ciphers and decryption like few others. Bring him the ensorcelled parchment. Perhaps he can find a way to uncover the message still hidden beneath the protective magic woven into the document.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stormpike's Deciphering",
+            ["zone"] = "the Alterac Mountains",
         },
         [5541] = {
             ["narrative"] = "A courier fleeing from wendigos left a crate of ammunition behind, and Loslor Rudge knows how badly it is needed. Hegnar Rumbleshot supplies the riflemen in the area and has been waiting on the shipment for a long time. Without it, the troops will soon run out of ammo for their shooting practice. Find the lost crate and bring Hegnar his ammunition.",
@@ -15077,6 +15482,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Fire Plume Forged",
             ["zone"] = "Tanaris",
         },
+        [5803] = {
+            ["chain"] = {
+                ["prev"] = 5801,
+            },
+            ["narrative"] = "Only the signet is still missing from the key, and Alchemist Arbington knows where to find it. Araj the Summoner, the lich of Andorhal, knew the way into Scholomance, and his scarab carries that knowledge. Destroy Araj among the ruins of the city and bring back Araj's Scarab. Along the way, you will break his hold over Andorhal as well.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Araj's Scarab",
+            ["zone"] = "the Western Plaguelands",
+        },
         [5804] = {
             ["chain"] = {
                 ["prev"] = 5802,
@@ -15371,6 +15786,27 @@ WayfarersTale.RegisterDataPack("enUS", {
                 ["prev"] = 5901,
             },
             ["narrative"] = "Mickey Levine now has termites aplenty. Take the reinforced barrel to the Northridge Lumber Mill south of Hearthglen and set it somewhere raised in the middle of the mill, a crate perhaps. Once the barrel is open, the termites will do the rest.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Plague Upon Thee",
+            ["zone"] = "the Western Plaguelands",
+        },
+        [5903] = {
+            ["chain"] = {
+                ["next"] = 5904,
+            },
+            ["narrative"] = "Nathaniel Dumah is tired of trying to drive out the Scarlet Crusade by force of arms. Instead, he wants to strike at the lumber mill whose timber the Crusaders depend on. For that he needs termites that can withstand the plague. Take his empty termite jar to the termite mounds in the Plaguewood, in the Eastern Plaguelands, and gather one hundred Plagueland Termites.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Plague Upon Thee",
+            ["zone"] = "the Western Plaguelands",
+        },
+        [5904] = {
+            ["chain"] = {
+                ["next"] = 6389,
+                ["prev"] = 5903,
+            },
+            ["narrative"] = "The termites are packed into a barrel, and Nathaniel Dumah is ready for the next step. Carry the barrel into the Northridge Lumber Mill, where the Scarlet Crusade works its timber, and find a suitable spot for it in the middle of the site. Rather than storming the Crusade's walls, you will be striking at the supplies it cannot do without.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "A Plague Upon Thee",
@@ -16106,6 +16542,38 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Swift Message",
             ["zone"] = "Westfall",
         },
+        [6184] = {
+            ["chain"] = {
+                ["next"] = 6185,
+                ["prev"] = 6183,
+            },
+            ["narrative"] = "Master Mathias Shaw, master of SI:7, sends you to the Western Plaguelands. Several of his agents never returned from an assignment, and one name keeps turning up in the reports: the \"Blightcaller.\" His contact Flint Shadowmore works out of Chillwind Camp. Travel there and report to him; he knows more about the matter and has a task waiting for you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Flint Shadowmore",
+            ["zone"] = "the Western Plaguelands",
+        },
+        [6185] = {
+            ["chain"] = {
+                ["next"] = 6186,
+                ["prev"] = 6184,
+            },
+            ["narrative"] = "Flint Shadowmore has little good news: there is no trace of the agents Fredo, Turyen and Rutger. Scour the Eastern Plaguelands for clues about the \"Blightcaller\" and the missing three. If you find any of their SI:7 insignias, bring them back to him. They would identify whatever remains you come across and finally give Flint certainty about how their mission ended.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Eastern Plagues",
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [6187] = {
+            ["chain"] = {
+                ["prev"] = 6186,
+            },
+            ["narrative"] = "The truth about the \"Blightcaller\" has struck Highlord Bolvar Fordragon hard. Nathanos Blightcaller, once a ranger lord and a strategist of the Alliance, now serves the Forsaken, and Stormwind cannot allow it. Assemble an army, march into the Eastern Plaguelands and assault Nathanos. The Horde will defend him with their lives, and his own skill makes him a dangerous foe.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Order Must Be Restored",
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [619] = {
             ["narrative"] = "Captain Smotts' ruined lifeboat lies on the shore. This is where the bait goes: barbecued buzzard wings and junglevine wine, the food and drink Negolash craves. Lay them out in the boat and be ready.",
             ["review"] = "checked",
@@ -16560,6 +17028,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Gryth Thurden",
             ["zone"] = "Loch Modan",
+        },
+        [6389] = {
+            ["chain"] = {
+                ["prev"] = 5904,
+            },
+            ["narrative"] = "The Termite Barrel stands in the heart of the Northridge Lumber Mill. All that is missing is a crowbar to pry it open. Set the termites loose so they can eat their way through the Crusade's timber, and make sure you are gone before they come for you too. Afterward, bring the empty barrel back to Nathaniel Dumah at Chillwind Camp.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Plague Upon Thee",
+            ["zone"] = "the Western Plaguelands",
         },
         [639] = {
             ["chain"] = {
@@ -21547,6 +22025,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Shifty Merchant",
             ["zone"] = "Tanaris",
         },
+        [8929] = {
+            ["chain"] = {
+                ["next"] = 8945,
+                ["prev"] = 8926,
+            },
+            ["narrative"] = "Anthion Harmon is said to have died at the gates of Stratholme while trying to get inside. Deliana gives you a goblin's invention, an Extra-Dimensional Ghost Revealer that supposedly lets you see spirits. Use it at the entrance to Stratholme and try to speak with Anthion Harmon. If the device works as promised, you may learn what he knew.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "In Search of Anthion",
+            ["zone"] = "the Eastern Plaguelands",
+        },
         [893] = {
             ["narrative"] = "The quilboar are making better and better weapons, though they are said to have no skilled smiths. Tatternack Steelforge wants to study some of them to understand their technique and put it to use for the Horde.",
             ["review"] = "checked",
@@ -22101,6 +22590,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Solomon's Law",
             ["zone"] = "the Redridge Mountains",
+        },
+        [9121] = {
+            ["narrative"] = "Naxxramas, the Scourge's citadel, hovers above the Eastern Plaguelands, and wards seal its portal. Archmage Angela Dosantos has adapted a Kirin Tor spell to hide you from those wards. It does not come cheap: since you are only honored with the Argent Dawn, she asks for five Arcane Crystals, two Nexus Crystals, a Righteous Orb and sixty gold pieces. More trusted allies pay less.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Dread Citadel - Naxxramas",
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [9122] = {
+            ["narrative"] = "Anyone who would enter Naxxramas must be concealed from the wards on the citadel's portal. Archmage Angela Dosantos knows the cloaking spell required, an adaptation of Kirin Tor magic. Because you have proven a devoted ally to the Argent Dawn, the Dawn will cover part of the cost. You only need to bring two Arcane Crystals, one Nexus Crystal and thirty gold pieces.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Dread Citadel - Naxxramas",
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [9123] = {
+            ["narrative"] = "The portal of Naxxramas is wrapped in wards that turn away any intruder. Archmage Angela Dosantos can hide you from them with an adapted Kirin Tor spell. For most, this service is costly, but the Argent Dawn holds you in the highest regard for your tireless service. So the archmage asks nothing of you and grants you the arcane cloaking free of charge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Dread Citadel - Naxxramas",
+            ["zone"] = "the Eastern Plaguelands",
         },
         [913] = {
             ["chain"] = {
@@ -23002,6 +23512,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Wrath of Rath'mael",
             ["zone"] = "the Ruins of Lordaeron",
         },
+        [92432] = {
+            ["chain"] = {
+                ["next"] = 92458,
+            },
+            ["narrative"] = "Emissary Jacques brings troubling news: in Dalaran, the ley lines have been disrupted, and the city's magical constructs are turning on their masters. The council is trying to keep the crisis quiet, but the mages are already overwhelmed. Archmage Modera needs outside help, whether the council likes it or not. Her image is waiting for you near the city.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "An Alarming Request",
+            ["zone"] = "the Alterac Mountains",
+        },
         [92433] = {
             ["narrative"] = "Tinkering is hungry work, and Hnaz Blunderflame has been living on trail rations for far too long. There are plenty of stags around Elderwild, though, and a good cook can turn their meat into something worth eating. Hnaz is craving savory stag sliders, six of them, hot from the pan. If you can cook, hunt a few stags, fire up a pan and bring the sliders back to Elderwild.",
             ["review"] = "checked",
@@ -23025,6 +23545,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Blight No More",
             ["zone"] = "Mount Hyjal",
+        },
+        [92459] = {
+            ["chain"] = {
+                ["prev"] = 92458,
+            },
+            ["narrative"] = "The disruption is contained, Dalaran is slowly calming, and the wards can be eased. Whether the council will approve of Modera quietly calling in outside help is another matter. The Image of Archmage Modera asks you to carry the arcane mote to Archmage Celindra in the city and deliver the good news to her in person.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Friend of the Kirin Tor",
+            ["zone"] = "the Alterac Mountains",
         },
         [92460] = {
             ["chain"] = {
@@ -27321,6 +27851,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Unwelcome Guests",
             ["zone"] = "the Barrens",
         },
+        [95534] = {
+            ["narrative"] = "In your hands lies a scorched note. Someone writes of bellows in Strahnbrad that move when no one is watching, and of great power said to be hidden there. Whether it is just a rumor or something more, you will only know if you look for yourself. Solve the mystery of Strahnbrad, then report your findings to Shara Blazen in Hillsbrad.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Strahnbrad Mystery",
+            ["zone"] = "the Alterac Mountains",
+        },
         [95561] = {
             ["chain"] = {
                 ["next"] = 95913,
@@ -27625,6 +28162,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Stemming the Demon Tide",
             ["zone"] = "Mount Hyjal",
+        },
+        [95798] = {
+            ["chain"] = {
+                ["prev"] = 95788,
+            },
+            ["narrative"] = "The I'lalai fetishes you took from the trolls of the Drowned City have Loremaster Dibbs puzzled. Woven into them is a magic far beyond his learning. Anyone hoping to understand it needs the scholars of Dalaran. Bring one of the fetishes to Abra Cadabra; in the city of the Kirin Tor, they know a thing or two about such matters.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Web of Magic",
+            ["zone"] = "the Alterac Mountains",
         },
         [958] = {
             ["narrative"] = "In Ameth'Aran, the spirits of the Highborne still cling to the magical relics of their ruined city. Thundris Windweaver considers these objects dangerous, for this very kind of magic once brought ruin upon the place. Gather seven Highborne Relics from the ruins and bring them to Auberdine so Thundris can destroy them before they cause new harm.",
@@ -28663,6 +29210,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Rest Without Pain",
             ["zone"] = "Mount Hyjal",
+        },
+        [9664] = {
+            ["narrative"] = "The Alliance means to gain a lasting foothold in the Eastern Plaguelands. Emmisary Whitebeard plans to seize the old towers of Lordaeron and rebuild them as outposts: Crown Guard Tower, Eastwall Tower, Northpass Tower and Plaguewood Tower. Capture them all, then return to him at Light's Hope Chapel. Every tower held adds to the pressure on the Forsaken in the west.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Establishing New Outposts",
+            ["zone"] = "the Eastern Plaguelands",
         },
         [9665] = {
             ["narrative"] = "Forsaken agents have learned that the Alliance plans to set up bases in the abandoned towers of the Eastern Plaguelands. That cannot be allowed on the Forsaken's eastern border. Capture the Crown Guard, Eastwall, Northpass and Plaguewood towers, then return to Emmisary Gormok at Light's Hope Chapel.",
@@ -29902,6 +30456,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Argent Arbiter",
+            ["zone"] = "the Eastern Plaguelands",
+        },
+        [97987] = {
+            ["chain"] = {
+                ["prev"] = 98109,
+            },
+            ["narrative"] = "Adon has told you what he witnessed near his home on the road to Quel'Thalas: elven ballistae, collapsing cliffs, shouts about a traitor. News like this must not fade away in the Plaguelands. The High Order in Stormwind City needs to hear of it. Take the high elf's account to Saera Wirraway, whom you will find in the city's Park.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stormwind's High Order",
             ["zone"] = "the Eastern Plaguelands",
         },
         [97988] = {
