@@ -54,6 +54,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:11515"] = "Corrupted Soul Shard",
         ["item:11516"] = "Cenarion Plant Salve",
         ["item:11522"] = "Silver Totem of Aquementas",
+        ["item:11590"] = "Mechanical Repair Kit",
+        ["item:11674"] = "Jadefire Felbind",
         ["item:11829"] = "Un'Goro Ash",
         ["item:11835"] = "Gorishi Queen Brain",
         ["item:11837"] = "Gorishi Scent Gland",
@@ -76,6 +78,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:12363"] = "Arcane Crystal",
         ["item:12366"] = "Thick Yeti Fur",
         ["item:12402"] = "Ancient Egg",
+        ["item:12524"] = "Blue-feathered Amulet",
+        ["item:12525"] = "Jaron's Supplies",
         ["item:12530"] = "Spire Spider Egg",
         ["item:1256"] = "Crystal Kelp Frond",
         ["item:1260"] = "Tharil'zun's Head",
@@ -146,6 +150,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:18335"] = "Pristine Black Diamond",
         ["item:18336"] = "Gauntlet of Gordok Might",
         ["item:18412"] = "Core Fragment",
+        ["item:18540"] = "Sealed Reliquary of Purity",
         ["item:18562"] = "Elementium Ore",
         ["item:18704"] = "Mature Blue Dragon Sinew",
         ["item:18705"] = "Mature Black Dragon Sinew",
@@ -194,6 +199,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:220213"] = "Fel Lifeblood",
         ["item:220214"] = "Infernal Chain Link",
         ["item:22056"] = "Brazier of Beckoning",
+        ["item:22201"] = "Reliquary of Purity",
         ["item:22216"] = "Venoxis's Venom Sac",
         ["item:22217"] = "Kurinnaxx's Venom Sac",
         ["item:22224"] = "Jeering Spectre's Essence",
@@ -310,6 +316,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:273008"] = "Fel-Slime Ooze",
         ["item:273050"] = "Blackmaw Pouch",
         ["item:273181"] = "Crystalline Silk",
+        ["item:273642"] = "Ring of the Fallen Soldier",
+        ["item:273772"] = "Blackthorne Intelligence",
         ["item:274028"] = "Blood Red Bandana",
         ["item:274029"] = "Ornate Shackle Key",
         ["item:274396"] = "Fel Ash Experimentation Notes",
@@ -443,6 +451,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:5414"] = "Grizzled Scalp",
         ["item:5533"] = "Ilkrud Magthrull's Tome",
         ["item:5535"] = "Compendium of the Fallen",
+        ["item:5646"] = "Vial of Blessed Water",
         ["item:5739"] = "Barbaric Harness",
         ["item:5860"] = "Legacy of the Aspects",
         ["item:5861"] = "Beginnings of the Undead Threat",
@@ -514,8 +523,11 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10266"] = "Ug'thok",
         ["npc:10267"] = "Tinkee Steamboil",
         ["npc:10296"] = "Vaelan",
+        ["npc:10300"] = "Ranshalla",
+        ["npc:10301"] = "Jaron Stoneshaper",
         ["npc:10302"] = "Krakle",
         ["npc:10303"] = "Storm Shadowhoof",
+        ["npc:10304"] = "Aurora Skycaller",
         ["npc:10305"] = "Umi Rumplesnicker",
         ["npc:10306"] = "Trull Failbane",
         ["npc:10307"] = "Witch Doctor Mau'ari",
@@ -536,11 +548,13 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10638"] = "Kanati Greycloud",
         ["npc:10645"] = "Thalia Amberhide",
         ["npc:10646"] = "Lakota Windsong",
+        ["npc:10648"] = "Xavaric",
         ["npc:10665"] = "Junior Apothecary Holland",
         ["npc:10666"] = "Gordo",
         ["npc:10667"] = "Chromie",
         ["npc:10678"] = "Plagued Hatchling",
         ["npc:1068"] = "Gorn",
+        ["npc:10684"] = "Remorseful Highborne",
         ["npc:1070"] = "Deputy Feldon",
         ["npc:1071"] = "Longbraid the Grim",
         ["npc:1072"] = "Roggo Harlbarrow",
@@ -576,6 +590,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10920"] = "Kelek Skykeeper",
         ["npc:10921"] = "Taronn Redfeather",
         ["npc:10922"] = "Greta Mosshoof",
+        ["npc:10924"] = "Ivy Leafrunner",
         ["npc:10926"] = "Pamela Redpath",
         ["npc:10927"] = "Marlene Redpath",
         ["npc:10929"] = "Haleh",
@@ -601,6 +616,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11057"] = "Apothecary Dithers",
         ["npc:11063"] = "Carlin Redpath",
         ["npc:11072"] = "Kitta Firewind",
+        ["npc:11079"] = "Wynd Nightchaser",
         ["npc:11118"] = "Innkeeper Vizzie",
         ["npc:11140"] = "Egan",
         ["npc:11188"] = "Evie Whirlbrew",
@@ -964,6 +980,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2317"] = "Elysa",
         ["npc:232"] = "Farmer Ray",
         ["npc:2324"] = "Blackwood Windtalker",
+        ["npc:2329"] = "Michelle Belle",
         ["npc:233"] = "Farmer Saldean",
         ["npc:2335"] = "Magistrate Burnside",
         ["npc:234"] = "Gryan Stoutmantle",
@@ -1019,22 +1036,28 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:248366"] = "Fraxinus",
         ["npc:248367"] = "Hyacinth",
         ["npc:248415"] = "Tordrin Sternblade",
+        ["npc:248419"] = "Mirt",
         ["npc:2486"] = "Fin Fizracket",
         ["npc:2487"] = "Fleet Master Seahorn",
         ["npc:2488"] = "Deeg",
         ["npc:2490"] = "First Mate Crazz",
+        ["npc:249052"] = "Witherbeard",
         ["npc:2491"] = "Whiskey Slim",
         ["npc:249228"] = "Fleshflay Ravener",
+        ["npc:249234"] = "Johun \"Punchy\" Dillas",
         ["npc:249235"] = "Kaylaena Springwhisper",
         ["npc:249247"] = "Forgotten Soldier",
         ["npc:2493"] = "Dizzy One-Eye",
         ["npc:249363"] = "Yala Windwatcher",
         ["npc:2494"] = "Privateer Bloads",
         ["npc:2495"] = "Drizzlik",
+        ["npc:249549"] = "Fenwick Togglespring",
+        ["npc:249550"] = "Wennzut Togglespring",
         ["npc:2496"] = "Baron Revilgaz",
         ["npc:2497"] = "Nimboya",
         ["npc:2498"] = "Crank Fizzlebub",
         ["npc:249853"] = "Lorekeeper Nok",
+        ["npc:249968"] = "Hnaz Blunderflame",
         ["npc:2500"] = "Captain Hecklebury Smotts",
         ["npc:2501"] = "\"Sea Wolf\" MacKinley",
         ["npc:2502"] = "\"Shaky\" Phillipe",
@@ -1123,6 +1146,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:254572"] = "Malevolent Marigold",
         ["npc:254578"] = "Mithera",
         ["npc:2546"] = "Fleet Master Firallon",
+        ["npc:254644"] = "Personal Survival Pack",
         ["npc:254656"] = "Magister Kirandis",
         ["npc:254674"] = "Woodwyrd",
         ["npc:254717"] = "Vindael",
@@ -1133,6 +1157,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2550"] = "Captain Stillwater",
         ["npc:255009"] = "Veteran of the Third War",
         ["npc:255038"] = "Veteran of the Third War",
+        ["npc:255151"] = "Rhylin Stonethorn",
         ["npc:255191"] = "Veteran of the Third War",
         ["npc:255305"] = "Veteran of the Third War",
         ["npc:255486"] = "Historian Biraxas",
@@ -1266,6 +1291,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:264082"] = "Broodmother Valraxx",
         ["npc:264089"] = "Eluneth",
         ["npc:264306"] = "Awakened Fel Ash Slime",
+        ["npc:264508"] = "Blackthorne Courier",
         ["npc:264521"] = "Daythor Brellan",
         ["npc:264795"] = "Marn Euhorn",
         ["npc:264867"] = "Ghansurok",
@@ -1281,10 +1307,12 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:265788"] = "Kal'tinzan",
         ["npc:265812"] = "Eleanor Shackleton",
         ["npc:265862"] = "Enho Runehoof",
+        ["npc:265866"] = "Trigg Ironhand",
         ["npc:265895"] = "Maruke",
         ["npc:266"] = "Wiley the Black",
         ["npc:266484"] = "Morbin Lightbane",
         ["npc:266802"] = "Thark Gorax",
+        ["npc:266803"] = "Quintus Wainworth",
         ["npc:266881"] = "Pa'zula",
         ["npc:266940"] = "Turroc",
         ["npc:267"] = "Clerk Daltry",
@@ -1791,6 +1819,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:7876"] = "Tran'rek",
         ["npc:7881"] = "Stoley",
         ["npc:7882"] = "Security Chief Bilgewhizzle",
+        ["npc:7916"] = "Erelas Ambersky",
         ["npc:7918"] = "Stone Watcher of Norgannon",
         ["npc:7941"] = "Mardrack Greenwell",
         ["npc:7952"] = "Zjolnir",
@@ -1872,18 +1901,21 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:9316"] = "Wenikee Boltbucket",
         ["npc:9317"] = "Rilli Greasygob",
         ["npc:9376"] = "Blazerunner",
+        ["npc:9454"] = "Xavathras",
         ["npc:9459"] = "Cyrus Therepentous",
         ["npc:9500"] = "Mistress Nagmara",
         ["npc:9503"] = "Private Rocknot",
         ["npc:951"] = "Brother Paxton",
         ["npc:9518"] = "Rakaiah",
         ["npc:952"] = "Brother Neals",
+        ["npc:9528"] = "Arathandris Silversky",
         ["npc:9529"] = "Maybess Riverbreeze",
         ["npc:9536"] = "Maxwort Uberglint",
         ["npc:9544"] = "Yuka Screwspigot",
         ["npc:955"] = "Sergeant De Vries",
         ["npc:9563"] = "Ragged John",
         ["npc:9568"] = "Overlord Wyrmthalak",
+        ["npc:9598"] = "Arei",
         ["npc:9618"] = "Karna Remtravel",
         ["npc:9619"] = "Torwa Pathfinder",
         ["npc:9620"] = "Dreka'Sur",
@@ -9793,11 +9825,68 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Proving Allegiance",
             ["zone"] = "Tirisfal Glades",
         },
+        [4101] = {
+            ["narrative"] = "Arathandris Silversky knows how to heal the sickened plants of Felwood, but she shares that knowledge only with those who prove their commitment. Some of the forest's creatures are beyond saving, like the corrupted tree elementals in the north. Their sap, Blood Amber, holds the very corruption she wants to study. Bring her fifteen pieces of it, and she will put them to good use.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Cleansing Felwood",
+            ["zone"] = "Felwood",
+        },
         [4102] = {
             ["narrative"] = "Maybess Riverbreeze of the Emerald Circle knows how to heal the corrupted plants of Felwood, but she shares that knowledge only with people she trusts. Prove that you truly mean to help the Cenarion Circle: bring her Blood Amber, the sap of the Warpwood elementals in the caverns to the north. She wants to study the corruption in it and make salves against it.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Cleansing Felwood",
+            ["zone"] = "Felwood",
+        },
+        [4103] = {
+            ["chain"] = {
+                ["prev"] = 4101,
+            },
+            ["narrative"] = "With the Cenarion beacon in your pack, the beasts you slay in Felwood reveal something hidden: corrupted soul shards. Grim as they are, Arathandris Silversky can process them into a reagent for Cenarion plant salve. Bring her the shards, and she will hand you finished salve in return, ready to restore the forest's sickened plants. Even the hunt can help heal the woods.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Salve via Hunting",
+            ["zone"] = "Felwood",
+        },
+        [4104] = {
+            ["chain"] = {
+                ["prev"] = 4101,
+            },
+            ["narrative"] = "If you mine in Felwood with the Cenarion beacon, you notice something in the ore veins: tainted vitriol, the forest's corruption seeped into stone. Arathandris Silversky can purify it and turn it into a reagent for plant salve. Bring her what you dig up, and she will trade you salve to heal the sick plants of the woods. Poison from the earth becomes medicine.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Salve via Mining",
+            ["zone"] = "Felwood",
+        },
+        [4105] = {
+            ["chain"] = {
+                ["prev"] = 4101,
+            },
+            ["narrative"] = "When you gather herbs in Felwood with the Cenarion beacon, it reveals Fel Creep, a residue of corruption clinging to the forest's plants. Thanks to her research, Arathandris Silversky can purify it into a base for plant salve. Bring her what you collect, and she will give you salve in exchange, so that the very taint you harvest helps cure the sickened growth around you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Salve via Gathering",
+            ["zone"] = "Felwood",
+        },
+        [4106] = {
+            ["chain"] = {
+                ["prev"] = 4101,
+            },
+            ["narrative"] = "When you skin the beasts of Felwood with the Cenarion beacon at hand, you find patches of tainted hide that look useless at first glance. Arathandris Silversky knows better: ground into a paste, they become part of the Cenarion plant salve. Bring her the patches, and she will give you finished salve in return, to tend the plants the corruption has made sick.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Salve via Skinning",
+            ["zone"] = "Felwood",
+        },
+        [4107] = {
+            ["chain"] = {
+                ["prev"] = 4101,
+            },
+            ["narrative"] = "This path to healing Felwood needs no beacon at all. The essence left behind when you disenchant magical items makes a potent reagent for plant salve, and Arathandris Silversky gladly accepts it. Bring her a lesser nether essence; even a small amount yields several doses of salve for the sickened plants. Magic unmade in one place helps the forest grow again in another.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Salve via Disenchanting",
             ["zone"] = "Felwood",
         },
         [411] = {
@@ -10105,6 +10194,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Mills Overrun",
             ["zone"] = "Tirisfal Glades",
         },
+        [4261] = {
+            ["chain"] = {
+                ["prev"] = 4442,
+            },
+            ["narrative"] = "The spirit from the flute has taken form: Arei, an ancient whose suffering does not end just because the flute is cleansed. The Legion's corruption clinging to Felwood keeps him from resting. Arei asks you to lead him out of this sick forest to safety. Afterward, travel to Forest Song in eastern Ashenvale and tell Kayneth Stillwind what happened.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ancient Spirit",
+            ["zone"] = "Felwood",
+        },
         [427] = {
             ["chain"] = {
                 ["next"] = 370,
@@ -10378,6 +10477,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Assault on Fenris Isle",
             ["zone"] = "Silverpine Forest",
         },
+        [4421] = {
+            ["narrative"] = "Eridan Bluewind wants to heal Felwood, but the Jadefire satyrs spread their corruption among its creatures faster than she can mend it. As long as they roam free, the forest cannot recover. She asks you to strike at their camp: slay eleven felsworn, nine shadowstalkers and nine rogues, and bring down their leader, Xavathras. Then return to her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Corruption of the Jadefire",
+            ["zone"] = "Felwood",
+        },
         [443] = {
             ["chain"] = {
                 ["next"] = 444,
@@ -10398,6 +10504,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Rot Hide Origins",
             ["zone"] = "Silverpine Forest",
+        },
+        [4441] = {
+            ["chain"] = {
+                ["prev"] = 939,
+            },
+            ["narrative"] = "Eridan Bluewind has studied the flute and recognized its wood: it was carved from an ancient, a protector of the forest whose spirit remains bound inside it and tormented. Eridan wants to try to set it free. For that she needs blessed water from the Temple of the Moon in Darnassus. Take her empty vial there, fill it at the temple and bring back the Vial of Blessed Water.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Felbound Ancients",
+            ["zone"] = "Felwood",
+        },
+        [4442] = {
+            ["chain"] = {
+                ["prev"] = 4441,
+            },
+            ["narrative"] = "With the blessed water from Elune's temple, Eridan Bluewind sets to work on the flute. She means to cleanse it and end the suffering of the spirit trapped inside, and she prays that the goddess will guide her hands. Stay close and wait a moment while she works. Whatever happens next is up to Elune as much as to Eridan.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Purified!",
+            ["zone"] = "Felwood",
         },
         [4449] = {
             ["chain"] = {
@@ -11457,12 +11583,44 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Ursal the Mauler",
             ["zone"] = "Teldrassil",
         },
+        [4861] = {
+            ["chain"] = {
+                ["next"] = 4863,
+                ["prev"] = 6604,
+            },
+            ["narrative"] = "Jaron Stoneshaper tells you how the wildkin drove him from his camp after he came too close to something they seemed to guard. He fled empty-handed, leaving behind his supplies and a newly unearthed amulet, and he fears for the companion who stayed behind. Head to southern Winterspring, find the wrecked camp and see what can still be saved.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Enraged Wildkin",
+            ["zone"] = "Winterspring",
+        },
         [4862] = {
             ["narrative"] = "Kibler has customers who are keen on exotic spiders. Bijou was supposed to get him the eggs, but she has not come back from the spire. Collect fifteen Spire Spider Eggs in Blackrock Spire, preferably wherever the spiders are. Kibler pays well and adds a tamed creature on top.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "En-Ay-Es-Tee-Why",
             ["zone"] = "Blackrock Spire",
+        },
+        [4863] = {
+            ["chain"] = {
+                ["next"] = 4864,
+                ["prev"] = 4861,
+            },
+            ["narrative"] = "Jaron's camp is a ruin, and among the debris lies a smashed crate. Whatever the wildkin were after, they tore through it looking for something specific. Scattered belongings point east, toward the spot where Jaron's wagon was left behind. Follow the trail and find the wagon; perhaps more of his things, and some clue to the missing amulet, still lie there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Enraged Wildkin",
+            ["zone"] = "Winterspring",
+        },
+        [4864] = {
+            ["chain"] = {
+                ["prev"] = 4863,
+            },
+            ["narrative"] = "Jaron's wagon lies wrecked in the snow, his supplies scattered all around it. Gather up what you can, but the Blue-feathered Amulet is nowhere to be found. The wildkin nearby must have taken it. Search among them until you recover the amulet, then bring it and Jaron's Supplies back to Jaron Stoneshaper, who will be glad to see both again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Enraged Wildkin",
+            ["zone"] = "Winterspring",
         },
         [4865] = {
             ["chain"] = {
@@ -11561,6 +11719,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Bounty: Gnarlpine Furbolg",
             ["zone"] = "Teldrassil",
         },
+        [4901] = {
+            ["chain"] = {
+                ["prev"] = 979,
+            },
+            ["narrative"] = "Ranshalla believes the old torches and ancient inscriptions will open the way to the Altar of Elune. She needs your help: stand by her as she recites the old words, and protect her from anything that tries to stop her. If she succeeds, carry word of your findings to Erelas Ambersky in Rut'theran Village. The altar has been silent for a very long time, and no one knows what it still holds.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Guardians of the Altar",
+            ["zone"] = "Winterspring",
+        },
+        [4902] = {
+            ["chain"] = {
+                ["prev"] = 4901,
+            },
+            ["narrative"] = "Erelas Ambersky listens to your account of the altar with growing excitement and decides at once that it must go higher. What you learned about the wildkin is too important to stay with a single druid in Rut'theran. Go to Arch Druid Fandral Staghelm in Darnassus and tell him everything that happened at the altar, so that the archdruid can judge what it means.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Wildkin of Elune",
+            ["zone"] = "Winterspring",
+        },
         [4903] = {
             ["chain"] = {
                 ["next"] = 4941,
@@ -11577,6 +11755,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Free at Last",
             ["zone"] = "Thousand Needles",
+        },
+        [4906] = {
+            ["chain"] = {
+                ["prev"] = 4421,
+            },
+            ["narrative"] = "The first Jadefire camp has fallen, but Eridan Bluewind has found a second, where more satyrs exploit the corruption their kin have sown. It is led by Xavaric, and as long as it stands, the cleansing of Felwood is only half done. Kill eight hellcallers, eight betrayers and eight tricksters, then deal with Xavaric himself. Return to Eridan once the camp is broken.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Further Corruption",
+            ["zone"] = "Felwood",
         },
         [4907] = {
             ["chain"] = {
@@ -12873,12 +13061,65 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Houses of the Holy",
             ["zone"] = "Stratholme",
         },
+        [5244] = {
+            ["chain"] = {
+                ["next"] = 5245,
+                ["prev"] = 5249,
+            },
+            ["narrative"] = "Wynd Nightchaser tells you of Kel'Theril, a ruin by a frozen lake where Highborne once tried to seize a relic's power and paid dearly for it; their spirits are bound there still. For the full history, Wynd sends you to Jaron Stoneshaper, a dwarf here in Starfall Village who has recently been to the site. He knows what went wrong in that disastrous ritual.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Ruins of Kel'Theril",
+            ["zone"] = "Winterspring",
+        },
+        [5245] = {
+            ["chain"] = {
+                ["next"] = 5246,
+                ["prev"] = 5244,
+            },
+            ["narrative"] = "Jaron Stoneshaper explains that the spirits of Kel'Theril still search for the pieces of the relic that cursed them. Four fragments lie buried beneath the ice, and Jaron lends you his pick to dig them out. Once you have all four, take them not to him but to Aurora Skycaller in the Eastern Plaguelands; she understands such artifacts better than any dwarf with a pick.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Troubled Spirits of Kel'Theril",
+            ["zone"] = "Winterspring",
+        },
+        [5249] = {
+            ["chain"] = {
+                ["next"] = 5244,
+            },
+            ["narrative"] = "Ivy Leafrunner has heard of elven ruins and old secrets in Winterspring, but her work keeps her bound to Felwood. Someone else will have to look into them. She sends you north to Starfall Village, where Wynd Nightchaser knows the frozen land better than most and can guide you. Dress warmly; after the sickly forest, the snows of Winterspring are a sharp change.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "To Winterspring!",
+            ["zone"] = "Felwood",
+        },
         [5251] = {
             ["narrative"] = "To Duke Nicholas Zverenhoff, zeal without measure is dangerous, and the Scarlet Crusade has killed countless innocents in the name of the Light. In Stratholme, Archivist Galford guards the Crusade's most valued documents. Destroy him and burn the Scarlet Archive, and years of the Crusade's intelligence will go up in smoke.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "The Archivist",
             ["zone"] = "Stratholme",
+        },
+        [5252] = {
+            ["chain"] = {
+                ["next"] = 5253,
+                ["prev"] = 5248,
+            },
+            ["narrative"] = "A spirit of Kel'Theril appears before you, no longer raging but full of regret. The Remorseful Highborne admits the folly of its people and finds comfort in seeing the Crystal of Zin-Malor recovered. Yet the relic cannot stay here; it needs a proper resting place. Return to Wynd Nightchaser in Starfall Village and ask where the crystal should be taken now.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Remorseful Highborne",
+            ["zone"] = "Winterspring",
+        },
+        [5253] = {
+            ["chain"] = {
+                ["prev"] = 5252,
+            },
+            ["narrative"] = "The temple at Kel'Theril can no longer hold the Crystal of Zin-Malor, and its power needs capable hands that will not abuse it. Wynd Nightchaser has thought it over and names the safest home: with Arch Druid Fandral Staghelm in Darnassus. Carry the restored relic there and deliver it to the archdruid personally. After all the grief this crystal has caused, it deserves a careful keeper.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Crystal of Zin-Malor",
+            ["zone"] = "Winterspring",
         },
         [526] = {
             ["chain"] = {
@@ -13407,6 +13648,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Free Knot!",
             ["zone"] = "Dire Maul",
+        },
+        [5526] = {
+            ["chain"] = {
+                ["prev"] = 5527,
+            },
+            ["narrative"] = "With the reliquary in hand, Rabine Saturna can finally send you after the Felvine itself. In the eastern reaches of Dire Maul, once Eldre'Thalas, Alzzin the Wildshaper has twisted what was once a source of fertility into a corrupted vine. You will likely have to defeat Alzzin to reach it. Take a shard, seal it inside the reliquary at once, and bring the Sealed Reliquary of Purity back to Nighthaven.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Shards of the Felvine",
+            ["zone"] = "Moonglade",
+        },
+        [5527] = {
+            ["chain"] = {
+                ["next"] = 5526,
+            },
+            ["narrative"] = "Rabine Saturna wants a sample of the Felvine, a corrupted growth in Dire Maul, but no one should carry such a thing unprotected. It needs a container that shields whoever bears it. Years ago a Reliquary of Purity was kept at Southwind Village in Silithus; today the place lies in ruins. Search its ruins, and if the reliquary survived, bring it back to Rabine in Nighthaven.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Reliquary of Purity",
+            ["zone"] = "Moonglade",
         },
         [5528] = {
             ["narrative"] = "King Gordok has fallen, and to the ogres of Dire Maul you are now the new boss. Stomper Kreeg, who serves the Gordok their brews, wants to stay on your good side and offers you free samples of his best drinks. They are supposed to make you stronger and give you a fine buzz on top.",
@@ -14396,6 +14657,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Book of the Ancients",
             ["zone"] = "Desolace",
+        },
+        [6028] = {
+            ["narrative"] = "Gregor Greystone represents the Argent Dawn in Everlook and has a report ready on the state of Winterspring. It must reach Argent Officer Pureheart at Chillwind Camp in the Western Plaguelands, where the Dawn keeps watch against the Scourge. Carry the report there and hand it over in person. The officer may well have more work for someone willing to make such a long journey.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Everlook Report",
+            ["zone"] = "Winterspring",
         },
         [6029] = {
             ["narrative"] = "Gregor Greystone represents the Argent Dawn in Everlook, and his progress report has to reach the Bulwark. He needs someone dependable to carry it. Take the Everlook Report to Argent Officer Garush at the Bulwark in the Western Plaguelands. That way you get to know the officer, and he may have more work for you.",
@@ -15853,6 +16121,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Trouble in Winterspring!",
+            ["zone"] = "Winterspring",
+        },
+        [6604] = {
+            ["chain"] = {
+                ["next"] = 4861,
+            },
+            ["narrative"] = "Harlo Wigglesworth has heard troubling news: a camp in Winterspring was found wrecked, apparently torn apart by enraged wildkin. One survivor is said to be resting at Starfall Village. Harlo sends you there to find Jaron Stoneshaper and learn what happened during the attack. If the wildkin have turned this violent, Everlook will want to know why.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Enraged Wildkin",
             ["zone"] = "Winterspring",
         },
         [6605] = {
@@ -19403,6 +19681,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Banner of the Fallen",
             ["zone"] = "Loch Modan",
         },
+        [86611] = {
+            ["narrative"] = "Moss and grime cover the Statue of Malorne, and on it you discover an old bauble. You do not know what it once meant, but the statue is surely older than the corruption around it. The druids have honored Malorne, the Stag Lord, since ancient times. Perhaps someone at Talonbranch Glade knows the story. Take the bauble there and ask around.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stag Lord's Bauble",
+            ["zone"] = "Felwood",
+        },
         [86612] = {
             ["narrative"] = "Fetid slime has eaten away at the stone stag at the bottom of the lake, the Statue of Malorne. Around its worn neck hangs a medallion set with a crystal that still glimmers through the muck. You cannot say what this bauble once meant, but the statue is surely older than the corruption in these waters. Someone at Bloodvenom Post may know the monument's history. Take the medallion there and ask around.",
             ["review"] = "checked",
@@ -20640,6 +20925,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Bodley's Unfortunate Fate",
             ["zone"] = "Blackrock Mountain",
         },
+        [90487] = {
+            ["narrative"] = "Ketharas has lived alone in his cave for a long time, but he is not without friends on the mountain. West of the cave, on the lower slopes of Mount Hyjal, ancients and dryads keep an outpost of their own. The hermit sends you there to find Fraxinus. Those who guard the forest can use a helping hand, and they may be glad to meet someone the hermit trusts.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ancient Allies",
+            ["zone"] = "Mount Hyjal",
+        },
         [905] = {
             ["chain"] = {
                 ["next"] = 3261,
@@ -20661,6 +20953,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Betrayal from Within",
             ["zone"] = "the Barrens",
         },
+        [90647] = {
+            ["chain"] = {
+                ["next"] = 92169,
+            },
+            ["narrative"] = "After much gathering and many strange ingredients, Ketharas has finished his work: the Staff of the Mountain. The hermit stays behind, but the druids at the Summit of Eternity need what the staff can do. Carry it up to Tiala Whitemane and place it in her hands. Ketharas has long kept his distance from the other druids; this gift may say more than any words.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Staff of the Mountain",
+            ["zone"] = "Mount Hyjal",
+        },
         [907] = {
             ["chain"] = {
                 ["next"] = 913,
@@ -20671,6 +20973,24 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Enraged Thunder Lizards",
             ["zone"] = "the Barrens",
+        },
+        [90702] = {
+            ["narrative"] = "Someone has dug at an unmarked grave on the slope, and the earth lies scattered about. Whoever rested here was likely a soldier from the old war for the mountain, and now even this small dignity has been taken. Search the area for what is missing from the grave. If you find the Ring of the Fallen Soldier, bring it to Sefira Everbright at the outpost; someone there may know whose it was.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Disturbed Grave",
+            ["zone"] = "Mount Hyjal",
+        },
+        [90750] = {
+            ["chain"] = {
+                ["next"] = 95218,
+                ["prev"] = 92449,
+            },
+            ["narrative"] = "The undead and raveners around the outpost are dealt with, and Sefira Everbright is pleased. Now Daythor Brellan, a peasant among the survivors, should hear of it too. Sefira asks you to seek him out and tell him the job is done. After everything behind you, it is only a short walk, but who knows whether the peasant already has the next task waiting for you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "More Work?",
+            ["zone"] = "Mount Hyjal",
         },
         [90789] = {
             ["narrative"] = "Through scrying, Archmage Xylem has found a powerful source of magic: a prismatic shell that the creature Scalebeard keeps in his den, a cave by the Bay of Storms. Unable to leave his tower, the archmage asks you to slay Scalebeard and take the Prismatic Shell. Bring it back to the tower atop the cliffs of Azshara. Xylem is eager to learn what the shell can do.",
@@ -20795,6 +21115,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Vek'zol",
             ["zone"] = "the Blasted Lands",
         },
+        [91564] = {
+            ["narrative"] = "Hnaz Blunderflame has more broken gadgets than working ones, and spare parts are almost impossible to find on the mountain. What would help most are two mithril casings and a Mechanical Repair Kit, things only a skilled engineer can make. If you know your way around a workbench, put your skills to use and bring the parts. Hnaz is itching to get tinkering again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Itching for a Fixing",
+            ["zone"] = "Mount Hyjal",
+        },
         [91568] = {
             ["narrative"] = "The beaches of Azshara are not much to look at, says Izvi Gildfizz, but scattered loot lies beneath the sand near the old Highborne ruins. To make sure she profits from the treasure rush either way, she has built her own detecting shovel, the Treasure Trowel 3000. Carry it to the eastern shore, dig wherever it gives a signal and bring back ten Highborne Treasure Fragments. The profits, she assures you, will be split.",
             ["review"] = "checked",
@@ -20875,6 +21202,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Ley of the Land",
             ["zone"] = "Azshara",
+        },
+        [91688] = {
+            ["narrative"] = "The survivors cannot hold out on their own forever. Sefira Everbright believes the druids at the Summit of Eternity should learn about the village and its people, who have lived on the mountain for years with little help. Travel up to the summit and seek out Thisalee Crow. Tell the druids what you have seen here: dead that would not rest, dwindling supplies and stubborn folk who refuse to give up.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "To the Summit of Eternity",
+            ["zone"] = "Mount Hyjal",
         },
         [91696] = {
             ["chain"] = {
@@ -21145,6 +21479,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Demon Hunter's Hunter",
             ["zone"] = "Azshara",
         },
+        [91881] = {
+            ["chain"] = {
+                ["prev"] = 95316,
+            },
+            ["narrative"] = "With the warlocks on the slope driven back, the Curious Crow turns her beady eyes elsewhere. Help is needed on other parts of the mountain too, and she knows just the place: an old outpost to the west, where Sefira Everbright looks after a handful of survivors. Follow the road and meet Sefira there. Watch for the undead along the way; few travelers have come this way in a long time.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Western Post",
+            ["zone"] = "Mount Hyjal",
+        },
         [91883] = {
             ["narrative"] = "In a fight with the Wormwing harpies Skylord Omnuron was ambushed, and a harpy named Zarrat Wormwing snatched Omnuron's Spear. The spear has been in the family for generations and helps channel spells against the harpies. Zarrat is cunning and hard to find among her kin. You are to track her down, kill her and bring the spear back.",
             ["review"] = "checked",
@@ -21245,6 +21589,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Rubble Rummage",
             ["zone"] = "Mount Hyjal",
         },
+        [92014] = {
+            ["chain"] = {
+                ["next"] = 96992,
+                ["prev"] = 92015,
+            },
+            ["narrative"] = "With the skunks gone, Johun \"Punchy\" Dillas can see to his equipment again. Next, though, he needs something unusual: nine tails from the Rustleaf foxes that prowl the woods nearby. Hunt the foxes, collect the tails and bring them back to Johun at his camp. The foxes are quick, so keep your eyes open.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Fox Hole",
+            ["zone"] = "Mount Hyjal",
+        },
+        [92015] = {
+            ["chain"] = {
+                ["next"] = 92014,
+            },
+            ["narrative"] = "Johun \"Punchy\" Dillas has set up camp on the mountain with his gear spread out all around, and the local skunks now consider all of it theirs. Killing them would only leave a stench no one could live with. Instead, chase the animals away from his equipment without harming them, and keep your distance if you can. For a man nicknamed Punchy, Johun is surprisingly gentle about it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Area Denial Skunks",
+            ["zone"] = "Mount Hyjal",
+        },
         [92016] = {
             ["chain"] = {
                 ["prev"] = 92017,
@@ -21268,6 +21633,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Hol'anyee's Big Book of Big Lizards",
             ["zone"] = "Un'Goro Crater",
+        },
+        [92064] = {
+            ["chain"] = {
+                ["next"] = 96559,
+                ["prev"] = 92702,
+            },
+            ["narrative"] = "The sturdy branch reaches Fenwick Togglespring, but his harness is wrapped around a thick limb of the tree. There is only one way down: break that branch and Fenwick drops, hopefully onto something soft. Give it a good whack and be ready to catch a falling gnome.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Tree Free",
+            ["zone"] = "Mount Hyjal",
         },
         [92065] = {
             ["chain"] = {
@@ -21299,6 +21675,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Lost Memento",
             ["zone"] = "Blackmaw Hold",
+        },
+        [92094] = {
+            ["narrative"] = "Wennzut Togglespring watched his brother Fenwick Togglespring drift down under a parachute into the forests of Mount Hyjal, and then lost sight of him entirely. A rocket was clearly involved somewhere, and something clearly went wrong. Wennzut cannot follow, but you can. Head into Hyjal and look for any sign of where Fenwick came down; a gnome dangling from a parachute should be hard to miss.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rocket Gnomes",
+            ["zone"] = "Mount Hyjal",
         },
         [921] = {
             ["chain"] = {
@@ -21397,6 +21780,24 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Paying Back the Pact",
+            ["zone"] = "Mount Hyjal",
+        },
+        [92171] = {
+            ["chain"] = {
+                ["next"] = 92500,
+                ["prev"] = 93773,
+            },
+            ["narrative"] = "What you learned in Moonglade troubles Ketharas. If only the Wild Gods themselves can stand against this magic, then help must come from the sky. At the Shrine of Aviana, the old sanctuary of the demigoddess of birds on Mount Hyjal, Skylord Omnuron still keeps faith with her. Travel there and ask for aid; the hermit hopes Aviana's followers remember old friendships.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Taking to New Heights",
+            ["zone"] = "Mount Hyjal",
+        },
+        [92189] = {
+            ["narrative"] = "In Elderwild, Trigg Ironhand cannot get on with his work while he lacks the right materials. He asks for two dense sharpening stones and two dense grinding stones, the kind a blacksmith makes from dense stone. If you know the smithing trade, or know someone who does, get the stones and bring them to Elderwild. Then Trigg can get back to the grind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Back to the Grind",
             ["zone"] = "Mount Hyjal",
         },
         [922] = {
@@ -21515,6 +21916,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Wrath of Rath'mael",
             ["zone"] = "the Ruins of Lordaeron",
         },
+        [92433] = {
+            ["narrative"] = "Tinkering is hungry work, and Hnaz Blunderflame has been living on trail rations for far too long. There are plenty of stags around Elderwild, though, and a good cook can turn their meat into something worth eating. Hnaz is craving savory stag sliders, six of them, hot from the pan. If you can cook, hunt a few stags, fire up a pan and bring the sliders back to Elderwild.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Now We're Cooking",
+            ["zone"] = "Mount Hyjal",
+        },
         [92446] = {
             ["chain"] = {
                 ["prev"] = 92609,
@@ -21523,6 +21931,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Head Scratcher",
+            ["zone"] = "Mount Hyjal",
+        },
+        [92449] = {
+            ["narrative"] = "Sefira Everbright keeps watch over the survivors' western outpost, and the land around it is sick. Fallen soldiers from the old battle for the mountain have risen again, and flesh-tearing raveners feed on whatever the blight leaves behind. Both must be gone before they reach the camp. Put three of the forgotten soldiers back in the ground and kill twelve raveners. Every one you fell makes the slopes safer for those who still live here.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Blight No More",
             ["zone"] = "Mount Hyjal",
         },
         [92460] = {
@@ -21850,11 +22265,29 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Traitor to the Bloodsail",
             ["zone"] = "Stranglethorn Vale",
         },
+        [92591] = {
+            ["narrative"] = "The fallen around the outpost keep rising, and Sefira Everbright has learned why: in the ruins, a reanimator calls the dead back again and again. Sefira hands you the Survivor's Torch. Use it on the bone pile, and once the reanimator is gone, take the Reanimator's Amulet. Only then will the soldiers buried on this mountain truly stay in the ground.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Final Death",
+            ["zone"] = "Mount Hyjal",
+        },
         [92592] = {
             ["narrative"] = "The survivors on Mount Hyjal cannot get free of the Scourge, for a powerful lich keeps raising the fallen against them. Zet'gan hands you the Survivor's Torch. In the ruins you are to burn the lich's bone pile with it and take the Reanimator's Amulet. Only once the reanimator is gone can the village sleep soundly again.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Final Death",
+            ["zone"] = "Mount Hyjal",
+        },
+        [92593] = {
+            ["chain"] = {
+                ["next"] = 96494,
+                ["prev"] = 96992,
+            },
+            ["narrative"] = "Whatever Johun \"Punchy\" Dillas has been working toward, it starts in Dae'gun, where demons still hold the ruins. Before anyone makes a move, he needs eyes on the place. Slip into Dae'gun, find a high vantage point and take a long look at what the corruption has wrought there. Then come back and report everything to Johun, down to the last detail. A good scout notices what others overlook.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Avalanche of Corruption",
             ["zone"] = "Mount Hyjal",
         },
         [92594] = {
@@ -21894,6 +22327,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Feathers in Flight",
             ["zone"] = "Mount Hyjal",
+        },
+        [92612] = {
+            ["chain"] = {
+                ["next"] = 96209,
+                ["prev"] = 96131,
+            },
+            ["narrative"] = "The corrupted staff and the crow's feather have told Ketharas more than he would like. Whatever could bring down so mighty a creature is beyond what one hermit can face alone. He asks you to travel to Nighthaven in Moonglade and seek out Dendrite Starblaze of the Cenarion Circle. Ask for help in Ketharas' name, and tell the druid everything you have seen on the mountain.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Aid from Moonglade",
+            ["zone"] = "Moonglade",
         },
         [92640] = {
             ["chain"] = {
@@ -22043,6 +22487,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Grand Skyseer",
             ["zone"] = "Zephras Isle",
+        },
+        [92702] = {
+            ["chain"] = {
+                ["next"] = 92064,
+            },
+            ["narrative"] = "You have found Fenwick Togglespring, or rather his parachute, tangled high in a tree with the gnome still hanging from it. He cannot get down on his own, and you cannot simply climb up to him either. What you need is a sturdy branch long enough to reach him. Search the forest floor nearby for one that will not snap.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Branch Out",
+            ["zone"] = "Mount Hyjal",
         },
         [92703] = {
             ["chain"] = {
@@ -22888,6 +23342,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "What They've Done to My Peonies",
             ["zone"] = "Shen'dralas",
         },
+        [93383] = {
+            ["chain"] = {
+                ["prev"] = 96559,
+            },
+            ["narrative"] = "You have found the Personal Survival Pack, but you should not just tear it open. Whatever Fenwick Togglespring packed inside is under pressure, and opening it too soon could bring a nasty surprise. Gnomish engineering rewards patience. Wait until you can open it safely, then see what is inside.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Contents Under Pressure",
+            ["zone"] = "Mount Hyjal",
+        },
         [93394] = {
             ["chain"] = {
                 ["prev"] = 93016,
@@ -22928,6 +23392,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "A Thorn in the Paw",
+            ["zone"] = "Mount Hyjal",
+        },
+        [93422] = {
+            ["narrative"] = "The Blackthorne Pact moves its orders across Mount Hyjal by courier, and Rhylin Stonethorn has learned that one is on the road right now. Whatever she carries could reveal the cult's next steps. Intercept the Blackthorne Courier, put an end to her errand and take the Blackthorne Intelligence from her. Rhylin would very much like to read the Blackthorne's mail before it reaches its intended recipients.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Blackthorne Blackout",
             ["zone"] = "Mount Hyjal",
         },
         [93429] = {
@@ -23326,6 +23797,23 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Firm Response",
             ["zone"] = "Zephras Isle",
         },
+        [93747] = {
+            ["chain"] = {
+                ["prev"] = 95568,
+            },
+            ["narrative"] = "Ketharas has enchanted the untainted seeds you gathered, and now they need soil with a story. On the battlefields of Mount Hyjal, the wrecks of old war machines still rust where they fell. Plant one seed beside the ruined ballista, one by the ruined catapult and one near the ruined flying machine. Where violence once ruled, the hermit wants green life to take root again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Violence Into Verdure",
+            ["zone"] = "Mount Hyjal",
+        },
+        [93759] = {
+            ["narrative"] = "Even a hermit has to eat, and Ketharas has a stew in mind. He needs two cuts of venison from Hyjal stags the taint has not touched, and six scarlet dart tubers dug from the earth. Choose your quarry carefully, for corrupted meat would spoil both the pot and whoever eats from it. Bring back what the mountain offers, and the old druid will share his fire with you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Bounty of Nature",
+            ["zone"] = "Mount Hyjal",
+        },
         [93773] = {
             ["chain"] = {
                 ["next"] = 96930,
@@ -23460,6 +23948,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Work Well Done",
             ["zone"] = "Mount Hyjal",
+        },
+        [939] = {
+            ["chain"] = {
+                ["next"] = 4441,
+            },
+            ["narrative"] = "Among the satyrs you find a flute carved with unsettling patterns: the Flute of Xavaric. Something about it feels wrong, though you cannot say what. The other Jadefire satyrs may carry more clues, so gather five samples of Jadefire Felbind from them. Then take everything to Eridan Bluewind, who watches over the forest in southern Felwood. She can judge whether your unease is justified.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Flute of Xavaric",
+            ["zone"] = "Felwood",
         },
         [93926] = {
             ["chain"] = {
@@ -23681,6 +24179,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Anchors of Zephras",
             ["zone"] = "Zephras Isle",
+        },
+        [94479] = {
+            ["chain"] = {
+                ["next"] = 96796,
+            },
+            ["narrative"] = "A loose cog lies half buried in the Tainted Foothills, its metal still bright beneath the grime. It clearly belongs to something bigger, and someone is surely missing it. You pocket the piece and look around for anyone who might care. The likeliest to know something is Ketharas, the hermit druid who notices much of what happens on these slopes.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "One Person's Trash",
+            ["zone"] = "Mount Hyjal",
         },
         [94480] = {
             ["chain"] = {
@@ -24593,6 +25101,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Blight No More",
             ["zone"] = "Mount Hyjal",
         },
+        [95027] = {
+            ["narrative"] = "Hnaz Blunderflame has an idea, and it needs feathers. Owl feathers, to be exact: light, strong and just right for whatever is taking shape on the workbench. The owls of Mount Hyjal nest in the valley to the south, and their nests hold plenty of feathers. Head down there, gather feathers from the nests and bring them back. And try not to annoy the owls too much.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Feathers in Flight",
+            ["zone"] = "Mount Hyjal",
+        },
         [95033] = {
             ["narrative"] = "Tan'jani has an old friend who can always use a hand: Witch Doctor Uzer'i. He works magic but is also a skilled hunter, just the kind of teacher a budding headhunter needs. He lives at Camp Mojache in Feralas, far across the sea. Travel to him and tell him Tan'jani sent you. The name alone should be enough.",
             ["review"] = "checked",
@@ -24892,6 +25407,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Quarry's Smith",
             ["zone"] = "Dun Morogh",
+        },
+        [95218] = {
+            ["chain"] = {
+                ["next"] = 94832,
+                ["prev"] = 90750,
+            },
+            ["narrative"] = "Daythor Brellan is grateful, but something still weighs on him. His thoughts keep circling back to the same worry, and he would rather not face it alone. He asks you to return to Sefira Everbright at the outpost and report there. Sefira knows the survivors well and may know what can be done.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "More of the Same",
+            ["zone"] = "Mount Hyjal",
         },
         [95219] = {
             ["narrative"] = "Friz Frazzlespark has filled a cask with Powderfuse port and is convinced it is the finest vintage for miles around. A customer at Feathermoon Stronghold in Feralas is already waiting for it: Mardrack Greenwell, who sells food and drink there. The journey is long, and the cask is heavy. Deliver it intact and let no one take a sip along the way. Friz notices that sort of thing immediately.",
@@ -25491,6 +26017,20 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Cut Off the Heads",
             ["zone"] = "Riverglades",
         },
+        [95568] = {
+            ["narrative"] = "Ketharas wants to give something back to the mountain, and that begins with seeds. Not the twisted kind that sprouts from fel-soaked soil, but untainted seeds that still carry the forest's old strength. Search Mount Hyjal for ten of them and bring them to his cave. Amid so much corruption they are rare and hard to find, which is exactly why the hermit treasures every one.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Seeds for a New Season",
+            ["zone"] = "Mount Hyjal",
+        },
+        [95569] = {
+            ["narrative"] = "On the blighted mountain many owl nests are in danger, and Ketharas cannot bear to see the eggs lost. Rescue twelve Hyjal owl eggs and bring them to him. He will see that they are kept warm and safe until the chicks hatch. Every hatchling that survives is a small sign of hope for a forest that has suffered long enough.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Hope for Hatchlings",
+            ["zone"] = "Mount Hyjal",
+        },
         [95599] = {
             ["narrative"] = "The key in your hand is rusted through, as if it had lain underwater for years. Somewhere nearby in Feralas there must be a lock it fits. Water seems the place to begin, perhaps the pool southwest of the camp. Whatever was locked away so carefully may still be waiting for someone.",
             ["review"] = "checked",
@@ -25538,6 +26078,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Bats in the Belfry",
             ["zone"] = "Riverglades",
+        },
+        [95611] = {
+            ["chain"] = {
+                ["prev"] = 93759,
+            },
+            ["narrative"] = "The stew is eaten, but Ketharas is not finished. A druid takes nothing from the wild without giving thanks, and the stags that fed you both deserve respect. He hands you their remains and asks you to bury them at his shrine, returning to the earth what came from it. It is a small, quiet rite, but on this wounded mountain such gestures matter more than ever.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rites of Respect",
+            ["zone"] = "Mount Hyjal",
         },
         [95613] = {
             ["chain"] = {
@@ -25733,6 +26283,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Clear 'em Out",
             ["zone"] = "Riverglades",
+        },
+        [95793] = {
+            ["narrative"] = "Witherbeard has watched the demons of Dae'gun grow bolder. Felguard sentinels stand watch over the ruins, and as long as they hold their posts, the Legion's remnants keep a foothold on Mount Hyjal. Witherbeard wants that tide stemmed. March into Dae'gun and cut down twelve of the sentinels. Every one that falls leaves a gap in the demons' defenses.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Stemming the Demon Tide",
+            ["zone"] = "Mount Hyjal",
         },
         [958] = {
             ["narrative"] = "In Ameth'Aran, the spirits of the Highborne still cling to the magical relics of their ruined city. Thundris Windweaver considers these objects dangerous, for this very kind of magic once brought ruin upon the place. Gather seven Highborne Relics from the ruins and bring them to Auberdine so Thundris can destroy them before they cause new harm.",
@@ -26116,6 +26673,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Rock 'em and Sock 'em",
             ["zone"] = "Riverglades",
+        },
+        [96077] = {
+            ["chain"] = {
+                ["prev"] = 94832,
+            },
+            ["narrative"] = "At last the ring is in your hands, and Daythor Brellan knows exactly where it belongs: with Michelle Belle at the Lion's Pride Inn in Goldshire, far away in Elwynn Forest. For years no one at this cut-off outpost could risk such a journey. You can. Carry the ring across the sea and down the roads of the kingdom, and place it in her hands yourself.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Belle's Ring",
+            ["zone"] = "Mount Hyjal",
         },
         [96078] = {
             ["chain"] = {
@@ -26635,6 +27202,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Fitting End",
             ["zone"] = "Mount Hyjal",
         },
+        [96494] = {
+            ["chain"] = {
+                ["prev"] = 92593,
+            },
+            ["narrative"] = "Your report has given Johun \"Punchy\" Dillas plenty to think about, and now he wants to know where the Blackthorne Pact gets its reinforcements. Somewhere near the entrance to Hyjal Summit, the cultists are said to keep a reinforcement point. Find it and take a good look at what goes on there without getting caught. A storm is gathering over the mountain, and Johun wants to know how fierce it will be.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Gathering Storm",
+            ["zone"] = "Mount Hyjal",
+        },
         [965] = {
             ["chain"] = {
                 ["next"] = 966,
@@ -26644,6 +27221,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Tower of Althalaxx",
             ["zone"] = "Darkshore",
+        },
+        [96529] = {
+            ["chain"] = {
+                ["prev"] = 96494,
+            },
+            ["narrative"] = "What you found at the Blackthorne reinforcement point is too important to sit in a camp on the mountain. Johun \"Punchy\" Dillas bundles the information up carefully and names the one man who must see it: Master Mathias Shaw in Stormwind City. Take the papers to Shaw and let the spymaster decide what the Alliance will do about the Blackthorne Pact.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Shaw Deal",
+            ["zone"] = "Mount Hyjal",
         },
         [96550] = {
             ["chain"] = {
@@ -26663,6 +27250,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Soldier's Solace",
+            ["zone"] = "Mount Hyjal",
+        },
+        [96559] = {
+            ["chain"] = {
+                ["next"] = 93383,
+                ["prev"] = 92064,
+            },
+            ["narrative"] = "Back on solid ground, Fenwick Togglespring dusts himself off and realizes something is missing: his pilot survival kit, lost somewhere during the fall. Fenwick swears it holds everything a stranded pilot could possibly need. Help him search the area around his landing site and find the kit before the forest's wildlife does. Who knows what a gnome might have packed inside.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Supply Drop",
             ["zone"] = "Mount Hyjal",
         },
         [96561] = {
@@ -26724,6 +27322,23 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Burrow Bonding",
             ["zone"] = "Mount Hyjal",
         },
+        [96674] = {
+            ["narrative"] = "Mirt had a small flock to look after, and now six of the sheep have wandered off into the countryside. Out here every animal matters. Round up the strays without harming them and bring them back to Mirt. Sheep are not known for their sense of direction, so some patience will be required.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ewe Wandered Off",
+            ["zone"] = "Mount Hyjal",
+        },
+        [96676] = {
+            ["chain"] = {
+                ["prev"] = 96529,
+            },
+            ["narrative"] = "Master Mathias Shaw reads the Blackthorne information and makes up his mind: the Alliance will not leave this to chance. He hands you a bundle of Alliance equipment meant for Johun \"Punchy\" Dillas and his work on Mount Hyjal. The message is clear: Stormwind is taking this seriously. Carry the equipment back up the mountain and hand it to Johun.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Unsealing Blackthorne Pact",
+            ["zone"] = "Mount Hyjal",
+        },
         [967] = {
             ["chain"] = {
                 ["next"] = 970,
@@ -26748,6 +27363,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "An'she's Radiance",
             ["zone"] = "Maraudon",
+        },
+        [96796] = {
+            ["chain"] = {
+                ["prev"] = 94479,
+            },
+            ["narrative"] = "Ketharas turns the metal piece over in his hands and snorts: gadgets are not his concern, but he knows whose they are. A tinker named Kaylaena Springwhisper keeps a workshop in lower Hyjal and is forever short of parts. Take the spare part to her. She will likely be glad of it, and someone with her skills is a good friend to have on this mountain.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Woods Workshop",
+            ["zone"] = "Mount Hyjal",
         },
         [968] = {
             ["narrative"] = "Among the cultists of Darkshore you have found a worn book titled The Powers Below. Its pages hold instructions for dark worship and sacrifice. An inscription names a shop in Ironforge; perhaps the book came from there, and perhaps someone there will want it. Take it to Gerrig Bonegrip in the Forlorn Cavern of Ironforge.",
@@ -26782,6 +27407,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Farsight Guided",
+            ["zone"] = "Mount Hyjal",
+        },
+        [96833] = {
+            ["narrative"] = "Quintus Wainworth has crossed paths with a chimaera called Ghansurok and is still badly shaken. The beast is aggressive, its bite is venomous, and it hunts across the hills. Quintus fears the next traveler will not be so lucky. Pass the warning on to others on the mountain, starting with Ketharas, the hermit druid in his cave, who knows these slopes better than anyone.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Venom Maws",
             ["zone"] = "Mount Hyjal",
         },
         [96873] = {
@@ -26877,6 +27509,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Luck Be With You",
             ["zone"] = "Winterspring",
+        },
+        [96930] = {
+            ["chain"] = {
+                ["next"] = 96931,
+                ["prev"] = 93773,
+            },
+            ["narrative"] = "Ketharas has heard your news from Moonglade, and he knows who else must hear it: the Curious Crow, the sharp-tongued bird who first sent you his way. She is fickle and full of mischief, but her schemes have served the mountain well so far. Return to the crow and tell her what you have learned. Expect a sarcastic remark or two before she says anything useful.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Capricious Corvid",
+            ["zone"] = "Mount Hyjal",
         },
         [96931] = {
             ["chain"] = {
@@ -27024,6 +27667,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Trail Assist",
+            ["zone"] = "Mount Hyjal",
+        },
+        [96992] = {
+            ["chain"] = {
+                ["next"] = 92593,
+                ["prev"] = 92014,
+            },
+            ["narrative"] = "Johun's next project needs hardware, and that is hard to come by this high up the mountain. The burned-out buildings in the Cradle of Tranquility, though, still hold what the fire left behind. Johun \"Punchy\" Dillas sends you to search the ruins for six metal brackets and thirty nails. It is tedious work among blackened beams, but up here every bent nail counts.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Resupply",
             ["zone"] = "Mount Hyjal",
         },
         [96994] = {
