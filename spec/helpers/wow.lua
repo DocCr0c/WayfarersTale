@@ -19,7 +19,7 @@ end
 local widget = {}
 widget.__index = widget
 local function noop() end
-for _, method in ipairs({ "SetSize", "SetWidth", "SetFrameStrata", "SetToplevel", "SetClampedToScreen",
+for _, method in ipairs({ "SetSize", "SetFrameStrata", "SetToplevel", "SetClampedToScreen",
     "SetMovable", "EnableMouse", "RegisterForDrag", "StartMoving", "StopMovingOrSizing", "SetAllPoints",
     "SetColorTexture", "SetBackdrop", "SetBackdropBorderColor", "SetTextColor", "SetJustifyH", "SetJustifyV",
     "SetScrollChild", "SetFontObject", "SetFontString", "SetVertexColor", "SetWordWrap", "SetOrientation",
@@ -64,6 +64,7 @@ function widget:GetPoint()
     if first then return first[1], first[2], first[3], first[4], first[5] end
 end
 function widget:SetHeight(height) self.height = height end
+function widget:SetWidth(width) self.width = width end
 function widget:SetText(text) self.text = text end
 function widget:GetText() return self.text end
 function widget:SetFont(font, size) self.font, self.fontSize = font, size end

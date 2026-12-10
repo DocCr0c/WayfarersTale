@@ -296,6 +296,17 @@ describe("reading window", function()
         assert.equals(0, scroll.verticalScroll)
     end)
 
+    it("wraps hints and option labels within the parchment", function()
+        local world, Window = window()
+        world.slash("optionen")
+        world.slash("journal")
+        local content = 340 - 2 * 24
+        for _, text in ipairs({ Window.historyEmpty, Window.zone, Window.attachText, Window.zoneCheck.text,
+            Window.companionCheck.text, Window.inspectCheck.text }) do
+            assert.is_true(type(text.width) == "number" and text.width <= content)
+        end
+    end)
+
     it("writes ink without a shadow and frames the text size button", function()
         local world, Window = window()
         world.slash("optionen")
