@@ -625,6 +625,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10506"] = "Kirtonos the Herald",
         ["npc:10537"] = "Cliffwatcher Longhorn",
         ["npc:10539"] = "Hagar Lightninghoof",
+        ["npc:10540"] = "Vol'jin",
         ["npc:10616"] = "Supervisor Raelen",
         ["npc:10637"] = "Malyfous Darkhammer",
         ["npc:10638"] = "Kanati Greycloud",
@@ -887,6 +888,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:14373"] = "Sage Korolusk",
         ["npc:14387"] = "Lothos Riftwaker",
         ["npc:1439"] = "Lord Baurles K. Wishock",
+        ["npc:14392"] = "Overlord Runthak",
         ["npc:14394"] = "Major Mattingly",
         ["npc:1440"] = "Milton Sheaf",
         ["npc:1442"] = "Helgrum the Swift",
@@ -907,6 +909,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:14634"] = "Lookout Captain Lolo Longstriker",
         ["npc:14637"] = "Zorbin Fandazzle",
         ["npc:1470"] = "Ghak Healtouch",
+        ["npc:14720"] = "High Overlord Saurfang",
         ["npc:14721"] = "Field Marshal Afrasiabi",
         ["npc:14731"] = "Lard",
         ["npc:14736"] = "Primal Torntusk",
@@ -1941,6 +1944,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:5636"] = "Gryphon Master Talonaxe",
         ["npc:5637"] = "Roetten Stonehammer",
         ["npc:5638"] = "Kreldig Ungor",
+        ["npc:5639"] = "Craven Drok",
+        ["npc:5640"] = "Keldran",
         ["npc:5641"] = "Takata Steelblade",
         ["npc:5642"] = "Vahlarriel Demonslayer",
         ["npc:5644"] = "Dalinda Malem",
@@ -5539,6 +5544,64 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Fresh Meat",
             ["zone"] = "the Swamp of Sorrows",
+        },
+        [1431] = {
+            ["chain"] = {
+                ["next"] = 1432,
+            },
+            ["narrative"] = "Craven Drok knows that Thrall grew up among humans and understands their ways better than most orcs. Even so, the Alliance deeply distrusts the Horde and believes the orcs still deal with demons. The doings of the Burning Blade only feed that suspicion. There is someone in Orgrimmar who has given this a great deal of thought: Keldran. Craven sends you to him to hear what he has in mind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Alliance Relations",
+            ["zone"] = "Orgrimmar",
+        },
+        [1432] = {
+            ["chain"] = {
+                ["prev"] = 1431,
+            },
+            ["narrative"] = "Keldran shares the worry: as long as the Burning Blade summons demons in Desolace, the Alliance will see it as proof of a pact between the Horde and the Legion. The warchief has therefore approved a strike against the demons and their servants, and Horde agents are already preparing it. Travel to Ghost Walker Post in Desolace and report to Takata Steelblade there, for every bit of help is welcome.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Alliance Relations",
+            ["zone"] = "Orgrimmar",
+        },
+        [1433] = {
+            ["chain"] = {
+                ["next"] = 1435,
+                ["prev"] = 1432,
+            },
+            ["narrative"] = "Takata Steelblade is stretched thin, for many demonic threats lurk in Desolace. Against the warlocks of the Burning Blade it takes someone who knows their methods well, and that is Maurin Bonesplitter. He directs the campaign against the cult. Speak with him at Ghost Walker Post and join his plans, while Takata deals with the region's other threats.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Alliance Relations",
+            ["zone"] = "Orgrimmar",
+        },
+        [1434] = {
+            ["narrative"] = "Satyrs feed on weakness and suffering to spread their corruption. The Hatefury near Sargeron in northeastern Desolace are also bound to the Burning Blade, and Thrall has ordered an attack on them. Takata Steelblade needs your help with it. Head to Sargeron and drive the satyrs back: seven each of their rogues, felsworn, betrayers and hellcallers must fall. Then return to Takata.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Befouled by Satyr",
+            ["zone"] = "Orgrimmar",
+        },
+        [1435] = {
+            ["chain"] = {
+                ["prev"] = 1433,
+            },
+            ["narrative"] = "To Maurin Bonesplitter, death is no fitting punishment for those who gave themselves to darkness. He hands you a burning gem. Use it on weakened followers of the Burning Blade in Desolace, and it will draw out their corrupted spirits. Bring Maurin the gem along with fifteen infused gems. What becomes of the imprisoned souls, he will decide according to his own custom.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Burning of Spirits",
+            ["zone"] = "Orgrimmar",
+        },
+        [1436] = {
+            ["chain"] = {
+                ["prev"] = 1435,
+            },
+            ["narrative"] = "The campaign against the demons and their servants in Desolace is going well, and Takata Steelblade wants word of it to reach Orgrimmar. Keldran is waiting for news. The cause matters to him, and the warchief has taken his concerns seriously. Return to Keldran and tell him what has been achieved at Ghost Walker Post and in the lands around it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Alliance Relations",
+            ["zone"] = "Orgrimmar",
         },
         [1437] = {
             ["chain"] = {
@@ -12972,6 +13035,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Return to Quinn",
             ["zone"] = "Silverpine Forest",
+        },
+        [4300] = {
+            ["narrative"] = "Jes'rimon, a dealer in the Cleft of Shadow, has clients with particular tastes. They want weapons whose blades are made from the white claws of the ravasaurs in Un'Goro Crater. These raptors are quick and dangerous, but Jes'rimon pays well. Bring him eight white ravasaur claws. If you are quick about it, he may have more work for you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Bone-Bladed Weapons",
+            ["zone"] = "Orgrimmar",
         },
         [4301] = {
             ["chain"] = {
@@ -20942,6 +21012,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Ravaged Caravan",
             ["zone"] = "Mulgore",
         },
+        [7490] = {
+            ["chain"] = {
+                ["next"] = 7491,
+            },
+            ["narrative"] = "Onyxia has fallen. Deathwing's daughter, who spread ruin from Onyxia's Lair in Dustwallow Marsh for so long, will harm no one again. The dragon's massive head is proof of your victory, and it belongs to the warchief. Carry it to Orgrimmar and lay it before Thrall, so he can see with his own eyes what you and your companions have achieved.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Victory for the Horde",
+            ["zone"] = "Orgrimmar",
+        },
+        [7491] = {
+            ["chain"] = {
+                ["prev"] = 7490,
+            },
+            ["narrative"] = "Thrall studies the dragon's head for a long time. A victory like this, he says, must not stay hidden behind the walls of Grommash Hold. Everyone in the Horde should see that the Black Dragonflight is not invincible, and take new courage from it. Bring the head to Overlord Runthak in the Valley of Strength. Many have already gathered there to receive you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "For All To See",
+            ["zone"] = "Orgrimmar",
+        },
         [7492] = {
             ["chain"] = {
                 ["next"] = 7489,
@@ -20951,6 +21041,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Camp Mojache",
             ["zone"] = "Dire Maul",
+        },
+        [7493] = {
+            ["chain"] = {
+                ["prev"] = 7491,
+            },
+            ["narrative"] = "High above the Valley of Strength, Onyxia's head now proclaims your victory, and the crowd cheers. Overlord Runthak calls you over to thank you in the warchief's name and offer you a reward. Yet he also warns that Deathwing's brood is not yet beaten, and other dragons of the Black Dragonflight still lurk in Azeroth. Your journey has only just begun.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Journey Has Just Begun",
+            ["zone"] = "Orgrimmar",
         },
         [7495] = {
             ["chain"] = {
@@ -21570,6 +21670,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 1,
             ["title"] = "The Lord of Blackrock",
             ["zone"] = "Stormwind City",
+        },
+        [7783] = {
+            ["chain"] = {
+                ["next"] = 7784,
+            },
+            ["narrative"] = "Nefarian, master of Blackwing Lair atop Blackrock Mountain, is dead. His head is proof of another victory over the Black Dragonflight, perhaps the greatest yet. Carry it to Thrall in Orgrimmar. The warchief wants to hear from your own lips how the battle ended, and to see with his own eyes that Onyxia's brother lives no more.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Lord of Blackrock",
+            ["zone"] = "Orgrimmar",
+        },
+        [7784] = {
+            ["chain"] = {
+                ["prev"] = 7783,
+            },
+            ["narrative"] = "Thrall has heard your report and seen Nefarian's head. But a victory like this deserves more than a conversation in Grommash Hold. High Overlord Saurfang, one of the Horde's greatest commanders, is waiting for you in the Valley of Strength. Go to him. The high overlord wants to meet you in person, for you brought down the Lord of Blackrock.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Lord of Blackrock",
+            ["zone"] = "Orgrimmar",
         },
         [7790] = {
             ["chain"] = {
@@ -28251,6 +28371,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Broken Construct",
             ["zone"] = "Zephras Isle",
         },
+        [93739] = {
+            ["chain"] = {
+                ["prev"] = 95350,
+            },
+            ["narrative"] = "Thrall receives you warmly, but he knows that anyone who wants to join the Horde must first understand what holds it together. Orcs, tauren, trolls and Forsaken share few customs, yet they stand side by side. Speak first with Nazgrel in Grommash Hold, who will give you further directions. Then seek out the leaders of the other peoples: Vol'jin, Cairne Bloodhoof and Lady Sylvanas Windrunner. That way you come to know the peoples who offer the Windshapers their hospitality.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Exploring the Horde",
+            ["zone"] = "Orgrimmar",
+        },
         [93740] = {
             ["chain"] = {
                 ["prev"] = 93746,
@@ -30379,6 +30509,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Earthen Ring",
             ["zone"] = "Zephras Isle",
+        },
+        [95350] = {
+            ["chain"] = {
+                ["next"] = 93739,
+            },
+            ["narrative"] = "Alaana Stormwalker has welcomed the Windshapers to Mulgore, but a people new to Azeroth needs allies to survive. The Horde is mighty, and its warchief is a shaman himself, one who understands the elements. Alaana sends you to Orgrimmar on behalf of your people. Seek out Thrall in the Valley of Wisdom and introduce yourself. The first impression you make counts for every Windshaper.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Welcome to Azeroth",
+            ["zone"] = "Orgrimmar",
         },
         [95378] = {
             ["chain"] = {
