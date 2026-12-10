@@ -63,6 +63,12 @@ return {
         { key = "orgrimmar", zone = 1637 }, -- Orgrimmar, links of chains told in other zones
         { key = "moonglade", zone = 493 }, -- Moonglade, links of the Nightmare and Silithus chains
         { key = "blackrock-mountain", zone = 25 }, -- Blackrock Mountain, links of dungeon chains
+        { key = "northshire", zone = 9 }, -- Human starting area, Northshire Valley
+        { key = "elwynn-forest", zone = 12 }, -- Elwynn Forest, around Goldshire
+        { key = "coldridge-valley", zone = 132 }, -- Dwarf and gnome starting area
+        { key = "dun-morogh", zone = 1 }, -- Dun Morogh, around Kharanos
+        { key = "shadowglen", zone = 188 }, -- Night elf starting area
+        { key = "teldrassil", zone = 141 }, -- Teldrassil, around Dolanaar
         -- Class quests QuestieDB files under a class instead of a zone (sort keys); stories set the real zone
         { key = "class-mage", zone = -161 }, -- Mage class quests
         { key = "class-shaman", zone = -82 }, -- Shaman class quests

@@ -15254,6 +15254,7 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["narrative"] = "Malfurion's agent outside the walls of Darnassus turns out to be a Forest Wisp. It promises to send word to Tyrande. The next step lies with Keeper Remulos, who knows how Eranikus can be summoned and redeemed. Travel to Moonglade and speak with him.",
             ["review"] = "checked",
             ["spoiler"] = 0,
+            ["title"] = "Tyrande and Remulos",
             ["zone"] = "Moonglade",
         },
         [87346] = {
