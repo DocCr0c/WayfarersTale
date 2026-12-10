@@ -477,6 +477,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:4471"] = "Flint and Tinder",
         ["item:4473"] = "Eldritch Shackles",
         ["item:4482"] = "Sealed Folder",
+        ["item:4521"] = "Alterac Granite",
         ["item:4525"] = "Trelane's Wand of Invocation",
         ["item:4527"] = "Azure Agate",
         ["item:4530"] = "Trelane's Phylactery",
@@ -660,6 +661,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10838"] = "Commander Ashlam Valorfist",
         ["npc:10839"] = "Argent Officer Garush",
         ["npc:10840"] = "Argent Officer Pureheart",
+        ["npc:10877"] = "Courier Hammerfall",
         ["npc:10879"] = "Harbinger Balthazad",
         ["npc:10880"] = "Warcaller Gorlach",
         ["npc:10881"] = "Bluff Runner Windstrider",
@@ -936,6 +938,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:15181"] = "Commander Mar'alith",
         ["npc:15182"] = "Vish Kozus",
         ["npc:15183"] = "Geologist Larksbane",
+        ["npc:15187"] = "Cenarion Emissary Jademoon",
         ["npc:15188"] = "Cenarion Emissary Blackhoof",
         ["npc:15189"] = "Beetix Ficklespragg",
         ["npc:1519"] = "Deathguard Simmer",
@@ -1365,6 +1368,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:258031"] = "Neza Bloodsnout",
         ["npc:258043"] = "Norric Lochthane",
         ["npc:258048"] = "Jom-jom",
+        ["npc:258098"] = "Eldrun Stormbreaker",
         ["npc:258130"] = "Jorel Windsinger",
         ["npc:258317"] = "Benjy Wheeler",
         ["npc:258491"] = "Kronk",
@@ -1513,6 +1517,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:269153"] = "Mountaineer Ylva",
         ["npc:269166"] = "Gemmil",
         ["npc:269185"] = "Headsplitter",
+        ["npc:2695"] = "Sara Balloo",
         ["npc:269577"] = "Dorgaron",
         ["npc:2696"] = "Foggy MacKreel",
         ["npc:269647"] = "Mus'hale",
@@ -1582,6 +1587,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2788"] = "Apprentice Kryten",
         ["npc:2789"] = "Skuerto",
         ["npc:279"] = "Morgan Pestle",
+        ["npc:2790"] = "Grand Mason Marblesten",
         ["npc:2792"] = "Gor'mul",
         ["npc:2817"] = "Rigglefuzz",
         ["npc:2832"] = "Nixxrax Fillamug",
@@ -1894,6 +1900,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:5083"] = "Clerk Lendry",
         ["npc:5087"] = "Do'gol",
         ["npc:5089"] = "Balos Jacken",
+        ["npc:5111"] = "Innkeeper Firebrew",
         ["npc:514"] = "Smith Argus",
         ["npc:5204"] = "Apothecary Zinge",
         ["npc:523"] = "Thor",
@@ -1901,6 +1908,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:5384"] = "Brohann Caskbelly",
         ["npc:5385"] = "Watcher Mahar Ba",
         ["npc:5386"] = "Acolyte Dellis",
+        ["npc:5387"] = "High Explorer Magellas",
         ["npc:5391"] = "Galen Goodward",
         ["npc:5393"] = "Quartermaster Lungertz",
         ["npc:5394"] = "Neeka Bloodscar",
@@ -1974,7 +1982,9 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:6548"] = "Magus Tirth",
         ["npc:6549"] = "Demon of the Orb",
         ["npc:6550"] = "Mana Surge",
+        ["npc:6569"] = "Gnoarn",
         ["npc:6577"] = "Bingles Blastenheimer",
+        ["npc:6579"] = "Shoni the Shilent",
         ["npc:658"] = "Sten Stoutarm",
         ["npc:661"] = "Jonathan Carevin",
         ["npc:663"] = "Calor",
@@ -1993,6 +2003,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:6786"] = "Ukor",
         ["npc:6788"] = "Den Mother",
         ["npc:6806"] = "Tannok Frosthammer",
+        ["npc:6826"] = "Talvash del Kissel",
         ["npc:6868"] = "Jarkal Mossmeld",
         ["npc:6928"] = "Innkeeper Grosk",
         ["npc:6929"] = "Innkeeper Gryshka",
@@ -2009,6 +2020,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:717"] = "Ajeck Rouack",
         ["npc:718"] = "Sir S. J. Erlgadin",
         ["npc:7232"] = "Borgus Steelhand",
+        ["npc:7292"] = "Dinita Stonemantle",
         ["npc:7311"] = "Uthel'nay",
         ["npc:7317"] = "Oben Rageclaw",
         ["npc:7318"] = "Rageclaw",
@@ -2098,6 +2110,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:8380"] = "Captain Vanessa Beltis",
         ["npc:8385"] = "Mura Runetotem",
         ["npc:8390"] = "Chemist Cuely",
+        ["npc:8392"] = "Pilot Xiggs Fuselighter",
         ["npc:8393"] = "Thersa Windsong",
         ["npc:8395"] = "Sanath Lim-yo",
         ["npc:8396"] = "Sentinel Dalia Sunblade",
@@ -2110,9 +2123,11 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:8436"] = "Zamael Lunthistle",
         ["npc:8479"] = "Velarok Windblade",
         ["npc:8496"] = "Liv Rizzlefix",
+        ["npc:8507"] = "Tymor",
         ["npc:8508"] = "Gretta Ganter",
         ["npc:8509"] = "Squire Maltrake",
         ["npc:8516"] = "Belnistrasz",
+        ["npc:8517"] = "Xiggs Fuselighter",
         ["npc:8576"] = "Ag'tor Bloodfist",
         ["npc:8579"] = "Yeh'kinya",
         ["npc:8582"] = "Kadrak",
@@ -2124,6 +2139,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:8679"] = "Knaz Blunderflame",
         ["npc:8737"] = "Linken",
         ["npc:878"] = "Scout Galiaan",
+        ["npc:8879"] = "Royal Historian Archesonus",
         ["npc:888"] = "Watcher Dodds",
         ["npc:8888"] = "Franclorn Forgewright",
         ["npc:8929"] = "Princess Moira Bronzebeard",
@@ -2183,6 +2199,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:9563"] = "Ragged John",
         ["npc:9568"] = "Overlord Wyrmthalak",
         ["npc:9598"] = "Arei",
+        ["npc:9616"] = "Laris Geardawdle",
         ["npc:9618"] = "Karna Remtravel",
         ["npc:9619"] = "Torwa Pathfinder",
         ["npc:9620"] = "Dreka'Sur",
@@ -2199,6 +2216,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["object:102986"] = "Ju-Ju Heap",
         ["object:113791"] = "Brazier of Everfount",
         ["object:138492"] = "Shards of Myzrael",
+        ["object:142343"] = "Uldum Pedestal",
         ["object:142958"] = "Feralas: A History",
         ["object:144070"] = "Sharpbeak's Cage",
         ["object:144071"] = "Highvale Records",
@@ -2516,6 +2534,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The New Frontier",
             ["zone"] = "Orgrimmar",
+        },
+        [1019] = {
+            ["chain"] = {
+                ["next"] = 6761,
+            },
+            ["narrative"] = "The Cenarion Circle is calling for adventurers to explore the dangerous frontiers of Kalimdor west of Tanaris. Courier Hammerfall is spreading the word in Ironforge. Those willing to take on the task are to speak with Arch Druid Fandral Staghelm in Darnassus. Travel to the Cenarion Enclave and ask the arch druid what the Circle expects of its scouts.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The New Frontier",
+            ["zone"] = "Ironforge",
         },
         [102] = {
             ["narrative"] = "The farmers of Westfall feel abandoned by Stormwind City and have organized themselves. Captain Danuvin sends you out on patrol, because besides the bandits, gnolls are making the land unsafe, and it looks very much like they're working hand in hand with the Defias. Keep the gnolls in check and bring Danuvin eight gnoll paws at Sentinel Hill as proof of a thorough job.",
@@ -5645,6 +5673,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Rhapsody's Kalimdor Kocktail",
             ["zone"] = "the Hinterlands",
         },
+        [1453] = {
+            ["narrative"] = "Roetten Stonehammer is recruiting for Reclaimers Inc., a company that salvages relics and valuables in Desolace. The land is dangerous, with centaurs and worse roaming it, but anyone brave enough can find paid work there. Kreldig Ungor hands out the assignments at Nijel's Point. Travel to Desolace and report to him if you want to earn some coin.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Reclaimers' Business in Desolace",
+            ["zone"] = "Ironforge",
+        },
         [1454] = {
             ["chain"] = {
                 ["next"] = 1455,
@@ -6953,12 +6988,32 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Bingles' Missing Supplies",
             ["zone"] = "Loch Modan",
         },
+        [2039] = {
+            ["chain"] = {
+                ["next"] = 2038,
+            },
+            ["narrative"] = "Gnoarn sent the gnome Bingles Blastenheimer to scout Gnomeregan from the air, but the pilot has not been heard from in a week. He was last seen flying high above the lake in Loch Modan. Gnoarn is worried about his scout and about the findings he was supposed to bring back. Travel to Loch Modan and find out what happened to Bingles.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Find Bingles",
+            ["zone"] = "Ironforge",
+        },
         [204] = {
             ["narrative"] = "Kurzen's healers keep his soldiers on their feet while poisoning the rebels. Sergeant Yohwa wants to take that advantage away from them. Seize seven Jungle Remedies from Kurzen's men so the wounded at the Rebel Camp can be treated, and bring back a Venom Fern Extract as well. If the rebels can study the poison, they may find a way to counter it. Every remedy you bring back is one the enemy no longer has.",
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Bad Medicine",
             ["zone"] = "Stranglethorn Vale",
+        },
+        [2041] = {
+            ["chain"] = {
+                ["next"] = 2040,
+            },
+            ["narrative"] = "In Stormwind City, Shoni the Shilent is preparing an underground push meant to help retake Gnomeregan one day. The gnome needs every helping hand for her excavation machines, and Gnoarn is sending you to her. Travel to the human capital and look for Shoni among the dwarves there. She will explain how you can support her work.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Speak with Shoni",
+            ["zone"] = "Ironforge",
         },
         [205] = {
             ["chain"] = {
@@ -7563,6 +7618,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Emerald Dreamcatcher",
             ["zone"] = "Teldrassil",
+        },
+        [2439] = {
+            ["chain"] = {
+                ["prev"] = 2279,
+            },
+            ["narrative"] = "The platinum discs from Uldaman may reveal how the dwarves first came to be, and the Explorers' League wants to study them thoroughly. High Explorer Magellas knows whom the League has to thank for the find. As a token of gratitude, he gives you a reward voucher. Take it to Dinita Stonemantle in the Vault of Ironforge, where you can exchange it for your reward.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Platinum Discs",
+            ["zone"] = "Ironforge",
         },
         [244] = {
             ["chain"] = {
@@ -8863,6 +8928,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Grime-Encrusted Ring",
             ["zone"] = "Gnomeregan",
         },
+        [2946] = {
+            ["chain"] = {
+                ["prev"] = 2963,
+            },
+            ["narrative"] = "Historian Karnik suspects a link between the miniature platinum discs and the gates of Uldum, but no one knows what will happen when the two meet. Perhaps nothing at all, perhaps something entirely unexpected. Take the discs to the gates of Uldum in Tanaris, watch for any sign and bring back what you observe. Be ready for anything.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Seeing What Happens",
+            ["zone"] = "Ironforge",
+        },
+        [2948] = {
+            ["chain"] = {
+                ["prev"] = 2947,
+            },
+            ["narrative"] = "Talvash del Kissel has looked over the gold ring and finds it pretty but plain. With his current skill, he would love to refine it with a delicate lattice. Unfortunately, his supplies have run out. Bring him the ring, a Silver Bar, a Moss Agate and thirty silver coins for his trouble, and he will turn the piece into something special.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Gnome Improvement",
+            ["zone"] = "Ironforge",
+        },
         [2949] = {
             ["chain"] = {
                 ["next"] = 2950,
@@ -8931,6 +9016,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Ormer's Revenge",
             ["zone"] = "the Wetlands",
+        },
+        [2963] = {
+            ["chain"] = {
+                ["next"] = 2946,
+                ["prev"] = 2439,
+            },
+            ["narrative"] = "The Explorers' League has kept studying the platinum discs from Uldaman, and High Explorer Magellas speaks of progress. Historian Karnik has come across clues pointing to Uldum, a place most consider a legend, and wants to connect them to the discovery that started it all. Go to the Hall of Explorers and ask Karnik what he has found.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Portents of Uldum",
+            ["zone"] = "Ironforge",
+        },
+        [2964] = {
+            ["chain"] = {
+                ["prev"] = 2977,
+            },
+            ["narrative"] = "No one knows where the Plates of Uldum lie, and without them the research cannot move forward. Historian Karnik will look for new leads, but that may take time. Meanwhile, High Explorer Magellas should hear how far the search has come. The high explorer also wants to thank you for your help. Speak with him in Ironforge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Future Task",
+            ["zone"] = "Ironforge",
         },
         [2965] = {
             ["chain"] = {
@@ -9052,6 +9158,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Grim Discovery",
             ["zone"] = "Feralas",
+        },
+        [2977] = {
+            ["chain"] = {
+                ["next"] = 2964,
+                ["prev"] = 2954,
+            },
+            ["narrative"] = "The Uldum Pedestal has returned the discs to you, and you now know what the stone watcher at the gate demands: without the Plates of Uldum, the way stays shut. The Explorers' League must hear what you experienced in the desert of Tanaris so it can make sense of the discovery. Return to Ironforge and tell Historian Karnik about your encounter.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Ironforge",
+            ["zone"] = "Ironforge",
         },
         [2978] = {
             ["chain"] = {
@@ -9668,6 +9785,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Return to Bellowfiz",
             ["zone"] = "Dun Morogh",
         },
+        [3201] = {
+            ["chain"] = {
+                ["prev"] = 3182,
+            },
+            ["narrative"] = "Curator Thorius has examined Margol's gigantic horn and considers it a valuable addition to the Hall of Explorers. He draws up a deed that officially confirms your feat. That should satisfy even the doubtful Mountaineer Pebblebitty. Take the proof of deed back to Loch Modan, so that she finally believes you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "At Last!",
+            ["zone"] = "Ironforge",
+        },
         [321] = {
             ["chain"] = {
                 ["next"] = 324,
@@ -9948,6 +10075,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "In Nightmares",
             ["zone"] = "the Barrens",
         },
+        [3371] = {
+            ["chain"] = {
+                ["next"] = 3372,
+                ["prev"] = 3368,
+            },
+            ["narrative"] = "His brother Dorius's death gives Curator Thorius no rest. He is determined to fulfill Dorius's last wish and free the enslaved archaeologists. Return to the Searing Gorge and search for survivors of Dorius's dig team. Perhaps one of them knows how the captives can be freed from the grip of the Dark Iron dwarves.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Dwarven Justice",
+            ["zone"] = "Ironforge",
+        },
         [3372] = {
             ["chain"] = {
                 ["prev"] = 3371,
@@ -10154,6 +10292,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Secret of the Circle",
             ["zone"] = "the Temple of Atal'Hakkar",
         },
+        [3448] = {
+            ["chain"] = {
+                ["next"] = 3449,
+            },
+            ["narrative"] = "The Explorers' League wants to uncover the legacy of the Highborne in Azshara, dangerous as that land is today. Its ruins may hold answers to many questions about the elves' past. Tymor, a mage of Ironforge, has offered Historian Karnik his help. Speak with him, for he knows how the exploration should continue.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Passing the Burden",
+            ["zone"] = "Ironforge",
+        },
+        [3449] = {
+            ["chain"] = {
+                ["next"] = 3461,
+                ["prev"] = 3448,
+            },
+            ["narrative"] = "In the Ruins of Eldarath in Azshara, mages of ancient times recorded their arcane discoveries in runes. Tymor wants rubbings of four of them and lends you his drawing kit. Make the rubbings, then head to the small island off the southern peninsula and signal Pilot Xiggs Fuselighter to pick them up. Tymor warns you that others are after the site's knowledge too.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Arcane Runes",
+            ["zone"] = "Ironforge",
+        },
         [345] = {
             ["chain"] = {
                 ["next"] = 347,
@@ -10164,6 +10323,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Ink Supplies",
             ["zone"] = "Stormwind City",
+        },
+        [3450] = {
+            ["chain"] = {
+                ["next"] = 3451,
+                ["prev"] = 3448,
+            },
+            ["narrative"] = "Tymor would rather not have the rubbings hauled all the way back by hand and wants them flown out of Azshara instead. He already has someone in mind: Xiggs Fuselighter can arrange the pickup and has a flare gun that will let him find you once your work is done. Speak with Xiggs in Ironforge and settle the details with him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "An Easy Pickup",
+            ["zone"] = "Ironforge",
+        },
+        [3451] = {
+            ["chain"] = {
+                ["prev"] = 3450,
+            },
+            ["narrative"] = "Xiggs Fuselighter is glad to help Tymor. He has set up a landing pad on a small island off Azshara, from where he can collect the expedition's finds. So that he can spot you, he hands you a standard issue flare gun. Get it from him and remember where you will need to fire it later.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Signal for Pickup",
+            ["zone"] = "Ironforge",
         },
         [3452] = {
             ["chain"] = {
@@ -10206,6 +10386,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Return to Kristoff",
             ["zone"] = "Stormwind City",
+        },
+        [3461] = {
+            ["chain"] = {
+                ["prev"] = 3449,
+            },
+            ["narrative"] = "Pilot Xiggs Fuselighter has collected the rubbings, but he cannot pay you: no one gave him any money for your work. Your reward waits with Tymor in Ironforge. Besides, the mage wants his drawing kit back now that the runes are copied and on their way. Head back and return Tymor's tools to him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Tymor",
+            ["zone"] = "Ironforge",
         },
         [3462] = {
             ["chain"] = {
@@ -10255,6 +10445,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Trinkets...",
             ["zone"] = "the Searing Gorge",
+        },
+        [3483] = {
+            ["chain"] = {
+                ["prev"] = 3451,
+            },
+            ["narrative"] = "Lost your flare gun? No trouble for Xiggs Fuselighter. He hands you a new one, so the pickup in Azshara doesn't fail over a trifle. But remember: you must fire it on the small island off the southern peninsula that he has turned into a landing pad. Only there can the pilot safely reach you and the expedition's finds.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Signal for Pickup",
+            ["zone"] = "Ironforge",
         },
         [349] = {
             ["narrative"] = "Witch Doctor Unbagwa is willing to speak with the spirits and call Mokk forth, but not for free: he wants gorilla fangs. While he calls on the spirits, you must protect him from other beasts.",
@@ -10913,6 +11113,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "At War With The Scarlet Crusade",
             ["zone"] = "Tirisfal Glades",
         },
+        [3701] = {
+            ["chain"] = {
+                ["prev"] = 3702,
+            },
+            ["narrative"] = "After her history lesson, Royal Historian Archesonus wants to learn more. Relics in the Ruins of Thaurissan may reveal the Dark Iron dwarves' past. Travel to the Burning Steppes, examine the Thaurissan relics and bring the historian what you find. Stay alert: assassins guard the secrets that still lie buried under the ash.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Smoldering Ruins of Thaurissan",
+            ["zone"] = "Ironforge",
+        },
+        [3702] = {
+            ["chain"] = {
+                ["next"] = 3701,
+            },
+            ["narrative"] = "Royal Historian Archesonus knows the history of the Dark Iron dwarves like few others. She tells of Thaurissan, their former ruler, and of how his hunger for power woke an ancient fire lord and set an entire land ablaze. Take the time to listen to the royal historian. Whoever knows the Dark Irons' past understands the danger they still pose today.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Smoldering Ruins of Thaurissan",
+            ["zone"] = "Ironforge",
+        },
         [371] = {
             ["chain"] = {
                 ["next"] = 372,
@@ -11079,6 +11299,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Slake That Thirst",
             ["zone"] = "Tanaris",
+        },
+        [3790] = {
+            ["chain"] = {
+                ["next"] = 3764,
+            },
+            ["narrative"] = "The Cenarion Circle is looking for experienced adventurers for an important research project, and the call has reached even Innkeeper Firebrew in Ironforge. The innkeeper knows no details, only that Arch Druid Fandral Staghelm leads the work in Darnassus. Travel to the night elves and ask the arch druid how you can help beyond answering the first call.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Assisting Arch Druid Staghelm",
+            ["zone"] = "Ironforge",
         },
         [38] = {
             ["chain"] = {
@@ -13089,6 +13319,23 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Calm Before the Storm",
             ["zone"] = "Orgrimmar",
         },
+        [4512] = {
+            ["narrative"] = "On his travels, Laris Geardawdle has run into oozes in many places, and he wants to know where they come from and why the apothecaries are so interested in them. For his research he needs samples from Felwood. Fill his jars with cursed and tainted oozes, six of each kind, and bring them to him in Ironforge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Little Slime Goes a Long Way",
+            ["zone"] = "Ironforge",
+        },
+        [4513] = {
+            ["chain"] = {
+                ["prev"] = 4512,
+            },
+            ["narrative"] = "The samples from Felwood have given Laris Geardawdle an idea: oozes seem to take on the traits of their surroundings. To prove it, he needs pure, untainted specimens for comparison. He gives you empty jars. Fill ten of them with pure samples and bring them to him in Ironforge. If you don't know where to look, ask Laris for hints.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Little Slime Goes a Long Way",
+            ["zone"] = "Ironforge",
+        },
         [452] = {
             ["narrative"] = "Deathstalker Faerleia says you have arrived just in time: the Pyrewood Council is about to return. Arugal is busy in Shadowfang Keep and uses the Council as puppets to control the mindless villagers. Without that guidance, Faerleia believes, Arugal's sons will turn against him. She cannot face the Council alone. Help her destroy it in the Dark Lady's name.",
             ["review"] = "checked",
@@ -14786,6 +15033,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Elixir of Agony",
             ["zone"] = "Hillsbrad Foothills",
+        },
+        [5090] = {
+            ["chain"] = {
+                ["next"] = 5092,
+            },
+            ["narrative"] = "Stormwind City calls on everyone able to fight to head for the Plaguelands, where the Scourge is gathering new strength among the northern ruins. Courier Hammerfall is spreading the call in Ironforge. Those who answer are to report to Commander Ashlam Valorfist, who assigns volunteers from his base at Chillwind Camp, north of the Alterac Mountains. Travel north and offer him your service.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Call to Arms: The Plaguelands!",
+            ["zone"] = "Ironforge",
         },
         [5092] = {
             ["chain"] = {
@@ -18495,6 +18752,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Meats to Orgrimmar",
             ["zone"] = "the Barrens",
         },
+        [637] = {
+            ["narrative"] = "You have found a damaged, waterlogged envelope. The address is smudged, but the letter inside is carefully written and meant for Sara Balloo in Ironforge. Its author is one Sully Balloo, and it seems the war held his message up for a long time. Take the letter to Ironforge so it finally reaches the hands it was written for.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Sully Balloo's Letter",
+            ["zone"] = "Ironforge",
+        },
         [638] = {
             ["chain"] = {
                 ["next"] = 639,
@@ -19678,6 +19942,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Hands of the Enemy",
             ["zone"] = "Azshara",
         },
+        [683] = {
+            ["chain"] = {
+                ["prev"] = 637,
+            },
+            ["narrative"] = "Sara Balloo has read Sully's letter, and grief has nearly taken her voice. She has written a plea to the king, but she cannot bring herself to stand before the throne. Someone has to speak in her place. Take her note to King Magni Bronzebeard at the High Seat of Ironforge, so that her request is heard.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Sara Balloo's Plea",
+            ["zone"] = "Ironforge",
+        },
         [684] = {
             ["narrative"] = "A bounty on Marez Cowl hangs on the Wanted Board at Refuge Pointe. Marez advises the Syndicate and is notorious for dealing with demons. The militia wants this danger ended and pays well for it. Do not underestimate this warlock: those who summon demons rarely fight alone. Bring Captain Nials Marez's head as proof that the threat is gone.",
             ["review"] = "checked",
@@ -19713,6 +19987,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Wanted!  Otto and Falconcrest",
             ["zone"] = "the Arathi Highlands",
         },
+        [686] = {
+            ["chain"] = {
+                ["next"] = 689,
+                ["prev"] = 683,
+            },
+            ["narrative"] = "King Magni Bronzebeard has read Sara Balloo's note and understands what Sully's loss means to her family. His memory must not fade, so the king wants a memorial raised in his honor. Bring the commission to Grand Mason Marblesten, the mason responsible for such works, and speak with him so the work can begin.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A King's Tribute",
+            ["zone"] = "Ironforge",
+        },
         [687] = {
             ["chain"] = {
                 ["next"] = 692,
@@ -19734,6 +20019,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Myzrael's Allies",
             ["zone"] = "the Arathi Highlands",
+        },
+        [689] = {
+            ["chain"] = {
+                ["prev"] = 686,
+            },
+            ["narrative"] = "A memorial meant to outlast the ages needs the right stone. For Sully's tribute, Grand Mason Marblesten will use nothing less than Alterac Granite, hard stone from the Alterac Mountains. Bring him five pieces so he can start work on the memorial. Sara Balloo and her family should see that Ironforge does not forget its own.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A King's Tribute",
+            ["zone"] = "Ironforge",
         },
         [69] = {
             ["chain"] = {
@@ -19892,6 +20187,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Legend of Stalvan",
             ["zone"] = "Duskwood",
         },
+        [700] = {
+            ["chain"] = {
+                ["prev"] = 689,
+            },
+            ["narrative"] = "With the Alterac granite, Grand Mason Marblesten has finished his work. Sully's memorial stands, and the grand mason hopes it lives up to the king's commission. Now King Magni Bronzebeard must hear of it. Return to the High Seat and tell the king that Sully's memory has been carved in stone, just as he ordered.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A King's Tribute",
+            ["zone"] = "Ironforge",
+        },
         [7003] = {
             ["narrative"] = "The giants roaming Feralas are bad for the business of Zorbin Fandazzle at the Forgotten Coast dock. The goblin has improved a gnomish shrink ray with goblin engineering, but he would rather not try it on the giants himself. That job is yours, and the miniaturization residue will show him his device won't blow up in its user's face.",
             ["review"] = "checked",
@@ -19999,6 +20304,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Shadowshard Fragments",
             ["zone"] = "Maraudon",
+        },
+        [707] = {
+            ["chain"] = {
+                ["next"] = 738,
+            },
+            ["narrative"] = "Prospector Stormpike has a message for you: Prospector Ironband needs help with another excavation. The brief note says nothing more, and Stormpike himself does not know the details. Anyone who wants to help will have to make the trip. Travel to Ironband's Excavation Site in Loch Modan and find out what the prospector needs from you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Ironband Wants You!",
+            ["zone"] = "Ironforge",
         },
         [709] = {
             ["narrative"] = "Theldurin the Lost senses a doom drawing near, but he will not speak the names of his enemies for fear they might hear him. An ancient tablet is said to hold knowledge that might turn the danger aside. It lies deep in Uldaman, in a chest older than any work of the dwarves. Bring him the Tablet of Ryun'eh.",
@@ -22088,6 +22403,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Oran's Gratitude",
             ["zone"] = "the Hinterlands",
+        },
+        [8275] = {
+            ["chain"] = {
+                ["next"] = 8280,
+            },
+            ["narrative"] = "Left unchecked for far too long, the silithid have been preparing to spread, and now the ground trembles near their hives. The Cenarion Circle is gathering forces in Silithus and asks adventurers to help defend Azeroth. Cenarion Emissary Jademoon carries the call. Travel to Cenarion Hold and report to Windcaller Proudhorn, who will tell you what needs to be done.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Taking Back Silithus",
+            ["zone"] = "Ironforge",
         },
         [8276] = {
             ["chain"] = {
@@ -24413,6 +24738,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["zone"] = "Blackrock Mountain",
         },
+        [8977] = {
+            ["chain"] = {
+                ["prev"] = 8928,
+            },
+            ["narrative"] = "Mux Manascrambler has finished the extra-dimensional ghost revealer that Deliana needs to try to reach Anthion. Take the device to her in Ironforge. The engineer has one more request: if you know anyone in need of a capable tinkerer, feel free to put in a good word for him. Business is business, after all.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Deliana",
+            ["zone"] = "Ironforge",
+        },
         [8978] = {
             ["chain"] = {
                 ["prev"] = 8928,
@@ -24556,6 +24891,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Return to Bodley",
             ["zone"] = "Blackrock Mountain",
+        },
+        [8997] = {
+            ["chain"] = {
+                ["prev"] = 8996,
+            },
+            ["narrative"] = "Bodley bids you farewell. He knows that without your help, things would look grim for him and the others. Now it is time to return to the person who started it all. Deliana is waiting anxiously for news in Ironforge. Speak with her at the High Seat and tell her what has happened.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Back to the Beginning",
+            ["zone"] = "Ironforge",
         },
         [8998] = {
             ["chain"] = {
@@ -30439,6 +30784,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Web of Magic",
             ["zone"] = "the Alterac Mountains",
         },
+        [95799] = {
+            ["chain"] = {
+                ["prev"] = 95787,
+            },
+            ["narrative"] = "In the Drowned City you made rubbings of ancient tablets, and in Southshore Loremaster Dibbs has pored over the I'lalai script. His translations are finished, but the Explorers' League should judge what they mean. Take them to Historian Karnik in the Hall of Explorers in Ironforge, so these findings don't end up gathering dust in a drawer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Findings for the Explorer's League",
+            ["zone"] = "Ironforge",
+        },
         [958] = {
             ["narrative"] = "In Ameth'Aran, the spirits of the Highborne still cling to the magical relics of their ruined city. Thundris Windweaver considers these objects dangerous, for this very kind of magic once brought ruin upon the place. Gather seven Highborne Relics from the ruins and bring them to Auberdine so Thundris can destroy them before they cause new harm.",
             ["review"] = "checked",
@@ -32340,6 +32695,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Call of Fire",
             ["zone"] = "Zephras Isle",
         },
+        [97263] = {
+            ["narrative"] = "Beside the mailbox sits a pile of misplaced parcels that got stuck somewhere along the way. One of them is marked urgent and addressed to Eldrun Stormbreaker. It was sent from Aerie Peak in the Hinterlands and has nearly made the long trip to Ironforge; only the last stretch is missing. Take the package, find its recipient in the city and hand him what he has been waiting for.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Your Package Has Arrived",
+            ["zone"] = "Ironforge",
+        },
         [97264] = {
             ["narrative"] = "The shardtooth bears of Winterspring grow more rabid with every season, and they roam right up to the clearing where Sarna Brownhorn hopes to raise a new camp. Sarna takes no joy in killing them, but a cull is kinder than letting the families starve: fewer bears means more food for the rest, and in time a stronger herd. Hunt down twelve of the elder shardtooth in the surrounding wilds.",
             ["review"] = "checked",
@@ -33319,6 +33681,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Buzzbox 827",
             ["zone"] = "Darkshore",
         },
+        [98300] = {
+            ["chain"] = {
+                ["prev"] = 98297,
+            },
+            ["narrative"] = "Howin Kindfeather still has business in the Wetlands, but what he has seen of the Dragonmaw cannot wait. Orcs binding dragonspawn so close to dwarven lands: the king must hear of it. The Wildhammer has set everything down in a letter. Take Howin's missive to King Magni Bronzebeard in Ironforge, so the throne is warned before it is too late.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Word to Ironforge",
+            ["zone"] = "Ironforge",
+        },
         [98310] = {
             ["chain"] = {
                 ["next"] = 98313,
@@ -33329,6 +33701,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Gleaning Our Future",
             ["zone"] = "the Wetlands",
+        },
+        [98313] = {
+            ["chain"] = {
+                ["prev"] = 98310,
+            },
+            ["narrative"] = "The golem hearts and the inscriptions of the Goaz Stone are more than Prospector Whelgar can decipher on his own. He has packed his finds carefully and wants to place them in more experienced hands. Take Whelgar's relic package to Historian Karnik in the Hall of Explorers in Ironforge. With the League's expertise, the discovery in the Wetlands could grow into a major research effort.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "For Further Study",
+            ["zone"] = "Ironforge",
         },
         [98319] = {
             ["chain"] = {
