@@ -408,6 +408,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10506"] = "Kirtonos der Herold",
         ["npc:10537"] = "Klippenbehüter Longhorn",
         ["npc:10539"] = "Hagar Lightninghoof",
+        ["npc:10540"] = "Vol'jin",
         ["npc:10616"] = "Vorsteherin Raelen",
         ["npc:10637"] = "Malyfous Darkhammer",
         ["npc:10638"] = "Kanati Greycloud",
@@ -666,6 +667,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:14373"] = "Sage Korolusk",
         ["npc:14387"] = "Lothos Riftwaker",
         ["npc:1439"] = "Lord Baurles K. Wishock",
+        ["npc:14392"] = "Oberanführer Runthak",
         ["npc:14394"] = "Major Mattingly",
         ["npc:1440"] = "Milton Sheaf",
         ["npc:1442"] = "Helgrum der Hurtige",
@@ -686,6 +688,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:14634"] = "Ausguck Captain Lolo Longstriker",
         ["npc:14637"] = "Zorbin Fandazzle",
         ["npc:1470"] = "Ghak Healtouch",
+        ["npc:14720"] = "Hochfürst Saurfang",
         ["npc:14721"] = "Feldmarschall Steinsteg",
         ["npc:14731"] = "Lard",
         ["npc:14736"] = "Primal Torntusk",
@@ -1689,6 +1692,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:5636"] = "Greifenmeister Talonaxe",
         ["npc:5637"] = "Roetten Stonehammer",
         ["npc:5638"] = "Kreldig Ungor",
+        ["npc:5639"] = "Craven Drok",
+        ["npc:5640"] = "Keldran",
         ["npc:5641"] = "Takata Steelblade",
         ["npc:5642"] = "Vahlarriel Demonslayer",
         ["npc:5644"] = "Dalinda Malem",
@@ -5600,6 +5605,70 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Kriecherbeine, eine Delikatesse in Orgrimmar.",
             ["title"] = "Frischfleisch",
             ["zone"] = "Sümpfe des Elends",
+        },
+        [1431] = {
+            ["chain"] = {
+                ["next"] = 1432,
+            },
+            ["narrative"] = "Craven Drok weiß, dass Thrall unter Menschen aufgewachsen ist und ihre Art besser versteht als die meisten Orcs. Trotzdem misstraut die Allianz der Horde zutiefst und glaubt, die Orcs paktierten noch immer mit Dämonen. Die Umtriebe der Burning Blade bestärken diesen Verdacht nur. In Orgrimmar gibt es jemanden, der sich darüber viele Gedanken macht: Keldran. Craven schickt dich zu ihm, damit du hörst, was er vorhat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das Misstrauen der Allianz bereitet manchen in der Horde Sorgen.",
+            ["title"] = "Allianz-Beziehungen",
+            ["zone"] = "Orgrimmar",
+        },
+        [1432] = {
+            ["chain"] = {
+                ["prev"] = 1431,
+            },
+            ["narrative"] = "Keldran teilt die Sorge: Solange die Burning Blade in Desolace Dämonen beschwört, sieht die Allianz darin den Beweis für einen Pakt der Horde mit der Legion. Der Kriegshäuptling hat deshalb einen Schlag gegen die Dämonen und ihre Diener gebilligt, und Agenten der Horde bereiten ihn bereits vor. Reise nach Desolace zum Geistwandlerposten und melde dich dort bei Takata Steelblade, denn jede Unterstützung ist willkommen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "In Desolace bereitet die Horde einen Schlag gegen Dämonen vor.",
+            ["title"] = "Allianz-Beziehungen",
+            ["zone"] = "Orgrimmar",
+        },
+        [1433] = {
+            ["chain"] = {
+                ["next"] = 1435,
+                ["prev"] = 1432,
+            },
+            ["narrative"] = "Takata Steelblade hat alle Hände voll zu tun, denn in Desolace lauern viele dämonische Gefahren. Gegen die Hexenmeister der Burning Blade braucht es jemanden, der ihre Methoden genau kennt, und das ist Maurin Bonesplitter. Er lenkt den Feldzug gegen den Kult. Sprich mit ihm am Geistwandlerposten und schließ dich seinen Plänen an, während Takata sich um die übrigen Bedrohungen der Gegend kümmert.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Kenner der Burning Blade plant den Feldzug.",
+            ["title"] = "Allianz-Beziehungen",
+            ["zone"] = "Orgrimmar",
+        },
+        [1434] = {
+            ["narrative"] = "Satyrn nutzen Schwäche und Leid, um ihre Verderbnis zu verbreiten. Die Zornsäer bei Sargeron im Nordosten von Desolace stehen zudem mit der Burning Blade im Bund, und Thrall hat befohlen, sie anzugreifen. Takata Steelblade braucht dafür deine Hilfe. Zieh nach Sargeron und dränge die Satyrn zurück: Je sieben ihrer Schurken, Teufelsanbeter, Verräter und Höllenrufer sollen fallen. Dann kehr zu Takata zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Satyrn von Sargeron sollen zurückgedrängt werden.",
+            ["title"] = "Beschmutzt durch Satyrn",
+            ["zone"] = "Orgrimmar",
+        },
+        [1435] = {
+            ["chain"] = {
+                ["prev"] = 1433,
+            },
+            ["narrative"] = "Für Maurin Bonesplitter ist der Tod keine ausreichende Strafe für jene, die sich der Dunkelheit verschrieben haben. Er gibt dir einen brennenden Edelstein. Setz ihn gegen geschwächte Anhänger der Burning Blade in Desolace ein, dann fängt er ihre verderbten Geister ein. Bring Maurin den Stein zusammen mit fünfzehn erfüllten Edelsteinen zurück. Was mit den gefangenen Seelen geschieht, entscheidet er nach seinem eigenen Brauch.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Für manche Verräter ist der Tod nicht genug.",
+            ["title"] = "Brennender Geist",
+            ["zone"] = "Orgrimmar",
+        },
+        [1436] = {
+            ["chain"] = {
+                ["prev"] = 1435,
+            },
+            ["narrative"] = "Der Feldzug gegen die Dämonen und ihre Diener in Desolace kommt gut voran, und Takata Steelblade will, dass man auch in Orgrimmar davon erfährt. Keldran wartet auf Nachricht. Ihm liegt die Sache am Herzen, und der Kriegshäuptling hat seine Bedenken ernst genommen. Kehr zu Keldran zurück und berichte ihm, was am Geistwandlerposten und in den Ländern ringsum erreicht wurde.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Gute Nachrichten für Keldran in Orgrimmar.",
+            ["title"] = "Allianz-Beziehungen",
+            ["zone"] = "Orgrimmar",
         },
         [1437] = {
             ["chain"] = {
@@ -13799,6 +13868,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Heiltrank für einen verwundeten Todespirscher.",
             ["title"] = "Rückkehr zu Quinn",
             ["zone"] = "Silberwald",
+        },
+        [4300] = {
+            ["narrative"] = "Jes'rimon, ein Händler in der Kluft der Schatten, hat Kunden mit besonderen Wünschen. Sie verlangen Waffen, deren Klingen aus den weißen Klauen einer bestimmten Raptorenart im Un'Goro Krater gefertigt sind. Diese Jäger sind flink und gefährlich, doch Jes'rimon zahlt gut. Bring ihm acht weiße Ravasaurusklauen. Wenn du dich beeilst, hat er vielleicht noch weitere Arbeit für dich.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Händler in der Kluft der Schatten sucht seltene Klauen.",
+            ["title"] = "Knochenklingenwaffen",
+            ["zone"] = "Orgrimmar",
         },
         [4301] = {
             ["chain"] = {
@@ -22597,6 +22674,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die überfallene Karawane",
             ["zone"] = "Mulgore",
         },
+        [7490] = {
+            ["chain"] = {
+                ["next"] = 7491,
+            },
+            ["narrative"] = "Onyxia ist gefallen. Die Tochter Deathwings, die aus Onyxias Hort in den Marschen von Dustwallow so lange Unheil gestiftet hat, wird niemandem mehr schaden. Der gewaltige Kopf der Drachin ist der Beweis für deinen Sieg, und er gehört dem Kriegshäuptling. Trag ihn nach Orgrimmar und leg ihn Thrall vor, damit er mit eigenen Augen sieht, was du und deine Gefährten vollbracht haben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Beweis, der dem Kriegshäuptling gebührt.",
+            ["title"] = "Sieg für die Horde",
+            ["zone"] = "Orgrimmar",
+        },
+        [7491] = {
+            ["chain"] = {
+                ["prev"] = 7490,
+            },
+            ["narrative"] = "Thrall betrachtet den Kopf der Drachin lange. Ein solcher Sieg, sagt er, darf nicht hinter den Mauern der Feste Grommash verborgen bleiben. Jeder in der Horde soll sehen, dass der schwarze Drachenschwarm nicht unbesiegbar ist, und neuen Mut daraus schöpfen. Bring den Kopf ins Tal der Stärke zu Oberanführer Runthak. Dort haben sich schon viele versammelt, um dich zu empfangen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Kriegshäuptling will, dass die ganze Horde von deinem Sieg erfährt.",
+            ["title"] = "Für alle sichtbar",
+            ["zone"] = "Orgrimmar",
+        },
         [7492] = {
             ["chain"] = {
                 ["next"] = 7489,
@@ -22607,6 +22706,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Ältester der Tauren braucht Hilfe.",
             ["title"] = "Camp Mojache",
             ["zone"] = "Düsterbruch",
+        },
+        [7493] = {
+            ["chain"] = {
+                ["prev"] = 7491,
+            },
+            ["narrative"] = "Hoch über dem Tal der Stärke kündet der Kopf Onyxias nun von deinem Sieg, und die Menge jubelt. Oberanführer Runthak ruft dich zu sich, um dir im Namen des Kriegshäuptlings zu danken und dir einen Lohn anzubieten. Doch er mahnt auch: Die Brut Deathwings ist noch nicht geschlagen, und andere Drachen des schwarzen Drachenschwarms lauern weiter in Azeroth. Deine Reise hat gerade erst begonnen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Runthak hat dir etwas zu sagen.",
+            ["title"] = "Die Reise beginnt erst",
+            ["zone"] = "Orgrimmar",
         },
         [7495] = {
             ["chain"] = {
@@ -23292,6 +23402,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Feldmarschall möchte dich ehren.",
             ["title"] = "Der Herrscher von Blackrock",
             ["zone"] = "Stormwind",
+        },
+        [7783] = {
+            ["chain"] = {
+                ["next"] = 7784,
+            },
+            ["narrative"] = "Nefarian, der Herr über Pechschwingenhort auf dem Gipfel von Blackrock, ist tot. Sein Kopf ist der Beweis für einen weiteren Sieg über den schwarzen Drachenschwarm, vielleicht den größten bisher. Trag ihn nach Orgrimmar zu Thrall. Der Kriegshäuptling will aus deinem Mund hören, wie der Kampf ausging, und mit eigenen Augen sehen, dass Onyxias Bruder nicht mehr lebt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Beweis, den der Kriegshäuptling sehen muss.",
+            ["title"] = "Der Herrscher von Blackrock",
+            ["zone"] = "Orgrimmar",
+        },
+        [7784] = {
+            ["chain"] = {
+                ["prev"] = 7783,
+            },
+            ["narrative"] = "Thrall hat deinen Bericht gehört und den Kopf Nefarians gesehen. Doch ein solcher Sieg verdient mehr als ein Gespräch in der Feste Grommash. Im Tal der Stärke wartet Hochfürst Saurfang, einer der größten Heerführer der Horde, auf dich. Geh zu ihm. Der Hochfürst will dir persönlich begegnen, denn du hast den Herrscher von Blackrock bezwungen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein großer Heerführer der Horde erwartet dich.",
+            ["title"] = "Der Herrscher von Blackrock",
+            ["zone"] = "Orgrimmar",
         },
         [7790] = {
             ["chain"] = {
@@ -30688,6 +30820,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Das kaputte Konstrukt",
             ["zone"] = "Insel Zephras",
         },
+        [93739] = {
+            ["chain"] = {
+                ["prev"] = 95350,
+            },
+            ["narrative"] = "Thrall empfängt dich freundlich, doch er weiß: Wer der Horde beitreten will, muss erst verstehen, was sie zusammenhält. Orcs, Tauren, Trolle und Verlassene teilen kaum eine Sitte, und doch stehen sie Seite an Seite. Sprich zuerst mit Nazgrel in der Feste Grommash, der dir weitere Hinweise gibt. Danach suchst du die Anführer der anderen Völker auf: Vol'jin, Cairne Bloodhoof und Fürstin Sylvanas Windrunner. So lernst du die Völker kennen, die den Windformern Gastfreundschaft gewähren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Thrall möchte, dass du die Völker der Horde kennenlernst.",
+            ["title"] = "Erkundung der Horde",
+            ["zone"] = "Orgrimmar",
+        },
         [93740] = {
             ["chain"] = {
                 ["prev"] = 93746,
@@ -33045,6 +33188,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Mit dem Himmelssegler nach Azeroth.",
             ["title"] = "Der Irdene Ring",
             ["zone"] = "Insel Zephras",
+        },
+        [95350] = {
+            ["chain"] = {
+                ["next"] = 93739,
+            },
+            ["narrative"] = "Alaana Stormwalker hat die Windformer in Mulgore willkommen geheißen, doch ein Volk, das in Azeroth neu ist, braucht Verbündete, um zu überleben. Die Horde ist mächtig, und ihr Kriegshäuptling ist selbst ein Schamane, der die Elemente versteht. Alaana schickt dich im Namen deines Volkes nach Orgrimmar. Such Thrall im Tal der Weisheit auf und stell dich ihm vor. Der erste Eindruck, den du hinterlässt, zählt für alle Windformer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein erster Besuch beim Kriegshäuptling der Horde.",
+            ["title"] = "Willkommen in Azeroth",
+            ["zone"] = "Orgrimmar",
         },
         [95378] = {
             ["chain"] = {
