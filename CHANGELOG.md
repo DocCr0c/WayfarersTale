@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 1.2.0 – 2026-12-10
+
+The Alliance levelling route up to level 30. Please report any error as an issue.
+
+- Stories for 412 more Alliance quests, German and English: Westfall, Loch Modan, Darkshore and Redridge Mountains,
+  then Duskwood, Wetlands and the Alliance side of Ashenvale. Stories for 2807 quests in total.
+
 ## 1.1.0 – 2026-12-10
 
 The first Alliance stories. Please report any error as an issue.
