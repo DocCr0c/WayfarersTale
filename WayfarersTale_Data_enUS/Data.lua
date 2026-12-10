@@ -502,6 +502,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:10978"] = "Legacki",
         ["npc:11019"] = "Jessir Moonbow",
         ["npc:11022"] = "Alexi Barov",
+        ["npc:11026"] = "Sprite Jumpsprocket",
         ["npc:11028"] = "Jemma Quikswitch",
         ["npc:11033"] = "Smokey LaRue",
         ["npc:11034"] = "Lord Maxwell Tyrosus",
@@ -630,6 +631,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:12920"] = "Doctor Gregory Victor",
         ["npc:13020"] = "Vaelastrasz the Corrupt",
         ["npc:13220"] = "Layo Starstrike",
+        ["npc:1323"] = "Osric Strang",
+        ["npc:1325"] = "Jasper Fel",
         ["npc:13278"] = "Duke Hydraxis",
         ["npc:1340"] = "Mountaineer Kadrell",
         ["npc:13417"] = "Sagorne Creststrider",
@@ -756,6 +759,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:1738"] = "Deathguard Terrence",
         ["npc:1740"] = "Deathguard Saltain",
         ["npc:1742"] = "Deathguard Bartholomew",
+        ["npc:1748"] = "Highlord Bolvar Fordragon",
         ["npc:1776"] = "Magtoor",
         ["npc:1842"] = "Highlord Taelan Fordring",
         ["npc:1855"] = "Tirion Fordring",
@@ -820,15 +824,20 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2316"] = "Gol'dir",
         ["npc:2317"] = "Elysa",
         ["npc:232"] = "Farmer Ray",
+        ["npc:233"] = "Farmer Saldean",
         ["npc:2335"] = "Magistrate Burnside",
         ["npc:234"] = "Gryan Stoutmantle",
+        ["npc:235"] = "Salma Saldean",
         ["npc:235892"] = "Prince Halanox",
         ["npc:235903"] = "Ekkal",
         ["npc:235906"] = "Elder Bramblesnap",
         ["npc:235909"] = "Furze",
         ["npc:236573"] = "Gatekeeper Rageroar",
         ["npc:236770"] = "Korsa",
+        ["npc:237"] = "Farmer Furlbrow",
         ["npc:237007"] = "Graal",
+        ["npc:238"] = "Verna Furlbrow",
+        ["npc:239"] = "Grimbooze Thunderbrew",
         ["npc:240"] = "Marshal Dughan",
         ["npc:2403"] = "Farmer Getz",
         ["npc:2404"] = "Blacksmith Verringtan",
@@ -935,6 +944,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:253"] = "William Pestle",
         ["npc:2530"] = "Yenniku",
         ["npc:253066"] = "Umarak",
+        ["npc:253092"] = "Alba Fairmoon",
         ["npc:253096"] = "Halea",
         ["npc:253097"] = "Mirda",
         ["npc:253136"] = "Orgrul",
@@ -943,6 +953,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:253163"] = "Grolkar",
         ["npc:253166"] = "Talra",
         ["npc:253177"] = "Nerlokh",
+        ["npc:253279"] = "Alba Fairmoon",
+        ["npc:253395"] = "Ozwin Ironsprocket",
         ["npc:253431"] = "Gelkis Captive",
         ["npc:253446"] = "Haggard Bones",
         ["npc:253471"] = "Mordent Evenshade",
@@ -1096,6 +1108,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:265812"] = "Eleanor Shackleton",
         ["npc:265862"] = "Enho Runehoof",
         ["npc:265895"] = "Maruke",
+        ["npc:266"] = "Wiley the Black",
         ["npc:266484"] = "Morbin Lightbane",
         ["npc:266802"] = "Thark Gorax",
         ["npc:266881"] = "Pa'zula",
@@ -1239,6 +1252,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3304"] = "Master Vornal",
         ["npc:3309"] = "Karus",
         ["npc:3310"] = "Doras",
+        ["npc:332"] = "Master Mathias Shaw",
         ["npc:3326"] = "Zevrost",
         ["npc:3336"] = "Takrin Pathseeker",
         ["npc:3337"] = "Kargal Battlescar",
@@ -1282,6 +1296,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3516"] = "Arch Druid Fandral Staghelm",
         ["npc:3517"] = "Rellian Greenspyre",
         ["npc:3519"] = "Sentinel Arynia Cloudsbreak",
+        ["npc:352"] = "Dungar Longdrink",
         ["npc:3521"] = "Ak'Zeloth",
         ["npc:3549"] = "Shelene Rhobart",
         ["npc:3567"] = "Tallonkai Swiftroot",
@@ -1295,6 +1310,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3690"] = "Kar Stormsinger",
         ["npc:383"] = "Jason Mathers",
         ["npc:384"] = "Katie Hunter",
+        ["npc:392"] = "Captain Grayson",
         ["npc:3945"] = "Caravaneer Ruzzgot",
         ["npc:3974"] = "Houndmaster Loksey",
         ["npc:3975"] = "Herod",
@@ -1364,12 +1380,14 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4877"] = "Jandia",
         ["npc:4880"] = "\"Stinky\" Ignatz",
         ["npc:4883"] = "Krak",
+        ["npc:491"] = "Quartermaster Lewis",
         ["npc:4926"] = "Krog",
         ["npc:4943"] = "Mosarn",
         ["npc:4949"] = "Thrall",
         ["npc:4983"] = "Ogron",
         ["npc:5087"] = "Do'gol",
         ["npc:5204"] = "Apothecary Zinge",
+        ["npc:523"] = "Thor",
         ["npc:5353"] = "Itharius",
         ["npc:5391"] = "Galen Goodward",
         ["npc:5394"] = "Neeka Bloodscar",
@@ -1505,6 +1523,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:8021"] = "Orwin Gizzmick",
         ["npc:8115"] = "Witch Doctor Uzer'i",
         ["npc:8125"] = "Dirge Quikcleave",
+        ["npc:821"] = "Captain Danuvin",
         ["npc:823"] = "Deputy Willem",
         ["npc:8359"] = "Ahanu",
         ["npc:836"] = "Durnan Furcutter",
@@ -1533,6 +1552,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:8588"] = "Umbranse the Spiritspeaker",
         ["npc:8659"] = "Jes'rimon",
         ["npc:8737"] = "Linken",
+        ["npc:878"] = "Scout Galiaan",
         ["npc:8888"] = "Franclorn Forgewright",
         ["npc:8929"] = "Princess Moira Bronzebeard",
         ["npc:9017"] = "Lord Incendius",
@@ -1695,6 +1715,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:400"] = "Thousand Needles",
         ["zone:405"] = "Desolace",
         ["zone:406"] = "the Stonetalon Mountains",
+        ["zone:44"] = "the Redridge Mountains",
         ["zone:440"] = "Tanaris",
         ["zone:45"] = "the Arathi Highlands",
         ["zone:46"] = "the Burning Steppes",
@@ -1780,6 +1801,20 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The New Frontier",
             ["zone"] = "Orgrimmar",
         },
+        [102] = {
+            ["narrative"] = "The farmers of Westfall feel abandoned by Stormwind City and have organized themselves. Captain Danuvin sends you out on patrol, because besides the bandits, gnolls are making the land unsafe, and it looks very much like they're working hand in hand with the Defias. Keep the gnolls in check and bring Danuvin eight gnoll paws at Sentinel Hill as proof of a thorough job.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Patrolling Westfall",
+            ["zone"] = "Westfall",
+        },
+        [103] = {
+            ["narrative"] = "Ever since the lighthouse keeper's family died, Captain Grayson has kept the flame of the Westfall lighthouse burning alone, so passing sailors don't wreck on the coast. But the fire devours oil, and the supply is running low. The harvest machines in the fields run on exactly the oil Grayson needs. Take five flasks of it from their remains and bring them to the lighthouse.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Keeper of the Flame",
+            ["zone"] = "Westfall",
+        },
         [1036] = {
             ["chain"] = {
                 ["next"] = 4621,
@@ -1789,6 +1824,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Avast Ye, Scallywag",
             ["zone"] = "Stranglethorn Vale",
+        },
+        [104] = {
+            ["narrative"] = "For Captain Grayson, this is personal. The murloc Old Murk-Eye once darkened the lighthouse's light and later led the attack that killed the keeper's family. The beast still roams the coast of Westfall, a constant danger to everyone who lives or washes up there. Face Old Murk-Eye and bring Grayson one of his scales as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Coastal Menace",
+            ["zone"] = "Westfall",
         },
         [1048] = {
             ["narrative"] = "While Sylvanas faces the Lich King's advance, Varimathras wants the threat on the Forsaken's own doorstep removed: the Scarlet Crusade, which has dug itself into Tirisfal Glades. Go into the Scarlet Monastery and strike at its leadership. On your list are High Inquisitor Whitemane, Scarlet Commander Mograine, Herod the Scarlet Champion and Houndmaster Loksey. Then report back to him in Undercity.",
@@ -2837,6 +2879,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Sacred Flame",
             ["zone"] = "Thunder Bluff",
         },
+        [12] = {
+            ["chain"] = {
+                ["next"] = 13,
+            },
+            ["narrative"] = "The farmers of Westfall have banded together as the People's Militia, tired of waiting for help from Stormwind City. Gryan Stoutmantle leads them from Sentinel Hill and needs every hand that can hold a weapon. The Defias Brotherhood is plundering the land, and its trappers and smugglers are everywhere. Thin out their ranks, then return to Gryan so the farmers can start to hope again.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The People's Militia",
+            ["zone"] = "Westfall",
+        },
         [1201] = {
             ["chain"] = {
                 ["next"] = 1202,
@@ -3012,6 +3064,28 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Black Shield",
             ["zone"] = "Dustwallow Marsh",
         },
+        [13] = {
+            ["chain"] = {
+                ["next"] = 14,
+                ["prev"] = 12,
+            },
+            ["narrative"] = "The People's Militia has dealt the Defias a first blow, but the bandits aren't giving up. Their pillagers and looters keep raiding the mines and farms of Westfall, taking what little the farmers have left. Gryan Stoutmantle wants these raids stopped. Stand against the Defias pillagers and looters, then return to Gryan on Sentinel Hill.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The People's Militia",
+            ["zone"] = "Westfall",
+        },
+        [132] = {
+            ["chain"] = {
+                ["next"] = 135,
+                ["prev"] = 65,
+            },
+            ["narrative"] = "Wiley the Black is jumpy and keeps glancing over his shoulder. What he told you could cost him his life: the Defias are working with other creatures, and there is more behind it than anyone would think. Everything he knows, he has written down in a note. Take it to Gryan Stoutmantle in Westfall before anyone notices that Wiley has talked.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Defias Brotherhood",
+            ["zone"] = "Westfall",
+        },
         [1321] = {
             ["chain"] = {
                 ["next"] = 1322,
@@ -3044,6 +3118,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Black Shield",
             ["zone"] = "Dustwallow Marsh",
         },
+        [135] = {
+            ["chain"] = {
+                ["next"] = 141,
+                ["prev"] = 132,
+            },
+            ["narrative"] = "Wiley's note mentions the Stonemasons, and that gives Gryan Stoutmantle pause. What could the craftsmen who rebuilt Stormwind City have to do with the bandits? Gryan knows someone who might find out. Take the note to Master Mathias Shaw in Stormwind City. Shaw has eyes and ears everywhere and may be able to untangle the connection.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Defias Brotherhood",
+            ["zone"] = "Westfall",
+        },
         [1358] = {
             ["chain"] = {
                 ["prev"] = 1359,
@@ -3064,6 +3149,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Zinge's Delivery",
             ["zone"] = "Undercity",
+        },
+        [136] = {
+            ["chain"] = {
+                ["next"] = 138,
+            },
+            ["narrative"] = "An old treasure map has fallen into your hands, signed by one Captain Sanders. Whoever follows his clues, he promises, shall have his treasure. The first clue leads to the coast of Westfall, among the wrecks lying in the sand. Beside a rusty anchor, the captain's footlocker is said to wait. Find it and search it for the next clue.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Captain Sander's Hidden Treasure",
+            ["zone"] = "Westfall",
         },
         [1361] = {
             ["chain"] = {
@@ -3187,6 +3282,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Khan Shaka",
             ["zone"] = "Desolace",
         },
+        [138] = {
+            ["chain"] = {
+                ["next"] = 139,
+                ["prev"] = 136,
+            },
+            ["narrative"] = "Inside the footlocker lies another scrap of parchment in Captain Sanders' scrawling hand. This time the trail leads away from the sea, inland to a ruined chimney beside the road. An old barrel is said to stand there, with the next clue hidden inside. Set out, find the chimney and search the barrel before anyone else beats you to it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Captain Sander's Hidden Treasure",
+            ["zone"] = "Westfall",
+        },
         [1380] = {
             ["chain"] = {
                 ["prev"] = 1374,
@@ -3214,6 +3320,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Draenethyst Crystals",
             ["zone"] = "the Swamp of Sorrows",
         },
+        [139] = {
+            ["chain"] = {
+                ["next"] = 140,
+                ["prev"] = 138,
+            },
+            ["narrative"] = "Tucked in the broken barrel is a parchment, and Captain Sanders sends you onward to the north. On the bluffs above the sea stands a lone windmill, and beside it there is said to be an empty jug. The old sea dog clearly enjoyed scattering his clues across half the land. Follow the trail to the windmill and search the jug for the next clue.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Captain Sander's Hidden Treasure",
+            ["zone"] = "Westfall",
+        },
         [1392] = {
             ["narrative"] = "For months Noboru the Cudgel has tormented the people of the Harborage. His cudgel stands for all the brutality they have suffered at the hands of the Lost Ones. Take it to Magtoor, the Harborage's leader.",
             ["review"] = "checked",
@@ -3238,6 +3355,37 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Final Passage",
             ["zone"] = "Thousand Needles",
         },
+        [14] = {
+            ["chain"] = {
+                ["prev"] = 13,
+            },
+            ["narrative"] = "Some Defias escaped the People's Militia and are now plundering southern Westfall. Scouts sent by Gryan Stoutmantle have tracked their hideout to the hills, where the remaining bandits are planning their next raids. Gryan wants to strike first. Head into the hills, take on the Defias highwaymen, pathstalkers and knuckledusters, then return to Sentinel Hill.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The People's Militia",
+            ["zone"] = "Westfall",
+        },
+        [140] = {
+            ["chain"] = {
+                ["prev"] = 139,
+            },
+            ["narrative"] = "The last note from the jug has seen better days: damp and whiskey have smeared the ink. Still, you can make out where Captain Sanders' chest lies, west of the coast, on an island out at sea. You won't get there with dry feet. Find the island, track down the chest and open it: whatever lies inside is yours.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Captain Sander's Hidden Treasure",
+            ["zone"] = "Westfall",
+        },
+        [141] = {
+            ["chain"] = {
+                ["next"] = 142,
+                ["prev"] = 135,
+            },
+            ["narrative"] = "Master Mathias Shaw knows the story behind the Stonemasons. After the war they rebuilt Stormwind City, led by a man named Edwin VanCleef, and in the end they felt cheated of their pay. What became of their grievance, Shaw has set down in a report. Take it to Gryan Stoutmantle in Westfall so the militia understands who it is dealing with.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Defias Brotherhood",
+            ["zone"] = "Westfall",
+        },
         [1418] = {
             ["chain"] = {
                 ["next"] = 1420,
@@ -3254,6 +3402,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Coyote Thieves",
             ["zone"] = "the Badlands",
+        },
+        [142] = {
+            ["chain"] = {
+                ["prev"] = 141,
+            },
+            ["narrative"] = "The militia must find the Defias hideout, and Gryan Stoutmantle has a lead. A Brotherhood messenger travels the paths between the mines and may be carrying important correspondence. Track down the Defias messenger in Westfall, take his message and bring it to Gryan on Sentinel Hill. What it says could move the search forward decisively.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Defias Brotherhood",
+            ["zone"] = "Westfall",
         },
         [1420] = {
             ["chain"] = {
@@ -3519,6 +3677,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Investigate Echo Ridge",
             ["zone"] = "Northshire Valley",
         },
+        [151] = {
+            ["narrative"] = "The Furlbrows' wagon is broken and the family is stranded by the roadside. What worries Verna Furlbrow most is Old Blanchy, their aging mare, who is completely worn out. Without her strength the horse can't take them anywhere. There are still oats to be found in the fields of Westfall if you know where to look. Bring Verna eight handfuls so the faithful mare can get her strength back.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Poor Old Blanchy",
+            ["zone"] = "Westfall",
+        },
         [1516] = {
             ["chain"] = {
                 ["next"] = 1517,
@@ -3559,6 +3724,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Call of Earth",
             ["zone"] = "Red Cloud Mesa",
+        },
+        [152] = {
+            ["narrative"] = "The beaches of Westfall are littered with wrecks, and those who survive a shipwreck often wash up here. Captain Grayson wants these people to be safe once they reach land, but the murlocs have claimed the coast. Anyone dragging themselves from the waves shouldn't run straight into the next danger. Clear out murloc tidehunters, warriors, oracles and coastrunners, then return to the lighthouse.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Coast Isn't Clear",
+            ["zone"] = "Westfall",
         },
         [1520] = {
             ["chain"] = {
@@ -3664,6 +3836,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Call of Water",
             ["zone"] = "Thunder Bluff",
         },
+        [153] = {
+            ["narrative"] = "Scout Galiaan has long been tracking how the Defias move their camps and change their routes. There is one sign that gives the gang away: the red leather bandanas its members wear. Take them from the bandits wherever you meet them in Westfall. Fifteen bandanas are proof enough for Galiaan that you're truly hurting the Brotherhood. Bring them to Sentinel Hill.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Red Leather Bandanas",
+            ["zone"] = "Westfall",
+        },
         [1530] = {
             ["chain"] = {
                 ["next"] = 1535,
@@ -3721,6 +3900,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Call of Water",
             ["zone"] = "the Barrens",
+        },
+        [155] = {
+            ["chain"] = {
+                ["next"] = 166,
+                ["prev"] = 142,
+            },
+            ["narrative"] = "A traitor from the Defias ranks is ready to show you the Brotherhood's secret hideout, where VanCleef and his men lie low. In return he wants protection, because his former comrades want him dead and will ambush him along the way. Escort the traitor and keep him alive until he has shown you the hideout. Then bring the news to Gryan Stoutmantle on Sentinel Hill.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Defias Brotherhood",
+            ["zone"] = "Westfall",
         },
         [1560] = {
             ["narrative"] = "Tooga only went out to fetch dinner for his wife and got hopelessly lost. Now the turtle can't find his way back to Torta, who is waiting for him near Steamwheedle Port. Guide him safely home.",
@@ -3813,6 +4003,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Boar Hunter",
             ["zone"] = "Coldridge Valley",
+        },
+        [184] = {
+            ["narrative"] = "Among your loot is a crumpled document: a deed made out to the Furlbrow family. The paper suggests the Furlbrows were pressured off their land and that forged documents may be in circulation. For a homeless family, this deed is the last proof that their farm truly belongs to them. Bring it to Farmer Furlbrow, who is waiting out the hard times by the roadside with his wife.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Furlbrow's Deed",
+            ["zone"] = "Westfall",
         },
         [185] = {
             ["chain"] = {
@@ -4297,6 +4494,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Stolen Journal",
             ["zone"] = "Coldridge Valley",
+        },
+        [22] = {
+            ["narrative"] = "Salma Saldean has nearly everything ready for her pie: the crust is rolled, the herbs are chopped and the gravy is simmering on the stove. Only the most important part is missing, and that is the liver. The wild boars roaming the fields of Westfall provide exactly what she needs. Bring Salma eight goretusk livers, and there will soon be a proper meal at the Saldean farm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Goretusk Liver Pie",
+            ["zone"] = "Westfall",
         },
         [220] = {
             ["chain"] = {
@@ -6467,6 +6671,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Forsaken Duties",
             ["zone"] = "Tirisfal Glades",
         },
+        [36] = {
+            ["chain"] = {
+                ["next"] = 38,
+            },
+            ["narrative"] = "Verna Furlbrow and her husband are giving up their farm: thieves have made life there too dangerous, and they mean to leave Westfall. One thing should not vanish with them, though, and that is Verna's recipe for Westfall Stew. Her neighbor Salma Saldean is to have it, so it isn't lost to the region. Take the recipe to Salma at the Saldean farm and pass on the Furlbrows' regards.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Westfall Stew",
+            ["zone"] = "Westfall",
+        },
         [360] = {
             ["chain"] = {
                 ["prev"] = 359,
@@ -6775,6 +6989,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Slake That Thirst",
             ["zone"] = "Tanaris",
+        },
+        [38] = {
+            ["chain"] = {
+                ["prev"] = 36,
+            },
+            ["narrative"] = "With Verna's recipe in hand, Salma Saldean wants to cook a real Westfall Stew right away. For that she needs ingredients the land provides: stringy vulture meat, goretusk snouts, murloc eyes and okra, three of each. The vultures circle over the fields, the boars root in the dust and the murlocs live along the coast. Where the okra hides, you'll have to work out yourself. Bring it all to Salma and the pot goes on the fire.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Westfall Stew",
+            ["zone"] = "Westfall",
         },
         [380] = {
             ["chain"] = {
@@ -8605,6 +8829,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Ambermill Investigations",
             ["zone"] = "Silverpine Forest",
         },
+        [48] = {
+            ["chain"] = {
+                ["next"] = 49,
+            },
+            ["narrative"] = "Grimbooze Thunderbrew likes to speak in rhyme, so even his request sounds like a little poem. For his plans, the dwarf needs water from a hidden spring that lies deep among the vines to the south. It has to be pure, he stresses more than once, or it's no good at all. Follow the verses, find the spring and bring Grimbooze the holy spring water so his preparations can begin.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Sweet Amber",
+            ["zone"] = "Westfall",
+        },
         [480] = {
             ["chain"] = {
                 ["prev"] = 479,
@@ -8813,6 +9047,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Seek Redemption!",
             ["zone"] = "Teldrassil",
+        },
+        [49] = {
+            ["chain"] = {
+                ["next"] = 50,
+                ["prev"] = 48,
+            },
+            ["narrative"] = "Grimbooze Thunderbrew dreams of an amber-colored drink like nothing anyone has ever tasted. Every good drink starts with the right grain, and he needs three kinds of it. Bring him a sack of barley, a sack of rye and a sack of corn. From these he means to start the base of his mixture, and he won't rest until he has them all.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Sweet Amber",
+            ["zone"] = "Westfall",
         },
         [490] = {
             ["narrative"] = "The corrupted Gnarlpine have become a danger to the people and wildlife of Teldrassil, so the Sentinels have put a bounty on the furbolgs. Sentinel Shayla Nightbreeze keeps watch on the road outside Darnassus and collects the proof. Bring her fifteen Gnarlpine fangs. Each one shows that the threat to the forest has shrunk a little more.",
@@ -9038,6 +9283,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Elixir of Suffering",
             ["zone"] = "Hillsbrad Foothills",
+        },
+        [50] = {
+            ["chain"] = {
+                ["next"] = 51,
+                ["prev"] = 49,
+            },
+            ["narrative"] = "Grimbooze Thunderbrew already has the mash going, but he is still missing the most important thing for distilling: a still made of strong metal. For this piece of equipment, only truesilver will do. Only then, he says, will the still live up to what his drink promises. Get him a truesilver bar so Grimbooze can build his still and start distilling.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Sweet Amber",
+            ["zone"] = "Westfall",
         },
         [501] = {
             ["chain"] = {
@@ -9485,6 +9741,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "All Along the Watchtowers",
             ["zone"] = "the Western Plaguelands",
+        },
+        [51] = {
+            ["chain"] = {
+                ["next"] = 53,
+                ["prev"] = 50,
+            },
+            ["narrative"] = "The spirit Grimbooze Thunderbrew has just distilled isn't finished yet: it still needs filtering. For that, the brewer wants to make charcoal, and from one particular wood: a sycamore branch. Bring him such a branch so he can burn the charcoal and clean his spirit. Grimbooze swears you'll be able to taste the difference in the end.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Sweet Amber",
+            ["zone"] = "Westfall",
         },
         [5121] = {
             ["chain"] = {
@@ -10211,6 +10478,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Battle of Hillsbrad",
             ["zone"] = "Hillsbrad Foothills",
+        },
+        [53] = {
+            ["chain"] = {
+                ["prev"] = 51,
+            },
+            ["narrative"] = "The drink only gets its amber color with time, Grimbooze Thunderbrew explains, once it has aged long enough in the barrel. But not just any barrel will do; it has to be made of charred oak. Bring Grimbooze a bundle of charred oak so he can build the right cask. Then only one thing remains, and it is the hardest for an impatient brewer: waiting.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Sweet Amber",
+            ["zone"] = "Westfall",
         },
         [530] = {
             ["chain"] = {
@@ -11945,6 +12222,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Akiris by the Bundle",
             ["zone"] = "Stranglethorn Vale",
         },
+        [6181] = {
+            ["chain"] = {
+                ["next"] = 6281,
+            },
+            ["narrative"] = "The defenders of Sentinel Hill are running out of armor, and hardly any help comes from Stormwind City. Still, Quartermaster Lewis knows whom to ask: Osric, a merchant in the capital, could re-equip the men and women of the People's Militia. To get the request there quickly, Lewis hands you a note. Take it first to Thor, the gryphon master on Sentinel Hill, who will show you the way.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Swift Message",
+            ["zone"] = "Westfall",
+        },
         [619] = {
             ["narrative"] = "Captain Smotts' ruined lifeboat lies on the shore. This is where the bait goes: barbecued buzzard wings and junglevine wine, the food and drink Negolash craves. Lay them out in the boat and be ready.",
             ["review"] = "checked",
@@ -12000,6 +12287,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Cortello's Riddle",
             ["zone"] = "Stranglethorn Vale",
         },
+        [6261] = {
+            ["chain"] = {
+                ["next"] = 6285,
+                ["prev"] = 6281,
+            },
+            ["narrative"] = "Osric Strang has gathered everything Quartermaster Lewis asked for and packed it carefully into a crate. The sooner the equipment reaches Westfall, the sooner its defenders have what they need to fight. The fastest route is through the air. Bring the crate to Dungar Longdrink, the gryphon master of Stormwind City, so it can begin its journey.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Dungar Longdrink",
+            ["zone"] = "Westfall",
+        },
         [628] = {
             ["chain"] = {
                 ["prev"] = 577,
@@ -12009,6 +12307,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Excelsior",
             ["zone"] = "Stranglethorn Vale",
+        },
+        [6281] = {
+            ["chain"] = {
+                ["next"] = 6261,
+                ["prev"] = 6181,
+            },
+            ["narrative"] = "Thor has a gryphon ready for you. Buy a flight to Stormwind City and carry Quartermaster Lewis's note to Osric Strang. Osric runs the shop Limited Immunity in the Old Town and knows his way around armor. If the request reaches him in time, he can get the defenders of Westfall what they are missing. So don't dawdle along the way.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Continue to Stormwind",
+            ["zone"] = "Westfall",
         },
         [6282] = {
             ["chain"] = {
@@ -12036,6 +12345,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Arachnophobia",
             ["zone"] = "the Stonetalon Mountains",
+        },
+        [6285] = {
+            ["chain"] = {
+                ["prev"] = 6261,
+            },
+            ["narrative"] = "Osric's crate is ready for the trip back. Buy a gryphon flight to Sentinel Hill from Dungar Longdrink and deliver the shipment to Quartermaster Lewis. With these supplies, the quartermaster can equip the people defending Westfall against the bandits. They have waited a long time for this, and once you land, the errand between Sentinel Hill and the capital is finally done.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Lewis",
+            ["zone"] = "Westfall",
         },
         [629] = {
             ["narrative"] = "A sunken stone tablet preserves a legend sacred to the Darkspear. Kin'weelay wants a fragment of it enshrined in Orgrimmar. The tablet itself cannot be moved, and hostile murlocs lurk in the underwater ruins around it.",
@@ -12290,6 +12609,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Marla's Last Wish",
             ["zone"] = "Deathknell",
         },
+        [64] = {
+            ["narrative"] = "When the raiders came, Farmer Furlbrow and his wife had to flee their farm in a hurry. Something was left behind that means more to him than any field: a pocket watch Verna's father gave him on their wedding day. It is still in the wardrobe of the farmhouse at the pumpkin farm to the west. Slip inside, fetch the watch and bring it back to the old farmer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Forgotten Heirloom",
+            ["zone"] = "Westfall",
+        },
         [640] = {
             ["chain"] = {
                 ["prev"] = 639,
@@ -12445,6 +12771,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Ripple Recovery",
             ["zone"] = "Orgrimmar",
+        },
+        [65] = {
+            ["chain"] = {
+                ["next"] = 132,
+            },
+            ["narrative"] = "Containing the raids is no longer enough for Gryan Stoutmantle. He wants to know who leads the Defias Brotherhood and where it hides. A contact might have answers: Wiley the Black, who lives in Lakeshire in the Redridge Mountains. Travel to Lakeshire, find Wiley and hear what he knows about the bandits. Perhaps it will finally move the militia a step forward.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Defias Brotherhood",
+            ["zone"] = "Westfall",
         },
         [650] = {
             ["chain"] = {
@@ -14462,6 +14798,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "... and that note you found",
             ["zone"] = "the Barrens",
+        },
+        [79008] = {
+            ["chain"] = {
+                ["next"] = 79192,
+            },
+            ["narrative"] = "In the remains of a burned-out fire you come across a note the heat has nearly destroyed. Only a few words are still legible. They hint that something can be recovered somewhere and speak of a twin land, without revealing which place is meant. That's all you have to go on. Study the charred lines carefully and follow them wherever they lead.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "... and that note you found",
+            ["zone"] = "Westfall",
         },
         [791] = {
             ["narrative"] = "Furl Scornbrow helps keep the Horde's fighters equipped. He can sew you a bag if you bring him the material, and both the humans of Kul Tiras and the Kolkar centaurs have plenty of canvas. A few scraps of it will do.",
@@ -17240,6 +17586,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Back to the Beginning",
             ["zone"] = "Orgrimmar",
         },
+        [9] = {
+            ["narrative"] = "Many neighbors gave up their farms long ago, but Farmer Saldean has no intention of yielding to the bandits. His land is all he has. The surrounding fields, however, are stalked by harvest watchers, machines that attack anyone who comes too close. Destroy twenty of them so that Saldean and the few others still holding on can win back their fields.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Killing Fields",
+            ["zone"] = "Westfall",
+        },
         [900] = {
             ["chain"] = {
                 ["next"] = 901,
@@ -17996,6 +18349,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Praise",
             ["zone"] = "Mount Hyjal",
         },
+        [92109] = {
+            ["chain"] = {
+                ["next"] = 92110,
+            },
+            ["narrative"] = "In the barn of Moonbrook, of all places, you meet an odd child who dreams of learning alchemy. The youngster's father has forbidden any meddling with herbs, convinced it is far too dangerous. But the child won't be put off and wants supplies of their own to practice with. Bring five empty vials, five Silverleaf and five Peacebloom so the first potion can finally be brewed.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "My First Alchemy Set",
+            ["zone"] = "Westfall",
+        },
+        [92110] = {
+            ["chain"] = {
+                ["prev"] = 92109,
+            },
+            ["narrative"] = "The first potion worked, and the odd child in the barn of Moonbrook is thrilled. Flowers alone won't do anymore, though. For the next experiment, the youngster has picked a bolder ingredient: murloc eyes. What exactly they're for remains a secret, but the excitement is plain to see. Collect three murloc eyes from the murlocs along the coast and bring them back to the barn.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "My First Real Potion",
+            ["zone"] = "Westfall",
+        },
         [92111] = {
             ["chain"] = {
                 ["next"] = 93831,
@@ -18722,6 +19095,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Dressing the Part",
             ["zone"] = "Stranglethorn Vale",
         },
+        [92742] = {
+            ["narrative"] = "Some unknown poison is eating away at the fields of Westfall, and Alba Fairmoon means to find out where it comes from. Her investigation starts with the water, because whatever flows through the wells ends up in the soil sooner or later. Take her well water sample kit and draw samples from the wells at the Jansen Stead and the Molsen Farm. Then bring them to Alba so she can begin her analysis.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Testing the Wells",
+            ["zone"] = "Westfall",
+        },
         [92743] = {
             ["chain"] = {
                 ["next"] = 92841,
@@ -18732,6 +19112,85 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "A Conqueror's Crown",
             ["zone"] = "Desolace",
+        },
+        [92744] = {
+            ["narrative"] = "The contamination in Westfall may not stop at the shoreline. If it is already seeping into the sea, the fish in the markets of Stormwind City will soon be at risk too. Alba Fairmoon needs samples to check how far the poison reaches, and murlocs breathe that water every day. Collect seven gills from the murlocs along the coast and bring them to Alba for testing.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Murloc Gills",
+            ["zone"] = "Westfall",
+        },
+        [92745] = {
+            ["chain"] = {
+                ["next"] = 92747,
+            },
+            ["narrative"] = "The well samples have spoken: the water carries toxic metals that could ruin the farmland of Westfall for decades. Alba Fairmoon has a suspicion. The Defias control the region's mines and force other creatures to dig for them. Disrupt the work wherever you can: cut down kobold diggers in the Jangolode Mine and Riverpaw miners in the Gold Coast Quarry, then report back to Alba.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The State of the Mines",
+            ["zone"] = "Westfall",
+        },
+        [92747] = {
+            ["chain"] = {
+                ["next"] = 92748,
+                ["prev"] = 92745,
+            },
+            ["narrative"] = "The mines alone don't explain the poison in the farmland. Alba Fairmoon has only one lead left, and it's an unsettling one: perhaps the Deadmines are running again. If so, there should be evidence in Moonbrook. Sneak into the village the bandits hold and collect eight lots of suspicious industrial supplies, so Alba can get a picture of what is going on there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Moonbrook Espionage",
+            ["zone"] = "Westfall",
+        },
+        [92748] = {
+            ["chain"] = {
+                ["prev"] = 92747,
+            },
+            ["narrative"] = "The supplies from Moonbrook leave no doubt: someone is running a large industrial operation, and it is what is poisoning Westfall. Alba Fairmoon doesn't just want to disrupt it, she wants it destroyed, and that takes explosives. Travel to the Dwarven District of Stormwind City and ask around until you find an engineer who knows explosives and is willing to help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Explosive Consultation",
+            ["zone"] = "Westfall",
+        },
+        [92749] = {
+            ["chain"] = {
+                ["prev"] = 92748,
+            },
+            ["narrative"] = "Sprite Jumpsprocket is willing to help fight the poison in Westfall. But a charge meant to cripple an entire operation doesn't come out of nowhere. It starts with ordinary dynamite, which will serve as the base for the real explosive. Get ten sticks of rough dynamite, whether you craft them yourself, trade for them or win them at the auction house, and bring them to the Dwarven District.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Dynamite Plan",
+            ["zone"] = "Westfall",
+        },
+        [92750] = {
+            ["chain"] = {
+                ["next"] = 92751,
+                ["prev"] = 92748,
+            },
+            ["narrative"] = "An explosive is only as safe as the distance you set it off from. Sprite Jumpsprocket has no remote detonator, and without one, whoever triggers the bomb would be standing right in the blast. Who might have such a thing? Stormwind Intelligence, comes the answer from the workshop. Seek out someone there and ask whether a remote detonator can be found.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Detonation at a Distance",
+            ["zone"] = "Westfall",
+        },
+        [92751] = {
+            ["chain"] = {
+                ["prev"] = 92750,
+            },
+            ["narrative"] = "To your surprise, SI:7 already knows about the goings-on in Moonbrook. Jasper Fel presses a remote detonator kit into your hands, a prototype that lets the charge be triggered from outside the caves. There is one condition, though: officially, this help never happened. Take the kit to Sprite Jumpsprocket in the Dwarven District and tell no one where it came from.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Detonation at a Distance",
+            ["zone"] = "Westfall",
+        },
+        [92752] = {
+            ["chain"] = {
+                ["next"] = 92753,
+            },
+            ["narrative"] = "The bomb is finished. Sprite Jumpsprocket has joined charge and detonator together and urges you to handle the whole thing with great care. One wrong move and there wouldn't be much left of you. Now it's back to Westfall. Bring the news to Alba Fairmoon so the two of you can plan the next step against the operation poisoning the farmland.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Explosive Consultation",
+            ["zone"] = "Westfall",
         },
         [92754] = {
             ["chain"] = {
@@ -18793,6 +19252,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Big, No, MASSIVE Iron Axes",
             ["zone"] = "Desolace",
+        },
+        [92819] = {
+            ["chain"] = {
+                ["prev"] = 92753,
+            },
+            ["narrative"] = "Alba Fairmoon has prepared everything, and the charge is in place. Now it's up to you. One press of the detonator and the blast will strike the operation that has poisoned the farmland of Westfall for so long. All the days of samples, spying and errands come down to this single moment. Take a deep breath and use the detonator.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Destruction in Deadmines",
+            ["zone"] = "Westfall",
         },
         [92833] = {
             ["chain"] = {
@@ -18943,6 +19412,33 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Crown of the Earth",
             ["zone"] = "Teldrassil",
+        },
+        [92909] = {
+            ["narrative"] = "Ozwin Ironsprocket came all the way from Ironforge to repair the dangerous harvesters of Westfall. Now the engineer is stuck at the Saldean farm, surrounded by the very machines he meant to fix. With the right parts, he could build himself a device to escape. Salvage golem isosprings and harvester gyrostabilizers from the machines nearby and bring them to Ozwin before his patience runs out.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Harvesting the Harvesters",
+            ["zone"] = "Westfall",
+        },
+        [92910] = {
+            ["chain"] = {
+                ["next"] = 92911,
+            },
+            ["narrative"] = "In the wreckage of a harvester you find a part that is remarkably intact: a Precessive Autocognition Assembly. What the thing actually does, you can only guess, but a specialist would surely know. Ozwin Ironsprocket is holed up at the Saldean farm, eager to study anything that makes these machines tick. Bring him the part and let him decide whether it is of any use.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Harvesting the Harvesters",
+            ["zone"] = "Westfall",
+        },
+        [92911] = {
+            ["chain"] = {
+                ["prev"] = 92910,
+            },
+            ["narrative"] = "The assembly you found has given Ozwin Ironsprocket an idea: perhaps he can briefly override the hostile harvesters and bend them to his will. To test it he needs a device, and for that he is still short of parts. Bring him more golem isosprings, four copper modulators and a crude scope. Then you'll see whether his idea really works.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Harvesting the Harvesters",
+            ["zone"] = "Westfall",
         },
         [92914] = {
             ["chain"] = {
@@ -23285,6 +23781,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The New Springs",
             ["zone"] = "Un'Goro Crater",
+        },
+        [98021] = {
+            ["chain"] = {
+                ["prev"] = 94947,
+            },
+            ["narrative"] = "You have barely arrived when Highlord Bolvar Fordragon already has a task for you. In Westfall, troubles wait that may seem small but mean everything to the people living there: abandoned farms, hungry families and bandits on the roads. Travel to Sentinel Hill and report to Gryan Stoutmantle. He and the people gathering there can use every bit of help they can get.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Journey to Sentinel Hill",
+            ["zone"] = "Westfall",
         },
         [98046] = {
             ["chain"] = {
