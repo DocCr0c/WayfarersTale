@@ -29,7 +29,8 @@ WayfarersTale/Achievements.lua   the addon's own achievements: conditions, count
 WayfarersTale/Focus.lua          focus resolver and source priorities
 WayfarersTale/Adapters.lua       adapter registry for optional integrations
 WayfarersTale/Adapters/          one file per integration (RestedXP, Questie, Polestar, Spoken)
-WayfarersTale/Window.lua         reading window: story, history, settings
+WayfarersTale/Window.lua         reading window: story, journal, achievements, settings
+WayfarersTale/AchievementsView.lua  achievements tab and the banner shown when one is earned
 WayfarersTale/Zones.lua          zone introduction note on first entering a zone
 WayfarersTale/SelfTest.lua       /wt selftest
 WayfarersTale/Core.lua           start-up, game events, /wt

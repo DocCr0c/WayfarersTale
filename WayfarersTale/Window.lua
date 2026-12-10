@@ -18,7 +18,7 @@ local WHEEL_STEP = 3 * ROW_HEIGHT                -- scroll distance per mouse wh
 local TEXT_WIDTH = WIDTH - 2 * PAD - 26          -- text column beside the scroll bar
 local CHAPTER_GAP = 14                           -- space after an earlier chapter of a chain
 local PEEK = 40                                  -- end of the previous chapter kept in view above the current one
-local TABS = { "story", "history", "settings" }
+local TABS = { "story", "history", "achievements", "settings" }
 
 local L = ns.L
 
@@ -135,6 +135,7 @@ local function scrollArea(page, below)
     end)
     return child, bar
 end
+Window.ScrollArea, Window.TEXT_WIDTH = scrollArea, TEXT_WIDTH
 
 -- The frame the quest log lives in (the world map on retail-style clients).
 local function outerFrame(frame)
@@ -329,6 +330,7 @@ function Window:Build()
     end
     self:BuildStory(self.pages.story)
     self:BuildHistory(self.pages.history)
+    self:BuildAchievements(self.pages.achievements)
     self:BuildSettings(self.pages.settings)
     self:BuildVoice(self.pages.story)
 end
@@ -574,6 +576,8 @@ function Window:Update()
     elseif self.tab == "history" then
         self:UpdateHistory()
         ns.Fire(ns.Events.JOURNAL_OPENED)
+    elseif self.tab == "achievements" then
+        self:UpdateAchievements()
     end
     self:UpdateVoice()
 end
