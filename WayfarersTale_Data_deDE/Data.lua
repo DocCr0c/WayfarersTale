@@ -217,6 +217,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:278098"] = "Kamuros Kopf",
         ["item:278191"] = "Wüstenschutt",
         ["item:278201"] = "Mirkkrautsamenkapseln",
+        ["item:278403"] = "Bergbauhelm der Forscherliga",
         ["item:278515"] = "Mus'hales gestohlene Vorräte",
         ["item:278744"] = "Illusionsspiegel",
         ["item:279279"] = "Unvergleichliches Auge",
@@ -239,6 +240,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:2842"] = "Silberbarren",
         ["item:284844"] = "Dragonmaw-Bericht",
         ["item:286325"] = "Avalas Kern",
+        ["item:2997"] = "Wollstoffballen",
         ["item:3349"] = "Sidas Tasche",
         ["item:3388"] = "Starker Trollbluttrank",
         ["item:3477"] = "Krabblersekret",
@@ -268,8 +270,11 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:3657"] = "Stadtverzeichnis von Hillsbrad",
         ["item:3693"] = "Humberts Schwert",
         ["item:3708"] = "Helculars Rute",
+        ["item:3712"] = "Schildkrötenfleisch",
         ["item:3714"] = "Abgenutzte Steinmarke",
         ["item:3715"] = "Armschienen der Erdbindung",
+        ["item:3719"] = "Umhang des Hügelwächters",
+        ["item:3720"] = "Yetifell",
         ["item:3829"] = "Frostöl",
         ["item:3876"] = "Fangzahn von Bhag'thera",
         ["item:3877"] = "Kralle von Tethis",
@@ -293,11 +298,27 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:4469"] = "Rute der Ordnung",
         ["item:4470"] = "Einfaches Holz",
         ["item:4471"] = "Feuerstein und Zunder",
+        ["item:4503"] = "Hauer der Witherbark",
+        ["item:4506"] = "Abzeichen von Stromgarde",
+        ["item:4522"] = "Medizinbeutel der Witherbark",
+        ["item:4525"] = "Trelanes Zauberstab der Herbeirufung",
+        ["item:4530"] = "Trelanes Phylakterium",
+        ["item:4531"] = "Trelanes Kugel",
+        ["item:4532"] = "Trelanes Glutachat",
         ["item:4600"] = "Kirschgrog",
+        ["item:4612"] = "Schwarzdrachenherz",
+        ["item:4616"] = "Ryedols Glückshacke",
+        ["item:4621"] = "Botschafter Infernus' Armschienen",
         ["item:4628"] = "Armschienen der Steinbindung",
+        ["item:4629"] = "Vorratskiste",
+        ["item:4630"] = "Metallschrott",
         ["item:4631"] = "Schrifttafel von Ryun'eh",
         ["item:4640"] = "Zeichen der Erde",
+        ["item:4641"] = "Hand von Dagun",
+        ["item:4644"] = "Das Herz des Vermächtnisses",
+        ["item:4646"] = "Stern von Xil'yeh",
         ["item:4819"] = "Fizsprockets Klemmbrett",
+        ["item:5040"] = "Schattenjägermesser",
         ["item:5233"] = "Stein von Relu",
         ["item:5234"] = "Flagonguts Fossil",
         ["item:5270"] = "Todeskappe",
@@ -796,6 +817,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:217412"] = "Amaryllis Weber",
         ["npc:218229"] = "Kapitänin Aransas",
         ["npc:218230"] = "Wendel Mathers",
+        ["npc:219"] = "Burgwart Lomar",
         ["npc:220984"] = "Fizbuz Mithril",
         ["npc:221269"] = "Maseara Herbstmond",
         ["npc:2214"] = "Todespirscherin Lesh",
@@ -804,6 +826,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:222478"] = "Schildwache Keldara Sonnenklinge",
         ["npc:2226"] = "Karos Razok",
         ["npc:2227"] = "Sharlindra",
+        ["npc:2228"] = "Lieutenant Farren Orinelle",
         ["npc:2229"] = "Krusk",
         ["npc:2230"] = "Umpi",
         ["npc:2240"] = "Schleicher des Syndikats",
@@ -841,6 +864,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:237"] = "Bauer Furlbrow",
         ["npc:237007"] = "Graal",
         ["npc:238"] = "Verna Furlbrow",
+        ["npc:2382"] = "Darren Malvew",
         ["npc:239"] = "Grimbooze Donnerbräu",
         ["npc:239822"] = "Kommandantin Truesong",
         ["npc:239831"] = "Saria Fairmoon",
@@ -856,9 +880,12 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:2423"] = "Lord Aliden Perenolde",
         ["npc:2425"] = "Varimathras",
         ["npc:2429"] = "Novize Thaivand",
+        ["npc:2430"] = "Küchenchef Jessen",
         ["npc:2437"] = "Bewahrer Bel'varil",
+        ["npc:2438"] = "Bartolo Ginsetti",
         ["npc:243815"] = "Sebelia",
         ["npc:243855"] = "Toron Rockhoof",
+        ["npc:2439"] = "Major Samuelson",
         ["npc:244"] = "Mutter Stonefield",
         ["npc:244511"] = "Zet'gan",
         ["npc:244512"] = "Ortak Lomgok",
@@ -929,6 +956,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:251404"] = "Zirrusfliegenkönigin",
         ["npc:251487"] = "Ventaari Brightwish",
         ["npc:251488"] = "Ghansurok",
+        ["npc:251493"] = "Captain McManus",
         ["npc:251523"] = "Wachtmeisterin Aonda",
         ["npc:2519"] = "Kin'weelay",
         ["npc:251902"] = "Illaya Amberwind",
@@ -1070,8 +1098,10 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:258491"] = "Kronk",
         ["npc:258570"] = "Da'grosh",
         ["npc:258595"] = "Schnüffelschnauze",
+        ["npc:2586"] = "Straßenräuber des Syndikats",
         ["npc:258626"] = "Mog'thar",
         ["npc:258697"] = "Bauer Elbrim",
+        ["npc:2589"] = "Söldner des Syndikats",
         ["npc:258935"] = "Curly",
         ["npc:258963"] = "Hurley",
         ["npc:259012"] = "Ealaane Nimbuswalker",
@@ -1203,11 +1233,13 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:269153"] = "Gebirgsjägerin Ylva",
         ["npc:269166"] = "Gemmil",
         ["npc:269185"] = "Kopfspalter",
+        ["npc:269577"] = "Dorgaron",
         ["npc:2696"] = "Foggy MacKreel",
         ["npc:269647"] = "Mus'hale",
         ["npc:2700"] = "Captain Nials",
         ["npc:270038"] = "Calder Gray",
         ["npc:270112"] = "Saera Wirraway",
+        ["npc:270263"] = "Scharfseherin Maret Firetend",
         ["npc:270269"] = "Arbal",
         ["npc:2703"] = "Zengu",
         ["npc:270438"] = "Todespirscher Masoj",
@@ -1217,8 +1249,12 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:270723"] = "Drazzit Dripvalve",
         ["npc:270727"] = "Gizzix Grimegurgle",
         ["npc:270780"] = "Qujo",
+        ["npc:2708"] = "Erzmagier Malin",
         ["npc:270844"] = "Sylessa Duskwhisper",
+        ["npc:2711"] = "Phin Odelic",
         ["npc:271167"] = "Wache Jameson",
+        ["npc:2712"] = "Quae",
+        ["npc:2713"] = "Kinelory",
         ["npc:271546"] = "Gebirgsjägerin Gretchen",
         ["npc:271613"] = "Unfertige Monstrosität",
         ["npc:271866"] = "Nachtwächter",
@@ -1253,26 +1289,37 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:278"] = "Sara Timberlain",
         ["npc:278088"] = "Abigail Lawson",
         ["npc:278166"] = "Gebirgsjäger Cornelius",
+        ["npc:2782"] = "Verwalter Alaric",
         ["npc:278305"] = "Velician",
         ["npc:2784"] = "König Magni Bronzebeard",
         ["npc:2785"] = "Theldurin der Verirrte",
         ["npc:2786"] = "Gerrig Bonegrip",
         ["npc:2787"] = "Zaruk",
+        ["npc:2788"] = "Lehrling Kryten",
+        ["npc:2789"] = "Skuerto",
         ["npc:279"] = "Morgan Pestle",
         ["npc:2792"] = "Gor'mul",
         ["npc:2817"] = "Rigglefuzz",
         ["npc:2832"] = "Nixxrax Fillamug",
+        ["npc:2860"] = "Sigrun Ironhew",
         ["npc:288"] = "Jitters",
+        ["npc:2888"] = "Garek",
         ["npc:289"] = "Calvinius",
+        ["npc:2893"] = "Knochenknacker der Steingrufttroggs",
+        ["npc:2909"] = "Hammertoe Grez",
+        ["npc:2910"] = "Ausgrabungsleiter Ryedol",
         ["npc:2911"] = "Archäologe Flagongut",
         ["npc:2912"] = "Chefarchäologe Greywhisker",
         ["npc:2913"] = "Archäologin Hollee",
+        ["npc:2916"] = "Historiker Karnik",
         ["npc:2917"] = "Ausgrabungsleiter Remtravel",
+        ["npc:2918"] = "Berater Belgrum",
         ["npc:2920"] = "Lucien Tosselwrench",
         ["npc:2921"] = "Lotwil Veriatus",
         ["npc:2930"] = "Schildwache Glynda Nal'Shea",
         ["npc:2934"] = "Bewahrer Bel'dugur",
         ["npc:294"] = "Marshal Haggard",
+        ["npc:2945"] = "Murdaloc",
         ["npc:2947"] = "Harken Windtotem",
         ["npc:2948"] = "Mull Thunderhorn",
         ["npc:295"] = "Gastwirt Farley",
@@ -1468,6 +1515,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4080"] = "Kaela Shadowspear",
         ["npc:4081"] = "Lomac Gearstrip",
         ["npc:40833"] = "Tiala Weißmähne",
+        ["npc:4090"] = "Astarii Starseeker",
         ["npc:4092"] = "Lariia",
         ["npc:415"] = "Verner Osgood",
         ["npc:41861"] = "Fayran Elthas",
@@ -1549,6 +1597,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:5204"] = "Apothekerin Zinge",
         ["npc:523"] = "Thor",
         ["npc:5353"] = "Itharius",
+        ["npc:5384"] = "Brohann Caskbelly",
         ["npc:5391"] = "Galen Goodward",
         ["npc:5393"] = "Rüstmeister Lungertz",
         ["npc:5394"] = "Neeka Bloodscar",
@@ -1567,6 +1616,9 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:5593"] = "Katar",
         ["npc:5594"] = "Alchimist Pestlezugg",
         ["npc:5601"] = "Khan Jehn",
+        ["npc:5634"] = "Rhapsody Shindigger",
+        ["npc:5635"] = "Falstad Wildhammer",
+        ["npc:5636"] = "Greifenmeister Talonaxe",
         ["npc:5637"] = "Roetten Stonehammer",
         ["npc:5638"] = "Kreldig Ungor",
         ["npc:5641"] = "Takata Steelblade",
@@ -1704,6 +1756,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:7880"] = "Ginro Hearthkindle",
         ["npc:7881"] = "Stoley",
         ["npc:7882"] = "Sicherheitchef Bilgewhizzle",
+        ["npc:7884"] = "Fraggar Thundermantle",
         ["npc:7900"] = "Angelas Moonbreeze",
         ["npc:7907"] = "Daryn Lightwind",
         ["npc:7916"] = "Erelas Ambersky",
@@ -1718,12 +1771,14 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:7999"] = "Tyrande Whisperwind",
         ["npc:80"] = "Koboldhilfsarbeiter",
         ["npc:8021"] = "Orwin Gizzmick",
+        ["npc:8022"] = "Thadius Grimshade",
         ["npc:8026"] = "Thyn'tel Bladeweaver",
         ["npc:8115"] = "Hexendoktor Uzer'i",
         ["npc:8125"] = "Dirge Quikcleave",
         ["npc:821"] = "Captain Danuvin",
         ["npc:823"] = "Deputy Willem",
         ["npc:8256"] = "Kurator Thorius",
+        ["npc:8284"] = "Dorius Stonetender",
         ["npc:8359"] = "Ahanu",
         ["npc:836"] = "Durnan Furcutter",
         ["npc:8379"] = "Erzmagier Xylem",
@@ -1738,6 +1793,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:8416"] = "Felix Whindlebolt",
         ["npc:8418"] = "Falla Sagewind",
         ["npc:8420"] = "Kim'jael",
+        ["npc:8436"] = "Zamael Lunthistle",
         ["npc:8479"] = "Velarok Windblade",
         ["npc:8496"] = "Liv Rizzlefix",
         ["npc:8508"] = "Gretta Ganter",
@@ -1781,6 +1837,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:9118"] = "Larion",
         ["npc:9119"] = "Muigin",
         ["npc:9136"] = "Sha'ni Proudtusk",
+        ["npc:9177"] = "Oralius",
         ["npc:9196"] = "Hochlord Omokk",
         ["npc:9237"] = "Kriegsmeister Voone",
         ["npc:9238"] = "Quentin",
@@ -1804,6 +1861,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:9536"] = "Maxwort Uberglint",
         ["npc:9544"] = "Yuka Screwspigot",
         ["npc:955"] = "Sergeant De Vries",
+        ["npc:9560"] = "Marshal Maxwell",
+        ["npc:9562"] = "Helendis Riverhorn",
         ["npc:9563"] = "Struppiger John",
         ["npc:9568"] = "Oberanführer Wyrmthalak",
         ["npc:9598"] = "Arei",
@@ -1823,6 +1882,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:9999"] = "Ringo",
         ["object:138492"] = "Splitter von Myzrael",
         ["object:142958"] = "Feralas: Ein historischer Abriss",
+        ["object:144070"] = "Scharfschnabels Käfig",
         ["object:144071"] = "Hochtalaufzeichnungen",
         ["object:144072"] = "Hochtalnotizen",
         ["object:144073"] = "Hochtalbericht",
@@ -1839,6 +1899,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["object:180633"] = "Kristallträne",
         ["object:180717"] = "Der Skarabäusgong",
         ["object:19027"] = "Foliant von Mel’Thandris",
+        ["object:2688"] = "Hauptstein",
         ["object:441061"] = "Verwitterte Gravur",
         ["object:506307"] = "Kessel der Legashi",
         ["object:577959"] = "Pylon der Shen'dralar",
@@ -5284,6 +5345,41 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Botschaft nach Dunkelhain",
             ["zone"] = "Rotkammgebirge",
         },
+        [1450] = {
+            ["chain"] = {
+                ["next"] = 1451,
+                ["prev"] = 1449,
+            },
+            ["narrative"] = "Falstad Wildhammer weiß nichts Genaues über den Flug, nach dem du fragst. Brohann Caskbelly wurde bei der Suche nach einem Tempel von einem Greifenreiter begleitet, doch wer das war, kann Falstad nicht sagen. Die Flüge teilt Greifenmeister Talonaxe ein. Sprich mit dem Greifenmeister im Horst bei Aerie Peak, vielleicht erinnert er sich an den Flieger.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Wer flog Brohann zu seinem Tempel? Die Spur führt zu den Greifen.",
+            ["title"] = "Greifenmeister Talonaxe",
+            ["zone"] = "Hinterland",
+        },
+        [1451] = {
+            ["chain"] = {
+                ["next"] = 1452,
+                ["prev"] = 1450,
+            },
+            ["narrative"] = "Greifenmeister Talonaxe erinnert sich gut: Rhapsody Shindigger war einer der besten Flieger, die Aerie Peak je hatte. Doch seit dem Flug mit Brohann trinkt er immer mehr, bis man ihn schließlich entlassen musste. Angeblich lebt er nun in einem Brauerlager irgendwo im Hinterland. Such ihn dort auf, vielleicht erzählt er dir, was auf der Reise geschah.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gefallener Greifenflieger könnte die Wahrheit kennen.",
+            ["title"] = "Rhapsody-Shindigger",
+            ["zone"] = "Hinterland",
+        },
+        [1452] = {
+            ["chain"] = {
+                ["prev"] = 1451,
+            },
+            ["narrative"] = "Rhapsody Shindigger denkt nicht daran, nüchtern über das zu reden, was im Sumpf geschah. Erst braucht er einen ordentlichen Drink, und zwar seinen berühmten Kalimdor-Cocktail. Die Zutaten gibt es leider nicht im Hinterland: drei Muskelmägen eines Roc aus Tanaris sowie je drei Groddoc-Lebern und Eisenfelllebern aus Feralas. Bring sie ihm, dann bekommst du deine Geschichte.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine gute Geschichte hat ihren Preis, und dieser hier ist hochprozentig.",
+            ["title"] = "Rhapsodys Kalimdor-Cocktail",
+            ["zone"] = "Hinterland",
+        },
         [1454] = {
             ["chain"] = {
                 ["next"] = 1455,
@@ -5424,6 +5520,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die letzte Lieferung für die Wiederholer AG.",
             ["title"] = "Reagenzien für die Wiederholer AG.",
             ["zone"] = "Desolace",
+        },
+        [1469] = {
+            ["chain"] = {
+                ["next"] = 1475,
+                ["prev"] = 1452,
+            },
+            ["narrative"] = "Mit dem Cocktail in der Hand erzählt Rhapsody Shindigger endlich: Nach zu vielen Krügen fiel er im Sumpf ins Wasser und entdeckte dort einen versunkenen Tempel voller Trolle. Auf der Flucht nahm er das Bruchstück einer Schrifttafel mit. Bring das Schrifttafelfragment der Atal'ai zu Brohann Caskbelly nach Stormwind. Es beweist, dass der Tempel wirklich unter Wasser liegt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein betrunkener Flieger hat etwas gesehen, das niemand glauben will.",
+            ["title"] = "Rhapsodys Geschichte",
+            ["zone"] = "Hinterland",
         },
         [147] = {
             ["chain"] = {
@@ -8489,6 +8597,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Schiffzeitpläne",
             ["zone"] = "Tanaris",
         },
+        [2877] = {
+            ["narrative"] = "Die Wildhammer haben Pläne für Skulk Rock, einen verlassenen Außenposten im Hinterland. Doch dort haben sich grüne Schlämme und jadegrüne Brühschlammer breitgemacht. Fraggar Thundermantle will das Gelände gesäubert sehen, bevor die Zwerge etwas damit anfangen können. Töte zehn von jeder Sorte und melde dich in Aerie Peak zurück. So zeigst du seinem Volk, was du wert bist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verlassener Außenposten muss erst gründlich geputzt werden.",
+            ["title"] = "Skulk Rock-Aufräumen",
+            ["zone"] = "Hinterland",
+        },
         [2879] = {
             ["chain"] = {
                 ["next"] = 2942,
@@ -8511,6 +8627,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein alter Seemann erzählt besser mit etwas zu trinken.",
             ["title"] = "Die Dritte Flotte",
             ["zone"] = "Sumpfland",
+        },
+        [2880] = {
+            ["narrative"] = "Bei den Wildhammer zählen Taten mehr als Versprechen, macht Fraggar Thundermantle dir klar. Wer ihre Freundschaft gewinnen will, muss zeigen, dass er es ernst meint. Die Trolle im Hinterland sind seit jeher Feinde der Zwerge. Bekämpfe sie und bring Fraggar fünf Troll-Stammeshalsketten als Beweis nach Aerie Peak.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Wildhammer glauben nur, was sie mit eigenen Augen sehen.",
+            ["title"] = "Kopfgeld für Trollhalsketten",
+            ["zone"] = "Hinterland",
         },
         [289] = {
             ["chain"] = {
@@ -9088,6 +9212,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Gordunnikobalt",
             ["zone"] = "Feralas",
         },
+        [2988] = {
+            ["chain"] = {
+                ["next"] = 2989,
+            },
+            ["narrative"] = "Scharfschnabel, der Sohn des mächtigsten Greifen von Aerie Peak, ist bei einem Jagdflug mit seinen Eltern verschwunden. Greifenmeister Talonaxe fürchtet, dass Trolle ihn gefangen haben. Durchsuche die Käfige in den beiden Dörfern der Witherbark und finde heraus, ob das junge Tier dort festgehalten wird. Dann kehr zum Greifenmeister zurück und berichte ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein junger Greif ist verschwunden, und der Greifenmeister fürchtet das Schlimmste.",
+            ["title"] = "Käfige der Witherbark",
+            ["zone"] = "Hinterland",
+        },
+        [2989] = {
+            ["chain"] = {
+                ["next"] = 2990,
+                ["prev"] = 2988,
+            },
+            ["narrative"] = "In den Käfigen der Witherbark war keine Spur von Scharfschnabel. Nun hat Greifenmeister Talonaxe die Vilebranch im Verdacht, den grausamsten Stamm im Hinterland. Er schickt dich zum Altar von Zul, mitten in ihr Gebiet. Steig hinauf, sieh dich oben auf dem Altar um und berichte dem Greifenmeister, was du dort findest.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Suche nach dem jungen Greifen führt tiefer ins Gebiet der Trolle.",
+            ["title"] = "Der Altar von Zul",
+            ["zone"] = "Hinterland",
+        },
         [299] = {
             ["narrative"] = "Ausgrabungsleiter Whelgar hat eine unvollständige Tafel geborgen, die von einem göttlichen Plan und einer verhängnisvollen Prophezeiung spricht. Um die Botschaft zu verstehen, braucht er die fehlenden Bruchstücke, doch die Bestien auf dem Gelände machen jede Suche unmöglich. Durchkämme die Ausgrabungsstätte nach den vier Fragmenten: Ados-Fragment, Modr-Fragment, Golm-Fragment und Neru-Fragment. Vielleicht gibt die Tafel dann preis, was sie verkünden sollte.",
             ["review"] = "checked",
@@ -9095,6 +9242,53 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine alte Tafel ist unvollständig, und ihre Botschaft beunruhigt.",
             ["title"] = "Enthüllung der Vergangenheit",
             ["zone"] = "Sumpfland",
+        },
+        [2990] = {
+            ["chain"] = {
+                ["next"] = 2991,
+                ["prev"] = 2989,
+            },
+            ["narrative"] = "Scharfschnabel ist noch immer verschollen, doch Greifenmeister Talonaxe hat eine Feder aus seinem Nest. Thadius Grimshade könnte das Tier mit seiner Magie aufspüren. Der Hellseher lebte einst in Aerie Peak, bis er auf der Suche nach dunklerem Wissen fortging. Heute findest du ihn in der Burg Nethergarde in den Verwüsteten Landen. Bring ihm Scharfschnabels Feder.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Wo die Suche versagt, hilft vielleicht ein Hellseher mit zweifelhaftem Ruf.",
+            ["title"] = "Thadius Grimshade",
+            ["zone"] = "Hinterland",
+        },
+        [2992] = {
+            ["chain"] = {
+                ["next"] = 2993,
+                ["prev"] = 2991,
+            },
+            ["narrative"] = "Endlich ist alles bereit. Thadius Grimshade will der Verbindung zwischen der Feder und ihrem Besitzer folgen, um Scharfschnabel aufzuspüren. Für das Ritual braucht er Platz und Ruhe. Halte Abstand und warte, bis der Rutengang vollendet ist. Grimshade warnt dich allerdings: Falls etwas schiefgeht, wäre es besser, nicht zuzusehen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ritual soll zeigen, wo der junge Greif steckt.",
+            ["title"] = "Der Rutengang",
+            ["zone"] = "Hinterland",
+        },
+        [2993] = {
+            ["chain"] = {
+                ["next"] = 2994,
+                ["prev"] = 2992,
+            },
+            ["narrative"] = "Der Rutengang hat Scharfschnabel gefunden: Der junge Greif sitzt in einem Käfig in Jintha'Alor, und den Schlüssel trägt die üble Priesterin Hexx. Endlich hat die Suche ein klares Ziel. Greifenmeister Talonaxe muss das sofort erfahren, um eine Rettung vorzubereiten. Kehr ins Hinterland zurück und berichte dem Greifenmeister alles.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Vision hat gesprochen, und Aerie Peak muss es erfahren.",
+            ["title"] = "Rückkehr ins Hinterland",
+            ["zone"] = "Hinterland",
+        },
+        [2994] = {
+            ["chain"] = {
+                ["prev"] = 2993,
+            },
+            ["narrative"] = "Scharfschnabel sitzt im Herzen des Gebiets der Vilebranch gefangen, und Greifenmeister Talonaxe zählt auf dich. Kämpf dich bis zum Gipfel von Jintha'Alor hinauf, nimm der üblen Priesterin Hexx den Schlüssel ab und öffne Scharfschnabels Käfig. Der Weg nach oben ist schwer bewacht, also nimm am besten Gefährten mit. Danach kann der junge Greif endlich nach Hause fliegen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein junger Greif wartet auf dem Gipfel einer Trollfestung auf Rettung.",
+            ["title"] = "Scharfschnabels Rettung",
+            ["zone"] = "Hinterland",
         },
         [2995] = {
             ["narrative"] = "Die Hochtalelfen im Hinterland knüpfen Bande zu anderen Völkern und teilen ihr Wissen über die Trolle der Gegend. Ihre gesamte Korrespondenz bewahren sie in der Jagdhütte Quel'Danil auf. Oran Snakewrithe will verhindern, dass daraus Bündnisse werden. Reise ins Hinterland und verbrenne die Hochtalaufzeichnungen, den Hochtalbericht und die Hochtalnotizen.",
@@ -9526,6 +9720,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Immerschimmer",
             ["zone"] = "Dun Morogh",
         },
+        [3181] = {
+            ["chain"] = {
+                ["next"] = 3182,
+            },
+            ["narrative"] = "Im Horn des erlegten Margol steckt die abgebrochene Klinge einer Axt, in die der Name Pebblebitty eingraviert ist. Als du sie herausziehen willst, zerspringt das Metall in Stücke, und der Beweis ist dahin. Das Horn selbst aber ist eine beachtliche Trophäe. Bring Gebirgsjägerin Pebblebitty Margols gigantisches Horn und erzähl ihr, was du darin gefunden hast.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine gewaltige Trophäe birgt eine überraschende Verbindung.",
+            ["title"] = "Das Horn der Bestie",
+            ["zone"] = "Sengende Schlucht",
+        },
         [3182] = {
             ["chain"] = {
                 ["prev"] = 3181,
@@ -9778,6 +9983,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Den Becher zurückbringen",
             ["zone"] = "Coldridgetal",
         },
+        [3367] = {
+            ["chain"] = {
+                ["next"] = 3368,
+            },
+            ["narrative"] = "Dorius Stonetender ist schwer verletzt und fürchtet innere Blutungen. Ihm ist schwindelig, und allein schafft er den weiten Weg nach Ironforge nicht. Er bittet dich, ihn zu begleiten und vor Angreifern zu schützen, denn in der sengenden Schlucht lauern überall Dunkeleisenzwerge. Hilf ihm, so weit wie möglich zu kommen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verletzter Zwerg will nach Hause und schafft es nicht allein.",
+            ["title"] = "Suntara-Steine",
+            ["zone"] = "Sengende Schlucht",
+        },
+        [3368] = {
+            ["chain"] = {
+                ["next"] = 3371,
+                ["prev"] = 3367,
+            },
+            ["narrative"] = "Dorius Stonetender hat einen angesengten Brief hinterlassen, gerichtet an seinen Bruder Kurator Thorius. Darin beschreibt er, wie die Dunkeleisenzwerge Ausgräber mithilfe der Suntara-Steine versklaven und zur Zwangsarbeit treiben. Seine letzte Bitte gilt der Befreiung dieser Gefangenen. Bring den Brief zu Thorius in die Halle der Forscher in Ironforge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein angesengter Brief trägt eine letzte Bitte.",
+            ["title"] = "Suntara-Steine",
+            ["zone"] = "Sengende Schlucht",
+        },
         [3369] = {
             ["chain"] = {
                 ["prev"] = 6981,
@@ -9811,6 +10039,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Alptraum",
             ["zone"] = "Brachland",
         },
+        [3372] = {
+            ["chain"] = {
+                ["prev"] = 3371,
+            },
+            ["narrative"] = "Die Suntara-Steine zwingen die Archäologen zur Arbeit, selbst über den Tod hinaus. Ein sterbender Archäologe weiß von einem Altar in der Schlackengrube, der ihre Fesseln lösen könnte. Dafür braucht es jedoch ein geheimnisvolles Artefakt, das Anhänger der Twilight-Hammer im Nordwesten der Schlucht bewachen. Nimm es ihnen ab und bring es zum Altar.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Selbst der Tod befreit die Gefangenen der Schlucht nicht von ihrer Arbeit.",
+            ["title"] = "Erlöst sie",
+            ["zone"] = "Sengende Schlucht",
+        },
         [3373] = {
             ["narrative"] = "Eranikus, ein Drache des grünen Drachenschwarms und Wächter des Tempels, spricht durch einen Edelstein zu dir. Er konnte die Trolle nicht daran hindern, ihren Gott zurückzuholen, und sein Halt am Smaragdgrünen Traum zerfällt. In den Stein hat er einen Teil seiner Essenz gelegt. Bring ihn zum Essenzborn in seinem Unterschlupf, damit die Magie dort ihn reinigt und er Ruhe findet.",
             ["review"] = "checked",
@@ -9837,6 +10076,28 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Andere sind gescheitert, vielleicht nicht du.",
             ["title"] = "Tötet Spitzhauer!",
             ["zone"] = "Red Cloud Mesa",
+        },
+        [3377] = {
+            ["chain"] = {
+                ["next"] = 3378,
+            },
+            ["narrative"] = "Zamael Lunthistle bittet dich um Hilfe, doch zuerst will er dir seine Geschichte erzählen. Er hat in seinem Leben Dinge getan, auf die er nicht stolz ist, und nur wer sie kennt, kann seine Bitte verstehen. Setz dich zu ihm und hör ihm zu. Erst danach wirst du erfahren, was er sich von dir erhofft.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Fremder in der sengenden Schlucht hat eine Geschichte zu erzählen.",
+            ["title"] = "Gebet an Elune",
+            ["zone"] = "Sengende Schlucht",
+        },
+        [3378] = {
+            ["chain"] = {
+                ["prev"] = 3377,
+            },
+            ["narrative"] = "Nach allem, was er getan hat, glaubt Zamael Lunthistle nicht an Vergebung, und doch ist sein Glaube zurückgekehrt. Ein Gebet an Elune, in Gold graviert, muss gefunden werden. Er möchte, dass es zu Astarii Starseeker nach Darnassus gebracht wird. Auch wenn ihm keine Absolution winkt, soll sein Gebet gehört werden.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein reuiger Mann möchte, dass sein Gebet Darnassus erreicht.",
+            ["title"] = "Gebet an Elune",
+            ["zone"] = "Sengende Schlucht",
         },
         [338] = {
             ["chain"] = {
@@ -10460,6 +10721,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Xylems Bezahlung für Jediga",
             ["zone"] = "Azshara",
         },
+        [3566] = {
+            ["chain"] = {
+                ["prev"] = 3372,
+            },
+            ["narrative"] = "Der Versuch, die Gefangenen zu befreien, hat sich als Falle erwiesen. Mit letzter Kraft fleht dich der sterbende Archäologe an, Lathoric den Schwarzen und Obsidion zu vernichten. Bring Kurator Thorius in Ironforge den Kopf von Lathoric und das Herz von Obsidion als Beweis. So rächst du die zerstörte Expedition seines Bruders Dorius Stonetender.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein letzter Wunsch verlangt einen harten Kampf.",
+            ["title"] = "Erhebt Euch, Obsidion!",
+            ["zone"] = "Sengende Schlucht",
+        },
         [3567] = {
             ["narrative"] = "Marli Wishrunner bietet dir an, dich auf die Spitze eines der Zwillingskolosse zu schicken, wo eine herrliche Aussicht auf dich wartet. Denk aber vorher darüber nach, wie du wieder herunterkommst, denn die Reise führt nur in eine Richtung.",
             ["review"] = "checked",
@@ -10979,6 +11251,40 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Ehering soll zu Thal'trak nach Kargath zurück.",
             ["title"] = "Krom'Grul",
+            ["zone"] = "Brennende Steppe",
+        },
+        [3823] = {
+            ["chain"] = {
+                ["next"] = 3824,
+            },
+            ["narrative"] = "Oralius ist überzeugt, dass die Oger der Feuermägen den Orcs der Blackrock dienen und für ihre Verbündeten Erze und Versorgungswege bewachen. Bevor der Feind zuschlägt, will Oralius selbst angreifen und dieses Bündnis schwächen. Töte fünfzehn Ogermagier, sieben Oger und sieben Schläger der Feuermägen und kehr dann zu ihm zurück. Jeder gefallene Oger ist ein Wächter weniger.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein eigenwilliger Kämpfer will den Ogern zuvorkommen.",
+            ["title"] = "Die Feuermagenoger auslöschen",
+            ["zone"] = "Brennende Steppe",
+        },
+        [3824] = {
+            ["chain"] = {
+                ["next"] = 3825,
+                ["prev"] = 3823,
+            },
+            ["narrative"] = "Nach deinem Angriff glaubt Oralius, die Oger seien auf dem Rückzug, und will den Vorteil nutzen. Ein entscheidender Schlag soll ihren Anführer treffen: Gor'tesh, der irgendwo westlich des Schreckensfelsens zwischen den Bauten seiner Verbündeten, der Orcs, haust. Töte ihn und bring Oralius Gor'teshs abgehackten Kopf. Den braucht er für den nächsten Schritt seines Plans.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ogerlord soll seinen Kopf verlieren, und zwar wörtlich.",
+            ["title"] = "Gor'tesh der Schläger-Lord",
+            ["zone"] = "Brennende Steppe",
+        },
+        [3825] = {
+            ["chain"] = {
+                ["prev"] = 3824,
+            },
+            ["narrative"] = "Oralius hat Gor'teshs Kopf auf einen Pfahl gespießt und ist bester Laune. Steht der erst auf dem Gipfel des Schreckensfelsens, so meint Oralius, werden die Oger in Scharen fliehen. Ob seine Erwartungen ganz zuverlässig sind, sei dahingestellt. Trag den Pfahl hinauf, such dort einen weichen Erdhaufen und ramm den Pfahl fest hinein.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Warnung an die Oger, weithin sichtbar.",
+            ["title"] = "Ogerkopf auf einem Pfahl = Party",
             ["zone"] = "Brennende Steppe",
         },
         [383] = {
@@ -12056,6 +12362,65 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Thelsamar-Blutwurst",
             ["zone"] = "Loch Modan",
         },
+        [4182] = {
+            ["chain"] = {
+                ["next"] = 4183,
+            },
+            ["narrative"] = "Drachkin haben sich in der brennenden Steppe breitgemacht und bedrohen die ganze Gegend. Helendis Riverhorn braucht Hilfe, um sie zurückzudrängen, und will erst über andere Dinge reden, wenn ihre Zahl geschrumpft ist. Erschlage fünfzehn schwarze Brutlinge, zehn aus der schwarzen Großdrachenbrut, vier schwarze Wyrmkin und einen Schwarzdrachen. Dann kehr zu Helendis zurück und hör dir an, was es sonst noch zu besprechen gibt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Schwarze Drachen und ihre Brut bedrohen die Steppe.",
+            ["title"] = "Drachkin-Bedrohung",
+            ["zone"] = "Brennende Steppe",
+        },
+        [4183] = {
+            ["chain"] = {
+                ["next"] = 4184,
+                ["prev"] = 4182,
+            },
+            ["narrative"] = "Helendis Riverhorn ist sicher: Hinter den Orcs der Blackrock steht der schwarze Drachenschwarm, der sie lenkt und ihren Hass schürt. Der Feind ist also weit größer als gedacht. Magistrat Solomon in Seenhain muss davon erfahren, um zu entscheiden, wie man darauf antworten soll. Bring dem Magistrat den Brief von Helendis ins Rotkammgebirge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Hinter den Orcs könnte eine weit größere Macht stehen.",
+            ["title"] = "Die wahren Meister",
+            ["zone"] = "Brennende Steppe",
+        },
+        [4184] = {
+            ["chain"] = {
+                ["next"] = 4185,
+                ["prev"] = 4183,
+            },
+            ["narrative"] = "Magistrat Solomon fürchtet das Schlimmste: Ein gemeinsamer Angriff von Orcs und Drachen würde Seenhain auslöschen und auch andere Siedlungen bedrohen. Hochlord Bolvar Fordragon muss sofort von dieser Gefahr hören. Bring das Hilfegesuch des Magistrats in die Burg Stormwind und trag es dem Hochlord vor, in der Hoffnung, dass Stormwind Hilfe schickt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Seenhain bittet Stormwind um Hilfe.",
+            ["title"] = "Die wahren Meister",
+            ["zone"] = "Brennende Steppe",
+        },
+        [4185] = {
+            ["chain"] = {
+                ["next"] = 4186,
+                ["prev"] = 4184,
+            },
+            ["narrative"] = "Hochlord Bolvar Fordragon nimmt die Warnung ernst, doch seine Truppen sind knapp, und auf einen bloßen Verdacht hin kann er sie nicht abziehen. Er braucht Gewissheit. Lady Katrana Prestor, die ihm bei Hofe zur Seite steht, weiß viel über Drachen. Sprich zuerst mit ihr und kehr dann zum Hochlord zurück, damit er über das Gesuch aus Seenhain entscheiden kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Am Hof von Stormwind entscheidet sich, ob Seenhain Hilfe bekommt.",
+            ["title"] = "Die wahren Meister",
+            ["zone"] = "Brennende Steppe",
+        },
+        [4186] = {
+            ["chain"] = {
+                ["next"] = 4223,
+                ["prev"] = 4185,
+            },
+            ["narrative"] = "Hochlord Bolvar Fordragon hat entschieden und verleiht dir vorübergehend die Vollmacht eines Gesandten von Stormwind. Sein Erlass muss nun offiziell zu Magistrat Solomon nach Seenhain. Überbring dem Magistrat das Schreiben, damit die Entscheidung bekannt wird und die Arbeit gegen die Bedrohung weitergehen kann. Mit dieser Vollmacht trägst du nun selbst einen Teil der Verantwortung.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Erlass aus Stormwind macht dich zu mehr als einem Boten.",
+            ["title"] = "Die wahren Meister",
+            ["zone"] = "Brennende Steppe",
+        },
         [419] = {
             ["chain"] = {
                 ["next"] = 417,
@@ -12108,6 +12473,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Auf einem Hof liegen noch die Zauberbücher eines Magiers.",
             ["title"] = "Arugals Torheit",
             ["zone"] = "Silberwald",
+        },
+        [4223] = {
+            ["chain"] = {
+                ["next"] = 4224,
+                ["prev"] = 4186,
+            },
+            ["narrative"] = "Mit dem Erlass in der Hand schickt dich Magistrat Solomon zurück in die brennende Steppe. Dort wartet Marshal Maxwell mit weiteren Anweisungen. Was die Späher berichtet haben, verlangt eine offizielle Antwort, und die beginnt nun bei dir. Sprich mit dem Marshal und hör dir an, was er von dir erwartet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zurück in die Steppe, diesmal mit Vollmacht aus Stormwind.",
+            ["title"] = "Die wahren Meister",
+            ["zone"] = "Brennende Steppe",
+        },
+        [4224] = {
+            ["chain"] = {
+                ["next"] = 4241,
+                ["prev"] = 4223,
+            },
+            ["narrative"] = "Marshal Maxwell berichtet, dass wichtige Erkenntnisse über die Blackrock mit Marshal Windsor verschwunden sind, als dieser in einen Hinterhalt geriet. Der struppige John war damals bei ihm und weiß vielleicht, was aus Windsor wurde. Maxwell glaubt, dass John in einer Höhle im Norden haust. Sprich mit ihm und kehr dann zum Marshal zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verschwundener Marshal, ein seltsamer Zeuge und eine Höhle im Norden.",
+            ["title"] = "Die wahren Meister",
+            ["zone"] = "Brennende Steppe",
         },
         [423] = {
             ["chain"] = {
@@ -12264,6 +12653,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Paket, das noch immer auf seinen Empfänger wartet.",
             ["title"] = "Thalanaar-Lieferung",
             ["zone"] = "Feralas",
+        },
+        [4283] = {
+            ["narrative"] = "Oralius sammelt Trophäen, und diesmal sollen es Medaillons der Blackrock sein, ganze fünfzig Stück. Die Orcs in der brennenden Steppe tragen sie bei sich. Oralius beteuert, er sei bei klarem Verstand, und bespricht die Sache gleich darauf mit einem Gefährten, den außer ihm niemand sieht. Bring ihm die Medaillons, und er fügt sie seiner Sammlung hinzu.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Sammler mit eigenwilligen Gewohnheiten hat einen großen Wunsch.",
+            ["title"] = "FÜNFZIG! Jawoll!",
+            ["zone"] = "Brennende Steppe",
         },
         [4284] = {
             ["narrative"] = "J.D. Collie vermutet, dass in den Kristallen, die überall im Krater liegen, Macht steckt, auch wenn ihre Versuche das noch nicht beweisen. Für weitere Tests braucht sie mehr Proben: rote, blaue, gelbe und grüne Machtkristalle.",
@@ -16028,6 +16425,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der letzte Barov",
             ["zone"] = "Westliche Pestländer",
         },
+        [536] = {
+            ["chain"] = {
+                ["next"] = 559,
+            },
+            ["narrative"] = "Lieutenant Farren Orinelle hat den Befehl, gegen die Murlocs an der Küste vorzugehen, doch der Lieutenant hat wenig Lust, Southshore dafür zu verlassen. Stattdessen sucht er jemanden, der die unangenehme Arbeit für ihn erledigt. Zieh die Küste entlang und töte zehn Gezeitenjäger und zehn Orakel der Fetzenflossen. Danach kann Farren seinen Vorgesetzten melden, dass die Pflicht erfüllt ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Lieutenant in Southshore drückt sich vor seiner Pflicht.",
+            ["title"] = "Die Küste entlang",
+            ["zone"] = "Vorgebirge von Hillsbrad",
+        },
         [5361] = {
             ["narrative"] = "Seit etwa einem Jahr hat Klippenbehüter Longhorn seinem Bruder Nataka Longhorn nicht mehr geschrieben, und inzwischen verhalten sich die Zentauren auffällig. Nataka ist am Geistwandlerposten in Desolace stationiert und soll davon erfahren. Bring ihm den Bericht seines Bruders.",
             ["review"] = "checked",
@@ -16621,6 +17029,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ein Bündel Probleme",
             ["zone"] = "Wald von Elwynn",
         },
+        [555] = {
+            ["narrative"] = "Küchenchef Jessen ist berühmt für seine milde Schildkrötensuppe, für die manche Gäste weite Wege auf sich nehmen. Doch die Küste ist zu gefährlich geworden, um selbst auf Schildkrötenjagd zu gehen. Bring dem Küchenchef zehn Stücke Schildkrötenfleisch und dazu einige feine Gewürze, dann kann er seine Suppe endlich wieder kochen und seine Gäste glücklich machen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Koch in Southshore vermisst die wichtigste Zutat seines Leibgerichts.",
+            ["title"] = "Milde Schildkrötensuppe",
+            ["zone"] = "Vorgebirge von Hillsbrad",
+        },
         [556] = {
             ["narrative"] = "Die Magier von Dalaran lenken Elementare mithilfe magischer Marken, und Magus Wordeen Voidglare möchte einige davon untersuchen. Bewahrer Bel'varil schickt dich in die Gebiete der Zauberer westlich von Hillsbrad. Jeder Bürger Dalarans könnte eine Abgenutzte Steinmarke bei sich tragen, doch das Internierungslager ist sicherer als die Stadt selbst.",
             ["review"] = "checked",
@@ -16659,6 +17075,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Portale der Legion",
             ["zone"] = "Desolace",
         },
+        [559] = {
+            ["chain"] = {
+                ["next"] = 560,
+                ["prev"] = 536,
+            },
+            ["narrative"] = "Marshal Redpath gibt sich mit einem bloßen Bericht nicht zufrieden: Er will Beweise sehen, dass die Murlocs wirklich bekämpft wurden. Lieutenant Farren Orinelle wendet sich deshalb erneut an dich. Am Weststrand hausen noch genug Murlocs. Bring dem Lieutenant zehn Murlocköpfe, damit er seinem Vorgesetzten zeigen kann, dass die Arbeit tatsächlich erledigt ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Bericht allein reicht dem Marshal nicht.",
+            ["title"] = "Farrens Beweis",
+            ["zone"] = "Vorgebirge von Hillsbrad",
+        },
         [56] = {
             ["chain"] = {
                 ["next"] = 57,
@@ -16670,6 +17098,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Nachtwache",
             ["zone"] = "Dämmerwald",
         },
+        [560] = {
+            ["chain"] = {
+                ["next"] = 561,
+                ["prev"] = 559,
+            },
+            ["narrative"] = "Die Murlocköpfe liegen in einem Sack bereit, doch Lieutenant Farren Orinelle rümpft nur die Nase. Anfassen möchte er das stinkende Bündel lieber nicht. Da du die Köpfe ohnehin schon herumgetragen hast, bittet er dich, sie gleich selbst zu Marshal Redpath zu bringen. So bekommt der Marshal den Beweis, den er verlangt hat, und Farren bleibt die Schlepperei erspart.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein stinkender Sack muss zum Marshal von Southshore.",
+            ["title"] = "Farrens Beweis",
+            ["zone"] = "Vorgebirge von Hillsbrad",
+        },
         [5601] = {
             ["chain"] = {
                 ["next"] = 5149,
@@ -16680,6 +17120,57 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Schwester, die in Lordaeron zurückblieb.",
             ["title"] = "Schwester Pamela",
             ["zone"] = "Östliche Pestländer",
+        },
+        [561] = {
+            ["chain"] = {
+                ["next"] = 562,
+                ["prev"] = 560,
+            },
+            ["narrative"] = "Marshal Redpath hat den Beweis gesehen, doch mit Lob hält er sich zurück. Stattdessen hat er gleich den nächsten Auftrag für Lieutenant Farren Orinelle: An der Ostküste machen Naga Ärger, und darum soll sich der Lieutenant kümmern. Außerdem will der Marshal das Ergebnis persönlich von ihm hören. Überbring Farren diese Befehle in Southshore.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Marshal hat neue Befehle für einen zögerlichen Lieutenant.",
+            ["title"] = "Farrens Beweis",
+            ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [562] = {
+            ["chain"] = {
+                ["next"] = 563,
+                ["prev"] = 561,
+            },
+            ["narrative"] = "Die Naga sind für Lieutenant Farren Orinelle keine Bedrohung, sondern eine Gelegenheit: Gelingt der Einsatz, könnte er endlich nach Stormwind zurückkehren. Selbst kämpfen will er allerdings auch diesmal nicht. Zieh zur Küste und töte zehn Küstenjäger und zehn Sirenen der Säbelflossen. Mit diesem Erfolg in der Hand hofft Farren, die ersehnte Versetzung zu erreichen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Lieutenant träumt von Stormwind, und du sollst ihm den Weg ebnen.",
+            ["title"] = "Stormwind Ho!",
+            ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [563] = {
+            ["chain"] = {
+                ["prev"] = 562,
+            },
+            ["narrative"] = "Lieutenant Farren Orinelle hat einen Bericht über die Erfolge an der Küste verfasst und hofft, dass sein früherer Mentor ihn damit nach Stormwind zurückholt. Marshal Redpath soll davon natürlich kein Wort erfahren. Bring den Bericht heimlich zu Major Samuelson in die Burg Stormwind. Vielleicht findet Farrens Dienst an der Küste damit bald ein Ende.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein heimlicher Bericht soll einem Lieutenant den Weg nach Hause ebnen.",
+            ["title"] = "Versetzungen",
+            ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [564] = {
+            ["narrative"] = "Darren Malvew verliert immer mehr Pferde, und die größte Gefahr sieht er in den Berglöwen. Die Raubkatzen kommen aus dem Alteracgebirge herab ins Tiefland und reißen, was sie erwischen. Töte acht Berglöwen und zehn titanische Berglöwen, damit die Tiere in Southshore wieder sicher sind. Darren kann es sich nicht leisten, noch mehr von ihnen zu verlieren.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "In Southshore verschwinden die Pferde, und die Spuren führen in die Berge.",
+            ["title"] = "Teure Bedrohung",
+            ["zone"] = "Vorgebirge von Hillsbrad",
+        },
+        [565] = {
+            ["narrative"] = "Bartolo Ginsetti preist seinen Yetifellumhang jedem Kunden an, der ihm zuhört, und die Qualität ist tatsächlich beachtlich. Für ein neues Stück braucht er aber Material aus mehreren Handwerken. Bring ihm einen Wollstoffballen, einen Umhang des Hügelwächters, feinen Faden und zehn Haufen Yetifell von den Yetis in den Hügeln. Dann macht er sich an die Arbeit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Jemand in Southshore verspricht dir einen ganz besonderen Umhang.",
+            ["title"] = "Bartolos Yetifellumhang",
+            ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [566] = {
             ["narrative"] = "Auf Befehl von Hochexekutorin Darthalia wird Baron Vardus wegen Verbrechen gegen die Verlassenen gesucht. Er ist ein hochrangiges Mitglied des Syndikats und wurde zuletzt im Hochland des Alteracgebirges nördlich von Tarrens Mühle gesehen. Er wird tot gesucht, und als Beweis zählt der Kopf von Baron Vardus.",
@@ -19128,6 +19619,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Schützt Kaya",
             ["zone"] = "Steinkrallengebirge",
         },
+        [653] = {
+            ["chain"] = {
+                ["next"] = 687,
+                ["prev"] = 652,
+            },
+            ["narrative"] = "Am Hauptstein spricht Myzrael noch einmal zu dir. Die Prinzessin der Erde sagt, sie könne Kräfte zurückgewinnen, die ihre Wächter ihr geraubt und versteckt haben, doch dafür müsse eine spätere Beschwörung vorbereitet werden. Wie das geht, weiß Gerrig Bonegrip im düsteren Viertel von Ironforge. Such ihn auf und berichte ihm, was Myzrael verlangt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Stimme aus dem Stein hat eine neue Bitte.",
+            ["title"] = "Myzraels Verbündete",
+            ["zone"] = "Arathihochland",
+        },
         [654] = {
             ["chain"] = {
                 ["next"] = 864,
@@ -19335,6 +19838,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Oculus-Illusionen",
             ["zone"] = "Blackrockspitze",
         },
+        [657] = {
+            ["chain"] = {
+                ["prev"] = 658,
+            },
+            ["narrative"] = "Die Unterlagen aus dem Ordner deuten auf tödliche Versuche auf Go'Sheks Hof hin. Quae ist verletzt und kann nicht mitkommen, doch Kinelory will sich die Forschungsergebnisse holen, bevor sie nach Tarrens Mühle geschickt werden. Dafür braucht sie Schutz. Sprich mit Kinelory und biete ihr deine Hilfe an.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Auf einem Hof im Hochland geschieht Unheimliches, und jemand will es beweisen.",
+            ["title"] = "Hinweise auf eine neue Seuche?",
+            ["zone"] = "Vorgebirge von Hillsbrad",
+        },
         [6570] = {
             ["chain"] = {
                 ["prev"] = 6569,
@@ -19353,6 +19867,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Lager, dem alles fehlt.",
             ["title"] = "Warsongnachschub",
             ["zone"] = "Ashenvale",
+        },
+        [658] = {
+            ["chain"] = {
+                ["next"] = 657,
+                ["prev"] = 659,
+            },
+            ["narrative"] = "Quae und Kinelory beobachten Go'Sheks Hof schon eine Weile. Dabei ist ihnen ein Kurier der Verlassenen aufgefallen, der wichtige Unterlagen bei sich tragen könnte. Fängt man ihn ab, lässt sich vielleicht endlich erklären, was im Vorgebirge von Hillsbrad vor sich geht, statt nur Vermutungen anzustellen. Finde den Kurier und bring Quae den versiegelten Ordner.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Kurier der Verlassenen trägt vielleicht die Antworten bei sich.",
+            ["title"] = "Hinweise auf eine neue Seuche?",
+            ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [6581] = {
             ["narrative"] = "Pixel hat die Lieferung Sägeblätter, die das Holzfällerlager braucht, gibt sie aber nicht umsonst her. Für ihre Reisen will sie eine tödliche Donnerbüchse und bietet dir einen Tausch an.",
@@ -19406,6 +19932,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Prüfung der Schädel, Axtroz",
             ["zone"] = "Marschen von Dustwallow",
         },
+        [659] = {
+            ["chain"] = {
+                ["next"] = 658,
+            },
+            ["narrative"] = "Ein Hund benimmt sich seltsam, und Phin Odelic vermutet, dass Untote dahinterstecken. Zwei Gefährten, Quae und Kinelory, sollten der Sache nachgehen, doch seit einer Weile gibt es keine Nachricht mehr von ihnen. Reise ins Arathihochland und such die beiden in der Nähe von Go'Sheks Hof. Phin macht sich große Sorgen um ihre Sicherheit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zwei Kundschafter sind verstummt, und in Southshore wächst die Sorge.",
+            ["title"] = "Hinweise auf eine neue Seuche?",
+            ["zone"] = "Vorgebirge von Hillsbrad",
+        },
         [66] = {
             ["chain"] = {
                 ["next"] = 67,
@@ -19416,6 +19953,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Vision lässt Madame Eva um ihre Enkelin bangen.",
             ["title"] = "Die Legende von Stalvan",
             ["zone"] = "Dämmerwald",
+        },
+        [660] = {
+            ["chain"] = {
+                ["next"] = 661,
+                ["prev"] = 657,
+            },
+            ["narrative"] = "Kinelory ist bereit, sich auf Go'Sheks Hof zu schleichen und dort nach Hinweisen auf die Versuche zu suchen. Allein wäre das zu gefährlich, denn der Hof ist nicht unbewacht. Begleite sie, halte ihr den Rücken frei, während sie sucht, und bring sie sicher zu Quae zurück. Was sie findet, könnte entscheiden, ob die Verdächtigungen stimmen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Spionin braucht Begleitschutz auf feindlichem Gelände.",
+            ["title"] = "Hinweise auf eine neue Seuche?",
+            ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [6601] = {
             ["chain"] = {
@@ -19483,6 +20032,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein bisschen Glück kann nicht schaden.",
             ["title"] = "Ein bisschen Glück",
             ["zone"] = "Winterspring",
+        },
+        [661] = {
+            ["chain"] = {
+                ["prev"] = 660,
+            },
+            ["narrative"] = "Was Kinelory auf dem Hof gefunden hat, könnte Phin Odelic helfen, die Vorgänge im Arathihochland zu verstehen. Quae und Kinelory bleiben zurück und halten Ausschau, falls jemand Vergeltung üben will. Deshalb brauchen die beiden dich als Boten. Bring die Funde und alle Neuigkeiten nach Southshore zu Phin.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Funde vom Hof müssen nach Southshore.",
+            ["title"] = "Hinweise auf eine neue Seuche?",
+            ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [662] = {
             ["chain"] = {
@@ -19794,6 +20354,25 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Stürmer und Rumpler",
             ["zone"] = "Azshara",
         },
+        [681] = {
+            ["narrative"] = "Die Verteidiger von Stromgarde werden schwächer, während ihre Feinde stärker werden. Besonders das Syndikat macht Captain Nials zu schaffen: Seine Leute lauern auf den Wegen nach Southshore und fangen die Hilfe ab, die die Zuflucht dringend braucht. Töte rund um das Northfold-Anwesen zehn Straßenräuber des Syndikats und sechs Söldner des Syndikats, um die Versorgungswege zu entlasten, und kehr dann zum Captain zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Das Syndikat schnürt der Zuflucht die Versorgung ab.",
+            ["title"] = "Northfold-Anwesen",
+            ["zone"] = "Arathihochland",
+        },
+        [682] = {
+            ["chain"] = {
+                ["prev"] = 681,
+            },
+            ["narrative"] = "Das Syndikat zahlt für jedes Abzeichen, das seine Kämpfer toten Soldaten von Stromgarde abnehmen, und spornt sie so zu weiteren Morden an. Captain Nials erträgt nicht, dass die Gefallenen als Trophäen enden. Nimm den Männern des Syndikats sieben Abzeichen von Stromgarde ab und bring sie zur Zuflucht, damit die Toten wenigstens ihre Würde behalten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Gefallenen von Stromgarde verdienen mehr, als Trophäen zu sein.",
+            ["title"] = "Abzeichen von Stromgarde",
+            ["zone"] = "Arathihochland",
+        },
         [6821] = {
             ["chain"] = {
                 ["next"] = 6822,
@@ -19840,6 +20419,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Hände des Feindes",
             ["zone"] = "Azshara",
         },
+        [684] = {
+            ["narrative"] = "Am Steckbriefbrett der Zuflucht hängt ein Kopfgeld auf Marez Cowl. Marez berät das Syndikat und ist für den Umgang mit Dämonen berüchtigt. Die Miliz will dieser Gefahr ein Ende setzen und zahlt gut dafür. Unterschätze diesen Gegner nicht: Wer Dämonen ruft, kämpft selten allein. Bring Captain Nials den Kopf als Beweis, dass die Bedrohung gebannt ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Kopfgeld auf jemanden, der mit Dämonen Geschäfte macht.",
+            ["title"] = "GESUCHT: Marez Cowl",
+            ["zone"] = "Arathihochland",
+        },
         [6844] = {
             ["chain"] = {
                 ["next"] = 6845,
@@ -19862,6 +20449,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Während der Archivar forscht, wartet Nighthaven auf deinen Bericht.",
             ["title"] = "Enthüllung von Geheimnissen der Vergangenheit",
             ["zone"] = "Moonglade",
+        },
+        [685] = {
+            ["narrative"] = "Ein weiterer Steckbrief an der Zuflucht nennt zwei Namen: Falkenstein, der das Syndikat im Arathihochland anführt, und Otto, seinen Leibwächter, der schon viele Verteidiger getötet hat. Die Miliz will die Führung des Syndikats treffen und diese Gewalt nicht länger hinnehmen. Bring Captain Nials die Köpfe beider Männer.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zwei Männer des Syndikats stehen ganz oben auf der Liste der Miliz.",
+            ["title"] = "GESUCHT: Falkenstein und Otto",
+            ["zone"] = "Arathihochland",
         },
         [687] = {
             ["chain"] = {
@@ -19899,6 +20494,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Legende von Stalvan",
             ["zone"] = "Dämmerwald",
         },
+        [691] = {
+            ["chain"] = {
+                ["prev"] = 690,
+            },
+            ["narrative"] = "Erzmagier Malin hat seine Lehrlinge ins Arathihochland geschickt, um Reagenzien zu sammeln, und Lehrling Kryten weiß nicht recht, wie man an sie herankommt. Die Zutaten stammen von den Trollen der Witherbark: zehn Hauer der Witherbark, vier Medizinbeutel der Witherbark und ein Schattenjägermesser. Die Trolle hausen in den Hügeln und geben ihre Habe nicht freiwillig her. Hilf dem Lehrling, den Auftrag seines Meisters zu erfüllen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Lehrling aus Stormwind steckt bei seinem Auftrag fest.",
+            ["title"] = "Das Gewicht in Gold wert",
+            ["zone"] = "Arathihochland",
+        },
         [692] = {
             ["chain"] = {
                 ["prev"] = 687,
@@ -19925,6 +20531,64 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine seltsame Kugel aus der Tiefe.",
             ["title"] = "Baron Aquanis",
             ["zone"] = "Ashenvale",
+        },
+        [693] = {
+            ["chain"] = {
+                ["prev"] = 691,
+            },
+            ["narrative"] = "Skuerto hat einen verlorenen Zauberstab des Magiers Trelane aufgespürt, doch ein Oger hat ihn an sich gebracht und lernt bereits, seine Macht zu nutzen. Je länger er übt, desto gefährlicher wird er. Nimm dem Oger Trelanes Zauberstab der Herbeirufung ab, bevor er die Kräfte des Stabs beherrscht, und bring ihn zu Skuerto bei der Zuflucht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Oger spielt mit Magie, die nicht für ihn bestimmt ist.",
+            ["title"] = "Zauberstab gegen Faust",
+            ["zone"] = "Arathihochland",
+        },
+        [694] = {
+            ["chain"] = {
+                ["next"] = 695,
+                ["prev"] = 693,
+            },
+            ["narrative"] = "Oger umlagern Trelanes Turm und versperren den Weg zu den übrigen Habseligkeiten des Magiers. Skuerto kennt einen Ausweg: Die Schutzzauber des Turms lassen sich wieder wecken, doch dafür braucht es einen Edelstein, den die Oger gestohlen haben. Hol den azurblauen Achat zurück und bring ihn zu Lehrling Kryten, der ihn zum Schlüssel verzaubern kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gestohlener Edelstein könnte einen belagerten Turm öffnen.",
+            ["title"] = "Trelanes Verteidigung",
+            ["zone"] = "Arathihochland",
+        },
+        [695] = {
+            ["chain"] = {
+                ["next"] = 696,
+                ["prev"] = 694,
+            },
+            ["narrative"] = "Lehrling Kryten hat den Achat verzaubert. Wenn die Zeit gekommen ist, weckt er die Schutzzauber von Trelanes Turm. Bevor du aufbrichst, solltest du aber noch einmal mit Skuerto sprechen. Skuerto weiß, welche Gegenstände im Turm noch auf ihre Bergung warten und worauf du drinnen achten musst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Schlüssel ist bereit, doch zuerst brauchst du letzte Anweisungen.",
+            ["title"] = "Des Lehrlings Verzauberung",
+            ["zone"] = "Arathihochland",
+        },
+        [696] = {
+            ["chain"] = {
+                ["next"] = 697,
+                ["prev"] = 695,
+            },
+            ["narrative"] = "Trelanes Habseligkeiten liegen noch in Truhen im besetzten Turm. Der verzauberte Achat weckt die Schutzzauber, doch mit den Ogern werden sie allein nicht fertig. Geh also mit gezogener Waffe hinein und hol Trelanes Phylakterium, Trelanes Kugel und Trelanes Glutachat. Bring alles zu Skuerto bei der Zuflucht, damit nichts davon in falsche Hände gerät.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Turm voller Oger und Schätze wartet auf dich.",
+            ["title"] = "Angriff auf den Turm",
+            ["zone"] = "Arathihochland",
+        },
+        [697] = {
+            ["chain"] = {
+                ["prev"] = 696,
+            },
+            ["narrative"] = "Die Arbeit im Arathihochland ist fast getan. Skuerto hat einen versiegelten Brief an Erzmagier Malin geschrieben. Darin berichtet Skuerto vom Stand des Auftrags, von deiner Hilfe bei der Bergung von Trelanes Habseligkeiten und davon, dass die Gesandten des Erzmagiers bald heimkehren. Bring den Brief ins Magierviertel von Stormwind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein versiegelter Brief muss nach Stormwind.",
+            ["title"] = "Malins Gesuch",
+            ["zone"] = "Arathihochland",
         },
         [698] = {
             ["chain"] = {
@@ -20065,6 +20729,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Perlentauchen",
             ["zone"] = "Ödland",
         },
+        [706] = {
+            ["narrative"] = "Sigrun Ironhew hat eine Technik gelernt, mit der man Waffen eine feurige Verzauberung verleiht, und will sie dir vorführen. Dafür braucht es allerdings Blut aus einem Herzen, das noch schlägt, und zwar von einem jungen schwarzen Drachen. Solche Welpen hausen in einer Schlucht im Osten. Erlege einen und bring ein Schwarzdrachenherz, solange es noch frisch ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Feuer für deine Waffe hat einen blutigen Preis.",
+            ["title"] = "Feuerverzauberungen",
+            ["zone"] = "Ödland",
+        },
         [7064] = {
             ["narrative"] = "Selendra erzählt dir eine alte Geschichte: Zaetar, der erste Sohn des Cenarius, und die Erdelementarin Theradras wurden einst die Eltern der Zentauren. Die Zentauren töteten später ihren Vater und hüten seine Überreste bis heute in Maraudon. Selendra sucht Verbündete, die stark genug sind, Prinzessin Theradras zu besiegen, damit sie Zaetars Überreste bergen kann.",
             ["review"] = "checked",
@@ -20195,6 +20867,36 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Stein ist besser als Stoff",
             ["zone"] = "Ödland",
         },
+        [717] = {
+            ["chain"] = {
+                ["prev"] = 732,
+            },
+            ["narrative"] = "Garek glaubt nicht mehr daran, dass Schattenbringer und Hematus für immer gefangen bleiben, zumal der Schlüssel zu ihrem Gefängnis schon einmal gestohlen wurde. Besser, man öffnet das Siegel selbst und beendet die Gefahr. Hol mit dem Zeichen der Erde die Runensteine aus den Säulen aus Amethyst, Opal und Diamant, leg sie auf das Siegel der Erde und töte beide Drachen. Bring Garek ihre Fesseln und das Zeichen zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zwei uralte Gefangene sollen nicht auf ihre Flucht warten dürfen.",
+            ["title"] = "Erdbeben",
+            ["zone"] = "Ödland",
+        },
+        [718] = {
+            ["chain"] = {
+                ["next"] = 733,
+            },
+            ["narrative"] = "Beim überstürzten Rückzug von ihrer Grabung mussten Sigrun Ironhew und die anderen Zwerge Wagen und Vorräte zurücklassen, und nun sitzen Oger darauf. Ohne ihre Waffen können die Zwerge nicht einmal jagen, geschweige denn sich aus dieser Lage befreien. Irgendwo bei den Ogern steht noch eine Vorratskiste mit allem, was das Lager dringend braucht. Hol sie zurück, damit die Zwerge wieder auf die Beine kommen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Zwergenlager ohne Waffen und Vorräte braucht dringend Hilfe.",
+            ["title"] = "Illusionen",
+            ["zone"] = "Ödland",
+        },
+        [719] = {
+            ["narrative"] = "Ausgrabungsleiter Ryedol ist knapp mit dem Leben davongekommen, als Dunkeleisenzwerge seine Ausgrabung überfielen. Seinen Auftraggeber hält er für tot, und die Grabungsstätte gehört nun den Angreifern. Vieles ist dort zurückgeblieben, doch am meisten hängt sein Herz an seiner Glückshacke. Schleich dich in die Hammertoe-Grabungsstätte, such zwischen den Dunkeleisenzwergen nach Ryedols Glückshacke und bring sie dem Ausgrabungsleiter zurück, der südlich davon ausharrt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ausgrabungsleiter hat beim Überfall auf seine Grabung fast alles verloren, sogar sein liebstes Werkzeug.",
+            ["title"] = "Ein Zwerg und sein Werkzeug",
+            ["zone"] = "Ödland",
+        },
         [72] = {
             ["chain"] = {
                 ["next"] = 74,
@@ -20207,6 +20909,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Legende von Stalvan",
             ["zone"] = "Dämmerwald",
         },
+        [720] = {
+            ["chain"] = {
+                ["next"] = 721,
+            },
+            ["narrative"] = "Zwischen Schutt und Staub findest du eine zerknitterte Karte. Auf ihre Rückseite hat jemand hastig eine Nachricht gekritzelt: Hammertoe Grez lebt, und man hat ihn nach Uldaman verschleppt. Ausgrabungsleiter Ryedol hält seinen Gefährten für tot und trauert bereits um ihn. Bring dem Ausgrabungsleiter diese Nachricht, denn sie könnte alles ändern, was er über das Schicksal seines Freundes zu wissen glaubt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine hastig bekritzelte Karte trägt eine Nachricht, die jemand dringend hören muss.",
+            ["title"] = "Ein Hoffnungsschimmer",
+            ["zone"] = "Ödland",
+        },
         [7201] = {
             ["narrative"] = "Schattenmagierin Vivian Lagrave hat herausgefunden, woher die Golems der Dunkeleisenzwerge ihre gewaltige Kraft nehmen: aus der Essenz der Elemente. Sie will diese Energiequelle für die Monstrositäten der Verlassenen erforschen. Bring ihr zehn Essenzen der Elemente aus den Blackrocktiefen. Such bei den Golems und ihren Erbauern, aber auch bei den Elementaren.",
             ["review"] = "checked",
@@ -20214,6 +20927,65 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Das Geheimnis der Golems.",
             ["title"] = "Das letzte Element",
             ["zone"] = "Blackrocktiefen",
+        },
+        [723] = {
+            ["chain"] = {
+                ["next"] = 724,
+                ["prev"] = 722,
+            },
+            ["narrative"] = "Hammertoe Grez ist schwer verwundet und weiß, dass er Uldaman nicht aus eigener Kraft verlassen wird. Er vertraut dir sein Amulett an, denn Ausgrabungsleiter Ryedol versteht seine Forschungen wie kein anderer und kann die Arbeit fortsetzen. Die Schriftrollen, denen die Dunkeleisenzwerge nachjagen, dürfen ihnen nicht in die Hände fallen. Bring das Amulett zu Ryedol ins Ödland.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verwundeter Forscher braucht jemanden, der sein Vermächtnis in Sicherheit bringt.",
+            ["title"] = "Ein Funken Hoffnung",
+            ["zone"] = "Ödland",
+        },
+        [724] = {
+            ["chain"] = {
+                ["prev"] = 723,
+            },
+            ["narrative"] = "Ausgrabungsleiter Ryedol nimmt Hammertoes Amulett mit schwerem Herzen entgegen. Selbst kann er damit nicht viel anfangen, doch er kennt jemanden, der es kann: Historiker Karnik in Ironforge. Der Historiker soll das Amulett deuten und erfahren, was Hammertoe herausgefunden hat. Gemeinsam lässt sich dann entscheiden, wie die Geheimnisse von Uldaman geschützt werden. Bring ihm das Amulett.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Amulett voller Geheimnisse muss nach Ironforge.",
+            ["title"] = "Ein Funken Hoffnung",
+            ["zone"] = "Ödland",
+        },
+        [725] = {
+            ["chain"] = {
+                ["next"] = 726,
+                ["prev"] = 724,
+            },
+            ["narrative"] = "Was Historiker Karnik aus dem Amulett erfahren hat, duldet keinen Aufschub. Berater Belgrum muss sofort Bescheid wissen, damit die Krone entscheiden kann, wie sie auf die Umtriebe der Dunkeleisenzwerge antwortet. Bring dem Berater die Notiz des Historikers. Unterdessen will Karnik das Amulett weiter ergründen und alles zusammentragen, was gegen die Pläne der Dunkeleisenzwerge helfen könnte.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine dringende Notiz muss einen Berater des Königs erreichen.",
+            ["title"] = "Kunde über die Bedrohung breitet sich aus",
+            ["zone"] = "Ödland",
+        },
+        [726] = {
+            ["chain"] = {
+                ["next"] = 762,
+                ["prev"] = 725,
+            },
+            ["narrative"] = "Berater Belgrum liest die Notiz und begreift sofort, wie ernst die Lage ist. Im Namen des Königs gibt er seine Zustimmung, rasch gegen die Dunkeleisenzwerge im Ödland vorzugehen. Nun muss Historiker Karnik erfahren, dass er freie Hand hat. Kehr zum Historiker zurück und überbring ihm die Antwort des Beraters, damit keine Zeit mehr verloren geht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Berater hat entschieden, und der Historiker wartet auf Antwort.",
+            ["title"] = "Kunde über die Bedrohung breitet sich aus",
+            ["zone"] = "Ödland",
+        },
+        [727] = {
+            ["chain"] = {
+                ["next"] = 735,
+                ["prev"] = 709,
+            },
+            ["narrative"] = "Die Schrifttafel hat Theldurin der Verirrte nicht alle Antworten gegeben, die er sucht. Mehr steht in 'Yagyins Zusammenstellung', einem Buch im Besitz seiner früheren Gefährten. Gerrig Bonegrip hütet es im düsteren Viertel von Ironforge. Theldurin gibt dir das Siegelzeichen des Hammers mit: Zeigst du es Gerrig, hält er dich für einen der Seinen und stellt keine Fragen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein verirrter Mann schickt dich unter falscher Flagge nach Ironforge.",
+            ["title"] = "Auf nach Ironforge zu 'Yagyins Zusammenstellung'",
+            ["zone"] = "Ödland",
         },
         [728] = {
             ["chain"] = {
@@ -20247,6 +21019,29 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der geistesabwesende Ausgrabungsleiter",
             ["zone"] = "Dunkelküste",
         },
+        [732] = {
+            ["chain"] = {
+                ["next"] = 717,
+                ["prev"] = 718,
+            },
+            ["narrative"] = "Krasus hat Garek ins Ödland geschickt, um sich einer wichtigen Angelegenheit in einer Schlucht im Osten anzunehmen. Doch Oger haben ihm einen unverzichtbaren Gegenstand gestohlen, das Zeichen der Erde. Ohne es kommt Garek keinen Schritt weiter. Wozu er es genau braucht, will er noch nicht verraten. Hol ihm das Zeichen von den Ogern zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Fremder im Ödland braucht etwas zurück, das Oger ihm gestohlen haben.",
+            ["title"] = "Erdbeben",
+            ["zone"] = "Ödland",
+        },
+        [733] = {
+            ["chain"] = {
+                ["prev"] = 718,
+            },
+            ["narrative"] = "Die Kiste hat geholfen, doch das Lager steht noch immer auf wackligen Beinen. Sigrun Ironhew braucht Metall für Verteidigungsanlagen, Werkzeug und all die anderen Dinge, ohne die man hier draußen nicht lange überlebt. Die Oger in der Nähe horten erstaunlich viel Schrott. Nimm ihnen sieben Teile Metallschrott ab und bring sie ins Lager, bevor die Lage der Zwerge noch schlimmer wird.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Lager im Ödland braucht Metall, und die Oger haben reichlich davon.",
+            ["title"] = "Schnorrerei",
+            ["zone"] = "Ödland",
+        },
         [734] = {
             ["chain"] = {
                 ["next"] = 777,
@@ -20256,6 +21051,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["spoiler"] = 0,
             ["teaser"] = "Ein Zahnrad Nr. 5, mehr nicht.",
             ["title"] = "Das wird schwierig",
+            ["zone"] = "Ödland",
+        },
+        [735] = {
+            ["chain"] = {
+                ["next"] = 737,
+                ["prev"] = 727,
+            },
+            ["narrative"] = "Gerrig Bonegrip besitzt eine Abschrift von 'Yagyins Zusammenstellung' und ist bereit, sie herauszugeben, doch nicht umsonst. Er verlangt drei Gegenstände von großer Macht. Laut aussprechen will er ihre Namen nicht, denn in diesen Höhlen weiß man nie, wer mithört. Also schreibt er sie auf eine Notiz: Hand von Dagun, Das Herz des Vermächtnisses und Stern von Xil'yeh. Bring ihm alle drei.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Buch hat seinen Preis, und der wird nur geflüstert.",
+            ["title"] = "Der Stern, die Hand und das Herz",
             ["zone"] = "Ödland",
         },
         [736] = {
@@ -20281,6 +21088,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Verbotenes Wissen",
             ["zone"] = "Ödland",
         },
+        [738] = {
+            ["chain"] = {
+                ["next"] = 739,
+                ["prev"] = 707,
+            },
+            ["narrative"] = "Seit Wochen hat Ausgrabungsleiter Ironband keinen Bericht mehr von Agmond erhalten, der für ihn eine Ausgrabung im südlichen Ödland leitet. Niemand weiß, wie es dort um die Arbeit steht oder ob überhaupt noch jemand gräbt. Der Ausgrabungsleiter macht sich Sorgen und will endlich Gewissheit. Reise ins Ödland, such nach Agmond und finde heraus, was an seiner Grabungsstätte geschehen ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ausgrabungsleiter wartet seit Wochen vergeblich auf Nachricht aus dem Süden.",
+            ["title"] = "Sucht Agmond",
+            ["zone"] = "Ödland",
+        },
         [7383] = {
             ["chain"] = {
                 ["next"] = 935,
@@ -20292,6 +21111,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der mächtigste Mondbrunnen des Waldes wartet auf dich.",
             ["title"] = "Krone der Erde",
             ["zone"] = "Teldrassil",
+        },
+        [739] = {
+            ["chain"] = {
+                ["next"] = 704,
+                ["prev"] = 738,
+            },
+            ["narrative"] = "Das ramponierte Skelett verrät dir, dass du Agmond zu spät gefunden hast. Blutspuren zeigen, dass er sich noch ein Stück weit geschleppt hat, bevor er starb, und neben ihm steht ein Name im Staub: Murdaloc. Damit kennst du seinen Mörder unter den Troggs. Töte Murdaloc und zwölf Knochenknacker der Steingrufttroggs, dann bring Ausgrabungsleiter Ironband in Loch Modan die traurige Nachricht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Name im Staub weist den Weg zu einem Mörder.",
+            ["title"] = "Murdaloc",
+            ["zone"] = "Ödland",
         },
         [74] = {
             ["chain"] = {
@@ -20682,6 +21513,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Giftiges Harz aus dem Norden soll zeigen, ob in dir ein Giftmischer steckt.",
             ["title"] = "Schleicht mit der Erdenmutter",
             ["zone"] = "Thunder Bluff",
+        },
+        [762] = {
+            ["chain"] = {
+                ["next"] = 1139,
+                ["prev"] = 726,
+            },
+            ["narrative"] = "Historiker Karnik hat herausgefunden, wer die Suche nach den Artefakten von Uldaman lenkt: Botschafter Infernus, ein Gesandter von Ragnaros, der in der Festung Angor im Ödland sitzt. Seine Unternehmung hat schon viele Leben gekostet, und fielen die Relikte in seine Hände, könnten sie gegen Ironforge gewendet werden. Töte den Botschafter und bring Berater Belgrum als Beweis Botschafter Infernus' Armschienen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Hinter den Dunkeleisenzwergen im Ödland steht ein gefährlicher Gesandter.",
+            ["title"] = "Ein Botschafter des Bösen",
+            ["zone"] = "Ödland",
         },
         [76240] = {
             ["chain"] = {
@@ -23452,6 +24295,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein kleiner Fund in einer alten Kiste mit Angelzubehör.",
             ["title"] = "Silberschatz der Wellen",
             ["zone"] = "Loch Modan",
+        },
+        [86616] = {
+            ["narrative"] = "Scharfseherin Maret Firetend hat ein Auge auf die Totems der Vilebranch geworfen. Als Scharfseherin weiß sie, welche Kraft in solchen Schnitzwerken steckt, und will sie den Trollen nicht länger überlassen. In den Händen der Vilebranch dienen die Totems finsteren Zwecken. Nimm den Trollen zwölf Totems der Vilebranch ab und bring sie zu Maret Firetend.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Scharfseherin interessiert sich für die Totems der Trolle.",
+            ["title"] = "Zweckentfremdete Totems",
+            ["zone"] = "Hinterland",
         },
         [86667] = {
             ["narrative"] = "Grenhild Darktalon steckt mitten in ihren Studien über die Elementare dieser Gegend und kann sie nicht unterbrechen. Ihr früherer Lehrmeister Norric Lochthane hat sie um einen Krug Schnee für seine schamanischen Rituale gebeten. Also fällt die Aufgabe dir zu: Füll den Krug oben am verschneiten Pass und trag ihn zu Norrics Haus am Nordwestufer des Sees, bevor der Schnee schmilzt.",
@@ -27256,6 +28107,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Im Dienste von Zephras",
             ["zone"] = "Insel Zephras",
         },
+        [92867] = {
+            ["narrative"] = "In Burg Stromgarde gibt es mehr als Ruinen: Burgwart Lomar will Statuen, Gräber und verborgene Vorräte schützen, die noch immer dort liegen. Doch Oger, Trolle und das Syndikat treiben sich zwischen den Mauern herum. Vertreibe die Eindringlinge der Felsfäuste, des Syndikats und der Bleichborken, ohne die verborgenen Vorräte zu verraten, und kehr dann zum Burgwart zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Ruinen von Stromgarde bergen mehr, als man denkt.",
+            ["title"] = "Zu wartender Boden",
+            ["zone"] = "Arathihochland",
+        },
         [92871] = {
             ["chain"] = {
                 ["next"] = 93320,
@@ -27267,6 +28126,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Die Windformer bekräftigen ihr Bündnis.",
             ["title"] = "Für Zephras",
             ["zone"] = "Insel Zephras",
+        },
+        [92872] = {
+            ["narrative"] = "Tief in der Gruft von Burg Stromgarde hüten Verwalter Alaric und die anderen Wächter des Grabmals die alten Riten zu Ehren der Toten. Für sie sind die Verstorbenen Teil der ewigen Kreisläufe der Welt. Bevor du wieder ins Sonnenlicht trittst, darfst du an diesem Brauch teilnehmen: Wirf den Beutel mit Grabmalstaub ins Große Meer und kehr dann zum Verwalter in die Gruft zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "In der Gruft von Stromgarde wird ein alter Brauch gepflegt.",
+            ["title"] = "Pflichtbewusste Schritte",
+            ["zone"] = "Arathihochland",
         },
         [92873] = {
             ["chain"] = {
@@ -30557,6 +31424,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Ein Elixier so grün wie das Schattental",
             ["zone"] = "Tirisfal",
         },
+        [95315] = {
+            ["narrative"] = "Captain Nials hat Korrespondenz, die nicht länger warten soll. Bestimmt ist sie für Demar Brant in der Burg Farholde an der südöstlichen Küste in den Flusslanden. Zwischen der Zuflucht und Farholde gehen wichtige Nachrichten hin und her, und diese hier soll ohne Umweg ankommen. Mach dich auf die lange Reise und übergib die Briefe persönlich.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Brief aus der Zuflucht muss einen weiten Weg zurücklegen.",
+            ["title"] = "Der Flusslanden-Bericht",
+            ["zone"] = "Arathihochland",
+        },
         [95316] = {
             ["narrative"] = "Jetzt fügt sich der Plan des Vogels zusammen, den man Seltsame Krähe nennt: Die Kiefernzapfen, getränkt mit Teufelsschleim, sind eine gefährliche Mischung. Du sollst sie ins nahe Lager der Hexenmeister tragen und damit die Arbeitsstationen des Kults der Ascheherrschaft zerstören, wo sie Gefäße, Seuchen, Alchemie und Schleim erforschen. Die Krähe nennt dich dabei spöttisch einen Erdläufer, doch sie zählt auf dich.",
             ["review"] = "checked",
@@ -33791,6 +34666,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Nachschub für Auberdine",
             ["zone"] = "Ashenvale",
         },
+        [97617] = {
+            ["narrative"] = "An der Grenze zwischen Loch Modan und dem Ödland hat Dorgaron ein Lager aufgeschlagen und sorgt sich um das, was bei den Grabungen hier draußen zurückgeblieben ist. Unerforschte Fundstücke und gute Ausrüstung sollen weder im Staub verkommen noch in falsche Hände geraten. Berge acht nicht studierte Artefakte, dazu einen Bergbauhelm der Forscherliga und eine makellose Kreuzhacke, und bring alles zu Dorgaron.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "An der Grenze zum Ödland soll nichts Wertvolles im Staub verkommen.",
+            ["title"] = "Sicherheitskontrolle",
+            ["zone"] = "Ödland",
+        },
         [97663] = {
             ["narrative"] = "Mus'hale hat im Staubbecken seltsame Gravuren auf den Felsen entdeckt und wollte gerade Abdrücke davon nehmen, als Oger über Mus'hale herfielen. Nun sind die Vorräte fort und mit ihnen alles, was man für die Arbeit braucht. Zieh nach Osten ins Staubbecken, hol dir Mus'hales gestohlene Vorräte von den Ogern zurück und fertige damit Abdrücke der gravierten Steine an. Kehr dann zu Mus'hale nach Kargath zurück.",
             ["review"] = "checked",
@@ -34002,6 +34885,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Krone der Erde",
             ["zone"] = "Teldrassil",
         },
+        [98059] = {
+            ["narrative"] = "Immer wieder hat Captain McManus den Rat von Hillsbrad um Verstärkung gebeten, doch nie eine Antwort erhalten. Dabei soll die Stadt sogar Belagerungswaffen zurückhalten. Was hinter diesem Schweigen steckt, will Captain McManus herausfinden. Bring die versiegelte Truppenanforderung ins Rathaus von Hillsbrad und leg sie auf den Buchhaltungstisch, ohne Verdacht zu erregen. Vielleicht kommt die Sache dann endlich ins Rollen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Rat von Hillsbrad schweigt, und jemand will wissen, warum.",
+            ["title"] = "Die Hamsterer von Hillsbrad",
+            ["zone"] = "Vorgebirge von Hillsbrad",
+        },
         [98065] = {
             ["chain"] = {
                 ["prev"] = 98046,
@@ -34028,6 +34919,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Kreischende Harpyien bedrohen die Karawanen.",
             ["title"] = "Ausgekreischt",
             ["zone"] = "Tausend Nadeln",
+        },
+        [98071] = {
+            ["narrative"] = "In den Kellern von Braumeister Bilger lagern noch einige Flaschen Fallrookrebenwein, und auch die Brauer in Dun Garok vermissen diesen Tropfen. Der Braumeister hat deshalb einen Tausch vereinbart: Du bringst den Wein nach Dun Garok im südöstlichen Vorgebirge von Hillsbrad und kehrst mit einem Sack ihres selbstgezogenen Hopfens zurück. So bleibt die Verbindung zwischen Landsleuten lebendig, auch in schweren Zeiten.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Braumeister schlägt einen Tauschhandel unter Landsleuten vor.",
+            ["title"] = "Brauerhandel",
+            ["zone"] = "Vorgebirge von Hillsbrad",
         },
         [98072] = {
             ["chain"] = {
