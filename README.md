@@ -14,7 +14,7 @@ your guide or the quest you are working on.
 
 ## Status
 
-📜 **Version 1.3.0.** Stories for 3296 quests in German and English. Horde (and quests open
+📜 **Version 1.4.0.** Stories for 3454 quests in German and English. Horde (and quests open
 to both factions): the levelling route from the Valley of Trials to Silithus (level 1–60), the Undead and Tauren
 starting lands, the capitals, the dungeons and raids, and the new WoW: Forever areas (Mount Hyjal, Riverglades,
 Shen'dralas, Zephras Isle, the Darkspear Islands and the new dungeons). Alliance: the starting lands (Northshire and
@@ -35,7 +35,9 @@ Everything passes the automatic checks. If you find an error, please
   quest's own text aloud. Our stories themselves are not voiced.
 - **Journal per character:** your quests as a chronicle of the journey, one chapter per zone (latest zone first),
   each with its dates, how many quests you turned in there and the zone's introduction. Click a quest to read its
-  story again.
+  story again. Group members who had the same quest are noted as your companions (can be switched off).
+- **Achievements:** 31 badges in four tiers for your journey, counted from the quests you already finished; share
+  and compare them with friends, your group or your guild.
 - **Language packs:** loaded only when needed.
 - **In-game self-test:** `/wt selftest` checks the addon and its integrations.
 
@@ -46,6 +48,7 @@ Everything passes the automatic checks. If you find an error, please
 | `/wt` | opens or closes the reading window with the story of the quest in focus |
 | `/wt tagebuch` (`/wt journal`; also `/wt verlauf`, `/wt history`) | the window with your journal; click a quest to read its story |
 | `/wt gebiet` (`/wt zone`) | the introduction of the zone you are in |
+| `/wt erfolge` (`/wt achievements`) | the window with your achievements |
 | `/wt optionen` (`/wt options`) | the window's settings: open beside the quest log, text size, zone introductions |
 | `/wt status` | the quest in focus, whether it has a story, and the state of the integrations, in the chat |
 | `/wt selftest` | in-game self-test with a short report (the result is saved too) |
