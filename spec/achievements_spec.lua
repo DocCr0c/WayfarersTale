@@ -141,4 +141,14 @@ describe("achievements", function()
         assert.equals("valley-of-trials", generated.quests[788][1])
         assert.equals("start", generated.areas["valley-of-trials"])
     end)
+
+    it("have a badge texture each", function()
+        local _, A = world()
+        for _, achievement in ipairs(A.list) do
+            local handle = io.open("WayfarersTale/Media/Achievements/" .. achievement.id .. ".tga", "rb")
+            assert.is_truthy(handle, achievement.id)
+            assert.equals(18 + 128 * 128 * 4, #handle:read("*a"))
+            handle:close()
+        end
+    end)
 end)

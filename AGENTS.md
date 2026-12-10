@@ -37,6 +37,7 @@ WayfarersTale/Libs/              embedded third-party libraries, do not edit
 data/quests/, data/names/        story sources and name lists (see data/README.md)
 data/achievements.lua            kind of each area (start, city, dungeon, ...) for achievements
 data/generated/questiedb.lua     imported from QuestieDB by tools/import_questiedb.lua (do not edit)
+tools/make_badges.mjs            draws the achievement badges (Node + Playwright; output committed)
 tools/build.lua                  builds WayfarersTale_Data_<locale>/ (generated, do not edit)
 spec/                            busted specs; spec/helpers/addons.lua imitates other addons' APIs
 ```
