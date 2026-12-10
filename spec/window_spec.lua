@@ -181,6 +181,27 @@ describe("reading window", function()
         assert.is_false(Window.frame:IsShown())
     end)
 
+    it("closes with the map, also when the quest details were never open", function()
+        local world, Window = window({ quests = { { id = 1, title = "Eberjagd" } } })
+        local details = world.env.CreateFrame("Frame", nil, world.env.QuestMapFrame)
+        details.shown = false
+        world.env.QuestMapFrame.DetailsFrame = details
+        world.env.QuestMapFrame:Show()
+        assert.is_true(Window.frame:IsShown())
+        assert.is_true(Window.attached)
+        world.env.WorldMapFrame:Hide()
+        assert.is_false(Window.frame:IsShown())
+    end)
+
+    it("leaves a window opened on its own alone when the map closes", function()
+        local world, Window = window()
+        Window.settings.attach = false
+        world.slash("")
+        world.env.QuestMapFrame:Show()
+        world.env.WorldMapFrame:Hide()
+        assert.is_true(Window.frame:IsShown())
+    end)
+
     it("keeps away from the quest log when the setting is off and remembers it", function()
         local saved = {}
         local world, Window = window({ saved = saved })

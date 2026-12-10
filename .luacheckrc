@@ -13,7 +13,7 @@ files["WayfarersTale/**"] = {
         "C_ChatInfo", "C_FriendList", "IsInGuild", "IsInGroup", "Ambiguate", "PlaySound", "SOUNDKIT", "GameTooltip",
         "InspectFrame",
         "hooksecurefunc", "issecretvalue", "securecallfunction", "strtrim", "time",
-        "QuestMapFrame", "QuestLogFrame", "UIParent", "SelectQuestLogEntry", "Questie", "Polestar", "Spoken",
+        "QuestMapFrame", "WorldMapFrame", "QuestLogFrame", "UIParent", "SelectQuestLogEntry", "Questie", "Polestar", "Spoken",
     },
 }
 
