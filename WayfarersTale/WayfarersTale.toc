@@ -19,6 +19,7 @@ Locale.lua
 QuestAPI.lua
 Data.lua
 History.lua
+Companions.lua
 Focus.lua
 Adapters.lua
 Adapters\RestedXP.lua

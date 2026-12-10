@@ -233,7 +233,7 @@ function Window:BuildHistory(page)
     self.historyEmpty = label(page, "GameFontHighlight", FADED)
     self.historyEmpty:SetPoint("TOPLEFT", page, "TOPLEFT", 0, 0)
     self.historyEmpty:SetText(L("HISTORY_EMPTY"))
-    self.rows, self.headings = {}, {}
+    self.rows, self.headings, self.withLines = {}, {}, {}
 end
 
 function Window:BuildSettings(page)
@@ -264,8 +264,18 @@ function Window:BuildSettings(page)
     zoneText:SetPoint("LEFT", self.zoneCheck, "RIGHT", 2, 0)
     zoneText:SetText(L("OPT_ZONE_INTRO"))
 
+    self.companionCheck = CreateFrame("CheckButton", nil, page, "UICheckButtonTemplate")
+    self.companionCheck:SetSize(26, 26)
+    self.companionCheck:SetPoint("TOPLEFT", self.zoneCheck, "BOTTOMLEFT", 0, -4)
+    self.companionCheck:SetScript("OnClick", function(check)
+        settings.companions = check:GetChecked() and true or false
+    end)
+    local companionText = label(page, "GameFontHighlight", INK)
+    companionText:SetPoint("LEFT", self.companionCheck, "RIGHT", 2, 0)
+    companionText:SetText(L("OPT_COMPANIONS"))
+
     local hint = label(page, "GameFontHighlightSmall", FADED)
-    hint:SetPoint("TOPLEFT", self.zoneCheck, "BOTTOMLEFT", 4, -16)
+    hint:SetPoint("TOPLEFT", self.companionCheck, "BOTTOMLEFT", 4, -16)
     hint:SetWidth(WIDTH - 2 * PAD)
     hint:SetText(L("SETTINGS_HINT"))
 end
@@ -417,6 +427,30 @@ local function journal(entries)
     return result
 end
 
+-- "A", "A und B", "A, B und C"
+local function names(list)
+    if #list < 2 then return list[1] or "" end
+    return table.concat(list, ", ", 1, #list - 1) .. " " .. L("AND") .. " " .. list[#list]
+end
+
+-- Everyone who shared a quest in the chapter, the most frequent companion first.
+local function chapterCompanions(entries)
+    local count, result = {}, {}
+    for _, entry in ipairs(entries) do
+        for _, field in ipairs({ "with", "nearby" }) do
+            for _, who in ipairs(type(entry[field]) == "table" and entry[field] or {}) do
+                if not count[who] then result[#result + 1] = who end
+                count[who] = (count[who] or 0) + 1
+            end
+        end
+    end
+    table.sort(result, function(a, b)
+        if count[a] ~= count[b] then return count[a] > count[b] end
+        return a < b
+    end)
+    return result
+end
+
 local function day(at)
     return type(at) == "number" and at > 0 and date(L("JOURNAL_DATE"), at) or "?"
 end
@@ -449,6 +483,7 @@ function Window:JournalHeading(position)
         title = label(self.historyChild, fontObject("QuestTitleFont", "GameFontNormalLarge"), INK),
         dates = label(self.historyChild, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED),
         intro = label(self.historyChild, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED),
+        companions = label(self.historyChild, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED),
     }
     for _, text in pairs(heading) do text:SetWidth(TEXT_WIDTH) end
     heading.intro:SetJustifyV("TOP")
@@ -456,13 +491,25 @@ function Window:JournalHeading(position)
     return heading
 end
 
+-- The small line under a quest that names who shared it.
+function Window:WithLine(position)
+    local line = self.withLines[position]
+    if not line then
+        line = label(self.historyChild, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED)
+        line:SetWidth(TEXT_WIDTH - 16)
+        self.withLines[position] = line
+    end
+    return line
+end
+
 function Window:UpdateHistory()
     local entries = ns.History:Recent(nil, HISTORY_LIMIT)
     self.historyEmpty:SetShown(#entries == 0)
-    local y, rows = 0, 0
-    local function place(region, height, gap)
+    local y, rows, lines = 0, 0, 0
+    local showCompanions = self.settings.companions
+    local function place(region, height, gap, indent)
         region:ClearAllPoints()
-        region:SetPoint("TOPLEFT", self.historyChild, "TOPLEFT", 0, -y)
+        region:SetPoint("TOPLEFT", self.historyChild, "TOPLEFT", indent or 0, -y)
         region:Show()
         y = y + height + gap
     end
@@ -486,9 +533,26 @@ function Window:UpdateHistory()
             row.text:SetText(entry.title or questTitle(entry.id))
             row.state:SetText(L("STATE_" .. entry.state))
             place(row, ROW_HEIGHT, 0)
+            local with = showCompanions and (type(entry.with) == "table" and entry.with
+                or type(entry.nearby) == "table" and entry.nearby)
+            if with and #with > 0 then
+                lines = lines + 1
+                local line = self:WithLine(lines)
+                line:SetText(L(entry.with and "JOURNAL_WITH" or "JOURNAL_NEARBY"):format(names(with)))
+                place(line, line:GetStringHeight(), 2, 16)
+            end
+        end
+        local companions = showCompanions and chapterCompanions(chapter.entries) or {}
+        if #companions > 0 then
+            heading.companions:SetText(L("JOURNAL_COMPANIONS"):format(names(companions)))
+            place(heading.companions, heading.companions:GetStringHeight(), 0, 0)
+            y = y + 4
+        else
+            heading.companions:Hide()
         end
     end
     for position = rows + 1, #self.rows do self.rows[position]:Hide() end
+    for position = lines + 1, #self.withLines do self.withLines[position]:Hide() end
     for position = #zones + 1, #self.headings do
         for _, text in pairs(self.headings[position]) do text:Hide() end
     end
@@ -503,6 +567,7 @@ function Window:Update()
     end
     self.attachCheck:SetChecked(self.settings.attach)
     self.zoneCheck:SetChecked(self.settings.zoneIntro)
+    self.companionCheck:SetChecked(self.settings.companions)
     self.sizeButton:SetText(L("OPT_SIZE"):format(L("SIZE_" .. self.settings.size)))
     if self.tab == "story" then self:UpdateStory() elseif self.tab == "history" then self:UpdateHistory() end
     self:UpdateVoice()

@@ -268,7 +268,7 @@ describe("reading window", function()
                 assert.is_false(frame:IsShown())
             end
         end
-        assert.matches("8 von 9", world.slash("selftest"))
+        assert.matches("9 von 10", world.slash("selftest"))
         assert.matches("reading window %(.*UIPanelCloseButton", world.slash("selftest"))
         world.accept(1, "Eberjagd")
         assert.equals(1, world.ns.Focus.questID)

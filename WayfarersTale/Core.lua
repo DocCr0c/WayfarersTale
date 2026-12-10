@@ -40,6 +40,7 @@ local function initialise()
     db.settings = type(db.settings) == "table" and db.settings or {}
     db.zones = type(db.zones) == "table" and db.zones or {}
     ns.History:Attach(db.history)
+    ns.Companions:Init(db.settings)
     ns.Window:Init(db.settings)
     ns.Zones:Init(db.zones, db.settings)
     ns.ready = true
@@ -64,6 +65,7 @@ local handlers = {
         local questID = acceptedID(a, b)
         if not questID then return end
         ns.History:Record(questID, "active", { title = ns.Quest.Title(questID), zone = ns.Quest.Zone() })
+        ns.Companions:Queue()
         ns.Fire(E.QUEST_ACCEPTED, questID)
         refresh()
     end,
@@ -72,6 +74,7 @@ local handlers = {
         if not questID then return end
         local entry = ns.History:Record(questID, "done")
         entry.title = entry.title or ns.Quest.Title(questID)
+        ns.Companions:TurnedIn(entry)
         ns.Fire(E.QUEST_TURNED_IN, questID)
         refresh()
     end,
@@ -91,10 +94,17 @@ local handlers = {
         end
     end,
 }
-for _, event in ipairs({ "PLAYER_ENTERING_WORLD", "QUEST_LOG_UPDATE", "QUEST_REMOVED",
-    "QUEST_WATCH_LIST_CHANGED", "SUPER_TRACKING_CHANGED" }) do
+for _, event in ipairs({ "PLAYER_ENTERING_WORLD", "QUEST_REMOVED", "QUEST_WATCH_LIST_CHANGED",
+    "SUPER_TRACKING_CHANGED" }) do
     handlers[event] = refresh
 end
+local function sample() ns.Companions:Queue() end
+handlers.QUEST_LOG_UPDATE = function()
+    refresh()
+    sample()
+end
+handlers.GROUP_ROSTER_UPDATE = sample
+handlers.UNIT_QUEST_LOG_CHANGED = sample
 
 frame:SetScript("OnEvent", function(_, event, ...)
     if event ~= "PLAYER_LOGIN" and not ns.ready then return end
