@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 1.1.0 – 2026-12-10
+
+The first Alliance stories. Please report any error as an issue.
+
+- Stories for 199 Alliance quests in the starting lands, German and English: Northshire Valley and Elwynn Forest,
+  Coldridge Valley and Dun Morogh, Shadowglen and Teldrassil. Stories for 2395 quests in total.
+
 ## 1.0.0 – 2026-12-10
 
 First full release: the same content as 0.7.0-beta.1, now published as a regular release instead of a beta.

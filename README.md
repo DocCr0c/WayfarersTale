@@ -14,12 +14,13 @@ your guide or the quest you are working on.
 
 ## Status
 
-📜 **Version 1.0.0, not tested in game yet.** Stories for 2196 Horde quests (and quests open to both factions)
-in German and English: the levelling route from the Valley of Trials to Silithus (level 1–60), the Undead and Tauren
+📜 **Version 1.1.0.** Stories for 2395 quests in German and English. Horde (and quests open
+to both factions): the levelling route from the Valley of Trials to Silithus (level 1–60), the Undead and Tauren
 starting lands, the capitals, the dungeons and raids, and the new WoW: Forever areas (Mount Hyjal, Riverglades,
-Shen'dralas, Zephras Isle, the Darkspear Islands and the new dungeons). A reading window in parchment style shows them.
-Everything passes the automatic checks, but nothing has been played with the addon yet: expect errors, and please
-[report them](https://github.com/DocCr0c/WayfarersTale/issues).
+Shen'dralas, Zephras Isle, the Darkspear Islands and the new dungeons). Alliance: the starting lands (Northshire and
+Elwynn Forest, Coldridge Valley and Dun Morogh, Shadowglen and Teldrassil). A reading window in parchment style shows them.
+Everything passes the automatic checks. If you find an error, please
+[report it](https://github.com/DocCr0c/WayfarersTale/issues).
 
 - **Reading window:** the story of the quest in focus, right beside the quest log; your journal and the
   settings in the same window.
