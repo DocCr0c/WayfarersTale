@@ -17,6 +17,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["item:10958"] = "Hilarys Halskette",
         ["item:10999"] = "Ironfel",
         ["item:11018"] = "Un'Goro-Erde",
+        ["item:11040"] = "Morgenkorn",
         ["item:11112"] = "Forscherausrüstung",
         ["item:11113"] = "Kiste mit Lebensmitteln",
         ["item:11119"] = "Millys Ernte",
@@ -443,6 +444,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:10839"] = "Argentumoffizier Garush",
         ["npc:10840"] = "Argentumoffizier Pureheart",
         ["npc:10877"] = "Kurier Hammerfall",
+        ["npc:10878"] = "Herold Moonstalker",
         ["npc:10879"] = "Künder Balthazad",
         ["npc:10880"] = "Kriegsrufer Gorlach",
         ["npc:10881"] = "Kliffläufer Windstrider",
@@ -1486,6 +1488,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:3583"] = "Barithras Moonshade",
         ["npc:3584"] = "Therylune",
         ["npc:3585"] = "Therysil",
+        ["npc:3600"] = "Laurna Morninglight",
         ["npc:3608"] = "Aldia",
         ["npc:3615"] = "Devrak",
         ["npc:3616"] = "Onu",
@@ -1560,11 +1563,13 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4090"] = "Astarii Starseeker",
         ["npc:4092"] = "Lariia",
         ["npc:415"] = "Verner Osgood",
+        ["npc:4155"] = "Idriana",
         ["npc:41861"] = "Fayran Elthas",
         ["npc:4198"] = "Braelyn Firehand",
         ["npc:4200"] = "Laird",
         ["npc:4201"] = "Ziz Fizziks",
         ["npc:4217"] = "Mathrengyl Bearwalker",
+        ["npc:4241"] = "Mydrannul",
         ["npc:4256"] = "Golnir Bouldertoe",
         ["npc:4276"] = "Piznik",
         ["npc:4444"] = "Todespirscher Vincent",
@@ -1607,9 +1612,11 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:4709"] = "Zamek",
         ["npc:4721"] = "Zangen Stonehoof",
         ["npc:4722"] = "Rau Cliffrunner",
+        ["npc:4730"] = "Lelanai",
         ["npc:4731"] = "Zachariah Post",
         ["npc:4732"] = "Randal Hunter",
         ["npc:4752"] = "Kildar",
+        ["npc:4753"] = "Jartsam",
         ["npc:4772"] = "Ultham Ironhorn",
         ["npc:4773"] = "Velma Warnam",
         ["npc:4787"] = "Argentumwache Thaelrid",
@@ -1735,6 +1742,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:663"] = "Calor",
         ["npc:6667"] = "Gelkak Gyromast",
         ["npc:6669"] = "Der Dreschonator 4100",
+        ["npc:6735"] = "Gastwirtin Saelienne",
         ["npc:6736"] = "Gastwirt Keldamyr",
         ["npc:6740"] = "Gastwirtin Allison",
         ["npc:6741"] = "Gastwirt Norman",
@@ -1766,6 +1774,8 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:7232"] = "Borgus Steelhand",
         ["npc:7292"] = "Dinita Stonemantle",
         ["npc:7311"] = "Uthel'nay",
+        ["npc:7313"] = "Priesterin A'moora",
+        ["npc:7316"] = "Schwester Aquinne",
         ["npc:7317"] = "Oben Zornklaue",
         ["npc:7318"] = "Zornklaue",
         ["npc:733"] = "Sergeant Yohwa",
@@ -1898,6 +1908,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["npc:9026"] = "Übermeister Pyron",
         ["npc:903"] = "Wache Howe",
         ["npc:9033"] = "General Zornesschmied",
+        ["npc:9047"] = "Jenal",
         ["npc:9076"] = "Ghede",
         ["npc:9077"] = "Kriegsherr Goretooth",
         ["npc:9078"] = "Schattenmagierin Vivian Lagrave",
@@ -2636,6 +2647,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Zeit, nach Astranaar zurückzukehren und Bericht zu erstatten.",
             ["title"] = "Raenes Säuberung",
             ["zone"] = "Ashenvale",
+        },
+        [1047] = {
+            ["chain"] = {
+                ["next"] = 6761,
+            },
+            ["narrative"] = "Der Zirkel des Cenarius ruft Abenteurer auf, die gefährlichen Grenzgebiete von Kalimdor westlich von Tanaris zu erkunden. Herold Moonstalker verkündet die Nachricht in den Straßen von Darnassus. Wer sich der Aufgabe stellen will, soll mit Erzdruide Fandral Staghelm sprechen. Geh zur Enklave des Cenarius und frag den Erzdruiden, was der Zirkel von seinen Kundschaftern erwartet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Zirkel des Cenarius sucht Kundschafter für unbekanntes Land.",
+            ["title"] = "Die neue Grenze",
+            ["zone"] = "Darnassus",
         },
         [1048] = {
             ["narrative"] = "Während Sylvanas sich dem Vormarsch des Lichkönigs stellt, will Varimathras die Gefahr vor der eigenen Haustür beseitigen: den Scharlachroten Kreuzzug, der sich in Tirisfal eingenistet hat. Zieh ins Scharlachrote Kloster und triff seine Führung. Auf deiner Liste stehen Hochinquisitor Whitemane, Scharlachroter Kommandant Mograine, Herod und Hundemeister Loksey. Danach meldest du dich wieder bei ihm in Undercity.",
@@ -8062,6 +8084,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Übersetzung von Calvinius' Notiz",
             ["zone"] = "Dämmerwald",
         },
+        [2518] = {
+            ["chain"] = {
+                ["next"] = 2520,
+                ["prev"] = 2519,
+            },
+            ["narrative"] = "Einst spann Lady Sathrah Fäden, auf denen sich heilender Tau sammelte, ein Geschenk für die Wälder von Teldrassil. Doch die große Spinne ist dem Wahnsinn verfallen, und ihr Leiden bedroht auch künftige Generationen. Schweren Herzens bittet Priesterin A'moora dich, dieses Leiden zu beenden. Bring ihr Sathrahs silbrige Spinndrüsen in den Tempel des Mondes.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein trauriger Auftrag im Namen von Elune.",
+            ["title"] = "Tränen des Mondes",
+            ["zone"] = "Darnassus",
+        },
+        [2519] = {
+            ["chain"] = {
+                ["next"] = 2518,
+                ["prev"] = 98391,
+            },
+            ["narrative"] = "Ein einst stolzes Geschöpf der Wälder braucht Hilfe, doch die Aufgabe ist schwer, und Schwester Aquinne will sie nicht leichtfertig erklären. Das kann Priesterin A'moora besser. Geh zum Tempel des Mondes und sprich dort mit der Priesterin. Sie wird dir sagen, was getan werden muss und warum es den Schwestern so sehr am Herzen liegt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Geschöpf der Wälder braucht Hilfe.",
+            ["title"] = "Der Tempel des Mondes",
+            ["zone"] = "Darnassus",
+        },
         [252] = {
             ["chain"] = {
                 ["prev"] = 401,
@@ -8072,6 +8118,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Eine Übersetzung bringt eine beunruhigende Botschaft ans Licht.",
             ["title"] = "Übersetzung für Ello",
             ["zone"] = "Dämmerwald",
+        },
+        [2520] = {
+            ["chain"] = {
+                ["prev"] = 2518,
+            },
+            ["narrative"] = "Sathrahs silbrige Spinndrüsen sollen Elune dargebracht werden, in den Wassern des Tempels. Priesterin A'moora hofft, dass das Ritual die Verderbnis fortwäscht, die die große Spinne in den Wahnsinn trieb, und dass Sathrah endlich Frieden findet. Leg die Spinndrüsen am Brunnen im Inneren des Tempels ab und kehr dann zur Priesterin zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ritual für den Frieden einer großen Spinne.",
+            ["title"] = "Sathrahs Opferung",
+            ["zone"] = "Darnassus",
         },
         [2521] = {
             ["narrative"] = "Kum'isha der Sammler sucht fehlerlose Draenethystsphären, Kristalle, die so selten sind, dass Draenei ihr ganzes Leben nach ihnen gesucht haben. Jedes Wesen in den verwüsteten Landen könnte eine bei sich tragen. Bring ihm, was du findest, und er belohnt dich großzügig.",
@@ -11868,6 +11925,25 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Erzdruide Runetotem helfen",
             ["zone"] = "Thunder Bluff",
         },
+        [3763] = {
+            ["chain"] = {
+                ["next"] = 3764,
+            },
+            ["narrative"] = "Der Zirkel des Cenarius sucht erfahrene Abenteurer für ein wichtiges Forschungsvorhaben, und Gastwirtin Saelienne gibt den Aufruf an ihre Gäste weiter. Einzelheiten kennt die Gastwirtin nicht, nur dass Erzdruide Fandral Staghelm die Arbeit leitet. Such den Erzdruiden in der Enklave des Cenarius auf und frag ihn, wie du über den ersten Aufruf hinaus helfen kannst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Erzdruide sucht Hilfe für seine Forschung.",
+            ["title"] = "Erzdruide Staghelm helfen",
+            ["zone"] = "Darnassus",
+        },
+        [3764] = {
+            ["narrative"] = "Erzdruide Fandral Staghelm hat Gerüchte gehört, dass die Erde im Un'Goro Krater starke magische Kräfte birgt, und will das prüfen. Für seine Forschung braucht er gute Proben in großer Menge. Sammle zwanzig Proben Un'Goro-Erde, am Boden des Kraters oder von den Kreaturen, an denen sie haftet, und bring sie zu Jenal in der Enklave des Cenarius.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Fruchtbare Erde aus einem fernen Krater.",
+            ["title"] = "Un'Goro-Erde",
+            ["zone"] = "Darnassus",
+        },
         [3765] = {
             ["chain"] = {
                 ["next"] = 1275,
@@ -11878,6 +11954,18 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Nachtelf sucht Hilfe für seinen Bruder in der Ferne.",
             ["title"] = "Verderbnis in der Fremde",
             ["zone"] = "Stormwind",
+        },
+        [3781] = {
+            ["chain"] = {
+                ["next"] = 3785,
+                ["prev"] = 3764,
+            },
+            ["narrative"] = "Saatgut, das in Erde aus dem Un'Goro Krater gezogen wird, bringt kräftige Kräuter hervor, darunter eines, dessen Eigenschaften noch niemand versteht. Erzdruide Fandral Staghelm will das Rätsel lösen und gibt dir einen Gutschein für Samenkörner. Bring ihn zu Mathrengyl Bearwalker in der Enklave des Cenarius, damit auch du Proben für die Forschung ziehen kannst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Gutschein für geheimnisvolle Samen.",
+            ["title"] = "Morgenkornforschung",
+            ["zone"] = "Darnassus",
         },
         [3782] = {
             ["chain"] = {
@@ -11912,6 +12000,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Druide sucht Hilfe für seine Forschung.",
             ["title"] = "Erzdruide Runetotem helfen",
             ["zone"] = "Undercity",
+        },
+        [3785] = {
+            ["chain"] = {
+                ["prev"] = 3781,
+            },
+            ["narrative"] = "Mathrengyl Bearwalker gibt dir einen Immergrünbeutel. Mit einem Paket Tharlendrissamen und zwei Proben Un'Goro-Erde als Dünger kannst du darin Morgenkorn ziehen. Bring ihm zehn Einheiten Morgenkorn. Die Lieferungen nimmt er selbst entgegen, damit der vielbeschäftigte Erzdruide nicht gestört wird. Geduld gehört dazu, denn eine gute Ernte braucht ihre Zeit.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Was in einem Immergrünbeutel wächst.",
+            ["title"] = "Morgenkornforschung",
+            ["zone"] = "Darnassus",
         },
         [3786] = {
             ["chain"] = {
@@ -14019,6 +14118,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Verloren!",
             ["zone"] = "Un'Goro Krater",
         },
+        [4493] = {
+            ["chain"] = {
+                ["next"] = 4496,
+            },
+            ["narrative"] = "Gracina Spiritmight hat die Silithiden erforscht und hält sie für eine Bedrohung für alles Leben, das nicht zu ihrer eigenen Welt gehört. Ihre Stärke, so vermutet sie, könnte aus dem Un'Goro Krater stammen. Alchimist Pestlezugg in Gadgetzan versucht, dem Befall auf die Spur zu kommen, und kann diese Theorie gut gebrauchen. Reise nach Tanaris und überbring sie ihm.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Forscherin hat einen Verdacht über die Silithiden.",
+            ["title"] = "Der Marsch der Silithiden",
+            ["zone"] = "Darnassus",
+        },
         [4494] = {
             ["chain"] = {
                 ["next"] = 4496,
@@ -14172,6 +14282,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Moos und ein Tumor für die neue Seuche.",
             ["title"] = "Rezept für den Tod",
             ["zone"] = "Silberwald",
+        },
+        [4510] = {
+            ["chain"] = {
+                ["prev"] = 4508,
+            },
+            ["narrative"] = "Gracina Spiritmight hat Pestlezuggs Bericht gelesen und dankt dir für deinen Einsatz im Un'Goro Krater. Doch sie fürchtet, dass der Krater nicht der Ursprung der Silithiden ist und anderswo eine noch mächtigere Brut lauert. Während sie über die Funde nachdenkt, gibt sie dir einen Bankgutschein. Bring ihn zu Idriana in der Bank von Darnassus, wo ein Geschenk aus ihrem Schließfach auf dich wartet.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Dankeschön wartet in der Bank.",
+            ["title"] = "Die Ruhe vor dem Sturm",
+            ["zone"] = "Darnassus",
         },
         [4511] = {
             ["chain"] = {
@@ -16087,6 +16208,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Der Norden braucht Kämpfer gegen die Geißel.",
             ["title"] = "Der Ruf zu den Waffen: Die Pestländer!",
             ["zone"] = "Ironforge",
+        },
+        [5091] = {
+            ["chain"] = {
+                ["next"] = 5092,
+            },
+            ["narrative"] = "Stormwind ruft alle, die kämpfen können, in die Pestländer, wo die Geißel in den Ruinen des Nordens neue Kräfte sammelt. Der Aufruf ist bis nach Darnassus gedrungen, und Herold Moonstalker gibt ihn weiter. Wer ihm folgt, meldet sich bei Kommandant Ashlam Valorfist, der von seinem Stützpunkt an der Chillwindspitze nördlich des Alteracgebirges aus die Freiwilligen einteilt. Reise übers Meer nach Osten und biete ihm deine Dienste an.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ruf zu den Waffen aus dem fernen Norden.",
+            ["title"] = "Der Ruf zu den Waffen: Die Pestländer!",
+            ["zone"] = "Darnassus",
         },
         [5092] = {
             ["chain"] = {
@@ -20114,6 +20246,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Rückkehr zu Nessa",
             ["zone"] = "Dunkelküste",
         },
+        [6344] = {
+            ["chain"] = {
+                ["next"] = 6341,
+            },
+            ["narrative"] = "Nessa Shadowsong betreibt im Dorf Rut'theran einen kleinen Fischhandel und will ein Paket aufs Festland schicken. Dafür braucht sie jemanden, der ihr zur Hand geht. Mydrannul hat davon gehört und schickt dich zu ihr. Reise hinunter nach Rut'theran am Fuß von Teldrassil und frag Nessa, wie du helfen kannst. Der Austausch zwischen der Insel und Dunkelküste lebt von solchen Botengängen.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Fischerin in Rut'theran sucht Unterstützung.",
+            ["title"] = "Nessa Shadowsong",
+            ["zone"] = "Darnassus",
+        },
         [635] = {
             ["narrative"] = "Kaum liegt der Anhänger in deiner Hand, spürst du ein stummes Flehen, als bräuchte jemand dringend Hilfe. Vor deinem inneren Auge taucht ein strahlender Kristall auf, hoch oben in den Bergen im nördlichen Arathihochland. Was auch immer dich durch den Stein ruft, scheint dort auf dich zu warten. Folge dem Bild und such den Kristall.",
             ["review"] = "checked",
@@ -21354,6 +21497,30 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Der Hammer kann fallen",
             ["zone"] = "Vorgebirge von Hillsbrad",
         },
+        [6761] = {
+            ["chain"] = {
+                ["next"] = 6762,
+                ["prev"] = 1015,
+            },
+            ["narrative"] = "Erzdruide Fandral Staghelm hat die Bitte aus Moonglade nicht selbst beantwortet, sondern an Mathrengyl Bearwalker weitergereicht. Dem Zirkel des Cenarius bringt der Erzdruide wenig Vertrauen entgegen, und er macht keinen Hehl daraus, dass er eigene Vorstellungen von der Zukunft der Elfen hat. Sprich mit Mathrengyl in der Enklave des Cenarius. Er wird dir erklären, worum es geht.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Der Erzdruide hat die Sache weitergegeben.",
+            ["title"] = "Die neue Grenze",
+            ["zone"] = "Darnassus",
+        },
+        [6762] = {
+            ["chain"] = {
+                ["next"] = 1124,
+                ["prev"] = 6761,
+            },
+            ["narrative"] = "Rabine Saturna braucht Hilfe bei der Erkundung der Einöden westlich von Tanaris und dem Un'Goro Krater. Die Aufgabe verspricht viel, doch zwischen Darnassus und Moonglade herrschen Spannungen, und Mathrengyl Bearwalker bittet dich, mit Bedacht vorzugehen. Reise nach Nighthaven, das zwischen dem Teufelswald und Winterspring liegt und über einen Pfad aus der Holzschlundfeste zu erreichen ist.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Druidin in Moonglade braucht Hilfe.",
+            ["title"] = "Rabine Saturna",
+            ["zone"] = "Darnassus",
+        },
         [677] = {
             ["chain"] = {
                 ["next"] = 678,
@@ -22147,6 +22314,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein zerstreuter Forscher hat die Gefahr um sich herum nicht bemerkt.",
             ["title"] = "Der geistesabwesende Ausgrabungsleiter",
             ["zone"] = "Dunkelküste",
+        },
+        [730] = {
+            ["chain"] = {
+                ["next"] = 729,
+            },
+            ["narrative"] = "Seit Wochen hat Chefarchäologe Greywhisker nichts mehr von dem Zwergenausgrabungsteam gehört, das er nach Dunkelküste geschickt hat. Er sorgt sich um seine Leute und auch um ihre Funde, die für die Geschichte der ganzen Gegend wichtig sein könnten. Reise nach Auberdine und such dort nach Hinweisen auf den Verbleib der Ausgräber. Vielleicht hat jemand im Hafenstädtchen etwas gehört.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Ausgrabungsteam meldet sich nicht mehr.",
+            ["title"] = "Ärger in Dunkelküste?",
+            ["zone"] = "Darnassus",
         },
         [731] = {
             ["chain"] = {
@@ -32413,6 +32591,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Die Rückkehr des Königs?",
             ["zone"] = "Marschen von Dustwallow",
         },
+        [952] = {
+            ["chain"] = {
+                ["prev"] = 940,
+            },
+            ["narrative"] = "Der Bericht des Orakelbaums hat Erzdruide Fandral Staghelm erreicht, und der Erzdruide will den Kontakt zu den Ältesten von Dunkelküste nicht abreißen lassen. Er gibt dir eine Nachricht für Onu mit, einen Uralten, der im Hain der Uralten südlich von Auberdine wacht. Überquere das Meer und bring Fandrals Worte zu Onu, damit die fernen Wächter miteinander in Verbindung bleiben.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eine Botschaft des Erzdruiden für einen Uralten.",
+            ["title"] = "Der Hain der Uralten",
+            ["zone"] = "Dunkelküste",
+        },
         [95204] = {
             ["narrative"] = "Im Schutt der Ruinen von Lordaeron findest du ein verwittertes Wappen, das noch immer das Zeichen Lordaerons trägt. Nur wenige Relikte des alten Königreichs haben seinen Untergang überstanden, und noch weniger sind unversehrt. In Undercity, tief unter der zerstörten Hauptstadt, wüsste sicher jemand diese Erinnerung an das, was einst darüber stand, zu schätzen. Bring das Wappen in die Stadt zu Oran Snakewrithe.",
             ["review"] = "checked",
@@ -33137,6 +33326,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Waltons Vergangenheit holt ihn auf seinem Bergkamm ein.",
             ["title"] = "Unwillkommene Gäste",
             ["zone"] = "Brachland",
+        },
+        [95511] = {
+            ["chain"] = {
+                ["prev"] = 97074,
+            },
+            ["narrative"] = "Du hast das Reiten gelernt, nun fehlt nur noch das passende Tier. Lelanai hält Säbler, die bei den Kaldorei seit Generationen als Reittiere geschätzt werden. Sieh dir die gestreiften und gefleckten Raubkatzen in Ruhe an und wähle das Tier, das dich von nun an durch die Wälder tragen soll. Eine solche Wahl trifft man nicht leichtfertig.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein Säbler wartet auf dich.",
+            ["title"] = "Euer erstes Kätzchen",
+            ["zone"] = "Darnassus",
         },
         [95534] = {
             ["narrative"] = "In deinen Händen liegt ein angekohlter Zettel. Jemand berichtet darin von Blasebälgen in Strahnbrad, die sich bewegen, wenn niemand hinsieht, und von großer Macht, die dort verborgen sein soll. Ob nur ein Gerücht dahintersteckt oder mehr, findest du nur heraus, wenn du selbst nachsiehst. Löse das Rätsel von Strahnbrad und berichte dann Shara Blazen in Hillsbrad davon.",
@@ -35349,6 +35549,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Essenz sickernder Schleime",
             ["zone"] = "Terrasse des Formers",
         },
+        [97074] = {
+            ["narrative"] = "Die Zeit der langen Wege zu Fuß geht zu Ende. Jartsam bringt Reisenden bei, sich sicher im Sattel zu halten, und ist bereit, auch dich zu unterrichten. Lerne bei ihm die Grundlagen des Reitens, die Fähigkeit „Unerfahrener Reiter“. Danach erwartet dich Lelanai, die Säblerzüchterin, die dir ein passendes Reittier zeigen wird.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Zeit, das Reiten zu lernen.",
+            ["title"] = "Reiten lernen",
+            ["zone"] = "Darnassus",
+        },
         [97119] = {
             ["narrative"] = "Ortak Lomgok sorgt sich in Holderwild nicht nur um die Seelen der Leute, sondern auch um ihre Mägen, und am liebsten mit dem Kochlöffel. Noch immer denkt er an die winzigen Hirschfrikadellen, die ein Goblinkoch einst in Everlook auftischte, und er hat Appetit darauf bekommen. Hirsche gibt es rund ums Lager genug. Wenn du mit der Pfanne umgehen kannst, brat ihm sechs pikante Hirschfrikadellen.",
             ["review"] = "checked",
@@ -36270,6 +36478,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Krone der Erde",
             ["zone"] = "Teldrassil",
         },
+        [98067] = {
+            ["narrative"] = "Schildwache Dalia Sunblade verbindet die Gaben Elunes mit der täglichen Wache über Darnassus. In Teldrassil geht etwas Beunruhigendes vor sich, und sie will die Stadt besser im Blick behalten. Dafür gibt sie dir Wächtereulen mit. Stell sie an vier wichtigen Orten der Stadt auf, darunter an der Bank, am Gasthaus auf der Terrasse der Handwerker und am Stadttor. Dann kehr zu ihr in den Tempel des Mondes zurück.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Eulen sollen über die Stadt wachen.",
+            ["title"] = "Die Augen der Schildwache",
+            ["zone"] = "Darnassus",
+        },
         [98069] = {
             ["narrative"] = "Harpyien haben die letzte Karawane zum Freiwindposten überfallen und ihre Ladung verschleppt. Jandia sagt, die Vorräte reichen noch eine Weile, doch ohne die gestohlenen Bündel wird es bald knapp. Der Unterschlupf der Harpyien liegt im Westen, am Fuß einer Klippe und in einer Höhle oben auf ihr. Hol acht Bündel der gestohlenen Vorräte zurück.",
             ["review"] = "checked",
@@ -36845,6 +37061,17 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Ein Paladin der Verlassenen will Vertrauen durch Taten gewinnen.",
             ["title"] = "Ein Licht in der Dunkelheit",
             ["zone"] = "Tirisfal",
+        },
+        [98391] = {
+            ["chain"] = {
+                ["next"] = 2519,
+            },
+            ["narrative"] = "Seit Jahrtausenden leitet und heilt die Schwesternschaft von Elune das Volk der Kaldorei. Nun braucht sie Hilfe in einer wichtigen Angelegenheit, und Laurna Morninglight schickt dich zu einer ihrer Schwestern. Such Schwester Aquinne in Darnassus auf und hör dir an, worum es geht. Die Priesterinnen vertrauen ihre Sorgen nicht jedem an, also nimm ihr Vertrauen ernst.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Die Schwesternschaft von Elune bittet um Hilfe.",
+            ["title"] = "Die Schwesternschaft von Elune",
+            ["zone"] = "Darnassus",
         },
         [98392] = {
             ["chain"] = {
@@ -37653,6 +37880,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["title"] = "Schnell wie der Wind",
             ["zone"] = "Orgrimmar",
         },
+        [99205] = {
+            ["narrative"] = "Ein gewöhnlicher Säbler bringt dich weit, doch es geht noch schneller. Jartsam unterrichtet erfahrene Reiter in der Kunst, ein Tier in vollem Lauf sicher zu lenken. Erlerne bei ihm die Fähigkeit „Geübtes Reiten“. Danach solltest du Lelanai aufsuchen, denn wer schneller reiten kann, braucht auch ein Reittier, das mithalten kann.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Schneller als der Wind reiten lernen.",
+            ["title"] = "Schnell wie der Wind",
+            ["zone"] = "Darnassus",
+        },
         [99206] = {
             ["narrative"] = "Du hast schon viele Meilen im Sattel zurückgelegt, und Randal Hunter findet, dass du bereit für mehr Tempo bist. In seinem fortgeschrittenen Unterricht lernt ein Reiter, ein schnelleres Reittier auch im vollen Galopp sicher zu beherrschen. Erlerne bei Randal die Fähigkeit „Geübtes Reiten“ und melde dich dann bei Katie Hunter, die sich über deine Fortschritte freuen wird.",
             ["review"] = "checked",
@@ -37692,6 +37927,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["teaser"] = "Gepanzerte Reitpferde warten darauf, dass du dir eins aussuchst.",
             ["title"] = "Eine epische Fortbewegungsmethode",
             ["zone"] = "Wald von Elwynn",
+        },
+        [99214] = {
+            ["narrative"] = "Mit deinem neuen Können im Sattel bist du bereit für ein Reittier, das einer Heldin oder eines Helden würdig ist. Lelanai zeigt dir ihre gepanzerten Säbler, schnelle und kräftige Tiere, wie sie nur die erfahrensten Reiter erhalten. Sieh sie dir genau an und wähle das Tier, das dich künftig in Windeseile durch ganz Azeroth trägt.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["teaser"] = "Ein gepanzerter Säbler für erfahrene Reiter.",
+            ["title"] = "Eine epische Fortbewegungsmethode",
+            ["zone"] = "Darnassus",
         },
         [99215] = {
             ["narrative"] = "Ogunaro Wolfrunner hält dich nun für erfahren genug, die wildesten Wölfe der Orcs zu reiten: gepanzerte Tiere, gemacht für die Schlacht ebenso wie für die Straße. Geh zwischen dem braunen, dem grauen und dem Waldwolf in ihrer Rüstung umher und komm mit deiner Wahl zurück, sobald einer von ihnen zu dir spricht.",
