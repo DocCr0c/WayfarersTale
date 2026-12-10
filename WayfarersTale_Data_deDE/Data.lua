@@ -16509,6 +16509,7 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["teaser"] = "Ein Irrlicht weist dir den Weg nach Moonglade.",
+            ["title"] = "Tyrande und Remulos",
             ["zone"] = "Moonglade",
         },
         [87346] = {
