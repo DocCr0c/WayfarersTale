@@ -31,6 +31,7 @@ WayfarersTale/Adapters.lua       adapter registry for optional integrations
 WayfarersTale/Adapters/          one file per integration (RestedXP, Questie, Polestar, Spoken)
 WayfarersTale/Window.lua         reading window: story, journal, achievements, settings
 WayfarersTale/AchievementsView.lua  achievements tab and the banner shown when one is earned
+WayfarersTale/Share.lua          sharing achievements (friends, group, guild, inspect) as addon messages
 WayfarersTale/Zones.lua          zone introduction note on first entering a zone
 WayfarersTale/SelfTest.lua       /wt selftest
 WayfarersTale/Core.lua           start-up, game events, /wt

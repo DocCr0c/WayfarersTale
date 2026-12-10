@@ -30,8 +30,14 @@ ns.AchievementBadge = badge
 
 function Window:BuildAchievements(page)
     self.achSummary = Ink.label(page, Ink.font("QuestFontNormalSmall", "GameFontNormalSmall"), FADED)
-    self.achSummary:SetPoint("TOPLEFT", page, "TOPLEFT", 0, 0)
-    self.achChild, self.achBar = self.ScrollArea(page, self.achSummary)
+    self.achSummary:SetPoint("TOPLEFT", page, "TOPLEFT", 0, -4)
+    -- Cycles through the players who shared their achievements, then back to none.
+    self.compareButton = self.InkButton(page, "", 120, function() Window:NextCompare() end)
+    self.Outline(self.compareButton)
+    self.compareButton:SetPoint("TOPRIGHT", page, "TOPRIGHT", 0, 0)
+    self.achSummary:SetPoint("RIGHT", self.compareButton, "LEFT", -6, 0)
+    self.achChild, self.achBar = self.ScrollArea(page, self.compareButton)
+    self.achChild:GetParent():SetPoint("TOPLEFT", page, "TOPLEFT", 0, -32)
     self.achRows, self.achHeadings = {}, {}
     ns.RegisterCallback(self, ns.Events.ACHIEVEMENTS_CHANGED, "Update")
 end
@@ -73,6 +79,25 @@ function Window:AchievementHeading(position)
     return heading
 end
 
+-- Shows another player's shared achievements under ours (name as stored by Share), or none.
+function Window:Compare(name)
+    local entry = name and ns.Achievements.db and ns.Achievements.db.friends[name]
+    self.compare = entry and { name = name, list = entry.list } or nil
+    self:Open("achievements")
+end
+
+function Window:NextCompare()
+    local friends = ns.Achievements.db and ns.Achievements.db.friends or {}
+    local names = {}
+    for name in pairs(friends) do names[#names + 1] = name end
+    table.sort(names)
+    local current, nextName = self.compare and self.compare.name, names[1]
+    for position, name in ipairs(names) do
+        if name == current then nextName = names[position + 1] end
+    end
+    self:Compare(nextName)
+end
+
 -- The list, category by category. compare (optional): another player's shared achievements
 -- ({ name =, list = { [id] = { at, retro } } }), shown under each of ours.
 function Window:UpdateAchievements()
@@ -80,8 +105,10 @@ function Window:UpdateAchievements()
     local earnedCount, total = Achievements:Count()
     local compare = self.compare
     local summary = L("ACH_COUNT"):format(earnedCount, total)
-    if compare then summary = summary .. " · " .. L("ACH_COMPARE"):format(compare.name) end
     self.achSummary:SetText(summary)
+    local anyone = next(Achievements.db and Achievements.db.friends or {}) ~= nil
+    self.compareButton:SetShown(anyone)
+    self.compareButton:SetText(compare and L("ACH_COMPARE"):format(compare.name) or L("ACH_COMPARE_NONE"))
     local y, rows, headings = 0, 0, 0
     local function place(region, height, gap)
         region:ClearAllPoints()

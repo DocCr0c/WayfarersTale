@@ -30,6 +30,7 @@ Adapters\Polestar.lua
 Adapters\Spoken.lua
 Window.lua
 AchievementsView.lua
+Share.lua
 Zones.lua
 SelfTest.lua
 Core.lua
