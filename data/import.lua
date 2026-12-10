@@ -76,6 +76,9 @@ return {
         { key = "duskwood", zone = 10 }, -- Duskwood, around Darkshire
         { key = "wetlands", zone = 11 }, -- Wetlands, around Menethil Harbor
         { key = "alterac-mountains", zone = 36 }, -- Alterac Mountains, Alliance and neutral quests
+        { key = "stormwind-city", zone = 1519 }, -- Stormwind City, the human capital
+        { key = "ironforge", zone = 1537 }, -- Ironforge, the dwarven capital
+        { key = "darnassus", zone = 1657 }, -- Darnassus, the night elf capital
         -- Class quests QuestieDB files under a class instead of a zone (sort keys); stories set the real zone
         { key = "class-mage", zone = -161 }, -- Mage class quests
         { key = "class-shaman", zone = -82 }, -- Shaman class quests

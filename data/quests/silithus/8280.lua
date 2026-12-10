@@ -2,6 +2,7 @@ return {
     id = 8280,
     zone = 1377,
     spoiler = 0,
+    chain = { prev = 8276, next = 8281 },
     source = "enUS: own text after QuestLore by Alejandro Sena (MIT), Narratives.lua; deDE: own text",
     text = {
         deDE = {
