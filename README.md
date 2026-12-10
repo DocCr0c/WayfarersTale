@@ -14,11 +14,12 @@ your guide or the quest you are working on.
 
 ## Status
 
-📜 **Version 1.1.0.** Stories for 2395 quests in German and English. Horde (and quests open
+📜 **Version 1.2.0.** Stories for 2807 quests in German and English. Horde (and quests open
 to both factions): the levelling route from the Valley of Trials to Silithus (level 1–60), the Undead and Tauren
 starting lands, the capitals, the dungeons and raids, and the new WoW: Forever areas (Mount Hyjal, Riverglades,
 Shen'dralas, Zephras Isle, the Darkspear Islands and the new dungeons). Alliance: the starting lands (Northshire and
-Elwynn Forest, Coldridge Valley and Dun Morogh, Shadowglen and Teldrassil). A reading window in parchment style shows them.
+Elwynn Forest, Coldridge Valley and Dun Morogh, Shadowglen and Teldrassil) and the levelling route through Westfall,
+Loch Modan, Darkshore, Redridge Mountains, Duskwood, Wetlands and Ashenvale. A reading window in parchment style shows them.
 Everything passes the automatic checks. If you find an error, please
 [report it](https://github.com/DocCr0c/WayfarersTale/issues).
 
