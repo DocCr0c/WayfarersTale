@@ -251,6 +251,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:253711"] = "Goliath's Wristguards",
         ["item:254432"] = "Carved Centaur Totem",
         ["item:254663"] = "Gently Cursed Bone",
+        ["item:254692"] = "Staff of Ohk'zi",
         ["item:254841"] = "Petrified Bark",
         ["item:254842"] = "Well Cursed Bone",
         ["item:255656"] = "Pylon Fragment",
@@ -325,6 +326,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:275443"] = "Highly Toxic Strain",
         ["item:275996"] = "The Founding of Dalaran",
         ["item:275997"] = "Cracked Sentry Core",
+        ["item:276070"] = "Chol'aruk's Head",
         ["item:276235"] = "Seeping Slime Essence",
         ["item:276893"] = "Blackmaw Ritual Totem",
         ["item:276894"] = "Ancient Gurubashi Idol",
@@ -461,6 +463,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:6077"] = "Maraudine Key Fragment",
         ["item:6190"] = "Draenethyst Shard",
         ["item:6212"] = "Head of Jammal'an",
+        ["item:6245"] = "Karnitol's Satchel",
         ["item:6441"] = "Shadowstalker Scalp",
         ["item:6442"] = "Oracle Crystal",
         ["item:6637"] = "Water Sapta",
@@ -501,9 +504,11 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["item:8846"] = "Gromsblood",
         ["item:8923"] = "Essence of Agony",
         ["item:9061"] = "Goblin Rocket Fuel",
+        ["item:9189"] = "Shay's Bell",
         ["item:9234"] = "Tiara of the Deep",
         ["item:9238"] = "Uncracked Scarab Shell",
         ["item:9244"] = "Stoley's Shipment",
+        ["item:9248"] = "Mysterious Relic",
         ["item:929"] = "Healing Potion",
         ["item:9322"] = "Undamaged Venom Sac",
         ["item:9324"] = "Shadra's Venom",
@@ -666,9 +671,12 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:11802"] = "Dendrite Starblaze",
         ["npc:11806"] = "Sentinel Onaeya",
         ["npc:11811"] = "Narain Soothfancy",
+        ["npc:1182"] = "Brother Anton",
         ["npc:11820"] = "Locke Okarr",
         ["npc:11821"] = "Darn Talongrip",
         ["npc:11823"] = "Vark Battlescar",
+        ["npc:11826"] = "Kristy Grant",
+        ["npc:11827"] = "Kimberly Grant",
         ["npc:11832"] = "Keeper Remulos",
         ["npc:11833"] = "Rahauro",
         ["npc:11834"] = "Maur Grimtotem",
@@ -706,6 +714,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:12238"] = "Zaetar's Spirit",
         ["npc:1226"] = "Maxan Anvol",
         ["npc:12277"] = "Melizza Brimbuzzle",
+        ["npc:12336"] = "Brother Crowley",
         ["npc:12339"] = "Demetria",
         ["npc:12340"] = "Drulzegar Skraghook",
         ["npc:12384"] = "Augustus the Touched",
@@ -932,6 +941,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:2082"] = "Gilshalan Windwalker",
         ["npc:2083"] = "Syral Bladeleaf",
         ["npc:2086"] = "Valstag Ironjaw",
+        ["npc:2092"] = "Pilot Longbeard",
         ["npc:2093"] = "Einar Stonegrip",
         ["npc:2094"] = "James Halloran",
         ["npc:2096"] = "Tarrel Rockweaver",
@@ -1325,6 +1335,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:267158"] = "Jereman",
         ["npc:267182"] = "Ve'han Talongrasp",
         ["npc:267214"] = "Va'xug Firefure",
+        ["npc:267309"] = "Bainham",
         ["npc:267310"] = "Gur'ak",
         ["npc:267354"] = "Black Skeletal Horse",
         ["npc:267357"] = "Red Skeletal Horse",
@@ -1581,6 +1592,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3916"] = "Shael'dryn",
         ["npc:392"] = "Captain Grayson",
         ["npc:3920"] = "Anilia",
+        ["npc:3936"] = "Shandris Feathermoon",
         ["npc:3940"] = "Taneel Darkwood",
         ["npc:3941"] = "Uthil Mooncall",
         ["npc:3942"] = "Mavoris Cloudsbreak",
@@ -1592,6 +1604,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3976"] = "Scarlet Commander Mograine",
         ["npc:3977"] = "High Inquisitor Whitemane",
         ["npc:3978"] = "Sage Truthseeker",
+        ["npc:3980"] = "Raleigh the Devout",
         ["npc:3981"] = "Vorrel Sengutz",
         ["npc:3982"] = "Monika Sengutz",
         ["npc:3994"] = "Keeper Albagorm",
@@ -1599,6 +1612,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:3996"] = "Faldreas Goeth'Shael",
         ["npc:4046"] = "Magatha Grimtotem",
         ["npc:4047"] = "Zor Lonetree",
+        ["npc:4048"] = "Falfindel Waywarder",
         ["npc:4049"] = "Seereth Stonebreak",
         ["npc:4073"] = "XT:4",
         ["npc:4074"] = "XT:9",
@@ -1612,6 +1626,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:4198"] = "Braelyn Firehand",
         ["npc:4200"] = "Laird",
         ["npc:4201"] = "Ziz Fizziks",
+        ["npc:4217"] = "Mathrengyl Bearwalker",
         ["npc:4256"] = "Golnir Bouldertoe",
         ["npc:4276"] = "Piznik",
         ["npc:4323"] = "Searing Hatchling",
@@ -1686,6 +1701,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:5393"] = "Quartermaster Lungertz",
         ["npc:5394"] = "Neeka Bloodscar",
         ["npc:5395"] = "Felgur Twocuts",
+        ["npc:5396"] = "Captain Pentigast",
         ["npc:5397"] = "Uthek the Wise",
         ["npc:5398"] = "Warug",
         ["npc:5411"] = "Krinkle Goodsteel",
@@ -1699,9 +1715,14 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:5594"] = "Alchemist Pestlezugg",
         ["npc:5598"] = "Atal'ai Exile",
         ["npc:5601"] = "Khan Jehn",
+        ["npc:5637"] = "Roetten Stonehammer",
+        ["npc:5638"] = "Kreldig Ungor",
         ["npc:5641"] = "Takata Steelblade",
+        ["npc:5642"] = "Vahlarriel Demonslayer",
+        ["npc:5644"] = "Dalinda Malem",
         ["npc:5651"] = "Patrick Garrett",
         ["npc:5688"] = "Innkeeper Renee",
+        ["npc:5752"] = "Corporal Melkins",
         ["npc:576"] = "Watcher Ladimore",
         ["npc:5760"] = "Lord Azrethoc",
         ["npc:5767"] = "Nalpak",
@@ -1732,6 +1753,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:6019"] = "Hornizz Brimbuzzle",
         ["npc:6094"] = "Byancie",
         ["npc:6134"] = "Lord Arkkoroc",
+        ["npc:6169"] = "Klockmort Spannerspan",
         ["npc:6176"] = "Bath'rah the Windwatcher",
         ["npc:6301"] = "Gorbold Steelhand",
         ["npc:6306"] = "Helene Peltskinner",
@@ -1795,10 +1817,14 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:7729"] = "Spirit of Kirith",
         ["npc:773"] = "Krazek",
         ["npc:7733"] = "Innkeeper Fizzgrimble",
+        ["npc:7740"] = "Gracina Spiritmight",
         ["npc:7750"] = "Corporal Thund Splithoof",
         ["npc:7763"] = "Curgle Cranklehop",
+        ["npc:7764"] = "Troyas Moonbreeze",
+        ["npc:7765"] = "Rockbiter",
         ["npc:7771"] = "Marvon Rivetseeker",
         ["npc:7773"] = "Marli Wishrunner",
+        ["npc:7774"] = "Shay Leafrunner",
         ["npc:7775"] = "Gregan Brewspewer",
         ["npc:7776"] = "Talo Thornhoof",
         ["npc:7777"] = "Rok Orhan",
@@ -1812,13 +1838,20 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:7806"] = "Homing Robot OOX-09/HL",
         ["npc:7825"] = "Oran Snakewrithe",
         ["npc:7850"] = "Kernobee",
+        ["npc:7852"] = "Pratt McGrubben",
         ["npc:7853"] = "Scooty",
         ["npc:7854"] = "Jangdor Swiftstrider",
         ["npc:786"] = "Grelin Whitebeard",
         ["npc:7875"] = "Hadoken Swiftstrider",
         ["npc:7876"] = "Tran'rek",
+        ["npc:7877"] = "Latronicus Moonspear",
+        ["npc:7878"] = "Vestia Moonspear",
+        ["npc:7879"] = "Quintis Jonespyre",
+        ["npc:7880"] = "Ginro Hearthkindle",
         ["npc:7881"] = "Stoley",
         ["npc:7882"] = "Security Chief Bilgewhizzle",
+        ["npc:7900"] = "Angelas Moonbreeze",
+        ["npc:7907"] = "Daryn Lightwind",
         ["npc:7916"] = "Erelas Ambersky",
         ["npc:7918"] = "Stone Watcher of Norgannon",
         ["npc:7941"] = "Mardrack Greenwell",
@@ -1826,6 +1859,8 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:7953"] = "Xar'Ti",
         ["npc:7954"] = "Binjy Featherwhistle",
         ["npc:7955"] = "Milli Featherwhistle",
+        ["npc:7956"] = "Kindal Moonweaver",
+        ["npc:7957"] = "Jer'kai Moonweaver",
         ["npc:7999"] = "Tyrande Whisperwind",
         ["npc:80"] = "Kobold Laborer",
         ["npc:8021"] = "Orwin Gizzmick",
@@ -1892,6 +1927,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:9136"] = "Sha'ni Proudtusk",
         ["npc:9196"] = "Highlord Omokk",
         ["npc:9237"] = "War Master Voone",
+        ["npc:9238"] = "Quentin",
         ["npc:9270"] = "Williden Marshal",
         ["npc:9271"] = "Hol'anyee Marshal",
         ["npc:9272"] = "Spark Nilminer",
@@ -1921,6 +1957,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["npc:9620"] = "Dreka'Sur",
         ["npc:9623"] = "A-Me 01",
         ["npc:963"] = "Deputy Rainer",
+        ["npc:9660"] = "Agnar Beastamer",
         ["npc:9706"] = "Yorba Screwspigot",
         ["npc:9860"] = "Salia",
         ["npc:9861"] = "Moora",
@@ -1931,6 +1968,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["object:102986"] = "Ju-Ju Heap",
         ["object:113791"] = "Brazier of Everfount",
         ["object:138492"] = "Shards of Myzrael",
+        ["object:142958"] = "Feralas: A History",
         ["object:144071"] = "Highvale Records",
         ["object:144072"] = "Highvale Notes",
         ["object:144073"] = "Highvale Report",
@@ -2571,6 +2609,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Vorrel's Revenge",
             ["zone"] = "Scarlet Monastery",
         },
+        [1052] = {
+            ["chain"] = {
+                ["prev"] = 261,
+            },
+            ["narrative"] = "Your efforts against the undead of Desolace have impressed Brother Anton. He hands you a letter of commendation, for he believes the true heart of the plague lies in Lordaeron, and that is where the fight must continue. Take the letter to Southshore in Hillsbrad Foothills, where Raleigh the Devout is already expecting you and could use your help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Down the Scarlet Path",
+            ["zone"] = "Desolace",
+        },
         [1054] = {
             ["narrative"] = "The Sentinels of Astranaar are watching a furbolg tribe grow bolder by the day, and Raene Wolfrunner fears it will soon dare to strike the settlement itself. Better to break that confidence now. Venture into the tribe's lands, fight your way through its warriors to the chieftain, Dal Bloodclaw, and bring his skull back to Raene in Astranaar.",
             ["review"] = "checked",
@@ -2879,6 +2927,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Insect Part Analysis",
             ["zone"] = "Tanaris",
+        },
+        [1100] = {
+            ["chain"] = {
+                ["next"] = 1101,
+            },
+            ["narrative"] = "You hold Henrig Lonebrow's weathered journal. Its pages are stained but still legible, and its owner wrote down what he saw on his travels. What became of him, no one can say. Read his account. Perhaps Falfindel Waywarder in Thalanaar will know what to make of it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Lonebrow's Journal",
+            ["zone"] = "Thousand Needles",
         },
         [1102] = {
             ["narrative"] = "Auld Stonespire stands loyally behind Cairne, yet one thing he cannot forgive: for decades his people lived in the south of the Barrens, on holy land, until enemies drove them out. Now the crone Charlga Razorflank is raising a foul army in Razorfen Kraul. Bring Auld her heart so he can rest in peace.",
@@ -3545,6 +3603,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Goblin Sponsorship",
+            ["zone"] = "Thousand Needles",
+        },
+        [1179] = {
+            ["narrative"] = "Test runs of the rocket cars on the Shimmering Flats end in plenty of crashes, and the drivers take a beating. The Brassbolts brothers badly need sturdy crash helmets. Pilot Longbeard has a whole crate of them but cannot make the trip himself. Bring the helmets to Wizzle Brassbolts on the Shimmering Flats in Thousand Needles.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Brassbolts Brothers",
             ["zone"] = "Thousand Needles",
         },
         [118] = {
@@ -4339,6 +4404,55 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Khan Hratha",
             ["zone"] = "Desolace",
         },
+        [1382] = {
+            ["chain"] = {
+                ["next"] = 1384,
+            },
+            ["narrative"] = "The centaur clans are at war with one another, and Captain Pentigast means to make use of it before they unite. Attacking the Magram could win the trust of the Gelkis and open the way to an alliance. Fight the Magram until the Gelkis regard you as a friend, then speak with their shaman, Uthek the Wise, in Gelkis Village.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Strange Alliance",
+            ["zone"] = "Desolace",
+        },
+        [1384] = {
+            ["chain"] = {
+                ["next"] = 1370,
+                ["prev"] = 1382,
+            },
+            ["narrative"] = "Uthek the Wise has nothing but scorn for Kolkar magic, and she wants to show her rivals how little their sorcery is worth. Raid the Kolkar and take their crude charms. Bring ten of them to Uthek in Gelkis Village so she can destroy the symbols the Kolkar prize so highly. Keep your standing with the Gelkis intact while you do it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Raid on the Kolkar",
+            ["zone"] = "Desolace",
+        },
+        [1385] = {
+            ["chain"] = {
+                ["next"] = 1386,
+            },
+            ["narrative"] = "Captain Pentigast fears that whoever wins the centaur wars will one day threaten the Alliance strongholds. Better to learn the clans from the inside. If you fight the Gelkis, the Magram may come to accept you as an ally. Once you have earned a friendly standing with them, speak with Warug in Magram Village.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Brutal Politics",
+            ["zone"] = "Desolace",
+        },
+        [1386] = {
+            ["chain"] = {
+                ["next"] = 1369,
+                ["prev"] = 1385,
+            },
+            ["narrative"] = "Warug wants to see what you are made of. The Magram despise the Kolkar, and a strike against their lands to the north would show that you face the same enemies as his clan. Slay twelve Kolkar centaurs, twelve scouts and six maulers, then return to Magram Village. Your standing with the Magram must not suffer in the process.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Assault on the Kolkar",
+            ["zone"] = "Desolace",
+        },
+        [1387] = {
+            ["narrative"] = "Corporal Melkins considers every centaur clan in Desolace equally cruel, whatever banner they fight under. He is convinced that each fallen centaur brings the land a step closer to peace. Hunt them in the service of the Alliance and bring him fifteen Centaur Ears to Nijel's Point as proof of your work.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Centaur Bounty",
+            ["zone"] = "Desolace",
+        },
         [1389] = {
             ["narrative"] = "The Lost Ones to the east were once part of Magtoor's people, but the hardships of the journey to Azeroth drove them mad. Now they attack anyone who comes near, and they have stolen the sacred draenethyst crystals. The Harborage lacks the strength to take them back, and without the crystals its people fear losing their own way.",
             ["review"] = "checked",
@@ -4540,6 +4654,37 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Fresh Meat",
             ["zone"] = "the Swamp of Sorrows",
         },
+        [1437] = {
+            ["chain"] = {
+                ["next"] = 1465,
+            },
+            ["narrative"] = "The father of Tyranis and Dalinda Malem has asked Vahlarriel Demonslayer to find his missing children. The siblings of the Malem merchant house last traveled through the Stonetalon Mountains, and then their trail goes cold. Their wagon would be a first clue for the search in Desolace. Find the wagon and search it for anything that might help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Vahlarriel's Search",
+            ["zone"] = "Desolace",
+        },
+        [1438] = {
+            ["chain"] = {
+                ["next"] = 1439,
+                ["prev"] = 1465,
+            },
+            ["narrative"] = "The trail leads to Thunder Axe Fortress, but Vahlarriel Demonslayer has received new orders. Her superiors have doubts about Tyranis and his motives. Dalinda Malem is to be brought home safely, while her brother must first be assessed before anyone decides on his return. Make your way into the fortress and find Dalinda.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Vahlarriel's Search",
+            ["zone"] = "Desolace",
+        },
+        [1439] = {
+            ["chain"] = {
+                ["prev"] = 1438,
+            },
+            ["narrative"] = "Dalinda Malem tells you that orcs killed the siblings' attendants and carried the two of them off. She refuses to leave without her brother. Tyranis, she believes, tried to impress their captors with his knowledge of the arcane. Find out what became of him and tell Dalinda what you learn.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Search for Tyranis",
+            ["zone"] = "Desolace",
+        },
         [144] = {
             ["chain"] = {
                 ["prev"] = 143,
@@ -4549,6 +4694,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Messenger to Westfall",
             ["zone"] = "the Redridge Mountains",
+        },
+        [1440] = {
+            ["chain"] = {
+                ["prev"] = 1439,
+            },
+            ["narrative"] = "Dalinda Malem is ready to leave Thunder Axe Fortress and grateful for all you have done for her family. Alone, though, she will never make it out unharmed. Escort her safely out of the fortress, then return to Vahlarriel Demonslayer so the search for the Malems can finally come to an end.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Vahlarriel",
+            ["zone"] = "Desolace",
         },
         [1444] = {
             ["chain"] = {
@@ -4589,6 +4744,71 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Messenger to Darkshire",
             ["zone"] = "the Redridge Mountains",
         },
+        [1454] = {
+            ["chain"] = {
+                ["next"] = 1455,
+                ["prev"] = 1453,
+            },
+            ["narrative"] = "Sea giants attacked Karnitol's ship. He and his servants escaped by magic, but a valuable chest was left behind, and now it lies somewhere on the coast of Desolace. Kreldig Ungor has been asked to recover the belongings and wants your help. Search the wreck and find the chest before anyone else does.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Karnitol Shipwreck",
+            ["zone"] = "Desolace",
+        },
+        [1455] = {
+            ["chain"] = {
+                ["next"] = 1456,
+                ["prev"] = 1454,
+            },
+            ["narrative"] = "The chest is empty. Deep scratches score the wood, but they were left neither by weapons nor by the sea giants. Someone, or something, got here before you. Return to Kreldig Ungor, tell him the recovery has failed, and describe the strange marks that now make the search harder.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Karnitol Shipwreck",
+            ["zone"] = "Desolace",
+        },
+        [1456] = {
+            ["chain"] = {
+                ["next"] = 1457,
+                ["prev"] = 1455,
+            },
+            ["narrative"] = "Kreldig Ungor recognizes the scratches: they match the naga who dwell in the sunken ruins to the north. A scouting party may have plundered the wreck. He advises you to go after their strongest fighters, since they lead such parties. Find Karnitol's Satchel and bring it back so Karnitol gets his property after all.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Karnitol Shipwreck",
+            ["zone"] = "Desolace",
+        },
+        [1457] = {
+            ["chain"] = {
+                ["prev"] = 1456,
+            },
+            ["narrative"] = "Karnitol's belongings need to go back to Ironforge, where Roetten Stonehammer can close the commission and collect payment for the work. Kreldig Ungor is glad the matter has ended well after all. Waste no time: Karnitol pays generously, but patience is not among his virtues. Take the satchel to Roetten as fast as you can.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Karnitol Shipwreck",
+            ["zone"] = "Desolace",
+        },
+        [1458] = {
+            ["chain"] = {
+                ["next"] = 1459,
+                ["prev"] = 1453,
+            },
+            ["narrative"] = "Reclaimers Inc. has agreed to gather reagents for a wizard named Leftwitch, even though the company is short-handed. So Kreldig Ungor needs help. The first samples come from the Hatefury satyrs near Sargeron. Bring him ten Hatefury Claws and ten Hatefury Horns. The commission promises a worthwhile payment.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Reagents for Reclaimers Inc.",
+            ["zone"] = "Desolace",
+        },
+        [1459] = {
+            ["chain"] = {
+                ["next"] = 1466,
+                ["prev"] = 1458,
+            },
+            ["narrative"] = "Next on Leftwitch's list are scorpion venom and hides from kodos of a very particular age. Kreldig Ungor insists you follow the requirements exactly, since the wizard accepts only exactly what was ordered. Bring him seven vials of Scorpashi Venom and three Aged Kodo Hides. The old kodos roam the Kodo Graveyard.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Reagents for Reclaimers Inc.",
+            ["zone"] = "Desolace",
+        },
         [146] = {
             ["chain"] = {
                 ["prev"] = 145,
@@ -4619,6 +4839,38 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Fire Sapta",
             ["zone"] = "Durotar",
+        },
+        [1465] = {
+            ["chain"] = {
+                ["next"] = 1438,
+                ["prev"] = 1437,
+            },
+            ["narrative"] = "In the Malem wagon you find a pendant, and around it tracks lead toward a fortress where someone keeps the fires burning. If the siblings are still alive, they may have been taken there. Bring the Malem Pendant to Vahlarriel Demonslayer and report the tracks so the search finally has a direction.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Vahlarriel's Search",
+            ["zone"] = "Desolace",
+        },
+        [1466] = {
+            ["chain"] = {
+                ["next"] = 1467,
+                ["prev"] = 1459,
+            },
+            ["narrative"] = "The final part of Leftwitch's order is a tough one: the reagents come from dangerous demonic creatures. Kreldig Ungor openly admits this hunt will be harder than anything so far and would understand if you refused. Bring him ten each of Felhound Brains, Nether Wings and vials of Doomwarder Blood. The demons haunt Mannoroc Coven.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Reagents for Reclaimers Inc.",
+            ["zone"] = "Desolace",
+        },
+        [1467] = {
+            ["chain"] = {
+                ["prev"] = 1466,
+            },
+            ["narrative"] = "Leftwitch's package is wrapped and ready for the journey to Ironforge. Kreldig Ungor entrusts it to you. Take it to Roetten Stonehammer so the commission for Reclaimers Inc. is closed and the promised payment can be made. The company may be short-handed, but thanks to you it has kept its word.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Reagents for Reclaimers Inc.",
+            ["zone"] = "Desolace",
         },
         [147] = {
             ["chain"] = {
@@ -6554,6 +6806,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "In Good Taste",
             ["zone"] = "Tanaris",
         },
+        [261] = {
+            ["chain"] = {
+                ["next"] = 1052,
+                ["prev"] = 6141,
+            },
+            ["narrative"] = "The Scarlet Crusade does not accept help from just anyone. Whoever wishes to fight beside Brother Anton must first prove where their loyalty lies. The Valley of Bones in southern Desolace teems with undead, and to Anton each of them belongs to the plague he wages war on. Destroy thirty undead ravagers, then return to Nijel's Point.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Down the Scarlet Path",
+            ["zone"] = "Desolace",
+        },
         [262] = {
             ["chain"] = {
                 ["next"] = 265,
@@ -6870,6 +7133,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Divino-matic Rod",
             ["zone"] = "Zul'Farrak",
         },
+        [2769] = {
+            ["chain"] = {
+                ["next"] = 2770,
+            },
+            ["narrative"] = "The Brassbolts brothers have handed the goblins plenty of defeats on the racetrack, but they are far from satisfied: their car has to get even faster. Klockmort Spannerspan knows that Wizzle Brassbolts needs a rare part for his next experiment. Travel to the Shimmering Flats in Thousand Needles and ask Wizzle how you can help.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Brassbolts Brothers",
+            ["zone"] = "Thousand Needles",
+        },
         [277] = {
             ["chain"] = {
                 ["next"] = 275,
@@ -6983,6 +7256,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Senir's Observations",
             ["zone"] = "Coldridge Valley",
         },
+        [2821] = {
+            ["narrative"] = "Pratt McGrubben will not compromise on quality: shoddy leather never touches his workbench. He has learned how valuable the thick hides of the Feralas yetis are. Bring him ten Thick Yeti Hides, and he will give you a piece from his own workshop in return, made with the care he takes such pride in.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Mark of Quality",
+            ["zone"] = "Feralas",
+        },
         [2822] = {
             ["narrative"] = "Jangdor Swiftstrider settles for nothing but the finest materials, and the thick hides of the yetis of Feralas have caught his eye. Whoever brings him ten may pick something from his leatherwork.",
             ["review"] = "checked",
@@ -7037,6 +7317,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Gnomer-gooooone!",
             ["zone"] = "Gnomeregan",
+        },
+        [2844] = {
+            ["chain"] = {
+                ["next"] = 2845,
+            },
+            ["narrative"] = "Rockbiter was supposed to watch over the young night elf Shay Leafrunner, but while walking through the ruins he lost sight of her. Now the gentle giant fears something has happened to her. He is too slow to search for her quickly himself. Find the girl for him before she wanders into even worse trouble.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Giant Guardian",
+            ["zone"] = "Feralas",
+        },
+        [2845] = {
+            ["chain"] = {
+                ["prev"] = 2844,
+            },
+            ["narrative"] = "Shay Leafrunner wants to go back to her friend Rockbiter, but her curiosity keeps leading her astray. Only a special bell reliably draws her attention. Take Shay's Bell from the chest and ring it whenever Shay wanders off. That way you will bring her safely back to Rockbiter's camp.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Wandering Shay",
+            ["zone"] = "Feralas",
         },
         [2846] = {
             ["chain"] = {
@@ -7120,6 +7420,37 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Scarab Shells",
             ["zone"] = "Zul'Farrak",
         },
+        [2866] = {
+            ["chain"] = {
+                ["next"] = 2867,
+            },
+            ["narrative"] = "A large naga force has settled into the ancient Ruins of Solarsal, not far from Feathermoon Stronghold. It could be the prelude to an attack, but Shandris Feathermoon suspects something more: why would the naga occupy ruins no one ever thought worth a second look? She asks you to explore Solarsal and search for any clue that explains what draws them there.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Ruins of Solarsal",
+            ["zone"] = "Feralas",
+        },
+        [2867] = {
+            ["chain"] = {
+                ["prev"] = 2866,
+            },
+            ["narrative"] = "At the heart of Solarsal you come upon a strange gazebo that seems out of place among the crumbling walls around it. These ruins were always thought unremarkable, yet the naga clearly see them differently. Shandris Feathermoon needs to hear of this to make sense of their occupation. Return to Feathermoon Stronghold and tell her what you found.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Feathermoon Stronghold",
+            ["zone"] = "Feralas",
+        },
+        [2869] = {
+            ["chain"] = {
+                ["next"] = 2870,
+                ["prev"] = 3130,
+            },
+            ["narrative"] = "Whatever the naga seek in Solarsal, Latronicus Moonspear is convinced they will try to claim the whole island sooner or later. He wants their hold weakened before it becomes entrenched. Take the fight to the Hatecrest naga and bring him ten of their scales as proof that their ranks are thinning.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Against the Hatecrest",
+            ["zone"] = "Feralas",
+        },
         [287] = {
             ["chain"] = {
                 ["next"] = 291,
@@ -7130,6 +7461,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Frostmane Hold",
             ["zone"] = "Dun Morogh",
+        },
+        [2870] = {
+            ["chain"] = {
+                ["next"] = 2871,
+                ["prev"] = 2869,
+            },
+            ["narrative"] = "Scouts have identified one of the naga leaders: Lord Shalzaru, a noble who commands the Hatecrest. During their excavations he has unearthed a relic, and Latronicus Moonspear badly wants to know what the naga have dug up. Track Shalzaru down, put an end to his work and bring the Mysterious Relic back to Feathermoon Stronghold.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Against Lord Shalzaru",
+            ["zone"] = "Feralas",
+        },
+        [2871] = {
+            ["chain"] = {
+                ["prev"] = 2870,
+            },
+            ["narrative"] = "Latronicus Moonspear turns the relic over in his hands but can make nothing of it. A priestess of the stronghold may know more: Vestia Moonspear is a seasoned scholar and might recognize what the naga were after in their digging. Take her the Mysterious Relic and hear what she has to say about it.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Delivering the Relic",
+            ["zone"] = "Feralas",
         },
         [2872] = {
             ["chain"] = {
@@ -7175,6 +7527,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Ship Schedules",
             ["zone"] = "Tanaris",
+        },
+        [2879] = {
+            ["chain"] = {
+                ["next"] = 2942,
+                ["prev"] = 2943,
+            },
+            ["narrative"] = "Thanks to the book, Troyas Moonbreeze believes his stave is the key to the Equinex Monolith. To test that, it must be charged with the flame essences burning in the old ruins. If Troyas is right, the stave will open the way to a sacred artifact kept inside the monolith. Energize the stave and find the monolith.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Stave of Equinex",
+            ["zone"] = "Feralas",
         },
         [288] = {
             ["chain"] = {
@@ -7337,6 +7700,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Venom to the Undercity",
             ["zone"] = "the Hinterlands",
         },
+        [2939] = {
+            ["narrative"] = "Troyas Moonbreeze has found a stave that looks entirely ordinary at first glance. Still, he is convinced it holds more than his books can explain. The ruins of Feralas hide a great deal of forgotten history, and a colleague may help unravel it. Travel to Rut'theran Village and speak with Daryn Lightwind.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "In Search of Knowledge",
+            ["zone"] = "Feralas",
+        },
         [294] = {
             ["chain"] = {
                 ["next"] = 295,
@@ -7346,6 +7716,59 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Ormer's Revenge",
             ["zone"] = "the Wetlands",
+        },
+        [2940] = {
+            ["chain"] = {
+                ["next"] = 2941,
+                ["prev"] = 2939,
+            },
+            ["narrative"] = "While speaking with Daryn Lightwind, you notice an old book titled Feralas: A History. It seems to hold exactly the knowledge Troyas Moonbreeze needs to solve the riddle of his stave. But the book belongs to Daryn, and simply pocketing it would be poor manners. Ask her whether you may borrow it so its pages can help Troyas.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Feralas: A History",
+            ["zone"] = "Feralas",
+        },
+        [2941] = {
+            ["chain"] = {
+                ["next"] = 2944,
+                ["prev"] = 2940,
+            },
+            ["narrative"] = "Daryn Lightwind will gladly lend you her book, but first she asks a favor. She studies coastal turtles and longs to observe Gammerita, a giant turtle, yet her research leaves her no time to travel. In Tanaris, a tinkerer named Curgle Cranklehop has built a device that can capture images. Take him her letter.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Borrower",
+            ["zone"] = "Feralas",
+        },
+        [2942] = {
+            ["chain"] = {
+                ["prev"] = 2879,
+            },
+            ["narrative"] = "At the Equinex Monolith the stave has done its work, and you hold a sparkling stone in your hand. Yet as soon as you take it out, the stave's energy fades. Troyas Moonbreeze needs to see both the stone and the stave to continue his research. Bring them to Feathermoon Stronghold and tell him what happened at the monolith.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Morrow Stone",
+            ["zone"] = "Feralas",
+        },
+        [2943] = {
+            ["chain"] = {
+                ["prev"] = 2944,
+            },
+            ["narrative"] = "With the snapshot of Gammerita, Daryn Lightwind finally has what she needs for her studies. Now you may take her book, though she asks you to handle it with care on the road. Bring it to Troyas Moonbreeze at Feathermoon Stronghold. What is written inside may bring him much closer to the secret of his stave.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Return to Troyas",
+            ["zone"] = "Feralas",
+        },
+        [2944] = {
+            ["chain"] = {
+                ["next"] = 2943,
+                ["prev"] = 2941,
+            },
+            ["narrative"] = "Curgle Cranklehop is proud of his invention: with the Super Snapper FX you can capture an image of Gammerita without having to move the giant turtle a single step. Find her on the coast of the Hinterlands and take a snapshot. Then bring the picture to Daryn Lightwind in Rut'theran Village so she finally has the observation her studies need.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Super Snapper FX",
+            ["zone"] = "Feralas",
         },
         [2945] = {
             ["narrative"] = "The ring you took from a Dark Iron dwarf is so encrusted with grime that it cannot be worn. Yet beneath the crust gleams precious metal, perhaps even a gem. Find a way to remove the grime; perhaps the gnomes of Gnomeregan have built a machine for exactly that.",
@@ -7465,6 +7888,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "A Future Task",
             ["zone"] = "Thunder Bluff",
         },
+        [2969] = {
+            ["narrative"] = "The Grimtotem hold sprite darters captive, small faerie dragons, for reasons no one knows. Kindal Moonweaver wants to free them but cannot do it alone. Open the pen in the Grimtotem camp with the bamboo cage key and protect the creatures as they flee. At least six of them, and Kindal too, must survive, and time is short before the raiding party has to pull back.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Freedom for All Creatures",
+            ["zone"] = "Feralas",
+        },
         [297] = {
             ["chain"] = {
                 ["prev"] = 436,
@@ -7474,6 +7904,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Gathering Idols",
             ["zone"] = "Loch Modan",
+        },
+        [2970] = {
+            ["chain"] = {
+                ["prev"] = 2969,
+            },
+            ["narrative"] = "The faerie dragons are free, but Jer'kai Moonweaver and Kindal are not ready to stop there. Now the Grimtotem themselves should feel the cost of their deeds. Together with the two scouts, you take the fight into the Grimtotem camps. Slay twelve naturalists, ten raiders and six shamans of the Grimtotem, then return to Jer'kai.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Doling Justice",
+            ["zone"] = "Feralas",
+        },
+        [2972] = {
+            ["chain"] = {
+                ["prev"] = 2970,
+            },
+            ["narrative"] = "The two scouts have little with which to reward you, but they won't let your help go unrecognized. Jer'kai Moonweaver hands you her signet ring. Take it to Tyrande Whisperwind in Darnassus. That way the High Priestess learns that Jer'kai and Kindal are safe, and she will want to hear what you did for them.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Doling Justice",
+            ["zone"] = "Feralas",
         },
         [2973] = {
             ["chain"] = {
@@ -7566,6 +8016,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "A Threat in Feralas",
+            ["zone"] = "Feralas",
+        },
+        [2982] = {
+            ["narrative"] = "Angelas Moonbreeze fears for Troyas Moonbreeze. Her companion explores ruins overrun by hostile Gordunni ogres, and he does it alone. To let him carry on his work without fearing for his life, she wants the ogres there to suffer heavy losses. Head into the high wilderness and slay eight each of the Gordunni brutes, shamans and warlocks.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The High Wilderness",
             ["zone"] = "Feralas",
         },
         [2983] = {
@@ -7936,6 +8393,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Grizzled Den",
             ["zone"] = "Dun Morogh",
         },
+        [3130] = {
+            ["chain"] = {
+                ["next"] = 2869,
+                ["prev"] = 2867,
+            },
+            ["narrative"] = "The naga trouble Shandris Feathermoon, but she cannot leave Feathermoon Stronghold exposed while other enemies still lurk nearby. While she weighs a response that keeps the rest of the defenses intact, she sends you to Latronicus Moonspear. He has been watching the Hatecrest forces closely and knows where your help will count the most.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Against the Hatecrest",
+            ["zone"] = "Feralas",
+        },
         [314] = {
             ["narrative"] = "A predator stalks the Amberstill ram ranch: Vagash is killing the animals and threatening the whole family's livelihood. With the army busy elsewhere, Rudra Amberstill needs someone willing to face the beast. Climb into the hills above the ranch, slay Vagash and bring Rudra one of his fangs as proof.",
             ["review"] = "checked",
@@ -8198,6 +8666,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "An Old History Book",
             ["zone"] = "Duskwood",
         },
+        [3370] = {
+            ["chain"] = {
+                ["prev"] = 6981,
+            },
+            ["narrative"] = "Falla Sagewind studies the glowing shard for a long time, and what she sees troubles her: where there should be dreams, nightmares swirl. Such a disturbing essence must be examined by an experienced druid. She sends you to Mathrengyl Bearwalker in Darnassus, who will know what to do. Bring him the Nightmare Shard and entrust your discovery to him.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "In Nightmares",
+            ["zone"] = "the Barrens",
+        },
         [3373] = {
             ["narrative"] = "Eranikus, a dragon of the green dragonflight and keeper of the temple, speaks to you through a gem. He failed to stop the trolls from bringing back their god, and his hold on the Emerald Dream is unraveling. He has placed part of his essence in the stone. Take it to the Essence Font in his lair, so the magic there may cleanse him and let him rest.",
             ["review"] = "checked",
@@ -8322,6 +8800,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "The Stone Circle",
             ["zone"] = "Tanaris",
+        },
+        [3445] = {
+            ["chain"] = {
+                ["next"] = 3444,
+            },
+            ["narrative"] = "Angelas Moonbreeze has heard of a temple dragged down into the depths by extraordinary powers. She believes Marvon Rivetseeker can tell its history. The scholar has set out for the ruins of Tanaris. Seek him out there to learn more about the sunken shrine and the secrets it may still hold.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Sunken Temple",
+            ["zone"] = "Feralas",
         },
         [3446] = {
             ["chain"] = {
@@ -9265,6 +9753,38 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Beer Basted Boar Ribs",
             ["zone"] = "Dun Morogh",
         },
+        [3841] = {
+            ["chain"] = {
+                ["next"] = 3842,
+                ["prev"] = 2972,
+            },
+            ["narrative"] = "During their raid the scouts rescued a nest of sprite darters, but they could not save the mother. Kindal Moonweaver entrusts you with one of the eggs, as the hatchling inside seems close to breaking free. Quentin in Thousand Needles knows what such an egg needs. Take it to him and hear his advice.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "An Orphan Looking For a Home",
+            ["zone"] = "Feralas",
+        },
+        [3842] = {
+            ["chain"] = {
+                ["prev"] = 3841,
+            },
+            ["narrative"] = "Quentin studies the egg and is certain: the hatchling will not take long now. To see it come into the world healthy, he wants to cast a small spell. He already has most of what he needs; only two Elixirs of Lesser Fortitude are missing. Fetch them for him so the little one gets a good start in life.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Short Incubation",
+            ["zone"] = "Feralas",
+        },
+        [3843] = {
+            ["chain"] = {
+                ["next"] = 4297,
+                ["prev"] = 3842,
+            },
+            ["narrative"] = "The egg is still fragile, and the final step calls for an expert. Quentin sends you to Agnar Beastamer at Aerie Peak in the Hinterlands. Hurry: without proper care, the hatchling inside will survive only an hour. Don't linger on the road, or all your effort will have been in vain.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Newest Member of the Family",
+            ["zone"] = "Feralas",
+        },
         [3844] = {
             ["chain"] = {
                 ["next"] = 3845,
@@ -9937,6 +10457,49 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Heart of the Mountain",
             ["zone"] = "Blackrock Depths",
         },
+        [4124] = {
+            ["chain"] = {
+                ["next"] = 4125,
+            },
+            ["narrative"] = "A courier of Feathermoon Stronghold has been missing for a week, his parcels along with him, and every search so far has come back empty-handed. Latronicus Moonspear sends you to Ginro Hearthkindle, who is worried about the man and can tell you the last known details. Perhaps fresh eyes will catch what the others missed.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Courier",
+            ["zone"] = "Feralas",
+        },
+        [4125] = {
+            ["chain"] = {
+                ["next"] = 4127,
+                ["prev"] = 4124,
+            },
+            ["narrative"] = "Ginro Hearthkindle explains that the courier, Raschal, meant to steer clear of the Horde. He planned to row along the coast and then cross southern Feralas on foot. Yet his boat is nowhere to be found. Whether it is hidden, sunk or lying somewhere on the shore, no one knows. Search the coastline and keep an eye out for any other clue.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Missing Courier",
+            ["zone"] = "Feralas",
+        },
+        [4127] = {
+            ["chain"] = {
+                ["next"] = 4129,
+                ["prev"] = 4125,
+            },
+            ["narrative"] = "At last you find the courier's rowboat, wrecked on the shore. Beside it, in the mud, lies a knife, well kept and hardly something tossed away. It may have belonged to Raschal. As you look around, you can't shake the feeling that someone is nearby. Take the knife back to Feathermoon Stronghold and show it to Ginro Hearthkindle, who wants to see every clue.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Boat Wreckage",
+            ["zone"] = "Feralas",
+        },
+        [4129] = {
+            ["chain"] = {
+                ["next"] = 4130,
+                ["prev"] = 4127,
+            },
+            ["narrative"] = "Ginro Hearthkindle knows that Quintis Jonespyre can sense an object's history simply by touching it. The druid still owes Ginro, and Ginro is willing to cancel the debt if Quintis examines the knife. Bring him the blade. Perhaps his visions will reveal what befell the courier and where the search should go next.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Knife Revealed",
+            ["zone"] = "Feralas",
+        },
         [413] = {
             ["chain"] = {
                 ["next"] = 414,
@@ -9947,6 +10510,28 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Shimmer Stout",
             ["zone"] = "Dun Morogh",
+        },
+        [4130] = {
+            ["chain"] = {
+                ["next"] = 4131,
+                ["prev"] = 4129,
+            },
+            ["narrative"] = "Quintis Jonespyre closes his eyes and sees Raschal: the courier glancing about, worried about gnolls, unaware of elementals taking shape behind him. Then the images break off. The vision has drained the druid, and he needs rest. Go to Ginro Hearthkindle and tell him what Quintis saw so the search can continue.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Psychometric Reading",
+            ["zone"] = "Feralas",
+        },
+        [4131] = {
+            ["chain"] = {
+                ["next"] = 4135,
+                ["prev"] = 4130,
+            },
+            ["narrative"] = "Ginro Hearthkindle doubts the gnolls explain everything, but their camps are the best lead you have. The Woodpaw may have scavenged the backpacks from Quintis's vision. Search their camps in southern Feralas. With luck you will find the courier's belongings, or even the man himself.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Woodpaw Gnolls",
+            ["zone"] = "Feralas",
         },
         [4132] = {
             ["chain"] = {
@@ -9977,6 +10562,17 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Lost Thunderbrew Recipe",
             ["zone"] = "Blackrock Depths",
+        },
+        [4135] = {
+            ["chain"] = {
+                ["next"] = 4265,
+                ["prev"] = 4131,
+            },
+            ["narrative"] = "Tucked into the courier's backpacks is a note from Raschal. He writes of disturbing insects he believed were a threat to all of Feralas, and of his plan to look into the depths where they nest. That place, the Writhing Deep, lies south of the Woodpaw camps. Continue your search there and learn what became of Raschal.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "The Writhing Deep",
+            ["zone"] = "Feralas",
         },
         [4136] = {
             ["chain"] = {
@@ -10204,6 +10800,38 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Ancient Spirit",
             ["zone"] = "Felwood",
         },
+        [4265] = {
+            ["chain"] = {
+                ["next"] = 4266,
+                ["prev"] = 4135,
+            },
+            ["narrative"] = "Inside a sticky pod deep in the Zukk'ash hive you find Raschal. He is alive, but the insects have stunned and paralyzed him. Help him escape the hive, then bring the good news to Ginro Hearthkindle at Feathermoon Stronghold. Tell him, too, what lurks down there, for this danger reaches far beyond one courier's fate.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Freed from the Hive",
+            ["zone"] = "Feralas",
+        },
+        [4266] = {
+            ["chain"] = {
+                ["next"] = 4267,
+                ["prev"] = 4265,
+            },
+            ["narrative"] = "Thanks to you, Raschal is home again, and Ginro Hearthkindle is more than grateful. Shandris Feathermoon also wishes to acknowledge your service, but she has more on her mind than the courier's rescue: Raschal's reports of the insects in southern Feralas are alarming. Speak with her at Feathermoon Stronghold and hear what she makes of this threat.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "A Hero's Welcome",
+            ["zone"] = "Feralas",
+        },
+        [4267] = {
+            ["chain"] = {
+                ["prev"] = 4266,
+            },
+            ["narrative"] = "Shandris Feathermoon has a copy made of Raschal's report on the insects of Feralas. She wants Gracina Spiritmight in Darnassus to study it, since Gracina knows creatures of this kind. Alongside the reports already being filed there, her judgment may help gauge how great the danger truly is. Take the report to her.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Rise of the Silithid",
+            ["zone"] = "Feralas",
+        },
         [427] = {
             ["chain"] = {
                 ["next"] = 370,
@@ -10224,6 +10852,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Lost Deathstalkers",
             ["zone"] = "Silverpine Forest",
+        },
+        [4281] = {
+            ["narrative"] = "Among the things the gnolls hoarded you find a parcel the courier never got to deliver. A name is written on it in a careful hand: Falfindel Waywarder in Thalanaar. However the search for Raschal turns out, this part of his task you can finish yourself. Take the parcel to Thalanaar, on the border of Thousand Needles.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Thalanaar Delivery",
+            ["zone"] = "Feralas",
         },
         [4284] = {
             ["narrative"] = "J.D. Collie suspects that the crystals scattered across the crater hold power, though her experiments have not proved it yet. To keep testing she needs more samples: red, blue, yellow and green power crystals.",
@@ -10331,6 +10966,27 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Tablet of the Seven",
             ["zone"] = "the Burning Steppes",
+        },
+        [4297] = {
+            ["chain"] = {
+                ["next"] = 4298,
+                ["prev"] = 3843,
+            },
+            ["narrative"] = "Agnar Beastamer is tending the egg and wants to be ready should the hatchling emerge. A hungry little sprite darter needs good meat, and the best comes from the Silvermane stalkers of the Hinterlands. Hunt them and bring Agnar five Silvermane Stalker Flanks so food is waiting when the little one crawls from its shell.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Food for Baby",
+            ["zone"] = "Feralas",
+        },
+        [4298] = {
+            ["chain"] = {
+                ["prev"] = 4297,
+            },
+            ["narrative"] = "Agnar Beastamer has watched over the egg with care, and the food is ready. Now he feels it is time to hand the egg to you so the hatchling can bond with you. All your efforts turn into responsibility: from now on you will look after your new companion yourself. Speak with Agnar to receive the egg.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Becoming a Parent",
+            ["zone"] = "Feralas",
         },
         [430] = {
             ["chain"] = {
@@ -14967,6 +15623,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "The Corpulent One",
             ["zone"] = "the Eastern Plaguelands",
         },
+        [6141] = {
+            ["chain"] = {
+                ["next"] = 261,
+            },
+            ["narrative"] = "Brother Crowley tells you of Brother Anton, who traveled to Desolace after rumors spread of an undead infestation there. Anton seeks companions brave enough to confront the threat. If you wish to join the effort, meet him at Nijel's Point. To Brother Crowley, every hand raised against the undead is a gain.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Brother Anton",
+            ["zone"] = "Desolace",
+        },
         [6142] = {
             ["narrative"] = "Mai'Lahii has been fishing all her life and knows the best bait there is: Soft-shelled Clam Meat, which no fish can resist. Up north lies a shipwreck off the coast, and soft-shelled clams are scattered all around it.",
             ["review"] = "checked",
@@ -17513,6 +18179,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["review"] = "checked",
             ["spoiler"] = 0,
             ["title"] = "Zukk'ash Report",
+            ["zone"] = "Feralas",
+        },
+        [7733] = {
+            ["chain"] = {
+                ["prev"] = 2821,
+            },
+            ["narrative"] = "Pratt McGrubben has heard of even finer hides: the Rage Scar yetis to the north are said to yield the best leather. But these beasts are far tougher than their kin, and hunting them takes more than courage. Pratt pays well for ten Rage Scar Yeti Hides, though he warns you that this hunt will be a real challenge.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Improved Quality",
             ["zone"] = "Feralas",
         },
         [7734] = {
@@ -22766,6 +23442,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Corrupting Tears",
             ["zone"] = "Shen'dralas",
         },
+        [92858] = {
+            ["narrative"] = "A wanted poster calls for the hunt of Ohk'zi, a dangerous foe making trouble in northeastern Feralas. Anyone bold enough to face him would do well to bring companions. Latronicus Moonspear at Feathermoon Stronghold offers a reward for proof that Ohk'zi is dead. Bring him the Staff of Ohk'zi, and he will know this threat has been dealt with.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "WANTED: Ohk'zi",
+            ["zone"] = "Feralas",
+        },
         [92859] = {
             ["chain"] = {
                 ["next"] = 98462,
@@ -23234,6 +23917,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Twisted Hatred",
             ["zone"] = "Teldrassil",
+        },
+        [93224] = {
+            ["narrative"] = "The centaurs distrust outsiders, but they trade in carved wood. Captain Pentigast hopes that matching carvings might buy an advantage with the clans where goodwill alone gets nowhere. For that he needs samples. Take five Carved Centaur Totems from centaurs of any clan across Desolace and bring them to him at Nijel's Point.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Carved Centaur Totems",
+            ["zone"] = "Desolace",
         },
         [93225] = {
             ["narrative"] = "Gurda Wildmane has watched the centaur clans trading far from their villages, and seen what changes hands: carved totems, used much like coin. A generous gift of them might win the Horde friends among the Gelkis or the Magram. Gurda has already begun carving copies, but without some genuine pieces mixed in, the ruse will not hold. Take Carved Centaur Totems from centaurs of any clan in Desolace.",
@@ -24615,6 +25305,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Belle's Ring",
             ["zone"] = "Riverglades",
+        },
+        [94841] = {
+            ["narrative"] = "Amid the dust and rubble of Desolace lies a shipping crate that clearly doesn't belong here. A shipping label names its recipient: Friz Frazzlespark at Powderfuse Port in Riverglades. How the crate strayed so far, no one can say. It's heavy, but its owner is surely missing it. Return it to Friz; there may be a reward in it for you.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Lost Shipping Crate",
+            ["zone"] = "Desolace",
         },
         [94842] = {
             ["chain"] = {
@@ -27769,6 +28466,13 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["title"] = "Chol'aruk the Ravener",
             ["zone"] = "the Barrens",
         },
+        [97005] = {
+            ["narrative"] = "Rumors speak of Chol'aruk the Ravener, a giant quilboar large enough to swallow a grown orc. It lairs on a thorny hill north of Ratchet. Bainham has lost companions to creatures like it and wants Chol'aruk dead. Don't go alone: gather strong allies for the hunt, then bring Bainham Chol'aruk's Head as proof.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Chol'aruk the Ravener",
+            ["zone"] = "the Barrens",
+        },
         [97006] = {
             ["chain"] = {
                 ["prev"] = 97001,
@@ -28124,6 +28828,16 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Stormy Potential",
             ["zone"] = "Durotar",
+        },
+        [97284] = {
+            ["chain"] = {
+                ["prev"] = 1465,
+            },
+            ["narrative"] = "If the young Malem is still alive, her captors surely expect someone to come looking. Vahlarriel Demonslayer would prefer a quiet approach, but such a search is unlikely to go unnoticed. So the Burning Blade at Thunder Axe Fortress must be weakened first. Cut down their augurs, reavers, adepts and felsworn, then return to Nijel's Point.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Vahlarriel's Vengeance",
+            ["zone"] = "Desolace",
         },
         [97288] = {
             ["chain"] = {
@@ -28649,6 +29363,26 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["spoiler"] = 0,
             ["title"] = "Bleeding Edge",
             ["zone"] = "the Eastern Plaguelands",
+        },
+        [98155] = {
+            ["chain"] = {
+                ["next"] = 98156,
+            },
+            ["narrative"] = "Kristy Grant is enchanted by the color of the Pesterhide hyenas' fur in Thousand Needles. Her sisters in Stormwind City could turn such pelts into something wonderful. Kristy, though, has no experience with fighting, and the hyenas won't part with their hides willingly. Hunt them and bring her five Pristine Pesterhide Pelts for the gift.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Pristine Pesterhide Pelts",
+            ["zone"] = "Thousand Needles",
+        },
+        [98156] = {
+            ["chain"] = {
+                ["prev"] = 98155,
+            },
+            ["narrative"] = "Kristy Grant won't be back in Stormwind City any time soon, but the pelts needn't wait for her. She wraps up a package for her sisters, Kelly and Kimberly. Take it to Kimberly Grant in the city so the gift arrives now. Kristy hopes the two of them will love the color as much as she does.",
+            ["review"] = "checked",
+            ["spoiler"] = 0,
+            ["title"] = "Packaged Pristine Pelts",
+            ["zone"] = "Thousand Needles",
         },
         [98166] = {
             ["narrative"] = "Gregor MacVince has a few riding horses ready for a new rider. At last you have gained enough experience to get a mount of your own. The horse breeder gives you free rein: take your time looking over the brown horse, the chestnut mare and the pinto. Watch their gait, temperament and stamina, then decide which animal will carry you from now on.",
