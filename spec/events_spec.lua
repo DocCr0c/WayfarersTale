@@ -24,6 +24,21 @@ describe("game events and history", function()
         assert.equals("active", world.ns.History:Get(8).state)
     end)
 
+    it("adds quests already in the log to the journal once", function()
+        local world = wow.new({ quests = { { id = 4, title = "Alt" } },
+            saved = { history = { { id = 4, state = "done", at = 1 } } } })
+        assert.equals("done", world.ns.History:Get(4).state) -- known quests stay as they are
+        world = wow.new({ quests = { { id = 4, title = "Alt" } } })
+        local entry = world.ns.History:Get(4)
+        assert.same({ "active", "Alt" }, { entry.state, entry.title })
+        world.turnIn(4)
+        world.quests[1] = { id = 5, title = "Neu" }
+        world.fire("QUEST_LOG_UPDATE")
+        assert.is_nil(world.ns.History:Get(5)) -- later quests come from QUEST_ACCEPTED
+        world.accept(4, "Alt")
+        assert.is_nil(world.ns.History:Get(4).fromLog)
+    end)
+
     it("keeps history across reloads, drops broken rows and keeps the newest duplicate", function()
         local saved = { history = { { id = 5, state = "done", at = 1 }, { id = "x" }, { id = 6, state = "weird" },
             { id = 5, state = "active", at = 2 } } }

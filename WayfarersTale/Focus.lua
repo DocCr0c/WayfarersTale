@@ -63,7 +63,7 @@ function Focus:RegisterBuiltInSources()
     end)
     self:RegisterSource("recent", function()
         for _, entry in ipairs(ns.History:Recent("active")) do
-            if ns.Quest.IsActive(entry.id) then return entry.id end
+            if not entry.fromLog and ns.Quest.IsActive(entry.id) then return entry.id end
         end
     end)
 end

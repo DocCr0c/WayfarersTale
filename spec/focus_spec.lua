@@ -13,6 +13,7 @@ describe("focus resolver", function()
 
     it("has no focus without any signal", function()
         assert.is_nil(ns.Focus.questID)
+        assert.is_true(ns.History:Get(10).fromLog) -- quests found in the log at login are not a signal
     end)
 
     it("falls back to the last accepted quest", function()
