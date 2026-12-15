@@ -2364,6 +2364,116 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:9"] = "Northshire Valley",
         ["zone:978"] = "Zul'Farrak",
     },
+    ["outros"] = {
+        ["ashenvale"] = {
+            ["name"] = "Ashenvale",
+            ["text"] = "The old forest has let you pass. You walked through its shadows, where satyrs whisper and furbolgs have lost their minds, and you watched naga rise from the sea beside the drowned ruins of Zoram. You followed old trails, gathered forgotten relics and tried to heal what war and corruption have wounded. Ashenvale remains contested and beautiful. Somewhere among its trees, the quiet still holds.",
+        },
+        ["azshara"] = {
+            ["name"] = "Azshara",
+            ["text"] = "The leaves of Azshara still fall in red and gold, as if autumn here would never end. You walked among the ruins of the Highborne, drove back naga on the shore and satyrs in their camps, and helped furbolgs who were close to losing everything. Old tablets, summoning tomes and a demon's true name passed through your hands. The sea covers the queen's city. Not everything she left behind is asleep.",
+        },
+        ["darkshore"] = {
+            ["name"] = "Darkshore",
+            ["text"] = "The mist still clings to Darkshore, but you have seen what lies beneath it. You searched beached sea creatures for answers, listened to the spirits of old ruins and followed a cult to its tower. You stood by sick bears, a druid long given up for lost and travelers in need. The ruins tell of all the kaldorei have lost. Some of it, at least, you helped them keep.",
+        },
+        ["darnassus"] = {
+            ["name"] = "Darnassus",
+            ["text"] = "In the silver light of Darnassus, time seems to flow more slowly. Here you asked Elune for peace for a tormented creature of the forest, brought the druids soil from Un'Goro Crater and grew Morrowgrain for their research. Scholars told you of insects that do not belong to this world. In the Temple of the Moon the water still murmurs as it did on your first day. Elune's light goes with you on every road.",
+        },
+        ["desolace"] = {
+            ["name"] = "Desolace",
+            ["text"] = "Desolace has not grown any greener while you were here, but you have learned to read it. Among the warring centaur clans you chose carefully whom to trust, and you saw how each side tries to use the others. You faced demons at their portals and cultists in their fortress, and helped caravans and stranded travellers through the grey. The bones still lie in the dust. The wind still takes no side.",
+        },
+        ["durotar"] = {
+            ["name"] = "Durotar",
+            ["text"] = "Durotar has shown you its hard face and its stubborn heart. From Razor Hill you stood against the soldiers of Kul Tiras, drove back centaurs and quilboar and followed the Burning Blade from cave to cave. In Sen'jin Village you saw what the trolls lost on the Echo Isles, and what they hope to win back. The red earth is no gentler now, but it feels like home. Across the river, wider lands are calling.",
+        },
+        ["dustwallow-marsh"] = {
+            ["name"] = "Dustwallow Marsh",
+            ["text"] = "As you leave, the mist over Dustwallow Marsh begins to lift, though the mud never quite lets go of your boots. You searched the ashes of a burned inn, followed tracks that led in more than one direction and saw how fragile the peace between fortress and outpost really is. Ogres, spiders and dragon brood made every path dangerous. Some answers you found. Others still wait among the reeds.",
+        },
+        ["felwood"] = {
+            ["name"] = "Felwood",
+            ["text"] = "Felwood has not healed, but it is no longer quite alone. You gathered the poison from its soil and plants so that druids could turn it into salves, cleansed what could still be saved and stood against satyrs and the Shadow Council in their dark halls. Even the Timbermaw furbolgs have learned to trust you. The water still glows green. Yet here and there, something clean has begun to grow.",
+        },
+        ["feralas"] = {
+            ["name"] = "Feralas",
+            ["text"] = "The rains of Feralas have washed many trails away, but not your memory of them. You walked beneath giant trees, through ruins where naga dig and ogres hold dark ceremonies, and down into hives that few had ever seen. You freed small dragons, searched for the missing and helped those who defend this forest against its many dangers. The waterfalls roar on. The old walls keep their secrets.",
+        },
+        ["moonglade"] = {
+            ["name"] = "Moonglade",
+            ["text"] = "Moonglade has given you what few places can: a moment to breathe. From Nighthaven you set out into deserts and ruined cities, to the very edges of the Emerald Dream, and each time the vale welcomed you back. Here Horde and Alliance pass one another without drawn blades. The lake mirrors the moon as it always has. Some of its calm goes with you, wherever you travel.",
+        },
+        ["mount-hyjal"] = {
+            ["name"] = "Mount Hyjal",
+            ["text"] = "The slopes of Mount Hyjal still bear their scars, but now you know them. You stood by the survivors of Elderwild, won the trust of the Barkskin furbolgs and helped wounded ancients and fading Wild Gods. You disrupted the warlocks' work among the ash and stood against the druids who turned on the mountain. An old ghost entrusted you with his memories, a crow with her schemes. Above it all, Nordrassil still stands.",
+        },
+        ["mulgore"] = {
+            ["name"] = "Mulgore",
+            ["text"] = "The grass of Mulgore bends in the wind as it always has, and yet the land is not quite the same. You helped cleanse the poisoned wells, troubled the goblins of the Venture Co. at their mines and faced gnolls, centaurs and the spiders in an old burial ground. Through visions and the voices of the ancestors you found your place among the tauren. Beyond the plains begin the long roads of Kalimdor.",
+        },
+        ["orgrimmar"] = {
+            ["name"] = "Orgrimmar",
+            ["text"] = "Orgrimmar has become more to you than a place to rest between journeys. Within its walls you learned what binds orcs, trolls, tauren and Forsaken together, and you saw how far the shadows reach, even here. You brought Thrall reports from distant lands and made sure a hungry boy got his lunch. The drums still beat in the canyon. Whichever road you choose, your name is known here.",
+        },
+        ["red-cloud-mesa"] = {
+            ["name"] = "Red Cloud Mesa",
+            ["text"] = "The mesa grows quiet as you prepare to leave. You hunted plainstriders and cougars for the camp, took the water pitcher from the chief's aged mother and faced the Bristlebacks in their ravine. They were small services, yet they led you to the Rites of the Earthmother. Chief Hawkwind has seen your strength and your humility. The totem in your pack is still light, but the road down to the plains of Mulgore lies open.",
+        },
+        ["shadowglen"] = {
+            ["name"] = "Shadowglen",
+            ["text"] = "Beneath the boughs of Aldrassil, your first steps are behind you. You kept the beasts in check so the forest could breathe again, ran with a fragile antidote to Iverron and traced the fel moss to the grells. For the teachers in the great tree you fetched spider eggs and moonwell water. Shadowglen is still quiet and full of moonlight. Further down the road, Dolanaar is waiting.",
+        },
+        ["shen-dralas"] = {
+            ["name"] = "Shen'dralas",
+            ["text"] = "The pylons of Shen'dralas glow again, and the old stones seem less forsaken. You searched the overgrown gardens for a lost gift and helped a smith without a body return to his anvil. In the Valley of Bones you watched centaurs reach for a magic that should have stayed buried. The Shen'dralar still watch strangers warily. But you are no longer quite a stranger.",
+        },
+        ["silithus"] = {
+            ["name"] = "Silithus",
+            ["text"] = "In Silithus the sand never lies still, and neither have you. You kept the supply roads open against worms and scorpids, raided the camps of the Twilight's Hammer and had their coded messages deciphered. You read old glyphs, listened to the whispers of the hives and stood at the edge of the great wall in the south. Something beneath the desert is listening. Whatever comes, you have already seen its shadow.",
+        },
+        ["stonetalon-mountains"] = {
+            ["name"] = "the Stonetalon Mountains",
+            ["text"] = "The wind still whistles over the peaks of the Stonetalon Mountains, but now you know what it carries: the smoke of the burned vale and the shriek of goblin saws. You fought harpies in the rocks and machines in the forest, and you helped those who want to bring life back to the scorched earth. Healing takes longer than any war. Where you sowed hope, the first green may already be showing.",
+        },
+        ["tanaris"] = {
+            ["name"] = "Tanaris",
+            ["text"] = "The sand of Tanaris gets into everything, even your memories. You fought nomads over the wells, chased pirates along the coast and carried strange reports about insects to anyone willing to listen. In Gadgetzan you learned that every favour has its price and every goblin a plan. Far to the south, old gates stand silent among the dunes. The desert has time, and it is in no hurry.",
+        },
+        ["teldrassil"] = {
+            ["name"] = "Teldrassil",
+            ["text"] = "Teldrassil has shown you that even a young world tree carries old troubles. You looked into the sickness of the timberlings at Lake Al'Ameth, stood by the druids who sleep in the Ban'ethil Barrow Den and tried to understand what has turned the Gnarlpine against their old friends. You carried moonwell water through the forest and listened to the Oracle Tree. Behind you the lanterns of Dolanaar glow. Ahead lie the sea and the mainland.",
+        },
+        ["the-barrens"] = {
+            ["name"] = "the Barrens",
+            ["text"] = "You have crossed the Barrens so often that the dry grass knows your steps. You followed caravans and the raiders who prey on them, faced centaurs, harpies and quilboar, and listened to druids who wonder why the oases have begun to change. In Ratchet you saw how goblins turn trouble into trade. The land is still wide and harsh. Yet every crossroads now holds a story of yours.",
+        },
+        ["thousand-needles"] = {
+            ["name"] = "Thousand Needles",
+            ["text"] = "From the swaying bridges you have seen Thousand Needles from every height. You faced the centaurs in the canyon and climbed up to the nests of harpies and wyverns. Down on the salt flats you helped goblins and gnomes in their endless race, and learned how little some rivals care for rules. The needles stand unmoved. Below them the dust settles, until the next engine roars.",
+        },
+        ["thunder-bluff"] = {
+            ["name"] = "Thunder Bluff",
+            ["text"] = "Whenever you return to Thunder Bluff, the wind greets you first. On these mesas druids, hunters and scholars gave you tasks that led far beyond the plains: into the Stonetalon Mountains, wounded by greed, to silent gates in the desert, to the strange soil of Un'Goro Crater. You came back with herbs, finds and reports. The fires burn on, the bridges sway. The city will be here when your next journey ends.",
+        },
+        ["ungoro-crater"] = {
+            ["name"] = "Un'Goro Crater",
+            ["text"] = "Leaving Un'Goro Crater feels like waking from a long, strange dream. You helped explorers who came far too unprepared, walked with a lost wanderer on the way back to his memories and hunted beasts that belong to an older world. You studied crystals, explored the hot springs and saw insects that seem to come from somewhere else entirely. Behind you the volcano smokes. Some of the crater's riddles you have touched, few you have solved.",
+        },
+        ["valley-of-trials"] = {
+            ["name"] = "Valley of Trials",
+            ["text"] = "The dusty valley lies behind you. You hunted boars and scorpids, woke sleepy peons and helped a wounded warrior keep his honor. In the caves you came upon the Burning Blade for the first time, a shadow that does not belong in this young land. Gornek has watched you grow from a recruit into someone the Horde can count on. Beyond the red cliffs, the rest of Durotar spreads out before you.",
+        },
+        ["winterspring"] = {
+            ["name"] = "Winterspring",
+            ["text"] = "Snow has long since covered your tracks in Winterspring, yet you will not forget this quiet valley. You hunted the oldest beasts of its forests, followed the trail of a strange green brew among the furbolgs and helped uncover what the wildkin guard. By the fire in Everlook you warmed your hands among merchants, tinkers and travelers from every land. The ruins by the frozen lake lie still. High above, the mountains keep watch.",
+        },
+        ["zephras-isle"] = {
+            ["name"] = "Zephras Isle",
+            ["text"] = "Zephras Isle drifts on through the clouds, carried by winds that are growing weaker. Not long ago, the village in Thendal Grove still saw a child in you. Since then you have faced the beasts of the highlands, the bandits in the orchard and the growing cult of the Al'Aketh. You have seen the Windshapers and the High Order stand side by side, for now. The isle's future is uncertain. Yours has only just begun.",
+        },
+    },
     ["quests"] = {
         [10] = {
             ["chain"] = {

@@ -6,10 +6,10 @@ Not shown in the game.
 
 ## Deutsch
 
-- DocCr0c (3454 stories, 96 zone introductions)
+- DocCr0c (3454 stories, 96 zone introductions, 27 chapter endings)
 
 ## English
 
 - Alejandro Sena (QuestLore) (13 stories)
-- DocCr0c (588 stories, 96 zone introductions)
+- DocCr0c (588 stories, 96 zone introductions, 27 chapter endings)
 - DocCr0c, after Alejandro Sena (QuestLore) (2853 stories)
