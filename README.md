@@ -36,8 +36,8 @@ Everything passes the automatic checks. If you find an error, please
 - **Journal per character:** your quests as a chronicle of the journey, one chapter per zone (latest zone first),
   each with its dates, how many quests you turned in there and the zone's introduction. Click a quest to read its
   story again. Group members who had the same quest are noted as your companions (can be switched off).
-- **Achievements:** 31 badges in four tiers for your journey, counted from the quests you already finished; share
-  and compare them with friends, your group or your guild.
+- **Achievements:** 31 badges in four tiers for your journey, counted from the quests you already finished; switch
+  on sharing with friends, your group or your guild once and compare them with unlock dates.
 - **Language packs:** loaded only when needed.
 - **In-game self-test:** `/wt selftest` checks the addon and its integrations.
 

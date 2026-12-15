@@ -16,6 +16,7 @@ ns.Events = {
     JOURNAL_OPENED = "JOURNAL_OPENED",
     ACHIEVEMENT_EARNED = "ACHIEVEMENT_EARNED", -- achievement id, earned just now (not retroactively)
     ACHIEVEMENTS_CHANGED = "ACHIEVEMENTS_CHANGED",
+    SHARE_CHANGED = "SHARE_CHANGED",         -- sharing achievements: a toggle, a send or a received share
 }
 
 ns.callbacks = LibStub("CallbackHandler-1.0"):New(ns)

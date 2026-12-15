@@ -40,6 +40,13 @@ local function name(unit)
     return who
 end
 
+-- The names of the other group members (sharing achievements notices who is new).
+function Companions.GroupNames()
+    local names = {}
+    for _, unit in ipairs(members()) do names[#names + 1] = name(unit) end
+    return names
+end
+
 local function add(entry, field, who)
     local list = entry[field] or {}
     for _, known in ipairs(list) do

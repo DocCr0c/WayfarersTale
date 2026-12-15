@@ -240,13 +240,13 @@ function Window:BuildHistory(page)
 end
 
 -- A checkbox with its label beside it; a label too long for one line wraps instead of leaving the parchment.
-local function checkOption(page, text, onClick)
+local function checkOption(page, text, onClick, width)
     local check = CreateFrame("CheckButton", nil, page, "UICheckButtonTemplate")
     check:SetSize(26, 26)
     check:SetScript("OnClick", onClick)
     check.text = label(page, "GameFontHighlight", INK)
     check.text:SetPoint("LEFT", check, "RIGHT", 2, 0)
-    check.text:SetWidth(WIDTH - 2 * PAD - 28)
+    check.text:SetWidth((width or WIDTH - 2 * PAD) - 28)
     check.text:SetText(text)
     return check
 end
@@ -283,27 +283,29 @@ function Window:BuildSettings(page)
     self.companionCheck:SetPoint("TOPLEFT", self.zoneCheck, "BOTTOMLEFT", 0,
         -4 - overhang(self.zoneCheck) - overhang(self.companionCheck))
 
-    -- Sharing achievements: three buttons in a row, and whether others may look at them when inspecting.
+    -- Sharing achievements: three toggles in a row, a status line per place, and whether others may look at them
+    -- when inspecting.
     local shareText = label(page, "GameFontHighlight", INK)
     shareText:SetPoint("TOPLEFT", self.companionCheck, "BOTTOMLEFT", 4, -12 - overhang(self.companionCheck))
     shareText:SetWidth(WIDTH - 2 * PAD)
     shareText:SetText(L("OPT_SHARE"))
-    local buttonWidth, previous = (WIDTH - 2 * PAD - 12) / 3, nil
-    self.shareButtons = {}
-    for _, where in ipairs({ "friends", "group", "guild" }) do
-        local button = inkButton(page, L("SHARE_" .. where), buttonWidth, function() ns.Share:Send(where) end)
-        outline(button)
-        if previous then
-            button:SetPoint("LEFT", previous, "RIGHT", 6, 0)
-        else
-            button:SetPoint("TOPLEFT", shareText, "BOTTOMLEFT", 0, -6)
-        end
-        self.shareButtons[where], previous = button, button
+    local column = (WIDTH - 2 * PAD) / 3
+    self.shareChecks = {}
+    for position, where in ipairs(ns.Share.places) do
+        local check = checkOption(page, L("SHARE_" .. where), function(button)
+            ns.Share:Set(where, button:GetChecked())
+        end, column)
+        check:SetPoint("TOPLEFT", shareText, "BOTTOMLEFT", -4 + (position - 1) * column, -4)
+        self.shareChecks[where] = check
     end
+    self.shareStatus = label(page, "GameFontHighlightSmall", FADED)
+    self.shareStatus:SetPoint("TOPLEFT", self.shareChecks.friends, "BOTTOMLEFT", 4, -2)
+    self.shareStatus:SetWidth(WIDTH - 2 * PAD)
+    ns.RegisterCallback(self, ns.Events.SHARE_CHANGED, "UpdateShare")
     self.inspectCheck = checkOption(page, L("OPT_SHARE_INSPECT"), function(check)
         settings.shareOnInspect = check:GetChecked() and true or false
     end)
-    self.inspectCheck:SetPoint("TOPLEFT", self.shareButtons.friends, "BOTTOMLEFT", -4, -6 - overhang(self.inspectCheck))
+    self.inspectCheck:SetPoint("TOPLEFT", self.shareStatus, "BOTTOMLEFT", -4, -6 - overhang(self.inspectCheck))
 
     local hint = label(page, "GameFontHighlightSmall", FADED)
     hint:SetPoint("TOPLEFT", self.inspectCheck, "BOTTOMLEFT", 4, -12 - overhang(self.inspectCheck))
@@ -591,6 +593,19 @@ function Window:UpdateHistory()
     self.historyChild:SetHeight(math.max(1, y))
 end
 
+-- The share toggles and what happened last: one line per place switched on, then the last share received.
+function Window:UpdateShare()
+    if not self.shareStatus then return end
+    local lines = {}
+    for _, where in ipairs(ns.Share.places) do
+        local on = ns.Share:IsOn(where)
+        self.shareChecks[where]:SetChecked(on)
+        if on then lines[#lines + 1] = ns.Share:StatusLine(where) end
+    end
+    lines[#lines + 1] = ns.Share:ReceivedLine()
+    self.shareStatus:SetText(table.concat(lines, "\n"))
+end
+
 function Window:Update()
     if not self.frame or not self.frame:IsShown() then return end
     for _, name in ipairs(TABS) do
@@ -601,6 +616,7 @@ function Window:Update()
     self.zoneCheck:SetChecked(self.settings.zoneIntro)
     self.companionCheck:SetChecked(self.settings.companions)
     self.inspectCheck:SetChecked(self.settings.shareOnInspect)
+    self:UpdateShare()
     self.sizeButton:SetText(L("OPT_SIZE"):format(L("SIZE_" .. self.settings.size)))
     if self.tab == "story" then
         self:UpdateStory()
