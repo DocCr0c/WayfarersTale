@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Chapter endings: when you have finished most of a zone's stories (four in five of those open to you) or the last
+  quest of its main chain, a closing note looks back on your time there. Your journal keeps it at the end of the
+  zone's chapter. Endings you already reached are entered quietly. The zone note option switches both off.
+
 ## 1.5.0 – 2026-12-15
 
 A new chat command, sharing that keeps itself up to date, and a window you can resize.

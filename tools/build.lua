@@ -21,6 +21,9 @@
 -- Zone introductions (one per zone, data/zones/<area>.lua), shown when a character first enters the zone:
 --   return { zone = 17, source = "...", text = { deDE = { intro = "...", review = "checked", by = "Author" } } }
 -- The packs key them by the zone's name in each language, since the game knows zones by name.
+-- Chapter endings (one per story area, data/chapters/<area>.lua, <area> as in data/quests/), shown when a
+-- character has finished most of the area's stories: the same format with "outro" instead of "intro".
+-- The packs key them by the area; zone names the title.
 -- "by" names the author or translator of a text. It never goes into the packs
 -- (nothing about authors is shown in the game); the build lists them in CREDITS.md.
 local Build = { log = io.stderr, out = io.stdout }
@@ -32,7 +35,6 @@ Build.MAX_INTRO_WORDS = 80
 local TOP_KEYS = { id = true, zone = true, spoiler = true, chain = true, source = true, text = true }
 local TEXT_KEYS = { narrative = true, teaser = true, review = true, by = true }
 local ZONE_KEYS = { zone = true, source = true, text = true }
-local ZONE_TEXT_KEYS = { intro = true, review = true, by = true }
 local PLACEHOLDER = "{(%a+):([%w_]+)}"
 local KINDS = { npc = true, quest = true, item = true, object = true, zone = true }
 
@@ -161,8 +163,11 @@ function Build.Check(record, path, names, validate)
     return problems
 end
 
--- Checks one zone introduction source (data/zones/<area>.lua); returns a list of problems.
-function Build.CheckZone(record, path, names)
+-- Checks one zone introduction (data/zones/<area>.lua) or, with field "outro", one chapter ending
+-- (data/chapters/<area>.lua); returns a list of problems.
+function Build.CheckZone(record, path, names, field)
+    field = field or "intro"
+    local textKeys = { [field] = true, review = true, by = true }
     local problems = {}
     local function add(text, ...) problems[#problems + 1] = path .. ": " .. text:format(...) end
     for key in pairs(record) do
@@ -179,12 +184,12 @@ function Build.CheckZone(record, path, names)
             add("%s: not a table or zone has no name zone:%s", tostring(locale), tostring(record.zone))
         else
             for key in pairs(entry) do
-                if not ZONE_TEXT_KEYS[key] then add("%s: unknown field %q", locale, tostring(key)) end
+                if not textKeys[key] then add("%s: unknown field %q", locale, tostring(key)) end
             end
-            if type(entry.intro) ~= "string" or entry.intro == "" then add("%s: intro missing", locale) end
+            if type(entry[field]) ~= "string" or entry[field] == "" then add("%s: %s missing", locale, field) end
             if entry.review ~= "draft" and entry.review ~= "checked" then add("%s: review invalid", locale) end
             if type(entry.by) ~= "string" or entry.by == "" then add("%s: by (author) missing", locale) end
-            checkText(add, locale, "intro", entry.intro, Build.MAX_INTRO_WORDS, names)
+            checkText(add, locale, field, entry[field], Build.MAX_INTRO_WORDS, names)
         end
     end
     return problems
@@ -227,7 +232,7 @@ function Build.Run(root, dataDir)
     end
     local function credit(locale, by, kind)
         credits[locale] = credits[locale] or {}
-        local counts = credits[locale][by] or { story = 0, intro = 0 }
+        local counts = credits[locale][by] or { story = 0, intro = 0, outro = 0 }
         credits[locale][by] = counts
         counts[kind] = counts[kind] + 1
     end
@@ -283,6 +288,28 @@ function Build.Run(root, dataDir)
             end
         end
     end
+    -- Chapter endings, keyed by the story area (the file name) with the zone's name as their title.
+    local knownAreas = {}
+    for _, story in pairs(stories) do knownAreas[story.area] = true end
+    for _, path in ipairs(listFiles(dataDir .. "chapters")) do
+        local short = path:sub(#dataDir + 1)
+        local area = short:match("([^/]+)%.lua$")
+        local record, err = loadTable(path)
+        local found = record and Build.CheckZone(record, short, names, "outro") or { short .. ": " .. tostring(err) }
+        if not knownAreas[area] and not io.open(dataDir .. "zones/" .. area .. ".lua") then
+            found[#found + 1] = short .. ": no story area or zone introduction of that name"
+        end
+        for _, problem in ipairs(found) do problems[#problems + 1] = problem end
+        if #found == 0 then
+            for locale, entry in pairs(record.text) do
+                local pack = packFor(locale)
+                pack.outros = pack.outros or {}
+                pack.outros[area] = { name = names[locale]["zone:" .. record.zone],
+                    text = (Build.Resolve(entry.outro, names[locale], pack.entities)) }
+                credit(locale, entry.by, "outro")
+            end
+        end
+    end
     local files = {}
     local config = loadTable(dataDir .. "achievements.lua")
     if config then
@@ -307,8 +334,9 @@ function Build.Run(root, dataDir)
             .. "WayfarersTale.RegisterDataPack(\"" .. locale .. "\", " .. render(pack, "") .. ")\n"
     end
     local lines = { "# Credits", "",
-        "Authors and translators of the quest stories and zone introductions, generated by tools/build.lua",
-        "from the `by` field of the sources in data/quests/ and data/zones/. Not shown in the game.", "" }
+        "Authors and translators of the quest stories, zone introductions and chapter endings, generated by",
+        "tools/build.lua from the `by` field of the sources in data/quests/, data/zones/ and data/chapters/.",
+        "Not shown in the game.", "" }
     local function count(number, one, many)
         return number > 0 and ("%d %s"):format(number, number == 1 and one or many) or nil
     end
@@ -320,6 +348,7 @@ function Build.Run(root, dataDir)
                 local counts, parts = credits[locale][name], {}
                 parts[#parts + 1] = count(counts.story, "story", "stories")
                 parts[#parts + 1] = count(counts.intro, "zone introduction", "zone introductions")
+                parts[#parts + 1] = count(counts.outro, "chapter ending", "chapter endings")
                 lines[#lines + 1] = ("- %s (%s)"):format(name, table.concat(parts, ", "))
             end
             lines[#lines + 1] = ""

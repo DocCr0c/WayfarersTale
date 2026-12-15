@@ -14,6 +14,7 @@
 --   }
 --   entities[id] = "Name"          -- localized names (NPCs, places, items)
 --   zones["Zone name"] = "..."     -- optional zone introduction, keyed by the zone's name in this language
+--   outros[area] = { name = "Zone name", text = "..." } -- optional chapter ending of a story area
 local _, ns = ...
 local Data = { packs = {}, attempted = {} }
 ns.Data = Data
@@ -45,6 +46,7 @@ function Data:RegisterPack(locale, pack)
     if type(locale) ~= "string" or type(pack) ~= "table" or type(pack.quests) ~= "table" then return false end
     pack.entities = type(pack.entities) == "table" and pack.entities or {}
     pack.zones = type(pack.zones) == "table" and pack.zones or {}
+    pack.outros = type(pack.outros) == "table" and pack.outros or {}
     self.packs[locale] = pack
     ns.Fire(ns.Events.DATA_LOADED, locale)
     return true
@@ -123,6 +125,17 @@ function Data:GetZoneIntro(name)
                 for zone, intro in pairs(pack.zones) do pack.zoneIndex[zoneKey(zone)] = intro end
             end
             if pack.zoneIndex[key] then return pack.zoneIndex[key], locale end
+        end
+    end
+    return nil
+end
+
+-- The chapter ending of a story area (data/quests/<area>/): its title, its text and the language; nil if none.
+function Data:GetChapterEnd(area)
+    for _, locale in ipairs(self:Locales()) do
+        local outro = self:Load(locale) and self.packs[locale].outros[area]
+        if type(outro) == "table" and type(outro.text) == "string" then
+            return outro.name or area, outro.text, locale
         end
     end
     return nil

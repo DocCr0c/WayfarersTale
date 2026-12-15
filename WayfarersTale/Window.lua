@@ -597,6 +597,25 @@ local function chapterCompanions(entries)
     return result
 end
 
+-- The chapter endings reached for the story areas of the chapter's quests, in the order they were reached.
+local function chapterEndings(entries)
+    local quests, areas, seen = (ns.AchievementData or {}).quests or {}, {}, {}
+    for _, entry in ipairs(entries) do
+        local area = quests[entry.id] and quests[entry.id][1]
+        if area and not seen[area] and ns.Chapters:Reached(area) and ns.Data:GetChapterEnd(area) then
+            seen[area] = true
+            areas[#areas + 1] = area
+        end
+    end
+    table.sort(areas, function(a, b) return ns.Chapters:Reached(a).at < ns.Chapters:Reached(b).at end)
+    local parts = {}
+    for _, area in ipairs(areas) do
+        local name, text = ns.Data:GetChapterEnd(area)
+        parts[#parts + 1] = L("CHAPTER_END"):format(name) .. "\n" .. text
+    end
+    return table.concat(parts, "\n\n")
+end
+
 local function day(at)
     return type(at) == "number" and at > 0 and date(L("JOURNAL_DATE"), at) or "?"
 end
@@ -630,6 +649,7 @@ function Window:JournalHeading(position)
         dates = label(self.historyChild, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED),
         intro = label(self.historyChild, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED),
         companions = label(self.historyChild, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED),
+        outro = label(self.historyChild, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED),
     }
     heading.intro:SetJustifyV("TOP")
     self.headings[position] = heading
@@ -683,6 +703,14 @@ function Window:UpdateHistory()
                 line:SetText(L(entry.with and "JOURNAL_WITH" or "JOURNAL_NEARBY"):format(names(with)))
                 place(line, line:GetStringHeight(), 2, 16)
             end
+        end
+        local outro = chapterEndings(chapter.entries)
+        heading.outro:SetText(outro)
+        if outro ~= "" then
+            layout.y = layout.y + 6
+            place(heading.outro, heading.outro:GetStringHeight(), 6)
+        else
+            heading.outro:Hide()
         end
         local companions = showCompanions and chapterCompanions(chapter.entries) or {}
         if #companions > 0 then

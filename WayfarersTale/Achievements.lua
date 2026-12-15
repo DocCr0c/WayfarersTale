@@ -144,7 +144,13 @@ function Achievements:Facts()
         night = self.db.night and 1 or 0, group = self.db.group, mate = 0, done = done }
     for _, number in pairs(self.db.mates) do f.mate = math.max(f.mate, number) end
 
+    local function open(facts)
+        local races, classes = facts[2] or 0, facts[3] or 0
+        return (races == 0 or not raceBit or hasBit(races, raceBit))
+            and (classes == 0 or not classBit or hasBit(classes, classBit))
+    end
     local areas = {}
+    f.areas = areas
     local function area(name)
         areas[name] = areas[name] or { required = 0, settled = 0, done = 0, kind = data.areas[name] or "zone" }
         return areas[name]
@@ -156,10 +162,7 @@ function Achievements:Facts()
             f.stories = f.stories + 1
             stats.done = stats.done + 1
         end
-        local races, classes = facts[2] or 0, facts[3] or 0
-        local available = (races == 0 or not raceBit or hasBit(races, raceBit))
-            and (classes == 0 or not classBit or hasBit(classes, classBit))
-        if available and not facts[4] then
+        if open(facts) and not facts[4] then
             stats.required = stats.required + 1
             local settled = done[questID]
             for _, other in ipairs(facts[5] or {}) do
@@ -197,8 +200,14 @@ function Achievements:Facts()
         end
     end
 
+    -- An area's finale: the last quest of its longest chain this character can take (chapter endings).
     f.chains, f.longChains = 0, 0
     for _, chain in ipairs(data.chains) do
+        local last = data.quests[chain[#chain]]
+        local stats = last and areas[last[1]]
+        if stats and open(last) and #chain > (stats.finaleLength or 0) then
+            stats.finale, stats.finaleLength = chain[#chain], #chain
+        end
         local complete = true
         for _, questID in ipairs(chain) do
             if not done[questID] then complete = false; break end

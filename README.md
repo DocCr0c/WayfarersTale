@@ -29,6 +29,9 @@ Everything passes the automatic checks. If you find an error, please
 - **Zone introductions:** the first time you enter a zone (every zone, capital, battleground, dungeon and raid of
   WoW: Forever, Alliance zones included), a parchment note tells you in a few
   lines what the zone is about. Never during combat or a flight; `/wft zone` shows it again.
+- **Chapter endings:** when you have finished most of a zone's stories (four in five of those open to you) or the
+  last quest of its main chain, a closing note looks back on your time there. It stays in your journal at the end
+  of that zone's chapter.
 - **Focus:** finds the quest you are on right now. Order: selection in the open quest log,
   RestedXP step, Questie, Polestar, quest tracker, last accepted.
 - **Spoken (optional):** if Spoken has a voiced recording of the quest, a button below the story plays the
@@ -49,7 +52,7 @@ Everything passes the automatic checks. If you find an error, please
 | `/wft tagebuch` (`/wft journal`; also `/wft verlauf`, `/wft history`) | the window with your journal; click a quest to read its story |
 | `/wft gebiet` (`/wft zone`) | the introduction of the zone you are in |
 | `/wft erfolge` (`/wft achievements`) | the window with your achievements |
-| `/wft optionen` (`/wft options`) | the window's settings: open beside the quest log, text size, zone introductions |
+| `/wft optionen` (`/wft options`) | the window's settings: open beside the quest log, text size, zone introductions and chapter endings |
 | `/wft status` | the quest in focus, whether it has a story, and the state of the integrations, in the chat |
 | `/wft selftest` | in-game self-test with a short report (the result is saved too) |
 

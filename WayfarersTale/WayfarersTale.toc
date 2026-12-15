@@ -32,5 +32,6 @@ Window.lua
 AchievementsView.lua
 Share.lua
 Zones.lua
+Chapters.lua
 SelfTest.lua
 Core.lua

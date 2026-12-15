@@ -59,11 +59,13 @@ local function initialise()
     db.settings = type(db.settings) == "table" and db.settings or {}
     db.zones = type(db.zones) == "table" and db.zones or {}
     db.achievements = type(db.achievements) == "table" and db.achievements or {}
+    db.chapters = type(db.chapters) == "table" and db.chapters or {}
     ns.History:Attach(db.history)
     ns.Companions:Init(db.settings)
     ns.Window:Init(db.settings)
     ns.Zones:Init(db.zones, db.settings)
     ns.Achievements:Init(db.achievements, db.zones)
+    ns.Chapters:Init(db.chapters, db.settings)
     ns.Share:Init(db.achievements, db.settings)
     ns.ready = true
     ns.Focus:RegisterBuiltInSources()
@@ -101,6 +103,7 @@ local handlers = {
         ns.Companions:TurnedIn(entry)
         ns.Fire(E.QUEST_TURNED_IN, questID)
         ns.Achievements:TurnedIn(entry)
+        ns.Chapters:TurnedIn(questID)
         refresh()
     end,
     PLAYER_CONTROL_LOST = function()
