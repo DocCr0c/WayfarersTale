@@ -2,9 +2,16 @@
 
 ## Unreleased
 
+## 1.6.0 – 2026-12-15
+
+Every zone now has a chapter ending.
+
 - Chapter endings: when you have finished most of a zone's stories (four in five of those open to you) or the last
   quest of its main chain, a closing note looks back on your time there. Your journal keeps it at the end of the
   zone's chapter. Endings you already reached are entered quietly. The zone note option switches both off.
+- 96 endings in German and English: every zone, capital, starting area, dungeon, raid and battleground that has a
+  zone introduction. Places without stories yet (the battlegrounds, the Deadmines, the Stockade, Naxxramas and
+  Deadwind Pass) show theirs once their stories arrive.
 
 ## 1.5.0 – 2026-12-15
 
