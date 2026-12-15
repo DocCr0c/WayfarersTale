@@ -1,6 +1,6 @@
 -- Reading window: the story of the focus quest (beside the quest log), the history and the settings.
 -- Built on first use. If the client lacks something it needs, only the window is off and
--- /wt selftest names the reason; the core keeps working. Not tested in game.
+-- /wft selftest names the reason; the core keeps working. Not tested in game.
 local _, ns = ...
 local Window = { tab = "story" }
 ns.Window = Window

@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- The chat command is now `/wft` (or `/wayfarer`). `/wt` is used by several other addons and often opened one of
+  them instead.
+
 ## 1.4.2 – 2026-12-10
 
 The window closes with the map again.

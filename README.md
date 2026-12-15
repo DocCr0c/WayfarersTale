@@ -28,7 +28,7 @@ Everything passes the automatic checks. If you find an error, please
   so the story grows chapter by chapter. Later chapters stay hidden.
 - **Zone introductions:** the first time you enter a zone (every zone, capital, battleground, dungeon and raid of
   WoW: Forever, Alliance zones included), a parchment note tells you in a few
-  lines what the zone is about. Never during combat or a flight; `/wt zone` shows it again.
+  lines what the zone is about. Never during combat or a flight; `/wft zone` shows it again.
 - **Focus:** finds the quest you are on right now. Order: selection in the open quest log,
   RestedXP step, Questie, Polestar, quest tracker, last accepted.
 - **Spoken (optional):** if Spoken has a voiced recording of the quest, a button below the story plays the
@@ -39,19 +39,19 @@ Everything passes the automatic checks. If you find an error, please
 - **Achievements:** 31 badges in four tiers for your journey, counted from the quests you already finished; share
   and compare them with friends, your group or your guild.
 - **Language packs:** loaded only when needed.
-- **In-game self-test:** `/wt selftest` checks the addon and its integrations.
+- **In-game self-test:** `/wft selftest` checks the addon and its integrations.
 
 ## Commands
 
 | Command | What it does |
 |---|---|
-| `/wt` | opens or closes the reading window with the story of the quest in focus |
-| `/wt tagebuch` (`/wt journal`; also `/wt verlauf`, `/wt history`) | the window with your journal; click a quest to read its story |
-| `/wt gebiet` (`/wt zone`) | the introduction of the zone you are in |
-| `/wt erfolge` (`/wt achievements`) | the window with your achievements |
-| `/wt optionen` (`/wt options`) | the window's settings: open beside the quest log, text size, zone introductions |
-| `/wt status` | the quest in focus, whether it has a story, and the state of the integrations, in the chat |
-| `/wt selftest` | in-game self-test with a short report (the result is saved too) |
+| `/wft` | opens or closes the reading window with the story of the quest in focus |
+| `/wft tagebuch` (`/wft journal`; also `/wft verlauf`, `/wft history`) | the window with your journal; click a quest to read its story |
+| `/wft gebiet` (`/wft zone`) | the introduction of the zone you are in |
+| `/wft erfolge` (`/wft achievements`) | the window with your achievements |
+| `/wft optionen` (`/wft options`) | the window's settings: open beside the quest log, text size, zone introductions |
+| `/wft status` | the quest in focus, whether it has a story, and the state of the integrations, in the chat |
+| `/wft selftest` | in-game self-test with a short report (the result is saved too) |
 
 ## Installation
 
@@ -67,7 +67,7 @@ Help is welcome, especially with **stories** and **testing in the game**.
 
 1. Read the [contribution rules (CONTRIBUTING.md)](CONTRIBUTING.md) first.
 2. Found a bug or have an idea? [Open an issue](https://github.com/DocCr0c/WayfarersTale/issues/new/choose);
-   for bugs, please include the output of `/wt selftest`.
+   for bugs, please include the output of `/wft selftest`.
 3. Send code or texts: small pull requests with a prefix in the title, e.g. `[story] Add story for a Durotar quest`.
 
 A bot adds labels automatically from the title prefix and the changed files. For development:

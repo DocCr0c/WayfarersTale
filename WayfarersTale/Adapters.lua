@@ -5,7 +5,7 @@ local Adapters = { list = {} }
 ns.Adapters = Adapters
 
 -- definition = { addon = "FolderName", Enable = function(definition) end,
---                Check = optional function() -> ok, detail (for /wt selftest) }
+--                Check = optional function() -> ok, detail (for /wft selftest) }
 function Adapters:Register(name, definition)
     assert(type(definition) == "table" and type(definition.addon) == "string" and type(definition.Enable) == "function",
         "adapter needs addon and Enable")
@@ -47,7 +47,7 @@ function Adapters:Status()
     return result
 end
 
--- One line for /wt and /wt selftest, e.g. "RestedXP aktiv, Questie nicht installiert".
+-- One line for /wft and /wft selftest, e.g. "RestedXP aktiv, Questie nicht installiert".
 function Adapters:Summary()
     local parts = {}
     for _, adapter in ipairs(self.list) do

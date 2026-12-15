@@ -10,16 +10,17 @@ local texts = {
         ADAPTERS = "Anbindungen: %s",
         ADAPTERS_NONE = "keine",
         HISTORY_EMPTY = "Dein Tagebuch ist noch leer. Nimm eine Quest an, und deine Reise beginnt.",
-        HELP = "Befehle: /wt (Fenster), /wt tagebuch, /wt erfolge, /wt gebiet, /wt optionen, /wt status, /wt selftest",
+        HELP = "Befehle: /wft (Fenster), "
+            .. "/wft tagebuch, /wft erfolge, /wft gebiet, /wft optionen, /wft status, /wft selftest",
         TAB_story = "Geschichte", TAB_history = "Tagebuch", TAB_settings = "Optionen",
         OPT_ATTACH = "Neben dem Questlog öffnen",
         OPT_SIZE = "Schriftgröße: %s",
         SIZE_1 = "klein", SIZE_2 = "normal", SIZE_3 = "groß",
-        SETTINGS_HINT = "/wt öffnet und schließt dieses Fenster, /wt tagebuch zeigt dein Tagebuch. "
+        SETTINGS_HINT = "/wft öffnet und schließt dieses Fenster, /wft tagebuch zeigt dein Tagebuch. "
             .. "Ein Klick auf eine Quest im Tagebuch zeigt ihre Geschichte; der Reiter Geschichte führt zurück "
             .. "zur Quest im Fokus. Das Fenster lässt sich mit der Maus verschieben, "
             .. "solange es nicht am Questlog hängt.",
-        WINDOW_BROKEN = "Das Fenster konnte nicht geöffnet werden (%s). Mehr dazu: /wt selftest",
+        WINDOW_BROKEN = "Das Fenster konnte nicht geöffnet werden (%s). Mehr dazu: /wft selftest",
         SELFTEST_RESULT = "Selbsttest: %d von %d Prüfungen bestanden.",
         SELFTEST_FAIL = "Nicht bestanden: %s (%s)",
         SELFTEST_OK = "Alles in Ordnung.",
@@ -33,7 +34,7 @@ local texts = {
         SHARE_NO_GROUP = "Du bist in keiner Gruppe.", SHARE_NO_GUILD = "Du bist in keiner Gilde.",
         SHARE_NO_FRIENDS = "Gerade ist keiner deiner Freunde online.",
         SHARE_UNAVAILABLE = "Dieser Client kann keine Erfolge teilen.",
-        SHARE_RECEIVED = "%s hat Erfolge mit dir geteilt (%d errungen). Vergleichen: /wt erfolge",
+        SHARE_RECEIVED = "%s hat Erfolge mit dir geteilt (%d errungen). Vergleichen: /wft erfolge",
         SHARE_ASKED = "Erfolge von %s angefragt. Sie erscheinen, wenn %s Wayfarer's Tale nutzt.",
         ACH_EARNED = "Erfolg errungen", ACH_COUNT = "%d von %d Erfolgen errungen",
         ACH_AT = "Errungen am %s", ACH_RETRO = "Errungen vor %s (nachgetragen)", ACH_PROGRESS = "Fortschritt: %d / %d",
@@ -102,15 +103,16 @@ local texts = {
         ADAPTERS = "Integrations: %s",
         ADAPTERS_NONE = "none",
         HISTORY_EMPTY = "Your journal is still empty. Accept a quest, and your journey begins.",
-        HELP = "Commands: /wt (window), /wt journal, /wt achievements, /wt zone, /wt options, /wt status, /wt selftest",
+        HELP = "Commands: /wft (window), "
+            .. "/wft journal, /wft achievements, /wft zone, /wft options, /wft status, /wft selftest",
         TAB_story = "Story", TAB_history = "Journal", TAB_settings = "Options",
         OPT_ATTACH = "Open beside the quest log",
         OPT_SIZE = "Text size: %s",
         SIZE_1 = "small", SIZE_2 = "normal", SIZE_3 = "large",
-        SETTINGS_HINT = "/wt opens and closes this window, /wt journal shows your journal. "
+        SETTINGS_HINT = "/wft opens and closes this window, /wft journal shows your journal. "
             .. "Click a quest in the journal to read its story; the Story tab takes you back to the quest in focus. "
             .. "Drag the window to move it while it is not attached to the quest log.",
-        WINDOW_BROKEN = "The window could not be opened (%s). More: /wt selftest",
+        WINDOW_BROKEN = "The window could not be opened (%s). More: /wft selftest",
         SELFTEST_RESULT = "Self-test: %d of %d checks passed.",
         SELFTEST_FAIL = "Failed: %s (%s)",
         SELFTEST_OK = "Everything is fine.",
@@ -124,7 +126,7 @@ local texts = {
         SHARE_NO_GROUP = "You are not in a group.", SHARE_NO_GUILD = "You are not in a guild.",
         SHARE_NO_FRIENDS = "None of your friends is online right now.",
         SHARE_UNAVAILABLE = "This client cannot share achievements.",
-        SHARE_RECEIVED = "%s shared their achievements with you (%d earned). Compare: /wt achievements",
+        SHARE_RECEIVED = "%s shared their achievements with you (%d earned). Compare: /wft achievements",
         SHARE_ASKED = "Asked %s for their achievements. They appear if %s uses Wayfarer's Tale.",
         ACH_EARNED = "Achievement earned", ACH_COUNT = "%d of %d achievements earned",
         ACH_AT = "Earned on %s", ACH_RETRO = "Earned before %s (added later)", ACH_PROGRESS = "Progress: %d / %d",

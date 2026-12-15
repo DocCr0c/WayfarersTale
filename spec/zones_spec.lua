@@ -89,7 +89,7 @@ describe("zone introductions", function()
         assert.is_false(Zones.note:IsShown())
     end)
 
-    it("can be switched off and shown again with /wt zone", function()
+    it("can be switched off and shown again with /wft zone", function()
         local world, Zones = zones()
         world.slash("optionen")
         local Window = world.ns.Window

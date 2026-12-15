@@ -34,7 +34,7 @@ describe("self-test and commands", function()
         assert.matches("Wölfe jagen %(Quelle: zuletzt angenommen%)", status)
         assert.matches("noch keine Geschichte", status)
         assert.matches("Anbindungen: RestedXP nicht installiert", status)
-        assert.matches("/wt selftest", world.slash("unbekannt"))
+        assert.matches("/wft selftest", world.slash("unbekannt"))
     end)
 
     it("speaks English on an English client", function()

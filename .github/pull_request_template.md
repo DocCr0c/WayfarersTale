@@ -12,7 +12,7 @@ Fixes #
 
 - [ ] `luacheck .` and `busted` pass
 - [ ] New behaviour has a spec
-- [ ] `/wt selftest` in WoW: Forever passes (otherwise write "not tested in game")
+- [ ] `/wft selftest` in WoW: Forever passes (otherwise write "not tested in game")
 - [ ] Story texts: own words, max. ~100 words per language, no spoilers, quest ID and source named
 
 By opening this pull request I agree to license my contribution under GPL-3.0-or-later.
