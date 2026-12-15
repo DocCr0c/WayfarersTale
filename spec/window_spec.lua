@@ -240,6 +240,76 @@ describe("reading window", function()
         assert.same({ "TOPLEFT", world.env.UIParent, "TOPLEFT", 50, -60 }, Window.frame.points[1])
     end)
 
+    it("resizes with the grip, reflows the text and keeps the size", function()
+        local saved = {}
+        local world, Window = window({ saved = saved, quests = { { id = 1 } } })
+        Window.settings.attach = false
+        world.slash("")
+        local frame = Window.frame
+        assert.same({ 340, 450 }, { frame.width, frame.height })
+        frame.left, frame.top = 100, 700
+        Window.grip:RunScript("OnMouseDown", "LeftButton")
+        assert.equals("BOTTOMRIGHT", frame.sizing)
+        assert.same({ "TOPLEFT", world.env.UIParent, "BOTTOMLEFT", 100, 700 }, frame.points[1]) -- top left stays
+        frame:SetSize(500, 600)
+        frame:RunScript("OnSizeChanged", 500, 600)
+        assert.equals(500 - 48 - 26, Window.textWidth)
+        assert.equals(426, Window.storyChild.width)
+        assert.equals(426, Window.body.width)
+        assert.equals(452, Window.heading.width)
+        assert.equals(113, Window.tabs.history.width)
+        assert.equals(24 + 113, Window.tabs.history.points[1][4])
+        world.slash("journal")
+        world.slash("optionen")
+        assert.equals(426 - 28, Window.attachText.width)
+        assert.equals(426 / 3 - 28, Window.shareChecks.guild.text.width)
+        assert.equals(2 * 426 / 3, Window.shareChecks.guild.points[1][4])
+        Window.grip:RunScript("OnMouseUp", "LeftButton")
+        assert.same({ 500, 600 }, { saved.settings.width, saved.settings.height })
+        assert.same({ "TOPLEFT", "BOTTOMLEFT", 100, 700 }, saved.settings.point)
+
+        world = wow.new({ saved = saved })
+        world.slash("")
+        assert.same({ 500, 600 }, { world.ns.Window.frame.width, world.ns.Window.frame.height })
+        assert.equals(426, world.ns.Window.textWidth)
+    end)
+
+    it("stays beside the quest log while it is resized there", function()
+        local saved = {}
+        local world, Window = window({ saved = saved })
+        world.env.QuestMapFrame:Show()
+        assert.is_true(Window.attached)
+        Window.grip:RunScript("OnMouseDown", "LeftButton")
+        assert.equals(world.env.WorldMapFrame, Window.frame.points[1][2])
+        Window.frame:ClearAllPoints() -- the client may re-anchor a frame when sizing stops
+        Window.grip:RunScript("OnMouseUp", "LeftButton")
+        assert.same({ "TOPLEFT", world.env.WorldMapFrame, "TOPRIGHT", 4, 0 }, Window.frame.points[1])
+        assert.is_nil(saved.settings.point)
+        Window.grip:RunScript("OnMouseUp", "LeftButton") -- a stray release does nothing
+    end)
+
+    it("keeps a saved size within bounds and on the screen", function()
+        local saved = { settings = { width = 5000, height = 10 } }
+        local world, Window = window({ saved = saved, beforeLogin = function(w) w.env.UIParent:SetSize(600, 500) end })
+        world.slash("")
+        assert.same({ 560, 320 }, { Window.frame.width, Window.frame.height })
+        saved.settings.height = 900
+        world, Window = window({ saved = saved, beforeLogin = function(w) w.env.UIParent:SetSize(600, 500) end })
+        world.slash("")
+        assert.equals(460, Window.frame.height) -- the screen is smaller than the usual limit
+        world, Window = window({ saved = { settings = { width = "x", height = 9000 } } })
+        world.slash("")
+        assert.same({ 340, 1000 }, { Window.frame.width, Window.frame.height })
+    end)
+
+    it("scrolls the options, so a small window still reaches all of them", function()
+        local world, Window = window()
+        world.slash("optionen")
+        assert.equals(Window.settingsChild, Window.attachCheck.points[1][2])
+        assert.equals(Window.settingsChild, Window.settingsHint.points[1][2])
+        assert.is_true(Window.settingsChild.height > 26 * 4)
+    end)
+
     it("repairs broken settings from older versions", function()
         local saved = { settings = { attach = "yes", size = 9, point = "x" } }
         local world, Window = window({ saved = saved })

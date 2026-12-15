@@ -9,6 +9,9 @@
   group, when a friend comes online, and as an answer to guild members who share with the guild.
 - The Options tab shows what happened: when it was last sent, why not (no group, no guild, no friend online, refused
   by the game) and the last share you received.
+- The reading window can be resized: drag the corner at its bottom right to make it larger or smaller. The text,
+  journal, achievements and options follow the new size, and each character keeps its own size. The Options tab now
+  scrolls too, so a small window still reaches every option.
 
 ## 1.4.2 – 2026-12-10
 
