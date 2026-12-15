@@ -2081,6 +2081,7 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:400"] = "Tausend Nadeln",
         ["zone:405"] = "Desolace",
         ["zone:406"] = "Steinkrallengebirge",
+        ["zone:41"] = "Gebirgspass der Totenwinde",
         ["zone:44"] = "Rotkammgebirge",
         ["zone:440"] = "Tanaris",
         ["zone:45"] = "Arathihochland",
@@ -2101,6 +2102,14 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["zone:978"] = "Zul'Farrak",
     },
     ["outros"] = {
+        ["alterac-mountains"] = {
+            ["name"] = "Alteracgebirge",
+            ["text"] = "Schnee und Stille liegen über den Ruinen eines gefallenen Königreichs. Im Alteracgebirge bist du über kalte Pässe gestiegen, hast die Oger bedrängt, die sich in den alten Hallen breitmachen, und bist der Spur des Syndikats durch verschlüsselte Briefe und versteckte Lager gefolgt. Selbst in Dalaran hast du ausgeholfen, wo die Magier ihre Sorgen lieber verschweigen. Manches Geheimnis dieser Berge ruht besser im Verborgenen. Zieh den Mantel fest um dich, wenn du hinabsteigst.",
+        },
+        ["arathi-highlands"] = {
+            ["name"] = "Arathihochland",
+            ["text"] = "Noch immer fegt der Wind über die Hügel im Arathihochland, über verlassene Höfe und die zerbrochenen Türme von Stromgarde. Du hast eine Stimme gehört, die tief unter den Steinen nach dir rief, und dich Ogern, Trollen und Dieben des Syndikats gestellt, die um das Erbe eines alten Königreichs streiten. In der Bucht erzählten dir Seeleute von Wracks und Schätzen. Das Hochland bleibt umkämpft, und Stromgardes Banner weht nur noch über wenigen Mauern.",
+        },
         ["ashenvale"] = {
             ["name"] = "Ashenvale",
             ["text"] = "Der alte Wald hat dich ziehen lassen. Du bist durch seine Schatten gegangen, wo Satyrn flüstern und Furbolgs den Verstand verloren haben, und hast gesehen, wie bei den versunkenen Ruinen von Zoram Naga aus dem Meer steigen. Du bist alten Spuren gefolgt, hast vergessene Relikte gesammelt und versucht zu heilen, was Krieg und Verderbnis verwundet haben. Ashenvale bleibt umkämpft und wunderschön. Irgendwo zwischen den Bäumen hält sich noch die Stille.",
@@ -2108,6 +2117,22 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["azshara"] = {
             ["name"] = "Azshara",
             ["text"] = "Das Laub von Azshara fällt noch immer in Rot und Gold, als ginge der Herbst hier nie zu Ende. Du bist durch die Ruinen der Hochgeborenen gegangen, hast Naga an der Küste und Satyrn in ihren Lagern zurückgedrängt und Furbolgs geholfen, die kurz davor waren, alles zu verlieren. Alte Schrifttafeln, Beschwörungsbücher und der wahre Name eines Dämons sind durch deine Hände gegangen. Das Meer bedeckt die Stadt der Königin. Nicht alles, was sie hinterließ, schläft.",
+        },
+        ["badlands"] = {
+            ["name"] = "Ödland",
+            ["text"] = "Roter Staub haftet an allem, was du aus dem Ödland mitnimmst. Du hast Schluchten durchquert, in denen die Knochen gewaltiger Drachen in der Sonne bleichen, einem eigensinnigen Erfinder geholfen, seine Fesseln an den Elementaren der Hügel zu erproben, und Zwerge getroffen, die von den Dunkeleisenzwergen aus ihrer Grabung vertrieben wurden. Unter dem Gestein hütet das alte Gewölbe noch seine Geheimnisse. Trink, bevor du gehst, denn das nächste Wasser ist weit.",
+        },
+        ["blasted-lands"] = {
+            ["name"] = "Verwüstete Lande",
+            ["text"] = "In den Verwüsteten Landen wächst nichts, und doch hast du hier mehr Leben gefunden als gedacht. Du hast für zwei neugierige Gelehrte die Kräfte der Tiere gesammelt, einem gefallenen Helden zugehört, der sich noch immer Vorwürfe macht, dich gegen den Dämon gewandt, der seine Männer gefangen hält, und einem alten Draenei geholfen, der von der Heimkehr träumt. Über dem roten Tal steht still das Dunkle Portal. Die Wunden, die es schlug, sind überall zu sehen.",
+        },
+        ["burning-steppes"] = {
+            ["name"] = "Brennende Steppe",
+            ["text"] = "Asche fällt über der Brennenden Steppe wie an dem Tag, an dem du kamst. Du hast auf den verbrannten Ebenen gegen Oger und die Orcs der Blackrock gekämpft, den schwarzen Drachenschwarm hinter ihren Plänen erkannt und Legenden von sieben uralten Zwergen nachgespürt. Eine kleine, furchtlose Erfinderin schickte dich sogar nach Dracheneiern. Im Nordwesten ragt noch immer der Berg auf, finster und voller Feuer. Was auch darin wartet, das Land ringsum kennst du nun.",
+        },
+        ["coldridge-valley"] = {
+            ["name"] = "Coldridgetal",
+            ["text"] = "Dein erster Winter auf Reisen liegt hinter dir. Im Coldridgetal hast du gelernt, im Schnee zu kämpfen, Troggs und Wölfe von Anvilmar ferngehalten und einem Späher sein gestohlenes Tagebuch von den Trollen der Frostmane zurückgebracht. Du hast Briefe ausgetragen, einen frierenden Zwerg mit heißem Gebräu gewärmt und Gnome getroffen, die ihre Heimat verloren haben. Der Tunnel durch den Berg ist frei, und dahinter liegt das weite, weiße Dun Morogh.",
         },
         ["darkshore"] = {
             ["name"] = "Dunkelküste",
@@ -2117,17 +2142,41 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["name"] = "Darnassus",
             ["text"] = "Im silbernen Licht von Darnassus scheint die Zeit langsamer zu fließen. Hier hast du Elune um Frieden für ein gequältes Geschöpf des Waldes gebeten, den Druiden Erde aus dem Un'Goro Krater gebracht und Morgenkorn für ihre Forschung gezogen. Gelehrte haben dir von Insekten erzählt, die nicht in diese Welt gehören. Im Tempel des Mondes plätschert das Wasser wie an deinem ersten Tag. Elunes Licht begleitet dich auf all deinen Wegen.",
         },
+        ["deadwind-pass"] = {
+            ["name"] = "Gebirgspass der Totenwinde",
+            ["text"] = "Du bist durch den Gebirgspass der Totenwinde gezogen, wo die Bäume kahl stehen und kein Vogel singt. Zwischen den Felswänden seufzte der Wind, und von seiner Anhöhe blickte Karazhan auf dich herab, die Fenster dunkel, oder vielleicht doch nicht ganz. Lange bist du nicht geblieben, und das verdenkt dir niemand. Manche Orte erobert man nicht, man durchquert sie nur. Hinter dir hütet Medivhs Turm seine Geheimnisse, und vor dir liegen freundlichere Gegenden.",
+        },
+        ["deathknell"] = {
+            ["name"] = "Deathknell",
+            ["text"] = "Du bist in einer Gruft erwacht, mit Gedanken, die dir selbst gehören, und Deathknell hat dir deine ersten Tage in Freiheit geschenkt. Du hast hirnlose Tote zerschlagen, die noch dem Lichkönig gehorchen, die Spinnen in der Mine zurückgedrängt und die Kreuzfahrer vor dem Dorf geschwächt. Auf dem Friedhof hast du sogar einen Mann neben seiner Frau zur Ruhe gebettet. Die Siedlung bleibt arm und grau, doch der Weg nach Brill liegt offen.",
+        },
         ["desolace"] = {
             ["name"] = "Desolace",
             ["text"] = "Grüner ist Desolace nicht geworden, während du hier warst, doch du hast gelernt, dieses Land zu lesen. Zwischen den verfeindeten Zentaurenstämmen hast du sorgfältig gewählt, wem du traust, und gesehen, wie jede Seite die andere benutzen will. Du hast dich Dämonen an ihren Portalen und Kultisten in ihrer Festung gestellt und Karawanen und Gestrandeten durch das Grau geholfen. Noch liegen die Knochen im Staub. Noch ergreift der Wind keine Partei.",
+        },
+        ["dun-morogh"] = {
+            ["name"] = "Dun Morogh",
+            ["text"] = "Der Schnee von Dun Morogh hat dich geprüft und für zäh genug befunden. Du hast in der Höhle der Frostmane Trolle gejagt, Troggs aus dem Steinbruch vertrieben, einem gefürchteten Bären nachgestellt und im freundschaftlichen Streit der Brauer mitgemischt. Du hast auch Gnome getroffen, die retten wollen, was ihnen von ihrer verlorenen Stadt geblieben ist. Hinter dir glühen die Feuer von Kharanos, und hoch im Fels erwartet dich Ironforge.",
         },
         ["durotar"] = {
             ["name"] = "Durotar",
             ["text"] = "Durotar hat dir sein hartes Gesicht und sein zähes Herz gezeigt. Von Klingenhügel aus hast du dich gegen die Soldaten von Kul Tiras gestellt, Zentauren und Stacheleber zurückgedrängt und die Burning Blade von Höhle zu Höhle verfolgt. In Sen'jin hast du gesehen, was die Trolle auf den Echoinseln verloren haben und was sie zurückgewinnen wollen. Die rote Erde bleibt hart und fühlt sich doch nach Heimat an. Jenseits des Flusses ruft die Weite.",
         },
+        ["duskwood"] = {
+            ["name"] = "Dämmerwald",
+            ["text"] = "Ganz hell wird es im Dämmerwald nie, doch du hast gelernt, unter seinen Ästen zu gehen. Du hast an der Seite der Nachtwache von Dunkelhain gestanden, dich Worgen in den Wäldern und ruhelosen Toten auf den Friedhöfen gestellt und aus Gräbern und vergessenen Büchern traurige Geschichten zusammengesetzt. Ein Sternkundiger sucht noch immer am Himmel nach dem Grund für die Finsternis. Lass deine Laterne brennen. Die Nacht ist nicht vorüber, doch ihr Schrecken ist geringer geworden.",
+        },
         ["dustwallow-marsh"] = {
             ["name"] = "Marschen von Dustwallow",
             ["text"] = "Als du aufbrichst, hebt sich der Nebel über den Marschen von Dustwallow, auch wenn der Schlamm deine Stiefel nie ganz loslässt. Du hast in der Asche eines niedergebrannten Gasthauses gesucht, Spuren verfolgt, die in mehr als eine Richtung führten, und gesehen, wie zerbrechlich der Frieden zwischen Festung und Außenposten ist. Oger, Spinnen und Drachenbrut machten jeden Pfad gefährlich. Manche Antworten hast du gefunden, andere warten noch im Schilf.",
+        },
+        ["eastern-plaguelands"] = {
+            ["name"] = "Östliche Pestländer",
+            ["text"] = "Nur wenige Reisende dringen so tief in die Seuche vor, und noch weniger bleiben. In den Östlichen Pestländern bist du einem alten Verbannten in seiner Hütte begegnet, einem kleinen Mädchen, das noch immer auf seine Familie wartet, und den Verteidigern an der Kapelle des hoffnungsvollen Lichts, die dem Dunkel standhalten. Du bist durch verbrannte Wälder und tote Städte gezogen. Geheilt ist das Land nicht, doch an manchen Orten erinnert es sich, was es einmal war.",
+        },
+        ["elwynn-forest"] = {
+            ["name"] = "Wald von Elwynn",
+            ["text"] = "Die sanften Hügel im Wald von Elwynn haben dich wachsen sehen. Du hast an der westlichen Grenze Gnolle gejagt, die Spur vermisster Wachen bis zu den Murlocdörfern am See verfolgt, Kobolde aus den Minen vertrieben und dich zwischen Bauern und Banditen der Defias gestellt. Sogar eine kleine Liebesgeschichte zwischen zwei verfeindeten Höfen ging durch deine Hände. In Goldhain bleibt ein Platz am Feuer für dich frei. Die Straße nach Westen führt in raueres Land.",
         },
         ["felwood"] = {
             ["name"] = "Teufelswald",
@@ -2136,6 +2185,18 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["feralas"] = {
             ["name"] = "Feralas",
             ["text"] = "Der Regen von Feralas hat viele Spuren fortgespült, deine Erinnerung daran aber nicht. Du bist unter riesigen Bäumen gewandert, durch Ruinen, in denen Naga graben und Oger finstere Zeremonien abhalten, und hinab in Insektenstöcke, die kaum jemand kannte. Du hast kleine Drachen befreit, nach Vermissten gesucht und denen geholfen, die diesen Wald gegen seine vielen Gefahren verteidigen. Die Wasserfälle rauschen weiter. Die alten Mauern bewahren ihre Geheimnisse.",
+        },
+        ["hillsbrad-foothills"] = {
+            ["name"] = "Vorgebirge von Hillsbrad",
+            ["text"] = "Die grünen Hügel im Vorgebirge von Hillsbrad bergen mehr Streit, als ihre Wiesen vermuten lassen. Du hast die alte Feindschaft zwischen dem Ort in den Hügeln und dem Dorf an der Küste erlebt, bist bei den Ruinen von Burg Durnholde dem Syndikat begegnet und an Ufern entlanggegangen, an denen Murlocs und Naga lauern. Auf welcher Seite du auch standest, diese Felder vergessen dich so bald nicht. Im Norden warten schon die Gipfel von Alterac.",
+        },
+        ["ironforge"] = {
+            ["name"] = "Ironforge",
+            ["text"] = "In den tiefen Hallen von Ironforge verstummen die Hämmer der Großen Schmiede nie, und längst findest du deinen Weg nach ihrem Klang. Du hast der Forscherliga Fundstücke gebracht, den Gnomen bei den Plänen zur Rückkehr in ihre verlorene Stadt geholfen und Nachrichten von Gefallenen zu denen getragen, die um sie trauern. Viele Wege beginnen hier und führen weit hinaus in die Welt. Wann immer du zurückkehrst, brennt das Feuer der Schmiede noch.",
+        },
+        ["loch-modan"] = {
+            ["name"] = "Loch Modan",
+            ["text"] = "Ruhig liegt der große See von Loch Modan hinter seinem gewaltigen Damm, und du hast geholfen, dass es so bleibt. Während die Soldaten fern im Krieg sind, hast du die Troggs von den Wachtürmen ferngehalten, einem Plan der Dunkeleisenzwerge gegen den Damm nachgespürt und dich in der Jagdhütte am Ostufer auf die Wetten eines prahlerischen Jägers eingelassen. Wenn das Tal still ist, glänzt das Wasser wie Silber. Vielleicht kommst du einmal nur zum Angeln zurück.",
         },
         ["moonglade"] = {
             ["name"] = "Moonglade",
@@ -2149,6 +2210,10 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["name"] = "Mulgore",
             ["text"] = "Das Gras von Mulgore wiegt sich im Wind wie eh und je, und doch ist das Land nicht mehr ganz dasselbe. Du hast geholfen, die vergifteten Brunnen zu reinigen, hast die Venture Co. bei ihren Minen gestört und dich Gnolls, Zentauren und den Spinnen in einer alten Grabstätte gestellt. Durch Visionen und die Stimmen der Ahnen hast du deinen Platz unter den Tauren gefunden. Hinter den Ebenen beginnen die langen Wege Kalimdors.",
         },
+        ["northshire-valley"] = {
+            ["name"] = "Nordhaintal",
+            ["text"] = "Deine ersten Schritte im Dienst Stormwinds führten dich über diese stillen Wiesen. Im Nordhaintal hast du Wölfe aus dem Wald vertrieben, Kobolde aus der alten Mine gejagt und einer Winzerin ihre Ernte vor den Banditen der Defias gerettet. Noch immer läuten die Glocken der Abtei über das Tal, und die Priester und Soldaten, die dich angeleitet haben, sehen dir stolz nach. Hinter dem Tor wartet der weite Wald.",
+        },
         ["orgrimmar"] = {
             ["name"] = "Orgrimmar",
             ["text"] = "Orgrimmar ist für dich mehr geworden als ein Rastplatz zwischen zwei Reisen. Hinter seinen Mauern hast du gelernt, was Orcs, Trolle, Tauren und Verlassene verbindet, und du hast gesehen, wie weit die Schatten reichen, sogar hier. Du hast Thrall Berichte aus fernen Ländern gebracht und dafür gesorgt, dass ein hungriger Junge sein Mittagessen bekommt. Noch immer schlagen die Trommeln in der Schlucht. Welchen Weg du auch wählst, hier kennt man deinen Namen.",
@@ -2156,6 +2221,22 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["red-cloud-mesa"] = {
             ["name"] = "Red Cloud Mesa",
             ["text"] = "Auf dem Tafelberg wird es still, als du aufbrichst. Du hast Ebenenschreiter und Pumas für das Lager gejagt, der alten Mutter des Häuptlings die Wasserkanne abgenommen und dich den Borstennacken in ihrer Klamm gestellt. Kleine Dienste waren es, doch sie haben dich zu den Riten der Erdenmutter geführt. Häuptling Hawkwind hat deine Stärke und deine Demut gesehen. Das Totem in deinem Gepäck ist noch leicht, aber der Weg hinab nach Mulgore steht dir offen.",
+        },
+        ["redridge-mountains"] = {
+            ["name"] = "Rotkammgebirge",
+            ["text"] = "Als du ins Rotkammgebirge kamst, stand Seenhain allein. Du hast seine Hilferufe durch das Königreich getragen, in den Hügeln gegen Gnolle und auf dem Weg zur Burg Steinwacht gegen die Orcs der Blackrock gekämpft und geholfen, wieder aufzubauen, was der Krieg zerbrochen hatte. Sogar für einen Mittagskorb und einen Blumenstrauß blieb Zeit. Die Wachen sind noch immer wenige und müde, doch vergessen fühlen sie sich nicht mehr. Rot und still liegt der See im Abendlicht.",
+        },
+        ["riverglades"] = {
+            ["name"] = "Flusslanden",
+            ["text"] = "In den Flusslanden fließen die Flüsse wie eh und je, doch an ihren Ufern hat sich vieles verändert. Du hast dich den Twilight-Kultisten entgegengestellt, die von Westen her vordringen, hast Gnolle in den Hügeln und Murlocs am Wasser bekämpft und vielleicht im Kampfring der Oger von Bolder'ok vor johlender Menge dein Glück versucht. Im Goblinhafen Powderfuse hast du gesehen, wie schnell aus Piraten Geschäftspartner werden. Wem dieses Land gehört, ist noch lange nicht entschieden.",
+        },
+        ["ruins-of-lordaeron"] = {
+            ["name"] = "Ruinen von Lordaeron",
+            ["text"] = "In den Ruinen von Lordaeron hast du den Toten getrotzt, die im Nebel am See keine Ruhe finden. Du bist der Spur eines Vaters gefolgt, den die Suche nach seinem verlorenen Sohn immer wieder auf den Friedhof treibt, und hast der Todeswache geholfen, die Geißel von der Schwelle der Stadt zu vertreiben. Ein viel zu oft angenähter Kopf wanderte zu den Apothekern hinab. Heil wird die alte Hauptstadt nie wieder, doch stiller ist sie geworden.",
+        },
+        ["searing-gorge"] = {
+            ["name"] = "Sengende Schlucht",
+            ["text"] = "Noch immer treibt Asche durch die Sengende Schlucht, und der Rauch brennt dir in den Augen. Du hast der Geschichte eines Fremden über seine Schuld gelauscht und seine flammende Vergeltung zu den Türmen der Dunkeleisenzwerge getragen, das Los von Archäologen gelindert, die selbst nach dem Tod noch schuften müssen, und eine ängstliche Stimme aus dem unwahrscheinlichsten Versteck gehört. Hier traut kaum jemand einem anderen. Einige vertrauen nun immerhin dir.",
         },
         ["shadowglen"] = {
             ["name"] = "Shadowglen",
@@ -2169,9 +2250,25 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["name"] = "Silithus",
             ["text"] = "In Silithus kommt der Sand nie zur Ruhe, und auch dir hat dieses Land keine Rast gegönnt. Du hast die Versorgungswege gegen Würmer und Skorpide offen gehalten, die Lager der Twilight-Kultisten gestürmt und ihre verschlüsselten Botschaften entziffern lassen. Du hast alte Glyphen gelesen, dem Flüstern der Insektenstöcke gelauscht und am Rand der großen Mauer im Süden gestanden. Etwas unter der Wüste hört zu. Was auch kommt, seinen Schatten hast du schon gesehen.",
         },
+        ["silverpine-forest"] = {
+            ["name"] = "Silberwald",
+            ["text"] = "Der Nebel im Silberwald ist dir vertraut geworden. Vom Grabmal aus bist du den Todespirschern in die Wälder gefolgt, hast den Gnollen nachgespürt, die Leichen aus den Massengräbern stehlen, und gesehen, wie unter Arugals Zauber die Leute von Pyrewood nachts zu Worgen werden. Bei Ambermill hast du den Magiern von Dalaran ihre Pläne durchkreuzt. Das Heulen aus der Burg ist nicht verstummt, doch die Straße durch den Wald kennst du nun bei Tag und Nacht.",
+        },
         ["stonetalon-mountains"] = {
             ["name"] = "Steinkrallengebirge",
             ["text"] = "Noch immer pfeift der Wind über die Gipfel im Steinkrallengebirge, doch jetzt weißt du, was er mit sich trägt: den Rauch des verbrannten Tals und das Kreischen der Goblinsägen. Du hast Harpyien in den Felsen bekämpft und Maschinen im Wald, und du hast denen geholfen, die der verbrannten Erde neues Leben schenken wollen. Heilung braucht länger als jeder Krieg. Wo du Hoffnung gesät hast, zeigt sich vielleicht schon das erste Grün.",
+        },
+        ["stormwind-city"] = {
+            ["name"] = "Stormwind",
+            ["text"] = "Stormwind hat dir mehr gezeigt als seine weißen Mauern. Du bist Gerüchten durch die Gassen der Altstadt gefolgt, hast der Spur eines verschwundenen Diplomaten bis weit über die Stadtmauern hinaus nachgespürt und für Gelehrte und Priester Bücher und Botschaften durchs halbe Königreich getragen. Zwischen den Glocken der Kathedrale und dem Trubel im Handelsdistrikt ist dein Gesicht vielen vertraut geworden. Was auch immer unter diesen Straßen gärt, du hast gelernt, genauer hinzuhören.",
+        },
+        ["stranglethorn-vale"] = {
+            ["name"] = "Schlingendorntal",
+            ["text"] = "Der Dschungel im Schlingendorntal gibt seine Geheimnisse nicht leicht preis, doch einige hast du ihm abgerungen. Du hast Tiger, Panther und Raptoren gejagt, bis selbst die alten Jäger in ihrem Lager anerkennend nickten, und bist zwischen uralten Ruinen Trollen und an der Küste Piraten begegnet. In Booty Bay vergisst ein Goblin nie, wer bezahlt. Hinter dir schließen sich die Ranken, die Trommeln schlagen weiter, und die Hitze begleitet dich noch lange.",
+        },
+        ["swamp-of-sorrows"] = {
+            ["name"] = "Sümpfe des Elends",
+            ["text"] = "Graues Wasser und hängendes Moos haben dich in den Sümpfen des Elends begleitet. Du bist den Verbannten eines fernen Volkes begegnet, hast einem einsamen Überlebenden geholfen, die Reste seiner Karawane zu retten, an der Küste gegen Murlocs gekämpft und die Stimme eines Drachen gehört, der von einem Schläfer in Albträumen sprach. Der versunkene Tempel wartet noch im Nebel. Die Tage hier bleiben grau, doch selbst hier hast du Leute gefunden, die nicht aufgeben.",
         },
         ["tanaris"] = {
             ["name"] = "Tanaris",
@@ -2185,6 +2282,10 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["name"] = "Brachland",
             ["text"] = "So oft hast du das Brachland durchquert, dass das trockene Gras deine Schritte kennt. Du bist Karawanen und ihren Räubern gefolgt, hast dich Zentauren, Harpyien und Stachelebern gestellt und Druiden zugehört, die sich fragen, warum sich die Oasen verändern. In Ratchet hast du gesehen, wie Goblins aus Ärger ein Geschäft machen. Das Land ist noch immer weit und hart. Doch an jeder Wegkreuzung wartet nun auch eine Geschichte von dir.",
         },
+        ["the-hinterlands"] = {
+            ["name"] = "Hinterland",
+            ["text"] = "Die Wälder im Hinterland sind wild und stolz, und das gilt auch für alle, die in ihnen leben. Greifen kreisen über den Bergen, von der Küste klingen Trommeln, und hoch auf seinem Gipfel raucht der alte Tempel der Vilebranch von finsteren Ritualen. Du bist diesem Gipfel entgegengestiegen, hast nach Verschollenen und Gefangenen gesucht und gelernt, dass hier jeder Stamm und jeder Clan seinen eigenen Groll hütet. Die Wildnis lässt dich ziehen, vorerst.",
+        },
         ["thousand-needles"] = {
             ["name"] = "Tausend Nadeln",
             ["text"] = "Von den schwankenden Brücken aus hast du Tausend Nadeln aus jeder Höhe gesehen. Du hast dich in der Schlucht den Zentauren gestellt und bist zu den Nestern der Harpyien und Wyvern hinaufgeklettert. Unten auf der Salzebene hast du Goblins und Gnomen bei ihrem endlosen Wettrennen geholfen und gelernt, wie wenig manche Rivalen von Regeln halten. Die Felsnadeln stehen unverrückt. Unter ihnen legt sich der Staub, bis der nächste Motor aufheult.",
@@ -2193,6 +2294,14 @@ WayfarersTale.RegisterDataPack("deDE", {
             ["name"] = "Thunder Bluff",
             ["text"] = "Wann immer du nach Thunder Bluff zurückkehrst, begrüßt dich zuerst der Wind. Auf diesen Tafelbergen haben dir Druiden, Jäger und Gelehrte Aufgaben gegeben, die weit über die Ebenen hinausführten: in das von Gier verwundete Steinkrallengebirge, zu stummen Toren in der Wüste, zur seltsamen Erde im Un'Goro Krater. Mit Kräutern, Fundstücken und Berichten bist du zurückgekehrt. Die Feuer brennen weiter, die Brücken schwanken. Die Stadt wird hier sein, wenn deine nächste Reise endet.",
         },
+        ["tirisfal-glades"] = {
+            ["name"] = "Tirisfal",
+            ["text"] = "Die faulenden Felder von Tirisfal kennen nun deine Schritte. Du bist durch die verfluchten Mühlen gegangen, hast die Gnolle von den Massengräbern ferngehalten, die Türme des Scharlachroten Kreuzzugs angegriffen und für die Apotheker in Brill seltsame Zutaten gesammelt. Du weißt jetzt, was es heißt, zu den Verlassenen zu gehören: dienen, ausharren und eine Heimat finden, wo andere nur Trümmer sehen. Der Himmel bleibt fahl, doch fremd bist du unter ihm nicht mehr.",
+        },
+        ["undercity"] = {
+            ["name"] = "Undercity",
+            ["text"] = "Oft bist du nun durch die grün schimmernden Kanäle von Undercity gegangen und von hier aus weit hinaus in die Welt. Für die Apotheker hast du Proben gesammelt, von giftigen Wolfsherzen bis zum Schleim aus fernen Ländern, und Versuche begleitet, über deren Ausgang man besser nicht nachdenkt. Die Diener der Dunklen Fürstin kennen dein Gesicht. Für die Lebenden bleibt die Stadt eine Gruft. Für dich ist sie ein Ort geworden, an den du zurückkehrst.",
+        },
         ["ungoro-crater"] = {
             ["name"] = "Un'Goro Krater",
             ["text"] = "Der Abschied vom Un'Goro Krater fühlt sich an wie das Erwachen aus einem langen, seltsamen Traum. Du hast Forschern geholfen, die zu unvorbereitet gekommen waren, einen Verirrten auf dem Weg zu seinen Erinnerungen begleitet und Tiere gejagt, die in eine ältere Welt gehören. Du hast Kristalle untersucht, die heißen Quellen erforscht und Insekten gesehen, die von ganz woanders zu stammen scheinen. Hinter dir raucht der Vulkan. Manche Rätsel des Kraters hast du berührt, wenige gelöst.",
@@ -2200,6 +2309,18 @@ WayfarersTale.RegisterDataPack("deDE", {
         ["valley-of-trials"] = {
             ["name"] = "Tal der Prüfungen",
             ["text"] = "Das staubige Tal liegt hinter dir. Du hast Eber und Skorpide gejagt, schläfrige Peons geweckt und einem verwundeten Krieger geholfen, seine Ehre zu wahren. In den Höhlen bist du zum ersten Mal auf die Burning Blade gestoßen, einen Schatten, der nicht in dieses junge Land gehört. Gornek hat gesehen, wie aus dir jemand wurde, auf den die Horde zählen kann. Hinter den roten Felsen breitet sich der Rest von Durotar vor dir aus.",
+        },
+        ["western-plaguelands"] = {
+            ["name"] = "Westliche Pestländer",
+            ["text"] = "Noch liegt die Seuche über den Feldern der Westlichen Pestländer, doch du hast sie dort getroffen, wo es schmerzt. Auf den verfallenen Höfen hast du die Kessel der Geißel geöffnet, damit sie eines Tages gereinigt werden können, den ruhelosen Geistern längst verlorener Familien zugehört und die Türme von Andorhal bedrängt. Kreuzfahrer und Tote kämpfen weiter um dieses Land. Doch hier und da, zwischen den grauen Feldern, hat die Hoffnung Wurzeln geschlagen.",
+        },
+        ["westfall"] = {
+            ["name"] = "Westfall",
+            ["text"] = "Der Wind über Westfall trägt noch Staub von verlassenen Feldern, doch so leer fühlt sich das Land nicht mehr an. Du hast mit der Volksmiliz auf der Späherkuppe gestanden, die Spur der Defias von Hof zu Hof verfolgt und erfahren, warum sich die Steinmetze gegen die Stadt wandten, die sie erbaut hatten. Du hast den Bauern geholfen, die geblieben sind, und an der Küste einer Schatzkarte nachgejagt. Der Leuchtturm wacht weiter über dem Meer.",
+        },
+        ["wetlands"] = {
+            ["name"] = "Sumpfland",
+            ["text"] = "Deine Stiefel sind vermutlich noch immer feucht. Im Sumpfland hast du im Schlamm nach einer verlorenen Statuette gesucht, einem Fluch nachgespürt, der Seeleute an ihre gesunkenen Schiffe bindet, Raptoren an der Grabungsstätte zurückgeschlagen und die Dunkeleisenzwerge bei Dun Modr bedrängt. Der Regen fällt auf all das gleichermaßen. Hinter dir laufen im Hafen von Menethil die Schiffe ein und aus, und Grim Batol ragt finster über dem Moor auf.",
         },
         ["winterspring"] = {
             ["name"] = "Winterspring",
