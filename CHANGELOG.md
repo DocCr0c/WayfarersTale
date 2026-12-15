@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.5.0 – 2026-12-15
+
+A new chat command, sharing that keeps itself up to date, and a window you can resize.
+
 - The chat command is now `/wft` (or `/wayfarer`). `/wt` is used by several other addons and often opened one of
   them instead.
 - Sharing achievements uses toggles for friends, group and guild in the Options tab. While one is on, your
