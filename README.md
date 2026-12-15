@@ -23,7 +23,7 @@ Everything passes the automatic checks. If you find an error, please
 [report it](https://github.com/DocCr0c/WayfarersTale/issues).
 
 - **Reading window:** the story of the quest in focus, right beside the quest log; your journal and the
-  settings in the same window.
+  settings in the same window. Drag its bottom right corner to make it larger or smaller.
 - **Chains read as one story:** in a quest chain, the chapters you have finished stand above the current one,
   so the story grows chapter by chapter. Later chapters stay hidden.
 - **Zone introductions:** the first time you enter a zone (every zone, capital, battleground, dungeon and raid of
