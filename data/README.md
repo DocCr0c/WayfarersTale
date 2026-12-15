@@ -56,6 +56,28 @@ Same rules as stories (placeholders, `review`, `by`, "du" in German), at most 80
 introduction by the zone's name in that language; the game compares names without case, a leading "the" and
 punctuation, so "the Barrens" in the name list matches the client's "The Barrens".
 
+## Chapter endings: `chapters/<area>.lua`
+
+A short closing text for a story area (`<area>` as in `quests/<area>/`), shown once per character when they have
+finished four in five of the area's stories open to them, or the last quest of its longest chain (at least three
+quests) they can take. The journal keeps it at the end of the zone's chapter. Same format and rules as a zone
+introduction, with `outro` instead of `intro`; `zone` names the title:
+
+```lua
+return {
+    zone = 14,
+    source = "where the text comes from",
+    text = {
+        deDE = { outro = "…", review = "checked", by = "Author" },
+        enUS = { outro = "…", review = "checked", by = "Author" },
+    },
+}
+```
+
+It looks back on the zone's stories without giving away how its main chain ends (the player may close the chapter
+without it) and without anything from later zones. Areas with a zone introduction but no stories yet
+(battlegrounds, for example) may have one already; it shows once their stories exist.
+
 ## Names: `names/<locale>.lua`
 
 Texts write names as placeholders, `{npc:3143}`, `{quest:788}`, `{item:4905}`, `{object:12}`, `{zone:363}`,

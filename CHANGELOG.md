@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Chapter endings: when you have finished most of a zone's stories (four in five of those open to you) or the last
+  quest of its main chain, a closing note looks back on your time there. Your journal keeps it at the end of the
+  zone's chapter. Endings you already reached are entered quietly. The zone note option switches both off.
+
 - The chat command is now `/wft` (or `/wayfarer`). `/wt` is used by several other addons and often opened one of
   them instead.
 - Sharing achievements uses toggles for friends, group and guild in the Options tab. While one is on, your

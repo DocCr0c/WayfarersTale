@@ -82,4 +82,22 @@ describe("story data", function()
         assert.is_nil(Data:GetZoneIntro(nil))
         assert.is_nil(Data:GetZoneIntro(""))
     end)
+
+    it("finds chapter endings by story area, in the client language first", function()
+        local world = wow.new({ locale = "enUS", packs = {
+            WayfarersTale_Data_enUS = function(api)
+                api.RegisterDataPack("enUS", { quests = {}, outros = { durotar = { name = "Durotar", text = "Done." },
+                    broken = "no table" } })
+            end,
+            WayfarersTale_Data_deDE = function(api)
+                api.RegisterDataPack("deDE", { quests = {},
+                    outros = { mulgore = { name = "Mulgore", text = "Fertig." } } })
+            end,
+        } })
+        local Data = world.ns.Data
+        assert.same({ "Durotar", "Done.", "enUS" }, { Data:GetChapterEnd("durotar") })
+        assert.same({ "Mulgore", "Fertig.", "deDE" }, { Data:GetChapterEnd("mulgore") })
+        assert.is_nil(Data:GetChapterEnd("broken"))
+        assert.is_nil(Data:GetChapterEnd("tanaris"))
+    end)
 end)
