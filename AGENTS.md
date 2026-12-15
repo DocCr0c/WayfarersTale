@@ -33,8 +33,8 @@ WayfarersTale/Window.lua         reading window: story, journal, achievements, s
 WayfarersTale/AchievementsView.lua  achievements tab and the banner shown when one is earned
 WayfarersTale/Share.lua          sharing achievements (friends, group, guild, inspect) as addon messages
 WayfarersTale/Zones.lua          zone introduction note on first entering a zone
-WayfarersTale/SelfTest.lua       /wt selftest
-WayfarersTale/Core.lua           start-up, game events, /wt
+WayfarersTale/SelfTest.lua       /wft selftest
+WayfarersTale/Core.lua           start-up, game events, /wft
 WayfarersTale/Libs/              embedded third-party libraries, do not edit
 data/quests/, data/names/        story sources and name lists (see data/README.md)
 data/achievements.lua            kind of each area (start, city, dungeon, ...) for achievements
