@@ -45,29 +45,101 @@ describe("sharing achievements", function()
         assert.is_nil(Share.Decode("hello"))
     end)
 
-    it("send to the group, the guild and online friends only on request", function()
+    it("send nothing while the toggles are off, and right away when one is switched on", function()
         local w, Share = world({ friends = { { name = "Thrall", connected = true },
             { name = "Jaina", connected = false } } })
-        assert.equals(0, #sentMessages(w))
-        Share:Send("group")
-        assert.matches("keiner Gruppe", w.printed[#w.printed])
-        w.group = { { name = "Rexxar" } }
-        Share:Send("group")
-        w.flush()
-        assert.equals("PARTY", sentMessages(w)[1][3])
         w.guild = true
-        Share:Send("guild")
+        w.fire("PLAYER_ENTERING_WORLD", true, false)
+        w.wait()
+        w.fire("GROUP_ROSTER_UPDATE")
+        assert.equals(0, #sentMessages(w))
+        Share:Set("group", true)
+        assert.matches("Erfolge teilen – Gruppe: an, du bist in keiner Gruppe", w.printed[#w.printed])
+        Share:Set("guild", true)
         w.flush()
-        assert.equals("GUILD", sentMessages(w)[2][3])
-        Share:Send("friends")
+        assert.equals("GUILD", sentMessages(w)[1][3])
+        assert.matches("Gilde: an, geschickt um %d%d:%d%d", w.printed[#w.printed])
+        Share:Set("friends", true)
         w.flush()
-        local last = sentMessages(w)[3]
-        assert.same({ "WHISPER", "Thrall" }, { last[3], last[4] })
-        assert.equals(3, #sentMessages(w))
+        assert.same({ "WHISPER", "Thrall" }, { sentMessages(w)[2][3], sentMessages(w)[2][4] })
+        assert.matches("Freunde: an, an 1 online geschickt", w.printed[#w.printed])
+        assert.equals(2, #sentMessages(w))
+        Share:Set("guild", false)
+        assert.matches("Gilde: aus", w.printed[#w.printed])
+        assert.is_nil(w.env.WayfarersTaleCharDB.settings.shareWith.guild)
+    end)
+
+    it("keep sharing while switched on: group joins, friends coming online, new achievements, logins", function()
+        local w, Share, A = world({ friends = { { name = "Thrall", connected = true } } })
+        Share:Set("group", true)
+        Share:Set("friends", true)
+        w.flush()
+        assert.equals(1, #sentMessages(w))
+        w.group = { { name = "Rexxar" } }
+        w.fire("GROUP_ROSTER_UPDATE")
+        assert.equals("PARTY", sentMessages(w)[2][3])
+        w.fire("GROUP_ROSTER_UPDATE")
+        assert.equals(2, #sentMessages(w))
         w.instanceGroup = true
-        Share:Send("group")
+        w.group[2] = { name = "Rokhan" }
+        w.fire("GROUP_ROSTER_UPDATE")
+        assert.equals("INSTANCE_CHAT", sentMessages(w)[3][3])
+        w.friends[2] = { name = "Jaina", connected = true }
+        w.fire("FRIENDLIST_UPDATE")
+        assert.same({ "WHISPER", "Jaina" }, { sentMessages(w)[4][3], sentMessages(w)[4][4] })
+        assert.equals(4, #sentMessages(w))
+        w.ns.Fire(w.ns.Events.ACHIEVEMENT_EARNED, A.list[1].id)
+        w.ns.Fire(w.ns.Events.ACHIEVEMENT_EARNED, A.list[2].id)
         w.flush()
-        assert.equals("INSTANCE_CHAT", sentMessages(w)[4][3])
+        assert.equals(7, #sentMessages(w))   -- once to the group and to both friends, not twice
+        w.fire("PLAYER_ENTERING_WORLD", false, false)
+        w.wait()
+        assert.equals(7, #sentMessages(w))   -- the same friends and group members already have it
+        w.friends[1].connected = false
+        w.fire("FRIENDLIST_UPDATE")
+        w.friends[1].connected = true
+        w.fire("FRIENDLIST_UPDATE")
+        assert.same({ "WHISPER", "Thrall" }, { sentMessages(w)[8][3], sentMessages(w)[8][4] })
+        w.group, w.instanceGroup = {}, false
+        w.fire("GROUP_ROSTER_UPDATE")
+        assert.matches("Gruppe: an, du bist in keiner Gruppe", Share:StatusLine("group"))
+    end)
+
+    it("answer a guild member who shared with the guild, if the guild is switched on", function()
+        local w, Share = world()
+        w.guild = true
+        local message = Share.Encode({ first_page = { at = 1765370000 } })[1]
+        w.fire("CHAT_MSG_ADDON", "WayfarersTale", message, "GUILD", "Rexxar-Forever")
+        assert.equals(0, #sentMessages(w))
+        Share:Set("guild", true)
+        w.flush()
+        w.fire("CHAT_MSG_ADDON", "WayfarersTale", message, "GUILD", "Garrosh-Forever")
+        assert.same({ "WHISPER", "Garrosh-Forever" }, { sentMessages(w)[2][3], sentMessages(w)[2][4] })
+        local printed = #w.printed
+        w.fire("CHAT_MSG_ADDON", "WayfarersTale", message, "GUILD", "Garrosh-Forever")
+        assert.equals(2, #sentMessages(w))
+        assert.equals(printed, #w.printed)   -- told once per player and session
+        deliver(w, "Garrosh-Forever", message)
+        assert.equals(2, #sentMessages(w))   -- a whispered share gets no answer
+    end)
+
+    it("show on the options page what was sent and received, and when the game refused", function()
+        local w, Share = world()
+        local Window = w.ns.Window
+        Window:Open("settings")
+        w.guild = true
+        assert.equals("Noch nichts erhalten. Teilen geht nur mit Spielern, die Wayfarer's Tale nutzen.",
+            Window.shareStatus:GetText())
+        Window.shareChecks.guild:Click()
+        w.flush()
+        assert.is_true(Window.shareChecks.guild:GetChecked())
+        assert.matches("^Gilde: an, geschickt um", Window.shareStatus:GetText())
+        w.env.C_ChatInfo.SendAddonMessage = function() return 3 end
+        Share:SendTo("guild")
+        w.flush()
+        assert.matches("^Gilde: an, das Spiel hat das Senden um %d%d:%d%d abgelehnt", Window.shareStatus:GetText())
+        deliver(w, "Thrall-Forever", Share.Encode({ first_page = { at = 1765370000 } })[1])
+        assert.matches("Zuletzt erhalten: Thrall %(1 Erfolge%) um", Window.shareStatus:GetText())
     end)
 
     it("keep what others shared and compare it in the achievements tab", function()
