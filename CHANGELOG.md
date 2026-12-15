@@ -6,6 +6,10 @@
   quest of its main chain, a closing note looks back on your time there. Your journal keeps it at the end of the
   zone's chapter. Endings you already reached are entered quietly. The zone note option switches both off.
 
+## 1.5.0 – 2026-12-15
+
+A new chat command, sharing that keeps itself up to date, and a window you can resize.
+
 - The chat command is now `/wft` (or `/wayfarer`). `/wt` is used by several other addons and often opened one of
   them instead.
 - Sharing achievements uses toggles for friends, group and guild in the Options tab. While one is on, your
@@ -13,6 +17,9 @@
   group, when a friend comes online, and as an answer to guild members who share with the guild.
 - The Options tab shows what happened: when it was last sent, why not (no group, no guild, no friend online, refused
   by the game) and the last share you received.
+- The reading window can be resized: drag the corner at its bottom right to make it larger or smaller. The text,
+  journal, achievements and options follow the new size, and each character keeps its own size. The Options tab now
+  scrolls too, so a small window still reaches every option.
 
 ## 1.4.2 – 2026-12-10
 

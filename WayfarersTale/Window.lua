@@ -5,7 +5,8 @@ local _, ns = ...
 local Window = { tab = "story" }
 ns.Window = Window
 
-local WIDTH, HEIGHT, PAD = 340, 450, 24
+local WIDTH, HEIGHT, PAD = 340, 450, 24       -- default size; narrower, the tab labels would no longer fit
+local MIN_HEIGHT, MAX_WIDTH, MAX_HEIGHT = 320, 760, 1000 -- size grip bounds (the screen may allow less)
 local SIZES = { 12, 14, 16 }                    -- story text size: small, normal, large
 local MEDIA = "Interface\\AddOns\\WayfarersTale\\Media\\"   -- own textures, drawn by tools/make_media.py
 local PARCHMENT = { 0.92, 0.85, 0.69, 0.97 }    -- plain fill if the parchment texture cannot be loaded
@@ -15,12 +16,13 @@ local FADED = { 0.47, 0.36, 0.22 }
 local HISTORY_LIMIT = 300                        -- newest history entries in the journal
 local ROW_HEIGHT = 18
 local WHEEL_STEP = 3 * ROW_HEIGHT                -- scroll distance per mouse wheel notch
-local TEXT_WIDTH = WIDTH - 2 * PAD - 26          -- text column beside the scroll bar
+local TEXT_WIDTH = WIDTH - 2 * PAD - 26          -- text column beside the scroll bar at the default size
 local CHAPTER_GAP = 14                           -- space after an earlier chapter of a chain
 local PEEK = 40                                  -- end of the previous chapter kept in view above the current one
 local TABS = { "story", "history", "achievements", "settings" }
 
 local L = ns.L
+Window.textWidth, Window.scrollChildren = TEXT_WIDTH, {} -- follows the window's size (Layout)
 
 -- The look shared with other parchment frames (the zone note).
 Window.Ink = { MEDIA = MEDIA, PARCHMENT = PARCHMENT, INK = INK, FADED = FADED, EDGE = EDGE }
@@ -96,8 +98,9 @@ local function scrollArea(page, below)
     end
     scroll:SetPoint("BOTTOMRIGHT", page, "BOTTOMRIGHT", -24, 0)
     local child = CreateFrame("Frame", nil, scroll)
-    child:SetSize(TEXT_WIDTH, 1)
+    child:SetSize(Window.textWidth, 1)
     scroll:SetScrollChild(child)
+    table.insert(Window.scrollChildren, child)
 
     local bar = CreateFrame("Slider", nil, scroll)
     bar:SetOrientation("VERTICAL")
@@ -135,7 +138,19 @@ local function scrollArea(page, below)
     end)
     return child, bar
 end
-Window.ScrollArea, Window.TEXT_WIDTH, Window.InkButton, Window.Outline = scrollArea, TEXT_WIDTH, inkButton, outline
+
+-- Lays regions out from the top of a scroll child; layout.y is the height used so far.
+local function stack(child)
+    local layout = { y = 0 }
+    function layout.place(region, height, gap, x)
+        region:ClearAllPoints()
+        region:SetPoint("TOPLEFT", child, "TOPLEFT", x or 0, -layout.y)
+        region:Show()
+        layout.y = layout.y + height + gap
+    end
+    return layout
+end
+Window.ScrollArea, Window.Stack, Window.InkButton, Window.Outline = scrollArea, stack, inkButton, outline
 
 -- The frame the quest log lives in (the world map on retail-style clients).
 local function outerFrame(frame)
@@ -196,10 +211,8 @@ end
 function Window:BuildStory(page)
     self.heading = label(page, fontObject("QuestTitleFont", "GameFontNormalLarge"), INK)
     self.heading:SetPoint("TOPLEFT", page, "TOPLEFT", 0, 0)
-    self.heading:SetWidth(WIDTH - 2 * PAD)
     self.zone = label(page, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED)
     self.zone:SetPoint("TOPLEFT", self.heading, "BOTTOMLEFT", 0, -4)
-    self.zone:SetWidth(WIDTH - 2 * PAD)
     self.storyChild, self.storyBar = scrollArea(page, self.zone)
     self.chapters = {}
     self.storyDivider = self.storyChild:CreateTexture(nil, "ARTWORK")
@@ -214,7 +227,6 @@ end
 function Window:StoryText(color)
     local text = label(self.storyChild, fontObject("QuestFont", "GameFontHighlight"), color)
     text:SetJustifyV("TOP")
-    text:SetWidth(TEXT_WIDTH)
     return text
 end
 
@@ -224,7 +236,6 @@ function Window:Chapter(position)
     if not chapter then
         chapter = { title = label(self.storyChild, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED),
             body = self:StoryText(FADED) }
-        chapter.title:SetWidth(TEXT_WIDTH)
         self.chapters[position] = chapter
     end
     return chapter
@@ -234,100 +245,159 @@ function Window:BuildHistory(page)
     self.historyChild, self.historyBar = scrollArea(page)
     self.historyEmpty = label(page, "GameFontHighlight", FADED)
     self.historyEmpty:SetPoint("TOPLEFT", page, "TOPLEFT", 0, 0)
-    self.historyEmpty:SetWidth(WIDTH - 2 * PAD)
     self.historyEmpty:SetText(L("HISTORY_EMPTY"))
     self.rows, self.headings, self.withLines = {}, {}, {}
 end
 
 -- A checkbox with its label beside it; a label too long for one line wraps instead of leaving the parchment.
-local function checkOption(page, text, onClick, width)
-    local check = CreateFrame("CheckButton", nil, page, "UICheckButtonTemplate")
+local function checkOption(parent, text, onClick)
+    local check = CreateFrame("CheckButton", nil, parent, "UICheckButtonTemplate")
     check:SetSize(26, 26)
     check:SetScript("OnClick", onClick)
-    check.text = label(page, "GameFontHighlight", INK)
+    check.text = label(parent, "GameFontHighlight", INK)
     check.text:SetPoint("LEFT", check, "RIGHT", 2, 0)
-    check.text:SetWidth((width or WIDTH - 2 * PAD) - 28)
     check.text:SetText(text)
     return check
 end
 
--- How far a wrapped label reaches above and below its box; the rows around it keep that much more distance.
-local function overhang(check)
-    return math.max(0, check.text:GetStringHeight() - 26) / 2
-end
-
+-- The options scroll like the other tabs, so a small window still reaches all of them.
 function Window:BuildSettings(page)
     local settings = self.settings
-    self.attachCheck = checkOption(page, L("OPT_ATTACH"), function(check)
+    local child = scrollArea(page)
+    self.settingsChild = child
+    self.attachCheck = checkOption(child, L("OPT_ATTACH"), function(check)
         settings.attach = check:GetChecked() and true or false
         Window:Place()
     end)
-    self.attachCheck:SetPoint("TOPLEFT", page, "TOPLEFT", -4, 0)
     self.attachText = self.attachCheck.text
-
-    self.sizeButton = inkButton(page, "", 180, function()
+    self.sizeButton = inkButton(child, "", 180, function()
         settings.size = settings.size % #SIZES + 1
         Window:Update()
     end)
     outline(self.sizeButton)
-    self.sizeButton:SetPoint("TOPLEFT", self.attachCheck, "BOTTOMLEFT", 4, -12)
-
-    self.zoneCheck = checkOption(page, L("OPT_ZONE_INTRO"), function(check)
+    self.zoneCheck = checkOption(child, L("OPT_ZONE_INTRO"), function(check)
         settings.zoneIntro = check:GetChecked() and true or false
     end)
-    self.zoneCheck:SetPoint("TOPLEFT", self.sizeButton, "BOTTOMLEFT", -4, -12 - overhang(self.zoneCheck))
-
-    self.companionCheck = checkOption(page, L("OPT_COMPANIONS"), function(check)
+    self.companionCheck = checkOption(child, L("OPT_COMPANIONS"), function(check)
         settings.companions = check:GetChecked() and true or false
     end)
-    self.companionCheck:SetPoint("TOPLEFT", self.zoneCheck, "BOTTOMLEFT", 0,
-        -4 - overhang(self.zoneCheck) - overhang(self.companionCheck))
 
     -- Sharing achievements: three toggles in a row, a status line per place, and whether others may look at them
     -- when inspecting.
-    local shareText = label(page, "GameFontHighlight", INK)
-    shareText:SetPoint("TOPLEFT", self.companionCheck, "BOTTOMLEFT", 4, -12 - overhang(self.companionCheck))
-    shareText:SetWidth(WIDTH - 2 * PAD)
-    shareText:SetText(L("OPT_SHARE"))
-    local column = (WIDTH - 2 * PAD) / 3
+    self.shareText = label(child, "GameFontHighlight", INK)
+    self.shareText:SetText(L("OPT_SHARE"))
     self.shareChecks = {}
-    for position, where in ipairs(ns.Share.places) do
-        local check = checkOption(page, L("SHARE_" .. where), function(button)
+    for _, where in ipairs(ns.Share.places) do
+        self.shareChecks[where] = checkOption(child, L("SHARE_" .. where), function(button)
             ns.Share:Set(where, button:GetChecked())
-        end, column)
-        check:SetPoint("TOPLEFT", shareText, "BOTTOMLEFT", -4 + (position - 1) * column, -4)
-        self.shareChecks[where] = check
+        end)
     end
-    self.shareStatus = label(page, "GameFontHighlightSmall", FADED)
-    self.shareStatus:SetPoint("TOPLEFT", self.shareChecks.friends, "BOTTOMLEFT", 4, -2)
-    self.shareStatus:SetWidth(WIDTH - 2 * PAD)
-    ns.RegisterCallback(self, ns.Events.SHARE_CHANGED, "UpdateShare")
-    self.inspectCheck = checkOption(page, L("OPT_SHARE_INSPECT"), function(check)
+    self.shareStatus = label(child, "GameFontHighlightSmall", FADED)
+    ns.RegisterCallback(self, ns.Events.SHARE_CHANGED, "Update") -- the status may need more or fewer lines
+    self.inspectCheck = checkOption(child, L("OPT_SHARE_INSPECT"), function(check)
         settings.shareOnInspect = check:GetChecked() and true or false
     end)
-    self.inspectCheck:SetPoint("TOPLEFT", self.shareStatus, "BOTTOMLEFT", -4, -6 - overhang(self.inspectCheck))
 
-    local hint = label(page, "GameFontHighlightSmall", FADED)
-    hint:SetPoint("TOPLEFT", self.inspectCheck, "BOTTOMLEFT", 4, -12 - overhang(self.inspectCheck))
-    hint:SetWidth(WIDTH - 2 * PAD)
-    hint:SetText(L("SETTINGS_HINT"))
+    self.settingsHint = label(child, "GameFontHighlightSmall", FADED)
+    self.settingsHint:SetText(L("SETTINGS_HINT"))
+end
+
+-- Options top to bottom at the current width; wrapped labels push the rows below them down.
+function Window:UpdateSettings()
+    local width, layout = self.textWidth, stack(self.settingsChild)
+    -- A wrapped label reaches above and below its box; the box moves down so the label clears the row above.
+    local function overhang(check, textWidth)
+        check.text:SetWidth(textWidth - 28)
+        return math.max(0, check.text:GetStringHeight() - 26) / 2
+    end
+    local function option(check, gap)
+        local extra = overhang(check, width)
+        layout.y = layout.y + extra
+        layout.place(check, 26, gap + extra)
+    end
+    local function text(region, gap)
+        region:SetWidth(width - 4)
+        layout.place(region, region:GetStringHeight(), gap, 4)
+    end
+    option(self.attachCheck, 12)
+    layout.place(self.sizeButton, 22, 12, 4)
+    option(self.zoneCheck, 4)
+    option(self.companionCheck, 12)
+    text(self.shareText, 4)
+    local column, extra = width / #ns.Share.places, 0
+    for _, where in ipairs(ns.Share.places) do extra = math.max(extra, overhang(self.shareChecks[where], column)) end
+    local top = layout.y + extra
+    for position, where in ipairs(ns.Share.places) do
+        layout.y = top
+        layout.place(self.shareChecks[where], 26, 2 + extra, (position - 1) * column)
+    end
+    text(self.shareStatus, 6)
+    option(self.inspectCheck, 12)
+    text(self.settingsHint, 0)
+    self.settingsChild:SetHeight(layout.y + 4)
+end
+
+-- A saved number within the bounds, else the default.
+local function bounded(value, low, high, default)
+    value = tonumber(value)
+    if not value then return default end
+    return math.max(low, math.min(high, value))
+end
+
+-- The largest size that still fits on the screen (UI units), never below the default.
+local function screenLimit(get, limit, least)
+    local screen = tonumber(ns.Call(get, UIParent))
+    return screen and math.max(least, math.min(limit, screen - 40)) or limit
+end
+
+-- The ink corner at the bottom right: drag it to make the window larger or smaller.
+local function sizeGrip(frame)
+    local grip = CreateFrame("Button", nil, frame)
+    grip:SetSize(16, 16)
+    grip:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -6, 6)
+    for layer, file in pairs({ ARTWORK = "Up", HIGHLIGHT = "Highlight" }) do
+        local texture = grip:CreateTexture(nil, layer)
+        texture:SetAllPoints()
+        if texture:SetTexture("Interface\\ChatFrame\\UI-ChatIM-SizeGrabber-" .. file) then
+            texture:SetVertexColor(EDGE[1], EDGE[2], EDGE[3], 0.9)
+        else
+            texture:SetColorTexture(EDGE[1], EDGE[2], EDGE[3], layer == "ARTWORK" and 0.4 or 0.2)
+        end
+    end
+    grip:SetScript("OnMouseDown", function(_, button) if button == "LeftButton" then Window:StartSizing() end end)
+    grip:SetScript("OnMouseUp", function() Window:StopSizing() end)
+    return grip
+end
+
+function Window:SavePoint()
+    local point, _, relative, x, y = self.frame:GetPoint()
+    self.settings.point = { point, relative, x, y }
 end
 
 function Window:Build()
     local frame = CreateFrame("Frame", nil, UIParent)
     frame:Hide()
-    frame:SetSize(WIDTH, HEIGHT)
+    local maxWidth = screenLimit(UIParent.GetWidth, MAX_WIDTH, WIDTH)
+    local maxHeight = screenLimit(UIParent.GetHeight, MAX_HEIGHT, HEIGHT)
+    frame:SetSize(bounded(self.settings.width, WIDTH, maxWidth, WIDTH),
+        bounded(self.settings.height, MIN_HEIGHT, maxHeight, HEIGHT))
     frame:SetFrameStrata("HIGH")
     frame:SetToplevel(true)
     frame:SetClampedToScreen(true)
     frame:SetMovable(true)
+    frame:SetResizable(true)
+    if frame.SetResizeBounds then
+        frame:SetResizeBounds(WIDTH, MIN_HEIGHT, maxWidth, maxHeight)
+    else -- older clients
+        ns.Call(frame.SetMinResize, frame, WIDTH, MIN_HEIGHT)
+        ns.Call(frame.SetMaxResize, frame, maxWidth, maxHeight)
+    end
     frame:EnableMouse(true)
     frame:RegisterForDrag("LeftButton")
     frame:SetScript("OnDragStart", function() if not Window.attached then frame:StartMoving() end end)
     frame:SetScript("OnDragStop", function()
         frame:StopMovingOrSizing()
-        local point, _, relative, x, y = frame:GetPoint()
-        Window.settings.point = { point, relative, x, y }
+        Window:SavePoint()
     end)
 
     local background = frame:CreateTexture(nil, "BACKGROUND")
@@ -351,10 +421,9 @@ function Window:Build()
     close:SetScript("OnClick", function() Window:Hide() end)
 
     self.frame, self.tabs, self.pages = frame, {}, {}
-    local tabWidth = (WIDTH - 2 * PAD) / #TABS
-    for position, name in ipairs(TABS) do
-        local tab = inkButton(frame, L("TAB_" .. name), tabWidth, function() Window:Open(name, true) end)
-        tab:SetPoint("TOPLEFT", frame, "TOPLEFT", PAD + (position - 1) * tabWidth, -56)
+    self.grip = sizeGrip(frame)
+    for _, name in ipairs(TABS) do
+        local tab = inkButton(frame, L("TAB_" .. name), 60, function() Window:Open(name, true) end)
         local page = CreateFrame("Frame", nil, frame)
         page:SetPoint("TOPLEFT", frame, "TOPLEFT", PAD, -90)
         page:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -PAD, PAD)
@@ -365,6 +434,52 @@ function Window:Build()
     self:BuildAchievements(self.pages.achievements)
     self:BuildSettings(self.pages.settings)
     self:BuildVoice(self.pages.story)
+    frame:SetScript("OnSizeChanged", function() Window:Layout() end)
+    self:Layout()
+end
+
+-- Fits tabs, labels and the scroll columns to the window's width, then redraws the open tab.
+-- Runs while the size grip is dragged, so the text reflows live.
+function Window:Layout()
+    local frame = self.frame
+    local inner = frame:GetWidth() - 2 * PAD
+    self.textWidth = inner - 26
+    for _, child in ipairs(self.scrollChildren) do child:SetWidth(self.textWidth) end
+    local tabWidth = inner / #TABS
+    for position, name in ipairs(TABS) do
+        local tab = self.tabs[name]
+        tab:SetWidth(tabWidth)
+        tab:ClearAllPoints()
+        tab:SetPoint("TOPLEFT", frame, "TOPLEFT", PAD + (position - 1) * tabWidth, -56)
+    end
+    for _, region in ipairs({ self.heading, self.zone, self.historyEmpty, self.voiceButton }) do
+        region:SetWidth(inner)
+    end
+    self:Update()
+end
+
+-- While attached the window stays beside the quest log; on its own its top left corner stays put.
+function Window:StartSizing()
+    local frame = self.frame
+    if not self.attached then
+        local left, top = frame:GetLeft(), frame:GetTop()
+        if left and top then
+            frame:ClearAllPoints()
+            frame:SetPoint("TOPLEFT", UIParent, "BOTTOMLEFT", left, top)
+        end
+    end
+    self.sizing = true
+    frame:StartSizing("BOTTOMRIGHT")
+end
+
+function Window:StopSizing()
+    if not self.sizing then return end
+    self.sizing = nil
+    local frame = self.frame
+    frame:StopMovingOrSizing()
+    self.settings.width = math.floor(frame:GetWidth() + 0.5)
+    self.settings.height = math.floor(frame:GetHeight() + 0.5)
+    if self.attached then self:Place() else self:SavePoint() end
 end
 
 -- Builds the window once. Returns false and the reason if the client lacks something.
@@ -392,14 +507,10 @@ function Window:UpdateStory()
     if number then where = (where and where .. " · " or "") .. L("CHAPTER"):format(number) end
     self.zone:SetText(where or "")
 
-    local size, y = SIZES[self.settings.size], 0
-    local function place(region, height, gap, x)
-        region:ClearAllPoints()
-        region:SetPoint("TOPLEFT", self.storyChild, "TOPLEFT", x or 0, -y)
-        region:Show()
-        y = y + height + gap
-    end
+    local size, width, layout = SIZES[self.settings.size], self.textWidth, stack(self.storyChild)
+    local place = layout.place
     local function write(text, value)
+        text:SetWidth(width)
         text:SetText(value)
         local font, _, flags = text:GetFont()
         if font then text:SetFont(font, size, flags) end
@@ -407,6 +518,7 @@ function Window:UpdateStory()
     end
     for position, chapter in ipairs(earlier) do
         local row = self:Chapter(position)
+        row.title:SetWidth(width)
         row.title:SetText(L("CHAPTER"):format(chapter.number) .. " · " .. questTitle(chapter.id))
         place(row.title, row.title:GetStringHeight(), 3)
         place(row.body, write(row.body, ns.Data:GetNarrative(chapter.id)), CHAPTER_GAP)
@@ -417,8 +529,8 @@ function Window:UpdateStory()
     end
     local current = 0
     if #earlier > 0 then
-        current = math.max(0, y - PEEK)
-        place(self.storyDivider, 16, 10, (TEXT_WIDTH - 180) / 2)
+        current = math.max(0, layout.y - PEEK)
+        place(self.storyDivider, 16, 10, (width - 180) / 2)
         self.storyDivider:SetShown(self.storyDivider.loaded) -- without the texture the space alone divides
     else
         self.storyDivider:Hide()
@@ -426,11 +538,11 @@ function Window:UpdateStory()
     local narrative = not questID and L("FOCUS_NONE") or record and record.narrative or L("STORY_MISSING")
     place(self.body, write(self.body, narrative), 10)
     if more then place(self.storyMore, self.storyMore:GetStringHeight(), 0) else self.storyMore:Hide() end
-    self.storyChild:SetHeight(y + 4)
+    self.storyChild:SetHeight(layout.y + 4)
 
-    local layout = tostring(questID) .. ":" .. #earlier .. ":" .. size
-    if layout ~= self.storyLayout then
-        self.storyLayout = layout
+    local key = tostring(questID) .. ":" .. #earlier .. ":" .. size
+    if key ~= self.storyLayout then
+        self.storyLayout = key
         self.storyBar.pending = current
         self.storyBar:SetValue(current)
     end
@@ -512,7 +624,7 @@ function Window:JournalRow(position)
     local row = self.rows[position]
     if row then return row end
     row = CreateFrame("Button", nil, self.historyChild)
-    row:SetSize(TEXT_WIDTH, ROW_HEIGHT)
+    row:SetHeight(ROW_HEIGHT)
     -- The state stands apart on the right; a title too long for the rest is cut off with "...".
     row.state = label(row, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED)
     row.state:SetJustifyH("RIGHT")
@@ -539,7 +651,6 @@ function Window:JournalHeading(position)
         companions = label(self.historyChild, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED),
         outro = label(self.historyChild, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED),
     }
-    for _, text in pairs(heading) do text:SetWidth(TEXT_WIDTH) end
     heading.intro:SetJustifyV("TOP")
     self.headings[position] = heading
     return heading
@@ -550,7 +661,6 @@ function Window:WithLine(position)
     local line = self.withLines[position]
     if not line then
         line = label(self.historyChild, fontObject("QuestFontNormalSmall", "GameFontNormalSmall"), FADED)
-        line:SetWidth(TEXT_WIDTH - 16)
         self.withLines[position] = line
     end
     return line
@@ -559,18 +669,14 @@ end
 function Window:UpdateHistory()
     local entries = ns.History:Recent(nil, HISTORY_LIMIT)
     self.historyEmpty:SetShown(#entries == 0)
-    local y, rows, lines = 0, 0, 0
+    local rows, lines, width, layout = 0, 0, self.textWidth, stack(self.historyChild)
+    local place = layout.place
     local showCompanions = self.settings.companions
-    local function place(region, height, gap, indent)
-        region:ClearAllPoints()
-        region:SetPoint("TOPLEFT", self.historyChild, "TOPLEFT", indent or 0, -y)
-        region:Show()
-        y = y + height + gap
-    end
     local zones = journal(entries)
     for position, chapter in ipairs(zones) do
         local heading = self:JournalHeading(position)
-        if position > 1 then y = y + 12 end
+        for _, text in pairs(heading) do text:SetWidth(width) end
+        if position > 1 then layout.y = layout.y + 12 end
         heading.title:SetText(chapter.name)
         place(heading.title, heading.title:GetStringHeight(), 2)
         local first, last = day(chapter.first), day(chapter.last)
@@ -584,6 +690,7 @@ function Window:UpdateHistory()
             rows = rows + 1
             local row = self:JournalRow(rows)
             row.questID = entry.id
+            row:SetWidth(width)
             row.text:SetText(entry.title or questTitle(entry.id))
             row.state:SetText(L("STATE_" .. entry.state))
             place(row, ROW_HEIGHT, 0)
@@ -592,6 +699,7 @@ function Window:UpdateHistory()
             if with and #with > 0 then
                 lines = lines + 1
                 local line = self:WithLine(lines)
+                line:SetWidth(width - 16)
                 line:SetText(L(entry.with and "JOURNAL_WITH" or "JOURNAL_NEARBY"):format(names(with)))
                 place(line, line:GetStringHeight(), 2, 16)
             end
@@ -599,7 +707,7 @@ function Window:UpdateHistory()
         local outro = chapterEndings(chapter.entries)
         heading.outro:SetText(outro)
         if outro ~= "" then
-            y = y + 6
+            layout.y = layout.y + 6
             place(heading.outro, heading.outro:GetStringHeight(), 6)
         else
             heading.outro:Hide()
@@ -608,7 +716,7 @@ function Window:UpdateHistory()
         if #companions > 0 then
             heading.companions:SetText(L("JOURNAL_COMPANIONS"):format(names(companions)))
             place(heading.companions, heading.companions:GetStringHeight(), 0, 0)
-            y = y + 4
+            layout.y = layout.y + 4
         else
             heading.companions:Hide()
         end
@@ -618,12 +726,11 @@ function Window:UpdateHistory()
     for position = #zones + 1, #self.headings do
         for _, text in pairs(self.headings[position]) do text:Hide() end
     end
-    self.historyChild:SetHeight(math.max(1, y))
+    self.historyChild:SetHeight(math.max(1, layout.y))
 end
 
 -- The share toggles and what happened last: one line per place switched on, then the last share received.
 function Window:UpdateShare()
-    if not self.shareStatus then return end
     local lines = {}
     for _, where in ipairs(ns.Share.places) do
         local on = ns.Share:IsOn(where)
@@ -653,6 +760,8 @@ function Window:Update()
         ns.Fire(ns.Events.JOURNAL_OPENED)
     elseif self.tab == "achievements" then
         self:UpdateAchievements()
+    else
+        self:UpdateSettings()
     end
     self:UpdateVoice()
 end

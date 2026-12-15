@@ -45,26 +45,20 @@ end
 function Window:AchievementRow(position)
     local row = self.achRows[position]
     if row then return row end
-    local width = self.TEXT_WIDTH
     row = CreateFrame("Frame", nil, self.achChild)
-    row:SetWidth(width)
     row.icon = row:CreateTexture(nil, "ARTWORK")
     row.icon:SetSize(ICON, ICON)
     row.icon:SetPoint("TOPLEFT", row, "TOPLEFT", 0, 0)
     row.name = Ink.label(row, Ink.font("QuestFont", "GameFontHighlight"), INK)
     row.name:SetPoint("TOPLEFT", row, "TOPLEFT", TEXT_X, -1)
-    row.name:SetWidth(width - TEXT_X)
     row.tier = Ink.label(row, "GameFontHighlightSmall", FADED)
     row.tier:SetPoint("TOPLEFT", row.name, "BOTTOMLEFT", 0, -1)
     row.text = Ink.label(row, Ink.font("QuestFontNormalSmall", "GameFontNormalSmall"), FADED)
     row.text:SetPoint("TOPLEFT", row.tier, "BOTTOMLEFT", 0, -2)
-    row.text:SetWidth(width - TEXT_X)
     row.state = Ink.label(row, Ink.font("QuestFontNormalSmall", "GameFontNormalSmall"), INK)
     row.state:SetPoint("TOPLEFT", row.text, "BOTTOMLEFT", 0, -2)
-    row.state:SetWidth(width - TEXT_X)
     row.other = Ink.label(row, Ink.font("QuestFontNormalSmall", "GameFontNormalSmall"), FADED)
     row.other:SetPoint("TOPLEFT", row.state, "BOTTOMLEFT", 0, -1)
-    row.other:SetWidth(width - TEXT_X)
     self.achRows[position] = row
     return row
 end
@@ -73,7 +67,6 @@ function Window:AchievementHeading(position)
     local heading = self.achHeadings[position]
     if not heading then
         heading = Ink.label(self.achChild, Ink.font("QuestTitleFont", "GameFontNormalLarge"), INK)
-        heading:SetWidth(self.TEXT_WIDTH)
         self.achHeadings[position] = heading
     end
     return heading
@@ -109,13 +102,8 @@ function Window:UpdateAchievements()
     local anyone = next(Achievements.db and Achievements.db.friends or {}) ~= nil
     self.compareButton:SetShown(anyone)
     self.compareButton:SetText(compare and L("ACH_COMPARE"):format(compare.name) or L("ACH_COMPARE_NONE"))
-    local y, rows, headings = 0, 0, 0
-    local function place(region, height, gap)
-        region:ClearAllPoints()
-        region:SetPoint("TOPLEFT", self.achChild, "TOPLEFT", 0, -y)
-        region:Show()
-        y = y + height + gap
-    end
+    local rows, headings, width, layout = 0, 0, self.textWidth, self.Stack(self.achChild)
+    local place = layout.place
     for _, category in ipairs(Achievements.CATEGORIES) do
         local first = true
         for _, achievement in ipairs(Achievements.list) do
@@ -123,13 +111,16 @@ function Window:UpdateAchievements()
                 if first then
                     headings = headings + 1
                     local heading = self:AchievementHeading(headings)
+                    heading:SetWidth(width)
                     heading:SetText(L("CAT_" .. category))
-                    if headings > 1 then y = y + 8 end
+                    if headings > 1 then layout.y = layout.y + 8 end
                     place(heading, heading:GetStringHeight(), 6)
                     first = false
                 end
                 rows = rows + 1
                 local row = self:AchievementRow(rows)
+                row:SetWidth(width)
+                for _, text in ipairs({ row.name, row.text, row.state, row.other }) do text:SetWidth(width - TEXT_X) end
                 local record = Achievements:Get(achievement.id)
                 badge(row.icon, achievement, record ~= nil)
                 row.name:SetText(L("ACH_" .. achievement.id))
@@ -161,7 +152,7 @@ function Window:UpdateAchievements()
     end
     for position = rows + 1, #self.achRows do self.achRows[position]:Hide() end
     for position = headings + 1, #self.achHeadings do self.achHeadings[position]:Hide() end
-    self.achChild:SetHeight(math.max(1, y))
+    self.achChild:SetHeight(math.max(1, layout.y))
 end
 
 -- The banner: a parchment strip at the top of the screen, one achievement at a time.

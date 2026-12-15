@@ -14,7 +14,7 @@ your guide or the quest you are working on.
 
 ## Status
 
-📜 **Version 1.4.2.** Stories for 3454 quests in German and English. Horde (and quests open
+📜 **Version 1.5.0.** Stories for 3454 quests in German and English. Horde (and quests open
 to both factions): the levelling route from the Valley of Trials to Silithus (level 1–60), the Undead and Tauren
 starting lands, the capitals, the dungeons and raids, and the new WoW: Forever areas (Mount Hyjal, Riverglades,
 Shen'dralas, Zephras Isle, the Darkspear Islands and the new dungeons). Alliance: the starting lands (Northshire and
@@ -23,7 +23,7 @@ Everything passes the automatic checks. If you find an error, please
 [report it](https://github.com/DocCr0c/WayfarersTale/issues).
 
 - **Reading window:** the story of the quest in focus, right beside the quest log; your journal and the
-  settings in the same window.
+  settings in the same window. Drag its bottom right corner to make it larger or smaller.
 - **Chains read as one story:** in a quest chain, the chapters you have finished stand above the current one,
   so the story grows chapter by chapter. Later chapters stay hidden.
 - **Zone introductions:** the first time you enter a zone (every zone, capital, battleground, dungeon and raid of

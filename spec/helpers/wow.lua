@@ -19,11 +19,12 @@ end
 local widget = {}
 widget.__index = widget
 local function noop() end
-for _, method in ipairs({ "SetSize", "SetFrameStrata", "SetToplevel", "SetClampedToScreen",
+for _, method in ipairs({ "SetFrameStrata", "SetToplevel", "SetClampedToScreen",
     "SetMovable", "EnableMouse", "RegisterForDrag", "StartMoving", "StopMovingOrSizing", "SetAllPoints",
     "SetColorTexture", "SetBackdrop", "SetBackdropBorderColor", "SetTextColor", "SetJustifyH", "SetJustifyV",
     "SetScrollChild", "SetFontObject", "SetFontString", "SetVertexColor", "SetWordWrap", "SetOrientation",
-    "SetThumbTexture", "SetValueStep", "EnableMouseWheel", "SetAlpha", "SetDesaturated" }) do
+    "SetThumbTexture", "SetValueStep", "EnableMouseWheel", "SetAlpha", "SetDesaturated", "SetResizable",
+    "SetResizeBounds" }) do
     widget[method] = noop
 end
 function widget:RegisterEvent(event)
@@ -65,6 +66,13 @@ function widget:GetPoint()
 end
 function widget:SetHeight(height) self.height = height end
 function widget:SetWidth(width) self.width = width end
+function widget:SetSize(width, height) self.width, self.height = width, height end
+function widget:GetWidth() return self.width end
+function widget:GetHeight() return self.height end
+-- Screen position of a shown frame (left, top), as a spec sets it.
+function widget:GetLeft() return self.left end
+function widget:GetTop() return self.top end
+function widget:StartSizing(point) self.sizing = point end
 function widget:SetText(text) self.text = text end
 function widget:GetText() return self.text end
 function widget:SetFont(font, size) self.font, self.fontSize = font, size end
