@@ -17,7 +17,7 @@ local function window(options)
 end
 
 describe("reading window", function()
-    it("opens with /wt and shows the story of the focus quest", function()
+    it("opens with /wft and shows the story of the focus quest", function()
         local world, Window = window({ quests = { { id = 1, title = "Eberjagd" } } })
         world.env.C_SuperTrack.GetSuperTrackedQuestID = function() return 1 end
         world.fire("SUPER_TRACKING_CHANGED")

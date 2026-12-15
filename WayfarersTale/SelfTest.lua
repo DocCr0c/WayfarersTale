@@ -1,4 +1,4 @@
--- In-game self-test (/wt selftest): checks what only the real client can
+-- In-game self-test (/wft selftest): checks what only the real client can
 -- show. Prints a short report and keeps the last result in the saved data.
 local _, ns = ...
 local SelfTest = {}

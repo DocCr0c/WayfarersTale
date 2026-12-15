@@ -1,6 +1,6 @@
 -- Zone introductions: a parchment note with a short text about a zone, shown once per character when
 -- they first enter it (subzone first, so the Valley of Trials comes before Durotar). Never during
--- combat or a flight: it waits until they are over. /wt zone shows it again. Not tested in game.
+-- combat or a flight: it waits until they are over. /wft zone shows it again. Not tested in game.
 local _, ns = ...
 local Zones = {}
 ns.Zones = Zones
@@ -79,7 +79,7 @@ function Zones:Check(now)
     end
 end
 
--- /wt zone: the introduction of the zone the player is in, seen or not.
+-- /wft zone: the introduction of the zone the player is in, seen or not.
 function Zones:ShowCurrent()
     local name, intro = current()
     if not name then return ns.Print(L("ZONE_NONE")) end

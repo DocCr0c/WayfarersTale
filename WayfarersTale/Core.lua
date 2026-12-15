@@ -1,4 +1,4 @@
--- Start-up, game events and the /wt command.
+-- Start-up, game events and the /wft command.
 local _, ns = ...
 local E = ns.Events
 local frame = CreateFrame("Frame")
@@ -163,7 +163,7 @@ local commands = {
     gebiet = function() ns.Zones:ShowCurrent() end, zone = function() ns.Zones:ShowCurrent() end,
 }
 
-SLASH_WAYFARERSTALE1 = "/wt"
+SLASH_WAYFARERSTALE1 = "/wft"
 SLASH_WAYFARERSTALE2 = "/wayfarer"
 SlashCmdList.WAYFARERSTALE = function(input)
     if not ns.ready then return end

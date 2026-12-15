@@ -12,7 +12,7 @@ Retail and classic are not targets for now.
 ## Issues
 
 Use the templates. A good report says what you saw in the game and what you expected instead.
-For bugs, paste the output of `/wt selftest` and list the other addons you use (RestedXP, Questie, ...).
+For bugs, paste the output of `/wft selftest` and list the other addons you use (RestedXP, Questie, ...).
 
 ## Pull requests
 

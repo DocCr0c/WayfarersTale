@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- The chat command is now `/wft` (or `/wayfarer`). `/wt` is used by several other addons and often opened one of
+  them instead.
 - Sharing achievements uses toggles for friends, group and guild in the Options tab. While one is on, your
   achievements go out by themselves: right away, after logging in, when you earn one, when someone joins your
   group, when a friend comes online, and as an answer to guild members who share with the guild.

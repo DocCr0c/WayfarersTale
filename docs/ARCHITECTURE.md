@@ -13,7 +13,7 @@ Core (always loaded, small)
 ├─ Adapter registry (optional integrations, drop out silently)
 ├─ Reading window: story of the focus quest beside the quest log, journal, settings
 ├─ Zone introductions: a note on first entering a zone
-└─ /wt, /wt tagebuch, /wt gebiet, /wt optionen, /wt status, /wt selftest
+└─ /wft, /wft tagebuch, /wft gebiet, /wft optionen, /wft status, /wft selftest
 
 Adapters (WayfarersTale/Adapters/): RestedXP, Questie, Polestar
 Language packs: WayfarersTale_Data_deDE, _enUS (load on demand)
@@ -49,7 +49,7 @@ Subscribe: `ns.RegisterCallback(owner, ns.Events.FOCUS_CHANGED, fn)`.
 ## Adapters
 
 Each adapter registers with `ns.Adapters:Register(name, { addon, Enable, Check })`. `Enable` runs once the
-addon is loaded; if it throws, only that adapter is off (state `error`). `Check` (optional) tells `/wt selftest`
+addon is loaded; if it throws, only that adapter is off (state `error`). `Check` (optional) tells `/wft selftest`
 whether the foreign API still looks as expected. Adapters only read and never pass foreign tables on.
 
 - **RestedXP** (`RXPGuides`, CC BY-NC-SA, runtime only): its AceAddon object (`LibStub("AceAddon-3.0")
@@ -82,7 +82,7 @@ Language order: client language, then German, then English (`enGB` → `enUS`). 
 `WayfarersTale/Window.lua`, built on first use (`Window:Ensure`). Three tabs: story (focus quest, or a quest
 picked in the history until the focus changes), journal (the newest 300 history entries, see below) and settings. It opens beside the quest
 log while that is shown (anchored to its outermost frame, the world map on retail-style clients) and closes with it;
-opened with `/wt` it stands on its own, can be dragged, and keeps its position.
+opened with `/wft` it stands on its own, can be dragged, and keeps its position.
 
 Look: a sheet of aged parchment with a ragged, singed edge, an ink divider under the title, tabs written in ink
 (the open one underlined) and the client's book fonts (`QuestTitleFont`, `QuestFont`) where it has them. The
@@ -95,7 +95,7 @@ plain parchment colour and hides the divider.
 Settings per character in `WayfarersTaleCharDB.settings`: `attach` (open beside the quest log, default on),
 `size` (story text 12/14/16 pt, default 14), `point` (position when standing alone). Broken values are reset.
 
-If the client lacks a template or method the window needs, building fails once, the window stays off, `/wt` says so
+If the client lacks a template or method the window needs, building fails once, the window stays off, `/wft` says so
 and the self-test names the reason; focus, history and adapters keep working.
 
 ## Zone introductions
@@ -132,4 +132,4 @@ does not block it, but retail quest data differs (reworked zones), so retail com
   `spec/helpers/addons.lua`), addons present without their APIs, APIs changing at runtime,
   self-test and commands, reading window (tabs, focus, history, quest log, settings, missing templates), build script, QuestieDB import, committed packs.
 - `luacheck` for style and accidental globals; `lua5.1 tools/build.lua --check` for story data.
-- In game: `/wt selftest` (9 checks, including whether the reading window can be built; lists the integrations and runs each adapter's interface check). The real Forever client has not been tested yet.
+- In game: `/wft selftest` (9 checks, including whether the reading window can be built; lists the integrations and runs each adapter's interface check). The real Forever client has not been tested yet.
