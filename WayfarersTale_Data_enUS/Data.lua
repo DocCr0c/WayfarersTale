@@ -2319,6 +2319,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:2437"] = "Ragefire Chasm",
         ["zone:25"] = "Blackrock Mountain",
         ["zone:2557"] = "Dire Maul",
+        ["zone:2597"] = "Alterac Valley",
         ["zone:267"] = "Hillsbrad Foothills",
         ["zone:2677"] = "Blackwing Lair",
         ["zone:2717"] = "Molten Core",
@@ -2356,6 +2357,7 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:51"] = "the Searing Gorge",
         ["zone:616"] = "Mount Hyjal",
         ["zone:618"] = "Winterspring",
+        ["zone:717"] = "the Stockade",
         ["zone:718"] = "Wailing Caverns",
         ["zone:719"] = "Blackfathom Deeps",
         ["zone:722"] = "Razorfen Downs",
@@ -2366,9 +2368,21 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zone:978"] = "Zul'Farrak",
     },
     ["outros"] = {
+        ["alcaz-prison"] = {
+            ["name"] = "Alcaz Prison",
+            ["text"] = "Waves break against the keep on Alcaz Isle as you climb out of its dungeons. Below, you made your way between jailers, black dragons and the naga pressing in after them, past cells where prisoners begged for keys and soldiers who had come looking for someone. This prison held more than men in chains: papers, seals and secrets worth more than gold. Some of what you carried out may yet pass through many hands.",
+        },
         ["alterac-mountains"] = {
             ["name"] = "the Alterac Mountains",
             ["text"] = "Snow and silence lie over the ruins of a fallen kingdom. In the Alterac Mountains you climbed the cold passes, pressed the ogres who squat in the old halls and followed the Syndicate's trail through coded letters and hidden camps. You even lent a hand in Dalaran, where the mages keep their troubles quiet. Some secrets of these mountains are better left buried. Pull your cloak tight as you make your way down.",
+        },
+        ["alterac-valley"] = {
+            ["name"] = "Alterac Valley",
+            ["text"] = "Snow falls over Alterac Valley and covers the tracks of the last battle, as it has covered so many before. You fought for towers and graveyards that changed hands again and again, beside comrades whose names you may never learn. Frostwolf and Stormpike both call this valley their own, and both have paid dearly for it. Whoever holds the field today, the mountains will still be standing tomorrow.",
+        },
+        ["arathi-basin"] = {
+            ["name"] = "Arathi Basin",
+            ["text"] = "Dust and smoke settle over the basin as the banners are counted once again. You have raced between farm, mine, lumber mill, blacksmith and stables, held one position against the odds and lost another you thought secure. The League of Arathor and the Defilers have both buried friends in this fertile soil. Before the last banner is taken down, the crows are back on the fences.",
         },
         ["arathi-highlands"] = {
             ["name"] = "the Arathi Highlands",
@@ -2386,6 +2400,30 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["name"] = "the Badlands",
             ["text"] = "Red dust clings to everything you carry out of the Badlands. You crossed canyons where the bones of great dragons bleach in the sun, helped a stubborn inventor test his bindings on the elementals of the hills and met dwarves driven from their dig by the Dark Irons. Beneath the stone, the old vault still keeps its secrets. Drink deeply before you go; the next water is far away.",
         },
+        ["blackfathom-deeps"] = {
+            ["name"] = "Blackfathom Deeps",
+            ["text"] = "Dark water runs off your armour as you step back onto the shore of Ashenvale. Below, in a temple once sacred to Elune, you saw cultists and naga side by side, crystals torn from the stone and rites for something asleep in the deep. You disturbed their plans and recovered a core that holds the pulse of the troubled elements. Out on the water, the moon lays a pale path across the sunken stones.",
+        },
+        ["blackmaw-hold"] = {
+            ["name"] = "Blackmaw Hold",
+            ["text"] = "The gates of Blackmaw Hold stand open behind you, and the mountain air of Azshara smells of pine again. Below, you faced the satyrs who drove out the furbolgs and saw what dark magic made of those who stayed. You brought totems, keepsakes and a child's necklace to families in Ursolan who had lost nearly everything. A home is not won back in a day, but some of its memories have already come home.",
+        },
+        ["blackrock-depths"] = {
+            ["name"] = "Blackrock Depths",
+            ["text"] = "As you leave the Dark Iron city at last, your ears still ring with forge hammers and the roar of the arena. You have walked its prisons and its throne room, its workshops full of golems and its noisy tavern, and seen a proud people held in thrall by a fire they called up themselves. Some captives and ghosts down there have reason to remember you. All around you, the mountain rumbles on.",
+        },
+        ["blackrock-mountain"] = {
+            ["name"] = "Blackrock Mountain",
+            ["text"] = "The great chains still sway over the lava lake as you look back at Blackrock Mountain once more. Its paths have led you deep and high, and far beyond: a restless ghost sent you across the world after scattered relics, and the elements cried out against the fire the Dark Iron dwarves once woke. Dwarves, orcs and dragons still fight over every ledge. The mountain's smoke lingers on the horizon for days.",
+        },
+        ["blackrock-spire"] = {
+            ["name"] = "Blackrock Spire",
+            ["text"] = "From the heights of the spire, the lava lake far below looks almost peaceful. You have fought your way past orcs, ogres and trolls, through kennels, spider nests and the halls of a self-proclaimed warchief, and climbed toward the black dragonflight that shelters him. Scouts, smiths and restless ghosts crossed your path, each wanting something from this fortress. The wind up there smells of ash and dragon, and follows you all the way down.",
+        },
+        ["blackwing-lair"] = {
+            ["name"] = "Blackwing Lair",
+            ["text"] = "The roar of the black brood still rings in your ears as you leave Nefarian's halls at the summit of Blackrock Mountain. There you saw what happens when the bloodlines of every dragonflight are forced together: drakonids, laboratories that should never have been built, and a red dragon whose corruption could not quench his old loyalty. Your band held together through it all. The long way down the mountain feels almost short.",
+        },
         ["blasted-lands"] = {
             ["name"] = "the Blasted Lands",
             ["text"] = "Nothing grows in the Blasted Lands, yet you found more life here than you expected. You gathered the strength of beasts for two curious scholars, listened to a fallen hero who still blames himself, set out against the demon who holds his men and helped an old draenei who dreams of going home. Above the red valley the Dark Portal stands silent. The wounds it dealt the land are still plain to see.",
@@ -2394,6 +2432,10 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["name"] = "the Burning Steppes",
             ["text"] = "Ash falls from the sky over the Burning Steppes just as it did the day you arrived. You fought ogres and Blackrock orcs on the scorched plains, saw the black dragonflight behind their schemes and chased old legends of seven ancient dwarves. A small, fearless inventor even sent you after dragon eggs. The mountain still looms in the northwest, dark and full of fire. Whatever waits inside, you know the land around it now.",
         },
+        ["city-of-dalaran"] = {
+            ["name"] = "Dalaran",
+            ["text"] = "When you climb out of the sewers, the violet towers of Dalaran rise above you, scarred but standing. You fought the city's own guardians, followed the trail of the dead beneath its streets, and passed libraries in which others saw nothing but a fine opportunity. The Kirin Tor are still counting their losses. Magic hums in the walls as before, and you have learned not to trust all of it.",
+        },
         ["coldridge-valley"] = {
             ["name"] = "Coldridge Valley",
             ["text"] = "Your first winter on the road is behind you. In Coldridge Valley you learned to fight in the snow, kept troggs and wolves away from Anvilmar and won a scout's stolen journal back from the Frostmane trolls. You carried letters, warmed a shivering dwarf with a hot brew and met gnomes who had lost their home. The tunnel through the mountain is clear now, and beyond it lies the wide white land of Dun Morogh.",
@@ -2401,6 +2443,10 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["darkshore"] = {
             ["name"] = "Darkshore",
             ["text"] = "The mist still clings to Darkshore, but you have seen what lies beneath it. You searched beached sea creatures for answers, listened to the spirits of old ruins and followed a cult to its tower. You stood by sick bears, a druid long given up for lost and travelers in need. The ruins tell of all the kaldorei have lost. Some of it, at least, you helped them keep.",
+        },
+        ["darkspear-islands"] = {
+            ["name"] = "the Darkspear Islands",
+            ["text"] = "Salt wind blows over the islands off Dustwallow Marsh, and the beaches bear the marks of every landing. You fought for bases that changed hands within minutes, carried the flag from the centre through the thick of the fighting, and stood beside fighters who had come from far away to hold this ground. The Darkspear and Theramore's expedition both refuse to leave. Beyond the surf, the next boats are already on their way.",
         },
         ["darnassus"] = {
             ["name"] = "Darnassus",
@@ -2417,6 +2463,10 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["desolace"] = {
             ["name"] = "Desolace",
             ["text"] = "Desolace has not grown any greener while you were here, but you have learned to read it. Among the warring centaur clans you chose carefully whom to trust, and you saw how each side tries to use the others. You faced demons at their portals and cultists in their fortress, and helped caravans and stranded travellers through the grey. The bones still lie in the dust. The wind still takes no side.",
+        },
+        ["dire-maul"] = {
+            ["name"] = "Dire Maul",
+            ["text"] = "Among the crumbling columns of Eldre'Thalas, the forests of Feralas are already creeping back over your trail. You have seen what became of a city that outlived the Sundering: ogres camped in its courtyards, corruption in its gardens, and the last elves guarding a secret among dusty books. You returned some of what was stolen and woke a great deal that had long been sleeping. The old stones will remember far longer than you.",
         },
         ["dun-morogh"] = {
             ["name"] = "Dun Morogh",
@@ -2442,6 +2492,10 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["name"] = "Elwynn Forest",
             ["text"] = "The gentle hills of Elwynn Forest have watched you grow. You hunted gnolls along the western border, followed missing guards to the murloc villages by the lake, cleared kobolds from the mines and stood between farmers and Defias thieves. Even a small love story between two feuding farms passed through your hands. The inn at Goldshire will keep a seat by the fire for you. The road west leads into harder country.",
         },
+        ["excavation-site"] = {
+            ["name"] = "the Excavation Site",
+            ["text"] = "Dust settles over pits and scaffolds as you leave the Dragonmaw dig behind. You saw a clan that once enslaved dragons digging for a way back to its old strength, and you made sure its work did not go unwatched. A strange shard that breaks the light like a prism came out of that ground with you, and its secret is not yet told. Across the Wetlands, the rain is already filling the trenches.",
+        },
         ["felwood"] = {
             ["name"] = "Felwood",
             ["text"] = "Felwood has not healed, but it is no longer quite alone. You gathered the poison from its soil and plants so that druids could turn it into salves, cleansed what could still be saved and stood against satyrs and the Shadow Council in their dark halls. Even the Timbermaw furbolgs have learned to trust you. The water still glows green. Yet here and there, something clean has begun to grow.",
@@ -2449,6 +2503,14 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["feralas"] = {
             ["name"] = "Feralas",
             ["text"] = "The rains of Feralas have washed many trails away, but not your memory of them. You walked beneath giant trees, through ruins where naga dig and ogres hold dark ceremonies, and down into hives that few had ever seen. You freed small dragons, searched for the missing and helped those who defend this forest against its many dangers. The waterfalls roar on. The old walls keep their secrets.",
+        },
+        ["gnomeregan"] = {
+            ["name"] = "Gnomeregan",
+            ["text"] = "The air smells of oil and something worse as you climb back toward the snows of Dun Morogh. You have seen what is left of the gnomes' proudest city: halls that still hum, machines that obey no one, a few survivors holding out among the wreckage, and strangers helping themselves to gnomish inventions. Gnomeregan has not been won back. Yet somewhere in its depths a lonely machine keeps polishing away, undeterred.",
+        },
+        ["hall-of-thanes"] = {
+            ["name"] = "the Hall of Thanes",
+            ["text"] = "The cold thrones of the thanes fall silent again as you leave the hall beneath Ironforge. You walked among the honoured dead, saw the tunnels the Dark Irons had bored into their rest, and saved the heirlooms of old families from plunderers, if perhaps not from every eager hand. An old grudge haunted this place long before you. The stone has a long memory, and now you are part of it.",
         },
         ["hillsbrad-foothills"] = {
             ["name"] = "Hillsbrad Foothills",
@@ -2458,9 +2520,21 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["name"] = "Ironforge",
             ["text"] = "In the deep halls of Ironforge the hammers of the Great Forge never fall silent, and by now you find your way by their sound. You brought finds to the Explorers' League, helped the gnomes plan their return to their lost city and carried news of the fallen to those who mourn them. Many roads begin here and lead far out into the world. Whenever you come back, the forge will still be burning.",
         },
+        ["kroldok-stronghold"] = {
+            ["name"] = "Krol'dok Stronghold",
+            ["text"] = "After the stronghold's dark halls, the sky outside the cave seems very wide. You went where the Twilight's Hammer gathers its faithful, saw the altars where captives were offered up and searched for the tome that holds the cult's secrets. You struck back for those it had wronged, and in its chambers you found a worn mould for a key whose lock still waits in the dark.",
+        },
         ["loch-modan"] = {
             ["name"] = "Loch Modan",
             ["text"] = "The great lake of Loch Modan lies calm behind its mighty dam, and you helped keep it that way. With most soldiers away at war, you held the troggs back from the watchtowers, tracked a Dark Iron plot against the dam and took up a boastful hunter's wagers at the lodge on the eastern shore. When the valley is quiet, the water shines like silver. Perhaps you will return one day just to fish.",
+        },
+        ["maraudon"] = {
+            ["name"] = "Maraudon",
+            ["text"] = "Behind you, the glow of violet and orange crystals fades into the rock. In the sacred caves of the centaurs you walked where a demigod and the earth itself once gave life to a whole people, where that old story still weighs heavy. You fought the rot in the gardens and carried pure water from the falls. Above, the dry hills of Desolace wait, but now you know what grows beneath them.",
+        },
+        ["molten-core"] = {
+            ["name"] = "Molten Core",
+            ["text"] = "The heat of the Molten Core will stay in your memory long after it has left your skin. With a whole host you descended through rivers of lava, past core hounds and servants of fire, toward the throne of Ragnaros deep beneath the mountain. Somewhere in all that fire you even searched for a pair of lost goggles. The lava flows on regardless, as if it never noticed you.",
         },
         ["moonglade"] = {
             ["name"] = "Moonglade",
@@ -2474,13 +2548,33 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["name"] = "Mulgore",
             ["text"] = "The grass of Mulgore bends in the wind as it always has, and yet the land is not quite the same. You helped cleanse the poisoned wells, troubled the goblins of the Venture Co. at their mines and faced gnolls, centaurs and the spiders in an old burial ground. Through visions and the voices of the ancestors you found your place among the tauren. Beyond the plains begin the long roads of Kalimdor.",
         },
+        ["naxxramas"] = {
+            ["name"] = "Naxxramas",
+            ["text"] = "The necropolis still hangs over the Eastern Plaguelands, dark against a sickly sky, but you have been inside it. You walked its wings, where flesh is stitched together, plagues are brewed, spiders bred and death knights trained, and the hope of the Argent Dawn went with you. Few have seen the cold heart of Kel'Thuzad's fortress and come back. When you look up at it now, you know what is looking back.",
+        },
         ["northshire-valley"] = {
             ["name"] = "Northshire Valley",
             ["text"] = "Your first steps in Stormwind's service led you across these quiet meadows. In Northshire Valley you drove wolves from the woods, chased kobolds out of the old mine and saved a vintner's harvest from Defias thieves. The abbey bells still ring over the valley, and the priests and soldiers who guided you watch you go with quiet pride. Beyond the gate, the wide forest is waiting.",
         },
+        ["onyxias-lair"] = {
+            ["name"] = "Onyxia's Lair",
+            ["text"] = "Steam rises from the cave mouth behind you, and the Wyrmbog swallows the sound of your steps. You went into the den of Deathwing's daughter, among eggs, whelps and charred bones, and stood against a fire that punishes every mistake. Those who were at your side held together where many before you had scattered. Out across Dustwallow Marsh, the night birds begin to call again.",
+        },
         ["orgrimmar"] = {
             ["name"] = "Orgrimmar",
             ["text"] = "Orgrimmar has become more to you than a place to rest between journeys. Within its walls you learned what binds orcs, trolls, tauren and Forsaken together, and you saw how far the shadows reach, even here. You brought Thrall reports from distant lands and made sure a hungry boy got his lunch. The drums still beat in the canyon. Whichever road you choose, your name is known here.",
+        },
+        ["ragefire-chasm"] = {
+            ["name"] = "Ragefire Chasm",
+            ["text"] = "You have climbed back out of the heat beneath Orgrimmar, and the city above goes about its day, unaware. Down there you followed the trail of a servant who never came home, stirred up the troggs and troubled a cult that hoped to grow unseen in the sulphur. The Searing Blade has learned that the Horde looks beneath its own streets as well. The smell of smoke will cling to you for a while yet.",
+        },
+        ["razorfen-downs"] = {
+            ["name"] = "Razorfen Downs",
+            ["text"] = "When you step out of the brambles, the air tastes clean again. Among bones and thorns you saw where the Scourge has sunk its roots into Kalimdor: an envoy of the dead promising land and power, watchful cultists, and quilboar who traded their old pride for undeath. You freed a captive who would not simply flee and stood by him at the idol's grim fire. No one knows yet what will grow there next.",
+        },
+        ["razorfen-kraul"] = {
+            ["name"] = "Razorfen Kraul",
+            ["text"] = "You leave the thorny maze with scratches you will feel for days. In the heart of the quilboar you saw how fiercely they guard the land they believe grew from Agamaggan's blood, and how dark the counsel of their elders has become. You helped a prisoner back into the daylight and wandered places no outsider was meant to see. The brambles will soon grow back over every path you cut.",
         },
         ["red-cloud-mesa"] = {
             ["name"] = "Red Cloud Mesa",
@@ -2494,13 +2588,29 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["name"] = "Riverglades",
             ["text"] = "The rivers of the Riverglades run as always, but much has changed on their banks. You stood against the Twilight cultists advancing from the west, fought gnolls in the hills and murlocs by the water, and perhaps tried your luck before a roaring crowd in the ogres' ring of Bolder'ok. At the goblin port of Powderfuse you saw how fast pirates turn into business partners. Who will own this land is far from settled.",
         },
+        ["ruins-of-ahnqiraj"] = {
+            ["name"] = "the Ruins of Ahn'Qiraj",
+            ["text"] = "Sand blows through the broken columns as you withdraw from the outer ruins of Ahn'Qiraj. For a thousand years the wall held back what you have now seen with your own eyes: armies of the qiraji, giant silithid and guardians of living stone. With the Cenarion Circle you stood at the edge of a war that could shake the world. Heat shimmers over Silithus, and beyond it the temple waits.",
+        },
         ["ruins-of-lordaeron"] = {
             ["name"] = "the Ruins of Lordaeron",
             ["text"] = "In the Ruins of Lordaeron you stood against the dead who find no rest in the fog by the lake. You followed the trail of a father whose search for his lost son keeps drawing him to the graveyard, and helped the Deathguard drive the Scourge from the city's doorstep. A head stitched on far too often went down to the apothecaries. The old capital will never be whole again, but it has grown quieter.",
         },
+        ["scarlet-monastery"] = {
+            ["name"] = "Scarlet Monastery",
+            ["text"] = "The red banners still hang over the monastery gates, but now you know what lies behind them. In graveyard, library, armoury and cathedral you met a faith that has burned away every doubt, and every mercy with it. You carried out old books and older grievances, and the zealots know your face now. As you walk away through Tirisfal Glades, the bells ring out again, as if to prove that no one can silence them.",
+        },
+        ["scholomance"] = {
+            ["name"] = "Scholomance",
+            ["text"] = "The mist over Caer Darrow is as thick as ever when you step out of the vaults. In the school beneath the castle you saw where the Scourge trains its masters and breeds new horrors, and how a noble house sold everything for a little power. The dead of the island cried out for justice, and you answered some of them. Whatever else is taught down there, you learned how to come back out.",
+        },
         ["searing-gorge"] = {
             ["name"] = "the Searing Gorge",
             ["text"] = "Ash still drifts through the Searing Gorge, and the smoke stings your eyes. You listened to a stranger's tale of guilt and carried his burning vengeance to the Dark Iron towers, eased the lot of archaeologists forced to toil even after death and heard a frightened voice call out from the most unlikely hiding place. Few in this gorge trust anyone. Some of them, at least, now trust you.",
+        },
+        ["shadowfang-keep"] = {
+            ["name"] = "Shadowfang Keep",
+            ["text"] = "Behind you the gates of the keep fall shut, and the dark pines of Silverpine Forest close around the road again. You have climbed through halls where a sorcerer's desperate magic turned on everyone it was meant to save, searched for those who went in before you and hunted for the writings of a Dalaran mage from long before the Scourge. The howling follows you down the hill until the wind carries it off.",
         },
         ["shadowglen"] = {
             ["name"] = "Shadowglen",
@@ -2530,6 +2640,14 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["name"] = "Stranglethorn Vale",
             ["text"] = "The jungle of Stranglethorn Vale does not give up its secrets easily, but you have earned a few. You hunted tigers, panthers and raptors until even the old hunters in their camp nodded with respect, and you crossed paths with trolls among ancient ruins and with pirates along the coast. In Booty Bay, a goblin never forgets who pays. The vines close behind you, the drums beat on, and the heat stays with you.",
         },
+        ["stratholme"] = {
+            ["name"] = "Stratholme",
+            ["text"] = "The smoke over Stratholme never quite clears, but you have walked through it. In the ruined streets you set restless souls free, searched for the Argent Dawn's lost supplies, and watched the Scarlet Crusade and the Scourge tear at what is left of a once splendid city. Some who were lost here found peace through you. On the road back to Light's Hope Chapel, you keep shaking ash from your cloak.",
+        },
+        ["sunken-temple"] = {
+            ["name"] = "the Temple of Atal'Hakkar",
+            ["text"] = "The murky water closes over the temple roof as you swim back to the shore. In its vaults you saw a faith that will not let go of its blood god, met guardians whose sleep has turned bitter, and pieced together old riddles of serpent and stone. The Atal'ai know now that someone is watching their rites. Silence settles over the Swamp of Sorrows again, but you will not forget what lies beneath the lake.",
+        },
         ["swamp-of-sorrows"] = {
             ["name"] = "the Swamp of Sorrows",
             ["text"] = "Grey water and hanging moss have kept you company in the Swamp of Sorrows. You met the exiles of a distant people, helped a lone survivor save what was left of his caravan, fought murlocs along the shore and heard a dragon's voice speak of a sleeper trapped in nightmares. The sunken temple still waits in the mist. The days here stay grey, but even here you found people who refuse to give up.",
@@ -2542,13 +2660,33 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["name"] = "Teldrassil",
             ["text"] = "Teldrassil has shown you that even a young world tree carries old troubles. You looked into the sickness of the timberlings at Lake Al'Ameth, stood by the druids who sleep in the Ban'ethil Barrow Den and tried to understand what has turned the Gnarlpine against their old friends. You carried moonwell water through the forest and listened to the Oracle Tree. Behind you the lanterns of Dolanaar glow. Ahead lie the sea and the mainland.",
         },
+        ["temple-of-ahnqiraj"] = {
+            ["name"] = "the Temple of Ahn'Qiraj",
+            ["text"] = "The long and bloody road through the temple lies behind you, chamber after chamber. You walked where the qiraji rulers held court and felt the old power stirring beneath them, older than any kingdom of Kalimdor. Dragons who dared go no deeper trusted mortals to go where they themselves could not. When you finally step back into the desert light, even the sand seems to hold its breath.",
+        },
         ["the-barrens"] = {
             ["name"] = "the Barrens",
             ["text"] = "You have crossed the Barrens so often that the dry grass knows your steps. You followed caravans and the raiders who prey on them, faced centaurs, harpies and quilboar, and listened to druids who wonder why the oases have begun to change. In Ratchet you saw how goblins turn trouble into trade. The land is still wide and harsh. Yet every crossroads now holds a story of yours.",
         },
+        ["the-deadmines"] = {
+            ["name"] = "the Deadmines",
+            ["text"] = "You climb out of the old mine tunnels into the wind of Westfall, and daylight has never looked so kind. Down there you saw what the Defias have built in the dark: forges, machines and a scheme born of an old grievance against Stormwind. You came back out with your group, which is more than many can say. The fields above are still poor, yet somewhere a farmer is already ploughing again.",
+        },
+        ["the-drowned-city"] = {
+            ["name"] = "the Drowned City",
+            ["text"] = "Seawater drips from the old troll stones as you wade back toward the coast of Stranglethorn Vale. In the halls the sea gave back, you took rubbings of tablets no one had read in ages, and fought naga and pirates who saw nothing in them but plunder. Whether this is truly lost I'lalai, the scholars will argue for years. Patiently, the tide comes in again, as if to reclaim what it only lent.",
+        },
         ["the-hinterlands"] = {
             ["name"] = "the Hinterlands",
             ["text"] = "The forests of the Hinterlands are wild and proud, and so is everyone who lives in them. Gryphons circle above the mountains, drums sound from the coast, and high on its peak the old temple of the Vilebranch still smokes with dark rites. You have climbed toward that summit, searched for the lost and the captive and learned that every tribe and clan here guards its own grudges. The wilderness lets you go, for now.",
+        },
+        ["the-shapers-terrace"] = {
+            ["name"] = "the Shaper's Terrace",
+            ["text"] = "The crystals of the terrace are still humming behind you as you descend into the green heat of Un'Goro Crater. You gathered fire, water, lightning and poison bound in stone, and stood near the colourless crystal that drinks the strength from everything around it. Shamans and apothecaries will draw very different lessons from what you brought back. The terrace stays as it was, its balance as fragile as before.",
+        },
+        ["the-stockade"] = {
+            ["name"] = "the Stockade",
+            ["text"] = "The heavy door of the Stockade falls shut behind you, and the murmur of Stormwind's canals sounds almost peaceful. In the narrow cell blocks you met prisoners who had seized their own jail, and you pushed them back step by step while the guards held the entrance. Order is restored, for now, and a guard nods to you as if this were any ordinary watch.",
         },
         ["thousand-needles"] = {
             ["name"] = "Thousand Needles",
@@ -2562,6 +2700,10 @@ WayfarersTale.RegisterDataPack("enUS", {
             ["name"] = "Tirisfal Glades",
             ["text"] = "The rotting fields of Tirisfal Glades know your footsteps now. You walked the haunted mills, kept the gnolls from the mass graves, struck at the towers of the Scarlet Crusade and gathered strange ingredients for the apothecaries of Brill. You have learned what it means to be Forsaken: to serve, to endure and to find a home where others see only ruin. The sky stays pale, but you are no stranger beneath it now.",
         },
+        ["uldaman"] = {
+            ["name"] = "Uldaman",
+            ["text"] = "Dust from the titan vault still clings to you as you climb out into the glare of the Badlands. Deep inside, the stone spoke to you of the Creators, of the earthen and the troggs, and you begin to sense how closely the dwarves are bound to their foes. You followed the trail of a fallen paladin and haggled over old treasures. The vault has kept most of its riddles to itself, as vaults do.",
+        },
         ["undercity"] = {
             ["name"] = "Undercity",
             ["text"] = "You have walked the green-lit channels of Undercity many times now, and set out from here into the wide world. For the apothecaries you gathered samples, from poisonous wolf hearts to the ooze of distant lands, and assisted with experiments whose outcome is best not dwelt on. The Dark Lady's servants know your face by now. To the living this city remains a tomb. To you it has become a place to come back to.",
@@ -2573,6 +2715,14 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["valley-of-trials"] = {
             ["name"] = "Valley of Trials",
             ["text"] = "The dusty valley lies behind you. You hunted boars and scorpids, woke sleepy peons and helped a wounded warrior keep his honor. In the caves you came upon the Burning Blade for the first time, a shadow that does not belong in this young land. Gornek has watched you grow from a recruit into someone the Horde can count on. Beyond the red cliffs, the rest of Durotar spreads out before you.",
+        },
+        ["wailing-caverns"] = {
+            ["name"] = "Wailing Caverns",
+            ["text"] = "The wind still moans through the caverns as you leave, but you know its voice by now. You have walked tunnels where a healer's dream turned into a nightmare, met druids who lost their way inside it, and seen beasts and plants twisted by a sleep that will not end. Whether the land can ever wake again is not yet decided. Up above, the water of the oasis glitters as if nothing were wrong.",
+        },
+        ["warsong-gulch"] = {
+            ["name"] = "Warsong Gulch",
+            ["text"] = "The forest in the gulch falls quiet once more, and only trampled grass marks the paths between the two fortresses. You have run with a stolen flag on your back and guarded your own while the enemy came again and again. The Warsong Outriders want the timber, the Sentinels want the forest left whole, and neither side will give way. Every run here was short, and every one had its price.",
         },
         ["western-plaguelands"] = {
             ["name"] = "the Western Plaguelands",
@@ -2593,6 +2743,14 @@ WayfarersTale.RegisterDataPack("enUS", {
         ["zephras-isle"] = {
             ["name"] = "Zephras Isle",
             ["text"] = "Zephras Isle drifts on through the clouds, carried by winds that are growing weaker. Not long ago, the village in Thendal Grove still saw a child in you. Since then you have faced the beasts of the highlands, the bandits in the orchard and the growing cult of the Al'Aketh. You have seen the Windshapers and the High Order stand side by side, for now. The isle's future is uncertain. Yours has only just begun.",
+        },
+        ["zulfarrak"] = {
+            ["name"] = "Zul'Farrak",
+            ["text"] = "The sun-bleached walls fall behind you, and the sand of Tanaris soon fills your footprints. In the troll city you met a pride as hard as the desert, faced the dead stirring in their tombs and watched the sacred pool grow restless. You carried off tablets that speak of a blood god, and brought scarab shells, troll temper and a stolen divining rod to Gadgetzan. The desert keeps its secrets, and so does Zul'Farrak.",
+        },
+        ["zulgurub"] = {
+            ["name"] = "Zul'Gurub",
+            ["text"] = "The jungle drums fall silent behind you as you leave the old capital of the Gurubashi. Within its walls you saw how the blood god's priests bent the ancient animal gods to their will, and you fought beside the Zandalari to loosen that grip, one priest at a time. Even a forgotten measuring tape found its way home through you. On Yojamba Isle, the fires will burn late tonight.",
         },
     },
     ["quests"] = {
